@@ -176,49 +176,39 @@ VV = np.vstack(VV); TT = np.vstack(TT); CC = np.concatenate(CC)
 mt = bpy.data.materials.new("stroemung"); mt.use_nodes = True; nt = mt.node_tree; bs = nt.nodes["Principled BSDF"]; at = nt.nodes.new("ShaderNodeVertexColor"); at.layer_name = "v"
 nt.links.new(at.outputs["Color"], bs.inputs["Base Color"]); nt.links.new(at.outputs["Color"], bs.inputs["Emission Color"]); bs.inputs["Emission Strength"].default_value = 9.0; bs.inputs["Roughness"].default_value = 0.4
 so = obj_from("Stroemung", VV, TT, mt); ca = so.data.color_attributes.new("v", "FLOAT_COLOR", "POINT"); cols = np.power(VM(np.clip(CC / vmax, 0, 1))[:, :3], 2.2); ca.data.foreach_set("color", np.c_[cols, np.ones(len(cols))].astype(np.float32).reshape(-1)); O["Stroemung"] = so
-# ================== Wissensgraph 3D, in Ebenen (v2) ==================
-GR = np.load(f"{D}/graph3d.npz"); GE = np.load(f"{D}/graph_ebenen.npz"); ids = [str(x) for x in GR["ids"]]; typ = [str(x) for x in GR["typ"]]; ed = GR["edges"]; ix = {i: k for k, i in enumerate(ids)}
-layer = GE["layer"]; xy = GE["xy"].astype(np.float64); ZL = [1.62, 1.32, 1.02, 0.72]; CXY = np.array([1.03, 0.78]); RXY = np.array([1.05, 0.36])
-Pg = np.zeros((len(ids), 3)); rs = np.random.RandomState(3)
-for L in range(4):
-    idx = np.where(layer == L)[0]; p = xy[idx] - np.median(xy[idx], axis=0); r = np.linalg.norm(p, axis=1); rk = np.argsort(np.argsort(r)) / max(len(idx) - 1.0, 1.0)
-    p = p / (r[:, None] + 1e-9) * np.sqrt(rk)[:, None]      # gleichmaessige Flaechendichte je Ebene (Darstellung, Richtung bleibt)
-    Pg[idx, 0] = CXY[0] + p[:, 0] * RXY[0]; Pg[idx, 1] = CXY[1] + p[:, 1] * RXY[1]; Pg[idx, 2] = ZL[L] + rs.uniform(-0.008, 0.008, len(idx))
-gj = json.load(open(f"{H}/pm/graph/graph.json")); gn = {n["id"]: n for n in gj["nodes"]}
-ANK = {"BT-100": ["Zellen"], "BT-230": ["Pad_oben", "Pad_unten"], "BT-310": "BMS", "BT-311": "BMS", "BT-320": "CMU", "BT-321": "CMU", "BT-340": ["Shunt"], "BT-360": ["FPC", "FPC_Detail"], "BT-361": ["FPC_Halter"], "BT-410": ["Zellverbinder"],
-       "BT-420": ["Lasche"], "BT-430": ["HV_Leitung"], "BT-440": ["Stromschiene"], "BT-510": ["Boden"], "BT-530": ["Quertraeger"], "BT-540": ["Seitenrahmen"], "BT-550": ["Unterfahrschutz"], "BT-580": ["Dichtung"], "BT-590": ["Schraube"],
-       "BT-610": ["Platte_oben", "Platte_unten"], "BT-710": ["Schaltbox"], "BT-711": ["Hauptschuetz_1", "Hauptschuetz_2"], "BT-712": ["Vorladeschuetz", "Vorladewiderstand"], "BT-713": ["Schmelzsicherung", "Pyrosicherung"],
-       "BT-721": ["Trennbruecke"], "BT-722": ["Servicedeckel"], "BT-730": ["Stecker_Sensor", "SV1_Stecker"], "BT-740": ["Stecker_Sensor"]}
-elek = [i for k_, i in enumerate(ids) if typ[k_] == "Bauteil" and i[3] in "37"]; elekreq = set()
-for i in elek:
-    try:
-        for q in json.loads(gn[i].get("anforderungen", "[]")): elekreq.add(q)
-    except Exception: pass
-hi = set(ix[i] for i in elek) | set(ix[q] for q in elekreq if q in ix)
-TCOL = {"Anforderung": ((1.0, 0.72, 0.05), 2.2, 0.026), "Entscheidung": ((0.0, 0.18, 1.0), 2.6, 0.021), "Rechnung": ((0.05, 0.95, 0.20), 2.2, 0.028), "Annahme": ((1.0, 0.18, 0.04), 1.8, 0.012), "Quelle": ((1.0, 0.18, 0.04), 1.8, 0.012),
-        "Ergebnis": ((0.50, 0.56, 0.74), 0.30, 0.0033), "Bauteil": ((1.0, 1.0, 1.0), 3.0, 0.017), "Merkmal": ((0.40, 0.45, 0.60), 0.25, 0.0045), "Stuecklistenposition": ((0.40, 0.45, 0.60), 0.25, 0.0045)}
-DEF = ((0.55, 0.58, 0.70), 0.6, 0.0075)
-def icosphere(r):
-    t = (1 + 5 ** 0.5) / 2; v = np.array([(-1, t, 0), (1, t, 0), (-1, -t, 0), (1, -t, 0), (0, -1, t), (0, 1, t), (0, -1, -t), (0, 1, -t), (t, 0, -1), (t, 0, 1), (-t, 0, -1), (-t, 0, 1)], float); v /= np.linalg.norm(v[0])
-    f = np.array([(0, 11, 5), (0, 5, 1), (0, 1, 7), (0, 7, 10), (0, 10, 11), (1, 5, 9), (5, 11, 4), (11, 10, 2), (10, 7, 6), (7, 1, 8), (3, 9, 4), (3, 4, 2), (3, 2, 6), (3, 6, 8), (3, 8, 9), (4, 9, 5), (2, 4, 11), (6, 2, 10), (8, 6, 7), (9, 8, 1)])
-    return v * r, f
+# ================== v4: kleiner echter Wissensgraph-Ausschnitt (graph_ausschnitt.json, 22 Knoten) ==================
+GA = json.load(open(f"{D}/graph_ausschnitt.json")); ZL = [1.85, 1.47, 1.09, 0.71]
+gids = [n["id"] for n in GA["nodes"]]; gix = {i: k for k, i in enumerate(gids)}; gtyp = [n["typ"] for n in GA["nodes"]]; glay = [n["layer"] for n in GA["nodes"]]
+Pg = np.array([[n["x"], n["y"], ZL[n["layer"]]] for n in GA["nodes"]], float)
+def icosphere(r, sub=2):
+    t = (1 + 5 ** 0.5) / 2; v = [tuple(np.array(q, float) / np.linalg.norm((1, t, 0))) for q in [(-1, t, 0), (1, t, 0), (-1, -t, 0), (1, -t, 0), (0, -1, t), (0, 1, t), (0, -1, -t), (0, 1, -t), (t, 0, -1), (t, 0, 1), (-t, 0, -1), (-t, 0, 1)]]
+    f = [(0, 11, 5), (0, 5, 1), (0, 1, 7), (0, 7, 10), (0, 10, 11), (1, 5, 9), (5, 11, 4), (11, 10, 2), (10, 7, 6), (7, 1, 8), (3, 9, 4), (3, 4, 2), (3, 2, 6), (3, 6, 8), (3, 8, 9), (4, 9, 5), (2, 4, 11), (6, 2, 10), (8, 6, 7), (9, 8, 1)]
+    for _ in range(sub):
+        cache = {}; nf = []
+        def mid(i, j):
+            k = (min(i, j), max(i, j))
+            if k not in cache: m = (np.array(v[i]) + np.array(v[j])) / 2; v.append(tuple(m / np.linalg.norm(m))); cache[k] = len(v) - 1
+            return cache[k]
+        for (x, y, z) in f: a_, b_, c_ = mid(x, y), mid(y, z), mid(z, x); nf += [(x, a_, c_), (y, b_, a_), (z, c_, b_), (a_, b_, c_)]
+        f = nf
+    return np.array(v) * r, np.array(f)
+TCOL = {"Anforderung": ((1.0, 0.72, 0.05), 1.6, 0.050), "Entscheidung": ((0.0, 0.18, 1.0), 2.2, 0.044), "Rechnung": ((0.05, 0.95, 0.20), 1.0, 0.050), "Befund": ((1.0, 0.18, 0.04), 1.8, 0.034), "Annahme": ((1.0, 0.18, 0.04), 1.8, 0.034),
+        "Ergebnis": ((0.50, 0.56, 0.74), 0.35, 0.040), "Bauteil": ((1.0, 1.0, 1.0), 1.6, 0.052), "Merkmal": ((0.40, 0.45, 0.60), 0.3, 0.026)}
+ELEKB = {"BT-321", "BT-311"}
 GN = {}
-for k, tp in enumerate(typ):
-    key = "Annahme" if tp in ("Annahme", "Quelle") else (tp if tp in TCOL else "Sonst")
-    if k in hi: key = "ELEK"
-    GN.setdefault(key, []).append(k)
+for k, tp in enumerate(gtyp): GN.setdefault("ELEK" if gids[k] in ELEKB else tp, []).append(k)
 def sphere_obj(name, idxs, col, em, rad_s):
     v0, f0 = icosphere(1.0); V = []; Fc = []; o = 0
-    for k in idxs: V.append(v0 * rad_s + Pg[k]); Fc.append(f0 + o); o += len(v0)
-    return obj_from(name, np.vstack(V), np.vstack(Fc), matx(name, col, 1, 0, 0.5, em), scale=1.0)
+    for k in idxs: V.append(v0 * (rad_s if np.isscalar(rad_s) else rad_s[k]) + Pg[k]); Fc.append(f0 + o); o += len(v0)
+    return obj_from(name, np.vstack(V), np.vstack(Fc), matx(name, col, 1, 0, 0.35, em), scale=1.0)
+RAD = {}
 for key, lst in GN.items():
     if key == "ELEK": continue
-    col, em, rd = TCOL.get(key, DEF)
-    if key == "Bauteil": lst = [k for k in lst if k not in hi]
-    if lst: O["G_" + key] = sphere_obj("G_" + key, lst, col, em, rd)
-if "ELEK" in GN: O["G_ELEK"] = sphere_obj("G_ELEK", GN["ELEK"], (0.0, 1.0, 0.85), 3.5, 0.024)
+    col, em, rd = TCOL[key]; O["G_" + key] = sphere_obj("G_" + key, lst, col, em, rd); RAD[key] = rd
+O["G_ELEK"] = sphere_obj("G_ELEK", GN["ELEK"], (0.0, 1.0, 0.85), 3.5, 0.052)
+def rad_of(k): return 0.052 if gids[k] in ELEKB else TCOL[gtyp[k]][2]
 def curve_poly(name, polys, rad, col, em):
-    cu = bpy.data.curves.new(name, "CURVE"); cu.dimensions = "3D"; cu.bevel_depth = rad; cu.bevel_resolution = 0; cu.resolution_u = 1
+    cu = bpy.data.curves.new(name, "CURVE"); cu.dimensions = "3D"; cu.bevel_depth = rad; cu.bevel_resolution = 1; cu.resolution_u = 1
     for pl in polys:
         sp = cu.splines.new("POLY"); sp.points.add(len(pl) - 1)
         for i_, q in enumerate(pl): sp.points[i_].co = (q[0], q[1], q[2], 1)
@@ -227,18 +217,24 @@ def bogen(a_, b_, k_):
     a_ = np.asarray(a_); b_ = np.asarray(b_); d = b_ - a_; h = np.array([d[0], d[1], 0.0]); nh = np.linalg.norm(h)
     if nh < 1e-6: return [a_, b_]
     n = np.array([-h[1], h[0], 0.0]) / nh * (1 if k_ % 2 else -1); c = (a_ + b_) / 2 + n * 0.10 * np.linalg.norm(d)
-    t = np.linspace(0, 1, 8)[:, None]; return list((1 - t) ** 2 * a_ + 2 * (1 - t) * t * c + t ** 2 * b_)
-WEAK = {"Ergebnis", "Merkmal", "Stuecklistenposition"}
-pn, pw, ph = [], [], []
-for k_, (a_, b_) in enumerate(ed):
-    pl = bogen(Pg[a_], Pg[b_], k_) if layer[a_] != layer[b_] else [Pg[a_], Pg[b_]]
-    if a_ in hi and b_ in hi: ph.append(pl)
-    elif typ[a_] in WEAK or typ[b_] in WEAK: pw.append(pl)
-    else: pn.append(pl)
-O["G_Kanten"] = curve_poly("G_Kanten", pn, 0.0005, (0.40, 0.42, 0.58), 0.06); O["G_Kanten_schwach"] = curve_poly("G_Kanten_schwach", pw, 0.0003, (0.40, 0.42, 0.58), 0.03)
-O["G_Kanten_Elek"] = curve_poly("G_Kanten_Elek", ph, 0.0016, (0.0, 1.0, 0.85), 2.0) if ph else None
-O["Deckel"].hide_render = True   # v2: die durchsichtige Deckelflaeche entfaellt
-# ---- Bauteil -> Pack: zufaelliger Punkt auf der Oberflaeche des Bauteils (Eckpunkt aus den oberen 40 % der Hoehe), pro Bauteil fester Seed
+    t = np.linspace(0, 1, 10)[:, None]; return list((1 - t) ** 2 * a_ + 2 * (1 - t) * t * c + t ** 2 * b_)
+# Kanten gerade, Pfeilspitze am Zielknoten; Leserichtung von oben (Anforderung) nach unten (Bauteil), gleiche Ebene: Richtung wie in graph.json
+pk, pfeil_V, pfeil_T = [], [], []; po = 0
+def kegel(tip, dirv, h=0.050, r=0.015, n=10):
+    dirv = dirv / np.linalg.norm(dirv); u = np.cross(dirv, [0, 0, 1.0]); u = u / np.linalg.norm(u) if np.linalg.norm(u) > 1e-6 else np.array([1.0, 0, 0]); w = np.cross(dirv, u)
+    ang = np.linspace(0, 2 * np.pi, n, endpoint=False); base = tip - dirv * h; ring = base + r * (np.cos(ang)[:, None] * u + np.sin(ang)[:, None] * w)
+    V = np.vstack([tip[None], ring, base[None]]); T = [(0, 1 + i, 1 + (i + 1) % n) for i in range(n)] + [(n + 1, 1 + (i + 1) % n, 1 + i) for i in range(n)]; return V, np.array(T)
+kant_info = []
+for ke in GA["edges"]:
+    a, b = gix[ke["source"]], gix[ke["target"]]
+    if glay[a] > glay[b]: a, b = b, a
+    A_, B_ = Pg[a], Pg[b]; d = B_ - A_; L = np.linalg.norm(d); u_ = d / L
+    s0 = A_ + u_ * rad_of(a); s1 = B_ - u_ * rad_of(b); pk.append([s0, s1 - u_ * 0.045])
+    V, T = kegel(s1, u_); pfeil_V.append(V); pfeil_T.append(T + po); po += len(V); kant_info.append([gids[a], gids[b], ke["typ"], ke["source"], ke["target"]])
+O["G_Kanten"] = curve_poly("G_Kanten", pk, 0.0016, (0.30, 0.45, 1.0), 1.1)
+O["G_Pfeile"] = obj_from("G_Pfeile", np.vstack(pfeil_V), np.vstack(pfeil_T), matx("pfeil", (0.40, 0.55, 1.0), 1, 0, 0.5, 1.6), scale=1.0)
+# Hilfsgroessen fuer das Info-JSON
+hi = set(gix[i] for i in ELEKB); elek = sorted(ELEKB); elekreq = set()
 def verts_w(ob):
     n = len(ob.data.vertices); v = np.zeros(n * 3); ob.data.vertices.foreach_get("co", v); v = v.reshape(-1, 3); bpy.context.view_layer.update(); Mw = np.array(ob.matrix_world); return (np.c_[v, np.ones(n)] @ Mw.T)[:, :3]
 def cen_platine(L_):
@@ -255,14 +251,16 @@ def pick(bt, names, rng):
         if n_ not in VC: VC[n_] = verts_w(O[n_])
         V.append(VC[n_])
     V = np.vstack(V); zt = np.percentile(V[:, 2], 60); T_ = V[V[:, 2] >= zt]; return T_[rng.randint(len(T_))]
+
+ANK = {"BT-610": ["Platte_oben"], "BT-321": "CMU", "BT-311": "BMS"}
 segs_b = []; segs_e = []; ank_info = {}
-for k in range(len(ids)):
-    if typ[k] == "Bauteil" and ids[k] in ANK:
-        rng = np.random.RandomState(int("".join(ch for ch in ids[k] if ch.isdigit()))); c = pick(ids[k], ANK[ids[k]], rng)
-        (segs_e if k in hi else segs_b).append(bogen(Pg[k], c, k)); ank_info[ids[k]] = [float(x) for x in c]
-O["Anker_Linien"] = curve_poly("Anker_Linien", segs_b, 0.0010, (0.85, 0.92, 1.0), 1.2); O["Anker_Linien_Elek"] = curve_poly("Anker_Linien_Elek", segs_e, 0.0018, (0.0, 1.0, 0.85), 3.5) if segs_e else None
-ak_pts = [np.array(v) for v in ank_info.values()]; vv, ff = icosphere(0.005); AV = np.vstack([vv + p for p in ak_pts]); AF = np.vstack([ff + i * len(vv) for i in range(len(ak_pts))])
+for i_, bt in enumerate(("BT-610", "BT-321", "BT-311")):
+    k = gix[bt]; rng = np.random.RandomState(int(bt[3:])); c = pick(bt, ANK[bt], rng)
+    (segs_e if bt in ELEKB else segs_b).append(bogen(Pg[k] - np.array([0, 0, rad_of(k)]), c, k)); ank_info[bt] = [float(x) for x in c]
+O["Anker_Linien"] = curve_poly("Anker_Linien", segs_b, 0.0030, (0.85, 0.92, 1.0), 4.0); O["Anker_Linien_Elek"] = curve_poly("Anker_Linien_Elek", segs_e, 0.0030, (0.0, 1.0, 0.85), 5.0)
+ak_pts = [np.array(v) for v in ank_info.values()]; vv, ff = icosphere(0.010, 1); AV = np.vstack([vv + p for p in ak_pts]); AF = np.vstack([ff + i * len(vv) for i in range(len(ak_pts))])
 obj_from("Anker_Kugeln", AV, AF, matx("ak", (1, 1, 1), 1, 0, 0.5, 8.0), scale=1.0)
+O["Deckel"].hide_render = True
 cB = cen_platine(LB); cCw = cen_platine(LC)
 ptsd = []; p0 = np.array(cCw); p2 = np.array(cB); p1 = np.array([(p0[0] + p2[0]) / 2, -0.09, 0.16])
 for t_ in np.linspace(0, 1, 40): ptsd.append((1 - t_) ** 2 * p0 + 2 * (1 - t_) * t_ * p1 + t_ ** 2 * p2)
@@ -309,6 +307,7 @@ if ANS == "inset":
     a_, b_ = bbw(O["Stecker_Sensor"]); lab["HV_Stecker"] = proj((a_ + b_) / 2)
     a_, b_ = bbw(LB["F.Cu"][0]); lab["BMS"] = proj((a_ + b_) / 2)
     a_, b_ = bbw(O["Schaltbox_Deckel"]); lab["Schaltbox_Deckel"] = proj((a_ + b_) / 2)
-json.dump(dict(anker=ank_info, label=lab, hi_knoten=len(hi), hi_bt=len(elek), hi_req=sorted(elekreq), ebenen_z=ZL, anker_linien=len(ank_info), vmax=float(vmax), vmax_true=float(vmax_true)), open(AUS.replace(".png", "_info.json"), "w"), indent=1)
+knoten_2d = {gids[k]: proj(Pg[k]) for k in range(len(gids))}
+json.dump(dict(knoten=knoten_2d, kanten=kant_info, anker=ank_info, label=lab, hi_knoten=len(hi), hi_bt=len(elek), hi_req=sorted(elekreq), ebenen_z=ZL, anker_linien=len(ank_info), vmax=float(vmax), vmax_true=float(vmax_true)), open(AUS.replace(".png", "_info.json"), "w"), indent=1)
 sc.render.filepath = AUS; sc.render.image_settings.file_format = "PNG"; sc.render.image_settings.color_mode = "RGB"; sc.render.film_transparent = False
 import time; t0 = time.time(); bpy.ops.render.render(write_still=True); print("RENDER FERTIG", ANS, RX, RY, SAMP, round(time.time() - t0), "s", flush=True)

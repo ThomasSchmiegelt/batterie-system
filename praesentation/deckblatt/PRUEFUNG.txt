@@ -18,3 +18,61 @@ GEOMETRIE
   Graph v2 in 4 Ebenen (z = [1.62, 1.32, 1.02, 0.72] m): Anforderung / Entscheidung, Annahme, Quelle, Norm, Vorgabe / Rechnung, Ergebnis, Dokument, Befund, Variante, CAD-Lauf / Bauteil, Merkmal, Stueckliste; je Ebene 2D-Federlayout (networkx spring_layout, seed 7, Startlage aus prep_graph.py = 3D-Layout seed 7, Hauptachsen 1 und 2), danach Rangtransformation (gleichmaessige Flaechendichte); Kanten zwischen Ebenen als Bezier-Boegen. Lage, Abstaende und Groessen frei gewaehlt (Darstellung). Hervorgehoben (cyan, heller): 29 Bauteil-Knoten BT-3xx/7xx und 11 zugehoerige Anforderungen (REQ-P04, REQ-P05, REQ-P08, REQ-P09, REQ-P11, REQ-P13, REQ-P15, REQ-P17, REQ-P18, REQ-P19, REQ-P20) laut Attribut anforderungen. Sicherheitsziele SG-01/SG-02 sind keine Knoten in graph.json und daher nicht als Knoten hervorgehoben (Zahl steht in der Legende).
   Linien Graph -> Bauteil: 28 Bauteil-Knoten mit eigenem Netz im Pack, Ziel = zufaelliger Oberflaechenpunkt des Teils (fester Seed je BT-Nummer; Zuordnung BT -> Gruppe in render_deckblatt.py ANK). Baugruppen ohne eigenes Netz (z. B. BT-000, BT-200) haben keine Linie. BT-520 Deckel ist ausgeblendet, daher ohne Linie. Die durchsichtige graue Deckelflaeche aus v1 entfaellt.
 RENDER v2: Blender 4.0.2 Cycles GPU (RTX 3090), ohne Denoiser (OpenImageDenoise nicht im Build); Hauptbild 6000x3280 mit 160 Samples, auf 3000x1640 heruntergerechnet; Nahbilder Schaltbox und CMU je 2000x2000 mit 128 Samples, auf 1300 heruntergerechnet. Keine Marken, keine Herstellernamen.
+
+--- v4 (2026-11-29, KI-generiert, Entwurf): kleiner Wissensgraph-Ausschnitt ---
+v3 erhalten als *_v3.png (deckblatt_A4_v3, deckblatt_A4_projekt_v3, deckblatt_quer_v3, roh3_quer_v3, roh3_cmu_v3).
+Ausgaben: deckblatt_A4.png, deckblatt_quer.png (mit Knotenetiketten), deckblatt_A4_ohne_text.png, deckblatt_quer_ohne_text.png (ohne Etiketten und ohne Nahbild-Beschriftung), deckblatt_A4_projekt.png.
+Quelle: pm/graph/graph.json (3149 Knoten, 6775 Kanten); Ausschnitt 22 Knoten, 34 Kanten, Datei /home/cae/cae_projekte/batterie/deckblatt/graph_ausschnitt.json (Skript prep_ausschnitt.py).
+Alle Kanten sind echte Kanten aus graph.json (je Knotenpaar eine, nicht-'erwaehnt' bevorzugt). Pfeile zeigen die Leserichtung oben (Anforderung) nach unten (Bauteil); graph.json hat teils die Gegenrichtung (z. B. ENT erfuellt_beitrag REQ). Kanten innerhalb einer Ebene: Richtung wie in graph.json.
+Knotenpositionen (x, y in m) und Ebenenhoehen sind Darstellung, keine Messwerte.
+
+Ketten (Knoten-IDs):
+a Kuehlplatte/Zellen: REQ-P09 <- ENT-152 (erfuellt_beitrag); sim/kuehlung/k3_gesamt erwaehnt ENT-152, gehoert_zu REQ-P09, erzeugt sim/kuehlung/k3_gesamt/elmer_LFP_DAUER_V0/ergebnis.json (T_max_C 29.0); ENT-152 legt_fest BT-610.dicke_mm <- hat_merkmal BT-610 (Kuehlplatte)
+b CMU: REQ-P15 <- ENT-184, ENT-187 (erfuellt_beitrag); ENT-187 belegt_durch ENT-184 und sim/elektrik/e3b_platine_waerme/ergebnis.json (T_max a_LFP_fein 49.1 C); sim/elektrik/e3b_platine_waerme erwaehnt ENT-184, erzeugt das Ergebnis; ENT-187 legt_fest BT-321.vias_je_widerstandspaar <- hat_merkmal BT-321 (CMU)
+c BMS/Schaltbox: REQ-P18 <- ENT-191, ENT-192; ENT-191 legt_fest BT-311.kriechstrecke_hv_nv_mm <- BT-311 (BMS-Platine); sim/elektrik/e3c_bms_platine erwaehnt ENT-191; sim/elektrik/e3d_fmeda erwaehnt ENT-192, erzeugt sim/elektrik/e3d_fmeda/ergebnis.json (SPFM SG-02 97.9 %); B-BAT-055 (Befund) belegt ENT-192 und wird von e3d_fmeda und BT-311 erwaehnt
+Querkanten zwischen den Ketten (echt): e3b gehoert_zu REQ-P09; e3c gehoert_zu REQ-P15; ENT-192 erfuellt_beitrag REQ-P15; e3c erwaehnt BT-321.
+Gemeinsame Annahme oder Norm zwischen den Ketten: keine echte Kante gefunden (nur A_rand_mm zwischen K3 und K5, beide Kette a); stattdessen Befund B-BAT-055 als Verbindung ENT-192 / e3d / BT-311 (Befund, in Legende als 'Befund (Annahme/Quelle)').
+Nicht aufgenommen (22-Knoten-Grenze): REQ-P19, ENT-195, Ergebnis e3c, Merkmale BT-323.schalter u. a.; ENT-158 (belegt durch V4-Lauf) ersetzt durch ENT-152, weil das Bild den Lauf elmer_LFP_DAUER_V0 zeigt.
+Kantenliste (Quelle -> Ziel, Typ):
+  BT-311 -> BT-311.kriechstrecke_hv_nv_mm (hat_merkmal)
+  BT-321 -> BT-321.vias_je_widerstandspaar (hat_merkmal)
+  BT-610 -> BT-610.dicke_mm (hat_merkmal)
+  ENT-152 -> BT-610.dicke_mm (legt_fest)
+  ENT-152 -> REQ-P09 (erfuellt_beitrag)
+  ENT-152 -> BT-610 (erwaehnt)
+  ENT-184 -> REQ-P15 (erfuellt_beitrag)
+  ENT-187 -> BT-321.vias_je_widerstandspaar (legt_fest)
+  ENT-187 -> REQ-P15 (erfuellt_beitrag)
+  ENT-187 -> sim/elektrik/e3b_platine_waerme/ergebnis.json (belegt_durch)
+  ENT-187 -> ENT-184 (belegt_durch)
+  ENT-191 -> BT-311.kriechstrecke_hv_nv_mm (legt_fest)
+  ENT-191 -> REQ-P18 (erfuellt_beitrag)
+  ENT-191 -> BT-311 (erwaehnt)
+  ENT-192 -> REQ-P15 (erfuellt_beitrag)
+  ENT-192 -> REQ-P18 (erfuellt_beitrag)
+  ENT-192 -> B-BAT-055 (belegt_durch)
+  B-BAT-055 -> BT-311 (erwaehnt)
+  sim/elektrik/e3b_platine_waerme -> REQ-P15 (gehoert_zu)
+  sim/elektrik/e3b_platine_waerme -> REQ-P09 (gehoert_zu)
+  sim/elektrik/e3b_platine_waerme -> sim/elektrik/e3b_platine_waerme/ergebnis.json (erzeugt)
+  sim/elektrik/e3b_platine_waerme -> ENT-184 (erwaehnt)
+  sim/elektrik/e3c_bms_platine -> REQ-P18 (gehoert_zu)
+  sim/elektrik/e3c_bms_platine -> REQ-P15 (gehoert_zu)
+  sim/elektrik/e3c_bms_platine -> BT-311 (erwaehnt)
+  sim/elektrik/e3c_bms_platine -> BT-321 (erwaehnt)
+  sim/elektrik/e3c_bms_platine -> ENT-191 (erwaehnt)
+  sim/elektrik/e3d_fmeda -> REQ-P18 (gehoert_zu)
+  sim/elektrik/e3d_fmeda -> sim/elektrik/e3d_fmeda/ergebnis.json (erzeugt)
+  sim/elektrik/e3d_fmeda -> B-BAT-055 (erwaehnt)
+  sim/elektrik/e3d_fmeda -> ENT-192 (erwaehnt)
+  sim/kuehlung/k3_gesamt -> REQ-P09 (gehoert_zu)
+  sim/kuehlung/k3_gesamt -> sim/kuehlung/k3_gesamt/elmer_LFP_DAUER_V0/ergebnis.json (erzeugt)
+  sim/kuehlung/k3_gesamt -> ENT-152 (erwaehnt)
+
+Lichtlinien: BT-610 -> Kuehlplatte oben, BT-321 -> CMU-Platine Endzone, BT-311 -> BMS-Platine in der Schaltbox (Zielpunkt zufaellig auf der Flaeche, Seed aus BT-Nr.). Info: roh4_quer_info.json (anker).
+Legendenfarben: Median der im Bild gerenderten Knotenfarbe (Pixel am Knotenmittelpunkt, dunklere 45 %), Ausgabe FARBEN im Lauf von compose_deckblatt.py.
+Render: roh4_quer.png 6000x3280, 160 Samples, rund 3 min, Cycles GPU, keine Entrauschung; Nahbilder unveraendert (roh3_cmu.png, roh2_inset.png). Proben bei 25 % vorher angesehen.
+Legende: 'Ausschnitt aus dem Wissensgraph (3 149 Knoten, 6 775 Verknuepfungen): 22 Knoten, drei Ketten'.
+Offen: Ergebnis-Knoten zeigt T_max 29.0 C (Lauf DAUER_V0, wie Zellfarben) und nicht den V4-Lauf (34.1 C); Etikettenplatzierung automatisch, einzelne Etiketten kreuzen Kanten; ERWARTUNG.md fehlt weiter (Darstellung, keine Rechnung).
+
+v4b (2026-11-29): Fassungen ohne Text nur noch Render plus Nahbilder (keine Legende, Kennzahlen, Fusszeile, Titel, Beschriftung; A4 Motiv mittig, Quer 3000x1520). Etiketten in der Textfassung: Abstossung (Mindestabstand zu Knoten, anderen Etiketten, Kanten), Hintergrund Alpha 0,6, Leitlinie bei Abstand, Merkmal-Knoten ohne Etikett. Kein neuer Render.
