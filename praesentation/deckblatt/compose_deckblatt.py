@@ -109,7 +109,8 @@ def legende(W, Hh, y0, k=1.0):
     dr.text((m, y), KENN, font=F(K_(28), True), fill=WH); y += K_(42)
     dr.text((m, y), KENN2, font=F(K_(28), True), fill=(255, 191, 26)); y += K_(42)
     dr.text((m, y), AGENT, font=F(K_(26)), fill=GR); return im, y
-def szene(W, box, text=True):
+def szene(W, box, text=True, inset_text=None):
+    it = text if inset_text is None else inset_text
     """Hauptbild (Ausschnitt box in 1500er Koordinaten des Rohbilds) mit zwei Nahbildern; CMU-Leitlinie fuehrt zum echten Einbauort."""
     x0, y0, x1, y1 = box; sc_ = W / (x1 - x0); H = int(round((y1 - y0) * sc_))
     img = r2.crop((x0 * 4, y0 * 4, x1 * 4, y1 * 4)).resize((W, H), Image.LANCZOS); dr = ImageDraw.Draw(img)
@@ -117,7 +118,7 @@ def szene(W, box, text=True):
     pj_k = lambda nid: ((info["knoten"][nid][0] / 4 - x0) * sc_, (info["knoten"][nid][1] / 4 - y0) * sc_)
     m = int(0.02 * W); cw = int(0.29 * W); ch = int(round(cw * cmu.height / cmu.width)); sb = int(0.25 * W)
     cx0, cy0 = m, int(0.03 * H); bx0, by0 = m, H - sb - m
-    img.paste(inset_cmu(52, text).resize((cw, ch), Image.LANCZOS), (cx0, cy0)); img.paste(inset_schaltbox(40, text).resize((sb, sb), Image.LANCZOS), (bx0, by0))
+    img.paste(inset_cmu(52, it).resize((cw, ch), Image.LANCZOS), (cx0, cy0)); img.paste(inset_schaltbox(40, it).resize((sb, sb), Image.LANCZOS), (bx0, by0))
     lw = max(2, W // 1200)
     for (a_, b_, c_, d_) in ((cx0, cy0, cw, ch), (bx0, by0, sb, sb)): dr.rectangle([a_, b_, a_ + c_, b_ + d_], outline=WH, width=lw + 1)
     px, py = pj("CMU_Detail"); rr = int(0.011 * W); dr.ellipse([px - rr, py - rr * 0.7, px + rr, py + rr * 0.7], outline=WH, width=lw)
@@ -154,7 +155,7 @@ def szene(W, box, text=True):
     return img, dict(cmu_punkt=(px, py), cmu_inset=(cx0, cy0, cw, ch), box_inset=(bx0, by0, sb, sb))
 def bauen_quer(text=True):
     if not text:
-        sz, _ = szene(3000, (0, 55, 1500, 815), False); return sz
+        sz, _ = szene(3000, (0, 55, 1500, 815), True, False); return sz
     W = 3000; HH = 1960; sl = 440; img = Image.new("RGB", (W, HH), BG); sz, _ = szene(W, (0, 55, 1500, 815), text); img.paste(sz, (0, 0))
     leg, _ = legende(W, sl, HH - sl, 1.18); dd = ImageDraw.Draw(leg); dd.text((W - 70 - dd.textlength(KI2, font=F(22)), sl - 40), KI2, font=F(22), fill=GR); img.paste(leg, (0, HH - sl)); return img
 q = bauen_quer(True); q.save(f"{AUS}/deckblatt_quer.png"); bauen_quer(False).save(f"{AUS}/deckblatt_quer_ohne_text.png"); print("quer", q.size)
@@ -169,7 +170,7 @@ def lg_h(k):
     _, ly = legende(3000, 700, 0, k); return ly + 50
 def a4(projekt, text=True):
     if not text:
-        W, HH = 2480, 3508; A = Image.new("RGB", (W, HH), BG); sz, _ = szene(W, A4_BOX, False); A.paste(sz, (0, (HH - sz.height) // 2)); return A
+        W, HH = 2480, 3508; A = Image.new("RGB", (W, HH), BG); sz, _ = szene(W, A4_BOX, True, False); A.paste(sz, (0, (HH - sz.height) // 2)); return A
     W, HH = 2480, 3508; A = Image.new("RGB", (W, HH), BG); dr = ImageDraw.Draw(A); ML = 170
     y0 = 140 if projekt else 200
     if not projekt:

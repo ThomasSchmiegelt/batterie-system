@@ -76,3 +76,4 @@ Legende: 'Ausschnitt aus dem Wissensgraph (3 149 Knoten, 6 775 Verknuepfungen): 
 Offen: Ergebnis-Knoten zeigt T_max 29.0 C (Lauf DAUER_V0, wie Zellfarben) und nicht den V4-Lauf (34.1 C); Etikettenplatzierung automatisch, einzelne Etiketten kreuzen Kanten; ERWARTUNG.md fehlt weiter (Darstellung, keine Rechnung).
 
 v4b (2026-11-29): Fassungen ohne Text nur noch Render plus Nahbilder (keine Legende, Kennzahlen, Fusszeile, Titel, Beschriftung; A4 Motiv mittig, Quer 3000x1520). Etiketten in der Textfassung: Abstossung (Mindestabstand zu Knoten, anderen Etiketten, Kanten), Hintergrund Alpha 0,6, Leitlinie bei Abstand, Merkmal-Knoten ohne Etikett. Kein neuer Render.
+v4c: Fassungen ohne Text zeigen die Knotenetiketten des Graphen wie die Textfassung; ohne Titel, Legende, Kennzahlen, Fusszeile und Nahbild-Beschriftung.
