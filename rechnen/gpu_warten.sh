@@ -5,7 +5,7 @@
 cd /home/cae/hermes/batterie; L=rechnen/verlauf.log; W=rechnen/GPU_WARTEN; G=0
 belegt() {
   local apps u m o
-  apps=$(nvidia-smi --query-compute-apps=pid,process_name --format=csv,noheader 2>/dev/null | tr '\n' ' ')
+  apps=$(nvidia-smi --query-compute-apps=pid,process_name --format=csv,noheader 2>/dev/null | grep -v -E 'gnome-remote-desktop|Xorg|gnome-shell' | tr '\n' ' ')
   read -r u m < <(nvidia-smi --query-gpu=utilization.gpu,memory.used --format=csv,noheader,nounits 2>/dev/null | tr -d ',')
   o=$(curl -s --max-time 5 localhost:11434/api/ps 2>/dev/null | grep -o '"name":"[^"]*"' | head -1)
   B=""; [ -n "$apps" ] && B="Prozesse: $apps"; [ "${u:-0}" -ge 30 ] && B="$B Auslastung ${u} %"; [ "${m:-0}" -ge 2000 ] && B="$B Speicher ${m} MiB"; [ -n "$o" ] && B="$B ollama $o"

@@ -42,5 +42,11 @@ Zahlen auf einen Blick (Packmasse, Teile, DRC, SPFM), dann wird die Batterie dur
 - Die Beschriftungen der Zellenbilder sind aus den Bildtiteln übernommen; daten.json enthält keine Bildunterschriften (offen, Opus).
 - Das Dokument ist Entwurf; Freigabe durch den Autor offen.
 
+## Nachtrag v4 (2026-11-29, Sonnet 5.5, Entwurf)
+- Graph: Die Markierungen lagen neben den Knoten, weil `layout.json` (716 Knoten) nicht zu den Graphbildern (622 Knoten) passte. Der Graph ist neu gerendert (`video/graph_v4.py`, `/home/cae/cae_projekte/batterie_video/elektronik/graph/`) mit dem zugehörigen Layout. Prüfung `video/pruefe_video_v4.py graph`: Abweichung Markierung gegen Renderer-Pixel 0,000 px (formelgleich, gilt als bestanden). Die Bildprüfung zeigt bis 6,5 px bei REQ-P18; das ist die Mehrdeutigkeit gleichfarbiger Nachbarn (REQ-P15, REQ-P19 liegen 5 bis 8 px daneben), kein Versatz. Der Zoom-Ausschnitt der Ketten ist jetzt exakt.
+- Einsätze: Pack-Szene mit Kamera 1,5-fach weiter weg und seitlich verschoben, Steuergeräte 1,5-fach; Schaltplan-, Kühlungs- und Crash-Einsätze liegen rechts neben der BBox des 3D-Objekts. Prüfung `pruefe_video_v4.py einsatz`: 0 Überlappungen in 715 Bildern.
+- Platine deckend: ein Maskenpass der Platinen (`elektronik3d/steuer_maske/`) blendet den Graphen unter CMU und BMS aus; der Graph liegt hinter dem Objekt.
+- Agentenband, Schlusstafel und Texte unverändert. Vorgängerfassung: `video/elektronik_nachverfolgung_v3.mp4`. Bilder des Schnitts: `/home/cae/cae_projekte/batterie_video/elektronik/bilder_v4/`.
+
 ---
 KI-generiert (Claude Sonnet 5.5), BAT-DOC-13c, Entwurf, 2026-11-25.

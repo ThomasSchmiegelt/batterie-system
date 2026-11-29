@@ -15,7 +15,8 @@ bpy.ops.wm.read_factory_settings(use_empty=True)
 sc = bpy.context.scene; sc.render.engine = "BLENDER_EEVEE"; sc.render.resolution_x, sc.render.resolution_y = 1280, 720; sc.render.fps = FPS
 sc.view_settings.view_transform = "Standard"; sc.eevee.use_soft_shadows = True; sc.eevee.use_gtao = True; sc.eevee.gtao_distance = 0.15; sc.eevee.taa_render_samples = SAMP
 sc.render.image_settings.file_format = "PNG"; sc.render.image_settings.color_mode = "RGBA"; sc.render.film_transparent = True
-sc.render.filepath = f"{DV}/elektronik3d/{SZ}/"; sc.render.use_overwrite = False; sc.render.use_placeholder = True; sc.frame_step = STEP
+MASKE = bool(os.environ.get("MASKE")); DSC = float(os.environ.get("DSC", "1.0")); SHX = float(os.environ.get("SHX", "0.0"))   # v4: Kameraabstand-Faktor, Bildverschiebung (Platz fuer Einsaetze), Maskenpass (Platine deckend)
+sc.render.filepath = f"{DV}/elektronik3d/{SZ}{'_maske' if MASKE else ''}/"; sc.render.use_overwrite = False; sc.render.use_placeholder = True; sc.frame_step = STEP
 wd = bpy.data.worlds.new("w"); sc.world = wd; wd.use_nodes = True; bg = wd.node_tree.nodes["Background"]; bg.inputs[0].default_value = (0.80, 0.84, 0.90, 1); bg.inputs[1].default_value = 0.45
 
 def mat(name, col, alpha=1.0, metal=0.0, rough=0.5, emit=0.0):
@@ -54,11 +55,11 @@ def erscheint(ob, t0, drop=0.30, dt=1.0, alpha_ins=None):
     ease(ob)
 def kamera(name, poses, t_off=0.0):
     """poses: (t s, Ziel, Azimut, Höhe, Abstand m); az 0 = Blick von -y, 90 = von +x."""
-    cam = bpy.data.objects.new(name, bpy.data.cameras.new(name)); sc.collection.objects.link(cam); cam.data.lens = 35; cam.data.clip_end = 50; cam.data.clip_start = 0.01
+    cam = bpy.data.objects.new(name, bpy.data.cameras.new(name)); sc.collection.objects.link(cam); cam.data.lens = 35; cam.data.shift_x = SHX; cam.data.clip_end = 50; cam.data.clip_start = 0.01
     tg = bpy.data.objects.new(name + "_ziel", None); sc.collection.objects.link(tg); tc = cam.constraints.new("TRACK_TO"); tc.target = tg; tc.track_axis = "TRACK_NEGATIVE_Z"; tc.up_axis = "UP_Y"
     for t, ziel, az, el, d in poses:
         a, e = math.radians(az), math.radians(el); f = fr(t_off + t); tg.location = ziel; tg.keyframe_insert("location", frame=f)
-        cam.location = Vector(ziel) + d * Vector((math.sin(a) * math.cos(e), -math.cos(a) * math.cos(e), math.sin(e))); cam.keyframe_insert("location", frame=f)
+        cam.location = Vector(ziel) + d * DSC * Vector((math.sin(a) * math.cos(e), -math.cos(a) * math.cos(e), math.sin(e))); cam.keyframe_insert("location", frame=f)
     ease(cam); ease(tg); return cam
 for az, en, rot in ((35, 1.8, 50), (-120, 0.6, 60)):
     l = bpy.data.objects.new("l", bpy.data.lights.new("l", "SUN")); l.data.energy = en; l.rotation_euler = (math.radians(rot), 0, math.radians(az)); sc.collection.objects.link(l)
@@ -240,11 +241,21 @@ if SZ == "steuer":
             (17.0, (1.2, 0.5, 0.15), -30, 40, 1.4), (20.0, tuple(cB), -25, 50, 0.45), (24.0, tuple(cB), -25, 38, 0.55), (27.5, tuple(cB), -25, 38, 0.55), (30.0, tuple(cB), -25, 40, 0.6)]
     cam = kamera("cam", camp); sc.camera = cam
 
+if MASKE and SZ == "steuer":
+    # Maskenpass: nur die beiden Platinen (Detailmodell und Pack-Teil), weiss, deckend, ohne Sperrzone; Rest wird entfernt. Das Video blendet den Graphen unter dieser Maske aus.
+    keep = {o for k, (o, _i) in list(LC.items()) + list(LB.items()) if k != "Sperrzone"} | {rootC, rootB, ob["CMU_eins"], ob["BMS_alt"], cam, sc.objects.get("cam_ziel")}
+    for o in list(bpy.data.objects):
+        if o not in keep and o.type != "CAMERA" and not o.name.startswith("cam"): bpy.data.objects.remove(o)
+    mm_ = bpy.data.materials.new("maske"); mm_.use_nodes = True; nt = mm_.node_tree; nt.nodes.clear(); em = nt.nodes.new("ShaderNodeEmission"); em.inputs[0].default_value = (1, 1, 1, 1); oo = nt.nodes.new("ShaderNodeOutputMaterial"); nt.links.new(em.outputs[0], oo.inputs[0]); mm_.blend_method = "OPAQUE"
+    for o in bpy.data.objects:
+        if o.type == "MESH": o.data.materials.clear(); o.data.materials.append(mm_)
+    wd.node_tree.nodes["Background"].inputs[1].default_value = 0.0; wd.node_tree.nodes["Background"].inputs[0].default_value = (0, 0, 0, 1)
+    sc.render.film_transparent = False; sc.render.image_settings.color_mode = "RGB"; sc.eevee.taa_render_samples = 6
 a0, a1 = (int(arg[0]), int(arg[1])) if len(arg) >= 2 else (0, NFR - 1)
 sc.frame_start, sc.frame_end = a0, a1
 if os.environ.get("VIDEO_TEST"):
     for f in [int(x) for x in os.environ["VIDEO_TEST"].split(",")]:
-        sc.render.filepath = f"{DV}/elektronik3d/test_{SZ}_{f:04d}.png"; sc.frame_set(f); bpy.ops.render.render(write_still=True)
+        sc.render.filepath = f"{DV}/elektronik3d/test_{SZ}{'_maske' if MASKE else ''}_{f:04d}.png"; sc.frame_set(f); bpy.ops.render.render(write_still=True)
     sys.exit()
 bpy.ops.render.render(animation=True)
 print("RENDER FERTIG", SZ, a0, a1, flush=True)

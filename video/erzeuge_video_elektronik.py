@@ -2,8 +2,9 @@
 # Baut Einzelbilder (CPU, Pillow) aus vorhandenen PNG und der Graph-Bildfolge von graph_zeitraffer.py. Zahlen nur aus video/elektronik/daten.json.
 # Aufruf: python3 video/erzeuge_video_elektronik.py [erstes letztes] ; vorhandene Bilder werden übersprungen.
 import os, sys, json, math, textwrap
-from PIL import Image, ImageDraw, ImageFont
-R = "/home/cae/hermes/batterie"; G = "/home/cae/cae_projekte/batterie_video/wissen/graph"; OUT = "/home/cae/cae_projekte/batterie_video/elektronik/bilder"
+from PIL import Image, ImageDraw, ImageFont, ImageFilter
+import numpy as np
+R = "/home/cae/hermes/batterie"; G = "/home/cae/cae_projekte/batterie_video/elektronik/graph"; OUT = "/home/cae/cae_projekte/batterie_video/elektronik/bilder_v4"   # v4: Graphbilder mit zugehoerigem Layout (video/graph_v4.py)
 LAY = "/home/cae/cae_projekte/batterie_video/elektronik/layout.json"
 FPS = 25; NF = 171 * FPS; W, H = 1280, 720
 D = json.load(open(f"{R}/video/elektronik/daten.json"))
@@ -59,14 +60,18 @@ def panel(im, p, box, titel=None, quelle=None, a=1.0):
 
 O3 = "/home/cae/cae_projekte/batterie_video/elektronik3d"
 def lage3d(im, sz, t):
-    """3D-Szene sz (pack|cmu|bms) bei t s (lokal) als RGBA über das Bild legen; fehlende Bilder: nächstes früheres."""
+    """3D-Szene sz (pack|steuer) bei t s (lokal) als RGBA über das Bild legen. v4: bei steuer wird der Graph unter der Maske der Platinen (steuer_maske) ausgeblendet, die Platine liegt deckend vor dem Graphen."""
     f = int(t * FPS)
     while f > 0 and not os.path.exists(f"{O3}/{sz}/{f:04d}.png"): f -= 1
     L = Image.open(f"{O3}/{sz}/{f:04d}.png").convert("RGBA")
+    if sz == "steuer":
+        mk = Image.open(f"{O3}/steuer_maske/{f:04d}.png").convert("L").point(lambda v: 255 if v > 24 else 0).filter(ImageFilter.MaxFilter(3))
+        im = im.copy(); im.paste(Image.new("RGB", im.size, (22, 24, 30)), (0, 0), mk)
     im.paste(Image.alpha_composite(im.convert("RGBA"), L).convert("RGB")); return im
 def graph_index(f):
-    if f < 3050: return int(f * 2680 / 3050)
-    return min(3149, 2680 + int((f - 3050) * 470 / 1075))
+    if f < 3050: gi = int(f * 2680 / 3050)
+    else: gi = min(3149, 2680 + int((f - 3050) * 470 / 1075))
+    return gi - gi % 2 if gi < 2700 else gi   # graph_v4.py rendert bis 2699 nur gerade Bilder
 _lay = None
 def layout():
     global _lay
@@ -152,17 +157,48 @@ def s3(im, t):
             panel(im, p, (110, 80, 1060, 450), quelle=p, a=clamp(min((t - a) / 0.5, 1))); d = ImageDraw.Draw(im, "RGBA"); tafel(d, cap, 110, 548, 26)
     return im
 
-PIP = "/home/cae/cae_projekte/batterie_video/elektronik3d/pip"
-def pip(im, t, a, b, src, cap, kind, x=640, y=70, n=0):
-    """Bewegtes oder stehendes Bild-in-Bild (deckend), Quelle klein in der Ecke, Beschriftung darunter."""
-    if not (a <= t < b): return
-    if kind == "png": pim = lade(src, 600, 380)
+def bbox_f(sz, f):
+    """Bildschirm-BBox des 3D-Objekts bei lokalem Bild f: pack = Alpha > 40 (ganzer Pack); steuer = Platinenmaske. None wenn leer."""
+    if sz == "pack": a = np.array(Image.open(f"{O3}/pack/{min(f, 749):04d}.png"))[:, :, 3] > 40
+    else: a = np.array(Image.open(f"{O3}/steuer_maske/{min(f, 749):04d}.png").convert("L")) > 24
+    ys, xs = np.where(a)
+    return (int(xs.min()), int(ys.min()), int(xs.max()), int(ys.max())) if len(xs) else None
+_bb = {}
+def bbox_fenster(sz, a, b):
+    k = (sz, a, b)
+    if k not in _bb:
+        r = [q for q in (bbox_f(sz, f) for f in range(int(a * FPS), int(b * FPS) + 1, 2)) if q]
+        _bb[k] = (min(q[0] for q in r), min(q[1] for q in r), max(q[2] for q in r), max(q[3] for q in r)) if r else None
+    return _bb[k]
+RAND = 14; MINB = 330
+def platz(sz, a, b, ar, bmax=540, cap_h=50):
+    """Rechteck (x, y, w, h) fuer einen Einsatz mit Seitenverhaeltnis ar = w/h im Zeitfenster [a, b) (lokale Szenenzeit), frei von der BBox des 3D-Objekts. Rechts bevorzugt, sonst links.
+    Gibt (x, y, w, h, bb, ok) zurueck; ok False = zu wenig Platz (steht dann im Log der Pruefung)."""
+    bb = bbox_fenster(sz, a, b); y = 66; hmax = 540 - y - cap_h
+    if bb is None: xl, xr = 700, W - 10
     else:
-        i = min(int((t - a) * FPS) + 1, len(os.listdir(f"{PIP}/{kind}"))); pim = Image.open(f"{PIP}/{kind}/{i:04d}.png").convert("RGB")
+        xl, xr = max(bb[2] + RAND, 700), W - 10
+        if xr - xl < MINB: xl2, xr2 = 10, bb[0] - RAND; xl, xr = (xl2, xr2) if xr2 - xl2 > xr - xl else (xl, xr)
+    w = min(bmax, xr - xl, int(hmax * ar)); h = int(w / ar); ok = w >= MINB or bb is None
+    x = xr - w if xl >= 700 else xl     # rechts buendig bzw. links ab Rand
+    return x, y, w, h, bb, ok
+def rect_ueberlappt(r, bb):
+    return bb is not None and not (r[0] + r[2] < bb[0] or r[0] > bb[2] or r[1] + r[3] < bb[1] or r[1] > bb[3])
+
+PIP = "/home/cae/cae_projekte/batterie_video/elektronik3d/pip"
+def pip(im, t, a, b, src, cap, kind, sz="pack"):
+    """Bewegtes oder stehendes Bild-in-Bild (deckend), Quelle klein in der Ecke, Beschriftung darunter. v4: Platz aus der BBox des Packs (platz)."""
+    if not (a <= t < b): return
+    if kind == "png": pim0 = Image.open(f"{R}/{src}").convert("RGB")
+    else:
+        i = min(int((t - a) * FPS) + 1, len(os.listdir(f"{PIP}/{kind}"))); pim0 = Image.open(f"{PIP}/{kind}/{i:04d}.png").convert("RGB")
+    x, y, w, h, bb, ok = platz(sz, a, b, pim0.width / pim0.height); pim = pim0.resize((max(1, w - 8), max(1, h - 8)), Image.LANCZOS)
     bx = Image.new("RGB", (pim.width + 8, pim.height + 8), (250, 250, 250)); bx.paste(pim, (4, 4)); im.paste(bx, (x, y)); d = ImageDraw.Draw(im, "RGBA")
     d.rectangle([x, y, x + bx.width, y + bx.height], outline=(255, 210, 60, 255), width=3)
     q = "Quelle: " + src; qw = d.textlength(q, font=F(14)); d.rectangle([x + 4, y + bx.height - 22, x + 12 + qw, y + bx.height - 4], fill=(10, 12, 18, 200)); d.text((x + 8, y + bx.height - 21), q, font=F(14), fill=(220, 220, 225, 255))
-    tafel(d, cap, x, y + bx.height + 8, 22)
+    fs = 22
+    while d.textlength(cap, font=F(fs)) + 28 > w and fs > 14: fs -= 1
+    tafel(d, cap, x, y + bx.height + 8, fs)
 
 def s4(im, t):
     kopf(im, "Pack baut sich auf  [REQ-P07]")
@@ -180,11 +216,11 @@ def s4(im, t):
     return im
 
 def inset(im, p, t, a, b, cap):
-    """Schaltplan als Bild-in-Bild unten rechts zwischen a und b s."""
+    """Schaltplan als Bild-in-Bild zwischen a und b s, frei von der Platinen-BBox (platz, sz steuer)."""
     if not (a <= t < b): return
-    w = 1.0; x, y = 700, 90; pim = lade(p, 540, 330); bx = Image.new("RGB", (pim.width + 8, pim.height + 8), (250, 250, 250)); bx.paste(pim, (4, 4))
+    w = 1.0; pim0 = Image.open(f"{R}/{p}").convert("RGB"); x, y, ww, hh, bb, ok = platz("steuer", a, b, pim0.width / pim0.height, bmax=520, cap_h=70); pim = pim0.resize((max(1, ww - 8), max(1, hh - 8)), Image.LANCZOS); bx = Image.new("RGB", (pim.width + 8, pim.height + 8), (250, 250, 250)); bx.paste(pim, (4, 4))
     im.paste(Image.blend(im.crop((x, y, x + bx.width, y + bx.height)), bx, w), (x, y)); d = ImageDraw.Draw(im, "RGBA"); d.rectangle([x, y, x + bx.width, y + bx.height], outline=(255, 210, 60, 255), width=3)
-    tafel(d, cap, x, y + bx.height + 8, 22, a=w); d.text((x + 2, y + bx.height + 52), p, font=F(14), fill=(200, 200, 205, int(255 * w)))
+    tafel(d, cap, x, y + bx.height + 8, 22, a=w); d.text((x + 2, y + bx.height + 52), p[-60:] if ww < 480 else p, font=F(14), fill=(200, 200, 205, int(255 * w)))
 
 def s5(im, t, gi):
     ts = t - 80
@@ -214,8 +250,8 @@ def s5(im, t, gi):
         cx, cy, ZM = [prev[k] + (tgt[ci][k] - prev[k]) * w for k in range(3)]
         tx, ty = 700, 380; x0, y0 = cx - tx / ZM, cy - ty / ZM
         big = Image.new('RGB', (2 * W, 2 * H), (24, 24, 24)); big.paste(src, (W // 2, H // 2))
-        im.paste(big.crop((int(x0) + W // 2, int(y0) + H // 2, int(x0 + W / ZM) + W // 2, int(y0 + H / ZM) + H // 2)).resize((W, H), Image.LANCZOS))
-        tr = lambda p: ((p[0] - int(x0)) * ZM, (p[1] - int(y0)) * ZM)
+        im.paste(big.resize((W, H), Image.LANCZOS, box=(x0 + W // 2, y0 + H // 2, x0 + W / ZM + W // 2, y0 + H / ZM + H // 2)))   # v4: Gleitkomma-Ausschnitt, exakt ZM
+        tr = lambda p: ((p[0] - x0) * ZM, (p[1] - y0) * ZM)
         kopf(im, "Nachverfolgung: REQ → ENT → BT → Nachweis")
         for i, (a, b2) in enumerate(WIN):
             if ts >= a + 0.8: kette(im, gi, ts, i, a + 0.8, (b2 - a - 1.2) * 0.8, tr)
