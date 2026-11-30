@@ -31,7 +31,7 @@ KI-generiert (Claude Opus).
   - REQ-D15 und P17–P21 fehlen in `docs/06`, REQ-G01/G02 fehlen im Lastenheft
   - erste QS-Stichprobe
   - Ziele zu den Kennzahlen (M9)
-- Modell: `qwen-gross` fehlt in ollama, `lauf.sh` nutzt jetzt `qwen3.8` (B-BAT-060, AEN-024). Beim Wiederanlauf **beide** STOP-Dateien prüfen (`rechnen/STOP`, `forschung/STOP`).
+- Modell: `qwen-gross` vom Autor versehentlich gelöscht, Vorgabe Autor: qwen3.8 nutzen, `lauf.sh` nutzt jetzt `qwen3.8` (B-BAT-060, AEN-024). Beim Wiederanlauf **beide** STOP-Dateien prüfen (`rechnen/STOP`, `forschung/STOP`).
 - SV1 Nachtrag 6 weiter offen (siehe unten).
 
 ## 2026-11-25 abends – heruntergefahren, weiter Freitag (Opus)

@@ -32,7 +32,7 @@ Weitere lokale Modelle stehen in `ollama list` und `~/.pi/agent/models.json` (Em
 ## 4 Änderungen der Konfiguration
 | Datum | Werkzeug | Änderung | Grund / Quelle | AEN | Freigabe |
 |---|---|---|---|---|---|
-| 2026-11-30 | PI lokal | `qwen-gross` (Qwen 3.5 27B) nicht mehr in ollama; Ersatz: qwen3.8 lokal (`qwen3.8:27b-mtp-q4_K_M-ctx100k`) | Befund beim Aufbau der Recherche W52; `ollama list` 2026-11-30 | AEN-024 | zugelassen (Opus, delegiert durch Autor 2026-11-23) |
+| 2026-11-30 | PI lokal | `qwen-gross` (Qwen 3.5 27B) nicht mehr in ollama; Ersatz: qwen3.8 lokal (`qwen3.8:27b-mtp-q4_K_M-ctx100k`) | vom Autor versehentlich gelöscht; Vorgabe Autor 2026-11-30: qwen3.8 nutzen (B-BAT-060) | AEN-024 | zugelassen (Opus, delegiert durch Autor 2026-11-23) |
 
 Hinweis: `~/.pi/agent/models.json` enthält noch den Eintrag `qwen-gross:latest` („Qwen3.5 27B Q4_K_M, 96k Kontext (lokal)“); ein Modell mit diesem Namen ist in `ollama list` nicht aufgeführt.
 
