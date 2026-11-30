@@ -1,0 +1,23 @@
+{
+ "abbildung": 100,
+ "entfallen": [
+  "590.1/Mutter_099_M8_BT-440/1",
+  "590.1/Mutter_105_M8_BT-440/1",
+  "590.1/Mutter_107_M8_BT-440/1",
+  "590.1/Mutter_116_M8_BT-440/1"
+ ],
+ "neu": [],
+ "modellfehler_vorher": 81,
+ "modellfehler_nachher": 57,
+ "modellfehler_je_art_nachher": {
+  "Modellfehler B-BAT-061: Schiene/Schiene durchdringen sich": 21,
+  "Modellfehler B-BAT-061: Schlauch berührt fremde Schiene wegen Schienen-Durchdringung": 31,
+  "Modellfehler B-BAT-061: Schrumpfschlauch/Schrumpfschlauch durchdringen sich": 5
+ },
+ "modellfehler_je_art_vorher": {
+  "Modellfehler B-BAT-061: Schiene/Schiene durchdringen sich": 33,
+  "Modellfehler B-BAT-061: deckungsgleiche Muttern": 5,
+  "Modellfehler B-BAT-061: Schlauch berührt fremde Schiene wegen Schienen-Durchdringung": 34,
+  "Modellfehler B-BAT-061: Schrumpfschlauch/Schrumpfschlauch durchdringen sich": 9
+ }
+}

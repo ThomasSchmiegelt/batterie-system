@@ -663,5 +663,41 @@
   "einheit": "mm",
   "herkunft": "Annahme Sonnet, Opus prüft (G5.9; Opus 2026-11-23 freigegeben als Regel): Zuschlag zu halber Blockbreite + Schaftradius beim seitlichen Ausweichen der Rückreihen-Deckelschrauben vor den Plattenlaschen",
   "status": "bestaetigt (Opus, delegiert)"
+ },
+ "A_g6_schiene_biegeradius_mm": {
+  "wert": 4.5,
+  "einheit": "mm",
+  "herkunft": "ENT-212, Opus 2026-11-30, VER-005: Innenbiegeradius Stromschiene = 1,5 × Dicke 3 mm (Richtwert 1 × t ist Annahme, 1,5 × konservativ)",
+  "status": "vorgeschlagen (Opus, Stellgröße VER-005)"
+ },
+ "A_g6_wanne_schraege_grad": {
+  "wert": 1.0,
+  "einheit": "Grad",
+  "herkunft": "ENT-213, Opus 2026-11-30, VER-005: Entformungsschräge Seitenwände Schaltbox-Wanne innen und außen (übliche Gussregel, Annahme)",
+  "status": "vorgeschlagen (Opus, Stellgröße VER-005)"
+ },
+ "A_g6_wanne_innenradius_mm": {
+  "wert": 1.0,
+  "einheit": "mm",
+  "herkunft": "ENT-213, Opus 2026-11-30, VER-005: Innenkantenradius Schaltbox-Wanne (Annahme)",
+  "status": "vorgeschlagen (Opus, Stellgröße VER-005)"
+ },
+ "A_g6_dichtung_eckradius_mm": {
+  "wert": 6.5,
+  "einheit": "mm",
+  "herkunft": "ENT-214, Opus 2026-11-30 (Entscheidung nach Kollision): größter Wert ≤ 14 mm mit ≥ 1 mm Abstand der Eckschrauben (Linsenkopf 068/075/081/088, Mitte 6,5 mm von der Ecke, Schaft r 2,5) zum Dichtungsring, Untergrenze 6 mm; Rechnung R ≤ 6,5 mm; läge der Wert < 6 mm, Eckschrauben entlang der Kante versetzen",
+  "status": "vorgeschlagen (Opus, Stellgröße VER-005)"
+ },
+ "A_g6_schiene_biegeradius_klein_mm": {
+  "wert": 3.0,
+  "einheit": "mm",
+  "herkunft": "ENT-212, Opus 2026-11-30 (Nachtrag), VER-005: Rückfall-Innenradius 1 × t, wo 1,5 × t nicht in den Schenkel passt (Richtwert, Annahme)",
+  "status": "vorgeschlagen (Opus, Stellgröße VER-005)"
+ },
+ "A_g6_schienen_luftstrecke_mm": {
+  "wert": 10.0,
+  "einheit": "mm",
+  "herkunft": "ENT-215, Opus 2026-11-30, B-BAT-063: lichter Abstand zwischen Schienenebenen; Annahme Luftstrecke HV 800 V, nicht recherchiert",
+  "status": "vorgeschlagen (Opus, Stellgröße VER-005)"
  }
 }

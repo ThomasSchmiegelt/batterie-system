@@ -2,8 +2,8 @@
  "hinweis": "KI-generiert (Claude Opus, G5 montage.py), Entwurf",
  "variante": "NMC",
  "stueckliste_version": "0.3",
- "teile": 3605,
- "masse_kg": 480.664,
+ "teile": 3601,
+ "masse_kg": 480.683,
  "laenge_mm": 2273.0,
  "breite_mm": 1430.0,
  "hoehe_max_mm": 227.8,
@@ -22,7 +22,7 @@
    "ist": 868,
    "masse_cad_kg": 308.14,
    "masse_sl_kg": 308.14,
-   "sekunden": 0.1
+   "sekunden": 0.2
   },
   {
    "pos": "220.2",
@@ -33,7 +33,7 @@
    "ist": 4,
    "masse_cad_kg": 4.5466,
    "masse_sl_kg": 11.361119,
-   "sekunden": 4.7
+   "sekunden": 5.0
   },
   {
    "pos": "200.3",
@@ -55,7 +55,7 @@
    "ist": 4,
    "masse_cad_kg": 1.2124,
    "masse_sl_kg": 3.068534,
-   "sekunden": 4.8
+   "sekunden": 5.0
   },
   {
    "pos": "700.1",
@@ -64,7 +64,7 @@
    "stufe": "K",
    "soll": 1,
    "ist": 1,
-   "masse_cad_kg": 1.8378,
+   "masse_cad_kg": 1.8408,
    "masse_sl_kg": 1.32948,
    "sekunden": 0.2
   },
@@ -99,7 +99,7 @@
    "ist": 217,
    "masse_cad_kg": 7.9391,
    "masse_sl_kg": 7.940355,
-   "sekunden": 13.7
+   "sekunden": 15.0
   },
   {
    "pos": "420.2",
@@ -110,7 +110,7 @@
    "ist": 216,
    "masse_cad_kg": 3.0156,
    "masse_sl_kg": 3.016203,
-   "sekunden": 5.0
+   "sekunden": 5.2
   },
   {
    "pos": "400.3",
@@ -141,9 +141,9 @@
    "stufe": "K",
    "soll": 6,
    "ist": 12,
-   "masse_cad_kg": 1.8228,
+   "masse_cad_kg": 1.8614,
    "masse_sl_kg": 0.450444,
-   "sekunden": 0.9,
+   "sekunden": 1.3,
    "hinweis": "Stückzahl aus CAD (Normteile), Stückliste übernimmt sie"
   },
   {
@@ -277,7 +277,7 @@
    "ist": 2,
    "masse_cad_kg": 0.8,
    "masse_sl_kg": 0.8,
-   "sekunden": 0.0
+   "sekunden": 0.1
   },
   {
    "pos": "700.3",
@@ -374,7 +374,7 @@
    "stufe": "F",
    "soll": 2,
    "ist": 1,
-   "masse_cad_kg": 0.0172,
+   "masse_cad_kg": 0.0171,
    "masse_sl_kg": 0.014615,
    "sekunden": 0.0,
    "hinweis": "Stückzahl aus CAD (Normteile), Stückliste übernimmt sie"
@@ -385,8 +385,8 @@
    "generator": "normteile.schraube",
    "stufe": "F",
    "soll": 72,
-   "ist": 130,
-   "masse_cad_kg": 0.487,
+   "ist": 126,
+   "masse_cad_kg": 0.4664,
    "masse_sl_kg": 0.115169,
    "sekunden": 0.1,
    "hinweis": "Stückzahl aus CAD (Normteile), Stückliste übernimmt sie"
@@ -422,9 +422,9 @@
    "stufe": "F",
    "soll": 6,
    "ist": 9,
-   "masse_cad_kg": 0.0193,
+   "masse_cad_kg": 0.0176,
    "masse_sl_kg": 0.017744,
-   "sekunden": 2.2,
+   "sekunden": 2.6,
    "hinweis": "Stückzahl aus CAD (Normteile), Stückliste übernimmt sie"
   },
   {
@@ -502,7 +502,7 @@
    "ist": 2,
    "masse_cad_kg": 46.3354,
    "masse_sl_kg": 46.3354,
-   "sekunden": 7.1
+   "sekunden": 7.8
   },
   {
    "pos": "600.2",
@@ -535,7 +535,7 @@
    "ist": 2,
    "masse_cad_kg": 0.0225,
    "masse_sl_kg": 0.0225,
-   "sekunden": 0.0
+   "sekunden": 0.1
   },
   {
    "pos": "660.1",
@@ -557,7 +557,7 @@
    "ist": 1,
    "masse_cad_kg": 1.2,
    "masse_sl_kg": 1.2,
-   "sekunden": 0.0
+   "sekunden": 0.1
   },
   {
    "pos": "660.3",
@@ -598,17 +598,16 @@
  "fehler": [
   "220.2 zelle.verguss: Masse CAD 4.547 kg gegen Stückliste 11.361 kg (-60.0 %)",
   "200.5 zelle.zelltraeger: Masse CAD 1.212 kg gegen Stückliste 3.069 kg (-60.5 %)",
-  "700.1 schaltbox.gehaeuse: Masse CAD 1.838 kg gegen Stückliste 1.329 kg (+38.2 %)",
+  "700.1 schaltbox.gehaeuse: Masse CAD 1.841 kg gegen Stückliste 1.329 kg (+38.5 %)",
   "700.1b schaltbox.deckel: Masse CAD 0.937 kg gegen Stückliste 0.598 kg (+56.7 %)",
   "400.3 verbinder.hv_leitung: Masse CAD 0.430 kg gegen Stückliste 0.335 kg (+28.3 %)",
-  "440.2 verbinder.stromschiene: Masse CAD 1.823 kg gegen Stückliste 0.450 kg (+304.7 %)",
+  "440.2 verbinder.stromschiene: Masse CAD 1.861 kg gegen Stückliste 0.450 kg (+313.2 %)",
   "300.3 elektronik.ntc: Masse CAD 0.000 kg gegen Stückliste 0.000 kg (+63.9 %)",
   "360.3 elektronik.fpc_detail: Masse CAD 0.031 kg gegen Stückliste 0.021 kg (+50.9 %)",
-  "580.1 normteile.dichtung: Masse CAD 0.017 kg gegen Stückliste 0.015 kg (+17.7 %)",
-  "590.1 normteile.schraube: Masse CAD 0.487 kg gegen Stückliste 0.115 kg (+322.9 %)",
+  "580.1 normteile.dichtung: Masse CAD 0.017 kg gegen Stückliste 0.015 kg (+17.0 %)",
+  "590.1 normteile.schraube: Masse CAD 0.466 kg gegen Stückliste 0.115 kg (+305.0 %)",
   "590.2 normteile.kabelschuh: Masse CAD 0.287 kg gegen Stückliste 0.214 kg (+34.4 %)",
-  "590.3 normteile.clip: Masse CAD 0.004 kg gegen Stückliste 0.009 kg (-49.8 %)",
-  "590.4 normteile.schrumpfschlauch: Masse CAD 0.019 kg gegen Stückliste 0.018 kg (+8.8 %)"
+  "590.3 normteile.clip: Masse CAD 0.004 kg gegen Stückliste 0.009 kg (-49.8 %)"
  ],
  "ctx": {
   "var": "NMC",
@@ -1105,6 +1104,12 @@
   "A_g5_verteilerrohr_abstand_mm",
   "A_g5_verteilerrohr_spalt_mm",
   "A_g5_verteilerrohr_wand_mm",
+  "A_g6_dichtung_eckradius_mm",
+  "A_g6_schiene_biegeradius_klein_mm",
+  "A_g6_schiene_biegeradius_mm",
+  "A_g6_schienen_luftstrecke_mm",
+  "A_g6_wanne_innenradius_mm",
+  "A_g6_wanne_schraege_grad",
   "A_luft_mm",
   "A_pad_mm",
   "A_quertraeger_anzahl",
@@ -1121,6 +1126,6 @@
   "A_zellverbinder_LFP_mm",
   "A_zellzahl_NMC"
  ],
- "sekunden": 337.5,
+ "sekunden": 360.8,
  "nur": []
 }

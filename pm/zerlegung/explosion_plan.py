@@ -17,6 +17,9 @@ EB = dict(wanne=0, g3=45, g2geraet=115, schiene=215, schlauch=300, kabelschuh=35
 # Sichtbarkeitszuschlag (Darstellung): Teile, die der Strahltest in explosion_render.py (Lauf 1) verdeckt fand, werden zusätzlich entlang ihrer Achse
 # (Schrauben/Muttern) bzw. in z (Geräte, Schlauch) verschoben. Wert nach Sichtung; "auszug_mm" im Ergebnis enthält den Zuschlag nicht, "zuschlag_mm" getrennt.
 ZUSCHLAG = {"Mutter_101": 40, "Mutter_113": 40, "Sechskant_126": 130, "Sechskant_127": 70, "Sechskant_128": 130, "Sechskant_129": 130, "Linsenkopf_134": 45, "Linsenkopf_135": 45}
+# Nachbesserung 2026-11-30: Geräte einzeln gestaffelt (Ebene zwischen Wanne und Schienen); hintere Reihe höher, damit sie nicht von den vorderen verdeckt wird (Kamera von vorn)
+GERAET_ZU_STUFE = {n: k for k, n in enumerate(["Pyrosicherung", "Schmelzsicherung", "Hauptschuetz_plus", "Vorladeschuetz", "Vorladewiderstand", "Hauptschuetz_minus", "Shunt", "BMS_Platine", "Isolationswaechter", "Gassensor"])}
+GERAET_DZ0 = 40; GERAET_STUFE = 17
 STECK_DX = -150; STECK_DZ = 25; MUTTER_AUSZUG = 30.0; STAFFEL = 15.0
 def gruppe(i):
     k = K[i]
@@ -35,9 +38,7 @@ def ebene_basis(t):
     if n in ("HV250", "HV40", "NV"): return dict(dx=STECK_DX, dz=STECK_DZ, regel="Stecker nach vorn (-x)")
     if n == "Entgasungsventil": return dict(dx=80, regel="Ventil nach außen (+x)")
     if n == "Typschild": return dict(regel="Typschild: Original weit entfernt (Pack), zur Darstellung an die Schaltbox gesetzt", versetzt=True)
-    if n == "Isolationswaechter": return dict(dz=170, regel="Gerät G3 Ebene 1b (höher gestellt, sonst von Schienen verdeckt)")
-    if n in ("BMS_Platine", "Gassensor"): return dict(dz=EB["g3"], regel="Gerät G3 Ebene 1")
-    if t["art_quelle"] == "cad" and ws in ("Stahl", "Kunststoff", "Cu") and t["pos"].startswith(("700.2", "700.3", "700.4", "300.4")): return dict(dz=EB["g2geraet"], regel="Gerät G2 Ebene 2")
+    if n in GERAET_ZU_STUFE: return dict(dz=GERAET_DZ0 + GERAET_STUFE * GERAET_ZU_STUFE[n], regel=f"Gerät gestaffelt aus der Wanne nach oben (Stufe {GERAET_ZU_STUFE[n]}, hinten höher), Darstellung")
     return None
 def geom(i):
     return NZ[f"v{ids.index(i):03d}"].reshape(-1, 3).astype(float)
@@ -71,7 +72,7 @@ for t in sch:
         achse = 2; vz, rl, rh = kopfrichtung(t["id"], achse); auszug = 2 * float(ext[achse]); kopf = [rl, rh]; wie = "Schraube, Achse z, Richtung zum Kopf (größerer Querschnitt)"
         g = gruppe(t["id"]); n = t["name"]
         if "BT-710" in n: basis = EB["deckel"]
-        elif "BT-711" in n: basis = EB["g2geraet"]
+        elif any(Tid[p_]["name"] in GERAET_ZU_STUFE for p_ in v["verbindung"]["verbindet"] if p_ in Tid): basis = next(GERAET_DZ0 + GERAET_STUFE * GERAET_ZU_STUFE[Tid[p_]["name"]] for p_ in v["verbindung"]["verbindet"] if p_ in Tid and Tid[p_]["name"] in GERAET_ZU_STUFE)
         else: basis = STECK_DZ
     d = dict(dx=0.0, dy=0.0, dz=float(basis))
     if "BT-730" in t["name"] or "BT-740" in t["name"]: d["dx"] = float(STECK_DX)
@@ -87,7 +88,7 @@ res = []
 for t in T:
     o = out[t["id"]]; v = [o.get("dx", 0.0), o.get("dy", 0.0), o.get("dz", 0.0)]
     res.append(dict(id=t["id"], name=t["name"], gruppe=gruppe(t["id"]), art=K[t["id"]]["art"], werkstoff=t["werkstoff"], vektor_mm=[round(x, 2) for x in v], **{k: o[k] for k in o if k not in ("dx", "dy", "dz")}))
-assert len(res) == 104 and len({r["id"] for r in res}) == 104
+assert len(res) == len(T) and len({r["id"] for r in res}) == len(T)
 json.dump(dict(hinweis="KI-generiert (Claude Sonnet 5.5, 2026-11-30), Entwurf. Darstellungsabstände (Explosion), keine Rechengrößen. Erzeugt von pm/zerlegung/explosion_plan.py.",
                ebenen_mm=EB, stecker_dx_mm=STECK_DX, mutter_auszug_mm=MUTTER_AUSZUG, staffel_mm=STAFFEL, teile_zahl=len(res), teile=res),
           open(R / "bilder/explosion_rohdaten.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)

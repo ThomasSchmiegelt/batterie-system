@@ -13,10 +13,12 @@ S = int(sys.argv[sys.argv.index("--") + 1]) if "--" in sys.argv and len(sys.argv
 RD = json.load(open(f"{ROOT}/pm/zerlegung/BT-710/bilder/explosion_rohdaten.json", encoding="utf-8"))["teile"]
 WS = json.load(open(f"{ROOT}/cad/baukasten/farben.json", encoding="utf-8"))["werkstoffe"]
 ids = json.load(open(f"{D}/netz_ids.json")); NZ = np.load(f"{D}/netz_LFP.npz")
+SS = 2      # Übersampling: in doppelter Auflösung rendern, Beschriftung verkleinert (rauschfrei ohne OIDN)
 STECKER = ("HV250", "HV40", "NV")
 ANKER_IDS = {"G1": ["700.1b/Schaltbox_Deckel/1"], "G2": ["440.2/Schiene_Shunt.b__Hauptschuetz_minus.a/1", "440.2/Schiene_Hauptschuetz_minus.b__HV250.minus/1"],
              "G3": ["300.1/BMS_Platine/1"], "G4": ["700.6/HV250/1"], "Hauptschuetz_plus": ["700.2/Hauptschuetz_plus/1"], "Hauptschuetz_minus": ["700.2/Hauptschuetz_minus/1"],
-             "Pyrosicherung": ["700.4/Pyrosicherung/1"], "Wanne": ["700.1/Schaltbox_Wanne/1"], "Schmelzsicherung": ["700.4/Schmelzsicherung/1"]}
+             "Pyrosicherung": ["700.4/Pyrosicherung/1"], "Wanne": ["700.1/Schaltbox_Wanne/1"], "Schmelzsicherung": ["700.4/Schmelzsicherung/1"],
+             "S1": ["440.2/Schiene_HV_ein_plus__Pyrosicherung.a/1"], "S2": ["440.2/Schiene_Pyrosicherung.b__Hauptschuetz_plus.a/1"], "S12": ["440.2/Schiene_Hauptschuetz_minus.b__HV40.minus/1"]}
 random.seed(1)
 bpy.ops.wm.read_factory_settings(use_empty=True)
 sc = bpy.context.scene; sc.render.engine = "CYCLES"; sc.cycles.device = "CPU"; sc.cycles.samples = S; sc.cycles.use_denoising = False
@@ -37,7 +39,7 @@ for r in RD:
         nt = mt.node_tree; tr = nt.nodes.new("ShaderNodeBsdfTransparent"); mx = nt.nodes.new("ShaderNodeMixShader"); mx.inputs[0].default_value = 0.55
         nt.links.new(tr.outputs[0], mx.inputs[1]); nt.links.new(b.outputs[0], mx.inputs[2]); nt.links.new(mx.outputs[0], nt.nodes["Material Output"].inputs[0])
     ob.data.materials.append(mt); obs[r["id"]] = ob
-assert len(obs) == 104
+assert len(obs) == len(RD)
 for az, en in ((35, 2.2), (-120, 0.8)):
     l = bpy.data.objects.new("l", bpy.data.lights.new("l", "SUN")); l.data.energy = en; l.rotation_euler = (math.radians(50), 0, math.radians(az)); sc.collection.objects.link(l)
 allp = np.array([(ob.matrix_world @ Vector(v))[:] for ob in obs.values() for v in ob.bound_box]); c = Vector((allp.min(0) + allp.max(0)) / 2)
@@ -48,7 +50,7 @@ inv = cam.matrix_world.inverted(); pc = np.array([(inv @ Vector(p))[:] for p in 
 mx_, my_ = (pc[:, 0].max() + pc[:, 0].min()) / 2, (pc[:, 1].max() + pc[:, 1].min()) / 2
 res_info = {}
 def rendern(name, res, rand_x, rand_y, shy):
-    sc.render.resolution_x, sc.render.resolution_y = res
+    sc.render.resolution_x, sc.render.resolution_y = res[0] * SS, res[1] * SS
     asp = res[0] / res[1]
     # ortho_scale = größere Bildseite in m; Platz für Beschriftung: rand_x/rand_y = Anteil zusätzlich
     need_w = w_cam * (1 + rand_x); need_h = h_cam * (1 + rand_y)

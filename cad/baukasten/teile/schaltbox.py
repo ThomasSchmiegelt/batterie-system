@@ -130,6 +130,15 @@ def _layout(ctx):
     return ctx.schaltbox
 
 
+def _rr_draht(xa, ya, xb, yb, r, z):
+    """Geschlossener Linienzug eines gerundeten Rechtecks (Ecken-Viertelkreise Radius r) in der Ebene z."""
+    r = min(r, 0.49 * min(xb - xa, yb - ya)); c = r * math.sqrt(0.5); P = lambda x, y: V(x, y, z)
+    ed = [Part.makeLine(P(xa + r, ya), P(xb - r, ya)), Part.makeLine(P(xb, ya + r), P(xb, yb - r)), Part.makeLine(P(xb - r, yb), P(xa + r, yb)), Part.makeLine(P(xa, yb - r), P(xa, ya + r)),
+          Part.Arc(P(xb - r, ya), P(xb - r + c, ya + r - c), P(xb, ya + r)).toShape(), Part.Arc(P(xb, yb - r), P(xb - r + c, yb - r + c), P(xb - r, yb)).toShape(),
+          Part.Arc(P(xa + r, yb), P(xa + r - c, yb - r + c), P(xa, yb - r)).toShape(), Part.Arc(P(xa, ya + r), P(xa + r - c, ya + r - c), P(xa + r, ya)).toShape()]
+    return Part.Wire(Part.__sortEdges__(ed))
+
+
 def _schrauben_xy(x0, y0, x1, y1, off, teilung):
     pts = []
     for (xa, ya, xb, yb) in ((x0 - off, y0 - off, x1 + off, y0 - off), (x1 + off, y0 - off, x1 + off, y1 + off),
@@ -146,11 +155,35 @@ def gehaeuse(ctx, pos):
     A_e2d_box_flansch_mm mit M5-Bohrungen (A_e2d_box_schraube_*), senkrechte Kanten innen gerundet, Durchführungen für die
     HV-Leitungen in den Seitenwänden. Akten: ENT-144 (Deckel hinten), ENT-109 ersetzt."""
     S = _layout(ctx); x0, y0, z0, x1, y1, zw = S["box"]; wd = a("A_e2_box_wand_mm"); fl, fd = S["flansch"]
-    r = a("A_g5_box_eckradius_mm")
-    aussen = quader_r(x0, y0, z0, x1, y1, zw, r, "z")
-    innen = quader_r(x0 + wd, y0 + wd, z0 + wd, x1 - wd, y1 - wd, zw + 1, max(r - wd, 0.5), "z")
-    fla = quader_r(x0 - fl, y0 - fl, zw - fd, x1 + fl, y1 + fl, zw, r + fl, "z").cut(quader(x0 + wd, y0 + wd, zw - fd - 1, x1 - wd, y1 - wd, zw + 1))
-    s = aussen.cut(innen).fuse(fla).removeSplitter()
+    r = a("A_g5_box_eckradius_mm"); al = math.radians(a("A_g6_wanne_schraege_grad")); ri = a("A_g6_wanne_innenradius_mm"); tn = math.tan(al)
+    # ENT-213 (Nachtrag Opus 2026-11-30): Trennebene oben am Flansch, Kern und Form ziehen nach oben. Außenkontur an der Flanschunterkante und Innenkontur oben bleiben wie bisher,
+    # beide laufen nach unten ein (tan(Schräge) × Tiefe). Horizontale Wand = wd / cos(Schräge) → senkrechte Wand ≥ wd. Keine Außenvergrößerung.
+    wdh = wd / math.cos(al); zb = z0 + wd; ri_r = max(r - wd, 0.5)
+    def kontur(z, off, ref):
+        """Gerundetes Rechteck auf Höhe z: außen (off = 0, ref = zw − fd: Flanschunterkante) bzw. innen (off = wdh, ref = zw: Oberkante); Einlauf nach unten d = tan × (ref − z)."""
+        d_ = off + tn * max(ref - z, 0.0)
+        return _rr_draht(x0 + d_, y0 + d_, x1 - d_, y1 - d_, max(r - d_, 0.5), z)
+    aussen = Part.makeLoft([kontur(z0, 0.0, zw - fd), kontur(zw - fd, 0.0, zw - fd), kontur(zw, 0.0, zw - fd)], True, True)
+    cav = Part.makeLoft([kontur(zb, wdh, zw), kontur(zw + 1, wdh, zw)], True, True)
+    # Innenkanten am Boden verrunden (Werkzeugkörper: konvexe Bodenkanten), Radius ri
+    cav = cav.makeFillet(ri, [e for e in cav.Edges if all(abs(v.Point.z - zb) < 1e-6 for v in e.Vertexes)])
+    fla = quader_r(x0 - fl, y0 - fl, zw - fd, x1 + fl, y1 + fl, zw, r + fl, "z")
+    s = aussen.fuse(fla).removeSplitter()
+    # Innenkante Wand/Flanschunterseite (außen, konkav) verrunden; Kanten, die nicht verrundet werden können, werden gemeldet
+    dm = 1.0
+    def kz_():
+        return [e for e in s.Edges if all(abs(v.Point.z - (zw - fd)) < 1e-6 for v in e.Vertexes) and e.BoundBox.XMin > x0 - dm and e.BoundBox.XMax < x1 + dm
+                and e.BoundBox.YMin > y0 - dm and e.BoundBox.YMax < y1 + dm]
+    n_fl = len(kz_()); nicht = []
+    try: s = s.makeFillet(ri, kz_())
+    except Exception:
+        for k in range(n_fl):                      # einzeln versuchen (Kanten ohne Erfolg werden gemeldet)
+            ks = kz_()
+            if k >= len(ks): break
+            try: s = s.makeFillet(ri, [ks[0]])
+            except Exception as ex_: nicht.append((round(ks[0].Length, 1), str(ex_)[:40]))
+    S["wanne_verrundung"] = dict(kanten_flansch=n_fl, nicht_verrundet=nicht)
+    s = s.cut(cav).removeSplitter()
     sk = a("A_e2d_box_schraube_gewinde_mm"); pts = _schrauben_xy(x0, y0, x1, y1, fl / 2 + wd / 2 - wd, a("A_e2d_box_schraube_teilung_mm"))
     rhv = a(f"A_e2_hv_aussendurchmesser_{VAR}_mm") / 2
     # Opus 2026-11-20: keine Flanschschraube direkt über dem HV-Eintritt (Kabelschuh außen an der Wand)

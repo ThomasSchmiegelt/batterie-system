@@ -18,9 +18,13 @@ tags: ["baustein"]
 - [[Bauteil/BT-710|BT-710]]
 
 ## Quelldateien der Zahlen (Auszug)
+- `pm/zerlegung/BT-710/ERWARTUNG_FERTIGBARKEIT.md`
+- `pm/zerlegung/BT-710/FERTIGBARKEIT.md`
 - `pm/zerlegung/BT-710/ZERLEGEPLAN.md`
 - `pm/zerlegung/BT-710/baum.json`
 - `pm/zerlegung/BT-710/bilder/explosion.png`
+- `pm/zerlegung/BT-710/bilder/fertigbarkeit.png`
 - `pm/zerlegung/BT-710/bilder/stueck_gegen_masse.json`
 - `pm/zerlegung/BT-710/bilder/stueck_gegen_masse.png`
+- `pm/zerlegung/BT-710/fertigbarkeit.json`
 - `pm/zerlegung/BT-710/zustand.json`

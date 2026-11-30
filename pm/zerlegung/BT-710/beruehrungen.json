@@ -4,20 +4,11 @@
   "toleranz_huellquader_mm": 0.1,
   "abstand_max_mm": 0.05,
   "durchdringung_ab_mm3": 1.0,
-  "zahl": 235,
-  "anlage": 188,
-  "durchdringung": 47
+  "zahl": 201,
+  "anlage": 175,
+  "durchdringung": 26
  },
  "paare": [
-  {
-   "paar": [
-    "700.1/Schaltbox_Wanne/1",
-    "440.2/Schiene_HV_ein_plus__Pyrosicherung.a/1"
-   ],
-   "abstand_mm": 0.0,
-   "schnittvolumen_mm3": 0.0,
-   "art": "anlage"
-  },
   {
    "paar": [
     "700.1/Schaltbox_Wanne/1",
@@ -49,15 +40,6 @@
    "paar": [
     "700.1/Schaltbox_Wanne/1",
     "440.2/Schiene_Schmelzsicherung.b__HV40.plus/1"
-   ],
-   "abstand_mm": 0.0,
-   "schnittvolumen_mm3": 0.0,
-   "art": "anlage"
-  },
-  {
-   "paar": [
-    "700.1/Schaltbox_Wanne/1",
-    "440.2/Schiene_HV_ein_minus__Shunt.a/1"
    ],
    "abstand_mm": 0.0,
    "schnittvolumen_mm3": 0.0,
@@ -417,7 +399,7 @@
   {
    "paar": [
     "700.1/Schaltbox_Wanne/1",
-    "590.1/Sechskant_126_M5_BT-711/1"
+    "590.1/Sechskant_122_M5_BT-711/1"
    ],
    "abstand_mm": 0.0,
    "schnittvolumen_mm3": 0.0,
@@ -426,7 +408,7 @@
   {
    "paar": [
     "700.1/Schaltbox_Wanne/1",
-    "590.1/Sechskant_127_M5_BT-711/1"
+    "590.1/Sechskant_123_M5_BT-711/1"
    ],
    "abstand_mm": 0.0,
    "schnittvolumen_mm3": 0.0,
@@ -435,7 +417,7 @@
   {
    "paar": [
     "700.1/Schaltbox_Wanne/1",
-    "590.1/Sechskant_128_M5_BT-711/1"
+    "590.1/Sechskant_124_M5_BT-711/1"
    ],
    "abstand_mm": 0.0,
    "schnittvolumen_mm3": 0.0,
@@ -444,7 +426,7 @@
   {
    "paar": [
     "700.1/Schaltbox_Wanne/1",
-    "590.1/Sechskant_129_M5_BT-711/1"
+    "590.1/Sechskant_125_M5_BT-711/1"
    ],
    "abstand_mm": 0.0,
    "schnittvolumen_mm3": 0.0,
@@ -708,8 +690,17 @@
     "440.2/Schiene_Pyrosicherung.b__Vorladeschuetz.a/1"
    ],
    "abstand_mm": 0.0,
-   "schnittvolumen_mm3": 872.625,
-   "art": "durchdringung"
+   "schnittvolumen_mm3": 0.0,
+   "art": "anlage"
+  },
+  {
+   "paar": [
+    "440.2/Schiene_HV_ein_plus__Pyrosicherung.a/1",
+    "440.2/Schiene_Hauptschuetz_plus.b__Schmelzsicherung.a/1"
+   ],
+   "abstand_mm": 0.0,
+   "schnittvolumen_mm3": 0.0,
+   "art": "anlage"
   },
   {
    "paar": [
@@ -717,7 +708,16 @@
     "440.2/Schiene_Schmelzsicherung.b__HV40.plus/1"
    ],
    "abstand_mm": 0.0,
-   "schnittvolumen_mm3": 1281.0,
+   "schnittvolumen_mm3": 2047.33,
+   "art": "durchdringung"
+  },
+  {
+   "paar": [
+    "440.2/Schiene_HV_ein_plus__Pyrosicherung.a/1",
+    "440.2/Schiene_Hauptschuetz_minus.b__HV250.minus/1"
+   ],
+   "abstand_mm": 0.0,
+   "schnittvolumen_mm3": 1630.133,
    "art": "durchdringung"
   },
   {
@@ -741,7 +741,43 @@
   {
    "paar": [
     "440.2/Schiene_HV_ein_plus__Pyrosicherung.a/1",
+    "590.4/Schrumpfschlauch_Pyrosicherung.b__Vorladeschuetz.a/1"
+   ],
+   "abstand_mm": 0.0,
+   "schnittvolumen_mm3": 0.0,
+   "art": "anlage"
+  },
+  {
+   "paar": [
+    "440.2/Schiene_HV_ein_plus__Pyrosicherung.a/1",
+    "590.4/Schrumpfschlauch_Vorladewiderstand.b__Hauptschuetz_plus.b/1"
+   ],
+   "abstand_mm": 0.0,
+   "schnittvolumen_mm3": 0.0,
+   "art": "anlage"
+  },
+  {
+   "paar": [
+    "440.2/Schiene_HV_ein_plus__Pyrosicherung.a/1",
+    "590.4/Schrumpfschlauch_Hauptschuetz_plus.b__Schmelzsicherung.a/1"
+   ],
+   "abstand_mm": 0.0,
+   "schnittvolumen_mm3": 0.0,
+   "art": "anlage"
+  },
+  {
+   "paar": [
+    "440.2/Schiene_HV_ein_plus__Pyrosicherung.a/1",
     "590.4/Schrumpfschlauch_Schmelzsicherung.b__HV40.plus/1"
+   ],
+   "abstand_mm": 0.0,
+   "schnittvolumen_mm3": 0.0,
+   "art": "anlage"
+  },
+  {
+   "paar": [
+    "440.2/Schiene_HV_ein_plus__Pyrosicherung.a/1",
+    "590.4/Schrumpfschlauch_Hauptschuetz_minus.b__HV250.minus/1"
    ],
    "abstand_mm": 0.0,
    "schnittvolumen_mm3": 0.0,
@@ -753,26 +789,8 @@
     "440.2/Schiene_Pyrosicherung.b__Vorladeschuetz.a/1"
    ],
    "abstand_mm": 0.0,
-   "schnittvolumen_mm3": 5410.515,
-   "art": "durchdringung"
-  },
-  {
-   "paar": [
-    "440.2/Schiene_Pyrosicherung.b__Hauptschuetz_plus.a/1",
-    "440.2/Schiene_Hauptschuetz_plus.b__HV250.plus/1"
-   ],
-   "abstand_mm": 0.0,
-   "schnittvolumen_mm3": 1050.0,
-   "art": "durchdringung"
-  },
-  {
-   "paar": [
-    "440.2/Schiene_Pyrosicherung.b__Hauptschuetz_plus.a/1",
-    "440.2/Schiene_Schmelzsicherung.b__HV40.plus/1"
-   ],
-   "abstand_mm": 0.0,
-   "schnittvolumen_mm3": 1896.75,
-   "art": "durchdringung"
+   "schnittvolumen_mm3": 0.0,
+   "art": "anlage"
   },
   {
    "paar": [
@@ -780,7 +798,7 @@
     "440.2/Schiene_Hauptschuetz_minus.b__HV250.minus/1"
    ],
    "abstand_mm": 0.0,
-   "schnittvolumen_mm3": 1050.0,
+   "schnittvolumen_mm3": 446.885,
    "art": "durchdringung"
   },
   {
@@ -789,17 +807,8 @@
     "440.2/Schiene_Hauptschuetz_minus.b__HV40.minus/1"
    ],
    "abstand_mm": 0.0,
-   "schnittvolumen_mm3": 1050.0,
+   "schnittvolumen_mm3": 700.739,
    "art": "durchdringung"
-  },
-  {
-   "paar": [
-    "440.2/Schiene_Pyrosicherung.b__Hauptschuetz_plus.a/1",
-    "590.1/Mutter_097_M8_BT-440/1"
-   ],
-   "abstand_mm": 0.0,
-   "schnittvolumen_mm3": 0.0,
-   "art": "anlage"
   },
   {
    "paar": [
@@ -813,33 +822,6 @@
   {
    "paar": [
     "440.2/Schiene_Pyrosicherung.b__Hauptschuetz_plus.a/1",
-    "590.1/Mutter_099_M8_BT-440/1"
-   ],
-   "abstand_mm": 0.0,
-   "schnittvolumen_mm3": 0.0,
-   "art": "anlage"
-  },
-  {
-   "paar": [
-    "440.2/Schiene_Pyrosicherung.b__Hauptschuetz_plus.a/1",
-    "590.4/Schrumpfschlauch_Hauptschuetz_plus.b__HV250.plus/1"
-   ],
-   "abstand_mm": 0.0,
-   "schnittvolumen_mm3": 0.0,
-   "art": "anlage"
-  },
-  {
-   "paar": [
-    "440.2/Schiene_Pyrosicherung.b__Hauptschuetz_plus.a/1",
-    "590.4/Schrumpfschlauch_Schmelzsicherung.b__HV40.plus/1"
-   ],
-   "abstand_mm": 0.0,
-   "schnittvolumen_mm3": 0.0,
-   "art": "anlage"
-  },
-  {
-   "paar": [
-    "440.2/Schiene_Pyrosicherung.b__Hauptschuetz_plus.a/1",
     "590.4/Schrumpfschlauch_Hauptschuetz_minus.b__HV250.minus/1"
    ],
    "abstand_mm": 0.0,
@@ -861,8 +843,8 @@
     "440.2/Schiene_Vorladewiderstand.b__Hauptschuetz_plus.b/1"
    ],
    "abstand_mm": 0.0,
-   "schnittvolumen_mm3": 1050.0,
-   "art": "durchdringung"
+   "schnittvolumen_mm3": 0.0,
+   "art": "anlage"
   },
   {
    "paar": [
@@ -870,8 +852,17 @@
     "440.2/Schiene_Hauptschuetz_plus.b__Schmelzsicherung.a/1"
    ],
    "abstand_mm": 0.0,
-   "schnittvolumen_mm3": 1050.0,
+   "schnittvolumen_mm3": 6037.221,
    "art": "durchdringung"
+  },
+  {
+   "paar": [
+    "440.2/Schiene_Pyrosicherung.b__Vorladeschuetz.a/1",
+    "440.2/Schiene_Hauptschuetz_plus.b__HV250.plus/1"
+   ],
+   "abstand_mm": 0.0,
+   "schnittvolumen_mm3": 0.0,
+   "art": "anlage"
   },
   {
    "paar": [
@@ -879,8 +870,8 @@
     "440.2/Schiene_Schmelzsicherung.b__HV40.plus/1"
    ],
    "abstand_mm": 0.0,
-   "schnittvolumen_mm3": 7822.125,
-   "art": "durchdringung"
+   "schnittvolumen_mm3": 0.0,
+   "art": "anlage"
   },
   {
    "paar": [
@@ -888,7 +879,7 @@
     "440.2/Schiene_Hauptschuetz_minus.b__HV250.minus/1"
    ],
    "abstand_mm": 0.0,
-   "schnittvolumen_mm3": 1050.0,
+   "schnittvolumen_mm3": 61.283,
    "art": "durchdringung"
   },
   {
@@ -897,7 +888,7 @@
     "440.2/Schiene_Hauptschuetz_minus.b__HV40.minus/1"
    ],
    "abstand_mm": 0.0,
-   "schnittvolumen_mm3": 1050.0,
+   "schnittvolumen_mm3": 278.561,
    "art": "durchdringung"
   },
   {
@@ -921,15 +912,6 @@
   {
    "paar": [
     "440.2/Schiene_Pyrosicherung.b__Vorladeschuetz.a/1",
-    "590.1/Mutter_100_M8_BT-440/1"
-   ],
-   "abstand_mm": 0.0,
-   "schnittvolumen_mm3": 0.0,
-   "art": "anlage"
-  },
-  {
-   "paar": [
-    "440.2/Schiene_Pyrosicherung.b__Vorladeschuetz.a/1",
     "590.4/Schrumpfschlauch_Pyrosicherung.b__Vorladeschuetz.a/1"
    ],
    "abstand_mm": 0.0,
@@ -949,6 +931,15 @@
    "paar": [
     "440.2/Schiene_Pyrosicherung.b__Vorladeschuetz.a/1",
     "590.4/Schrumpfschlauch_Hauptschuetz_plus.b__Schmelzsicherung.a/1"
+   ],
+   "abstand_mm": 0.0,
+   "schnittvolumen_mm3": 0.0,
+   "art": "anlage"
+  },
+  {
+   "paar": [
+    "440.2/Schiene_Pyrosicherung.b__Vorladeschuetz.a/1",
+    "590.4/Schrumpfschlauch_Hauptschuetz_plus.b__HV250.plus/1"
    ],
    "abstand_mm": 0.0,
    "schnittvolumen_mm3": 0.0,
@@ -987,25 +978,7 @@
     "440.2/Schiene_Vorladewiderstand.b__Hauptschuetz_plus.b/1"
    ],
    "abstand_mm": 0.0,
-   "schnittvolumen_mm3": 4435.335,
-   "art": "durchdringung"
-  },
-  {
-   "paar": [
-    "440.2/Schiene_Vorladeschuetz.b__Vorladewiderstand.a/1",
-    "440.2/Schiene_Hauptschuetz_plus.b__Schmelzsicherung.a/1"
-   ],
-   "abstand_mm": 0.0,
-   "schnittvolumen_mm3": 3768.375,
-   "art": "durchdringung"
-  },
-  {
-   "paar": [
-    "440.2/Schiene_Vorladeschuetz.b__Vorladewiderstand.a/1",
-    "440.2/Schiene_Hauptschuetz_minus.b__HV250.minus/1"
-   ],
-   "abstand_mm": 0.0,
-   "schnittvolumen_mm3": 3768.375,
+   "schnittvolumen_mm3": 5986.547,
    "art": "durchdringung"
   },
   {
@@ -1014,8 +987,17 @@
     "440.2/Schiene_Hauptschuetz_minus.b__HV40.minus/1"
    ],
    "abstand_mm": 0.0,
-   "schnittvolumen_mm3": 3768.375,
+   "schnittvolumen_mm3": 907.954,
    "art": "durchdringung"
+  },
+  {
+   "paar": [
+    "440.2/Schiene_Vorladeschuetz.b__Vorladewiderstand.a/1",
+    "590.1/Mutter_100_M8_BT-440/1"
+   ],
+   "abstand_mm": 0.0,
+   "schnittvolumen_mm3": 0.0,
+   "art": "anlage"
   },
   {
    "paar": [
@@ -1029,34 +1011,7 @@
   {
    "paar": [
     "440.2/Schiene_Vorladeschuetz.b__Vorladewiderstand.a/1",
-    "590.1/Mutter_102_M8_BT-440/1"
-   ],
-   "abstand_mm": 0.0,
-   "schnittvolumen_mm3": 0.0,
-   "art": "anlage"
-  },
-  {
-   "paar": [
-    "440.2/Schiene_Vorladeschuetz.b__Vorladewiderstand.a/1",
     "590.4/Schrumpfschlauch_Vorladewiderstand.b__Hauptschuetz_plus.b/1"
-   ],
-   "abstand_mm": 0.0,
-   "schnittvolumen_mm3": 0.0,
-   "art": "anlage"
-  },
-  {
-   "paar": [
-    "440.2/Schiene_Vorladeschuetz.b__Vorladewiderstand.a/1",
-    "590.4/Schrumpfschlauch_Hauptschuetz_plus.b__Schmelzsicherung.a/1"
-   ],
-   "abstand_mm": 0.0,
-   "schnittvolumen_mm3": 0.0,
-   "art": "anlage"
-  },
-  {
-   "paar": [
-    "440.2/Schiene_Vorladeschuetz.b__Vorladewiderstand.a/1",
-    "590.4/Schrumpfschlauch_Hauptschuetz_minus.b__HV250.minus/1"
    ],
    "abstand_mm": 0.0,
    "schnittvolumen_mm3": 0.0,
@@ -1077,25 +1032,16 @@
     "440.2/Schiene_Hauptschuetz_plus.b__Schmelzsicherung.a/1"
    ],
    "abstand_mm": 0.0,
-   "schnittvolumen_mm3": 16266.015,
-   "art": "durchdringung"
+   "schnittvolumen_mm3": 0.0,
+   "art": "anlage"
   },
   {
    "paar": [
     "440.2/Schiene_Vorladewiderstand.b__Hauptschuetz_plus.b/1",
-    "440.2/Schiene_Hauptschuetz_plus.b__HV250.plus/1"
+    "440.2/Schiene_Schmelzsicherung.b__HV40.plus/1"
    ],
    "abstand_mm": 0.0,
-   "schnittvolumen_mm3": 3796.515,
-   "art": "durchdringung"
-  },
-  {
-   "paar": [
-    "440.2/Schiene_Vorladewiderstand.b__Hauptschuetz_plus.b/1",
-    "440.2/Schiene_Hauptschuetz_minus.b__HV250.minus/1"
-   ],
-   "abstand_mm": 0.0,
-   "schnittvolumen_mm3": 12892.5,
+   "schnittvolumen_mm3": 2390.998,
    "art": "durchdringung"
   },
   {
@@ -1104,8 +1050,17 @@
     "440.2/Schiene_Hauptschuetz_minus.b__HV40.minus/1"
    ],
    "abstand_mm": 0.0,
-   "schnittvolumen_mm3": 12892.5,
+   "schnittvolumen_mm3": 907.954,
    "art": "durchdringung"
+  },
+  {
+   "paar": [
+    "440.2/Schiene_Vorladewiderstand.b__Hauptschuetz_plus.b/1",
+    "590.1/Mutter_102_M8_BT-440/1"
+   ],
+   "abstand_mm": 0.0,
+   "schnittvolumen_mm3": 0.0,
+   "art": "anlage"
   },
   {
    "paar": [
@@ -1119,25 +1074,7 @@
   {
    "paar": [
     "440.2/Schiene_Vorladewiderstand.b__Hauptschuetz_plus.b/1",
-    "590.1/Mutter_104_M8_BT-440/1"
-   ],
-   "abstand_mm": 0.0,
-   "schnittvolumen_mm3": 0.0,
-   "art": "anlage"
-  },
-  {
-   "paar": [
-    "440.2/Schiene_Vorladewiderstand.b__Hauptschuetz_plus.b/1",
-    "590.1/Mutter_105_M8_BT-440/1"
-   ],
-   "abstand_mm": 0.0,
-   "schnittvolumen_mm3": 0.0,
-   "art": "anlage"
-  },
-  {
-   "paar": [
-    "440.2/Schiene_Vorladewiderstand.b__Hauptschuetz_plus.b/1",
-    "590.1/Mutter_107_M8_BT-440/1"
+    "590.4/Schrumpfschlauch_Pyrosicherung.b__Vorladeschuetz.a/1"
    ],
    "abstand_mm": 0.0,
    "schnittvolumen_mm3": 0.0,
@@ -1147,24 +1084,6 @@
    "paar": [
     "440.2/Schiene_Vorladewiderstand.b__Hauptschuetz_plus.b/1",
     "590.4/Schrumpfschlauch_Vorladewiderstand.b__Hauptschuetz_plus.b/1"
-   ],
-   "abstand_mm": 0.0,
-   "schnittvolumen_mm3": 0.0,
-   "art": "anlage"
-  },
-  {
-   "paar": [
-    "440.2/Schiene_Vorladewiderstand.b__Hauptschuetz_plus.b/1",
-    "590.4/Schrumpfschlauch_Hauptschuetz_plus.b__Schmelzsicherung.a/1"
-   ],
-   "abstand_mm": 0.0,
-   "schnittvolumen_mm3": 0.0,
-   "art": "anlage"
-  },
-  {
-   "paar": [
-    "440.2/Schiene_Vorladewiderstand.b__Hauptschuetz_plus.b/1",
-    "590.4/Schrumpfschlauch_Hauptschuetz_minus.b__HV250.minus/1"
    ],
    "abstand_mm": 0.0,
    "schnittvolumen_mm3": 0.0,
@@ -1185,16 +1104,16 @@
     "440.2/Schiene_Hauptschuetz_plus.b__HV250.plus/1"
    ],
    "abstand_mm": 0.0,
-   "schnittvolumen_mm3": 3796.515,
-   "art": "durchdringung"
+   "schnittvolumen_mm3": 0.0,
+   "art": "anlage"
   },
   {
    "paar": [
     "440.2/Schiene_Hauptschuetz_plus.b__Schmelzsicherung.a/1",
-    "440.2/Schiene_Shunt.b__Hauptschuetz_minus.a/1"
+    "440.2/Schiene_Schmelzsicherung.b__HV40.plus/1"
    ],
    "abstand_mm": 0.0,
-   "schnittvolumen_mm3": 340.92,
+   "schnittvolumen_mm3": 214.492,
    "art": "durchdringung"
   },
   {
@@ -1203,7 +1122,7 @@
     "440.2/Schiene_Hauptschuetz_minus.b__HV250.minus/1"
    ],
    "abstand_mm": 0.0,
-   "schnittvolumen_mm3": 16742.25,
+   "schnittvolumen_mm3": 83.568,
    "art": "durchdringung"
   },
   {
@@ -1212,7 +1131,7 @@
     "440.2/Schiene_Hauptschuetz_minus.b__HV40.minus/1"
    ],
    "abstand_mm": 0.0,
-   "schnittvolumen_mm3": 16742.25,
+   "schnittvolumen_mm3": 278.561,
    "art": "durchdringung"
   },
   {
@@ -1227,34 +1146,7 @@
   {
    "paar": [
     "440.2/Schiene_Hauptschuetz_plus.b__Schmelzsicherung.a/1",
-    "590.1/Mutter_105_M8_BT-440/1"
-   ],
-   "abstand_mm": 0.0,
-   "schnittvolumen_mm3": 0.0,
-   "art": "anlage"
-  },
-  {
-   "paar": [
-    "440.2/Schiene_Hauptschuetz_plus.b__Schmelzsicherung.a/1",
-    "590.1/Mutter_106_M8_BT-440/1"
-   ],
-   "abstand_mm": 0.0,
-   "schnittvolumen_mm3": 0.0,
-   "art": "anlage"
-  },
-  {
-   "paar": [
-    "440.2/Schiene_Hauptschuetz_plus.b__Schmelzsicherung.a/1",
-    "590.1/Mutter_107_M8_BT-440/1"
-   ],
-   "abstand_mm": 0.0,
-   "schnittvolumen_mm3": 0.0,
-   "art": "anlage"
-  },
-  {
-   "paar": [
-    "440.2/Schiene_Hauptschuetz_plus.b__Schmelzsicherung.a/1",
-    "590.4/Schrumpfschlauch_Vorladewiderstand.b__Hauptschuetz_plus.b/1"
+    "590.4/Schrumpfschlauch_Pyrosicherung.b__Vorladeschuetz.a/1"
    ],
    "abstand_mm": 0.0,
    "schnittvolumen_mm3": 0.0,
@@ -1264,6 +1156,15 @@
    "paar": [
     "440.2/Schiene_Hauptschuetz_plus.b__Schmelzsicherung.a/1",
     "590.4/Schrumpfschlauch_Hauptschuetz_plus.b__Schmelzsicherung.a/1"
+   ],
+   "abstand_mm": 0.0,
+   "schnittvolumen_mm3": 0.0,
+   "art": "anlage"
+  },
+  {
+   "paar": [
+    "440.2/Schiene_Hauptschuetz_plus.b__Schmelzsicherung.a/1",
+    "590.4/Schrumpfschlauch_Schmelzsicherung.b__HV40.plus/1"
    ],
    "abstand_mm": 0.0,
    "schnittvolumen_mm3": 0.0,
@@ -1293,16 +1194,7 @@
     "440.2/Schiene_Schmelzsicherung.b__HV40.plus/1"
    ],
    "abstand_mm": 0.0,
-   "schnittvolumen_mm3": 3261.0,
-   "art": "durchdringung"
-  },
-  {
-   "paar": [
-    "440.2/Schiene_Hauptschuetz_plus.b__HV250.plus/1",
-    "440.2/Schiene_Hauptschuetz_minus.b__HV250.minus/1"
-   ],
-   "abstand_mm": 0.0,
-   "schnittvolumen_mm3": 8478.75,
+   "schnittvolumen_mm3": 174.245,
    "art": "durchdringung"
   },
   {
@@ -1311,17 +1203,8 @@
     "440.2/Schiene_Hauptschuetz_minus.b__HV40.minus/1"
    ],
    "abstand_mm": 0.0,
-   "schnittvolumen_mm3": 6366.75,
+   "schnittvolumen_mm3": 226.293,
    "art": "durchdringung"
-  },
-  {
-   "paar": [
-    "440.2/Schiene_Hauptschuetz_plus.b__HV250.plus/1",
-    "590.1/Mutter_104_M8_BT-440/1"
-   ],
-   "abstand_mm": 0.0,
-   "schnittvolumen_mm3": 0.0,
-   "art": "anlage"
   },
   {
    "paar": [
@@ -1335,16 +1218,7 @@
   {
    "paar": [
     "440.2/Schiene_Hauptschuetz_plus.b__HV250.plus/1",
-    "590.1/Mutter_107_M8_BT-440/1"
-   ],
-   "abstand_mm": 0.0,
-   "schnittvolumen_mm3": 0.0,
-   "art": "anlage"
-  },
-  {
-   "paar": [
-    "440.2/Schiene_Hauptschuetz_plus.b__HV250.plus/1",
-    "590.1/Mutter_108_M8_BT-440/1"
+    "590.4/Schrumpfschlauch_Pyrosicherung.b__Vorladeschuetz.a/1"
    ],
    "abstand_mm": 0.0,
    "schnittvolumen_mm3": 0.0,
@@ -1354,15 +1228,6 @@
    "paar": [
     "440.2/Schiene_Hauptschuetz_plus.b__HV250.plus/1",
     "590.4/Schrumpfschlauch_Hauptschuetz_plus.b__HV250.plus/1"
-   ],
-   "abstand_mm": 0.0,
-   "schnittvolumen_mm3": 0.0,
-   "art": "anlage"
-  },
-  {
-   "paar": [
-    "440.2/Schiene_Hauptschuetz_plus.b__HV250.plus/1",
-    "590.4/Schrumpfschlauch_Hauptschuetz_minus.b__HV250.minus/1"
    ],
    "abstand_mm": 0.0,
    "schnittvolumen_mm3": 0.0,
@@ -1383,7 +1248,7 @@
     "440.2/Schiene_Hauptschuetz_minus.b__HV250.minus/1"
    ],
    "abstand_mm": 0.0,
-   "schnittvolumen_mm3": 4936.5,
+   "schnittvolumen_mm3": 2140.064,
    "art": "durchdringung"
   },
   {
@@ -1392,13 +1257,13 @@
     "440.2/Schiene_Hauptschuetz_minus.b__HV40.minus/1"
    ],
    "abstand_mm": 0.0,
-   "schnittvolumen_mm3": 1992.9,
+   "schnittvolumen_mm3": 3532.379,
    "art": "durchdringung"
   },
   {
    "paar": [
     "440.2/Schiene_Schmelzsicherung.b__HV40.plus/1",
-    "590.1/Mutter_109_M8_BT-440/1"
+    "590.1/Mutter_106_M8_BT-440/1"
    ],
    "abstand_mm": 0.0,
    "schnittvolumen_mm3": 0.0,
@@ -1407,7 +1272,7 @@
   {
    "paar": [
     "440.2/Schiene_Schmelzsicherung.b__HV40.plus/1",
-    "590.1/Mutter_110_M8_BT-440/1"
+    "590.1/Mutter_107_M8_BT-440/1"
    ],
    "abstand_mm": 0.0,
    "schnittvolumen_mm3": 0.0,
@@ -1425,7 +1290,34 @@
   {
    "paar": [
     "440.2/Schiene_Schmelzsicherung.b__HV40.plus/1",
+    "590.4/Schrumpfschlauch_Hauptschuetz_plus.b__Schmelzsicherung.a/1"
+   ],
+   "abstand_mm": 0.0,
+   "schnittvolumen_mm3": 0.0,
+   "art": "anlage"
+  },
+  {
+   "paar": [
+    "440.2/Schiene_Schmelzsicherung.b__HV40.plus/1",
     "590.4/Schrumpfschlauch_Schmelzsicherung.b__HV40.plus/1"
+   ],
+   "abstand_mm": 0.0,
+   "schnittvolumen_mm3": 0.0,
+   "art": "anlage"
+  },
+  {
+   "paar": [
+    "440.2/Schiene_Schmelzsicherung.b__HV40.plus/1",
+    "590.4/Schrumpfschlauch_Hauptschuetz_minus.b__HV250.minus/1"
+   ],
+   "abstand_mm": 0.0,
+   "schnittvolumen_mm3": 0.0,
+   "art": "anlage"
+  },
+  {
+   "paar": [
+    "440.2/Schiene_Schmelzsicherung.b__HV40.plus/1",
+    "590.4/Schrumpfschlauch_Hauptschuetz_minus.b__HV40.minus/1"
    ],
    "abstand_mm": 0.0,
    "schnittvolumen_mm3": 0.0,
@@ -1437,13 +1329,13 @@
     "440.2/Schiene_Shunt.b__Hauptschuetz_minus.a/1"
    ],
    "abstand_mm": 0.0,
-   "schnittvolumen_mm3": 1149.0,
+   "schnittvolumen_mm3": 2663.967,
    "art": "durchdringung"
   },
   {
    "paar": [
     "440.2/Schiene_HV_ein_minus__Shunt.a/1",
-    "590.1/Mutter_111_M8_BT-440/1"
+    "590.1/Mutter_108_M8_BT-440/1"
    ],
    "abstand_mm": 0.0,
    "schnittvolumen_mm3": 0.0,
@@ -1479,25 +1371,16 @@
   {
    "paar": [
     "440.2/Schiene_Shunt.b__Hauptschuetz_minus.a/1",
-    "440.2/Schiene_Hauptschuetz_minus.b__HV250.minus/1"
-   ],
-   "abstand_mm": 0.0,
-   "schnittvolumen_mm3": 1050.0,
-   "art": "durchdringung"
-  },
-  {
-   "paar": [
-    "440.2/Schiene_Shunt.b__Hauptschuetz_minus.a/1",
     "440.2/Schiene_Hauptschuetz_minus.b__HV40.minus/1"
    ],
    "abstand_mm": 0.0,
-   "schnittvolumen_mm3": 1050.0,
+   "schnittvolumen_mm3": 1150.754,
    "art": "durchdringung"
   },
   {
    "paar": [
     "440.2/Schiene_Shunt.b__Hauptschuetz_minus.a/1",
-    "590.1/Mutter_112_M8_BT-440/1"
+    "590.1/Mutter_109_M8_BT-440/1"
    ],
    "abstand_mm": 0.0,
    "schnittvolumen_mm3": 0.0,
@@ -1506,7 +1389,7 @@
   {
    "paar": [
     "440.2/Schiene_Shunt.b__Hauptschuetz_minus.a/1",
-    "590.1/Mutter_113_M8_BT-440/1"
+    "590.1/Mutter_110_M8_BT-440/1"
    ],
    "abstand_mm": 0.0,
    "schnittvolumen_mm3": 0.0,
@@ -1524,15 +1407,6 @@
   {
    "paar": [
     "440.2/Schiene_Shunt.b__Hauptschuetz_minus.a/1",
-    "590.4/Schrumpfschlauch_Hauptschuetz_minus.b__HV250.minus/1"
-   ],
-   "abstand_mm": 0.0,
-   "schnittvolumen_mm3": 0.0,
-   "art": "anlage"
-  },
-  {
-   "paar": [
-    "440.2/Schiene_Shunt.b__Hauptschuetz_minus.a/1",
     "590.4/Schrumpfschlauch_Hauptschuetz_minus.b__HV40.minus/1"
    ],
    "abstand_mm": 0.0,
@@ -1545,13 +1419,13 @@
     "440.2/Schiene_Hauptschuetz_minus.b__HV40.minus/1"
    ],
    "abstand_mm": 0.0,
-   "schnittvolumen_mm3": 28227.015,
+   "schnittvolumen_mm3": 453.254,
    "art": "durchdringung"
   },
   {
    "paar": [
     "440.2/Schiene_Hauptschuetz_minus.b__HV250.minus/1",
-    "590.1/Mutter_114_M8_BT-440/1"
+    "590.1/Mutter_111_M8_BT-440/1"
    ],
    "abstand_mm": 0.0,
    "schnittvolumen_mm3": 0.0,
@@ -1560,25 +1434,7 @@
   {
    "paar": [
     "440.2/Schiene_Hauptschuetz_minus.b__HV250.minus/1",
-    "590.1/Mutter_115_M8_BT-440/1"
-   ],
-   "abstand_mm": 0.0,
-   "schnittvolumen_mm3": 0.0,
-   "art": "anlage"
-  },
-  {
-   "paar": [
-    "440.2/Schiene_Hauptschuetz_minus.b__HV250.minus/1",
-    "590.1/Mutter_116_M8_BT-440/1"
-   ],
-   "abstand_mm": 0.0,
-   "schnittvolumen_mm3": 0.0,
-   "art": "anlage"
-  },
-  {
-   "paar": [
-    "440.2/Schiene_Hauptschuetz_minus.b__HV250.minus/1",
-    "590.4/Schrumpfschlauch_Vorladewiderstand.b__Hauptschuetz_plus.b/1"
+    "590.1/Mutter_112_M8_BT-440/1"
    ],
    "abstand_mm": 0.0,
    "schnittvolumen_mm3": 0.0,
@@ -1596,7 +1452,7 @@
   {
    "paar": [
     "440.2/Schiene_Hauptschuetz_minus.b__HV250.minus/1",
-    "590.4/Schrumpfschlauch_Hauptschuetz_plus.b__HV250.plus/1"
+    "590.4/Schrumpfschlauch_Schmelzsicherung.b__HV40.plus/1"
    ],
    "abstand_mm": 0.0,
    "schnittvolumen_mm3": 0.0,
@@ -1613,8 +1469,8 @@
   },
   {
    "paar": [
-    "440.2/Schiene_Hauptschuetz_minus.b__HV250.minus/1",
-    "590.4/Schrumpfschlauch_Hauptschuetz_minus.b__HV40.minus/1"
+    "440.2/Schiene_Hauptschuetz_minus.b__HV40.minus/1",
+    "700.3/Vorladeschuetz/1"
    ],
    "abstand_mm": 0.0,
    "schnittvolumen_mm3": 0.0,
@@ -1623,61 +1479,7 @@
   {
    "paar": [
     "440.2/Schiene_Hauptschuetz_minus.b__HV40.minus/1",
-    "590.1/Mutter_114_M8_BT-440/1"
-   ],
-   "abstand_mm": 0.0,
-   "schnittvolumen_mm3": 0.0,
-   "art": "anlage"
-  },
-  {
-   "paar": [
-    "440.2/Schiene_Hauptschuetz_minus.b__HV40.minus/1",
-    "590.1/Mutter_116_M8_BT-440/1"
-   ],
-   "abstand_mm": 0.0,
-   "schnittvolumen_mm3": 0.0,
-   "art": "anlage"
-  },
-  {
-   "paar": [
-    "440.2/Schiene_Hauptschuetz_minus.b__HV40.minus/1",
-    "590.1/Mutter_117_M8_BT-440/1"
-   ],
-   "abstand_mm": 0.0,
-   "schnittvolumen_mm3": 0.0,
-   "art": "anlage"
-  },
-  {
-   "paar": [
-    "440.2/Schiene_Hauptschuetz_minus.b__HV40.minus/1",
-    "590.4/Schrumpfschlauch_Vorladewiderstand.b__Hauptschuetz_plus.b/1"
-   ],
-   "abstand_mm": 0.0,
-   "schnittvolumen_mm3": 0.0,
-   "art": "anlage"
-  },
-  {
-   "paar": [
-    "440.2/Schiene_Hauptschuetz_minus.b__HV40.minus/1",
-    "590.4/Schrumpfschlauch_Hauptschuetz_plus.b__Schmelzsicherung.a/1"
-   ],
-   "abstand_mm": 0.0,
-   "schnittvolumen_mm3": 0.0,
-   "art": "anlage"
-  },
-  {
-   "paar": [
-    "440.2/Schiene_Hauptschuetz_minus.b__HV40.minus/1",
-    "590.4/Schrumpfschlauch_Hauptschuetz_plus.b__HV250.plus/1"
-   ],
-   "abstand_mm": 0.0,
-   "schnittvolumen_mm3": 0.0,
-   "art": "anlage"
-  },
-  {
-   "paar": [
-    "440.2/Schiene_Hauptschuetz_minus.b__HV40.minus/1",
-    "590.4/Schrumpfschlauch_Hauptschuetz_minus.b__HV250.minus/1"
+    "590.1/Mutter_113_M8_BT-440/1"
    ],
    "abstand_mm": 0.0,
    "schnittvolumen_mm3": 0.0,
@@ -1704,7 +1506,7 @@
   {
    "paar": [
     "700.2/Hauptschuetz_plus/1",
-    "590.1/Mutter_104_M8_BT-440/1"
+    "590.1/Mutter_103_M8_BT-440/1"
    ],
    "abstand_mm": 0.0,
    "schnittvolumen_mm3": 0.0,
@@ -1713,7 +1515,7 @@
   {
    "paar": [
     "700.2/Hauptschuetz_plus/1",
-    "590.1/Mutter_105_M8_BT-440/1"
+    "590.1/Sechskant_122_M5_BT-711/1"
    ],
    "abstand_mm": 0.0,
    "schnittvolumen_mm3": 0.0,
@@ -1722,25 +1524,7 @@
   {
    "paar": [
     "700.2/Hauptschuetz_plus/1",
-    "590.1/Mutter_107_M8_BT-440/1"
-   ],
-   "abstand_mm": 0.0,
-   "schnittvolumen_mm3": 0.0,
-   "art": "anlage"
-  },
-  {
-   "paar": [
-    "700.2/Hauptschuetz_plus/1",
-    "590.1/Sechskant_126_M5_BT-711/1"
-   ],
-   "abstand_mm": 0.0,
-   "schnittvolumen_mm3": 0.0,
-   "art": "anlage"
-  },
-  {
-   "paar": [
-    "700.2/Hauptschuetz_plus/1",
-    "590.1/Sechskant_127_M5_BT-711/1"
+    "590.1/Sechskant_123_M5_BT-711/1"
    ],
    "abstand_mm": 0.0,
    "schnittvolumen_mm3": 0.0,
@@ -1749,7 +1533,7 @@
   {
    "paar": [
     "700.2/Hauptschuetz_minus/1",
-    "590.1/Mutter_113_M8_BT-440/1"
+    "590.1/Mutter_110_M8_BT-440/1"
    ],
    "abstand_mm": 0.0,
    "schnittvolumen_mm3": 0.0,
@@ -1758,7 +1542,7 @@
   {
    "paar": [
     "700.2/Hauptschuetz_minus/1",
-    "590.1/Mutter_114_M8_BT-440/1"
+    "590.1/Mutter_111_M8_BT-440/1"
    ],
    "abstand_mm": 0.0,
    "schnittvolumen_mm3": 0.0,
@@ -1767,7 +1551,7 @@
   {
    "paar": [
     "700.2/Hauptschuetz_minus/1",
-    "590.1/Mutter_116_M8_BT-440/1"
+    "590.1/Sechskant_124_M5_BT-711/1"
    ],
    "abstand_mm": 0.0,
    "schnittvolumen_mm3": 0.0,
@@ -1776,7 +1560,7 @@
   {
    "paar": [
     "700.2/Hauptschuetz_minus/1",
-    "590.1/Sechskant_128_M5_BT-711/1"
+    "590.1/Sechskant_125_M5_BT-711/1"
    ],
    "abstand_mm": 0.0,
    "schnittvolumen_mm3": 0.0,
@@ -1784,8 +1568,8 @@
   },
   {
    "paar": [
-    "700.2/Hauptschuetz_minus/1",
-    "590.1/Sechskant_129_M5_BT-711/1"
+    "700.3/Vorladeschuetz/1",
+    "590.1/Mutter_099_M8_BT-440/1"
    ],
    "abstand_mm": 0.0,
    "schnittvolumen_mm3": 0.0,
@@ -1803,6 +1587,15 @@
   {
    "paar": [
     "700.3/Vorladeschuetz/1",
+    "590.4/Schrumpfschlauch_Hauptschuetz_minus.b__HV40.minus/1"
+   ],
+   "abstand_mm": 0.0,
+   "schnittvolumen_mm3": 0.0,
+   "art": "anlage"
+  },
+  {
+   "paar": [
+    "700.3/Vorladewiderstand/1",
     "590.1/Mutter_101_M8_BT-440/1"
    ],
    "abstand_mm": 0.0,
@@ -1813,15 +1606,6 @@
    "paar": [
     "700.3/Vorladewiderstand/1",
     "590.1/Mutter_102_M8_BT-440/1"
-   ],
-   "abstand_mm": 0.0,
-   "schnittvolumen_mm3": 0.0,
-   "art": "anlage"
-  },
-  {
-   "paar": [
-    "700.3/Vorladewiderstand/1",
-    "590.1/Mutter_103_M8_BT-440/1"
    ],
    "abstand_mm": 0.0,
    "schnittvolumen_mm3": 0.0,
@@ -1847,8 +1631,8 @@
   },
   {
    "paar": [
-    "700.4/Pyrosicherung/1",
-    "590.1/Mutter_099_M8_BT-440/1"
+    "700.4/Schmelzsicherung/1",
+    "590.1/Mutter_104_M8_BT-440/1"
    ],
    "abstand_mm": 0.0,
    "schnittvolumen_mm3": 0.0,
@@ -1865,218 +1649,155 @@
   },
   {
    "paar": [
-    "700.4/Schmelzsicherung/1",
-    "590.1/Mutter_109_M8_BT-440/1"
-   ],
-   "abstand_mm": 0.0,
-   "schnittvolumen_mm3": 0.0,
-   "art": "anlage"
-  },
-  {
-   "paar": [
     "700.6/HV250/1",
-    "590.1/Mutter_108_M8_BT-440/1"
-   ],
-   "abstand_mm": 0.0,
-   "schnittvolumen_mm3": 0.0,
-   "art": "anlage"
-  },
-  {
-   "paar": [
-    "700.6/HV250/1",
-    "590.1/Mutter_115_M8_BT-440/1"
-   ],
-   "abstand_mm": 0.0,
-   "schnittvolumen_mm3": 0.0,
-   "art": "anlage"
-  },
-  {
-   "paar": [
-    "700.6/HV250/1",
-    "590.1/Linsenkopf_130_M5_BT-730/1"
-   ],
-   "abstand_mm": 0.0,
-   "schnittvolumen_mm3": 0.0,
-   "art": "anlage"
-  },
-  {
-   "paar": [
-    "700.6/HV250/1",
-    "590.1/Linsenkopf_131_M5_BT-730/1"
-   ],
-   "abstand_mm": 0.0,
-   "schnittvolumen_mm3": 0.0,
-   "art": "anlage"
-  },
-  {
-   "paar": [
-    "700.6/HV250/1",
-    "590.1/Linsenkopf_132_M5_BT-730/1"
-   ],
-   "abstand_mm": 0.0,
-   "schnittvolumen_mm3": 0.0,
-   "art": "anlage"
-  },
-  {
-   "paar": [
-    "700.6/HV250/1",
-    "590.1/Linsenkopf_133_M5_BT-730/1"
-   ],
-   "abstand_mm": 0.0,
-   "schnittvolumen_mm3": 0.0,
-   "art": "anlage"
-  },
-  {
-   "paar": [
-    "700.6/HV40/1",
-    "590.1/Mutter_110_M8_BT-440/1"
-   ],
-   "abstand_mm": 0.0,
-   "schnittvolumen_mm3": 0.0,
-   "art": "anlage"
-  },
-  {
-   "paar": [
-    "700.6/HV40/1",
-    "590.1/Mutter_117_M8_BT-440/1"
-   ],
-   "abstand_mm": 0.0,
-   "schnittvolumen_mm3": 0.0,
-   "art": "anlage"
-  },
-  {
-   "paar": [
-    "700.6/HV40/1",
-    "590.1/Linsenkopf_134_M4_BT-730/1"
-   ],
-   "abstand_mm": 0.0,
-   "schnittvolumen_mm3": 0.007,
-   "art": "anlage"
-  },
-  {
-   "paar": [
-    "700.6/HV40/1",
-    "590.1/Linsenkopf_135_M4_BT-730/1"
-   ],
-   "abstand_mm": 0.0,
-   "schnittvolumen_mm3": 0.007,
-   "art": "anlage"
-  },
-  {
-   "paar": [
-    "700.6/HV40/1",
-    "590.1/Linsenkopf_136_M4_BT-730/1"
-   ],
-   "abstand_mm": 0.0,
-   "schnittvolumen_mm3": 0.0,
-   "art": "anlage"
-  },
-  {
-   "paar": [
-    "700.6/HV40/1",
-    "590.1/Linsenkopf_137_M4_BT-730/1"
-   ],
-   "abstand_mm": 0.0,
-   "schnittvolumen_mm3": 0.0,
-   "art": "anlage"
-  },
-  {
-   "paar": [
-    "700.7/NV/1",
-    "590.1/Linsenkopf_138_M4_BT-740/1"
-   ],
-   "abstand_mm": 0.0,
-   "schnittvolumen_mm3": 0.0,
-   "art": "anlage"
-  },
-  {
-   "paar": [
-    "700.7/NV/1",
-    "590.1/Linsenkopf_139_M4_BT-740/1"
-   ],
-   "abstand_mm": 0.0,
-   "schnittvolumen_mm3": 0.0,
-   "art": "anlage"
-  },
-  {
-   "paar": [
-    "590.1/Mutter_097_M8_BT-440/1",
-    "590.1/Mutter_099_M8_BT-440/1"
-   ],
-   "abstand_mm": 0.0,
-   "schnittvolumen_mm3": 653.431,
-   "art": "durchdringung"
-  },
-  {
-   "paar": [
-    "590.1/Mutter_104_M8_BT-440/1",
     "590.1/Mutter_105_M8_BT-440/1"
    ],
    "abstand_mm": 0.0,
-   "schnittvolumen_mm3": 653.431,
-   "art": "durchdringung"
+   "schnittvolumen_mm3": 0.0,
+   "art": "anlage"
   },
   {
    "paar": [
-    "590.1/Mutter_104_M8_BT-440/1",
+    "700.6/HV250/1",
+    "590.1/Mutter_112_M8_BT-440/1"
+   ],
+   "abstand_mm": 0.0,
+   "schnittvolumen_mm3": 0.0,
+   "art": "anlage"
+  },
+  {
+   "paar": [
+    "700.6/HV250/1",
+    "590.1/Linsenkopf_126_M5_BT-730/1"
+   ],
+   "abstand_mm": 0.0,
+   "schnittvolumen_mm3": 0.0,
+   "art": "anlage"
+  },
+  {
+   "paar": [
+    "700.6/HV250/1",
+    "590.1/Linsenkopf_127_M5_BT-730/1"
+   ],
+   "abstand_mm": 0.0,
+   "schnittvolumen_mm3": 0.0,
+   "art": "anlage"
+  },
+  {
+   "paar": [
+    "700.6/HV250/1",
+    "590.1/Linsenkopf_128_M5_BT-730/1"
+   ],
+   "abstand_mm": 0.0,
+   "schnittvolumen_mm3": 0.0,
+   "art": "anlage"
+  },
+  {
+   "paar": [
+    "700.6/HV250/1",
+    "590.1/Linsenkopf_129_M5_BT-730/1"
+   ],
+   "abstand_mm": 0.0,
+   "schnittvolumen_mm3": 0.0,
+   "art": "anlage"
+  },
+  {
+   "paar": [
+    "700.6/HV40/1",
     "590.1/Mutter_107_M8_BT-440/1"
    ],
    "abstand_mm": 0.0,
-   "schnittvolumen_mm3": 653.431,
-   "art": "durchdringung"
+   "schnittvolumen_mm3": 0.0,
+   "art": "anlage"
   },
   {
    "paar": [
-    "590.1/Mutter_105_M8_BT-440/1",
-    "590.1/Mutter_107_M8_BT-440/1"
+    "700.6/HV40/1",
+    "590.1/Mutter_113_M8_BT-440/1"
    ],
    "abstand_mm": 0.0,
-   "schnittvolumen_mm3": 653.431,
-   "art": "durchdringung"
+   "schnittvolumen_mm3": 0.0,
+   "art": "anlage"
   },
   {
    "paar": [
-    "590.1/Mutter_114_M8_BT-440/1",
-    "590.1/Mutter_116_M8_BT-440/1"
+    "700.6/HV40/1",
+    "590.1/Linsenkopf_130_M4_BT-730/1"
    ],
    "abstand_mm": 0.0,
-   "schnittvolumen_mm3": 653.431,
+   "schnittvolumen_mm3": 0.007,
+   "art": "anlage"
+  },
+  {
+   "paar": [
+    "700.6/HV40/1",
+    "590.1/Linsenkopf_131_M4_BT-730/1"
+   ],
+   "abstand_mm": 0.0,
+   "schnittvolumen_mm3": 0.007,
+   "art": "anlage"
+  },
+  {
+   "paar": [
+    "700.6/HV40/1",
+    "590.1/Linsenkopf_132_M4_BT-730/1"
+   ],
+   "abstand_mm": 0.0,
+   "schnittvolumen_mm3": 0.0,
+   "art": "anlage"
+  },
+  {
+   "paar": [
+    "700.6/HV40/1",
+    "590.1/Linsenkopf_133_M4_BT-730/1"
+   ],
+   "abstand_mm": 0.0,
+   "schnittvolumen_mm3": 0.0,
+   "art": "anlage"
+  },
+  {
+   "paar": [
+    "700.7/NV/1",
+    "590.1/Linsenkopf_134_M4_BT-740/1"
+   ],
+   "abstand_mm": 0.0,
+   "schnittvolumen_mm3": 0.0,
+   "art": "anlage"
+  },
+  {
+   "paar": [
+    "700.7/NV/1",
+    "590.1/Linsenkopf_135_M4_BT-740/1"
+   ],
+   "abstand_mm": 0.0,
+   "schnittvolumen_mm3": 0.0,
+   "art": "anlage"
+  },
+  {
+   "paar": [
+    "590.4/Schrumpfschlauch_Pyrosicherung.b__Vorladeschuetz.a/1",
+    "590.4/Schrumpfschlauch_Vorladewiderstand.b__Hauptschuetz_plus.b/1"
+   ],
+   "abstand_mm": 0.0,
+   "schnittvolumen_mm3": 3.844,
    "art": "durchdringung"
   },
   {
    "paar": [
     "590.4/Schrumpfschlauch_Pyrosicherung.b__Vorladeschuetz.a/1",
-    "590.4/Schrumpfschlauch_Schmelzsicherung.b__HV40.plus/1"
-   ],
-   "abstand_mm": 0.0,
-   "schnittvolumen_mm3": 451.5,
-   "art": "durchdringung"
-  },
-  {
-   "paar": [
-    "590.4/Schrumpfschlauch_Vorladewiderstand.b__Hauptschuetz_plus.b/1",
     "590.4/Schrumpfschlauch_Hauptschuetz_plus.b__Schmelzsicherung.a/1"
    ],
    "abstand_mm": 0.0,
-   "schnittvolumen_mm3": 1550.66,
+   "schnittvolumen_mm3": 184.5,
    "art": "durchdringung"
   },
   {
    "paar": [
-    "590.4/Schrumpfschlauch_Vorladewiderstand.b__Hauptschuetz_plus.b/1",
-    "590.4/Schrumpfschlauch_Hauptschuetz_minus.b__HV250.minus/1"
+    "590.4/Schrumpfschlauch_Hauptschuetz_plus.b__Schmelzsicherung.a/1",
+    "590.4/Schrumpfschlauch_Schmelzsicherung.b__HV40.plus/1"
    ],
    "abstand_mm": 0.0,
-   "schnittvolumen_mm3": 1550.66,
-   "art": "durchdringung"
-  },
-  {
-   "paar": [
-    "590.4/Schrumpfschlauch_Vorladewiderstand.b__Hauptschuetz_plus.b/1",
-    "590.4/Schrumpfschlauch_Hauptschuetz_minus.b__HV40.minus/1"
-   ],
-   "abstand_mm": 0.0,
-   "schnittvolumen_mm3": 1550.66,
+   "schnittvolumen_mm3": 7.25,
    "art": "durchdringung"
   },
   {
@@ -2085,43 +1806,16 @@
     "590.4/Schrumpfschlauch_Hauptschuetz_minus.b__HV250.minus/1"
    ],
    "abstand_mm": 0.0,
-   "schnittvolumen_mm3": 2294.5,
+   "schnittvolumen_mm3": 39.188,
    "art": "durchdringung"
   },
   {
    "paar": [
-    "590.4/Schrumpfschlauch_Hauptschuetz_plus.b__Schmelzsicherung.a/1",
-    "590.4/Schrumpfschlauch_Hauptschuetz_minus.b__HV40.minus/1"
-   ],
-   "abstand_mm": 0.0,
-   "schnittvolumen_mm3": 2294.5,
-   "art": "durchdringung"
-  },
-  {
-   "paar": [
-    "590.4/Schrumpfschlauch_Hauptschuetz_plus.b__HV250.plus/1",
+    "590.4/Schrumpfschlauch_Schmelzsicherung.b__HV40.plus/1",
     "590.4/Schrumpfschlauch_Hauptschuetz_minus.b__HV250.minus/1"
    ],
    "abstand_mm": 0.0,
-   "schnittvolumen_mm3": 189.25,
-   "art": "durchdringung"
-  },
-  {
-   "paar": [
-    "590.4/Schrumpfschlauch_Hauptschuetz_plus.b__HV250.plus/1",
-    "590.4/Schrumpfschlauch_Hauptschuetz_minus.b__HV40.minus/1"
-   ],
-   "abstand_mm": 0.0,
-   "schnittvolumen_mm3": 189.25,
-   "art": "durchdringung"
-  },
-  {
-   "paar": [
-    "590.4/Schrumpfschlauch_Hauptschuetz_minus.b__HV250.minus/1",
-    "590.4/Schrumpfschlauch_Hauptschuetz_minus.b__HV40.minus/1"
-   ],
-   "abstand_mm": 0.0,
-   "schnittvolumen_mm3": 4038.98,
+   "schnittvolumen_mm3": 7.25,
    "art": "durchdringung"
   }
  ]

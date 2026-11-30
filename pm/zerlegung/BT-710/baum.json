@@ -1,5 +1,5 @@
 {
- "hinweis": "KI-generiert (Claude Sonnet 5.5, durchlauf3.py), Entwurf. Durchlauf 3: Normteile, BMS-Platine",
+ "hinweis": "KI-generiert (Claude Sonnet 5.5, durchlauf2.py), Entwurf. Durchlauf 2: Verbindungen",
  "wurzel": "BT-710",
  "knoten": [
   {
@@ -82,7 +82,7 @@
    "werkstoff": "Al",
    "norm": null,
    "groesse": "467.0 x 372.5 x 120.0 mm (Hüllquader)",
-   "masse_kg": 1.930062,
+   "masse_kg": 1.932741,
    "beleg": "cad:700.1/Schaltbox_Wanne/1",
    "verbindung": null,
    "fertigung": "Annahme: Druckguss"
@@ -126,8 +126,8 @@
    "einheit": "Stk",
    "werkstoff": "Cu",
    "norm": null,
-   "groesse": "38.5 x 54.0 x 109.0 mm (Hüllquader)",
-   "masse_kg": 0.097279,
+   "groesse": "27.5 x 43.0 x 109.0 mm (Hüllquader)",
+   "masse_kg": 0.09784,
    "beleg": "cad:440.2/Schiene_HV_ein_plus__Pyrosicherung.a/1",
    "verbindung": null,
    "fertigung": "Annahme: Stanz-Biegeteil (Biegung im CAD nicht modelliert)"
@@ -141,8 +141,8 @@
    "einheit": "Stk",
    "werkstoff": "Cu",
    "norm": null,
-   "groesse": "32.8 x 62.5 x 50.2 mm (Hüllquader)",
-   "masse_kg": 0.103905,
+   "groesse": "29.8 x 62.5 x 50.2 mm (Hüllquader)",
+   "masse_kg": 0.103866,
    "beleg": "cad:440.2/Schiene_Pyrosicherung.b__Hauptschuetz_plus.a/1",
    "verbindung": null,
    "fertigung": "Annahme: Stanz-Biegeteil (Biegung im CAD nicht modelliert)"
@@ -156,8 +156,8 @@
    "einheit": "Stk",
    "werkstoff": "Cu",
    "norm": null,
-   "groesse": "118.6 x 62.5 x 49.5 mm (Hüllquader)",
-   "masse_kg": 0.157077,
+   "groesse": "118.6 x 62.5 x 52.5 mm (Hüllquader)",
+   "masse_kg": 0.1609,
    "beleg": "cad:440.2/Schiene_Pyrosicherung.b__Vorladeschuetz.a/1",
    "verbindung": null,
    "fertigung": "Annahme: Stanz-Biegeteil (Biegung im CAD nicht modelliert)"
@@ -171,8 +171,8 @@
    "einheit": "Stk",
    "werkstoff": "Cu",
    "norm": null,
-   "groesse": "69.6 x 25.0 x 59.0 mm (Hüllquader)",
-   "masse_kg": 0.095562,
+   "groesse": "69.6 x 37.0 x 59.0 mm (Hüllquader)",
+   "masse_kg": 0.121239,
    "beleg": "cad:440.2/Schiene_Vorladeschuetz.b__Vorladewiderstand.a/1",
    "verbindung": null,
    "fertigung": "Annahme: Stanz-Biegeteil (Biegung im CAD nicht modelliert)"
@@ -186,8 +186,8 @@
    "einheit": "Stk",
    "werkstoff": "Cu",
    "norm": null,
-   "groesse": "191.3 x 25.0 x 59.0 mm (Hüllquader)",
-   "masse_kg": 0.18185,
+   "groesse": "191.3 x 37.0 x 59.0 mm (Hüllquader)",
+   "masse_kg": 0.207527,
    "beleg": "cad:440.2/Schiene_Vorladewiderstand.b__Hauptschuetz_plus.b/1",
    "verbindung": null,
    "fertigung": "Annahme: Stanz-Biegeteil (Biegung im CAD nicht modelliert)"
@@ -201,8 +201,8 @@
    "einheit": "Stk",
    "werkstoff": "Cu",
    "norm": null,
-   "groesse": "237.8 x 75.5 x 51.5 mm (Hüllquader)",
-   "masse_kg": 0.238735,
+   "groesse": "226.8 x 67.5 x 54.5 mm (Hüllquader)",
+   "masse_kg": 0.2428,
    "beleg": "cad:440.2/Schiene_Hauptschuetz_plus.b__Schmelzsicherung.a/1",
    "verbindung": null,
    "fertigung": "Annahme: Stanz-Biegeteil (Biegung im CAD nicht modelliert)"
@@ -216,8 +216,8 @@
    "einheit": "Stk",
    "werkstoff": "Cu",
    "norm": null,
-   "groesse": "104.2 x 58.0 x 50.2 mm (Hüllquader)",
-   "masse_kg": 0.131887,
+   "groesse": "93.2 x 53.0 x 56.2 mm (Hüllquader)",
+   "masse_kg": 0.142,
    "beleg": "cad:440.2/Schiene_Hauptschuetz_plus.b__HV250.plus/1",
    "verbindung": null,
    "fertigung": "Annahme: Stanz-Biegeteil (Biegung im CAD nicht modelliert)"
@@ -231,8 +231,8 @@
    "einheit": "Stk",
    "werkstoff": "Cu",
    "norm": null,
-   "groesse": "184.0 x 100.5 x 51.5 mm (Hüllquader)",
-   "masse_kg": 0.225046,
+   "groesse": "173.0 x 100.5 x 51.5 mm (Hüllquader)",
+   "masse_kg": 0.223951,
    "beleg": "cad:440.2/Schiene_Schmelzsicherung.b__HV40.plus/1",
    "verbindung": null,
    "fertigung": "Annahme: Stanz-Biegeteil (Biegung im CAD nicht modelliert)"
@@ -246,8 +246,8 @@
    "einheit": "Stk",
    "werkstoff": "Cu",
    "norm": null,
-   "groesse": "50.0 x 140.4 x 91.3 mm (Hüllquader)",
-   "masse_kg": 0.175365,
+   "groesse": "39.0 x 129.4 x 91.3 mm (Hüllquader)",
+   "masse_kg": 0.171652,
    "beleg": "cad:440.2/Schiene_HV_ein_minus__Shunt.a/1",
    "verbindung": null,
    "fertigung": "Annahme: Stanz-Biegeteil (Biegung im CAD nicht modelliert)"
@@ -262,7 +262,7 @@
    "werkstoff": "Cu",
    "norm": null,
    "groesse": "291.2 x 153.6 x 50.2 mm (Hüllquader)",
-   "masse_kg": 0.326935,
+   "masse_kg": 0.324996,
    "beleg": "cad:440.2/Schiene_Shunt.b__Hauptschuetz_minus.a/1",
    "verbindung": null,
    "fertigung": "Annahme: Stanz-Biegeteil (Biegung im CAD nicht modelliert)"
@@ -276,8 +276,8 @@
    "einheit": "Stk",
    "werkstoff": "Cu",
    "norm": null,
-   "groesse": "350.7 x 93.0 x 50.2 mm (Hüllquader)",
-   "masse_kg": 0.321048,
+   "groesse": "339.7 x 82.0 x 50.2 mm (Hüllquader)",
+   "masse_kg": 0.319066,
    "beleg": "cad:440.2/Schiene_Hauptschuetz_minus.b__HV250.minus/1",
    "verbindung": null,
    "fertigung": "Annahme: Stanz-Biegeteil (Biegung im CAD nicht modelliert)"
@@ -291,8 +291,8 @@
    "einheit": "Stk",
    "werkstoff": "Cu",
    "norm": null,
-   "groesse": "350.7 x 29.6 x 50.2 mm (Hüllquader)",
-   "masse_kg": 0.284051,
+   "groesse": "339.7 x 25.0 x 50.2 mm (Hüllquader)",
+   "masse_kg": 0.287001,
    "beleg": "cad:440.2/Schiene_Hauptschuetz_minus.b__HV40.minus/1",
    "verbindung": null,
    "fertigung": "Annahme: Stanz-Biegeteil (Biegung im CAD nicht modelliert)"
@@ -533,7 +533,7 @@
    "werkstoff": "EPDM",
    "norm": null,
    "groesse": "466.0 x 371.5 x 3.0 mm (Hüllquader)",
-   "masse_kg": 0.017212,
+   "masse_kg": 0.017123,
    "beleg": "cad:580.1/Dichtung_Schaltbox/1",
    "verbindung": null,
    "fertigung": "Annahme: Formdichtung EPDM (R1, Opus)",
@@ -1036,7 +1036,7 @@
    "id": "590.1/Mutter_099_M8_BT-440/1",
    "name": "Mutter_099_M8_BT-440",
    "art": "normteil",
-   "eltern": "V38",
+   "eltern": "V40",
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": "Stahl",
@@ -1053,7 +1053,7 @@
    "id": "590.1/Mutter_100_M8_BT-440/1",
    "name": "Mutter_100_M8_BT-440",
    "art": "normteil",
-   "eltern": "V40",
+   "eltern": "V41",
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": "Stahl",
@@ -1070,7 +1070,7 @@
    "id": "590.1/Mutter_101_M8_BT-440/1",
    "name": "Mutter_101_M8_BT-440",
    "art": "normteil",
-   "eltern": "V41",
+   "eltern": "V42",
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": "Stahl",
@@ -1087,7 +1087,7 @@
    "id": "590.1/Mutter_102_M8_BT-440/1",
    "name": "Mutter_102_M8_BT-440",
    "art": "normteil",
-   "eltern": "V42",
+   "eltern": "V43",
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": "Stahl",
@@ -1104,7 +1104,7 @@
    "id": "590.1/Mutter_103_M8_BT-440/1",
    "name": "Mutter_103_M8_BT-440",
    "art": "normteil",
-   "eltern": "V43",
+   "eltern": "V44",
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": "Stahl",
@@ -1121,7 +1121,7 @@
    "id": "590.1/Mutter_104_M8_BT-440/1",
    "name": "Mutter_104_M8_BT-440",
    "art": "normteil",
-   "eltern": "V44",
+   "eltern": "V45",
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": "Stahl",
@@ -1138,7 +1138,7 @@
    "id": "590.1/Mutter_105_M8_BT-440/1",
    "name": "Mutter_105_M8_BT-440",
    "art": "normteil",
-   "eltern": "V44",
+   "eltern": "V46",
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": "Stahl",
@@ -1155,7 +1155,7 @@
    "id": "590.1/Mutter_106_M8_BT-440/1",
    "name": "Mutter_106_M8_BT-440",
    "art": "normteil",
-   "eltern": "V45",
+   "eltern": "V47",
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": "Stahl",
@@ -1172,7 +1172,7 @@
    "id": "590.1/Mutter_107_M8_BT-440/1",
    "name": "Mutter_107_M8_BT-440",
    "art": "normteil",
-   "eltern": "V44",
+   "eltern": "V48",
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": "Stahl",
@@ -1189,7 +1189,7 @@
    "id": "590.1/Mutter_108_M8_BT-440/1",
    "name": "Mutter_108_M8_BT-440",
    "art": "normteil",
-   "eltern": "V46",
+   "eltern": "V49",
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": "Stahl",
@@ -1206,7 +1206,7 @@
    "id": "590.1/Mutter_109_M8_BT-440/1",
    "name": "Mutter_109_M8_BT-440",
    "art": "normteil",
-   "eltern": "V47",
+   "eltern": "V50",
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": "Stahl",
@@ -1223,7 +1223,7 @@
    "id": "590.1/Mutter_110_M8_BT-440/1",
    "name": "Mutter_110_M8_BT-440",
    "art": "normteil",
-   "eltern": "V48",
+   "eltern": "V51",
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": "Stahl",
@@ -1240,7 +1240,7 @@
    "id": "590.1/Mutter_111_M8_BT-440/1",
    "name": "Mutter_111_M8_BT-440",
    "art": "normteil",
-   "eltern": "V49",
+   "eltern": "V52",
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": "Stahl",
@@ -1257,7 +1257,7 @@
    "id": "590.1/Mutter_112_M8_BT-440/1",
    "name": "Mutter_112_M8_BT-440",
    "art": "normteil",
-   "eltern": "V50",
+   "eltern": "V53",
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": "Stahl",
@@ -1274,7 +1274,7 @@
    "id": "590.1/Mutter_113_M8_BT-440/1",
    "name": "Mutter_113_M8_BT-440",
    "art": "normteil",
-   "eltern": "V51",
+   "eltern": "V54",
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": "Stahl",
@@ -1288,76 +1288,8 @@
    "hinweis": "D3: Norm und Maße aus normteile.py/annahmen_g5.json (Annahme Sonnet G5.4, bestätigt Opus); Festigkeit ohne Akte: Annahme (R11)"
   },
   {
-   "id": "590.1/Mutter_114_M8_BT-440/1",
-   "name": "Mutter_114_M8_BT-440",
-   "art": "normteil",
-   "eltern": "V52",
-   "menge": 1,
-   "einheit": "Stk",
-   "werkstoff": "Stahl",
-   "norm": "ISO 4032 (Normmaß aus annahmen_g5.json)",
-   "groesse": "M8, Höhe m 6.8 mm (CAD-Hüllquader 6.8)",
-   "masse_kg": 0.005129,
-   "beleg": "cad:590.1/Mutter_114_M8_BT-440/1",
-   "verbindung": null,
-   "bezeichnung": "ISO 4032 M8 (Sechskantmutter)",
-   "festigkeit": "Annahme (Mutterklasse offen)",
-   "hinweis": "D3: Norm und Maße aus normteile.py/annahmen_g5.json (Annahme Sonnet G5.4, bestätigt Opus); Festigkeit ohne Akte: Annahme (R11)"
-  },
-  {
-   "id": "590.1/Mutter_115_M8_BT-440/1",
-   "name": "Mutter_115_M8_BT-440",
-   "art": "normteil",
-   "eltern": "V53",
-   "menge": 1,
-   "einheit": "Stk",
-   "werkstoff": "Stahl",
-   "norm": "ISO 4032 (Normmaß aus annahmen_g5.json)",
-   "groesse": "M8, Höhe m 6.8 mm (CAD-Hüllquader 6.8)",
-   "masse_kg": 0.005129,
-   "beleg": "cad:590.1/Mutter_115_M8_BT-440/1",
-   "verbindung": null,
-   "bezeichnung": "ISO 4032 M8 (Sechskantmutter)",
-   "festigkeit": "Annahme (Mutterklasse offen)",
-   "hinweis": "D3: Norm und Maße aus normteile.py/annahmen_g5.json (Annahme Sonnet G5.4, bestätigt Opus); Festigkeit ohne Akte: Annahme (R11)"
-  },
-  {
-   "id": "590.1/Mutter_116_M8_BT-440/1",
-   "name": "Mutter_116_M8_BT-440",
-   "art": "normteil",
-   "eltern": "V52",
-   "menge": 1,
-   "einheit": "Stk",
-   "werkstoff": "Stahl",
-   "norm": "ISO 4032 (Normmaß aus annahmen_g5.json)",
-   "groesse": "M8, Höhe m 6.8 mm (CAD-Hüllquader 6.8)",
-   "masse_kg": 0.005129,
-   "beleg": "cad:590.1/Mutter_116_M8_BT-440/1",
-   "verbindung": null,
-   "bezeichnung": "ISO 4032 M8 (Sechskantmutter)",
-   "festigkeit": "Annahme (Mutterklasse offen)",
-   "hinweis": "D3: Norm und Maße aus normteile.py/annahmen_g5.json (Annahme Sonnet G5.4, bestätigt Opus); Festigkeit ohne Akte: Annahme (R11)"
-  },
-  {
-   "id": "590.1/Mutter_117_M8_BT-440/1",
-   "name": "Mutter_117_M8_BT-440",
-   "art": "normteil",
-   "eltern": "V54",
-   "menge": 1,
-   "einheit": "Stk",
-   "werkstoff": "Stahl",
-   "norm": "ISO 4032 (Normmaß aus annahmen_g5.json)",
-   "groesse": "M8, Höhe m 6.8 mm (CAD-Hüllquader 6.8)",
-   "masse_kg": 0.005129,
-   "beleg": "cad:590.1/Mutter_117_M8_BT-440/1",
-   "verbindung": null,
-   "bezeichnung": "ISO 4032 M8 (Sechskantmutter)",
-   "festigkeit": "Annahme (Mutterklasse offen)",
-   "hinweis": "D3: Norm und Maße aus normteile.py/annahmen_g5.json (Annahme Sonnet G5.4, bestätigt Opus); Festigkeit ohne Akte: Annahme (R11)"
-  },
-  {
-   "id": "590.1/Sechskant_126_M5_BT-711/1",
-   "name": "Sechskant_126_M5_BT-711",
+   "id": "590.1/Sechskant_122_M5_BT-711/1",
+   "name": "Sechskant_122_M5_BT-711",
    "art": "normteil",
    "eltern": "V55",
    "menge": 1,
@@ -1366,15 +1298,15 @@
    "norm": "ISO 4017 (Normmaß aus annahmen_g5.json)",
    "groesse": "M5 × 4 mm, Kopfhöhe k 3.5 mm (CAD-Hüllquader 7.50)",
    "masse_kg": 0.002139,
-   "beleg": "cad:590.1/Sechskant_126_M5_BT-711/1",
+   "beleg": "cad:590.1/Sechskant_122_M5_BT-711/1",
    "verbindung": null,
    "bezeichnung": "ISO 4017 M5×4 (Sechskant)",
    "festigkeit": "Annahme 8.8",
    "hinweis": "D3: Norm und Maße aus normteile.py/annahmen_g5.json (Annahme Sonnet G5.4, bestätigt Opus); Festigkeit ohne Akte: Annahme (R11)"
   },
   {
-   "id": "590.1/Sechskant_127_M5_BT-711/1",
-   "name": "Sechskant_127_M5_BT-711",
+   "id": "590.1/Sechskant_123_M5_BT-711/1",
+   "name": "Sechskant_123_M5_BT-711",
    "art": "normteil",
    "eltern": "V56",
    "menge": 1,
@@ -1383,15 +1315,15 @@
    "norm": "ISO 4017 (Normmaß aus annahmen_g5.json)",
    "groesse": "M5 × 4 mm, Kopfhöhe k 3.5 mm (CAD-Hüllquader 7.50)",
    "masse_kg": 0.002139,
-   "beleg": "cad:590.1/Sechskant_127_M5_BT-711/1",
+   "beleg": "cad:590.1/Sechskant_123_M5_BT-711/1",
    "verbindung": null,
    "bezeichnung": "ISO 4017 M5×4 (Sechskant)",
    "festigkeit": "Annahme 8.8",
    "hinweis": "D3: Norm und Maße aus normteile.py/annahmen_g5.json (Annahme Sonnet G5.4, bestätigt Opus); Festigkeit ohne Akte: Annahme (R11)"
   },
   {
-   "id": "590.1/Sechskant_128_M5_BT-711/1",
-   "name": "Sechskant_128_M5_BT-711",
+   "id": "590.1/Sechskant_124_M5_BT-711/1",
+   "name": "Sechskant_124_M5_BT-711",
    "art": "normteil",
    "eltern": "V57",
    "menge": 1,
@@ -1400,15 +1332,15 @@
    "norm": "ISO 4017 (Normmaß aus annahmen_g5.json)",
    "groesse": "M5 × 4 mm, Kopfhöhe k 3.5 mm (CAD-Hüllquader 7.50)",
    "masse_kg": 0.002139,
-   "beleg": "cad:590.1/Sechskant_128_M5_BT-711/1",
+   "beleg": "cad:590.1/Sechskant_124_M5_BT-711/1",
    "verbindung": null,
    "bezeichnung": "ISO 4017 M5×4 (Sechskant)",
    "festigkeit": "Annahme 8.8",
    "hinweis": "D3: Norm und Maße aus normteile.py/annahmen_g5.json (Annahme Sonnet G5.4, bestätigt Opus); Festigkeit ohne Akte: Annahme (R11)"
   },
   {
-   "id": "590.1/Sechskant_129_M5_BT-711/1",
-   "name": "Sechskant_129_M5_BT-711",
+   "id": "590.1/Sechskant_125_M5_BT-711/1",
+   "name": "Sechskant_125_M5_BT-711",
    "art": "normteil",
    "eltern": "V58",
    "menge": 1,
@@ -1417,15 +1349,15 @@
    "norm": "ISO 4017 (Normmaß aus annahmen_g5.json)",
    "groesse": "M5 × 4 mm, Kopfhöhe k 3.5 mm (CAD-Hüllquader 7.50)",
    "masse_kg": 0.002139,
-   "beleg": "cad:590.1/Sechskant_129_M5_BT-711/1",
+   "beleg": "cad:590.1/Sechskant_125_M5_BT-711/1",
    "verbindung": null,
    "bezeichnung": "ISO 4017 M5×4 (Sechskant)",
    "festigkeit": "Annahme 8.8",
    "hinweis": "D3: Norm und Maße aus normteile.py/annahmen_g5.json (Annahme Sonnet G5.4, bestätigt Opus); Festigkeit ohne Akte: Annahme (R11)"
   },
   {
-   "id": "590.1/Linsenkopf_130_M5_BT-730/1",
-   "name": "Linsenkopf_130_M5_BT-730",
+   "id": "590.1/Linsenkopf_126_M5_BT-730/1",
+   "name": "Linsenkopf_126_M5_BT-730",
    "art": "normteil",
    "eltern": "V27",
    "menge": 1,
@@ -1434,15 +1366,15 @@
    "norm": "ISO 7380 (Normmaß aus annahmen_g5.json)",
    "groesse": "M5 × 9,8 mm, Kopfhöhe k 2.75 mm (CAD-Hüllquader 12.55)",
    "masse_kg": 0.00251,
-   "beleg": "cad:590.1/Linsenkopf_130_M5_BT-730/1",
+   "beleg": "cad:590.1/Linsenkopf_126_M5_BT-730/1",
    "verbindung": null,
    "bezeichnung": "ISO 7380 M5×9,8 (Linsenkopf)",
    "festigkeit": "Annahme 8.8",
    "hinweis": "D3: Norm und Maße aus normteile.py/annahmen_g5.json (Annahme Sonnet G5.4, bestätigt Opus); Festigkeit ohne Akte: Annahme (R11); Länge aus CAD kein ganzzahliger Wert (R12)"
   },
   {
-   "id": "590.1/Linsenkopf_131_M5_BT-730/1",
-   "name": "Linsenkopf_131_M5_BT-730",
+   "id": "590.1/Linsenkopf_127_M5_BT-730/1",
+   "name": "Linsenkopf_127_M5_BT-730",
    "art": "normteil",
    "eltern": "V28",
    "menge": 1,
@@ -1451,15 +1383,15 @@
    "norm": "ISO 7380 (Normmaß aus annahmen_g5.json)",
    "groesse": "M5 × 9,8 mm, Kopfhöhe k 2.75 mm (CAD-Hüllquader 12.55)",
    "masse_kg": 0.00251,
-   "beleg": "cad:590.1/Linsenkopf_131_M5_BT-730/1",
+   "beleg": "cad:590.1/Linsenkopf_127_M5_BT-730/1",
    "verbindung": null,
    "bezeichnung": "ISO 7380 M5×9,8 (Linsenkopf)",
    "festigkeit": "Annahme 8.8",
    "hinweis": "D3: Norm und Maße aus normteile.py/annahmen_g5.json (Annahme Sonnet G5.4, bestätigt Opus); Festigkeit ohne Akte: Annahme (R11); Länge aus CAD kein ganzzahliger Wert (R12)"
   },
   {
-   "id": "590.1/Linsenkopf_132_M5_BT-730/1",
-   "name": "Linsenkopf_132_M5_BT-730",
+   "id": "590.1/Linsenkopf_128_M5_BT-730/1",
+   "name": "Linsenkopf_128_M5_BT-730",
    "art": "normteil",
    "eltern": "V29",
    "menge": 1,
@@ -1468,15 +1400,15 @@
    "norm": "ISO 7380 (Normmaß aus annahmen_g5.json)",
    "groesse": "M5 × 9,8 mm, Kopfhöhe k 2.75 mm (CAD-Hüllquader 12.55)",
    "masse_kg": 0.00251,
-   "beleg": "cad:590.1/Linsenkopf_132_M5_BT-730/1",
+   "beleg": "cad:590.1/Linsenkopf_128_M5_BT-730/1",
    "verbindung": null,
    "bezeichnung": "ISO 7380 M5×9,8 (Linsenkopf)",
    "festigkeit": "Annahme 8.8",
    "hinweis": "D3: Norm und Maße aus normteile.py/annahmen_g5.json (Annahme Sonnet G5.4, bestätigt Opus); Festigkeit ohne Akte: Annahme (R11); Länge aus CAD kein ganzzahliger Wert (R12)"
   },
   {
-   "id": "590.1/Linsenkopf_133_M5_BT-730/1",
-   "name": "Linsenkopf_133_M5_BT-730",
+   "id": "590.1/Linsenkopf_129_M5_BT-730/1",
+   "name": "Linsenkopf_129_M5_BT-730",
    "art": "normteil",
    "eltern": "V30",
    "menge": 1,
@@ -1485,15 +1417,15 @@
    "norm": "ISO 7380 (Normmaß aus annahmen_g5.json)",
    "groesse": "M5 × 9,8 mm, Kopfhöhe k 2.75 mm (CAD-Hüllquader 12.55)",
    "masse_kg": 0.00251,
-   "beleg": "cad:590.1/Linsenkopf_133_M5_BT-730/1",
+   "beleg": "cad:590.1/Linsenkopf_129_M5_BT-730/1",
    "verbindung": null,
    "bezeichnung": "ISO 7380 M5×9,8 (Linsenkopf)",
    "festigkeit": "Annahme 8.8",
    "hinweis": "D3: Norm und Maße aus normteile.py/annahmen_g5.json (Annahme Sonnet G5.4, bestätigt Opus); Festigkeit ohne Akte: Annahme (R11); Länge aus CAD kein ganzzahliger Wert (R12)"
   },
   {
-   "id": "590.1/Linsenkopf_134_M4_BT-730/1",
-   "name": "Linsenkopf_134_M4_BT-730",
+   "id": "590.1/Linsenkopf_130_M4_BT-730/1",
+   "name": "Linsenkopf_130_M4_BT-730",
    "art": "normteil",
    "eltern": "V31",
    "menge": 1,
@@ -1502,15 +1434,15 @@
    "norm": "ISO 7380 (Normmaß aus annahmen_g5.json)",
    "groesse": "M4 × 7,8 mm, Kopfhöhe k 2.2 mm (CAD-Hüllquader 10.00)",
    "masse_kg": 0.001281,
-   "beleg": "cad:590.1/Linsenkopf_134_M4_BT-730/1",
+   "beleg": "cad:590.1/Linsenkopf_130_M4_BT-730/1",
    "verbindung": null,
    "bezeichnung": "ISO 7380 M4×7,8 (Linsenkopf)",
    "festigkeit": "Annahme 8.8",
    "hinweis": "D3: Norm und Maße aus normteile.py/annahmen_g5.json (Annahme Sonnet G5.4, bestätigt Opus); Festigkeit ohne Akte: Annahme (R11); Länge aus CAD kein ganzzahliger Wert (R12)"
   },
   {
-   "id": "590.1/Linsenkopf_135_M4_BT-730/1",
-   "name": "Linsenkopf_135_M4_BT-730",
+   "id": "590.1/Linsenkopf_131_M4_BT-730/1",
+   "name": "Linsenkopf_131_M4_BT-730",
    "art": "normteil",
    "eltern": "V32",
    "menge": 1,
@@ -1519,15 +1451,15 @@
    "norm": "ISO 7380 (Normmaß aus annahmen_g5.json)",
    "groesse": "M4 × 7,8 mm, Kopfhöhe k 2.2 mm (CAD-Hüllquader 10.00)",
    "masse_kg": 0.001281,
-   "beleg": "cad:590.1/Linsenkopf_135_M4_BT-730/1",
+   "beleg": "cad:590.1/Linsenkopf_131_M4_BT-730/1",
    "verbindung": null,
    "bezeichnung": "ISO 7380 M4×7,8 (Linsenkopf)",
    "festigkeit": "Annahme 8.8",
    "hinweis": "D3: Norm und Maße aus normteile.py/annahmen_g5.json (Annahme Sonnet G5.4, bestätigt Opus); Festigkeit ohne Akte: Annahme (R11); Länge aus CAD kein ganzzahliger Wert (R12)"
   },
   {
-   "id": "590.1/Linsenkopf_136_M4_BT-730/1",
-   "name": "Linsenkopf_136_M4_BT-730",
+   "id": "590.1/Linsenkopf_132_M4_BT-730/1",
+   "name": "Linsenkopf_132_M4_BT-730",
    "art": "normteil",
    "eltern": "V33",
    "menge": 1,
@@ -1536,15 +1468,15 @@
    "norm": "ISO 7380 (Normmaß aus annahmen_g5.json)",
    "groesse": "M4 × 7,8 mm, Kopfhöhe k 2.2 mm (CAD-Hüllquader 10.00)",
    "masse_kg": 0.001281,
-   "beleg": "cad:590.1/Linsenkopf_136_M4_BT-730/1",
+   "beleg": "cad:590.1/Linsenkopf_132_M4_BT-730/1",
    "verbindung": null,
    "bezeichnung": "ISO 7380 M4×7,8 (Linsenkopf)",
    "festigkeit": "Annahme 8.8",
    "hinweis": "D3: Norm und Maße aus normteile.py/annahmen_g5.json (Annahme Sonnet G5.4, bestätigt Opus); Festigkeit ohne Akte: Annahme (R11); Länge aus CAD kein ganzzahliger Wert (R12)"
   },
   {
-   "id": "590.1/Linsenkopf_137_M4_BT-730/1",
-   "name": "Linsenkopf_137_M4_BT-730",
+   "id": "590.1/Linsenkopf_133_M4_BT-730/1",
+   "name": "Linsenkopf_133_M4_BT-730",
    "art": "normteil",
    "eltern": "V34",
    "menge": 1,
@@ -1553,15 +1485,15 @@
    "norm": "ISO 7380 (Normmaß aus annahmen_g5.json)",
    "groesse": "M4 × 7,8 mm, Kopfhöhe k 2.2 mm (CAD-Hüllquader 10.00)",
    "masse_kg": 0.001281,
-   "beleg": "cad:590.1/Linsenkopf_137_M4_BT-730/1",
+   "beleg": "cad:590.1/Linsenkopf_133_M4_BT-730/1",
    "verbindung": null,
    "bezeichnung": "ISO 7380 M4×7,8 (Linsenkopf)",
    "festigkeit": "Annahme 8.8",
    "hinweis": "D3: Norm und Maße aus normteile.py/annahmen_g5.json (Annahme Sonnet G5.4, bestätigt Opus); Festigkeit ohne Akte: Annahme (R11); Länge aus CAD kein ganzzahliger Wert (R12)"
   },
   {
-   "id": "590.1/Linsenkopf_138_M4_BT-740/1",
-   "name": "Linsenkopf_138_M4_BT-740",
+   "id": "590.1/Linsenkopf_134_M4_BT-740/1",
+   "name": "Linsenkopf_134_M4_BT-740",
    "art": "normteil",
    "eltern": "V35",
    "menge": 1,
@@ -1570,15 +1502,15 @@
    "norm": "ISO 7380 (Normmaß aus annahmen_g5.json)",
    "groesse": "M4 × 6,8 mm, Kopfhöhe k 2.2 mm (CAD-Hüllquader 9.00)",
    "masse_kg": 0.001183,
-   "beleg": "cad:590.1/Linsenkopf_138_M4_BT-740/1",
+   "beleg": "cad:590.1/Linsenkopf_134_M4_BT-740/1",
    "verbindung": null,
    "bezeichnung": "ISO 7380 M4×6,8 (Linsenkopf)",
    "festigkeit": "Annahme 8.8",
    "hinweis": "D3: Norm und Maße aus normteile.py/annahmen_g5.json (Annahme Sonnet G5.4, bestätigt Opus); Festigkeit ohne Akte: Annahme (R11); Länge aus CAD kein ganzzahliger Wert (R12)"
   },
   {
-   "id": "590.1/Linsenkopf_139_M4_BT-740/1",
-   "name": "Linsenkopf_139_M4_BT-740",
+   "id": "590.1/Linsenkopf_135_M4_BT-740/1",
+   "name": "Linsenkopf_135_M4_BT-740",
    "art": "normteil",
    "eltern": "V36",
    "menge": 1,
@@ -1587,7 +1519,7 @@
    "norm": "ISO 7380 (Normmaß aus annahmen_g5.json)",
    "groesse": "M4 × 6,8 mm, Kopfhöhe k 2.2 mm (CAD-Hüllquader 9.00)",
    "masse_kg": 0.001183,
-   "beleg": "cad:590.1/Linsenkopf_139_M4_BT-740/1",
+   "beleg": "cad:590.1/Linsenkopf_135_M4_BT-740/1",
    "verbindung": null,
    "bezeichnung": "ISO 7380 M4×6,8 (Linsenkopf)",
    "festigkeit": "Annahme 8.8",
@@ -1601,12 +1533,12 @@
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": "Cu",
-   "norm": "DIN 46235 (Datenblatt Pfisterer M8 50 mm², A_g5_kabelschuh_m8_50_mm)",
+   "norm": "DIN 46235 (Annahme, Maß in D3 prüfen)",
    "groesse": "M8, 50 mm²; CAD-Hüllquader 20 x 44 x 20 mm, CAD-Loch 8 mm; Datenblatt L 51, B 22, Hülse Ø10, Loch 8.4",
    "masse_kg": 0.084595,
    "beleg": "cad:590.2/Kabelschuh_Plus_Box/1",
    "verbindung": null,
-   "hinweis": "D3: Loch Datenblatt 8,4 mm trägt M8-Bolzen; CAD-Kabelschuh kleiner als Datenblatt (R13), Variante LFP 50 mm² (ENT-100)",
+   "hinweis": "R2 entschieden: normteil (Opus)",
    "bezeichnung": "DIN 46235 Rohrkabelschuh M8 50 mm²"
   },
   {
@@ -1617,12 +1549,12 @@
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": "Cu",
-   "norm": "DIN 46235 (Datenblatt Pfisterer M8 50 mm², A_g5_kabelschuh_m8_50_mm)",
+   "norm": "DIN 46235 (Annahme, Maß in D3 prüfen)",
    "groesse": "M8, 50 mm²; CAD-Hüllquader 20 x 44 x 20 mm, CAD-Loch 8 mm; Datenblatt L 51, B 22, Hülse Ø10, Loch 8.4",
    "masse_kg": 0.084595,
    "beleg": "cad:590.2/Kabelschuh_Minus_Box/1",
    "verbindung": null,
-   "hinweis": "D3: Loch Datenblatt 8,4 mm trägt M8-Bolzen; CAD-Kabelschuh kleiner als Datenblatt (R13), Variante LFP 50 mm² (ENT-100)",
+   "hinweis": "R2 entschieden: normteil (Opus)",
    "bezeichnung": "DIN 46235 Rohrkabelschuh M8 50 mm²"
   },
   {
@@ -1634,8 +1566,8 @@
    "einheit": "mm",
    "werkstoff": "Kunststoff",
    "norm": null,
-   "groesse": "37.6 x 26.0 x 3.5 mm (Hüllquader)",
-   "masse_kg": 0.000655,
+   "groesse": "48.6 x 26.0 x 3.5 mm (Hüllquader)",
+   "masse_kg": 0.000666,
    "beleg": "cad:590.4/Schrumpfschlauch_Pyrosicherung.b__Vorladeschuetz.a/1",
    "verbindung": null,
    "hinweis": "Länge = größte Hüllquaderkante, Näherung (Annahme)"
@@ -1649,8 +1581,8 @@
    "einheit": "mm",
    "werkstoff": "Kunststoff",
    "norm": null,
-   "groesse": "99.3 x 26.0 x 3.5 mm (Hüllquader)",
-   "masse_kg": 0.001861,
+   "groesse": "121.3 x 26.0 x 3.5 mm (Hüllquader)",
+   "masse_kg": 0.00186,
    "beleg": "cad:590.4/Schrumpfschlauch_Vorladewiderstand.b__Hauptschuetz_plus.b/1",
    "verbindung": null,
    "hinweis": "Länge = größte Hüllquaderkante, Näherung (Annahme)"
@@ -1664,8 +1596,8 @@
    "einheit": "mm",
    "werkstoff": "Kunststoff",
    "norm": null,
-   "groesse": "145.8 x 26.0 x 3.5 mm (Hüllquader)",
-   "masse_kg": 0.002753,
+   "groesse": "156.8 x 26.0 x 3.5 mm (Hüllquader)",
+   "masse_kg": 0.002919,
    "beleg": "cad:590.4/Schrumpfschlauch_Hauptschuetz_plus.b__Schmelzsicherung.a/1",
    "verbindung": null,
    "hinweis": "Länge = größte Hüllquaderkante, Näherung (Annahme)"
@@ -1679,8 +1611,8 @@
    "einheit": "mm",
    "werkstoff": "Kunststoff",
    "norm": null,
-   "groesse": "12.2 x 26.0 x 3.5 mm (Hüllquader)",
-   "masse_kg": 0.000227,
+   "groesse": "23.2 x 26.0 x 3.5 mm (Hüllquader)",
+   "masse_kg": 0.000446,
    "beleg": "cad:590.4/Schrumpfschlauch_Hauptschuetz_plus.b__HV250.plus/1",
    "verbindung": null,
    "hinweis": "Länge = größte Hüllquaderkante, Näherung (Annahme)"
@@ -1694,8 +1626,8 @@
    "einheit": "mm",
    "werkstoff": "Kunststoff",
    "norm": null,
-   "groesse": "103.0 x 26.0 x 3.5 mm (Hüllquader)",
-   "masse_kg": 0.001771,
+   "groesse": "29.0 x 26.0 x 3.5 mm (Hüllquader)",
+   "masse_kg": 1.5e-05,
    "beleg": "cad:590.4/Schrumpfschlauch_Schmelzsicherung.b__HV40.plus/1",
    "verbindung": null,
    "hinweis": "Länge = größte Hüllquaderkante, Näherung (Annahme)"
@@ -1709,8 +1641,8 @@
    "einheit": "mm",
    "werkstoff": "Kunststoff",
    "norm": null,
-   "groesse": "26.0 x 48.4 x 3.5 mm (Hüllquader)",
-   "masse_kg": 0.000929,
+   "groesse": "26.0 x 59.4 x 3.5 mm (Hüllquader)",
+   "masse_kg": 0.00114,
    "beleg": "cad:590.4/Schrumpfschlauch_HV_ein_minus__Shunt.a/1",
    "verbindung": null,
    "hinweis": "Länge = größte Hüllquaderkante, Näherung (Annahme)"
@@ -1724,8 +1656,8 @@
    "einheit": "mm",
    "werkstoff": "Kunststoff",
    "norm": null,
-   "groesse": "174.2 x 26.0 x 3.5 mm (Hüllquader)",
-   "masse_kg": 0.0033,
+   "groesse": "185.2 x 26.0 x 3.5 mm (Hüllquader)",
+   "masse_kg": 0.00352,
    "beleg": "cad:590.4/Schrumpfschlauch_Shunt.b__Hauptschuetz_minus.a/1",
    "verbindung": null,
    "hinweis": "Länge = größte Hüllquaderkante, Näherung (Annahme)"
@@ -1739,8 +1671,8 @@
    "einheit": "mm",
    "werkstoff": "Kunststoff",
    "norm": null,
-   "groesse": "258.7 x 26.0 x 3.5 mm (Hüllquader)",
-   "masse_kg": 0.004847,
+   "groesse": "269.7 x 26.0 x 3.5 mm (Hüllquader)",
+   "masse_kg": 0.003689,
    "beleg": "cad:590.4/Schrumpfschlauch_Hauptschuetz_minus.b__HV250.minus/1",
    "verbindung": null,
    "hinweis": "Länge = größte Hüllquaderkante, Näherung (Annahme)"
@@ -1754,8 +1686,8 @@
    "einheit": "mm",
    "werkstoff": "Kunststoff",
    "norm": null,
-   "groesse": "258.7 x 26.0 x 3.5 mm (Hüllquader)",
-   "masse_kg": 0.004847,
+   "groesse": "269.7 x 26.0 x 3.5 mm (Hüllquader)",
+   "masse_kg": 0.004469,
    "beleg": "cad:590.4/Schrumpfschlauch_Hauptschuetz_minus.b__HV40.minus/1",
    "verbindung": null,
    "hinweis": "Länge = größte Hüllquaderkante, Näherung (Annahme)"
@@ -3637,1490 +3569,6 @@
    "verbindung": null
   },
   {
-   "id": "V01",
-   "name": "Schraubverbindung Linsenkopf 068",
-   "art": "verbindung",
-   "eltern": "G1",
-   "menge": 1,
-   "einheit": "Stk",
-   "werkstoff": null,
-   "norm": null,
-   "groesse": null,
-   "masse_kg": null,
-   "beleg": "cad:beruehrung:19,51",
-   "verbindung": {
-    "art": "schrauben",
-    "loesbar": true,
-    "verbindet": [
-     "700.1/Schaltbox_Wanne/1",
-     "700.1b/Schaltbox_Deckel/1"
-    ],
-    "anzugsmoment": "offen (R16)"
-   }
-  },
-  {
-   "id": "V02",
-   "name": "Schraubverbindung Linsenkopf 069",
-   "art": "verbindung",
-   "eltern": "G1",
-   "menge": 1,
-   "einheit": "Stk",
-   "werkstoff": null,
-   "norm": null,
-   "groesse": null,
-   "masse_kg": null,
-   "beleg": "cad:beruehrung:20,52",
-   "verbindung": {
-    "art": "schrauben",
-    "loesbar": true,
-    "verbindet": [
-     "700.1/Schaltbox_Wanne/1",
-     "700.1b/Schaltbox_Deckel/1"
-    ],
-    "anzugsmoment": "offen (R16)"
-   }
-  },
-  {
-   "id": "V03",
-   "name": "Schraubverbindung Linsenkopf 070",
-   "art": "verbindung",
-   "eltern": "G1",
-   "menge": 1,
-   "einheit": "Stk",
-   "werkstoff": null,
-   "norm": null,
-   "groesse": null,
-   "masse_kg": null,
-   "beleg": "cad:beruehrung:21,53",
-   "verbindung": {
-    "art": "schrauben",
-    "loesbar": true,
-    "verbindet": [
-     "700.1/Schaltbox_Wanne/1",
-     "700.1b/Schaltbox_Deckel/1"
-    ],
-    "anzugsmoment": "offen (R16)"
-   }
-  },
-  {
-   "id": "V04",
-   "name": "Schraubverbindung Linsenkopf 071",
-   "art": "verbindung",
-   "eltern": "G1",
-   "menge": 1,
-   "einheit": "Stk",
-   "werkstoff": null,
-   "norm": null,
-   "groesse": null,
-   "masse_kg": null,
-   "beleg": "cad:beruehrung:22,54",
-   "verbindung": {
-    "art": "schrauben",
-    "loesbar": true,
-    "verbindet": [
-     "700.1/Schaltbox_Wanne/1",
-     "700.1b/Schaltbox_Deckel/1"
-    ],
-    "anzugsmoment": "offen (R16)"
-   }
-  },
-  {
-   "id": "V05",
-   "name": "Schraubverbindung Linsenkopf 072",
-   "art": "verbindung",
-   "eltern": "G1",
-   "menge": 1,
-   "einheit": "Stk",
-   "werkstoff": null,
-   "norm": null,
-   "groesse": null,
-   "masse_kg": null,
-   "beleg": "cad:beruehrung:23,55",
-   "verbindung": {
-    "art": "schrauben",
-    "loesbar": true,
-    "verbindet": [
-     "700.1/Schaltbox_Wanne/1",
-     "700.1b/Schaltbox_Deckel/1"
-    ],
-    "anzugsmoment": "offen (R16)"
-   }
-  },
-  {
-   "id": "V06",
-   "name": "Schraubverbindung Linsenkopf 073",
-   "art": "verbindung",
-   "eltern": "G1",
-   "menge": 1,
-   "einheit": "Stk",
-   "werkstoff": null,
-   "norm": null,
-   "groesse": null,
-   "masse_kg": null,
-   "beleg": "cad:beruehrung:24,56",
-   "verbindung": {
-    "art": "schrauben",
-    "loesbar": true,
-    "verbindet": [
-     "700.1/Schaltbox_Wanne/1",
-     "700.1b/Schaltbox_Deckel/1"
-    ],
-    "anzugsmoment": "offen (R16)"
-   }
-  },
-  {
-   "id": "V07",
-   "name": "Schraubverbindung Linsenkopf 074",
-   "art": "verbindung",
-   "eltern": "G1",
-   "menge": 1,
-   "einheit": "Stk",
-   "werkstoff": null,
-   "norm": null,
-   "groesse": null,
-   "masse_kg": null,
-   "beleg": "cad:beruehrung:25,57",
-   "verbindung": {
-    "art": "schrauben",
-    "loesbar": true,
-    "verbindet": [
-     "700.1/Schaltbox_Wanne/1",
-     "700.1b/Schaltbox_Deckel/1"
-    ],
-    "anzugsmoment": "offen (R16)"
-   }
-  },
-  {
-   "id": "V08",
-   "name": "Schraubverbindung Linsenkopf 075",
-   "art": "verbindung",
-   "eltern": "G1",
-   "menge": 1,
-   "einheit": "Stk",
-   "werkstoff": null,
-   "norm": null,
-   "groesse": null,
-   "masse_kg": null,
-   "beleg": "cad:beruehrung:26,58",
-   "verbindung": {
-    "art": "schrauben",
-    "loesbar": true,
-    "verbindet": [
-     "700.1/Schaltbox_Wanne/1",
-     "700.1b/Schaltbox_Deckel/1"
-    ],
-    "anzugsmoment": "offen (R16)"
-   }
-  },
-  {
-   "id": "V09",
-   "name": "Schraubverbindung Linsenkopf 076",
-   "art": "verbindung",
-   "eltern": "G1",
-   "menge": 1,
-   "einheit": "Stk",
-   "werkstoff": null,
-   "norm": null,
-   "groesse": null,
-   "masse_kg": null,
-   "beleg": "cad:beruehrung:27,59",
-   "verbindung": {
-    "art": "schrauben",
-    "loesbar": true,
-    "verbindet": [
-     "700.1/Schaltbox_Wanne/1",
-     "700.1b/Schaltbox_Deckel/1"
-    ],
-    "anzugsmoment": "offen (R16)"
-   }
-  },
-  {
-   "id": "V10",
-   "name": "Schraubverbindung Linsenkopf 077",
-   "art": "verbindung",
-   "eltern": "G1",
-   "menge": 1,
-   "einheit": "Stk",
-   "werkstoff": null,
-   "norm": null,
-   "groesse": null,
-   "masse_kg": null,
-   "beleg": "cad:beruehrung:28,60",
-   "verbindung": {
-    "art": "schrauben",
-    "loesbar": true,
-    "verbindet": [
-     "700.1/Schaltbox_Wanne/1",
-     "700.1b/Schaltbox_Deckel/1"
-    ],
-    "anzugsmoment": "offen (R16)"
-   }
-  },
-  {
-   "id": "V11",
-   "name": "Schraubverbindung Linsenkopf 078",
-   "art": "verbindung",
-   "eltern": "G1",
-   "menge": 1,
-   "einheit": "Stk",
-   "werkstoff": null,
-   "norm": null,
-   "groesse": null,
-   "masse_kg": null,
-   "beleg": "cad:beruehrung:29,61",
-   "verbindung": {
-    "art": "schrauben",
-    "loesbar": true,
-    "verbindet": [
-     "700.1/Schaltbox_Wanne/1",
-     "700.1b/Schaltbox_Deckel/1"
-    ],
-    "anzugsmoment": "offen (R16)"
-   }
-  },
-  {
-   "id": "V12",
-   "name": "Schraubverbindung Linsenkopf 079",
-   "art": "verbindung",
-   "eltern": "G1",
-   "menge": 1,
-   "einheit": "Stk",
-   "werkstoff": null,
-   "norm": null,
-   "groesse": null,
-   "masse_kg": null,
-   "beleg": "cad:beruehrung:30,62",
-   "verbindung": {
-    "art": "schrauben",
-    "loesbar": true,
-    "verbindet": [
-     "700.1/Schaltbox_Wanne/1",
-     "700.1b/Schaltbox_Deckel/1"
-    ],
-    "anzugsmoment": "offen (R16)"
-   }
-  },
-  {
-   "id": "V13",
-   "name": "Schraubverbindung Linsenkopf 080",
-   "art": "verbindung",
-   "eltern": "G1",
-   "menge": 1,
-   "einheit": "Stk",
-   "werkstoff": null,
-   "norm": null,
-   "groesse": null,
-   "masse_kg": null,
-   "beleg": "cad:beruehrung:31,63",
-   "verbindung": {
-    "art": "schrauben",
-    "loesbar": true,
-    "verbindet": [
-     "700.1/Schaltbox_Wanne/1",
-     "700.1b/Schaltbox_Deckel/1"
-    ],
-    "anzugsmoment": "offen (R16)"
-   }
-  },
-  {
-   "id": "V14",
-   "name": "Schraubverbindung Linsenkopf 081",
-   "art": "verbindung",
-   "eltern": "G1",
-   "menge": 1,
-   "einheit": "Stk",
-   "werkstoff": null,
-   "norm": null,
-   "groesse": null,
-   "masse_kg": null,
-   "beleg": "cad:beruehrung:32,64",
-   "verbindung": {
-    "art": "schrauben",
-    "loesbar": true,
-    "verbindet": [
-     "700.1/Schaltbox_Wanne/1",
-     "700.1b/Schaltbox_Deckel/1"
-    ],
-    "anzugsmoment": "offen (R16)"
-   }
-  },
-  {
-   "id": "V15",
-   "name": "Schraubverbindung Linsenkopf 082",
-   "art": "verbindung",
-   "eltern": "G1",
-   "menge": 1,
-   "einheit": "Stk",
-   "werkstoff": null,
-   "norm": null,
-   "groesse": null,
-   "masse_kg": null,
-   "beleg": "cad:beruehrung:33,65",
-   "verbindung": {
-    "art": "schrauben",
-    "loesbar": true,
-    "verbindet": [
-     "700.1/Schaltbox_Wanne/1",
-     "700.1b/Schaltbox_Deckel/1"
-    ],
-    "anzugsmoment": "offen (R16)"
-   }
-  },
-  {
-   "id": "V16",
-   "name": "Schraubverbindung Linsenkopf 083",
-   "art": "verbindung",
-   "eltern": "G1",
-   "menge": 1,
-   "einheit": "Stk",
-   "werkstoff": null,
-   "norm": null,
-   "groesse": null,
-   "masse_kg": null,
-   "beleg": "cad:beruehrung:34,66",
-   "verbindung": {
-    "art": "schrauben",
-    "loesbar": true,
-    "verbindet": [
-     "700.1/Schaltbox_Wanne/1",
-     "700.1b/Schaltbox_Deckel/1"
-    ],
-    "anzugsmoment": "offen (R16)"
-   }
-  },
-  {
-   "id": "V17",
-   "name": "Schraubverbindung Linsenkopf 084",
-   "art": "verbindung",
-   "eltern": "G1",
-   "menge": 1,
-   "einheit": "Stk",
-   "werkstoff": null,
-   "norm": null,
-   "groesse": null,
-   "masse_kg": null,
-   "beleg": "cad:beruehrung:35,67",
-   "verbindung": {
-    "art": "schrauben",
-    "loesbar": true,
-    "verbindet": [
-     "700.1/Schaltbox_Wanne/1",
-     "700.1b/Schaltbox_Deckel/1"
-    ],
-    "anzugsmoment": "offen (R16)"
-   }
-  },
-  {
-   "id": "V18",
-   "name": "Schraubverbindung Linsenkopf 085",
-   "art": "verbindung",
-   "eltern": "G1",
-   "menge": 1,
-   "einheit": "Stk",
-   "werkstoff": null,
-   "norm": null,
-   "groesse": null,
-   "masse_kg": null,
-   "beleg": "cad:beruehrung:36,68",
-   "verbindung": {
-    "art": "schrauben",
-    "loesbar": true,
-    "verbindet": [
-     "700.1/Schaltbox_Wanne/1",
-     "700.1b/Schaltbox_Deckel/1"
-    ],
-    "anzugsmoment": "offen (R16)"
-   }
-  },
-  {
-   "id": "V19",
-   "name": "Schraubverbindung Linsenkopf 086",
-   "art": "verbindung",
-   "eltern": "G1",
-   "menge": 1,
-   "einheit": "Stk",
-   "werkstoff": null,
-   "norm": null,
-   "groesse": null,
-   "masse_kg": null,
-   "beleg": "cad:beruehrung:37,69",
-   "verbindung": {
-    "art": "schrauben",
-    "loesbar": true,
-    "verbindet": [
-     "700.1/Schaltbox_Wanne/1",
-     "700.1b/Schaltbox_Deckel/1"
-    ],
-    "anzugsmoment": "offen (R16)"
-   }
-  },
-  {
-   "id": "V20",
-   "name": "Schraubverbindung Linsenkopf 087",
-   "art": "verbindung",
-   "eltern": "G1",
-   "menge": 1,
-   "einheit": "Stk",
-   "werkstoff": null,
-   "norm": null,
-   "groesse": null,
-   "masse_kg": null,
-   "beleg": "cad:beruehrung:38,70",
-   "verbindung": {
-    "art": "schrauben",
-    "loesbar": true,
-    "verbindet": [
-     "700.1/Schaltbox_Wanne/1",
-     "700.1b/Schaltbox_Deckel/1"
-    ],
-    "anzugsmoment": "offen (R16)"
-   }
-  },
-  {
-   "id": "V21",
-   "name": "Schraubverbindung Linsenkopf 088",
-   "art": "verbindung",
-   "eltern": "G1",
-   "menge": 1,
-   "einheit": "Stk",
-   "werkstoff": null,
-   "norm": null,
-   "groesse": null,
-   "masse_kg": null,
-   "beleg": "cad:beruehrung:39,71",
-   "verbindung": {
-    "art": "schrauben",
-    "loesbar": true,
-    "verbindet": [
-     "700.1/Schaltbox_Wanne/1",
-     "700.1b/Schaltbox_Deckel/1"
-    ],
-    "anzugsmoment": "offen (R16)"
-   }
-  },
-  {
-   "id": "V22",
-   "name": "Schraubverbindung Linsenkopf 089",
-   "art": "verbindung",
-   "eltern": "G1",
-   "menge": 1,
-   "einheit": "Stk",
-   "werkstoff": null,
-   "norm": null,
-   "groesse": null,
-   "masse_kg": null,
-   "beleg": "cad:beruehrung:40,72",
-   "verbindung": {
-    "art": "schrauben",
-    "loesbar": true,
-    "verbindet": [
-     "700.1/Schaltbox_Wanne/1",
-     "700.1b/Schaltbox_Deckel/1"
-    ],
-    "anzugsmoment": "offen (R16)"
-   }
-  },
-  {
-   "id": "V23",
-   "name": "Schraubverbindung Linsenkopf 090",
-   "art": "verbindung",
-   "eltern": "G1",
-   "menge": 1,
-   "einheit": "Stk",
-   "werkstoff": null,
-   "norm": null,
-   "groesse": null,
-   "masse_kg": null,
-   "beleg": "cad:beruehrung:41,73",
-   "verbindung": {
-    "art": "schrauben",
-    "loesbar": true,
-    "verbindet": [
-     "700.1/Schaltbox_Wanne/1",
-     "700.1b/Schaltbox_Deckel/1"
-    ],
-    "anzugsmoment": "offen (R16)"
-   }
-  },
-  {
-   "id": "V24",
-   "name": "Schraubverbindung Linsenkopf 091",
-   "art": "verbindung",
-   "eltern": "G1",
-   "menge": 1,
-   "einheit": "Stk",
-   "werkstoff": null,
-   "norm": null,
-   "groesse": null,
-   "masse_kg": null,
-   "beleg": "cad:beruehrung:42,74",
-   "verbindung": {
-    "art": "schrauben",
-    "loesbar": true,
-    "verbindet": [
-     "700.1/Schaltbox_Wanne/1",
-     "700.1b/Schaltbox_Deckel/1"
-    ],
-    "anzugsmoment": "offen (R16)"
-   }
-  },
-  {
-   "id": "V25",
-   "name": "Schraubverbindung Linsenkopf 092",
-   "art": "verbindung",
-   "eltern": "G1",
-   "menge": 1,
-   "einheit": "Stk",
-   "werkstoff": null,
-   "norm": null,
-   "groesse": null,
-   "masse_kg": null,
-   "beleg": "cad:beruehrung:43,75",
-   "verbindung": {
-    "art": "schrauben",
-    "loesbar": true,
-    "verbindet": [
-     "700.1/Schaltbox_Wanne/1",
-     "700.1b/Schaltbox_Deckel/1"
-    ],
-    "anzugsmoment": "offen (R16)"
-   }
-  },
-  {
-   "id": "V26",
-   "name": "Schraubverbindung Linsenkopf 093",
-   "art": "verbindung",
-   "eltern": "G1",
-   "menge": 1,
-   "einheit": "Stk",
-   "werkstoff": null,
-   "norm": null,
-   "groesse": null,
-   "masse_kg": null,
-   "beleg": "cad:beruehrung:44,76",
-   "verbindung": {
-    "art": "schrauben",
-    "loesbar": true,
-    "verbindet": [
-     "700.1/Schaltbox_Wanne/1",
-     "700.1b/Schaltbox_Deckel/1"
-    ],
-    "anzugsmoment": "offen (R16)"
-   }
-  },
-  {
-   "id": "V27",
-   "name": "Schraubverbindung Linsenkopf 130",
-   "art": "verbindung",
-   "eltern": "G4",
-   "menge": 1,
-   "einheit": "Stk",
-   "werkstoff": null,
-   "norm": null,
-   "groesse": null,
-   "masse_kg": null,
-   "beleg": "cad:beruehrung:209",
-   "verbindung": {
-    "art": "schrauben",
-    "loesbar": true,
-    "verbindet": [
-     "700.6/HV250/1"
-    ],
-    "anzugsmoment": "offen (R16)"
-   },
-   "hinweis": "Schrauben berühren nur das Gerät, kein Gegenstück (Gehäusewand) im CAD: Rückfrage R6"
-  },
-  {
-   "id": "V28",
-   "name": "Schraubverbindung Linsenkopf 131",
-   "art": "verbindung",
-   "eltern": "G4",
-   "menge": 1,
-   "einheit": "Stk",
-   "werkstoff": null,
-   "norm": null,
-   "groesse": null,
-   "masse_kg": null,
-   "beleg": "cad:beruehrung:210",
-   "verbindung": {
-    "art": "schrauben",
-    "loesbar": true,
-    "verbindet": [
-     "700.6/HV250/1"
-    ],
-    "anzugsmoment": "offen (R16)"
-   },
-   "hinweis": "Schrauben berühren nur das Gerät, kein Gegenstück (Gehäusewand) im CAD: Rückfrage R6"
-  },
-  {
-   "id": "V29",
-   "name": "Schraubverbindung Linsenkopf 132",
-   "art": "verbindung",
-   "eltern": "G4",
-   "menge": 1,
-   "einheit": "Stk",
-   "werkstoff": null,
-   "norm": null,
-   "groesse": null,
-   "masse_kg": null,
-   "beleg": "cad:beruehrung:211",
-   "verbindung": {
-    "art": "schrauben",
-    "loesbar": true,
-    "verbindet": [
-     "700.6/HV250/1"
-    ],
-    "anzugsmoment": "offen (R16)"
-   },
-   "hinweis": "Schrauben berühren nur das Gerät, kein Gegenstück (Gehäusewand) im CAD: Rückfrage R6"
-  },
-  {
-   "id": "V30",
-   "name": "Schraubverbindung Linsenkopf 133",
-   "art": "verbindung",
-   "eltern": "G4",
-   "menge": 1,
-   "einheit": "Stk",
-   "werkstoff": null,
-   "norm": null,
-   "groesse": null,
-   "masse_kg": null,
-   "beleg": "cad:beruehrung:212",
-   "verbindung": {
-    "art": "schrauben",
-    "loesbar": true,
-    "verbindet": [
-     "700.6/HV250/1"
-    ],
-    "anzugsmoment": "offen (R16)"
-   },
-   "hinweis": "Schrauben berühren nur das Gerät, kein Gegenstück (Gehäusewand) im CAD: Rückfrage R6"
-  },
-  {
-   "id": "V31",
-   "name": "Schraubverbindung Linsenkopf 134",
-   "art": "verbindung",
-   "eltern": "G4",
-   "menge": 1,
-   "einheit": "Stk",
-   "werkstoff": null,
-   "norm": null,
-   "groesse": null,
-   "masse_kg": null,
-   "beleg": "cad:beruehrung:215",
-   "verbindung": {
-    "art": "schrauben",
-    "loesbar": true,
-    "verbindet": [
-     "700.6/HV40/1"
-    ],
-    "anzugsmoment": "offen (R16)"
-   },
-   "hinweis": "Schrauben berühren nur das Gerät, kein Gegenstück (Gehäusewand) im CAD: Rückfrage R6"
-  },
-  {
-   "id": "V32",
-   "name": "Schraubverbindung Linsenkopf 135",
-   "art": "verbindung",
-   "eltern": "G4",
-   "menge": 1,
-   "einheit": "Stk",
-   "werkstoff": null,
-   "norm": null,
-   "groesse": null,
-   "masse_kg": null,
-   "beleg": "cad:beruehrung:216",
-   "verbindung": {
-    "art": "schrauben",
-    "loesbar": true,
-    "verbindet": [
-     "700.6/HV40/1"
-    ],
-    "anzugsmoment": "offen (R16)"
-   },
-   "hinweis": "Schrauben berühren nur das Gerät, kein Gegenstück (Gehäusewand) im CAD: Rückfrage R6"
-  },
-  {
-   "id": "V33",
-   "name": "Schraubverbindung Linsenkopf 136",
-   "art": "verbindung",
-   "eltern": "G4",
-   "menge": 1,
-   "einheit": "Stk",
-   "werkstoff": null,
-   "norm": null,
-   "groesse": null,
-   "masse_kg": null,
-   "beleg": "cad:beruehrung:217",
-   "verbindung": {
-    "art": "schrauben",
-    "loesbar": true,
-    "verbindet": [
-     "700.6/HV40/1"
-    ],
-    "anzugsmoment": "offen (R16)"
-   },
-   "hinweis": "Schrauben berühren nur das Gerät, kein Gegenstück (Gehäusewand) im CAD: Rückfrage R6"
-  },
-  {
-   "id": "V34",
-   "name": "Schraubverbindung Linsenkopf 137",
-   "art": "verbindung",
-   "eltern": "G4",
-   "menge": 1,
-   "einheit": "Stk",
-   "werkstoff": null,
-   "norm": null,
-   "groesse": null,
-   "masse_kg": null,
-   "beleg": "cad:beruehrung:218",
-   "verbindung": {
-    "art": "schrauben",
-    "loesbar": true,
-    "verbindet": [
-     "700.6/HV40/1"
-    ],
-    "anzugsmoment": "offen (R16)"
-   },
-   "hinweis": "Schrauben berühren nur das Gerät, kein Gegenstück (Gehäusewand) im CAD: Rückfrage R6"
-  },
-  {
-   "id": "V35",
-   "name": "Schraubverbindung Linsenkopf 138",
-   "art": "verbindung",
-   "eltern": "G4",
-   "menge": 1,
-   "einheit": "Stk",
-   "werkstoff": null,
-   "norm": null,
-   "groesse": null,
-   "masse_kg": null,
-   "beleg": "cad:beruehrung:219",
-   "verbindung": {
-    "art": "schrauben",
-    "loesbar": true,
-    "verbindet": [
-     "700.7/NV/1"
-    ],
-    "anzugsmoment": "offen (R16)"
-   },
-   "hinweis": "Schrauben berühren nur das Gerät, kein Gegenstück (Gehäusewand) im CAD: Rückfrage R6"
-  },
-  {
-   "id": "V36",
-   "name": "Schraubverbindung Linsenkopf 139",
-   "art": "verbindung",
-   "eltern": "G4",
-   "menge": 1,
-   "einheit": "Stk",
-   "werkstoff": null,
-   "norm": null,
-   "groesse": null,
-   "masse_kg": null,
-   "beleg": "cad:beruehrung:220",
-   "verbindung": {
-    "art": "schrauben",
-    "loesbar": true,
-    "verbindet": [
-     "700.7/NV/1"
-    ],
-    "anzugsmoment": "offen (R16)"
-   },
-   "hinweis": "Schrauben berühren nur das Gerät, kein Gegenstück (Gehäusewand) im CAD: Rückfrage R6"
-  },
-  {
-   "id": "V37",
-   "name": "Schraubverbindung Mutter 096",
-   "art": "verbindung",
-   "eltern": "G2",
-   "menge": 1,
-   "einheit": "Stk",
-   "werkstoff": null,
-   "norm": null,
-   "groesse": null,
-   "masse_kg": null,
-   "beleg": "cad:beruehrung:79,202",
-   "verbindung": {
-    "art": "schrauben",
-    "loesbar": true,
-    "verbindet": [
-     "440.2/Schiene_HV_ein_plus__Pyrosicherung.a/1",
-     "700.4/Pyrosicherung/1"
-    ],
-    "anzugsmoment": "offen (R16)"
-   }
-  },
-  {
-   "id": "V38",
-   "name": "Schraubverbindung Mutter 097/099",
-   "art": "verbindung",
-   "eltern": "G2",
-   "menge": 1,
-   "einheit": "Stk",
-   "werkstoff": null,
-   "norm": null,
-   "groesse": null,
-   "masse_kg": null,
-   "beleg": "cad:beruehrung:87,89,99,100,203,204,221",
-   "verbindung": {
-    "art": "schrauben",
-    "loesbar": true,
-    "verbindet": [
-     "440.2/Schiene_Pyrosicherung.b__Hauptschuetz_plus.a/1",
-     "440.2/Schiene_Pyrosicherung.b__Vorladeschuetz.a/1",
-     "700.4/Pyrosicherung/1"
-    ],
-    "anzugsmoment": "offen (R16)"
-   },
-   "hinweis": "2 Muttern deckungsgleich am selben Bolzen: Modellfehler B-BAT-061 (doppelt erzeugt)"
-  },
-  {
-   "id": "V39",
-   "name": "Schraubverbindung Mutter 098",
-   "art": "verbindung",
-   "eltern": "G2",
-   "menge": 1,
-   "einheit": "Stk",
-   "werkstoff": null,
-   "norm": null,
-   "groesse": null,
-   "masse_kg": null,
-   "beleg": "cad:beruehrung:88,187",
-   "verbindung": {
-    "art": "schrauben",
-    "loesbar": true,
-    "verbindet": [
-     "440.2/Schiene_Pyrosicherung.b__Hauptschuetz_plus.a/1",
-     "700.2/Hauptschuetz_plus/1"
-    ],
-    "anzugsmoment": "offen (R16)"
-   }
-  },
-  {
-   "id": "V40",
-   "name": "Schraubverbindung Mutter 100",
-   "art": "verbindung",
-   "eltern": "G2",
-   "menge": 1,
-   "einheit": "Stk",
-   "werkstoff": null,
-   "norm": null,
-   "groesse": null,
-   "masse_kg": null,
-   "beleg": "cad:beruehrung:101,198",
-   "verbindung": {
-    "art": "schrauben",
-    "loesbar": true,
-    "verbindet": [
-     "440.2/Schiene_Pyrosicherung.b__Vorladeschuetz.a/1",
-     "700.3/Vorladeschuetz/1"
-    ],
-    "anzugsmoment": "offen (R16)"
-   }
-  },
-  {
-   "id": "V41",
-   "name": "Schraubverbindung Mutter 101",
-   "art": "verbindung",
-   "eltern": "G2",
-   "menge": 1,
-   "einheit": "Stk",
-   "werkstoff": null,
-   "norm": null,
-   "groesse": null,
-   "masse_kg": null,
-   "beleg": "cad:beruehrung:112,199",
-   "verbindung": {
-    "art": "schrauben",
-    "loesbar": true,
-    "verbindet": [
-     "440.2/Schiene_Vorladeschuetz.b__Vorladewiderstand.a/1",
-     "700.3/Vorladeschuetz/1"
-    ],
-    "anzugsmoment": "offen (R16)"
-   }
-  },
-  {
-   "id": "V42",
-   "name": "Schraubverbindung Mutter 102",
-   "art": "verbindung",
-   "eltern": "G2",
-   "menge": 1,
-   "einheit": "Stk",
-   "werkstoff": null,
-   "norm": null,
-   "groesse": null,
-   "masse_kg": null,
-   "beleg": "cad:beruehrung:113,200",
-   "verbindung": {
-    "art": "schrauben",
-    "loesbar": true,
-    "verbindet": [
-     "440.2/Schiene_Vorladeschuetz.b__Vorladewiderstand.a/1",
-     "700.3/Vorladewiderstand/1"
-    ],
-    "anzugsmoment": "offen (R16)"
-   }
-  },
-  {
-   "id": "V43",
-   "name": "Schraubverbindung Mutter 103",
-   "art": "verbindung",
-   "eltern": "G2",
-   "menge": 1,
-   "einheit": "Stk",
-   "werkstoff": null,
-   "norm": null,
-   "groesse": null,
-   "masse_kg": null,
-   "beleg": "cad:beruehrung:122,201",
-   "verbindung": {
-    "art": "schrauben",
-    "loesbar": true,
-    "verbindet": [
-     "440.2/Schiene_Vorladewiderstand.b__Hauptschuetz_plus.b/1",
-     "700.3/Vorladewiderstand/1"
-    ],
-    "anzugsmoment": "offen (R16)"
-   }
-  },
-  {
-   "id": "V44",
-   "name": "Schraubverbindung Mutter 104/105/107",
-   "art": "verbindung",
-   "eltern": "G2",
-   "menge": 1,
-   "einheit": "Stk",
-   "werkstoff": null,
-   "norm": null,
-   "groesse": null,
-   "masse_kg": null,
-   "beleg": "cad:beruehrung:123,124,125,134,135,137,145,146,147,188,189,190,222,223,224",
-   "verbindung": {
-    "art": "schrauben",
-    "loesbar": true,
-    "verbindet": [
-     "440.2/Schiene_Hauptschuetz_plus.b__HV250.plus/1",
-     "440.2/Schiene_Hauptschuetz_plus.b__Schmelzsicherung.a/1",
-     "440.2/Schiene_Vorladewiderstand.b__Hauptschuetz_plus.b/1",
-     "700.2/Hauptschuetz_plus/1"
-    ],
-    "anzugsmoment": "offen (R16)"
-   },
-   "hinweis": "3 Muttern deckungsgleich am selben Bolzen: Modellfehler B-BAT-061 (doppelt erzeugt)"
-  },
-  {
-   "id": "V45",
-   "name": "Schraubverbindung Mutter 106",
-   "art": "verbindung",
-   "eltern": "G2",
-   "menge": 1,
-   "einheit": "Stk",
-   "werkstoff": null,
-   "norm": null,
-   "groesse": null,
-   "masse_kg": null,
-   "beleg": "cad:beruehrung:136,205",
-   "verbindung": {
-    "art": "schrauben",
-    "loesbar": true,
-    "verbindet": [
-     "440.2/Schiene_Hauptschuetz_plus.b__Schmelzsicherung.a/1",
-     "700.4/Schmelzsicherung/1"
-    ],
-    "anzugsmoment": "offen (R16)"
-   }
-  },
-  {
-   "id": "V46",
-   "name": "Schraubverbindung Mutter 108",
-   "art": "verbindung",
-   "eltern": "G2",
-   "menge": 1,
-   "einheit": "Stk",
-   "werkstoff": null,
-   "norm": null,
-   "groesse": null,
-   "masse_kg": null,
-   "beleg": "cad:beruehrung:148,207",
-   "verbindung": {
-    "art": "schrauben",
-    "loesbar": true,
-    "verbindet": [
-     "440.2/Schiene_Hauptschuetz_plus.b__HV250.plus/1",
-     "700.6/HV250/1"
-    ],
-    "anzugsmoment": "offen (R16)"
-   }
-  },
-  {
-   "id": "V47",
-   "name": "Schraubverbindung Mutter 109",
-   "art": "verbindung",
-   "eltern": "G2",
-   "menge": 1,
-   "einheit": "Stk",
-   "werkstoff": null,
-   "norm": null,
-   "groesse": null,
-   "masse_kg": null,
-   "beleg": "cad:beruehrung:154,206",
-   "verbindung": {
-    "art": "schrauben",
-    "loesbar": true,
-    "verbindet": [
-     "440.2/Schiene_Schmelzsicherung.b__HV40.plus/1",
-     "700.4/Schmelzsicherung/1"
-    ],
-    "anzugsmoment": "offen (R16)"
-   }
-  },
-  {
-   "id": "V48",
-   "name": "Schraubverbindung Mutter 110",
-   "art": "verbindung",
-   "eltern": "G2",
-   "menge": 1,
-   "einheit": "Stk",
-   "werkstoff": null,
-   "norm": null,
-   "groesse": null,
-   "masse_kg": null,
-   "beleg": "cad:beruehrung:155,213",
-   "verbindung": {
-    "art": "schrauben",
-    "loesbar": true,
-    "verbindet": [
-     "440.2/Schiene_Schmelzsicherung.b__HV40.plus/1",
-     "700.6/HV40/1"
-    ],
-    "anzugsmoment": "offen (R16)"
-   }
-  },
-  {
-   "id": "V49",
-   "name": "Schraubverbindung Mutter 111",
-   "art": "verbindung",
-   "eltern": "G2",
-   "menge": 1,
-   "einheit": "Stk",
-   "werkstoff": null,
-   "norm": null,
-   "groesse": null,
-   "masse_kg": null,
-   "beleg": "cad:beruehrung:159",
-   "verbindung": {
-    "art": "schrauben",
-    "loesbar": true,
-    "verbindet": [
-     "440.2/Schiene_HV_ein_minus__Shunt.a/1"
-    ],
-    "anzugsmoment": "offen (R16)"
-   }
-  },
-  {
-   "id": "V50",
-   "name": "Schraubverbindung Mutter 112",
-   "art": "verbindung",
-   "eltern": "G2",
-   "menge": 1,
-   "einheit": "Stk",
-   "werkstoff": null,
-   "norm": null,
-   "groesse": null,
-   "masse_kg": null,
-   "beleg": "cad:beruehrung:165",
-   "verbindung": {
-    "art": "schrauben",
-    "loesbar": true,
-    "verbindet": [
-     "440.2/Schiene_Shunt.b__Hauptschuetz_minus.a/1"
-    ],
-    "anzugsmoment": "offen (R16)"
-   }
-  },
-  {
-   "id": "V51",
-   "name": "Schraubverbindung Mutter 113",
-   "art": "verbindung",
-   "eltern": "G2",
-   "menge": 1,
-   "einheit": "Stk",
-   "werkstoff": null,
-   "norm": null,
-   "groesse": null,
-   "masse_kg": null,
-   "beleg": "cad:beruehrung:166,193",
-   "verbindung": {
-    "art": "schrauben",
-    "loesbar": true,
-    "verbindet": [
-     "440.2/Schiene_Shunt.b__Hauptschuetz_minus.a/1",
-     "700.2/Hauptschuetz_minus/1"
-    ],
-    "anzugsmoment": "offen (R16)"
-   }
-  },
-  {
-   "id": "V52",
-   "name": "Schraubverbindung Mutter 114/116",
-   "art": "verbindung",
-   "eltern": "G2",
-   "menge": 1,
-   "einheit": "Stk",
-   "werkstoff": null,
-   "norm": null,
-   "groesse": null,
-   "masse_kg": null,
-   "beleg": "cad:beruehrung:171,173,179,180,194,195,225",
-   "verbindung": {
-    "art": "schrauben",
-    "loesbar": true,
-    "verbindet": [
-     "440.2/Schiene_Hauptschuetz_minus.b__HV250.minus/1",
-     "440.2/Schiene_Hauptschuetz_minus.b__HV40.minus/1",
-     "700.2/Hauptschuetz_minus/1"
-    ],
-    "anzugsmoment": "offen (R16)"
-   },
-   "hinweis": "2 Muttern deckungsgleich am selben Bolzen: Modellfehler B-BAT-061 (doppelt erzeugt)"
-  },
-  {
-   "id": "V53",
-   "name": "Schraubverbindung Mutter 115",
-   "art": "verbindung",
-   "eltern": "G2",
-   "menge": 1,
-   "einheit": "Stk",
-   "werkstoff": null,
-   "norm": null,
-   "groesse": null,
-   "masse_kg": null,
-   "beleg": "cad:beruehrung:172,208",
-   "verbindung": {
-    "art": "schrauben",
-    "loesbar": true,
-    "verbindet": [
-     "440.2/Schiene_Hauptschuetz_minus.b__HV250.minus/1",
-     "700.6/HV250/1"
-    ],
-    "anzugsmoment": "offen (R16)"
-   }
-  },
-  {
-   "id": "V54",
-   "name": "Schraubverbindung Mutter 117",
-   "art": "verbindung",
-   "eltern": "G2",
-   "menge": 1,
-   "einheit": "Stk",
-   "werkstoff": null,
-   "norm": null,
-   "groesse": null,
-   "masse_kg": null,
-   "beleg": "cad:beruehrung:181,214",
-   "verbindung": {
-    "art": "schrauben",
-    "loesbar": true,
-    "verbindet": [
-     "440.2/Schiene_Hauptschuetz_minus.b__HV40.minus/1",
-     "700.6/HV40/1"
-    ],
-    "anzugsmoment": "offen (R16)"
-   }
-  },
-  {
-   "id": "V55",
-   "name": "Schraubverbindung Sechskant 126",
-   "art": "verbindung",
-   "eltern": "G1",
-   "menge": 1,
-   "einheit": "Stk",
-   "werkstoff": null,
-   "norm": null,
-   "groesse": null,
-   "masse_kg": null,
-   "beleg": "cad:beruehrung:45,191",
-   "verbindung": {
-    "art": "schrauben",
-    "loesbar": true,
-    "verbindet": [
-     "700.1/Schaltbox_Wanne/1",
-     "700.2/Hauptschuetz_plus/1"
-    ],
-    "anzugsmoment": "offen (R16)"
-   }
-  },
-  {
-   "id": "V56",
-   "name": "Schraubverbindung Sechskant 127",
-   "art": "verbindung",
-   "eltern": "G1",
-   "menge": 1,
-   "einheit": "Stk",
-   "werkstoff": null,
-   "norm": null,
-   "groesse": null,
-   "masse_kg": null,
-   "beleg": "cad:beruehrung:46,192",
-   "verbindung": {
-    "art": "schrauben",
-    "loesbar": true,
-    "verbindet": [
-     "700.1/Schaltbox_Wanne/1",
-     "700.2/Hauptschuetz_plus/1"
-    ],
-    "anzugsmoment": "offen (R16)"
-   }
-  },
-  {
-   "id": "V57",
-   "name": "Schraubverbindung Sechskant 128",
-   "art": "verbindung",
-   "eltern": "G1",
-   "menge": 1,
-   "einheit": "Stk",
-   "werkstoff": null,
-   "norm": null,
-   "groesse": null,
-   "masse_kg": null,
-   "beleg": "cad:beruehrung:47,196",
-   "verbindung": {
-    "art": "schrauben",
-    "loesbar": true,
-    "verbindet": [
-     "700.1/Schaltbox_Wanne/1",
-     "700.2/Hauptschuetz_minus/1"
-    ],
-    "anzugsmoment": "offen (R16)"
-   }
-  },
-  {
-   "id": "V58",
-   "name": "Schraubverbindung Sechskant 129",
-   "art": "verbindung",
-   "eltern": "G1",
-   "menge": 1,
-   "einheit": "Stk",
-   "werkstoff": null,
-   "norm": null,
-   "groesse": null,
-   "masse_kg": null,
-   "beleg": "cad:beruehrung:48,197",
-   "verbindung": {
-    "art": "schrauben",
-    "loesbar": true,
-    "verbindet": [
-     "700.1/Schaltbox_Wanne/1",
-     "700.2/Hauptschuetz_minus/1"
-    ],
-    "anzugsmoment": "offen (R16)"
-   }
-  },
-  {
-   "id": "V59",
-   "name": "Dichtung geklemmt (Deckel/Wanne)",
-   "art": "verbindung",
-   "eltern": "G1",
-   "menge": 1,
-   "einheit": "Stk",
-   "werkstoff": null,
-   "norm": null,
-   "groesse": null,
-   "masse_kg": null,
-   "beleg": "cad:beruehrung:18,50",
-   "verbindung": {
-    "art": "klemmen",
-    "loesbar": true,
-    "verbindet": [
-     "580.1/Dichtung_Schaltbox/1",
-     "700.1b/Schaltbox_Deckel/1",
-     "700.1/Schaltbox_Wanne/1"
-    ]
-   },
-   "hinweis": "Anpressung durch die Deckelschrauben V01..; Dichtung ist selbst Einzelteil"
-  },
-  {
-   "id": "V60",
-   "name": "Schrumpfschlauch auf Pyrosicherung.b__Vorladeschuetz.a",
-   "art": "verbindung",
-   "eltern": "G2",
-   "menge": 1,
-   "einheit": "Stk",
-   "werkstoff": null,
-   "norm": null,
-   "groesse": null,
-   "masse_kg": null,
-   "beleg": "cad:beruehrung:102",
-   "verbindung": {
-    "art": "aufschrumpfen",
-    "loesbar": false,
-    "verbindet": [
-     "440.2/Schiene_Pyrosicherung.b__Vorladeschuetz.a/1"
-    ]
-   }
-  },
-  {
-   "id": "V61",
-   "name": "Schrumpfschlauch auf Vorladewiderstand.b__Hauptschuetz_plus.b",
-   "art": "verbindung",
-   "eltern": "G2",
-   "menge": 1,
-   "einheit": "Stk",
-   "werkstoff": null,
-   "norm": null,
-   "groesse": null,
-   "masse_kg": null,
-   "beleg": "cad:beruehrung:126",
-   "verbindung": {
-    "art": "aufschrumpfen",
-    "loesbar": false,
-    "verbindet": [
-     "440.2/Schiene_Vorladewiderstand.b__Hauptschuetz_plus.b/1"
-    ]
-   }
-  },
-  {
-   "id": "V62",
-   "name": "Schrumpfschlauch auf Hauptschuetz_plus.b__Schmelzsicherung.a",
-   "art": "verbindung",
-   "eltern": "G2",
-   "menge": 1,
-   "einheit": "Stk",
-   "werkstoff": null,
-   "norm": null,
-   "groesse": null,
-   "masse_kg": null,
-   "beleg": "cad:beruehrung:139",
-   "verbindung": {
-    "art": "aufschrumpfen",
-    "loesbar": false,
-    "verbindet": [
-     "440.2/Schiene_Hauptschuetz_plus.b__Schmelzsicherung.a/1"
-    ]
-   }
-  },
-  {
-   "id": "V63",
-   "name": "Schrumpfschlauch auf Hauptschuetz_plus.b__HV250.plus",
-   "art": "verbindung",
-   "eltern": "G2",
-   "menge": 1,
-   "einheit": "Stk",
-   "werkstoff": null,
-   "norm": null,
-   "groesse": null,
-   "masse_kg": null,
-   "beleg": "cad:beruehrung:149",
-   "verbindung": {
-    "art": "aufschrumpfen",
-    "loesbar": false,
-    "verbindet": [
-     "440.2/Schiene_Hauptschuetz_plus.b__HV250.plus/1"
-    ]
-   }
-  },
-  {
-   "id": "V64",
-   "name": "Schrumpfschlauch auf Schmelzsicherung.b__HV40.plus",
-   "art": "verbindung",
-   "eltern": "G2",
-   "menge": 1,
-   "einheit": "Stk",
-   "werkstoff": null,
-   "norm": null,
-   "groesse": null,
-   "masse_kg": null,
-   "beleg": "cad:beruehrung:157",
-   "verbindung": {
-    "art": "aufschrumpfen",
-    "loesbar": false,
-    "verbindet": [
-     "440.2/Schiene_Schmelzsicherung.b__HV40.plus/1"
-    ]
-   }
-  },
-  {
-   "id": "V65",
-   "name": "Schrumpfschlauch auf HV_ein_minus__Shunt.a",
-   "art": "verbindung",
-   "eltern": "G2",
-   "menge": 1,
-   "einheit": "Stk",
-   "werkstoff": null,
-   "norm": null,
-   "groesse": null,
-   "masse_kg": null,
-   "beleg": "cad:beruehrung:161",
-   "verbindung": {
-    "art": "aufschrumpfen",
-    "loesbar": false,
-    "verbindet": [
-     "440.2/Schiene_HV_ein_minus__Shunt.a/1"
-    ]
-   }
-  },
-  {
-   "id": "V66",
-   "name": "Schrumpfschlauch auf Shunt.b__Hauptschuetz_minus.a",
-   "art": "verbindung",
-   "eltern": "G2",
-   "menge": 1,
-   "einheit": "Stk",
-   "werkstoff": null,
-   "norm": null,
-   "groesse": null,
-   "masse_kg": null,
-   "beleg": "cad:beruehrung:167",
-   "verbindung": {
-    "art": "aufschrumpfen",
-    "loesbar": false,
-    "verbindet": [
-     "440.2/Schiene_Shunt.b__Hauptschuetz_minus.a/1"
-    ]
-   }
-  },
-  {
-   "id": "V67",
-   "name": "Schrumpfschlauch auf Hauptschuetz_minus.b__HV250.minus",
-   "art": "verbindung",
-   "eltern": "G2",
-   "menge": 1,
-   "einheit": "Stk",
-   "werkstoff": null,
-   "norm": null,
-   "groesse": null,
-   "masse_kg": null,
-   "beleg": "cad:beruehrung:177",
-   "verbindung": {
-    "art": "aufschrumpfen",
-    "loesbar": false,
-    "verbindet": [
-     "440.2/Schiene_Hauptschuetz_minus.b__HV250.minus/1"
-    ]
-   }
-  },
-  {
-   "id": "V68",
-   "name": "Schrumpfschlauch auf Hauptschuetz_minus.b__HV40.minus",
-   "art": "verbindung",
-   "eltern": "G2",
-   "menge": 1,
-   "einheit": "Stk",
-   "werkstoff": null,
-   "norm": null,
-   "groesse": null,
-   "masse_kg": null,
-   "beleg": "cad:beruehrung:186",
-   "verbindung": {
-    "art": "aufschrumpfen",
-    "loesbar": false,
-    "verbindet": [
-     "440.2/Schiene_Hauptschuetz_minus.b__HV40.minus/1"
-    ]
-   }
-  },
-  {
    "id": "PF01",
    "name": "Versorgung 12 V (Verpolschutz, TVS, Filter, Systembasis-IC)",
    "art": "baugruppe",
@@ -5289,9 +3737,1460 @@
    "beleg": "ENT-190; sim/elektrik/e3c_bms_platine/ERGEBNIS.md",
    "hinweis": "Masse steckt in der Platinenbaugruppe (CAD 0,4 kg, R14); KiCad: FR4 43,5 g",
    "verbindung": null
+  },
+  {
+   "id": "V01",
+   "name": "Schraubverbindung Linsenkopf 068",
+   "art": "verbindung",
+   "eltern": "G1",
+   "menge": 1,
+   "einheit": "Stk",
+   "werkstoff": null,
+   "norm": null,
+   "groesse": null,
+   "masse_kg": null,
+   "beleg": "cad:beruehrung:17,49",
+   "verbindung": {
+    "art": "schrauben",
+    "loesbar": true,
+    "verbindet": [
+     "700.1/Schaltbox_Wanne/1",
+     "700.1b/Schaltbox_Deckel/1"
+    ]
+   }
+  },
+  {
+   "id": "V02",
+   "name": "Schraubverbindung Linsenkopf 069",
+   "art": "verbindung",
+   "eltern": "G1",
+   "menge": 1,
+   "einheit": "Stk",
+   "werkstoff": null,
+   "norm": null,
+   "groesse": null,
+   "masse_kg": null,
+   "beleg": "cad:beruehrung:18,50",
+   "verbindung": {
+    "art": "schrauben",
+    "loesbar": true,
+    "verbindet": [
+     "700.1/Schaltbox_Wanne/1",
+     "700.1b/Schaltbox_Deckel/1"
+    ]
+   }
+  },
+  {
+   "id": "V03",
+   "name": "Schraubverbindung Linsenkopf 070",
+   "art": "verbindung",
+   "eltern": "G1",
+   "menge": 1,
+   "einheit": "Stk",
+   "werkstoff": null,
+   "norm": null,
+   "groesse": null,
+   "masse_kg": null,
+   "beleg": "cad:beruehrung:19,51",
+   "verbindung": {
+    "art": "schrauben",
+    "loesbar": true,
+    "verbindet": [
+     "700.1/Schaltbox_Wanne/1",
+     "700.1b/Schaltbox_Deckel/1"
+    ]
+   }
+  },
+  {
+   "id": "V04",
+   "name": "Schraubverbindung Linsenkopf 071",
+   "art": "verbindung",
+   "eltern": "G1",
+   "menge": 1,
+   "einheit": "Stk",
+   "werkstoff": null,
+   "norm": null,
+   "groesse": null,
+   "masse_kg": null,
+   "beleg": "cad:beruehrung:20,52",
+   "verbindung": {
+    "art": "schrauben",
+    "loesbar": true,
+    "verbindet": [
+     "700.1/Schaltbox_Wanne/1",
+     "700.1b/Schaltbox_Deckel/1"
+    ]
+   }
+  },
+  {
+   "id": "V05",
+   "name": "Schraubverbindung Linsenkopf 072",
+   "art": "verbindung",
+   "eltern": "G1",
+   "menge": 1,
+   "einheit": "Stk",
+   "werkstoff": null,
+   "norm": null,
+   "groesse": null,
+   "masse_kg": null,
+   "beleg": "cad:beruehrung:21,53",
+   "verbindung": {
+    "art": "schrauben",
+    "loesbar": true,
+    "verbindet": [
+     "700.1/Schaltbox_Wanne/1",
+     "700.1b/Schaltbox_Deckel/1"
+    ]
+   }
+  },
+  {
+   "id": "V06",
+   "name": "Schraubverbindung Linsenkopf 073",
+   "art": "verbindung",
+   "eltern": "G1",
+   "menge": 1,
+   "einheit": "Stk",
+   "werkstoff": null,
+   "norm": null,
+   "groesse": null,
+   "masse_kg": null,
+   "beleg": "cad:beruehrung:22,54",
+   "verbindung": {
+    "art": "schrauben",
+    "loesbar": true,
+    "verbindet": [
+     "700.1/Schaltbox_Wanne/1",
+     "700.1b/Schaltbox_Deckel/1"
+    ]
+   }
+  },
+  {
+   "id": "V07",
+   "name": "Schraubverbindung Linsenkopf 074",
+   "art": "verbindung",
+   "eltern": "G1",
+   "menge": 1,
+   "einheit": "Stk",
+   "werkstoff": null,
+   "norm": null,
+   "groesse": null,
+   "masse_kg": null,
+   "beleg": "cad:beruehrung:23,55",
+   "verbindung": {
+    "art": "schrauben",
+    "loesbar": true,
+    "verbindet": [
+     "700.1/Schaltbox_Wanne/1",
+     "700.1b/Schaltbox_Deckel/1"
+    ]
+   }
+  },
+  {
+   "id": "V08",
+   "name": "Schraubverbindung Linsenkopf 075",
+   "art": "verbindung",
+   "eltern": "G1",
+   "menge": 1,
+   "einheit": "Stk",
+   "werkstoff": null,
+   "norm": null,
+   "groesse": null,
+   "masse_kg": null,
+   "beleg": "cad:beruehrung:24,56",
+   "verbindung": {
+    "art": "schrauben",
+    "loesbar": true,
+    "verbindet": [
+     "700.1/Schaltbox_Wanne/1",
+     "700.1b/Schaltbox_Deckel/1"
+    ]
+   }
+  },
+  {
+   "id": "V09",
+   "name": "Schraubverbindung Linsenkopf 076",
+   "art": "verbindung",
+   "eltern": "G1",
+   "menge": 1,
+   "einheit": "Stk",
+   "werkstoff": null,
+   "norm": null,
+   "groesse": null,
+   "masse_kg": null,
+   "beleg": "cad:beruehrung:25,57",
+   "verbindung": {
+    "art": "schrauben",
+    "loesbar": true,
+    "verbindet": [
+     "700.1/Schaltbox_Wanne/1",
+     "700.1b/Schaltbox_Deckel/1"
+    ]
+   }
+  },
+  {
+   "id": "V10",
+   "name": "Schraubverbindung Linsenkopf 077",
+   "art": "verbindung",
+   "eltern": "G1",
+   "menge": 1,
+   "einheit": "Stk",
+   "werkstoff": null,
+   "norm": null,
+   "groesse": null,
+   "masse_kg": null,
+   "beleg": "cad:beruehrung:26,58",
+   "verbindung": {
+    "art": "schrauben",
+    "loesbar": true,
+    "verbindet": [
+     "700.1/Schaltbox_Wanne/1",
+     "700.1b/Schaltbox_Deckel/1"
+    ]
+   }
+  },
+  {
+   "id": "V11",
+   "name": "Schraubverbindung Linsenkopf 078",
+   "art": "verbindung",
+   "eltern": "G1",
+   "menge": 1,
+   "einheit": "Stk",
+   "werkstoff": null,
+   "norm": null,
+   "groesse": null,
+   "masse_kg": null,
+   "beleg": "cad:beruehrung:27,59",
+   "verbindung": {
+    "art": "schrauben",
+    "loesbar": true,
+    "verbindet": [
+     "700.1/Schaltbox_Wanne/1",
+     "700.1b/Schaltbox_Deckel/1"
+    ]
+   }
+  },
+  {
+   "id": "V12",
+   "name": "Schraubverbindung Linsenkopf 079",
+   "art": "verbindung",
+   "eltern": "G1",
+   "menge": 1,
+   "einheit": "Stk",
+   "werkstoff": null,
+   "norm": null,
+   "groesse": null,
+   "masse_kg": null,
+   "beleg": "cad:beruehrung:28,60",
+   "verbindung": {
+    "art": "schrauben",
+    "loesbar": true,
+    "verbindet": [
+     "700.1/Schaltbox_Wanne/1",
+     "700.1b/Schaltbox_Deckel/1"
+    ]
+   }
+  },
+  {
+   "id": "V13",
+   "name": "Schraubverbindung Linsenkopf 080",
+   "art": "verbindung",
+   "eltern": "G1",
+   "menge": 1,
+   "einheit": "Stk",
+   "werkstoff": null,
+   "norm": null,
+   "groesse": null,
+   "masse_kg": null,
+   "beleg": "cad:beruehrung:29,61",
+   "verbindung": {
+    "art": "schrauben",
+    "loesbar": true,
+    "verbindet": [
+     "700.1/Schaltbox_Wanne/1",
+     "700.1b/Schaltbox_Deckel/1"
+    ]
+   }
+  },
+  {
+   "id": "V14",
+   "name": "Schraubverbindung Linsenkopf 081",
+   "art": "verbindung",
+   "eltern": "G1",
+   "menge": 1,
+   "einheit": "Stk",
+   "werkstoff": null,
+   "norm": null,
+   "groesse": null,
+   "masse_kg": null,
+   "beleg": "cad:beruehrung:30,62",
+   "verbindung": {
+    "art": "schrauben",
+    "loesbar": true,
+    "verbindet": [
+     "700.1/Schaltbox_Wanne/1",
+     "700.1b/Schaltbox_Deckel/1"
+    ]
+   }
+  },
+  {
+   "id": "V15",
+   "name": "Schraubverbindung Linsenkopf 082",
+   "art": "verbindung",
+   "eltern": "G1",
+   "menge": 1,
+   "einheit": "Stk",
+   "werkstoff": null,
+   "norm": null,
+   "groesse": null,
+   "masse_kg": null,
+   "beleg": "cad:beruehrung:31,63",
+   "verbindung": {
+    "art": "schrauben",
+    "loesbar": true,
+    "verbindet": [
+     "700.1/Schaltbox_Wanne/1",
+     "700.1b/Schaltbox_Deckel/1"
+    ]
+   }
+  },
+  {
+   "id": "V16",
+   "name": "Schraubverbindung Linsenkopf 083",
+   "art": "verbindung",
+   "eltern": "G1",
+   "menge": 1,
+   "einheit": "Stk",
+   "werkstoff": null,
+   "norm": null,
+   "groesse": null,
+   "masse_kg": null,
+   "beleg": "cad:beruehrung:32,64",
+   "verbindung": {
+    "art": "schrauben",
+    "loesbar": true,
+    "verbindet": [
+     "700.1/Schaltbox_Wanne/1",
+     "700.1b/Schaltbox_Deckel/1"
+    ]
+   }
+  },
+  {
+   "id": "V17",
+   "name": "Schraubverbindung Linsenkopf 084",
+   "art": "verbindung",
+   "eltern": "G1",
+   "menge": 1,
+   "einheit": "Stk",
+   "werkstoff": null,
+   "norm": null,
+   "groesse": null,
+   "masse_kg": null,
+   "beleg": "cad:beruehrung:33,65",
+   "verbindung": {
+    "art": "schrauben",
+    "loesbar": true,
+    "verbindet": [
+     "700.1/Schaltbox_Wanne/1",
+     "700.1b/Schaltbox_Deckel/1"
+    ]
+   }
+  },
+  {
+   "id": "V18",
+   "name": "Schraubverbindung Linsenkopf 085",
+   "art": "verbindung",
+   "eltern": "G1",
+   "menge": 1,
+   "einheit": "Stk",
+   "werkstoff": null,
+   "norm": null,
+   "groesse": null,
+   "masse_kg": null,
+   "beleg": "cad:beruehrung:34,66",
+   "verbindung": {
+    "art": "schrauben",
+    "loesbar": true,
+    "verbindet": [
+     "700.1/Schaltbox_Wanne/1",
+     "700.1b/Schaltbox_Deckel/1"
+    ]
+   }
+  },
+  {
+   "id": "V19",
+   "name": "Schraubverbindung Linsenkopf 086",
+   "art": "verbindung",
+   "eltern": "G1",
+   "menge": 1,
+   "einheit": "Stk",
+   "werkstoff": null,
+   "norm": null,
+   "groesse": null,
+   "masse_kg": null,
+   "beleg": "cad:beruehrung:35,67",
+   "verbindung": {
+    "art": "schrauben",
+    "loesbar": true,
+    "verbindet": [
+     "700.1/Schaltbox_Wanne/1",
+     "700.1b/Schaltbox_Deckel/1"
+    ]
+   }
+  },
+  {
+   "id": "V20",
+   "name": "Schraubverbindung Linsenkopf 087",
+   "art": "verbindung",
+   "eltern": "G1",
+   "menge": 1,
+   "einheit": "Stk",
+   "werkstoff": null,
+   "norm": null,
+   "groesse": null,
+   "masse_kg": null,
+   "beleg": "cad:beruehrung:36,68",
+   "verbindung": {
+    "art": "schrauben",
+    "loesbar": true,
+    "verbindet": [
+     "700.1/Schaltbox_Wanne/1",
+     "700.1b/Schaltbox_Deckel/1"
+    ]
+   }
+  },
+  {
+   "id": "V21",
+   "name": "Schraubverbindung Linsenkopf 088",
+   "art": "verbindung",
+   "eltern": "G1",
+   "menge": 1,
+   "einheit": "Stk",
+   "werkstoff": null,
+   "norm": null,
+   "groesse": null,
+   "masse_kg": null,
+   "beleg": "cad:beruehrung:37,69",
+   "verbindung": {
+    "art": "schrauben",
+    "loesbar": true,
+    "verbindet": [
+     "700.1/Schaltbox_Wanne/1",
+     "700.1b/Schaltbox_Deckel/1"
+    ]
+   }
+  },
+  {
+   "id": "V22",
+   "name": "Schraubverbindung Linsenkopf 089",
+   "art": "verbindung",
+   "eltern": "G1",
+   "menge": 1,
+   "einheit": "Stk",
+   "werkstoff": null,
+   "norm": null,
+   "groesse": null,
+   "masse_kg": null,
+   "beleg": "cad:beruehrung:38,70",
+   "verbindung": {
+    "art": "schrauben",
+    "loesbar": true,
+    "verbindet": [
+     "700.1/Schaltbox_Wanne/1",
+     "700.1b/Schaltbox_Deckel/1"
+    ]
+   }
+  },
+  {
+   "id": "V23",
+   "name": "Schraubverbindung Linsenkopf 090",
+   "art": "verbindung",
+   "eltern": "G1",
+   "menge": 1,
+   "einheit": "Stk",
+   "werkstoff": null,
+   "norm": null,
+   "groesse": null,
+   "masse_kg": null,
+   "beleg": "cad:beruehrung:39,71",
+   "verbindung": {
+    "art": "schrauben",
+    "loesbar": true,
+    "verbindet": [
+     "700.1/Schaltbox_Wanne/1",
+     "700.1b/Schaltbox_Deckel/1"
+    ]
+   }
+  },
+  {
+   "id": "V24",
+   "name": "Schraubverbindung Linsenkopf 091",
+   "art": "verbindung",
+   "eltern": "G1",
+   "menge": 1,
+   "einheit": "Stk",
+   "werkstoff": null,
+   "norm": null,
+   "groesse": null,
+   "masse_kg": null,
+   "beleg": "cad:beruehrung:40,72",
+   "verbindung": {
+    "art": "schrauben",
+    "loesbar": true,
+    "verbindet": [
+     "700.1/Schaltbox_Wanne/1",
+     "700.1b/Schaltbox_Deckel/1"
+    ]
+   }
+  },
+  {
+   "id": "V25",
+   "name": "Schraubverbindung Linsenkopf 092",
+   "art": "verbindung",
+   "eltern": "G1",
+   "menge": 1,
+   "einheit": "Stk",
+   "werkstoff": null,
+   "norm": null,
+   "groesse": null,
+   "masse_kg": null,
+   "beleg": "cad:beruehrung:41,73",
+   "verbindung": {
+    "art": "schrauben",
+    "loesbar": true,
+    "verbindet": [
+     "700.1/Schaltbox_Wanne/1",
+     "700.1b/Schaltbox_Deckel/1"
+    ]
+   }
+  },
+  {
+   "id": "V26",
+   "name": "Schraubverbindung Linsenkopf 093",
+   "art": "verbindung",
+   "eltern": "G1",
+   "menge": 1,
+   "einheit": "Stk",
+   "werkstoff": null,
+   "norm": null,
+   "groesse": null,
+   "masse_kg": null,
+   "beleg": "cad:beruehrung:42,74",
+   "verbindung": {
+    "art": "schrauben",
+    "loesbar": true,
+    "verbindet": [
+     "700.1/Schaltbox_Wanne/1",
+     "700.1b/Schaltbox_Deckel/1"
+    ]
+   }
+  },
+  {
+   "id": "V27",
+   "name": "Schraubverbindung Linsenkopf 126",
+   "art": "verbindung",
+   "eltern": "G4",
+   "menge": 1,
+   "einheit": "Stk",
+   "werkstoff": null,
+   "norm": null,
+   "groesse": null,
+   "masse_kg": null,
+   "beleg": "cad:beruehrung:184",
+   "verbindung": {
+    "art": "schrauben",
+    "loesbar": true,
+    "verbindet": [
+     "700.6/HV250/1"
+    ]
+   },
+   "hinweis": "Schrauben berühren nur das Gerät, kein Gegenstück (Gehäusewand) im CAD: Rückfrage R6"
+  },
+  {
+   "id": "V28",
+   "name": "Schraubverbindung Linsenkopf 127",
+   "art": "verbindung",
+   "eltern": "G4",
+   "menge": 1,
+   "einheit": "Stk",
+   "werkstoff": null,
+   "norm": null,
+   "groesse": null,
+   "masse_kg": null,
+   "beleg": "cad:beruehrung:185",
+   "verbindung": {
+    "art": "schrauben",
+    "loesbar": true,
+    "verbindet": [
+     "700.6/HV250/1"
+    ]
+   },
+   "hinweis": "Schrauben berühren nur das Gerät, kein Gegenstück (Gehäusewand) im CAD: Rückfrage R6"
+  },
+  {
+   "id": "V29",
+   "name": "Schraubverbindung Linsenkopf 128",
+   "art": "verbindung",
+   "eltern": "G4",
+   "menge": 1,
+   "einheit": "Stk",
+   "werkstoff": null,
+   "norm": null,
+   "groesse": null,
+   "masse_kg": null,
+   "beleg": "cad:beruehrung:186",
+   "verbindung": {
+    "art": "schrauben",
+    "loesbar": true,
+    "verbindet": [
+     "700.6/HV250/1"
+    ]
+   },
+   "hinweis": "Schrauben berühren nur das Gerät, kein Gegenstück (Gehäusewand) im CAD: Rückfrage R6"
+  },
+  {
+   "id": "V30",
+   "name": "Schraubverbindung Linsenkopf 129",
+   "art": "verbindung",
+   "eltern": "G4",
+   "menge": 1,
+   "einheit": "Stk",
+   "werkstoff": null,
+   "norm": null,
+   "groesse": null,
+   "masse_kg": null,
+   "beleg": "cad:beruehrung:187",
+   "verbindung": {
+    "art": "schrauben",
+    "loesbar": true,
+    "verbindet": [
+     "700.6/HV250/1"
+    ]
+   },
+   "hinweis": "Schrauben berühren nur das Gerät, kein Gegenstück (Gehäusewand) im CAD: Rückfrage R6"
+  },
+  {
+   "id": "V31",
+   "name": "Schraubverbindung Linsenkopf 130",
+   "art": "verbindung",
+   "eltern": "G4",
+   "menge": 1,
+   "einheit": "Stk",
+   "werkstoff": null,
+   "norm": null,
+   "groesse": null,
+   "masse_kg": null,
+   "beleg": "cad:beruehrung:190",
+   "verbindung": {
+    "art": "schrauben",
+    "loesbar": true,
+    "verbindet": [
+     "700.6/HV40/1"
+    ]
+   },
+   "hinweis": "Schrauben berühren nur das Gerät, kein Gegenstück (Gehäusewand) im CAD: Rückfrage R6"
+  },
+  {
+   "id": "V32",
+   "name": "Schraubverbindung Linsenkopf 131",
+   "art": "verbindung",
+   "eltern": "G4",
+   "menge": 1,
+   "einheit": "Stk",
+   "werkstoff": null,
+   "norm": null,
+   "groesse": null,
+   "masse_kg": null,
+   "beleg": "cad:beruehrung:191",
+   "verbindung": {
+    "art": "schrauben",
+    "loesbar": true,
+    "verbindet": [
+     "700.6/HV40/1"
+    ]
+   },
+   "hinweis": "Schrauben berühren nur das Gerät, kein Gegenstück (Gehäusewand) im CAD: Rückfrage R6"
+  },
+  {
+   "id": "V33",
+   "name": "Schraubverbindung Linsenkopf 132",
+   "art": "verbindung",
+   "eltern": "G4",
+   "menge": 1,
+   "einheit": "Stk",
+   "werkstoff": null,
+   "norm": null,
+   "groesse": null,
+   "masse_kg": null,
+   "beleg": "cad:beruehrung:192",
+   "verbindung": {
+    "art": "schrauben",
+    "loesbar": true,
+    "verbindet": [
+     "700.6/HV40/1"
+    ]
+   },
+   "hinweis": "Schrauben berühren nur das Gerät, kein Gegenstück (Gehäusewand) im CAD: Rückfrage R6"
+  },
+  {
+   "id": "V34",
+   "name": "Schraubverbindung Linsenkopf 133",
+   "art": "verbindung",
+   "eltern": "G4",
+   "menge": 1,
+   "einheit": "Stk",
+   "werkstoff": null,
+   "norm": null,
+   "groesse": null,
+   "masse_kg": null,
+   "beleg": "cad:beruehrung:193",
+   "verbindung": {
+    "art": "schrauben",
+    "loesbar": true,
+    "verbindet": [
+     "700.6/HV40/1"
+    ]
+   },
+   "hinweis": "Schrauben berühren nur das Gerät, kein Gegenstück (Gehäusewand) im CAD: Rückfrage R6"
+  },
+  {
+   "id": "V35",
+   "name": "Schraubverbindung Linsenkopf 134",
+   "art": "verbindung",
+   "eltern": "G4",
+   "menge": 1,
+   "einheit": "Stk",
+   "werkstoff": null,
+   "norm": null,
+   "groesse": null,
+   "masse_kg": null,
+   "beleg": "cad:beruehrung:194",
+   "verbindung": {
+    "art": "schrauben",
+    "loesbar": true,
+    "verbindet": [
+     "700.7/NV/1"
+    ]
+   },
+   "hinweis": "Schrauben berühren nur das Gerät, kein Gegenstück (Gehäusewand) im CAD: Rückfrage R6"
+  },
+  {
+   "id": "V36",
+   "name": "Schraubverbindung Linsenkopf 135",
+   "art": "verbindung",
+   "eltern": "G4",
+   "menge": 1,
+   "einheit": "Stk",
+   "werkstoff": null,
+   "norm": null,
+   "groesse": null,
+   "masse_kg": null,
+   "beleg": "cad:beruehrung:195",
+   "verbindung": {
+    "art": "schrauben",
+    "loesbar": true,
+    "verbindet": [
+     "700.7/NV/1"
+    ]
+   },
+   "hinweis": "Schrauben berühren nur das Gerät, kein Gegenstück (Gehäusewand) im CAD: Rückfrage R6"
+  },
+  {
+   "id": "V37",
+   "name": "Schraubverbindung Mutter 096",
+   "art": "verbindung",
+   "eltern": "G2",
+   "menge": 1,
+   "einheit": "Stk",
+   "werkstoff": null,
+   "norm": null,
+   "groesse": null,
+   "masse_kg": null,
+   "beleg": "cad:beruehrung:79,178",
+   "verbindung": {
+    "art": "schrauben",
+    "loesbar": true,
+    "verbindet": [
+     "440.2/Schiene_HV_ein_plus__Pyrosicherung.a/1",
+     "700.4/Pyrosicherung/1"
+    ]
+   }
+  },
+  {
+   "id": "V38",
+   "name": "Schraubverbindung Mutter 097",
+   "art": "verbindung",
+   "eltern": "G2",
+   "menge": 1,
+   "einheit": "Stk",
+   "werkstoff": null,
+   "norm": null,
+   "groesse": null,
+   "masse_kg": null,
+   "beleg": "cad:beruehrung:98,179",
+   "verbindung": {
+    "art": "schrauben",
+    "loesbar": true,
+    "verbindet": [
+     "440.2/Schiene_Pyrosicherung.b__Vorladeschuetz.a/1",
+     "700.4/Pyrosicherung/1"
+    ]
+   }
+  },
+  {
+   "id": "V39",
+   "name": "Schraubverbindung Mutter 098",
+   "art": "verbindung",
+   "eltern": "G2",
+   "menge": 1,
+   "einheit": "Stk",
+   "werkstoff": null,
+   "norm": null,
+   "groesse": null,
+   "masse_kg": null,
+   "beleg": "cad:beruehrung:89,165",
+   "verbindung": {
+    "art": "schrauben",
+    "loesbar": true,
+    "verbindet": [
+     "440.2/Schiene_Pyrosicherung.b__Hauptschuetz_plus.a/1",
+     "700.2/Hauptschuetz_plus/1"
+    ]
+   }
+  },
+  {
+   "id": "V40",
+   "name": "Schraubverbindung Mutter 099",
+   "art": "verbindung",
+   "eltern": "G2",
+   "menge": 1,
+   "einheit": "Stk",
+   "werkstoff": null,
+   "norm": null,
+   "groesse": null,
+   "masse_kg": null,
+   "beleg": "cad:beruehrung:99,173",
+   "verbindung": {
+    "art": "schrauben",
+    "loesbar": true,
+    "verbindet": [
+     "440.2/Schiene_Pyrosicherung.b__Vorladeschuetz.a/1",
+     "700.3/Vorladeschuetz/1"
+    ]
+   }
+  },
+  {
+   "id": "V41",
+   "name": "Schraubverbindung Mutter 100",
+   "art": "verbindung",
+   "eltern": "G2",
+   "menge": 1,
+   "einheit": "Stk",
+   "werkstoff": null,
+   "norm": null,
+   "groesse": null,
+   "masse_kg": null,
+   "beleg": "cad:beruehrung:109,174",
+   "verbindung": {
+    "art": "schrauben",
+    "loesbar": true,
+    "verbindet": [
+     "440.2/Schiene_Vorladeschuetz.b__Vorladewiderstand.a/1",
+     "700.3/Vorladeschuetz/1"
+    ]
+   }
+  },
+  {
+   "id": "V42",
+   "name": "Schraubverbindung Mutter 101",
+   "art": "verbindung",
+   "eltern": "G2",
+   "menge": 1,
+   "einheit": "Stk",
+   "werkstoff": null,
+   "norm": null,
+   "groesse": null,
+   "masse_kg": null,
+   "beleg": "cad:beruehrung:110,176",
+   "verbindung": {
+    "art": "schrauben",
+    "loesbar": true,
+    "verbindet": [
+     "440.2/Schiene_Vorladeschuetz.b__Vorladewiderstand.a/1",
+     "700.3/Vorladewiderstand/1"
+    ]
+   }
+  },
+  {
+   "id": "V43",
+   "name": "Schraubverbindung Mutter 102",
+   "art": "verbindung",
+   "eltern": "G2",
+   "menge": 1,
+   "einheit": "Stk",
+   "werkstoff": null,
+   "norm": null,
+   "groesse": null,
+   "masse_kg": null,
+   "beleg": "cad:beruehrung:116,177",
+   "verbindung": {
+    "art": "schrauben",
+    "loesbar": true,
+    "verbindet": [
+     "440.2/Schiene_Vorladewiderstand.b__Hauptschuetz_plus.b/1",
+     "700.3/Vorladewiderstand/1"
+    ]
+   }
+  },
+  {
+   "id": "V44",
+   "name": "Schraubverbindung Mutter 103",
+   "art": "verbindung",
+   "eltern": "G2",
+   "menge": 1,
+   "einheit": "Stk",
+   "werkstoff": null,
+   "norm": null,
+   "groesse": null,
+   "masse_kg": null,
+   "beleg": "cad:beruehrung:117,166",
+   "verbindung": {
+    "art": "schrauben",
+    "loesbar": true,
+    "verbindet": [
+     "440.2/Schiene_Vorladewiderstand.b__Hauptschuetz_plus.b/1",
+     "700.2/Hauptschuetz_plus/1"
+    ]
+   }
+  },
+  {
+   "id": "V45",
+   "name": "Schraubverbindung Mutter 104",
+   "art": "verbindung",
+   "eltern": "G2",
+   "menge": 1,
+   "einheit": "Stk",
+   "werkstoff": null,
+   "norm": null,
+   "groesse": null,
+   "masse_kg": null,
+   "beleg": "cad:beruehrung:125,180",
+   "verbindung": {
+    "art": "schrauben",
+    "loesbar": true,
+    "verbindet": [
+     "440.2/Schiene_Hauptschuetz_plus.b__Schmelzsicherung.a/1",
+     "700.4/Schmelzsicherung/1"
+    ]
+   }
+  },
+  {
+   "id": "V46",
+   "name": "Schraubverbindung Mutter 105",
+   "art": "verbindung",
+   "eltern": "G2",
+   "menge": 1,
+   "einheit": "Stk",
+   "werkstoff": null,
+   "norm": null,
+   "groesse": null,
+   "masse_kg": null,
+   "beleg": "cad:beruehrung:133,182",
+   "verbindung": {
+    "art": "schrauben",
+    "loesbar": true,
+    "verbindet": [
+     "440.2/Schiene_Hauptschuetz_plus.b__HV250.plus/1",
+     "700.6/HV250/1"
+    ]
+   }
+  },
+  {
+   "id": "V47",
+   "name": "Schraubverbindung Mutter 106",
+   "art": "verbindung",
+   "eltern": "G2",
+   "menge": 1,
+   "einheit": "Stk",
+   "werkstoff": null,
+   "norm": null,
+   "groesse": null,
+   "masse_kg": null,
+   "beleg": "cad:beruehrung:139,181",
+   "verbindung": {
+    "art": "schrauben",
+    "loesbar": true,
+    "verbindet": [
+     "440.2/Schiene_Schmelzsicherung.b__HV40.plus/1",
+     "700.4/Schmelzsicherung/1"
+    ]
+   }
+  },
+  {
+   "id": "V48",
+   "name": "Schraubverbindung Mutter 107",
+   "art": "verbindung",
+   "eltern": "G2",
+   "menge": 1,
+   "einheit": "Stk",
+   "werkstoff": null,
+   "norm": null,
+   "groesse": null,
+   "masse_kg": null,
+   "beleg": "cad:beruehrung:140,188",
+   "verbindung": {
+    "art": "schrauben",
+    "loesbar": true,
+    "verbindet": [
+     "440.2/Schiene_Schmelzsicherung.b__HV40.plus/1",
+     "700.6/HV40/1"
+    ]
+   }
+  },
+  {
+   "id": "V49",
+   "name": "Schraubverbindung Mutter 108",
+   "art": "verbindung",
+   "eltern": "G2",
+   "menge": 1,
+   "einheit": "Stk",
+   "werkstoff": null,
+   "norm": null,
+   "groesse": null,
+   "masse_kg": null,
+   "beleg": "cad:beruehrung:147",
+   "verbindung": {
+    "art": "schrauben",
+    "loesbar": true,
+    "verbindet": [
+     "440.2/Schiene_HV_ein_minus__Shunt.a/1"
+    ]
+   }
+  },
+  {
+   "id": "V50",
+   "name": "Schraubverbindung Mutter 109",
+   "art": "verbindung",
+   "eltern": "G2",
+   "menge": 1,
+   "einheit": "Stk",
+   "werkstoff": null,
+   "norm": null,
+   "groesse": null,
+   "masse_kg": null,
+   "beleg": "cad:beruehrung:152",
+   "verbindung": {
+    "art": "schrauben",
+    "loesbar": true,
+    "verbindet": [
+     "440.2/Schiene_Shunt.b__Hauptschuetz_minus.a/1"
+    ]
+   }
+  },
+  {
+   "id": "V51",
+   "name": "Schraubverbindung Mutter 110",
+   "art": "verbindung",
+   "eltern": "G2",
+   "menge": 1,
+   "einheit": "Stk",
+   "werkstoff": null,
+   "norm": null,
+   "groesse": null,
+   "masse_kg": null,
+   "beleg": "cad:beruehrung:153,169",
+   "verbindung": {
+    "art": "schrauben",
+    "loesbar": true,
+    "verbindet": [
+     "440.2/Schiene_Shunt.b__Hauptschuetz_minus.a/1",
+     "700.2/Hauptschuetz_minus/1"
+    ]
+   }
+  },
+  {
+   "id": "V52",
+   "name": "Schraubverbindung Mutter 111",
+   "art": "verbindung",
+   "eltern": "G2",
+   "menge": 1,
+   "einheit": "Stk",
+   "werkstoff": null,
+   "norm": null,
+   "groesse": null,
+   "masse_kg": null,
+   "beleg": "cad:beruehrung:157,170",
+   "verbindung": {
+    "art": "schrauben",
+    "loesbar": true,
+    "verbindet": [
+     "440.2/Schiene_Hauptschuetz_minus.b__HV250.minus/1",
+     "700.2/Hauptschuetz_minus/1"
+    ]
+   }
+  },
+  {
+   "id": "V53",
+   "name": "Schraubverbindung Mutter 112",
+   "art": "verbindung",
+   "eltern": "G2",
+   "menge": 1,
+   "einheit": "Stk",
+   "werkstoff": null,
+   "norm": null,
+   "groesse": null,
+   "masse_kg": null,
+   "beleg": "cad:beruehrung:158,183",
+   "verbindung": {
+    "art": "schrauben",
+    "loesbar": true,
+    "verbindet": [
+     "440.2/Schiene_Hauptschuetz_minus.b__HV250.minus/1",
+     "700.6/HV250/1"
+    ]
+   }
+  },
+  {
+   "id": "V54",
+   "name": "Schraubverbindung Mutter 113",
+   "art": "verbindung",
+   "eltern": "G2",
+   "menge": 1,
+   "einheit": "Stk",
+   "werkstoff": null,
+   "norm": null,
+   "groesse": null,
+   "masse_kg": null,
+   "beleg": "cad:beruehrung:163,189",
+   "verbindung": {
+    "art": "schrauben",
+    "loesbar": true,
+    "verbindet": [
+     "440.2/Schiene_Hauptschuetz_minus.b__HV40.minus/1",
+     "700.6/HV40/1"
+    ]
+   }
+  },
+  {
+   "id": "V55",
+   "name": "Schraubverbindung Sechskant 122",
+   "art": "verbindung",
+   "eltern": "G1",
+   "menge": 1,
+   "einheit": "Stk",
+   "werkstoff": null,
+   "norm": null,
+   "groesse": null,
+   "masse_kg": null,
+   "beleg": "cad:beruehrung:43,167",
+   "verbindung": {
+    "art": "schrauben",
+    "loesbar": true,
+    "verbindet": [
+     "700.1/Schaltbox_Wanne/1",
+     "700.2/Hauptschuetz_plus/1"
+    ]
+   }
+  },
+  {
+   "id": "V56",
+   "name": "Schraubverbindung Sechskant 123",
+   "art": "verbindung",
+   "eltern": "G1",
+   "menge": 1,
+   "einheit": "Stk",
+   "werkstoff": null,
+   "norm": null,
+   "groesse": null,
+   "masse_kg": null,
+   "beleg": "cad:beruehrung:44,168",
+   "verbindung": {
+    "art": "schrauben",
+    "loesbar": true,
+    "verbindet": [
+     "700.1/Schaltbox_Wanne/1",
+     "700.2/Hauptschuetz_plus/1"
+    ]
+   }
+  },
+  {
+   "id": "V57",
+   "name": "Schraubverbindung Sechskant 124",
+   "art": "verbindung",
+   "eltern": "G1",
+   "menge": 1,
+   "einheit": "Stk",
+   "werkstoff": null,
+   "norm": null,
+   "groesse": null,
+   "masse_kg": null,
+   "beleg": "cad:beruehrung:45,171",
+   "verbindung": {
+    "art": "schrauben",
+    "loesbar": true,
+    "verbindet": [
+     "700.1/Schaltbox_Wanne/1",
+     "700.2/Hauptschuetz_minus/1"
+    ]
+   }
+  },
+  {
+   "id": "V58",
+   "name": "Schraubverbindung Sechskant 125",
+   "art": "verbindung",
+   "eltern": "G1",
+   "menge": 1,
+   "einheit": "Stk",
+   "werkstoff": null,
+   "norm": null,
+   "groesse": null,
+   "masse_kg": null,
+   "beleg": "cad:beruehrung:46,172",
+   "verbindung": {
+    "art": "schrauben",
+    "loesbar": true,
+    "verbindet": [
+     "700.1/Schaltbox_Wanne/1",
+     "700.2/Hauptschuetz_minus/1"
+    ]
+   }
+  },
+  {
+   "id": "V59",
+   "name": "Dichtung geklemmt (Deckel/Wanne)",
+   "art": "verbindung",
+   "eltern": "G1",
+   "menge": 1,
+   "einheit": "Stk",
+   "werkstoff": null,
+   "norm": null,
+   "groesse": null,
+   "masse_kg": null,
+   "beleg": "cad:beruehrung:16,48",
+   "verbindung": {
+    "art": "klemmen",
+    "loesbar": true,
+    "verbindet": [
+     "580.1/Dichtung_Schaltbox/1",
+     "700.1b/Schaltbox_Deckel/1",
+     "700.1/Schaltbox_Wanne/1"
+    ]
+   },
+   "hinweis": "Anpressung durch die Deckelschrauben V01..; Dichtung ist selbst Einzelteil"
+  },
+  {
+   "id": "V60",
+   "name": "Schrumpfschlauch auf Pyrosicherung.b__Vorladeschuetz.a",
+   "art": "verbindung",
+   "eltern": "G2",
+   "menge": 1,
+   "einheit": "Stk",
+   "werkstoff": null,
+   "norm": null,
+   "groesse": null,
+   "masse_kg": null,
+   "beleg": "cad:beruehrung:100",
+   "verbindung": {
+    "art": "aufschrumpfen",
+    "loesbar": false,
+    "verbindet": [
+     "440.2/Schiene_Pyrosicherung.b__Vorladeschuetz.a/1"
+    ]
+   }
+  },
+  {
+   "id": "V61",
+   "name": "Schrumpfschlauch auf Vorladewiderstand.b__Hauptschuetz_plus.b",
+   "art": "verbindung",
+   "eltern": "G2",
+   "menge": 1,
+   "einheit": "Stk",
+   "werkstoff": null,
+   "norm": null,
+   "groesse": null,
+   "masse_kg": null,
+   "beleg": "cad:beruehrung:119",
+   "verbindung": {
+    "art": "aufschrumpfen",
+    "loesbar": false,
+    "verbindet": [
+     "440.2/Schiene_Vorladewiderstand.b__Hauptschuetz_plus.b/1"
+    ]
+   }
+  },
+  {
+   "id": "V62",
+   "name": "Schrumpfschlauch auf Hauptschuetz_plus.b__Schmelzsicherung.a",
+   "art": "verbindung",
+   "eltern": "G2",
+   "menge": 1,
+   "einheit": "Stk",
+   "werkstoff": null,
+   "norm": null,
+   "groesse": null,
+   "masse_kg": null,
+   "beleg": "cad:beruehrung:127",
+   "verbindung": {
+    "art": "aufschrumpfen",
+    "loesbar": false,
+    "verbindet": [
+     "440.2/Schiene_Hauptschuetz_plus.b__Schmelzsicherung.a/1"
+    ]
+   }
+  },
+  {
+   "id": "V63",
+   "name": "Schrumpfschlauch auf Hauptschuetz_plus.b__HV250.plus",
+   "art": "verbindung",
+   "eltern": "G2",
+   "menge": 1,
+   "einheit": "Stk",
+   "werkstoff": null,
+   "norm": null,
+   "groesse": null,
+   "masse_kg": null,
+   "beleg": "cad:beruehrung:135",
+   "verbindung": {
+    "art": "aufschrumpfen",
+    "loesbar": false,
+    "verbindet": [
+     "440.2/Schiene_Hauptschuetz_plus.b__HV250.plus/1"
+    ]
+   }
+  },
+  {
+   "id": "V64",
+   "name": "Schrumpfschlauch auf Schmelzsicherung.b__HV40.plus",
+   "art": "verbindung",
+   "eltern": "G2",
+   "menge": 1,
+   "einheit": "Stk",
+   "werkstoff": null,
+   "norm": null,
+   "groesse": null,
+   "masse_kg": null,
+   "beleg": "cad:beruehrung:143",
+   "verbindung": {
+    "art": "aufschrumpfen",
+    "loesbar": false,
+    "verbindet": [
+     "440.2/Schiene_Schmelzsicherung.b__HV40.plus/1"
+    ]
+   }
+  },
+  {
+   "id": "V65",
+   "name": "Schrumpfschlauch auf HV_ein_minus__Shunt.a",
+   "art": "verbindung",
+   "eltern": "G2",
+   "menge": 1,
+   "einheit": "Stk",
+   "werkstoff": null,
+   "norm": null,
+   "groesse": null,
+   "masse_kg": null,
+   "beleg": "cad:beruehrung:149",
+   "verbindung": {
+    "art": "aufschrumpfen",
+    "loesbar": false,
+    "verbindet": [
+     "440.2/Schiene_HV_ein_minus__Shunt.a/1"
+    ]
+   }
+  },
+  {
+   "id": "V66",
+   "name": "Schrumpfschlauch auf Shunt.b__Hauptschuetz_minus.a",
+   "art": "verbindung",
+   "eltern": "G2",
+   "menge": 1,
+   "einheit": "Stk",
+   "werkstoff": null,
+   "norm": null,
+   "groesse": null,
+   "masse_kg": null,
+   "beleg": "cad:beruehrung:154",
+   "verbindung": {
+    "art": "aufschrumpfen",
+    "loesbar": false,
+    "verbindet": [
+     "440.2/Schiene_Shunt.b__Hauptschuetz_minus.a/1"
+    ]
+   }
+  },
+  {
+   "id": "V67",
+   "name": "Schrumpfschlauch auf Hauptschuetz_minus.b__HV250.minus",
+   "art": "verbindung",
+   "eltern": "G2",
+   "menge": 1,
+   "einheit": "Stk",
+   "werkstoff": null,
+   "norm": null,
+   "groesse": null,
+   "masse_kg": null,
+   "beleg": "cad:beruehrung:161",
+   "verbindung": {
+    "art": "aufschrumpfen",
+    "loesbar": false,
+    "verbindet": [
+     "440.2/Schiene_Hauptschuetz_minus.b__HV250.minus/1"
+    ]
+   }
+  },
+  {
+   "id": "V68",
+   "name": "Schrumpfschlauch auf Hauptschuetz_minus.b__HV40.minus",
+   "art": "verbindung",
+   "eltern": "G2",
+   "menge": 1,
+   "einheit": "Stk",
+   "werkstoff": null,
+   "norm": null,
+   "groesse": null,
+   "masse_kg": null,
+   "beleg": "cad:beruehrung:164",
+   "verbindung": {
+    "art": "aufschrumpfen",
+    "loesbar": false,
+    "verbindet": [
+     "440.2/Schiene_Hauptschuetz_minus.b__HV40.minus/1"
+    ]
+   }
   }
  ],
  "begruendungen_anlage": [
+  {
+   "paar": [
+    "590.4/Schrumpfschlauch_Pyrosicherung.b__Vorladeschuetz.a/1",
+    "440.2/Schiene_HV_ein_plus__Pyrosicherung.a/1"
+   ],
+   "grund": "Modellfehler B-BAT-061: Schlauch berührt fremde Schiene wegen Schienen-Durchdringung",
+   "typ": "modellfehler"
+  },
+  {
+   "paar": [
+    "590.4/Schrumpfschlauch_Pyrosicherung.b__Vorladeschuetz.a/1",
+    "440.2/Schiene_Vorladewiderstand.b__Hauptschuetz_plus.b/1"
+   ],
+   "grund": "Modellfehler B-BAT-061: Schlauch berührt fremde Schiene wegen Schienen-Durchdringung",
+   "typ": "modellfehler"
+  },
+  {
+   "paar": [
+    "590.4/Schrumpfschlauch_Pyrosicherung.b__Vorladeschuetz.a/1",
+    "440.2/Schiene_Hauptschuetz_plus.b__Schmelzsicherung.a/1"
+   ],
+   "grund": "Modellfehler B-BAT-061: Schlauch berührt fremde Schiene wegen Schienen-Durchdringung",
+   "typ": "modellfehler"
+  },
+  {
+   "paar": [
+    "590.4/Schrumpfschlauch_Pyrosicherung.b__Vorladeschuetz.a/1",
+    "440.2/Schiene_Hauptschuetz_plus.b__HV250.plus/1"
+   ],
+   "grund": "Modellfehler B-BAT-061: Schlauch berührt fremde Schiene wegen Schienen-Durchdringung",
+   "typ": "modellfehler"
+  },
   {
    "paar": [
     "590.4/Schrumpfschlauch_Pyrosicherung.b__Vorladeschuetz.a/1",
@@ -5303,6 +5202,14 @@
   {
    "paar": [
     "590.4/Schrumpfschlauch_Vorladewiderstand.b__Hauptschuetz_plus.b/1",
+    "440.2/Schiene_HV_ein_plus__Pyrosicherung.a/1"
+   ],
+   "grund": "Modellfehler B-BAT-061: Schlauch berührt fremde Schiene wegen Schienen-Durchdringung",
+   "typ": "modellfehler"
+  },
+  {
+   "paar": [
+    "590.4/Schrumpfschlauch_Vorladewiderstand.b__Hauptschuetz_plus.b/1",
     "440.2/Schiene_Pyrosicherung.b__Vorladeschuetz.a/1"
    ],
    "grund": "Modellfehler B-BAT-061: Schlauch berührt fremde Schiene wegen Schienen-Durchdringung",
@@ -5318,24 +5225,8 @@
   },
   {
    "paar": [
-    "590.4/Schrumpfschlauch_Vorladewiderstand.b__Hauptschuetz_plus.b/1",
-    "440.2/Schiene_Hauptschuetz_plus.b__Schmelzsicherung.a/1"
-   ],
-   "grund": "Modellfehler B-BAT-061: Schlauch berührt fremde Schiene wegen Schienen-Durchdringung",
-   "typ": "modellfehler"
-  },
-  {
-   "paar": [
-    "590.4/Schrumpfschlauch_Vorladewiderstand.b__Hauptschuetz_plus.b/1",
-    "440.2/Schiene_Hauptschuetz_minus.b__HV250.minus/1"
-   ],
-   "grund": "Modellfehler B-BAT-061: Schlauch berührt fremde Schiene wegen Schienen-Durchdringung",
-   "typ": "modellfehler"
-  },
-  {
-   "paar": [
-    "590.4/Schrumpfschlauch_Vorladewiderstand.b__Hauptschuetz_plus.b/1",
-    "440.2/Schiene_Hauptschuetz_minus.b__HV40.minus/1"
+    "590.4/Schrumpfschlauch_Hauptschuetz_plus.b__Schmelzsicherung.a/1",
+    "440.2/Schiene_HV_ein_plus__Pyrosicherung.a/1"
    ],
    "grund": "Modellfehler B-BAT-061: Schlauch berührt fremde Schiene wegen Schienen-Durchdringung",
    "typ": "modellfehler"
@@ -5351,15 +5242,7 @@
   {
    "paar": [
     "590.4/Schrumpfschlauch_Hauptschuetz_plus.b__Schmelzsicherung.a/1",
-    "440.2/Schiene_Vorladeschuetz.b__Vorladewiderstand.a/1"
-   ],
-   "grund": "Modellfehler B-BAT-061: Schlauch berührt fremde Schiene wegen Schienen-Durchdringung",
-   "typ": "modellfehler"
-  },
-  {
-   "paar": [
-    "590.4/Schrumpfschlauch_Hauptschuetz_plus.b__Schmelzsicherung.a/1",
-    "440.2/Schiene_Vorladewiderstand.b__Hauptschuetz_plus.b/1"
+    "440.2/Schiene_Schmelzsicherung.b__HV40.plus/1"
    ],
    "grund": "Modellfehler B-BAT-061: Schlauch berührt fremde Schiene wegen Schienen-Durchdringung",
    "typ": "modellfehler"
@@ -5374,32 +5257,8 @@
   },
   {
    "paar": [
-    "590.4/Schrumpfschlauch_Hauptschuetz_plus.b__Schmelzsicherung.a/1",
-    "440.2/Schiene_Hauptschuetz_minus.b__HV40.minus/1"
-   ],
-   "grund": "Modellfehler B-BAT-061: Schlauch berührt fremde Schiene wegen Schienen-Durchdringung",
-   "typ": "modellfehler"
-  },
-  {
-   "paar": [
     "590.4/Schrumpfschlauch_Hauptschuetz_plus.b__HV250.plus/1",
-    "440.2/Schiene_Pyrosicherung.b__Hauptschuetz_plus.a/1"
-   ],
-   "grund": "Modellfehler B-BAT-061: Schlauch berührt fremde Schiene wegen Schienen-Durchdringung",
-   "typ": "modellfehler"
-  },
-  {
-   "paar": [
-    "590.4/Schrumpfschlauch_Hauptschuetz_plus.b__HV250.plus/1",
-    "440.2/Schiene_Hauptschuetz_minus.b__HV250.minus/1"
-   ],
-   "grund": "Modellfehler B-BAT-061: Schlauch berührt fremde Schiene wegen Schienen-Durchdringung",
-   "typ": "modellfehler"
-  },
-  {
-   "paar": [
-    "590.4/Schrumpfschlauch_Hauptschuetz_plus.b__HV250.plus/1",
-    "440.2/Schiene_Hauptschuetz_minus.b__HV40.minus/1"
+    "440.2/Schiene_Pyrosicherung.b__Vorladeschuetz.a/1"
    ],
    "grund": "Modellfehler B-BAT-061: Schlauch berührt fremde Schiene wegen Schienen-Durchdringung",
    "typ": "modellfehler"
@@ -5415,7 +5274,7 @@
   {
    "paar": [
     "590.4/Schrumpfschlauch_Schmelzsicherung.b__HV40.plus/1",
-    "440.2/Schiene_Pyrosicherung.b__Hauptschuetz_plus.a/1"
+    "440.2/Schiene_Pyrosicherung.b__Vorladeschuetz.a/1"
    ],
    "grund": "Modellfehler B-BAT-061: Schlauch berührt fremde Schiene wegen Schienen-Durchdringung",
    "typ": "modellfehler"
@@ -5423,7 +5282,15 @@
   {
    "paar": [
     "590.4/Schrumpfschlauch_Schmelzsicherung.b__HV40.plus/1",
-    "440.2/Schiene_Pyrosicherung.b__Vorladeschuetz.a/1"
+    "440.2/Schiene_Hauptschuetz_plus.b__Schmelzsicherung.a/1"
+   ],
+   "grund": "Modellfehler B-BAT-061: Schlauch berührt fremde Schiene wegen Schienen-Durchdringung",
+   "typ": "modellfehler"
+  },
+  {
+   "paar": [
+    "590.4/Schrumpfschlauch_Schmelzsicherung.b__HV40.plus/1",
+    "440.2/Schiene_Hauptschuetz_minus.b__HV250.minus/1"
    ],
    "grund": "Modellfehler B-BAT-061: Schlauch berührt fremde Schiene wegen Schienen-Durchdringung",
    "typ": "modellfehler"
@@ -5439,6 +5306,14 @@
   {
    "paar": [
     "590.4/Schrumpfschlauch_Hauptschuetz_minus.b__HV250.minus/1",
+    "440.2/Schiene_HV_ein_plus__Pyrosicherung.a/1"
+   ],
+   "grund": "Modellfehler B-BAT-061: Schlauch berührt fremde Schiene wegen Schienen-Durchdringung",
+   "typ": "modellfehler"
+  },
+  {
+   "paar": [
+    "590.4/Schrumpfschlauch_Hauptschuetz_minus.b__HV250.minus/1",
     "440.2/Schiene_Pyrosicherung.b__Hauptschuetz_plus.a/1"
    ],
    "grund": "Modellfehler B-BAT-061: Schlauch berührt fremde Schiene wegen Schienen-Durchdringung",
@@ -5455,22 +5330,6 @@
   {
    "paar": [
     "590.4/Schrumpfschlauch_Hauptschuetz_minus.b__HV250.minus/1",
-    "440.2/Schiene_Vorladeschuetz.b__Vorladewiderstand.a/1"
-   ],
-   "grund": "Modellfehler B-BAT-061: Schlauch berührt fremde Schiene wegen Schienen-Durchdringung",
-   "typ": "modellfehler"
-  },
-  {
-   "paar": [
-    "590.4/Schrumpfschlauch_Hauptschuetz_minus.b__HV250.minus/1",
-    "440.2/Schiene_Vorladewiderstand.b__Hauptschuetz_plus.b/1"
-   ],
-   "grund": "Modellfehler B-BAT-061: Schlauch berührt fremde Schiene wegen Schienen-Durchdringung",
-   "typ": "modellfehler"
-  },
-  {
-   "paar": [
-    "590.4/Schrumpfschlauch_Hauptschuetz_minus.b__HV250.minus/1",
     "440.2/Schiene_Hauptschuetz_plus.b__Schmelzsicherung.a/1"
    ],
    "grund": "Modellfehler B-BAT-061: Schlauch berührt fremde Schiene wegen Schienen-Durchdringung",
@@ -5479,23 +5338,7 @@
   {
    "paar": [
     "590.4/Schrumpfschlauch_Hauptschuetz_minus.b__HV250.minus/1",
-    "440.2/Schiene_Hauptschuetz_plus.b__HV250.plus/1"
-   ],
-   "grund": "Modellfehler B-BAT-061: Schlauch berührt fremde Schiene wegen Schienen-Durchdringung",
-   "typ": "modellfehler"
-  },
-  {
-   "paar": [
-    "590.4/Schrumpfschlauch_Hauptschuetz_minus.b__HV250.minus/1",
-    "440.2/Schiene_Shunt.b__Hauptschuetz_minus.a/1"
-   ],
-   "grund": "Modellfehler B-BAT-061: Schlauch berührt fremde Schiene wegen Schienen-Durchdringung",
-   "typ": "modellfehler"
-  },
-  {
-   "paar": [
-    "590.4/Schrumpfschlauch_Hauptschuetz_minus.b__HV250.minus/1",
-    "440.2/Schiene_Hauptschuetz_minus.b__HV40.minus/1"
+    "440.2/Schiene_Schmelzsicherung.b__HV40.plus/1"
    ],
    "grund": "Modellfehler B-BAT-061: Schlauch berührt fremde Schiene wegen Schienen-Durchdringung",
    "typ": "modellfehler"
@@ -5551,7 +5394,7 @@
   {
    "paar": [
     "590.4/Schrumpfschlauch_Hauptschuetz_minus.b__HV40.minus/1",
-    "440.2/Schiene_Shunt.b__Hauptschuetz_minus.a/1"
+    "440.2/Schiene_Schmelzsicherung.b__HV40.plus/1"
    ],
    "grund": "Modellfehler B-BAT-061: Schlauch berührt fremde Schiene wegen Schienen-Durchdringung",
    "typ": "modellfehler"
@@ -5559,7 +5402,7 @@
   {
    "paar": [
     "590.4/Schrumpfschlauch_Hauptschuetz_minus.b__HV40.minus/1",
-    "440.2/Schiene_Hauptschuetz_minus.b__HV250.minus/1"
+    "440.2/Schiene_Shunt.b__Hauptschuetz_minus.a/1"
    ],
    "grund": "Modellfehler B-BAT-061: Schlauch berührt fremde Schiene wegen Schienen-Durchdringung",
    "typ": "modellfehler"
@@ -5567,7 +5410,7 @@
   {
    "paar": [
     "440.2/Schiene_HV_ein_plus__Pyrosicherung.a/1",
-    "440.2/Schiene_Pyrosicherung.b__Vorladeschuetz.a/1"
+    "440.2/Schiene_Schmelzsicherung.b__HV40.plus/1"
    ],
    "grund": "Modellfehler B-BAT-061: Schiene/Schiene durchdringen sich",
    "typ": "modellfehler"
@@ -5575,31 +5418,7 @@
   {
    "paar": [
     "440.2/Schiene_HV_ein_plus__Pyrosicherung.a/1",
-    "440.2/Schiene_Schmelzsicherung.b__HV40.plus/1"
-   ],
-   "grund": "Modellfehler B-BAT-061: Schiene/Schiene durchdringen sich",
-   "typ": "modellfehler"
-  },
-  {
-   "paar": [
-    "440.2/Schiene_Pyrosicherung.b__Hauptschuetz_plus.a/1",
-    "440.2/Schiene_Pyrosicherung.b__Vorladeschuetz.a/1"
-   ],
-   "grund": "Modellfehler B-BAT-061: Schiene/Schiene durchdringen sich",
-   "typ": "modellfehler"
-  },
-  {
-   "paar": [
-    "440.2/Schiene_Pyrosicherung.b__Hauptschuetz_plus.a/1",
-    "440.2/Schiene_Hauptschuetz_plus.b__HV250.plus/1"
-   ],
-   "grund": "Modellfehler B-BAT-061: Schiene/Schiene durchdringen sich",
-   "typ": "modellfehler"
-  },
-  {
-   "paar": [
-    "440.2/Schiene_Pyrosicherung.b__Hauptschuetz_plus.a/1",
-    "440.2/Schiene_Schmelzsicherung.b__HV40.plus/1"
+    "440.2/Schiene_Hauptschuetz_minus.b__HV250.minus/1"
    ],
    "grund": "Modellfehler B-BAT-061: Schiene/Schiene durchdringen sich",
    "typ": "modellfehler"
@@ -5623,23 +5442,7 @@
   {
    "paar": [
     "440.2/Schiene_Pyrosicherung.b__Vorladeschuetz.a/1",
-    "440.2/Schiene_Vorladewiderstand.b__Hauptschuetz_plus.b/1"
-   ],
-   "grund": "Modellfehler B-BAT-061: Schiene/Schiene durchdringen sich",
-   "typ": "modellfehler"
-  },
-  {
-   "paar": [
-    "440.2/Schiene_Pyrosicherung.b__Vorladeschuetz.a/1",
     "440.2/Schiene_Hauptschuetz_plus.b__Schmelzsicherung.a/1"
-   ],
-   "grund": "Modellfehler B-BAT-061: Schiene/Schiene durchdringen sich",
-   "typ": "modellfehler"
-  },
-  {
-   "paar": [
-    "440.2/Schiene_Pyrosicherung.b__Vorladeschuetz.a/1",
-    "440.2/Schiene_Schmelzsicherung.b__HV40.plus/1"
    ],
    "grund": "Modellfehler B-BAT-061: Schiene/Schiene durchdringen sich",
    "typ": "modellfehler"
@@ -5671,22 +5474,6 @@
   {
    "paar": [
     "440.2/Schiene_Vorladeschuetz.b__Vorladewiderstand.a/1",
-    "440.2/Schiene_Hauptschuetz_plus.b__Schmelzsicherung.a/1"
-   ],
-   "grund": "Modellfehler B-BAT-061: Schiene/Schiene durchdringen sich",
-   "typ": "modellfehler"
-  },
-  {
-   "paar": [
-    "440.2/Schiene_Vorladeschuetz.b__Vorladewiderstand.a/1",
-    "440.2/Schiene_Hauptschuetz_minus.b__HV250.minus/1"
-   ],
-   "grund": "Modellfehler B-BAT-061: Schiene/Schiene durchdringen sich",
-   "typ": "modellfehler"
-  },
-  {
-   "paar": [
-    "440.2/Schiene_Vorladeschuetz.b__Vorladewiderstand.a/1",
     "440.2/Schiene_Hauptschuetz_minus.b__HV40.minus/1"
    ],
    "grund": "Modellfehler B-BAT-061: Schiene/Schiene durchdringen sich",
@@ -5695,23 +5482,7 @@
   {
    "paar": [
     "440.2/Schiene_Vorladewiderstand.b__Hauptschuetz_plus.b/1",
-    "440.2/Schiene_Hauptschuetz_plus.b__Schmelzsicherung.a/1"
-   ],
-   "grund": "Modellfehler B-BAT-061: Schiene/Schiene durchdringen sich",
-   "typ": "modellfehler"
-  },
-  {
-   "paar": [
-    "440.2/Schiene_Vorladewiderstand.b__Hauptschuetz_plus.b/1",
-    "440.2/Schiene_Hauptschuetz_plus.b__HV250.plus/1"
-   ],
-   "grund": "Modellfehler B-BAT-061: Schiene/Schiene durchdringen sich",
-   "typ": "modellfehler"
-  },
-  {
-   "paar": [
-    "440.2/Schiene_Vorladewiderstand.b__Hauptschuetz_plus.b/1",
-    "440.2/Schiene_Hauptschuetz_minus.b__HV250.minus/1"
+    "440.2/Schiene_Schmelzsicherung.b__HV40.plus/1"
    ],
    "grund": "Modellfehler B-BAT-061: Schiene/Schiene durchdringen sich",
    "typ": "modellfehler"
@@ -5727,15 +5498,7 @@
   {
    "paar": [
     "440.2/Schiene_Hauptschuetz_plus.b__Schmelzsicherung.a/1",
-    "440.2/Schiene_Hauptschuetz_plus.b__HV250.plus/1"
-   ],
-   "grund": "Modellfehler B-BAT-061: Schiene/Schiene durchdringen sich",
-   "typ": "modellfehler"
-  },
-  {
-   "paar": [
-    "440.2/Schiene_Hauptschuetz_plus.b__Schmelzsicherung.a/1",
-    "440.2/Schiene_Shunt.b__Hauptschuetz_minus.a/1"
+    "440.2/Schiene_Schmelzsicherung.b__HV40.plus/1"
    ],
    "grund": "Modellfehler B-BAT-061: Schiene/Schiene durchdringen sich",
    "typ": "modellfehler"
@@ -5760,14 +5523,6 @@
    "paar": [
     "440.2/Schiene_Hauptschuetz_plus.b__HV250.plus/1",
     "440.2/Schiene_Schmelzsicherung.b__HV40.plus/1"
-   ],
-   "grund": "Modellfehler B-BAT-061: Schiene/Schiene durchdringen sich",
-   "typ": "modellfehler"
-  },
-  {
-   "paar": [
-    "440.2/Schiene_Hauptschuetz_plus.b__HV250.plus/1",
-    "440.2/Schiene_Hauptschuetz_minus.b__HV250.minus/1"
    ],
    "grund": "Modellfehler B-BAT-061: Schiene/Schiene durchdringen sich",
    "typ": "modellfehler"
@@ -5807,14 +5562,6 @@
   {
    "paar": [
     "440.2/Schiene_Shunt.b__Hauptschuetz_minus.a/1",
-    "440.2/Schiene_Hauptschuetz_minus.b__HV250.minus/1"
-   ],
-   "grund": "Modellfehler B-BAT-061: Schiene/Schiene durchdringen sich",
-   "typ": "modellfehler"
-  },
-  {
-   "paar": [
-    "440.2/Schiene_Shunt.b__Hauptschuetz_minus.a/1",
     "440.2/Schiene_Hauptschuetz_minus.b__HV40.minus/1"
    ],
    "grund": "Modellfehler B-BAT-061: Schiene/Schiene durchdringen sich",
@@ -5830,55 +5577,15 @@
   },
   {
    "paar": [
-    "590.1/Mutter_097_M8_BT-440/1",
-    "590.1/Mutter_099_M8_BT-440/1"
-   ],
-   "grund": "Modellfehler B-BAT-061: deckungsgleiche Muttern",
-   "typ": "modellfehler"
-  },
-  {
-   "paar": [
-    "590.1/Mutter_104_M8_BT-440/1",
-    "590.1/Mutter_105_M8_BT-440/1"
-   ],
-   "grund": "Modellfehler B-BAT-061: deckungsgleiche Muttern",
-   "typ": "modellfehler"
-  },
-  {
-   "paar": [
-    "590.1/Mutter_104_M8_BT-440/1",
-    "590.1/Mutter_107_M8_BT-440/1"
-   ],
-   "grund": "Modellfehler B-BAT-061: deckungsgleiche Muttern",
-   "typ": "modellfehler"
-  },
-  {
-   "paar": [
-    "590.1/Mutter_105_M8_BT-440/1",
-    "590.1/Mutter_107_M8_BT-440/1"
-   ],
-   "grund": "Modellfehler B-BAT-061: deckungsgleiche Muttern",
-   "typ": "modellfehler"
-  },
-  {
-   "paar": [
-    "590.1/Mutter_114_M8_BT-440/1",
-    "590.1/Mutter_116_M8_BT-440/1"
-   ],
-   "grund": "Modellfehler B-BAT-061: deckungsgleiche Muttern",
-   "typ": "modellfehler"
-  },
-  {
-   "paar": [
     "590.4/Schrumpfschlauch_Pyrosicherung.b__Vorladeschuetz.a/1",
-    "590.4/Schrumpfschlauch_Schmelzsicherung.b__HV40.plus/1"
+    "590.4/Schrumpfschlauch_Vorladewiderstand.b__Hauptschuetz_plus.b/1"
    ],
    "grund": "Modellfehler B-BAT-061: Schrumpfschlauch/Schrumpfschlauch durchdringen sich",
    "typ": "modellfehler"
   },
   {
    "paar": [
-    "590.4/Schrumpfschlauch_Vorladewiderstand.b__Hauptschuetz_plus.b/1",
+    "590.4/Schrumpfschlauch_Pyrosicherung.b__Vorladeschuetz.a/1",
     "590.4/Schrumpfschlauch_Hauptschuetz_plus.b__Schmelzsicherung.a/1"
    ],
    "grund": "Modellfehler B-BAT-061: Schrumpfschlauch/Schrumpfschlauch durchdringen sich",
@@ -5886,16 +5593,8 @@
   },
   {
    "paar": [
-    "590.4/Schrumpfschlauch_Vorladewiderstand.b__Hauptschuetz_plus.b/1",
-    "590.4/Schrumpfschlauch_Hauptschuetz_minus.b__HV250.minus/1"
-   ],
-   "grund": "Modellfehler B-BAT-061: Schrumpfschlauch/Schrumpfschlauch durchdringen sich",
-   "typ": "modellfehler"
-  },
-  {
-   "paar": [
-    "590.4/Schrumpfschlauch_Vorladewiderstand.b__Hauptschuetz_plus.b/1",
-    "590.4/Schrumpfschlauch_Hauptschuetz_minus.b__HV40.minus/1"
+    "590.4/Schrumpfschlauch_Hauptschuetz_plus.b__Schmelzsicherung.a/1",
+    "590.4/Schrumpfschlauch_Schmelzsicherung.b__HV40.plus/1"
    ],
    "grund": "Modellfehler B-BAT-061: Schrumpfschlauch/Schrumpfschlauch durchdringen sich",
    "typ": "modellfehler"
@@ -5910,43 +5609,11 @@
   },
   {
    "paar": [
-    "590.4/Schrumpfschlauch_Hauptschuetz_plus.b__Schmelzsicherung.a/1",
-    "590.4/Schrumpfschlauch_Hauptschuetz_minus.b__HV40.minus/1"
-   ],
-   "grund": "Modellfehler B-BAT-061: Schrumpfschlauch/Schrumpfschlauch durchdringen sich",
-   "typ": "modellfehler"
-  },
-  {
-   "paar": [
-    "590.4/Schrumpfschlauch_Hauptschuetz_plus.b__HV250.plus/1",
+    "590.4/Schrumpfschlauch_Schmelzsicherung.b__HV40.plus/1",
     "590.4/Schrumpfschlauch_Hauptschuetz_minus.b__HV250.minus/1"
    ],
    "grund": "Modellfehler B-BAT-061: Schrumpfschlauch/Schrumpfschlauch durchdringen sich",
    "typ": "modellfehler"
-  },
-  {
-   "paar": [
-    "590.4/Schrumpfschlauch_Hauptschuetz_plus.b__HV250.plus/1",
-    "590.4/Schrumpfschlauch_Hauptschuetz_minus.b__HV40.minus/1"
-   ],
-   "grund": "Modellfehler B-BAT-061: Schrumpfschlauch/Schrumpfschlauch durchdringen sich",
-   "typ": "modellfehler"
-  },
-  {
-   "paar": [
-    "590.4/Schrumpfschlauch_Hauptschuetz_minus.b__HV250.minus/1",
-    "590.4/Schrumpfschlauch_Hauptschuetz_minus.b__HV40.minus/1"
-   ],
-   "grund": "Modellfehler B-BAT-061: Schrumpfschlauch/Schrumpfschlauch durchdringen sich",
-   "typ": "modellfehler"
-  },
-  {
-   "paar": [
-    "700.1/Schaltbox_Wanne/1",
-    "440.2/Schiene_HV_ein_plus__Pyrosicherung.a/1"
-   ],
-   "grund": "Anlage: Schiene liegt an der Wanne an, kein Befestigungselement; Halt über Klemmstellen am Gerät. Isolation/Abstand zur Wanne offen: Rückfrage R7",
-   "typ": "anlage"
   },
   {
    "paar": [
@@ -5976,14 +5643,6 @@
    "paar": [
     "700.1/Schaltbox_Wanne/1",
     "440.2/Schiene_Schmelzsicherung.b__HV40.plus/1"
-   ],
-   "grund": "Anlage: Schiene liegt an der Wanne an, kein Befestigungselement; Halt über Klemmstellen am Gerät. Isolation/Abstand zur Wanne offen: Rückfrage R7",
-   "typ": "anlage"
-  },
-  {
-   "paar": [
-    "700.1/Schaltbox_Wanne/1",
-    "440.2/Schiene_HV_ein_minus__Shunt.a/1"
    ],
    "grund": "Anlage: Schiene liegt an der Wanne an, kein Befestigungselement; Halt über Klemmstellen am Gerät. Isolation/Abstand zur Wanne offen: Rückfrage R7",
    "typ": "anlage"
@@ -6079,9 +5738,73 @@
   {
    "paar": [
     "440.2/Schiene_HV_ein_plus__Pyrosicherung.a/1",
+    "440.2/Schiene_Pyrosicherung.b__Vorladeschuetz.a/1"
+   ],
+   "grund": "Anlage: Schiene/Schiene berühren sich ohne Durchdringung auf gleicher Ebene; Höhenstaffelung offen, B-BAT-063 (Nachbesserung 2026-11-30)",
+   "typ": "anlage"
+  },
+  {
+   "paar": [
+    "440.2/Schiene_HV_ein_plus__Pyrosicherung.a/1",
+    "440.2/Schiene_Hauptschuetz_plus.b__Schmelzsicherung.a/1"
+   ],
+   "grund": "Anlage: Schiene/Schiene berühren sich ohne Durchdringung auf gleicher Ebene; Höhenstaffelung offen, B-BAT-063 (Nachbesserung 2026-11-30)",
+   "typ": "anlage"
+  },
+  {
+   "paar": [
+    "440.2/Schiene_HV_ein_plus__Pyrosicherung.a/1",
     "590.2/Kabelschuh_Plus_Box/1"
    ],
    "grund": "Anlage: Kabelschuh liegt an der Schiene an; Klemmung (Bolzen/Mutter) und Kabel im CAD nicht modelliert: Rückfrage R8",
+   "typ": "anlage"
+  },
+  {
+   "paar": [
+    "440.2/Schiene_Pyrosicherung.b__Hauptschuetz_plus.a/1",
+    "440.2/Schiene_Pyrosicherung.b__Vorladeschuetz.a/1"
+   ],
+   "grund": "Anlage: Schiene/Schiene berühren sich ohne Durchdringung auf gleicher Ebene; Höhenstaffelung offen, B-BAT-063 (Nachbesserung 2026-11-30)",
+   "typ": "anlage"
+  },
+  {
+   "paar": [
+    "440.2/Schiene_Pyrosicherung.b__Vorladeschuetz.a/1",
+    "440.2/Schiene_Vorladewiderstand.b__Hauptschuetz_plus.b/1"
+   ],
+   "grund": "Anlage: Schiene/Schiene berühren sich ohne Durchdringung auf gleicher Ebene; Höhenstaffelung offen, B-BAT-063 (Nachbesserung 2026-11-30)",
+   "typ": "anlage"
+  },
+  {
+   "paar": [
+    "440.2/Schiene_Pyrosicherung.b__Vorladeschuetz.a/1",
+    "440.2/Schiene_Hauptschuetz_plus.b__HV250.plus/1"
+   ],
+   "grund": "Anlage: Schiene/Schiene berühren sich ohne Durchdringung auf gleicher Ebene; Höhenstaffelung offen, B-BAT-063 (Nachbesserung 2026-11-30)",
+   "typ": "anlage"
+  },
+  {
+   "paar": [
+    "440.2/Schiene_Pyrosicherung.b__Vorladeschuetz.a/1",
+    "440.2/Schiene_Schmelzsicherung.b__HV40.plus/1"
+   ],
+   "grund": "Anlage: Schiene/Schiene berühren sich ohne Durchdringung auf gleicher Ebene; Höhenstaffelung offen, B-BAT-063 (Nachbesserung 2026-11-30)",
+   "typ": "anlage"
+  },
+  {
+   "paar": [
+    "440.2/Schiene_Vorladewiderstand.b__Hauptschuetz_plus.b/1",
+    "440.2/Schiene_Hauptschuetz_plus.b__Schmelzsicherung.a/1"
+   ],
+   "grund": "Anlage: Schiene/Schiene berühren sich ohne Durchdringung auf gleicher Ebene; Höhenstaffelung offen, B-BAT-063 (Nachbesserung 2026-11-30)",
+   "typ": "anlage"
+  },
+  {
+   "paar": [
+    "440.2/Schiene_Hauptschuetz_plus.b__Schmelzsicherung.a/1",
+    "440.2/Schiene_Hauptschuetz_plus.b__HV250.plus/1"
+   ],
+   "grund": "Anlage: Schiene/Schiene berühren sich ohne Durchdringung auf gleicher Ebene; Höhenstaffelung offen, B-BAT-063 (Nachbesserung 2026-11-30)",
    "typ": "anlage"
   },
   {
@@ -6091,7 +5814,23 @@
    ],
    "grund": "Anlage: Kabelschuh liegt an der Schiene an; Klemmung (Bolzen/Mutter) und Kabel im CAD nicht modelliert: Rückfrage R8",
    "typ": "anlage"
+  },
+  {
+   "paar": [
+    "440.2/Schiene_Hauptschuetz_minus.b__HV40.minus/1",
+    "700.3/Vorladeschuetz/1"
+   ],
+   "grund": "Anlage: Schiene/Schlauch liegt auf dem Gerät auf (Leitungsebene = Oberkante des höchsten Geräts); Isolation/Abstand offen: Rückfrage R7",
+   "typ": "anlage"
+  },
+  {
+   "paar": [
+    "700.3/Vorladeschuetz/1",
+    "590.4/Schrumpfschlauch_Hauptschuetz_minus.b__HV40.minus/1"
+   ],
+   "grund": "Anlage: Schiene/Schlauch liegt auf dem Gerät auf (Leitungsebene = Oberkante des höchsten Geräts); Isolation/Abstand offen: Rückfrage R7",
+   "typ": "anlage"
   }
  ],
- "knoten_zahl": 323
+ "knoten_zahl": 319
 }

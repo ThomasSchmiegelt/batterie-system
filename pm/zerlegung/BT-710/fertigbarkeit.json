@@ -1,7 +1,7 @@
 {
  "hinweis": "KI-generiert (Claude Sonnet 5.5, fertigbarkeit.py), Entwurf. Alle Richtwerte sind Annahmen (ERWARTUNG_FERTIGBARKEIT.md §2).",
- "datum": "2026-11-30 16:13",
- "dauer_s": 5.3,
+ "datum": "2026-11-30 16:59",
+ "dauer_s": 6.1,
  "quelle_cad": "Generatoren wie stufe0.py (cad/baukasten), Variante LFP",
  "bewertungsregel": "A Richtwert erfüllt; B verfehlt, Abhilfe durch Parameter-/Detailänderung; C verfehlt, Neukonstruktion; – Richtwert/Daten fehlen; Gesamt = schlechtestes von A/B/C",
  "teile": [
@@ -13,25 +13,25 @@
    "kriterien": [
     {
      "kriterium": "Wandstärke 2–5 mm",
-     "messwert": "Wände 2.00…2.00 mm, Boden 2.00…2.00 mm (Strahltest, 78 Wand-, 25 Bodenstrahlen)",
+     "messwert": "Wände 2.04…2.04 mm, Boden 2.00…2.00 mm (Strahltest, 78 Wand-, 25 Bodenstrahlen)",
      "richtwert": "2–5 mm gleichmäßig (Annahme)",
      "bewertung": "A",
      "regel": "A: alle Messwerte in 2–5 mm; sonst B (Maßänderung)",
      "vorschlag": null,
-     "anmerkung": "Verhältnis max/min 1.00; Flanschdicke 2.00…2.00 mm (5 Strahlen); 1 Strahlen durch Löcher/Durchführung ohne Wert"
+     "anmerkung": "Verhältnis max/min 1.02; Flanschdicke 2.00…2.00 mm (5 Strahlen); 1 Strahlen durch Löcher/Durchführung ohne Wert"
     },
     {
      "kriterium": "Entformungsschräge ≥ 1°",
-     "messwert": "größte gemessene Neigung der Seitenflächen/Bohrungsachsen zur z-Achse 0.00° (18 steile Ebenen, 42 Zylinder um z)",
+     "messwert": "größte gemessene Neigung der Seitenflächen/Bohrungsachsen zur z-Achse 1.00° (18 steile Ebenen, 34 Zylinder um z)",
      "richtwert": "≥ 1° (Annahme)",
-     "bewertung": "B",
+     "bewertung": "A",
      "regel": "A: ≥ 1°; sonst B (Schräge am Modell ergänzen)",
-     "vorschlag": "Entformungsschräge ≥ 1° an Außen- und Innenwänden vorsehen",
+     "vorschlag": null,
      "anmerkung": null
     },
     {
      "kriterium": "Innenradien ≥ 1 mm, keine scharfen Innenkanten",
-     "messwert": "49 scharfe Innenkanten (Länge 3594 mm); Innen-Eckradien 3.00 mm",
+     "messwert": "12 scharfe Innenkanten (Länge 25 mm); Innen-Eckradien – mm",
      "richtwert": "Radius ≥ 1 mm, 0 scharfe Innenkanten (Annahme)",
      "bewertung": "B",
      "regel": "A: keine scharfe Innenkante und alle Eckradien ≥ 1; sonst B (Radius ergänzen)",
@@ -40,18 +40,18 @@
     },
     {
      "kriterium": "Keine Hinterschnitte in Entformungsrichtung (z)",
-     "messwert": "14 blockierte Flächen von 38 Proben: 7 Wandöffnungen (Flächenpaare Boden/Decke, z = 175.0, 178.0 mm), davon 0 ungepaarte (echte) Hinterschnitte; 2 Flächen ohne Probe",
+     "messwert": "10 blockierte Flächen von 46 Proben: 5 Wandöffnungen (Flächenpaare Boden/Decke, z = 175.0, 178.0, 181.0, 184.0 mm), davon 0 ungepaarte (echte) Hinterschnitte; 2 Flächen ohne Probe",
      "richtwert": "0 (Annahme)",
      "bewertung": "B",
      "regel": "A: 0 blockierte Flächen; B: nur Wandöffnungen (Schlitz mit Boden und Decke), Abhilfe Schieber oder Fräsen, Form bleibt; C: ungepaarte blockierte Flächen (Kern nicht ziehbar)",
      "vorschlag": "Wandschlitze der Schienen-Durchführung im Guss mit Schieber oder spanend herstellen (Gussbutzen und Bohren wie bei den Querbohrungen); Schlitzlage nach Neukonstruktion der Isolation (B-BAT-062) prüfen",
-     "anmerkung": "2 Querbohrungen (Achse ⟂ z, HV-Wanddurchführung): Gussbutzen und Bohren laut Richtwert, nicht als Hinterschnitt gezählt"
+     "anmerkung": "10 Querbohrungen (Achse ⟂ z, HV-Wanddurchführung): Gussbutzen und Bohren laut Richtwert, nicht als Hinterschnitt gezählt"
     }
    ],
    "gesamt": "B",
    "rohmessung": {
-    "wand_min": 2.0,
-    "wand_max": 2.0,
+    "wand_min": 2.0384,
+    "wand_max": 2.0437,
     "boden_min": 2.0,
     "boden_max": 2.0,
     "flansch": [
@@ -62,24 +62,24 @@
      2.0
     ],
     "n_strahlen_ausfall": 1,
-    "scharfe_innenkanten": 49,
-    "scharfe_innenkanten_laenge": 3593.85,
-    "scharfe_aussenkanten": 27,
-    "innen_eckradien": [
-     3.0
-    ],
-    "schraege_max": 0.0,
+    "scharfe_innenkanten": 12,
+    "scharfe_innenkanten_laenge": 24.5273,
+    "scharfe_aussenkanten": 46,
+    "innen_eckradien": [],
+    "schraege_max": 1.0,
     "schraege_min": 0.0,
     "steile_flaechen": 18,
-    "hinterschnitte": 14,
-    "hinterschnitt_proben": 38,
+    "hinterschnitte": 10,
+    "hinterschnitt_proben": 46,
     "ohne_probe": 2,
-    "querbohrungen": 2,
-    "wandoeffnungen_paare": 7,
+    "querbohrungen": 10,
+    "wandoeffnungen_paare": 5,
     "echte_hinterschnitte": 0,
     "schlitz_z": [
      175.0,
-     178.0
+     178.0,
+     181.0,
+     184.0
     ]
    }
   },
@@ -144,7 +144,80 @@
     },
     {
      "kriterium": "Biegeradius innen ≥ 1 × Dicke",
-     "messwert": "6 konkave 90°-Kanten (innere Knickkanten) im Körper, alle scharf (Radius 0): ja; modellierte Biegeradien: 0",
+     "messwert": "3 konkave 90°-Kanten (innere Knickkanten) im Körper, alle scharf (Radius 0): nein; modellierte Biegeradien: 2",
+     "richtwert": "Radius ≥ 3.0 mm (1 × Dicke, Annahme)",
+     "bewertung": "C",
+     "regel": "A: alle Knicke mit Radius ≥ Dicke; scharfe Knicke = Körper nicht abwickelbar wie modelliert = C",
+     "vorschlag": "Biegungen mit Innenradius ≥ Dicke (3 mm) modellieren (Generator: Zug als Sweep/Biegung statt Quader-Vereinigung), danach Abwicklung prüfen",
+     "anmerkung": "Abschnitte des Generators mit verschiedenen Breitenachsen: 2 (bei einfachen Biegungen um parallele Linien bleibt die Breitenachse gleich)"
+    },
+    {
+     "kriterium": "Lochabstand zur Biegekante ≥ 2 × Dicke",
+     "messwert": "kleinster Abstand Lochrand–Knickkante 32.01 mm (2 Löcher, Abstand zur inneren Knickkante, 3D)",
+     "richtwert": "≥ 6.0 mm (2 × Dicke, Annahme)",
+     "bewertung": "A",
+     "regel": "A: erfüllt; B: nicht erfüllt (Loch versetzen); –: Messung nicht möglich",
+     "vorschlag": null,
+     "anmerkung": null
+    },
+    {
+     "kriterium": "Abwicklung passt in Blechtafel",
+     "messwert": "Länge des Polygonzugs (Mittellinie, Generator) 126 mm",
+     "richtwert": "Tafelmaß liegt im Projekt nicht vor",
+     "bewertung": "–",
+     "regel": "– : Richtwert fehlt (kein Tafelmaß)",
+     "vorschlag": null,
+     "anmerkung": "Abwicklung nicht gemessen, weil Biegungen fehlen"
+    },
+    {
+     "kriterium": "Frei von Schienenüberlappung und Restkanten (B-BAT-063)",
+     "messwert": "2 Überlappungen mit unverbundenen Schienen (schienen_staffelung.json); Restkanten nicht verrundet: 2",
+     "richtwert": "0 Überlappungen, 0 Restkanten",
+     "bewertung": "C",
+     "regel": "A: keine Überlappung, alle Kanten verrundet; sonst C (Schienen kreuzen sich im jetzigen Layout, Umrouten = Auslegungsfrage, B-BAT-063)",
+     "vorschlag": "Schienenführung/Geräteordnung ändern (VER-006), 7 Höhenebenen nötig, 4 verfügbar",
+     "anmerkung": null
+    }
+   ],
+   "gesamt": "C",
+   "rohmessung": {
+    "dicken": [
+     3.0,
+     3.0,
+     3.0,
+     3.0
+    ],
+    "knickkanten": 3,
+    "biegeradien": [
+     3.0,
+     3.0
+    ],
+    "loecher": 2,
+    "loch_knick_min": 32.006,
+    "polygonzug_laenge_mm": 126.5,
+    "durchdringungen_b_bat_061": 2,
+    "polygon_knicke_generator": 3,
+    "breitenachsen": 2
+   }
+  },
+  {
+   "id": "440.2/Schiene_Pyrosicherung.b__Hauptschuetz_plus.a/1",
+   "name": "Schiene_Pyrosicherung.b__Hauptschuetz_plus.a",
+   "verfahren": "Stanz-Biegeteil Cu",
+   "gruppe": "G2",
+   "kriterien": [
+    {
+     "kriterium": "Konstante Dicke (abwickelbar)",
+     "messwert": "Dicke je Abschnitt 2.80…3.00 mm (4 Abschnitte, Strahl durch Abschnittsmitte)",
+     "richtwert": "konstant (Annahme)",
+     "bewertung": "C",
+     "regel": "A: alle Abschnitte gleich dick; sonst C",
+     "vorschlag": null,
+     "anmerkung": null
+    },
+    {
+     "kriterium": "Biegeradius innen ≥ 1 × Dicke",
+     "messwert": "1 konkave 90°-Kanten (innere Knickkanten) im Körper, alle scharf (Radius 0): nein; modellierte Biegeradien: 2",
      "richtwert": "Radius ≥ 3.0 mm (1 × Dicke, Annahme)",
      "bewertung": "C",
      "regel": "A: alle Knicke mit Radius ≥ Dicke; scharfe Knicke = Körper nicht abwickelbar wie modelliert = C",
@@ -162,89 +235,40 @@
     },
     {
      "kriterium": "Abwicklung passt in Blechtafel",
-     "messwert": "Länge des Polygonzugs (Mittellinie, Generator) 126 mm",
+     "messwert": "Länge des Polygonzugs (Mittellinie, Generator) 136 mm",
      "richtwert": "Tafelmaß liegt im Projekt nicht vor",
      "bewertung": "–",
      "regel": "– : Richtwert fehlt (kein Tafelmaß)",
      "vorschlag": null,
      "anmerkung": "Abwicklung nicht gemessen, weil Biegungen fehlen"
+    },
+    {
+     "kriterium": "Frei von Schienenüberlappung und Restkanten (B-BAT-063)",
+     "messwert": "2 Überlappungen mit unverbundenen Schienen (schienen_staffelung.json); Restkanten nicht verrundet: 2",
+     "richtwert": "0 Überlappungen, 0 Restkanten",
+     "bewertung": "C",
+     "regel": "A: keine Überlappung, alle Kanten verrundet; sonst C (Schienen kreuzen sich im jetzigen Layout, Umrouten = Auslegungsfrage, B-BAT-063)",
+     "vorschlag": "Schienenführung/Geräteordnung ändern (VER-006), 7 Höhenebenen nötig, 4 verfügbar",
+     "anmerkung": null
     }
    ],
    "gesamt": "C",
    "rohmessung": {
     "dicken": [
      3.0,
-     3.0,
+     2.8,
      3.0,
      3.0
     ],
-    "knickkanten": 6,
-    "biegeradien": [],
+    "knickkanten": 1,
+    "biegeradien": [
+     3.0,
+     3.0
+    ],
     "loecher": 2,
     "loch_knick_min": 29.783,
-    "polygonzug_laenge_mm": 126.5,
+    "polygonzug_laenge_mm": 136.0,
     "durchdringungen_b_bat_061": 2,
-    "polygon_knicke_generator": 3,
-    "breitenachsen": 2
-   }
-  },
-  {
-   "id": "440.2/Schiene_Pyrosicherung.b__Hauptschuetz_plus.a/1",
-   "name": "Schiene_Pyrosicherung.b__Hauptschuetz_plus.a",
-   "verfahren": "Stanz-Biegeteil Cu",
-   "gruppe": "G2",
-   "kriterien": [
-    {
-     "kriterium": "Konstante Dicke (abwickelbar)",
-     "messwert": "Dicke je Abschnitt 3.00…3.00 mm (4 Abschnitte, Strahl durch Abschnittsmitte)",
-     "richtwert": "konstant (Annahme)",
-     "bewertung": "A",
-     "regel": "A: alle Abschnitte gleich dick; sonst C",
-     "vorschlag": null,
-     "anmerkung": null
-    },
-    {
-     "kriterium": "Biegeradius innen ≥ 1 × Dicke",
-     "messwert": "12 konkave 90°-Kanten (innere Knickkanten) im Körper, alle scharf (Radius 0): ja; modellierte Biegeradien: 0",
-     "richtwert": "Radius ≥ 3.0 mm (1 × Dicke, Annahme)",
-     "bewertung": "C",
-     "regel": "A: alle Knicke mit Radius ≥ Dicke; scharfe Knicke = Körper nicht abwickelbar wie modelliert = C",
-     "vorschlag": "Biegungen mit Innenradius ≥ Dicke (3 mm) modellieren (Generator: Zug als Sweep/Biegung statt Quader-Vereinigung), danach Abwicklung prüfen",
-     "anmerkung": "Abschnitte des Generators mit verschiedenen Breitenachsen: 2 (bei einfachen Biegungen um parallele Linien bleibt die Breitenachse gleich)"
-    },
-    {
-     "kriterium": "Lochabstand zur Biegekante ≥ 2 × Dicke",
-     "messwert": "kleinster Abstand Lochrand–Knickkante 8.28 mm (2 Löcher, Abstand zur inneren Knickkante, 3D)",
-     "richtwert": "≥ 6.0 mm (2 × Dicke, Annahme)",
-     "bewertung": "A",
-     "regel": "A: erfüllt; B: nicht erfüllt (Loch versetzen); –: Messung nicht möglich",
-     "vorschlag": null,
-     "anmerkung": null
-    },
-    {
-     "kriterium": "Abwicklung passt in Blechtafel",
-     "messwert": "Länge des Polygonzugs (Mittellinie, Generator) 139 mm",
-     "richtwert": "Tafelmaß liegt im Projekt nicht vor",
-     "bewertung": "–",
-     "regel": "– : Richtwert fehlt (kein Tafelmaß)",
-     "vorschlag": null,
-     "anmerkung": "Abwicklung nicht gemessen, weil Biegungen fehlen"
-    }
-   ],
-   "gesamt": "C",
-   "rohmessung": {
-    "dicken": [
-     3.0,
-     3.0,
-     3.0,
-     3.0
-    ],
-    "knickkanten": 12,
-    "biegeradien": [],
-    "loecher": 2,
-    "loch_knick_min": 8.284,
-    "polygonzug_laenge_mm": 139.0,
-    "durchdringungen_b_bat_061": 5,
     "polygon_knicke_generator": 3,
     "breitenachsen": 2
    }
@@ -266,16 +290,16 @@
     },
     {
      "kriterium": "Biegeradius innen ≥ 1 × Dicke",
-     "messwert": "13 konkave 90°-Kanten (innere Knickkanten) im Körper, alle scharf (Radius 0): ja; modellierte Biegeradien: 0",
+     "messwert": "0 konkave 90°-Kanten (innere Knickkanten) im Körper, alle scharf (Radius 0): nein; modellierte Biegeradien: 3",
      "richtwert": "Radius ≥ 3.0 mm (1 × Dicke, Annahme)",
-     "bewertung": "C",
+     "bewertung": "A",
      "regel": "A: alle Knicke mit Radius ≥ Dicke; scharfe Knicke = Körper nicht abwickelbar wie modelliert = C",
      "vorschlag": "Biegungen mit Innenradius ≥ Dicke (3 mm) modellieren (Generator: Zug als Sweep/Biegung statt Quader-Vereinigung), danach Abwicklung prüfen",
      "anmerkung": "Abschnitte des Generators mit verschiedenen Breitenachsen: 2 (bei einfachen Biegungen um parallele Linien bleibt die Breitenachse gleich)"
     },
     {
      "kriterium": "Lochabstand zur Biegekante ≥ 2 × Dicke",
-     "messwert": "kleinster Abstand Lochrand–Knickkante 8.29 mm (2 Löcher, Abstand zur inneren Knickkante, 3D)",
+     "messwert": "kleinster Abstand Lochrand–Knickkante 22.29 mm (2 Löcher, Abstand zur inneren Knickkante, 3D)",
      "richtwert": "≥ 6.0 mm (2 × Dicke, Annahme)",
      "bewertung": "A",
      "regel": "A: erfüllt; B: nicht erfüllt (Loch versetzen); –: Messung nicht möglich",
@@ -284,12 +308,21 @@
     },
     {
      "kriterium": "Abwicklung passt in Blechtafel",
-     "messwert": "Länge des Polygonzugs (Mittellinie, Generator) 218 mm",
+     "messwert": "Länge des Polygonzugs (Mittellinie, Generator) 224 mm",
      "richtwert": "Tafelmaß liegt im Projekt nicht vor",
      "bewertung": "–",
      "regel": "– : Richtwert fehlt (kein Tafelmaß)",
      "vorschlag": null,
      "anmerkung": "Abwicklung nicht gemessen, weil Biegungen fehlen"
+    },
+    {
+     "kriterium": "Frei von Schienenüberlappung und Restkanten (B-BAT-063)",
+     "messwert": "3 Überlappungen mit unverbundenen Schienen (schienen_staffelung.json); Restkanten nicht verrundet: 0",
+     "richtwert": "0 Überlappungen, 0 Restkanten",
+     "bewertung": "C",
+     "regel": "A: keine Überlappung, alle Kanten verrundet; sonst C (Schienen kreuzen sich im jetzigen Layout, Umrouten = Auslegungsfrage, B-BAT-063)",
+     "vorschlag": "Schienenführung/Geräteordnung ändern (VER-006), 7 Höhenebenen nötig, 4 verfügbar",
+     "anmerkung": null
     }
    ],
    "gesamt": "C",
@@ -300,12 +333,16 @@
      3.0,
      3.0
     ],
-    "knickkanten": 13,
-    "biegeradien": [],
+    "knickkanten": 0,
+    "biegeradien": [
+     4.5,
+     4.5,
+     4.5
+    ],
     "loecher": 2,
-    "loch_knick_min": 8.29,
-    "polygonzug_laenge_mm": 218.125,
-    "durchdringungen_b_bat_061": 7,
+    "loch_knick_min": 22.29,
+    "polygonzug_laenge_mm": 224.125,
+    "durchdringungen_b_bat_061": 3,
     "polygon_knicke_generator": 3,
     "breitenachsen": 2
    }
@@ -318,7 +355,7 @@
    "kriterien": [
     {
      "kriterium": "Konstante Dicke (abwickelbar)",
-     "messwert": "Dicke je Abschnitt 3.00…3.00 mm (3 Abschnitte, Strahl durch Abschnittsmitte)",
+     "messwert": "Dicke je Abschnitt 3.00…3.00 mm (5 Abschnitte, Strahl durch Abschnittsmitte)",
      "richtwert": "konstant (Annahme)",
      "bewertung": "A",
      "regel": "A: alle Abschnitte gleich dick; sonst C",
@@ -327,16 +364,16 @@
     },
     {
      "kriterium": "Biegeradius innen ≥ 1 × Dicke",
-     "messwert": "2 konkave 90°-Kanten (innere Knickkanten) im Körper, alle scharf (Radius 0): ja; modellierte Biegeradien: 0",
+     "messwert": "0 konkave 90°-Kanten (innere Knickkanten) im Körper, alle scharf (Radius 0): nein; modellierte Biegeradien: 4",
      "richtwert": "Radius ≥ 3.0 mm (1 × Dicke, Annahme)",
-     "bewertung": "C",
+     "bewertung": "A",
      "regel": "A: alle Knicke mit Radius ≥ Dicke; scharfe Knicke = Körper nicht abwickelbar wie modelliert = C",
      "vorschlag": "Biegungen mit Innenradius ≥ Dicke (3 mm) modellieren (Generator: Zug als Sweep/Biegung statt Quader-Vereinigung), danach Abwicklung prüfen",
-     "anmerkung": "Abschnitte des Generators mit verschiedenen Breitenachsen: 3 (bei einfachen Biegungen um parallele Linien bleibt die Breitenachse gleich)"
+     "anmerkung": "Abschnitte des Generators mit verschiedenen Breitenachsen: 2 (bei einfachen Biegungen um parallele Linien bleibt die Breitenachse gleich)"
     },
     {
      "kriterium": "Lochabstand zur Biegekante ≥ 2 × Dicke",
-     "messwert": "kleinster Abstand Lochrand–Knickkante 26.40 mm (2 Löcher, Abstand zur inneren Knickkante, 3D)",
+     "messwert": "kleinster Abstand Lochrand–Knickkante 19.29 mm (2 Löcher, Abstand zur inneren Knickkante, 3D)",
      "richtwert": "≥ 6.0 mm (2 × Dicke, Annahme)",
      "bewertung": "A",
      "regel": "A: erfüllt; B: nicht erfüllt (Loch versetzen); –: Messung nicht möglich",
@@ -345,12 +382,21 @@
     },
     {
      "kriterium": "Abwicklung passt in Blechtafel",
-     "messwert": "Länge des Polygonzugs (Mittellinie, Generator) 121 mm",
+     "messwert": "Länge des Polygonzugs (Mittellinie, Generator) 167 mm",
      "richtwert": "Tafelmaß liegt im Projekt nicht vor",
      "bewertung": "–",
      "regel": "– : Richtwert fehlt (kein Tafelmaß)",
      "vorschlag": null,
      "anmerkung": "Abwicklung nicht gemessen, weil Biegungen fehlen"
+    },
+    {
+     "kriterium": "Frei von Schienenüberlappung und Restkanten (B-BAT-063)",
+     "messwert": "2 Überlappungen mit unverbundenen Schienen (schienen_staffelung.json); Restkanten nicht verrundet: 0",
+     "richtwert": "0 Überlappungen, 0 Restkanten",
+     "bewertung": "C",
+     "regel": "A: keine Überlappung, alle Kanten verrundet; sonst C (Schienen kreuzen sich im jetzigen Layout, Umrouten = Auslegungsfrage, B-BAT-063)",
+     "vorschlag": "Schienenführung/Geräteordnung ändern (VER-006), 7 Höhenebenen nötig, 4 verfügbar",
+     "anmerkung": null
     }
    ],
    "gesamt": "C",
@@ -358,16 +404,23 @@
     "dicken": [
      3.0,
      3.0,
+     3.0,
+     3.0,
      3.0
     ],
-    "knickkanten": 2,
-    "biegeradien": [],
+    "knickkanten": 0,
+    "biegeradien": [
+     4.5,
+     4.5,
+     4.5,
+     4.5
+    ],
     "loecher": 2,
-    "loch_knick_min": 26.403,
-    "polygonzug_laenge_mm": 120.885,
-    "durchdringungen_b_bat_061": 4,
-    "polygon_knicke_generator": 3,
-    "breitenachsen": 3
+    "loch_knick_min": 19.295,
+    "polygonzug_laenge_mm": 166.885,
+    "durchdringungen_b_bat_061": 2,
+    "polygon_knicke_generator": 4,
+    "breitenachsen": 2
    }
   },
   {
@@ -378,7 +431,7 @@
    "kriterien": [
     {
      "kriterium": "Konstante Dicke (abwickelbar)",
-     "messwert": "Dicke je Abschnitt 3.00…3.00 mm (3 Abschnitte, Strahl durch Abschnittsmitte)",
+     "messwert": "Dicke je Abschnitt 3.00…3.00 mm (5 Abschnitte, Strahl durch Abschnittsmitte)",
      "richtwert": "konstant (Annahme)",
      "bewertung": "A",
      "regel": "A: alle Abschnitte gleich dick; sonst C",
@@ -387,16 +440,16 @@
     },
     {
      "kriterium": "Biegeradius innen ≥ 1 × Dicke",
-     "messwert": "2 konkave 90°-Kanten (innere Knickkanten) im Körper, alle scharf (Radius 0): ja; modellierte Biegeradien: 0",
+     "messwert": "0 konkave 90°-Kanten (innere Knickkanten) im Körper, alle scharf (Radius 0): nein; modellierte Biegeradien: 4",
      "richtwert": "Radius ≥ 3.0 mm (1 × Dicke, Annahme)",
-     "bewertung": "C",
+     "bewertung": "A",
      "regel": "A: alle Knicke mit Radius ≥ Dicke; scharfe Knicke = Körper nicht abwickelbar wie modelliert = C",
      "vorschlag": "Biegungen mit Innenradius ≥ Dicke (3 mm) modellieren (Generator: Zug als Sweep/Biegung statt Quader-Vereinigung), danach Abwicklung prüfen",
-     "anmerkung": "Abschnitte des Generators mit verschiedenen Breitenachsen: 3 (bei einfachen Biegungen um parallele Linien bleibt die Breitenachse gleich)"
+     "anmerkung": "Abschnitte des Generators mit verschiedenen Breitenachsen: 2 (bei einfachen Biegungen um parallele Linien bleibt die Breitenachse gleich)"
     },
     {
      "kriterium": "Lochabstand zur Biegekante ≥ 2 × Dicke",
-     "messwert": "kleinster Abstand Lochrand–Knickkante 32.71 mm (2 Löcher, Abstand zur inneren Knickkante, 3D)",
+     "messwert": "kleinster Abstand Lochrand–Knickkante 26.08 mm (2 Löcher, Abstand zur inneren Knickkante, 3D)",
      "richtwert": "≥ 6.0 mm (2 × Dicke, Annahme)",
      "bewertung": "A",
      "regel": "A: erfüllt; B: nicht erfüllt (Loch versetzen); –: Messung nicht möglich",
@@ -405,12 +458,21 @@
     },
     {
      "kriterium": "Abwicklung passt in Blechtafel",
-     "messwert": "Länge des Polygonzugs (Mittellinie, Generator) 249 mm",
+     "messwert": "Länge des Polygonzugs (Mittellinie, Generator) 295 mm",
      "richtwert": "Tafelmaß liegt im Projekt nicht vor",
      "bewertung": "–",
      "regel": "– : Richtwert fehlt (kein Tafelmaß)",
      "vorschlag": null,
      "anmerkung": "Abwicklung nicht gemessen, weil Biegungen fehlen"
+    },
+    {
+     "kriterium": "Frei von Schienenüberlappung und Restkanten (B-BAT-063)",
+     "messwert": "3 Überlappungen mit unverbundenen Schienen (schienen_staffelung.json); Restkanten nicht verrundet: 0",
+     "richtwert": "0 Überlappungen, 0 Restkanten",
+     "bewertung": "C",
+     "regel": "A: keine Überlappung, alle Kanten verrundet; sonst C (Schienen kreuzen sich im jetzigen Layout, Umrouten = Auslegungsfrage, B-BAT-063)",
+     "vorschlag": "Schienenführung/Geräteordnung ändern (VER-006), 7 Höhenebenen nötig, 4 verfügbar",
+     "anmerkung": null
     }
    ],
    "gesamt": "C",
@@ -418,16 +480,23 @@
     "dicken": [
      3.0,
      3.0,
+     3.0,
+     3.0,
      3.0
     ],
-    "knickkanten": 2,
-    "biegeradien": [],
+    "knickkanten": 0,
+    "biegeradien": [
+     4.5,
+     4.5,
+     4.5,
+     4.5
+    ],
     "loecher": 2,
-    "loch_knick_min": 32.71,
-    "polygonzug_laenge_mm": 249.29,
-    "durchdringungen_b_bat_061": 6,
-    "polygon_knicke_generator": 3,
-    "breitenachsen": 3
+    "loch_knick_min": 26.085,
+    "polygonzug_laenge_mm": 295.29,
+    "durchdringungen_b_bat_061": 3,
+    "polygon_knicke_generator": 4,
+    "breitenachsen": 2
    }
   },
   {
@@ -447,16 +516,16 @@
     },
     {
      "kriterium": "Biegeradius innen ≥ 1 × Dicke",
-     "messwert": "10 konkave 90°-Kanten (innere Knickkanten) im Körper, alle scharf (Radius 0): ja; modellierte Biegeradien: 0",
+     "messwert": "0 konkave 90°-Kanten (innere Knickkanten) im Körper, alle scharf (Radius 0): nein; modellierte Biegeradien: 3",
      "richtwert": "Radius ≥ 3.0 mm (1 × Dicke, Annahme)",
-     "bewertung": "C",
+     "bewertung": "A",
      "regel": "A: alle Knicke mit Radius ≥ Dicke; scharfe Knicke = Körper nicht abwickelbar wie modelliert = C",
      "vorschlag": "Biegungen mit Innenradius ≥ Dicke (3 mm) modellieren (Generator: Zug als Sweep/Biegung statt Quader-Vereinigung), danach Abwicklung prüfen",
      "anmerkung": "Abschnitte des Generators mit verschiedenen Breitenachsen: 2 (bei einfachen Biegungen um parallele Linien bleibt die Breitenachse gleich)"
     },
     {
      "kriterium": "Lochabstand zur Biegekante ≥ 2 × Dicke",
-     "messwert": "kleinster Abstand Lochrand–Knickkante 30.58 mm (2 Löcher, Abstand zur inneren Knickkante, 3D)",
+     "messwert": "kleinster Abstand Lochrand–Knickkante 29.08 mm (2 Löcher, Abstand zur inneren Knickkante, 3D)",
      "richtwert": "≥ 6.0 mm (2 × Dicke, Annahme)",
      "bewertung": "A",
      "regel": "A: erfüllt; B: nicht erfüllt (Loch versetzen); –: Messung nicht möglich",
@@ -465,12 +534,21 @@
     },
     {
      "kriterium": "Abwicklung passt in Blechtafel",
-     "messwert": "Länge des Polygonzugs (Mittellinie, Generator) 337 mm",
+     "messwert": "Länge des Polygonzugs (Mittellinie, Generator) 346 mm",
      "richtwert": "Tafelmaß liegt im Projekt nicht vor",
      "bewertung": "–",
      "regel": "– : Richtwert fehlt (kein Tafelmaß)",
      "vorschlag": null,
      "anmerkung": "Abwicklung nicht gemessen, weil Biegungen fehlen"
+    },
+    {
+     "kriterium": "Frei von Schienenüberlappung und Restkanten (B-BAT-063)",
+     "messwert": "4 Überlappungen mit unverbundenen Schienen (schienen_staffelung.json); Restkanten nicht verrundet: 0",
+     "richtwert": "0 Überlappungen, 0 Restkanten",
+     "bewertung": "C",
+     "regel": "A: keine Überlappung, alle Kanten verrundet; sonst C (Schienen kreuzen sich im jetzigen Layout, Umrouten = Auslegungsfrage, B-BAT-063)",
+     "vorschlag": "Schienenführung/Geräteordnung ändern (VER-006), 7 Höhenebenen nötig, 4 verfügbar",
+     "anmerkung": null
     }
    ],
    "gesamt": "C",
@@ -481,12 +559,16 @@
      3.0,
      3.0
     ],
-    "knickkanten": 10,
-    "biegeradien": [],
+    "knickkanten": 0,
+    "biegeradien": [
+     4.5,
+     4.5,
+     4.5
+    ],
     "loecher": 2,
-    "loch_knick_min": 30.58,
-    "polygonzug_laenge_mm": 337.0,
-    "durchdringungen_b_bat_061": 7,
+    "loch_knick_min": 29.082,
+    "polygonzug_laenge_mm": 346.0,
+    "durchdringungen_b_bat_061": 4,
     "polygon_knicke_generator": 3,
     "breitenachsen": 2
    }
@@ -508,16 +590,16 @@
     },
     {
      "kriterium": "Biegeradius innen ≥ 1 × Dicke",
-     "messwert": "10 konkave 90°-Kanten (innere Knickkanten) im Körper, alle scharf (Radius 0): ja; modellierte Biegeradien: 0",
+     "messwert": "0 konkave 90°-Kanten (innere Knickkanten) im Körper, alle scharf (Radius 0): nein; modellierte Biegeradien: 3",
      "richtwert": "Radius ≥ 3.0 mm (1 × Dicke, Annahme)",
-     "bewertung": "C",
+     "bewertung": "A",
      "regel": "A: alle Knicke mit Radius ≥ Dicke; scharfe Knicke = Körper nicht abwickelbar wie modelliert = C",
      "vorschlag": "Biegungen mit Innenradius ≥ Dicke (3 mm) modellieren (Generator: Zug als Sweep/Biegung statt Quader-Vereinigung), danach Abwicklung prüfen",
      "anmerkung": "Abschnitte des Generators mit verschiedenen Breitenachsen: 2 (bei einfachen Biegungen um parallele Linien bleibt die Breitenachse gleich)"
     },
     {
      "kriterium": "Lochabstand zur Biegekante ≥ 2 × Dicke",
-     "messwert": "kleinster Abstand Lochrand–Knickkante 23.79 mm (2 Löcher, Abstand zur inneren Knickkante, 3D)",
+     "messwert": "kleinster Abstand Lochrand–Knickkante 25.29 mm (2 Löcher, Abstand zur inneren Knickkante, 3D)",
      "richtwert": "≥ 6.0 mm (2 × Dicke, Annahme)",
      "bewertung": "A",
      "regel": "A: erfüllt; B: nicht erfüllt (Loch versetzen); –: Messung nicht möglich",
@@ -526,12 +608,21 @@
     },
     {
      "kriterium": "Abwicklung passt in Blechtafel",
-     "messwert": "Länge des Polygonzugs (Mittellinie, Generator) 178 mm",
+     "messwert": "Länge des Polygonzugs (Mittellinie, Generator) 196 mm",
      "richtwert": "Tafelmaß liegt im Projekt nicht vor",
      "bewertung": "–",
      "regel": "– : Richtwert fehlt (kein Tafelmaß)",
      "vorschlag": null,
      "anmerkung": "Abwicklung nicht gemessen, weil Biegungen fehlen"
+    },
+    {
+     "kriterium": "Frei von Schienenüberlappung und Restkanten (B-BAT-063)",
+     "messwert": "2 Überlappungen mit unverbundenen Schienen (schienen_staffelung.json); Restkanten nicht verrundet: 0",
+     "richtwert": "0 Überlappungen, 0 Restkanten",
+     "bewertung": "C",
+     "regel": "A: keine Überlappung, alle Kanten verrundet; sonst C (Schienen kreuzen sich im jetzigen Layout, Umrouten = Auslegungsfrage, B-BAT-063)",
+     "vorschlag": "Schienenführung/Geräteordnung ändern (VER-006), 7 Höhenebenen nötig, 4 verfügbar",
+     "anmerkung": null
     }
    ],
    "gesamt": "C",
@@ -542,12 +633,16 @@
      3.0,
      3.0
     ],
-    "knickkanten": 10,
-    "biegeradien": [],
+    "knickkanten": 0,
+    "biegeradien": [
+     4.5,
+     4.5,
+     4.5
+    ],
     "loecher": 2,
-    "loch_knick_min": 23.79,
-    "polygonzug_laenge_mm": 178.0,
-    "durchdringungen_b_bat_061": 6,
+    "loch_knick_min": 25.288,
+    "polygonzug_laenge_mm": 196.0,
+    "durchdringungen_b_bat_061": 2,
     "polygon_knicke_generator": 3,
     "breitenachsen": 2
    }
@@ -560,7 +655,7 @@
    "kriterien": [
     {
      "kriterium": "Konstante Dicke (abwickelbar)",
-     "messwert": "Dicke je Abschnitt 3.00…3.00 mm (4 Abschnitte, Strahl durch Abschnittsmitte)",
+     "messwert": "Dicke je Abschnitt 3.00…3.00 mm (5 Abschnitte, Strahl durch Abschnittsmitte)",
      "richtwert": "konstant (Annahme)",
      "bewertung": "A",
      "regel": "A: alle Abschnitte gleich dick; sonst C",
@@ -569,16 +664,16 @@
     },
     {
      "kriterium": "Biegeradius innen ≥ 1 × Dicke",
-     "messwert": "12 konkave 90°-Kanten (innere Knickkanten) im Körper, alle scharf (Radius 0): ja; modellierte Biegeradien: 0",
+     "messwert": "0 konkave 90°-Kanten (innere Knickkanten) im Körper, alle scharf (Radius 0): nein; modellierte Biegeradien: 4",
      "richtwert": "Radius ≥ 3.0 mm (1 × Dicke, Annahme)",
-     "bewertung": "C",
+     "bewertung": "A",
      "regel": "A: alle Knicke mit Radius ≥ Dicke; scharfe Knicke = Körper nicht abwickelbar wie modelliert = C",
      "vorschlag": "Biegungen mit Innenradius ≥ Dicke (3 mm) modellieren (Generator: Zug als Sweep/Biegung statt Quader-Vereinigung), danach Abwicklung prüfen",
      "anmerkung": "Abschnitte des Generators mit verschiedenen Breitenachsen: 2 (bei einfachen Biegungen um parallele Linien bleibt die Breitenachse gleich)"
     },
     {
      "kriterium": "Lochabstand zur Biegekante ≥ 2 × Dicke",
-     "messwert": "kleinster Abstand Lochrand–Knickkante 8.29 mm (2 Löcher, Abstand zur inneren Knickkante, 3D)",
+     "messwert": "kleinster Abstand Lochrand–Knickkante 24.79 mm (2 Löcher, Abstand zur inneren Knickkante, 3D)",
      "richtwert": "≥ 6.0 mm (2 × Dicke, Annahme)",
      "bewertung": "A",
      "regel": "A: erfüllt; B: nicht erfüllt (Loch versetzen); –: Messung nicht möglich",
@@ -593,6 +688,15 @@
      "regel": "– : Richtwert fehlt (kein Tafelmaß)",
      "vorschlag": null,
      "anmerkung": "Abwicklung nicht gemessen, weil Biegungen fehlen"
+    },
+    {
+     "kriterium": "Frei von Schienenüberlappung und Restkanten (B-BAT-063)",
+     "messwert": "6 Überlappungen mit unverbundenen Schienen (schienen_staffelung.json); Restkanten nicht verrundet: 0",
+     "richtwert": "0 Überlappungen, 0 Restkanten",
+     "bewertung": "C",
+     "regel": "A: keine Überlappung, alle Kanten verrundet; sonst C (Schienen kreuzen sich im jetzigen Layout, Umrouten = Auslegungsfrage, B-BAT-063)",
+     "vorschlag": "Schienenführung/Geräteordnung ändern (VER-006), 7 Höhenebenen nötig, 4 verfügbar",
+     "anmerkung": null
     }
    ],
    "gesamt": "C",
@@ -601,15 +705,21 @@
      3.0,
      3.0,
      3.0,
+     3.0,
      3.0
     ],
-    "knickkanten": 12,
-    "biegeradien": [],
+    "knickkanten": 0,
+    "biegeradien": [
+     4.5,
+     4.5,
+     4.5,
+     4.5
+    ],
     "loecher": 2,
-    "loch_knick_min": 8.29,
+    "loch_knick_min": 24.789,
     "polygonzug_laenge_mm": 317.95,
     "durchdringungen_b_bat_061": 6,
-    "polygon_knicke_generator": 3,
+    "polygon_knicke_generator": 4,
     "breitenachsen": 2
    }
   },
@@ -630,16 +740,16 @@
     },
     {
      "kriterium": "Biegeradius innen ≥ 1 × Dicke",
-     "messwert": "15 konkave 90°-Kanten (innere Knickkanten) im Körper, alle scharf (Radius 0): ja; modellierte Biegeradien: 0",
+     "messwert": "0 konkave 90°-Kanten (innere Knickkanten) im Körper, alle scharf (Radius 0): nein; modellierte Biegeradien: 4",
      "richtwert": "Radius ≥ 3.0 mm (1 × Dicke, Annahme)",
-     "bewertung": "C",
+     "bewertung": "A",
      "regel": "A: alle Knicke mit Radius ≥ Dicke; scharfe Knicke = Körper nicht abwickelbar wie modelliert = C",
      "vorschlag": "Biegungen mit Innenradius ≥ Dicke (3 mm) modellieren (Generator: Zug als Sweep/Biegung statt Quader-Vereinigung), danach Abwicklung prüfen",
      "anmerkung": "Abschnitte des Generators mit verschiedenen Breitenachsen: 2 (bei einfachen Biegungen um parallele Linien bleibt die Breitenachse gleich)"
     },
     {
      "kriterium": "Lochabstand zur Biegekante ≥ 2 × Dicke",
-     "messwert": "kleinster Abstand Lochrand–Knickkante 8.29 mm (2 Löcher, Abstand zur inneren Knickkante, 3D)",
+     "messwert": "kleinster Abstand Lochrand–Knickkante 14.81 mm (2 Löcher, Abstand zur inneren Knickkante, 3D)",
      "richtwert": "≥ 6.0 mm (2 × Dicke, Annahme)",
      "bewertung": "A",
      "regel": "A: erfüllt; B: nicht erfüllt (Loch versetzen); –: Messung nicht möglich",
@@ -654,6 +764,15 @@
      "regel": "– : Richtwert fehlt (kein Tafelmaß)",
      "vorschlag": null,
      "anmerkung": "Abwicklung nicht gemessen, weil Biegungen fehlen"
+    },
+    {
+     "kriterium": "Frei von Schienenüberlappung und Restkanten (B-BAT-063)",
+     "messwert": "1 Überlappungen mit unverbundenen Schienen (schienen_staffelung.json); Restkanten nicht verrundet: 0",
+     "richtwert": "0 Überlappungen, 0 Restkanten",
+     "bewertung": "C",
+     "regel": "A: keine Überlappung, alle Kanten verrundet; sonst C (Schienen kreuzen sich im jetzigen Layout, Umrouten = Auslegungsfrage, B-BAT-063)",
+     "vorschlag": "Schienenführung/Geräteordnung ändern (VER-006), 7 Höhenebenen nötig, 4 verfügbar",
+     "anmerkung": null
     }
    ],
    "gesamt": "C",
@@ -665,10 +784,15 @@
      3.0,
      3.0
     ],
-    "knickkanten": 15,
-    "biegeradien": [],
+    "knickkanten": 0,
+    "biegeradien": [
+     4.5,
+     4.5,
+     4.5,
+     4.5
+    ],
     "loecher": 2,
-    "loch_knick_min": 8.29,
+    "loch_knick_min": 14.809,
     "polygonzug_laenge_mm": 242.7,
     "durchdringungen_b_bat_061": 1,
     "polygon_knicke_generator": 4,
@@ -692,16 +816,16 @@
     },
     {
      "kriterium": "Biegeradius innen ≥ 1 × Dicke",
-     "messwert": "17 konkave 90°-Kanten (innere Knickkanten) im Körper, alle scharf (Radius 0): ja; modellierte Biegeradien: 0",
+     "messwert": "0 konkave 90°-Kanten (innere Knickkanten) im Körper, alle scharf (Radius 0): nein; modellierte Biegeradien: 4",
      "richtwert": "Radius ≥ 3.0 mm (1 × Dicke, Annahme)",
-     "bewertung": "C",
+     "bewertung": "A",
      "regel": "A: alle Knicke mit Radius ≥ Dicke; scharfe Knicke = Körper nicht abwickelbar wie modelliert = C",
      "vorschlag": "Biegungen mit Innenradius ≥ Dicke (3 mm) modellieren (Generator: Zug als Sweep/Biegung statt Quader-Vereinigung), danach Abwicklung prüfen",
      "anmerkung": "Abschnitte des Generators mit verschiedenen Breitenachsen: 2 (bei einfachen Biegungen um parallele Linien bleibt die Breitenachse gleich)"
     },
     {
      "kriterium": "Lochabstand zur Biegekante ≥ 2 × Dicke",
-     "messwert": "kleinster Abstand Lochrand–Knickkante 8.29 mm (2 Löcher, Abstand zur inneren Knickkante, 3D)",
+     "messwert": "kleinster Abstand Lochrand–Knickkante 14.81 mm (2 Löcher, Abstand zur inneren Knickkante, 3D)",
      "richtwert": "≥ 6.0 mm (2 × Dicke, Annahme)",
      "bewertung": "A",
      "regel": "A: erfüllt; B: nicht erfüllt (Loch versetzen); –: Messung nicht möglich",
@@ -716,6 +840,15 @@
      "regel": "– : Richtwert fehlt (kein Tafelmaß)",
      "vorschlag": null,
      "anmerkung": "Abwicklung nicht gemessen, weil Biegungen fehlen"
+    },
+    {
+     "kriterium": "Frei von Schienenüberlappung und Restkanten (B-BAT-063)",
+     "messwert": "2 Überlappungen mit unverbundenen Schienen (schienen_staffelung.json); Restkanten nicht verrundet: 0",
+     "richtwert": "0 Überlappungen, 0 Restkanten",
+     "bewertung": "C",
+     "regel": "A: keine Überlappung, alle Kanten verrundet; sonst C (Schienen kreuzen sich im jetzigen Layout, Umrouten = Auslegungsfrage, B-BAT-063)",
+     "vorschlag": "Schienenführung/Geräteordnung ändern (VER-006), 7 Höhenebenen nötig, 4 verfügbar",
+     "anmerkung": null
     }
    ],
    "gesamt": "C",
@@ -727,12 +860,17 @@
      3.0,
      3.0
     ],
-    "knickkanten": 17,
-    "biegeradien": [],
+    "knickkanten": 0,
+    "biegeradien": [
+     4.5,
+     4.5,
+     4.5,
+     4.5
+    ],
     "loecher": 2,
-    "loch_knick_min": 8.29,
+    "loch_knick_min": 14.809,
     "polygonzug_laenge_mm": 470.89,
-    "durchdringungen_b_bat_061": 4,
+    "durchdringungen_b_bat_061": 2,
     "polygon_knicke_generator": 4,
     "breitenachsen": 2
    }
@@ -754,16 +892,16 @@
     },
     {
      "kriterium": "Biegeradius innen ≥ 1 × Dicke",
-     "messwert": "10 konkave 90°-Kanten (innere Knickkanten) im Körper, alle scharf (Radius 0): ja; modellierte Biegeradien: 0",
+     "messwert": "0 konkave 90°-Kanten (innere Knickkanten) im Körper, alle scharf (Radius 0): nein; modellierte Biegeradien: 3",
      "richtwert": "Radius ≥ 3.0 mm (1 × Dicke, Annahme)",
-     "bewertung": "C",
+     "bewertung": "A",
      "regel": "A: alle Knicke mit Radius ≥ Dicke; scharfe Knicke = Körper nicht abwickelbar wie modelliert = C",
      "vorschlag": "Biegungen mit Innenradius ≥ Dicke (3 mm) modellieren (Generator: Zug als Sweep/Biegung statt Quader-Vereinigung), danach Abwicklung prüfen",
      "anmerkung": "Abschnitte des Generators mit verschiedenen Breitenachsen: 2 (bei einfachen Biegungen um parallele Linien bleibt die Breitenachse gleich)"
     },
     {
      "kriterium": "Lochabstand zur Biegekante ≥ 2 × Dicke",
-     "messwert": "kleinster Abstand Lochrand–Knickkante 23.79 mm (2 Löcher, Abstand zur inneren Knickkante, 3D)",
+     "messwert": "kleinster Abstand Lochrand–Knickkante 19.30 mm (2 Löcher, Abstand zur inneren Knickkante, 3D)",
      "richtwert": "≥ 6.0 mm (2 × Dicke, Annahme)",
      "bewertung": "A",
      "regel": "A: erfüllt; B: nicht erfüllt (Loch versetzen); –: Messung nicht möglich",
@@ -778,6 +916,15 @@
      "regel": "– : Richtwert fehlt (kein Tafelmaß)",
      "vorschlag": null,
      "anmerkung": "Abwicklung nicht gemessen, weil Biegungen fehlen"
+    },
+    {
+     "kriterium": "Frei von Schienenüberlappung und Restkanten (B-BAT-063)",
+     "messwert": "5 Überlappungen mit unverbundenen Schienen (schienen_staffelung.json); Restkanten nicht verrundet: 0",
+     "richtwert": "0 Überlappungen, 0 Restkanten",
+     "bewertung": "C",
+     "regel": "A: keine Überlappung, alle Kanten verrundet; sonst C (Schienen kreuzen sich im jetzigen Layout, Umrouten = Auslegungsfrage, B-BAT-063)",
+     "vorschlag": "Schienenführung/Geräteordnung ändern (VER-006), 7 Höhenebenen nötig, 4 verfügbar",
+     "anmerkung": null
     }
    ],
    "gesamt": "C",
@@ -788,12 +935,16 @@
      3.0,
      3.0
     ],
-    "knickkanten": 10,
-    "biegeradien": [],
+    "knickkanten": 0,
+    "biegeradien": [
+     4.5,
+     4.5,
+     4.5
+    ],
     "loecher": 2,
-    "loch_knick_min": 23.79,
+    "loch_knick_min": 19.298,
     "polygonzug_laenge_mm": 459.49,
-    "durchdringungen_b_bat_061": 9,
+    "durchdringungen_b_bat_061": 6,
     "polygon_knicke_generator": 3,
     "breitenachsen": 2
    }
@@ -815,7 +966,7 @@
     },
     {
      "kriterium": "Biegeradius innen ≥ 1 × Dicke",
-     "messwert": "5 konkave 90°-Kanten (innere Knickkanten) im Körper, alle scharf (Radius 0): ja; modellierte Biegeradien: 0",
+     "messwert": "3 konkave 90°-Kanten (innere Knickkanten) im Körper, alle scharf (Radius 0): nein; modellierte Biegeradien: 2",
      "richtwert": "Radius ≥ 3.0 mm (1 × Dicke, Annahme)",
      "bewertung": "C",
      "regel": "A: alle Knicke mit Radius ≥ Dicke; scharfe Knicke = Körper nicht abwickelbar wie modelliert = C",
@@ -824,7 +975,7 @@
     },
     {
      "kriterium": "Lochabstand zur Biegekante ≥ 2 × Dicke",
-     "messwert": "kleinster Abstand Lochrand–Knickkante 29.28 mm (2 Löcher, Abstand zur inneren Knickkante, 3D)",
+     "messwert": "kleinster Abstand Lochrand–Knickkante 30.58 mm (2 Löcher, Abstand zur inneren Knickkante, 3D)",
      "richtwert": "≥ 6.0 mm (2 × Dicke, Annahme)",
      "bewertung": "A",
      "regel": "A: erfüllt; B: nicht erfüllt (Loch versetzen); –: Messung nicht möglich",
@@ -833,12 +984,21 @@
     },
     {
      "kriterium": "Abwicklung passt in Blechtafel",
-     "messwert": "Länge des Polygonzugs (Mittellinie, Generator) 402 mm",
+     "messwert": "Länge des Polygonzugs (Mittellinie, Generator) 399 mm",
      "richtwert": "Tafelmaß liegt im Projekt nicht vor",
      "bewertung": "–",
      "regel": "– : Richtwert fehlt (kein Tafelmaß)",
      "vorschlag": null,
      "anmerkung": "Abwicklung nicht gemessen, weil Biegungen fehlen"
+    },
+    {
+     "kriterium": "Frei von Schienenüberlappung und Restkanten (B-BAT-063)",
+     "messwert": "8 Überlappungen mit unverbundenen Schienen (schienen_staffelung.json); Restkanten nicht verrundet: 2",
+     "richtwert": "0 Überlappungen, 0 Restkanten",
+     "bewertung": "C",
+     "regel": "A: keine Überlappung, alle Kanten verrundet; sonst C (Schienen kreuzen sich im jetzigen Layout, Umrouten = Auslegungsfrage, B-BAT-063)",
+     "vorschlag": "Schienenführung/Geräteordnung ändern (VER-006), 7 Höhenebenen nötig, 4 verfügbar",
+     "anmerkung": null
     }
    ],
    "gesamt": "C",
@@ -849,11 +1009,14 @@
      3.0,
      3.0
     ],
-    "knickkanten": 5,
-    "biegeradien": [],
+    "knickkanten": 3,
+    "biegeradien": [
+     3.0,
+     3.0
+    ],
     "loecher": 2,
-    "loch_knick_min": 29.284,
-    "polygonzug_laenge_mm": 401.64,
+    "loch_knick_min": 30.58,
+    "polygonzug_laenge_mm": 398.64,
     "durchdringungen_b_bat_061": 9,
     "polygon_knicke_generator": 3,
     "breitenachsen": 2
@@ -876,12 +1039,12 @@
     },
     {
      "kriterium": "Eckenradien ≥ 2 × Querschnitt",
-     "messwert": "8 senkrechte Ecken, Radien 0 (alle scharf) mm",
+     "messwert": "0 senkrechte Ecken, Radien 6.50; 6.50; 6.50; 6.50; 3.50; 3.50; 3.50; 3.50 mm",
      "richtwert": "≥ 6.0 mm (2 × Querschnitt, Annahme)",
      "bewertung": "B",
      "regel": "A: erfüllt; sonst B (Ringkontur mit Eckenradien)",
      "vorschlag": "Ringkontur mit Eckradius ≥ 6 mm (2 × Schnurdurchmesser) modellieren, passend zur Flanschrundung",
-     "anmerkung": "Überstand der Ringecken über die Deckelkontur: 4989 mm³"
+     "anmerkung": "Überstand der Ringecken über die Deckelkontur: 4963 mm³"
     },
     {
      "kriterium": "Verpressung in einer Nut (Nut vorhanden?)",
@@ -898,10 +1061,10 @@
     "breite_x": 3.0,
     "breite_y": 3.0,
     "hoehe": 3.0,
-    "ecken": 8,
+    "ecken": 0,
     "nut_wanne": 0.0,
     "nut_deckel": 0.0,
-    "ueberstand_mm3": 4989.0
+    "ueberstand_mm3": 4963.248
    }
   },
   {
@@ -934,7 +1097,7 @@
    "kriterien": [
     {
      "kriterium": "Länge passt zur Schiene",
-     "messwert": "Schlauchlänge 37.6 mm; längster gerader Schienenabschnitt (Generator) 104.6 mm; Schlauch liegt innerhalb der Schienenhülle in Längsrichtung: ja",
+     "messwert": "Schlauchlänge 48.6 mm; längster gerader Schienenabschnitt (Generator) 104.6 mm; Schlauch liegt innerhalb der Schienenhülle in Längsrichtung: ja",
      "richtwert": "Schlauch ≤ gerader Abschnitt (Annahme)",
      "bewertung": "A",
      "regel": "A: erfüllt; sonst B (Länge ändern)",
@@ -943,16 +1106,16 @@
     },
     {
      "kriterium": "Schrumpfen nach Verschraubung (Abstand zu Mutter/Schraube/Kabelschuh)",
-     "messwert": "kleinster Abstand zum nächsten Normteil 39.22 mm (Mutter_104_M8_BT-440); Durchdringungen mit Normteilen: 0",
+     "messwert": "kleinster Abstand zum nächsten Normteil 37.80 mm (Kabelschuh_Plus_Box); Durchdringungen mit Normteilen: 0",
      "richtwert": "Abstand > 0 und keine Durchdringung (Annahme: kein Zahlenrichtwert in ERWARTUNG §2)",
      "bewertung": "A",
      "regel": "A: kein Normteil berührt oder durchdrungen; sonst B (Schlauchlänge kürzen)",
      "vorschlag": null,
-     "anmerkung": "Freiraum über dem Schlauch bis Schaltbox_Deckel: 61.5 mm"
+     "anmerkung": "Freiraum über dem Schlauch bis Schaltbox_Deckel: 58.5 mm"
     },
     {
      "kriterium": "Platz zu Nachbarteilen (Durchdringung)",
-     "messwert": "1 Durchdringungen > 1 mm³: Schrumpfschlauch_Schmelzsicherung.b__HV40.plus 451.5 mm³",
+     "messwert": "2 Durchdringungen > 1 mm³: Schrumpfschlauch_Vorladewiderstand.b__Hauptschuetz_plus.b 3.8 mm³; Schrumpfschlauch_Hauptschuetz_plus.b__Schmelzsicherung.a 184.5 mm³",
      "richtwert": "0 (Annahme)",
      "bewertung": "B",
      "regel": "A: keine Durchdringung außer der eigenen Schiene; sonst B (Lage/Länge anpassen, B-BAT-061)",
@@ -962,17 +1125,21 @@
    ],
    "gesamt": "B",
    "rohmessung": {
-    "laenge": 37.625,
+    "laenge": 48.625,
     "gerader_abschnitt": 104.625,
-    "abstand_normteil": 39.216,
-    "normteil": "590.1/Mutter_104_M8_BT-440/1",
+    "abstand_normteil": 37.796,
+    "normteil": "590.2/Kabelschuh_Plus_Box/1",
     "durchdringungen": [
      [
-      "590.4/Schrumpfschlauch_Schmelzsicherung.b__HV40.plus/1",
-      451.5
+      "590.4/Schrumpfschlauch_Vorladewiderstand.b__Hauptschuetz_plus.b/1",
+      3.8
+     ],
+     [
+      "590.4/Schrumpfschlauch_Hauptschuetz_plus.b__Schmelzsicherung.a/1",
+      184.5
      ]
     ],
-    "freiraum_oben": 61.5
+    "freiraum_oben": 58.5
    }
   },
   {
@@ -983,7 +1150,7 @@
    "kriterien": [
     {
      "kriterium": "Länge passt zur Schiene",
-     "messwert": "Schlauchlänge 99.3 mm; längster gerader Schienenabschnitt (Generator) 166.3 mm; Schlauch liegt innerhalb der Schienenhülle in Längsrichtung: ja",
+     "messwert": "Schlauchlänge 121.3 mm; längster gerader Schienenabschnitt (Generator) 166.3 mm; Schlauch liegt innerhalb der Schienenhülle in Längsrichtung: ja",
      "richtwert": "Schlauch ≤ gerader Abschnitt (Annahme)",
      "bewertung": "A",
      "regel": "A: erfüllt; sonst B (Länge ändern)",
@@ -992,7 +1159,7 @@
     },
     {
      "kriterium": "Schrumpfen nach Verschraubung (Abstand zu Mutter/Schraube/Kabelschuh)",
-     "messwert": "kleinster Abstand zum nächsten Normteil 21.91 mm (Mutter_101_M8_BT-440); Durchdringungen mit Normteilen: 0",
+     "messwert": "kleinster Abstand zum nächsten Normteil 21.57 mm (Mutter_099_M8_BT-440); Durchdringungen mit Normteilen: 0",
      "richtwert": "Abstand > 0 und keine Durchdringung (Annahme: kein Zahlenrichtwert in ERWARTUNG §2)",
      "bewertung": "A",
      "regel": "A: kein Normteil berührt oder durchdrungen; sonst B (Schlauchlänge kürzen)",
@@ -1001,7 +1168,7 @@
     },
     {
      "kriterium": "Platz zu Nachbarteilen (Durchdringung)",
-     "messwert": "3 Durchdringungen > 1 mm³: Schrumpfschlauch_Hauptschuetz_plus.b__Schmelzsicherung.a 1550.7 mm³; Schrumpfschlauch_Hauptschuetz_minus.b__HV250.minus 1550.7 mm³; Schrumpfschlauch_Hauptschuetz_minus.b__HV40.minus 1550.7 mm³",
+     "messwert": "1 Durchdringungen > 1 mm³: Schrumpfschlauch_Pyrosicherung.b__Vorladeschuetz.a 3.8 mm³",
      "richtwert": "0 (Annahme)",
      "bewertung": "B",
      "regel": "A: keine Durchdringung außer der eigenen Schiene; sonst B (Lage/Länge anpassen, B-BAT-061)",
@@ -1011,22 +1178,14 @@
    ],
    "gesamt": "B",
    "rohmessung": {
-    "laenge": 99.26,
+    "laenge": 121.26,
     "gerader_abschnitt": 166.26,
-    "abstand_normteil": 21.906,
-    "normteil": "590.1/Mutter_101_M8_BT-440/1",
+    "abstand_normteil": 21.567,
+    "normteil": "590.1/Mutter_099_M8_BT-440/1",
     "durchdringungen": [
      [
-      "590.4/Schrumpfschlauch_Hauptschuetz_plus.b__Schmelzsicherung.a/1",
-      1550.7
-     ],
-     [
-      "590.4/Schrumpfschlauch_Hauptschuetz_minus.b__HV250.minus/1",
-      1550.7
-     ],
-     [
-      "590.4/Schrumpfschlauch_Hauptschuetz_minus.b__HV40.minus/1",
-      1550.7
+      "590.4/Schrumpfschlauch_Pyrosicherung.b__Vorladeschuetz.a/1",
+      3.8
      ]
     ],
     "freiraum_oben": 61.5
@@ -1040,7 +1199,7 @@
    "kriterien": [
     {
      "kriterium": "Länge passt zur Schiene",
-     "messwert": "Schlauchlänge 145.8 mm; längster gerader Schienenabschnitt (Generator) 212.8 mm; Schlauch liegt innerhalb der Schienenhülle in Längsrichtung: ja",
+     "messwert": "Schlauchlänge 156.8 mm; längster gerader Schienenabschnitt (Generator) 212.8 mm; Schlauch liegt innerhalb der Schienenhülle in Längsrichtung: ja",
      "richtwert": "Schlauch ≤ gerader Abschnitt (Annahme)",
      "bewertung": "A",
      "regel": "A: erfüllt; sonst B (Länge ändern)",
@@ -1049,16 +1208,16 @@
     },
     {
      "kriterium": "Schrumpfen nach Verschraubung (Abstand zu Mutter/Schraube/Kabelschuh)",
-     "messwert": "kleinster Abstand zum nächsten Normteil 21.91 mm (Mutter_101_M8_BT-440); Durchdringungen mit Normteilen: 0",
+     "messwert": "kleinster Abstand zum nächsten Normteil 32.04 mm (Mutter_096_M8_BT-440); Durchdringungen mit Normteilen: 0",
      "richtwert": "Abstand > 0 und keine Durchdringung (Annahme: kein Zahlenrichtwert in ERWARTUNG §2)",
      "bewertung": "A",
      "regel": "A: kein Normteil berührt oder durchdrungen; sonst B (Schlauchlänge kürzen)",
      "vorschlag": null,
-     "anmerkung": "Freiraum über dem Schlauch bis Schaltbox_Deckel: 61.5 mm"
+     "anmerkung": "Freiraum über dem Schlauch bis Schaltbox_Deckel: 58.5 mm"
     },
     {
      "kriterium": "Platz zu Nachbarteilen (Durchdringung)",
-     "messwert": "3 Durchdringungen > 1 mm³: Schrumpfschlauch_Vorladewiderstand.b__Hauptschuetz_plus.b 1550.7 mm³; Schrumpfschlauch_Hauptschuetz_minus.b__HV250.minus 2294.5 mm³; Schrumpfschlauch_Hauptschuetz_minus.b__HV40.minus 2294.5 mm³",
+     "messwert": "3 Durchdringungen > 1 mm³: Schrumpfschlauch_Pyrosicherung.b__Vorladeschuetz.a 184.5 mm³; Schrumpfschlauch_Schmelzsicherung.b__HV40.plus 7.2 mm³; Schrumpfschlauch_Hauptschuetz_minus.b__HV250.minus 39.2 mm³",
      "richtwert": "0 (Annahme)",
      "bewertung": "B",
      "regel": "A: keine Durchdringung außer der eigenen Schiene; sonst B (Lage/Länge anpassen, B-BAT-061)",
@@ -1068,25 +1227,25 @@
    ],
    "gesamt": "B",
    "rohmessung": {
-    "laenge": 145.75,
+    "laenge": 156.75,
     "gerader_abschnitt": 212.75,
-    "abstand_normteil": 21.906,
-    "normteil": "590.1/Mutter_101_M8_BT-440/1",
+    "abstand_normteil": 32.043,
+    "normteil": "590.1/Mutter_096_M8_BT-440/1",
     "durchdringungen": [
      [
-      "590.4/Schrumpfschlauch_Vorladewiderstand.b__Hauptschuetz_plus.b/1",
-      1550.7
+      "590.4/Schrumpfschlauch_Pyrosicherung.b__Vorladeschuetz.a/1",
+      184.5
+     ],
+     [
+      "590.4/Schrumpfschlauch_Schmelzsicherung.b__HV40.plus/1",
+      7.2
      ],
      [
       "590.4/Schrumpfschlauch_Hauptschuetz_minus.b__HV250.minus/1",
-      2294.5
-     ],
-     [
-      "590.4/Schrumpfschlauch_Hauptschuetz_minus.b__HV40.minus/1",
-      2294.5
+      39.2
      ]
     ],
-    "freiraum_oben": 61.5
+    "freiraum_oben": 58.5
    }
   },
   {
@@ -1097,7 +1256,7 @@
    "kriterien": [
     {
      "kriterium": "Länge passt zur Schiene",
-     "messwert": "Schlauchlänge 12.2 mm; längster gerader Schienenabschnitt (Generator) 79.2 mm; Schlauch liegt innerhalb der Schienenhülle in Längsrichtung: ja",
+     "messwert": "Schlauchlänge 23.2 mm; längster gerader Schienenabschnitt (Generator) 79.2 mm; Schlauch liegt innerhalb der Schienenhülle in Längsrichtung: ja",
      "richtwert": "Schlauch ≤ gerader Abschnitt (Annahme)",
      "bewertung": "A",
      "regel": "A: erfüllt; sonst B (Länge ändern)",
@@ -1106,40 +1265,31 @@
     },
     {
      "kriterium": "Schrumpfen nach Verschraubung (Abstand zu Mutter/Schraube/Kabelschuh)",
-     "messwert": "kleinster Abstand zum nächsten Normteil 29.87 mm (Mutter_098_M8_BT-440); Durchdringungen mit Normteilen: 0",
+     "messwert": "kleinster Abstand zum nächsten Normteil 32.59 mm (Mutter_097_M8_BT-440); Durchdringungen mit Normteilen: 0",
      "richtwert": "Abstand > 0 und keine Durchdringung (Annahme: kein Zahlenrichtwert in ERWARTUNG §2)",
      "bewertung": "A",
      "regel": "A: kein Normteil berührt oder durchdrungen; sonst B (Schlauchlänge kürzen)",
      "vorschlag": null,
-     "anmerkung": "Freiraum über dem Schlauch bis Schaltbox_Deckel: 61.5 mm"
+     "anmerkung": "Freiraum über dem Schlauch bis Schaltbox_Deckel: 55.5 mm"
     },
     {
      "kriterium": "Platz zu Nachbarteilen (Durchdringung)",
-     "messwert": "2 Durchdringungen > 1 mm³: Schrumpfschlauch_Hauptschuetz_minus.b__HV250.minus 189.3 mm³; Schrumpfschlauch_Hauptschuetz_minus.b__HV40.minus 189.3 mm³",
+     "messwert": "0 Durchdringungen > 1 mm³: keine",
      "richtwert": "0 (Annahme)",
-     "bewertung": "B",
+     "bewertung": "A",
      "regel": "A: keine Durchdringung außer der eigenen Schiene; sonst B (Lage/Länge anpassen, B-BAT-061)",
-     "vorschlag": "Schlauchlage an die Schienenstapelung anpassen (B-BAT-061)",
+     "vorschlag": null,
      "anmerkung": null
     }
    ],
-   "gesamt": "B",
+   "gesamt": "A",
    "rohmessung": {
-    "laenge": 12.25,
+    "laenge": 23.25,
     "gerader_abschnitt": 79.25,
-    "abstand_normteil": 29.87,
-    "normteil": "590.1/Mutter_098_M8_BT-440/1",
-    "durchdringungen": [
-     [
-      "590.4/Schrumpfschlauch_Hauptschuetz_minus.b__HV250.minus/1",
-      189.3
-     ],
-     [
-      "590.4/Schrumpfschlauch_Hauptschuetz_minus.b__HV40.minus/1",
-      189.3
-     ]
-    ],
-    "freiraum_oben": 61.5
+    "abstand_normteil": 32.59,
+    "normteil": "590.1/Mutter_097_M8_BT-440/1",
+    "durchdringungen": [],
+    "freiraum_oben": 55.5
    }
   },
   {
@@ -1150,7 +1300,7 @@
    "kriterien": [
     {
      "kriterium": "Länge passt zur Schiene",
-     "messwert": "Schlauchlänge 103.0 mm; längster gerader Schienenabschnitt (Generator) 170.0 mm; Schlauch liegt innerhalb der Schienenhülle in Längsrichtung: ja",
+     "messwert": "Schlauchlänge 29.0 mm; längster gerader Schienenabschnitt (Generator) 85.0 mm; Schlauch liegt innerhalb der Schienenhülle in Längsrichtung: ja",
      "richtwert": "Schlauch ≤ gerader Abschnitt (Annahme)",
      "bewertung": "A",
      "regel": "A: erfüllt; sonst B (Länge ändern)",
@@ -1159,16 +1309,16 @@
     },
     {
      "kriterium": "Schrumpfen nach Verschraubung (Abstand zu Mutter/Schraube/Kabelschuh)",
-     "messwert": "kleinster Abstand zum nächsten Normteil 29.49 mm (Mutter_097_M8_BT-440); Durchdringungen mit Normteilen: 0",
+     "messwert": "kleinster Abstand zum nächsten Normteil 32.93 mm (Mutter_096_M8_BT-440); Durchdringungen mit Normteilen: 0",
      "richtwert": "Abstand > 0 und keine Durchdringung (Annahme: kein Zahlenrichtwert in ERWARTUNG §2)",
      "bewertung": "A",
      "regel": "A: kein Normteil berührt oder durchdrungen; sonst B (Schlauchlänge kürzen)",
      "vorschlag": null,
-     "anmerkung": "Freiraum über dem Schlauch bis Schaltbox_Deckel: 61.5 mm"
+     "anmerkung": "Freiraum über dem Schlauch bis Schiene_Pyrosicherung.b__Vorladeschuetz.a: 0.0 mm"
     },
     {
      "kriterium": "Platz zu Nachbarteilen (Durchdringung)",
-     "messwert": "1 Durchdringungen > 1 mm³: Schrumpfschlauch_Pyrosicherung.b__Vorladeschuetz.a 451.5 mm³",
+     "messwert": "2 Durchdringungen > 1 mm³: Schrumpfschlauch_Hauptschuetz_plus.b__Schmelzsicherung.a 7.2 mm³; Schrumpfschlauch_Hauptschuetz_minus.b__HV250.minus 7.2 mm³",
      "richtwert": "0 (Annahme)",
      "bewertung": "B",
      "regel": "A: keine Durchdringung außer der eigenen Schiene; sonst B (Lage/Länge anpassen, B-BAT-061)",
@@ -1178,17 +1328,21 @@
    ],
    "gesamt": "B",
    "rohmessung": {
-    "laenge": 103.0,
-    "gerader_abschnitt": 170.0,
-    "abstand_normteil": 29.494,
-    "normteil": "590.1/Mutter_097_M8_BT-440/1",
+    "laenge": 29.0,
+    "gerader_abschnitt": 85.0,
+    "abstand_normteil": 32.927,
+    "normteil": "590.1/Mutter_096_M8_BT-440/1",
     "durchdringungen": [
      [
-      "590.4/Schrumpfschlauch_Pyrosicherung.b__Vorladeschuetz.a/1",
-      451.5
+      "590.4/Schrumpfschlauch_Hauptschuetz_plus.b__Schmelzsicherung.a/1",
+      7.2
+     ],
+     [
+      "590.4/Schrumpfschlauch_Hauptschuetz_minus.b__HV250.minus/1",
+      7.2
      ]
     ],
-    "freiraum_oben": 61.5
+    "freiraum_oben": 0.0
    }
   },
   {
@@ -1199,7 +1353,7 @@
    "kriterien": [
     {
      "kriterium": "Länge passt zur Schiene",
-     "messwert": "Schlauchlänge 48.4 mm; längster gerader Schienenabschnitt (Generator) 115.4 mm; Schlauch liegt innerhalb der Schienenhülle in Längsrichtung: ja",
+     "messwert": "Schlauchlänge 59.4 mm; längster gerader Schienenabschnitt (Generator) 115.4 mm; Schlauch liegt innerhalb der Schienenhülle in Längsrichtung: ja",
      "richtwert": "Schlauch ≤ gerader Abschnitt (Annahme)",
      "bewertung": "A",
      "regel": "A: erfüllt; sonst B (Länge ändern)",
@@ -1208,7 +1362,7 @@
     },
     {
      "kriterium": "Schrumpfen nach Verschraubung (Abstand zu Mutter/Schraube/Kabelschuh)",
-     "messwert": "kleinster Abstand zum nächsten Normteil 34.03 mm (Mutter_111_M8_BT-440); Durchdringungen mit Normteilen: 0",
+     "messwert": "kleinster Abstand zum nächsten Normteil 26.33 mm (Mutter_108_M8_BT-440); Durchdringungen mit Normteilen: 0",
      "richtwert": "Abstand > 0 und keine Durchdringung (Annahme: kein Zahlenrichtwert in ERWARTUNG §2)",
      "bewertung": "A",
      "regel": "A: kein Normteil berührt oder durchdrungen; sonst B (Schlauchlänge kürzen)",
@@ -1227,10 +1381,10 @@
    ],
    "gesamt": "A",
    "rohmessung": {
-    "laenge": 48.4,
+    "laenge": 59.4,
     "gerader_abschnitt": 115.4,
-    "abstand_normteil": 34.03,
-    "normteil": "590.1/Mutter_111_M8_BT-440/1",
+    "abstand_normteil": 26.335,
+    "normteil": "590.1/Mutter_108_M8_BT-440/1",
     "durchdringungen": [],
     "freiraum_oben": 61.5
    }
@@ -1243,7 +1397,7 @@
    "kriterien": [
     {
      "kriterium": "Länge passt zur Schiene",
-     "messwert": "Schlauchlänge 174.2 mm; längster gerader Schienenabschnitt (Generator) 241.2 mm; Schlauch liegt innerhalb der Schienenhülle in Längsrichtung: ja",
+     "messwert": "Schlauchlänge 185.2 mm; längster gerader Schienenabschnitt (Generator) 241.2 mm; Schlauch liegt innerhalb der Schienenhülle in Längsrichtung: ja",
      "richtwert": "Schlauch ≤ gerader Abschnitt (Annahme)",
      "bewertung": "A",
      "regel": "A: erfüllt; sonst B (Länge ändern)",
@@ -1252,7 +1406,7 @@
     },
     {
      "kriterium": "Schrumpfen nach Verschraubung (Abstand zu Mutter/Schraube/Kabelschuh)",
-     "messwert": "kleinster Abstand zum nächsten Normteil 19.92 mm (Mutter_111_M8_BT-440); Durchdringungen mit Normteilen: 0",
+     "messwert": "kleinster Abstand zum nächsten Normteil 19.92 mm (Mutter_108_M8_BT-440); Durchdringungen mit Normteilen: 0",
      "richtwert": "Abstand > 0 und keine Durchdringung (Annahme: kein Zahlenrichtwert in ERWARTUNG §2)",
      "bewertung": "A",
      "regel": "A: kein Normteil berührt oder durchdrungen; sonst B (Schlauchlänge kürzen)",
@@ -1271,10 +1425,10 @@
    ],
    "gesamt": "A",
    "rohmessung": {
-    "laenge": 174.24,
+    "laenge": 185.24,
     "gerader_abschnitt": 241.24,
     "abstand_normteil": 19.925,
-    "normteil": "590.1/Mutter_111_M8_BT-440/1",
+    "normteil": "590.1/Mutter_108_M8_BT-440/1",
     "durchdringungen": [],
     "freiraum_oben": 61.5
    }
@@ -1287,7 +1441,7 @@
    "kriterien": [
     {
      "kriterium": "Länge passt zur Schiene",
-     "messwert": "Schlauchlänge 258.7 mm; längster gerader Schienenabschnitt (Generator) 325.7 mm; Schlauch liegt innerhalb der Schienenhülle in Längsrichtung: ja",
+     "messwert": "Schlauchlänge 269.7 mm; längster gerader Schienenabschnitt (Generator) 325.7 mm; Schlauch liegt innerhalb der Schienenhülle in Längsrichtung: ja",
      "richtwert": "Schlauch ≤ gerader Abschnitt (Annahme)",
      "bewertung": "A",
      "regel": "A: erfüllt; sonst B (Länge ändern)",
@@ -1296,7 +1450,7 @@
     },
     {
      "kriterium": "Schrumpfen nach Verschraubung (Abstand zu Mutter/Schraube/Kabelschuh)",
-     "messwert": "kleinster Abstand zum nächsten Normteil 21.91 mm (Mutter_101_M8_BT-440); Durchdringungen mit Normteilen: 0",
+     "messwert": "kleinster Abstand zum nächsten Normteil 27.28 mm (Mutter_097_M8_BT-440); Durchdringungen mit Normteilen: 0",
      "richtwert": "Abstand > 0 und keine Durchdringung (Annahme: kein Zahlenrichtwert in ERWARTUNG §2)",
      "bewertung": "A",
      "regel": "A: kein Normteil berührt oder durchdrungen; sonst B (Schlauchlänge kürzen)",
@@ -1305,7 +1459,7 @@
     },
     {
      "kriterium": "Platz zu Nachbarteilen (Durchdringung)",
-     "messwert": "4 Durchdringungen > 1 mm³: Schrumpfschlauch_Vorladewiderstand.b__Hauptschuetz_plus.b 1550.7 mm³; Schrumpfschlauch_Hauptschuetz_plus.b__Schmelzsicherung.a 2294.5 mm³; Schrumpfschlauch_Hauptschuetz_plus.b__HV250.plus 189.3 mm³; Schrumpfschlauch_Hauptschuetz_minus.b__HV40.minus 4039.0 mm³",
+     "messwert": "2 Durchdringungen > 1 mm³: Schrumpfschlauch_Hauptschuetz_plus.b__Schmelzsicherung.a 39.2 mm³; Schrumpfschlauch_Schmelzsicherung.b__HV40.plus 7.2 mm³",
      "richtwert": "0 (Annahme)",
      "bewertung": "B",
      "regel": "A: keine Durchdringung außer der eigenen Schiene; sonst B (Lage/Länge anpassen, B-BAT-061)",
@@ -1315,26 +1469,18 @@
    ],
    "gesamt": "B",
    "rohmessung": {
-    "laenge": 258.74,
+    "laenge": 269.74,
     "gerader_abschnitt": 325.74,
-    "abstand_normteil": 21.906,
-    "normteil": "590.1/Mutter_101_M8_BT-440/1",
+    "abstand_normteil": 27.28,
+    "normteil": "590.1/Mutter_097_M8_BT-440/1",
     "durchdringungen": [
      [
-      "590.4/Schrumpfschlauch_Vorladewiderstand.b__Hauptschuetz_plus.b/1",
-      1550.7
-     ],
-     [
       "590.4/Schrumpfschlauch_Hauptschuetz_plus.b__Schmelzsicherung.a/1",
-      2294.5
+      39.2
      ],
      [
-      "590.4/Schrumpfschlauch_Hauptschuetz_plus.b__HV250.plus/1",
-      189.3
-     ],
-     [
-      "590.4/Schrumpfschlauch_Hauptschuetz_minus.b__HV40.minus/1",
-      4039.0
+      "590.4/Schrumpfschlauch_Schmelzsicherung.b__HV40.plus/1",
+      7.2
      ]
     ],
     "freiraum_oben": 61.5
@@ -1348,7 +1494,7 @@
    "kriterien": [
     {
      "kriterium": "Länge passt zur Schiene",
-     "messwert": "Schlauchlänge 258.7 mm; längster gerader Schienenabschnitt (Generator) 325.7 mm; Schlauch liegt innerhalb der Schienenhülle in Längsrichtung: ja",
+     "messwert": "Schlauchlänge 269.7 mm; längster gerader Schienenabschnitt (Generator) 325.7 mm; Schlauch liegt innerhalb der Schienenhülle in Längsrichtung: ja",
      "richtwert": "Schlauch ≤ gerader Abschnitt (Annahme)",
      "bewertung": "A",
      "regel": "A: erfüllt; sonst B (Länge ändern)",
@@ -1357,7 +1503,7 @@
     },
     {
      "kriterium": "Schrumpfen nach Verschraubung (Abstand zu Mutter/Schraube/Kabelschuh)",
-     "messwert": "kleinster Abstand zum nächsten Normteil 21.91 mm (Mutter_101_M8_BT-440); Durchdringungen mit Normteilen: 0",
+     "messwert": "kleinster Abstand zum nächsten Normteil 21.50 mm (Mutter_099_M8_BT-440); Durchdringungen mit Normteilen: 0",
      "richtwert": "Abstand > 0 und keine Durchdringung (Annahme: kein Zahlenrichtwert in ERWARTUNG §2)",
      "bewertung": "A",
      "regel": "A: kein Normteil berührt oder durchdrungen; sonst B (Schlauchlänge kürzen)",
@@ -1366,38 +1512,21 @@
     },
     {
      "kriterium": "Platz zu Nachbarteilen (Durchdringung)",
-     "messwert": "4 Durchdringungen > 1 mm³: Schrumpfschlauch_Vorladewiderstand.b__Hauptschuetz_plus.b 1550.7 mm³; Schrumpfschlauch_Hauptschuetz_plus.b__Schmelzsicherung.a 2294.5 mm³; Schrumpfschlauch_Hauptschuetz_plus.b__HV250.plus 189.3 mm³; Schrumpfschlauch_Hauptschuetz_minus.b__HV250.minus 4039.0 mm³",
+     "messwert": "0 Durchdringungen > 1 mm³: keine",
      "richtwert": "0 (Annahme)",
-     "bewertung": "B",
+     "bewertung": "A",
      "regel": "A: keine Durchdringung außer der eigenen Schiene; sonst B (Lage/Länge anpassen, B-BAT-061)",
-     "vorschlag": "Schlauchlage an die Schienenstapelung anpassen (B-BAT-061)",
+     "vorschlag": null,
      "anmerkung": null
     }
    ],
-   "gesamt": "B",
+   "gesamt": "A",
    "rohmessung": {
-    "laenge": 258.74,
+    "laenge": 269.74,
     "gerader_abschnitt": 325.74,
-    "abstand_normteil": 21.906,
-    "normteil": "590.1/Mutter_101_M8_BT-440/1",
-    "durchdringungen": [
-     [
-      "590.4/Schrumpfschlauch_Vorladewiderstand.b__Hauptschuetz_plus.b/1",
-      1550.7
-     ],
-     [
-      "590.4/Schrumpfschlauch_Hauptschuetz_plus.b__Schmelzsicherung.a/1",
-      2294.5
-     ],
-     [
-      "590.4/Schrumpfschlauch_Hauptschuetz_plus.b__HV250.plus/1",
-      189.3
-     ],
-     [
-      "590.4/Schrumpfschlauch_Hauptschuetz_minus.b__HV250.minus/1",
-      4039.0
-     ]
-    ],
+    "abstand_normteil": 21.5,
+    "normteil": "590.1/Mutter_099_M8_BT-440/1",
+    "durchdringungen": [],
     "freiraum_oben": 61.5
    }
   },
@@ -1466,15 +1595,15 @@
   }
  ],
  "zaehlung_teile": {
-  "A": 5,
-  "B": 9,
+  "A": 7,
+  "B": 7,
   "C": 12,
   "–": 0
  },
  "zaehlung_kriterien": {
-  "A": 53,
-  "B": 12,
-  "C": 12,
+  "A": 64,
+  "B": 9,
+  "C": 16,
   "–": 13
  },
  "nicht_bewertet": [
@@ -1769,93 +1898,73 @@
    "art": "normteil"
   },
   {
-   "id": "590.1/Mutter_114_M8_BT-440/1",
-   "name": "Mutter_114_M8_BT-440",
+   "id": "590.1/Sechskant_122_M5_BT-711/1",
+   "name": "Sechskant_122_M5_BT-711",
    "art": "normteil"
   },
   {
-   "id": "590.1/Mutter_115_M8_BT-440/1",
-   "name": "Mutter_115_M8_BT-440",
+   "id": "590.1/Sechskant_123_M5_BT-711/1",
+   "name": "Sechskant_123_M5_BT-711",
    "art": "normteil"
   },
   {
-   "id": "590.1/Mutter_116_M8_BT-440/1",
-   "name": "Mutter_116_M8_BT-440",
+   "id": "590.1/Sechskant_124_M5_BT-711/1",
+   "name": "Sechskant_124_M5_BT-711",
    "art": "normteil"
   },
   {
-   "id": "590.1/Mutter_117_M8_BT-440/1",
-   "name": "Mutter_117_M8_BT-440",
+   "id": "590.1/Sechskant_125_M5_BT-711/1",
+   "name": "Sechskant_125_M5_BT-711",
    "art": "normteil"
   },
   {
-   "id": "590.1/Sechskant_126_M5_BT-711/1",
-   "name": "Sechskant_126_M5_BT-711",
+   "id": "590.1/Linsenkopf_126_M5_BT-730/1",
+   "name": "Linsenkopf_126_M5_BT-730",
    "art": "normteil"
   },
   {
-   "id": "590.1/Sechskant_127_M5_BT-711/1",
-   "name": "Sechskant_127_M5_BT-711",
+   "id": "590.1/Linsenkopf_127_M5_BT-730/1",
+   "name": "Linsenkopf_127_M5_BT-730",
    "art": "normteil"
   },
   {
-   "id": "590.1/Sechskant_128_M5_BT-711/1",
-   "name": "Sechskant_128_M5_BT-711",
+   "id": "590.1/Linsenkopf_128_M5_BT-730/1",
+   "name": "Linsenkopf_128_M5_BT-730",
    "art": "normteil"
   },
   {
-   "id": "590.1/Sechskant_129_M5_BT-711/1",
-   "name": "Sechskant_129_M5_BT-711",
+   "id": "590.1/Linsenkopf_129_M5_BT-730/1",
+   "name": "Linsenkopf_129_M5_BT-730",
    "art": "normteil"
   },
   {
-   "id": "590.1/Linsenkopf_130_M5_BT-730/1",
-   "name": "Linsenkopf_130_M5_BT-730",
+   "id": "590.1/Linsenkopf_130_M4_BT-730/1",
+   "name": "Linsenkopf_130_M4_BT-730",
    "art": "normteil"
   },
   {
-   "id": "590.1/Linsenkopf_131_M5_BT-730/1",
-   "name": "Linsenkopf_131_M5_BT-730",
+   "id": "590.1/Linsenkopf_131_M4_BT-730/1",
+   "name": "Linsenkopf_131_M4_BT-730",
    "art": "normteil"
   },
   {
-   "id": "590.1/Linsenkopf_132_M5_BT-730/1",
-   "name": "Linsenkopf_132_M5_BT-730",
+   "id": "590.1/Linsenkopf_132_M4_BT-730/1",
+   "name": "Linsenkopf_132_M4_BT-730",
    "art": "normteil"
   },
   {
-   "id": "590.1/Linsenkopf_133_M5_BT-730/1",
-   "name": "Linsenkopf_133_M5_BT-730",
+   "id": "590.1/Linsenkopf_133_M4_BT-730/1",
+   "name": "Linsenkopf_133_M4_BT-730",
    "art": "normteil"
   },
   {
-   "id": "590.1/Linsenkopf_134_M4_BT-730/1",
-   "name": "Linsenkopf_134_M4_BT-730",
+   "id": "590.1/Linsenkopf_134_M4_BT-740/1",
+   "name": "Linsenkopf_134_M4_BT-740",
    "art": "normteil"
   },
   {
-   "id": "590.1/Linsenkopf_135_M4_BT-730/1",
-   "name": "Linsenkopf_135_M4_BT-730",
-   "art": "normteil"
-  },
-  {
-   "id": "590.1/Linsenkopf_136_M4_BT-730/1",
-   "name": "Linsenkopf_136_M4_BT-730",
-   "art": "normteil"
-  },
-  {
-   "id": "590.1/Linsenkopf_137_M4_BT-730/1",
-   "name": "Linsenkopf_137_M4_BT-730",
-   "art": "normteil"
-  },
-  {
-   "id": "590.1/Linsenkopf_138_M4_BT-740/1",
-   "name": "Linsenkopf_138_M4_BT-740",
-   "art": "normteil"
-  },
-  {
-   "id": "590.1/Linsenkopf_139_M4_BT-740/1",
-   "name": "Linsenkopf_139_M4_BT-740",
+   "id": "590.1/Linsenkopf_135_M4_BT-740/1",
+   "name": "Linsenkopf_135_M4_BT-740",
    "art": "normteil"
   },
   {
@@ -1871,6 +1980,6 @@
  ],
  "nicht_bewertet_zahl": {
   "kaufteil": 14,
-  "normteil": 64
+  "normteil": 60
  }
 }

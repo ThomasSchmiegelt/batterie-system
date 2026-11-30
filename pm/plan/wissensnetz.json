@@ -10432,11 +10432,15 @@
     "BT-710"
    ],
    "quellen": [
+    "pm/zerlegung/BT-710/ERWARTUNG_FERTIGBARKEIT.md",
+    "pm/zerlegung/BT-710/FERTIGBARKEIT.md",
     "pm/zerlegung/BT-710/ZERLEGEPLAN.md",
     "pm/zerlegung/BT-710/baum.json",
     "pm/zerlegung/BT-710/bilder/explosion.png",
+    "pm/zerlegung/BT-710/bilder/fertigbarkeit.png",
     "pm/zerlegung/BT-710/bilder/stueck_gegen_masse.json",
     "pm/zerlegung/BT-710/bilder/stueck_gegen_masse.png",
+    "pm/zerlegung/BT-710/fertigbarkeit.json",
     "pm/zerlegung/BT-710/zustand.json"
    ]
   }
@@ -10864,6 +10868,13 @@
    "pruefung": "6 Belege bestaetigt, 0 Fehler",
    "datei": "forschung/ergebnis/W52.md",
    "thema": "Automotive SPICE PAM 4.1 + VDA-Leitfaden + VDA KI im QM: Pflichten zu Rückverfolgbarkeit, Verifikation durch Rechnung/Simulation, Konfiguration, Review, KI-Assistenz (Prozessumbau ASPICE)"
+  },
+  {
+   "id": "W53",
+   "status": "fertig",
+   "pruefung": "22 Belege bestaetigt, 0 Fehler",
+   "datei": "forschung/ergebnis/W53.md",
+   "thema": "Luftstrecke und Kriechstrecke für 800 V im Batteriepack nach IEC 60664-1 (Sekundärquelle), Einsatzhöhe 3000 m (REQ-P19), Verstärkte Isolierung; für ENT-215 Schienenebenen Schaltbox, B-BAT-062/063"
   },
   {
    "id": "T01",

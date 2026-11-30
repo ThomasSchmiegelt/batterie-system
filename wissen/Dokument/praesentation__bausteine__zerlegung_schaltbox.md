@@ -29,3 +29,26 @@ tags: ["dokument", "kopie"]
 
 *KI-generiert, Entwurf.*
 
+
+---
+
+## Ergänzung 2026-11-30: Fertigbarkeit der Schaltbox-Bauteile (VER-005)
+
+> **KI-generiert** (Claude Sonnet 5.5, 2026-11-30), Entwurf. Folienbaustein Vorgang Fertigbarkeitsbewertung BT-710 (ASPICE MEE.2/HWE.2), noch nicht von Opus geprüft und nicht vom Autor gesichtet.
+
+# 12 von 26 bewerteten Teilen der Schaltbox sind so, wie sie im CAD stehen, nicht fertigbar, alle 12 Stromschienen
+**Kernaussage: Die KI hat jedes Nicht-Normteil der Schaltbox am CAD gemessen und nach Fertigungsregeln bewertet; 5 Teile sind A, 9 B, 12 C, und alle C sind Stromschienen, deren Knicken der Biegeradius fehlt (Annahme-Richtwert: Innenradius ≥ 1 × Dicke).**
+
+**Bild:** pm/zerlegung/BT-710/bilder/fertigbarkeit.png (1080 × 1080, Explosionsansicht, Teile nach Bewertung A grün, B gelb, C rot, Kaufteile und Normteile grau und nicht bewertet; Legende mit Zielband „A = fertigbar wie modelliert“, Lesehilfe im Bild).
+
+**Zahlen** (Quelle jeweils Pfad):
+- Zählung Teile A 5 · B 9 · C 12 · – 0; Kriterien A 53 · B 12 · C 12 · – 13: pm/zerlegung/BT-710/fertigbarkeit.json (zaehlung_teile, zaehlung_kriterien)
+- Wanne: Wand 2.0…2.0 mm, Entformungsschräge 0°, 49 scharfe Innenkanten: pm/zerlegung/BT-710/fertigbarkeit.json (teile[Schaltbox_Wanne].rohmessung)
+- Schienen: 114 Knickkanten, alle mit Radius 0: pm/zerlegung/BT-710/fertigbarkeit.json (teile[Schiene_*].rohmessung.knickkanten)
+- Nicht bewertet: 14 Kaufteile, 64 Normteile (Vorgabe Autor 2026-11-30): pm/zerlegung/BT-710/fertigbarkeit.json (nicht_bewertet_zahl)
+- Alle Richtwerte sind Annahmen (nicht recherchiert): pm/zerlegung/BT-710/ERWARTUNG_FERTIGBARKEIT.md §2; Details: pm/zerlegung/BT-710/FERTIGBARKEIT.md
+
+**Zuschreibung:** Kriterien und Richtwerte Opus; Messskript, Bewertung und Bild Sonnet; Vergleich mit der Erwartung, Prüfung und Freigabe nicht erledigt.
+
+*KI-generiert, Entwurf.*
+

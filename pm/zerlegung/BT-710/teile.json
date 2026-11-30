@@ -1,7 +1,7 @@
 {
  "meta": {
   "hinweis": "KI-generiert (Claude Sonnet 5.5, stufe0.py), Entwurf",
-  "datum": "2026-11-30 15:19",
+  "datum": "2026-11-30 16:55",
   "variante": "LFP",
   "quelle_cad": "cad/baukasten/ausgabe/ergebnis_LFP.json + Generatoren (wie montage.py)",
   "stueckliste_version": "0.3",
@@ -13,13 +13,13 @@
    901.25,
    242.0
   ],
-  "zahl_koerper": 104,
+  "zahl_koerper": 100,
   "zahl_bauelemente": 134,
-  "masse_summe_kg": 8.480444,
-  "masse_in_schaltbox_kg": 8.279416,
+  "masse_summe_kg": 8.52415,
+  "masse_in_schaltbox_kg": 8.323122,
   "masse_ohne_wert": [],
   "auswahlregel": "siehe Kopf von stufe0.py",
-  "dauer_s": 20.5
+  "dauer_s": 22.7
  },
  "teile": [
   {
@@ -30,8 +30,8 @@
    "generator": "schaltbox.gehaeuse",
    "werkstoff": "Al",
    "art_quelle": "cad",
-   "volumen_mm3": 714837.766,
-   "masse_kg": 1.930062,
+   "volumen_mm3": 715830.177,
+   "masse_kg": 1.932741,
    "masse_quelle": "CAD-Volumen",
    "huellquader": {
     "min": [
@@ -46,9 +46,9 @@
     ]
    },
    "schwerpunkt": [
-    1786.906,
-    715.071,
-    155.124
+    1786.87,
+    715.088,
+    155.77
    ],
    "in_schaltbox": true,
    "auswahl": "position_700_oder_300.1"
@@ -123,25 +123,25 @@
    "generator": "verbinder.stromschiene",
    "werkstoff": "Cu",
    "art_quelle": "cad",
-   "volumen_mm3": 10857.03,
-   "masse_kg": 0.097279,
+   "volumen_mm3": 10919.665,
+   "masse_kg": 0.09784,
    "masse_quelle": "CAD-Volumen",
    "huellquader": {
     "min": [
      1667.5,
-     536.25,
+     547.25,
      128.5
     ],
     "max": [
-     1706.0,
+     1695.0,
      590.25,
      237.5
     ]
    },
    "schwerpunkt": [
-    1687.504,
-    560.846,
-    181.19
+    1684.394,
+    564.084,
+    181.166
    ],
    "in_schaltbox": true,
    "auswahl": "huellquader_schneidet_schaltbox"
@@ -154,12 +154,12 @@
    "generator": "verbinder.stromschiene",
    "werkstoff": "Cu",
    "art_quelle": "cad",
-   "volumen_mm3": 11596.53,
-   "masse_kg": 0.103905,
+   "volumen_mm3": 11592.139,
+   "masse_kg": 0.103866,
    "masse_quelle": "CAD-Volumen",
    "huellquader": {
     "min": [
-     1590.0,
+     1593.0,
      565.25,
      127.75
     ],
@@ -170,9 +170,9 @@
     ]
    },
    "schwerpunkt": [
-    1603.847,
-    599.657,
-    162.432
+    1605.535,
+    599.651,
+    162.404
    ],
    "in_schaltbox": true,
    "auswahl": "huellquader_schneidet_schaltbox"
@@ -185,8 +185,8 @@
    "generator": "verbinder.stromschiene",
    "werkstoff": "Cu",
    "art_quelle": "cad",
-   "volumen_mm3": 17530.905,
-   "masse_kg": 0.157077,
+   "volumen_mm3": 17957.622,
+   "masse_kg": 0.1609,
    "masse_quelle": "CAD-Volumen",
    "huellquader": {
     "min": [
@@ -197,13 +197,13 @@
     "max": [
      1708.625,
      627.75,
-     178.0
+     181.0
     ]
    },
    "schwerpunkt": [
-    1652.425,
-    590.841,
-    168.439
+    1653.414,
+    590.48,
+    170.498
    ],
    "in_schaltbox": true,
    "auswahl": "huellquader_schneidet_schaltbox"
@@ -216,25 +216,25 @@
    "generator": "verbinder.stromschiene",
    "werkstoff": "Cu",
    "art_quelle": "cad",
-   "volumen_mm3": 10665.405,
-   "masse_kg": 0.095562,
+   "volumen_mm3": 13531.122,
+   "masse_kg": 0.121239,
    "masse_quelle": "CAD-Volumen",
    "huellquader": {
     "min": [
      1723.875,
-     613.75,
+     590.75,
      119.0
     ],
     "max": [
      1793.48,
-     638.75,
+     627.75,
      178.0
     ]
    },
    "schwerpunkt": [
-    1761.108,
-    626.25,
-    159.906
+    1760.594,
+    616.794,
+    163.388
    ],
    "in_schaltbox": true,
    "auswahl": "huellquader_schneidet_schaltbox"
@@ -247,25 +247,25 @@
    "generator": "verbinder.stromschiene",
    "werkstoff": "Cu",
    "art_quelle": "cad",
-   "volumen_mm3": 20295.78,
-   "masse_kg": 0.18185,
+   "volumen_mm3": 23161.497,
+   "masse_kg": 0.207527,
    "masse_quelle": "CAD-Volumen",
    "huellquader": {
     "min": [
      1623.25,
-     613.75,
+     590.75,
      119.0
     ],
     "max": [
      1814.51,
-     638.75,
+     627.75,
      178.0
     ]
    },
    "schwerpunkt": [
-    1721.568,
-    626.25,
-    166.705
+    1721.235,
+    611.665,
+    167.898
    ],
    "in_schaltbox": true,
    "auswahl": "huellquader_schneidet_schaltbox"
@@ -278,8 +278,8 @@
    "generator": "verbinder.stromschiene",
    "werkstoff": "Cu",
    "art_quelle": "cad",
-   "volumen_mm3": 26644.53,
-   "masse_kg": 0.238735,
+   "volumen_mm3": 27098.247,
+   "masse_kg": 0.2428,
    "masse_quelle": "CAD-Volumen",
    "huellquader": {
     "min": [
@@ -288,15 +288,15 @@
      126.5
     ],
     "max": [
-     1861.0,
-     638.75,
-     178.0
+     1850.0,
+     630.75,
+     181.0
     ]
    },
    "schwerpunkt": [
-    1756.267,
-    615.784,
-    170.114
+    1726.533,
+    586.447,
+    172.398
    ],
    "in_schaltbox": true,
    "auswahl": "huellquader_schneidet_schaltbox"
@@ -309,25 +309,25 @@
    "generator": "verbinder.stromschiene",
    "werkstoff": "Cu",
    "art_quelle": "cad",
-   "volumen_mm3": 14719.53,
-   "masse_kg": 0.131887,
+   "volumen_mm3": 15848.247,
+   "masse_kg": 0.142,
    "masse_quelle": "CAD-Volumen",
    "huellquader": {
     "min": [
-     1544.0,
+     1555.0,
      580.75,
      127.75
     ],
     "max": [
      1648.25,
-     638.75,
-     178.0
+     633.75,
+     184.0
     ]
    },
    "schwerpunkt": [
-    1591.63,
-    616.746,
-    166.723
+    1605.062,
+    605.702,
+    170.774
    ],
    "in_schaltbox": true,
    "auswahl": "huellquader_schneidet_schaltbox"
@@ -340,12 +340,12 @@
    "generator": "verbinder.stromschiene",
    "werkstoff": "Cu",
    "art_quelle": "cad",
-   "volumen_mm3": 25116.78,
-   "masse_kg": 0.225046,
+   "volumen_mm3": 24994.497,
+   "masse_kg": 0.223951,
    "masse_quelle": "CAD-Volumen",
    "huellquader": {
     "min": [
-     1544.0,
+     1555.0,
      563.25,
      126.5
     ],
@@ -356,9 +356,9 @@
     ]
    },
    "schwerpunkt": [
-    1623.749,
-    594.636,
-    169.897
+    1642.138,
+    613.192,
+    169.847
    ],
    "in_schaltbox": true,
    "auswahl": "huellquader_schneidet_schaltbox"
@@ -371,8 +371,8 @@
    "generator": "verbinder.stromschiene",
    "werkstoff": "Cu",
    "art_quelle": "cad",
-   "volumen_mm3": 19572.03,
-   "masse_kg": 0.175365,
+   "volumen_mm3": 19157.605,
+   "masse_kg": 0.171652,
    "masse_quelle": "CAD-Volumen",
    "huellquader": {
     "min": [
@@ -381,15 +381,15 @@
      146.2
     ],
     "max": [
-     1691.0,
-     893.75,
+     1680.0,
+     882.75,
      237.5
     ]
    },
    "schwerpunkt": [
-    1669.207,
-    826.965,
-    177.726
+    1657.653,
+    816.991,
+    178.054
    ],
    "in_schaltbox": true,
    "auswahl": "huellquader_schneidet_schaltbox"
@@ -402,8 +402,8 @@
    "generator": "verbinder.stromschiene",
    "werkstoff": "Cu",
    "art_quelle": "cad",
-   "volumen_mm3": 36488.28,
-   "masse_kg": 0.326935,
+   "volumen_mm3": 36271.855,
+   "masse_kg": 0.324996,
    "masse_quelle": "CAD-Volumen",
    "huellquader": {
     "min": [
@@ -418,9 +418,9 @@
     ]
    },
    "schwerpunkt": [
-    1763.942,
-    732.573,
-    171.291
+    1766.019,
+    733.185,
+    171.407
    ],
    "in_schaltbox": true,
    "auswahl": "huellquader_schneidet_schaltbox"
@@ -433,25 +433,25 @@
    "generator": "verbinder.stromschiene",
    "werkstoff": "Cu",
    "art_quelle": "cad",
-   "volumen_mm3": 35831.28,
-   "masse_kg": 0.321048,
+   "volumen_mm3": 35609.997,
+   "masse_kg": 0.319066,
    "masse_quelle": "CAD-Volumen",
    "huellquader": {
     "min": [
-     1544.0,
+     1555.0,
      545.75,
      127.75
     ],
     "max": [
      1894.74,
-     638.75,
+     627.75,
      178.0
     ]
    },
    "schwerpunkt": [
-    1700.068,
-    615.639,
-    172.484
+    1745.171,
+    569.248,
+    172.446
    ],
    "in_schaltbox": true,
    "auswahl": "huellquader_schneidet_schaltbox"
@@ -464,13 +464,13 @@
    "generator": "verbinder.stromschiene",
    "werkstoff": "Cu",
    "art_quelle": "cad",
-   "volumen_mm3": 31702.08,
-   "masse_kg": 0.284051,
+   "volumen_mm3": 32031.415,
+   "masse_kg": 0.287001,
    "masse_quelle": "CAD-Volumen",
    "huellquader": {
     "min": [
-     1544.0,
-     613.75,
+     1555.0,
+     618.4,
      127.75
     ],
     "max": [
@@ -480,9 +480,9 @@
     ]
    },
    "schwerpunkt": [
-    1718.814,
-    626.769,
-    171.408
+    1725.177,
+    630.725,
+    171.453
    ],
    "in_schaltbox": true,
    "auswahl": "huellquader_schneidet_schaltbox"
@@ -960,8 +960,8 @@
    "generator": "normteile.dichtung",
    "werkstoff": "EPDM",
    "art_quelle": "cad",
-   "volumen_mm3": 14967.0,
-   "masse_kg": 0.017212,
+   "volumen_mm3": 14889.743,
+   "masse_kg": 0.017123,
    "masse_quelle": "CAD-Volumen",
    "huellquader": {
     "min": [
@@ -1895,37 +1895,6 @@
    "masse_quelle": "CAD-Volumen",
    "huellquader": {
     "min": [
-     1583.2,
-     571.25,
-     133.494
-    ],
-    "max": [
-     1590.0,
-     584.25,
-     148.506
-    ]
-   },
-   "schwerpunkt": [
-    1586.6,
-    577.75,
-    141.0
-   ],
-   "in_schaltbox": true,
-   "auswahl": "huellquader_schneidet_schaltbox"
-  },
-  {
-   "id": "590.1/Mutter_100_M8_BT-440/1",
-   "name": "Mutter_100_M8_BT-440",
-   "bt": "BT-590",
-   "pos": "590.1",
-   "generator": "normteile.schraube",
-   "werkstoff": "Stahl",
-   "art_quelle": "cad",
-   "volumen_mm3": 653.431,
-   "masse_kg": 0.005129,
-   "masse_quelle": "CAD-Volumen",
-   "huellquader": {
-    "min": [
      1688.619,
      617.95,
      140.5
@@ -1945,8 +1914,8 @@
    "auswahl": "huellquader_schneidet_schaltbox"
   },
   {
-   "id": "590.1/Mutter_101_M8_BT-440/1",
-   "name": "Mutter_101_M8_BT-440",
+   "id": "590.1/Mutter_100_M8_BT-440/1",
+   "name": "Mutter_100_M8_BT-440",
    "bt": "BT-590",
    "pos": "590.1",
    "generator": "normteile.schraube",
@@ -1976,8 +1945,8 @@
    "auswahl": "huellquader_schneidet_schaltbox"
   },
   {
-   "id": "590.1/Mutter_102_M8_BT-440/1",
-   "name": "Mutter_102_M8_BT-440",
+   "id": "590.1/Mutter_101_M8_BT-440/1",
+   "name": "Mutter_101_M8_BT-440",
    "bt": "BT-590",
    "pos": "590.1",
    "generator": "normteile.schraube",
@@ -2007,8 +1976,8 @@
    "auswahl": "huellquader_schneidet_schaltbox"
   },
   {
-   "id": "590.1/Mutter_103_M8_BT-440/1",
-   "name": "Mutter_103_M8_BT-440",
+   "id": "590.1/Mutter_102_M8_BT-440/1",
+   "name": "Mutter_102_M8_BT-440",
    "bt": "BT-590",
    "pos": "590.1",
    "generator": "normteile.schraube",
@@ -2038,70 +2007,39 @@
    "auswahl": "huellquader_schneidet_schaltbox"
   },
   {
+   "id": "590.1/Mutter_103_M8_BT-440/1",
+   "name": "Mutter_103_M8_BT-440",
+   "bt": "BT-590",
+   "pos": "590.1",
+   "generator": "normteile.schraube",
+   "werkstoff": "Stahl",
+   "art_quelle": "cad",
+   "volumen_mm3": 653.431,
+   "masse_kg": 0.005129,
+   "masse_quelle": "CAD-Volumen",
+   "huellquader": {
+    "min": [
+     1628.244,
+     617.95,
+     133.75
+    ],
+    "max": [
+     1643.256,
+     624.75,
+     146.75
+    ]
+   },
+   "schwerpunkt": [
+    1635.75,
+    621.35,
+    140.25
+   ],
+   "in_schaltbox": true,
+   "auswahl": "huellquader_schneidet_schaltbox"
+  },
+  {
    "id": "590.1/Mutter_104_M8_BT-440/1",
    "name": "Mutter_104_M8_BT-440",
-   "bt": "BT-590",
-   "pos": "590.1",
-   "generator": "normteile.schraube",
-   "werkstoff": "Stahl",
-   "art_quelle": "cad",
-   "volumen_mm3": 653.431,
-   "masse_kg": 0.005129,
-   "masse_quelle": "CAD-Volumen",
-   "huellquader": {
-    "min": [
-     1628.244,
-     617.95,
-     133.75
-    ],
-    "max": [
-     1643.256,
-     624.75,
-     146.75
-    ]
-   },
-   "schwerpunkt": [
-    1635.75,
-    621.35,
-    140.25
-   ],
-   "in_schaltbox": true,
-   "auswahl": "huellquader_schneidet_schaltbox"
-  },
-  {
-   "id": "590.1/Mutter_105_M8_BT-440/1",
-   "name": "Mutter_105_M8_BT-440",
-   "bt": "BT-590",
-   "pos": "590.1",
-   "generator": "normteile.schraube",
-   "werkstoff": "Stahl",
-   "art_quelle": "cad",
-   "volumen_mm3": 653.431,
-   "masse_kg": 0.005129,
-   "masse_quelle": "CAD-Volumen",
-   "huellquader": {
-    "min": [
-     1628.244,
-     617.95,
-     133.75
-    ],
-    "max": [
-     1643.256,
-     624.75,
-     146.75
-    ]
-   },
-   "schwerpunkt": [
-    1635.75,
-    621.35,
-    140.25
-   ],
-   "in_schaltbox": true,
-   "auswahl": "huellquader_schneidet_schaltbox"
-  },
-  {
-   "id": "590.1/Mutter_106_M8_BT-440/1",
-   "name": "Mutter_106_M8_BT-440",
    "bt": "BT-590",
    "pos": "590.1",
    "generator": "normteile.schraube",
@@ -2131,39 +2069,8 @@
    "auswahl": "huellquader_schneidet_schaltbox"
   },
   {
-   "id": "590.1/Mutter_107_M8_BT-440/1",
-   "name": "Mutter_107_M8_BT-440",
-   "bt": "BT-590",
-   "pos": "590.1",
-   "generator": "normteile.schraube",
-   "werkstoff": "Stahl",
-   "art_quelle": "cad",
-   "volumen_mm3": 653.431,
-   "masse_kg": 0.005129,
-   "masse_quelle": "CAD-Volumen",
-   "huellquader": {
-    "min": [
-     1628.244,
-     617.95,
-     133.75
-    ],
-    "max": [
-     1643.256,
-     624.75,
-     146.75
-    ]
-   },
-   "schwerpunkt": [
-    1635.75,
-    621.35,
-    140.25
-   ],
-   "in_schaltbox": true,
-   "auswahl": "huellquader_schneidet_schaltbox"
-  },
-  {
-   "id": "590.1/Mutter_108_M8_BT-440/1",
-   "name": "Mutter_108_M8_BT-440",
+   "id": "590.1/Mutter_105_M8_BT-440/1",
+   "name": "Mutter_105_M8_BT-440",
    "bt": "BT-590",
    "pos": "590.1",
    "generator": "normteile.schraube",
@@ -2193,8 +2100,8 @@
    "auswahl": "huellquader_schneidet_schaltbox"
   },
   {
-   "id": "590.1/Mutter_109_M8_BT-440/1",
-   "name": "Mutter_109_M8_BT-440",
+   "id": "590.1/Mutter_106_M8_BT-440/1",
+   "name": "Mutter_106_M8_BT-440",
    "bt": "BT-590",
    "pos": "590.1",
    "generator": "normteile.schraube",
@@ -2224,8 +2131,8 @@
    "auswahl": "huellquader_schneidet_schaltbox"
   },
   {
-   "id": "590.1/Mutter_110_M8_BT-440/1",
-   "name": "Mutter_110_M8_BT-440",
+   "id": "590.1/Mutter_107_M8_BT-440/1",
+   "name": "Mutter_107_M8_BT-440",
    "bt": "BT-590",
    "pos": "590.1",
    "generator": "normteile.schraube",
@@ -2255,8 +2162,8 @@
    "auswahl": "huellquader_schneidet_schaltbox"
   },
   {
-   "id": "590.1/Mutter_111_M8_BT-440/1",
-   "name": "Mutter_111_M8_BT-440",
+   "id": "590.1/Mutter_108_M8_BT-440/1",
+   "name": "Mutter_108_M8_BT-440",
    "bt": "BT-590",
    "pos": "590.1",
    "generator": "normteile.schraube",
@@ -2286,8 +2193,8 @@
    "auswahl": "huellquader_schneidet_schaltbox"
   },
   {
-   "id": "590.1/Mutter_112_M8_BT-440/1",
-   "name": "Mutter_112_M8_BT-440",
+   "id": "590.1/Mutter_109_M8_BT-440/1",
+   "name": "Mutter_109_M8_BT-440",
    "bt": "BT-590",
    "pos": "590.1",
    "generator": "normteile.schraube",
@@ -2317,8 +2224,8 @@
    "auswahl": "huellquader_schneidet_schaltbox"
   },
   {
-   "id": "590.1/Mutter_113_M8_BT-440/1",
-   "name": "Mutter_113_M8_BT-440",
+   "id": "590.1/Mutter_110_M8_BT-440/1",
+   "name": "Mutter_110_M8_BT-440",
    "bt": "BT-590",
    "pos": "590.1",
    "generator": "normteile.schraube",
@@ -2348,8 +2255,8 @@
    "auswahl": "huellquader_schneidet_schaltbox"
   },
   {
-   "id": "590.1/Mutter_114_M8_BT-440/1",
-   "name": "Mutter_114_M8_BT-440",
+   "id": "590.1/Mutter_111_M8_BT-440/1",
+   "name": "Mutter_111_M8_BT-440",
    "bt": "BT-590",
    "pos": "590.1",
    "generator": "normteile.schraube",
@@ -2379,8 +2286,8 @@
    "auswahl": "huellquader_schneidet_schaltbox"
   },
   {
-   "id": "590.1/Mutter_115_M8_BT-440/1",
-   "name": "Mutter_115_M8_BT-440",
+   "id": "590.1/Mutter_112_M8_BT-440/1",
+   "name": "Mutter_112_M8_BT-440",
    "bt": "BT-590",
    "pos": "590.1",
    "generator": "normteile.schraube",
@@ -2410,39 +2317,8 @@
    "auswahl": "huellquader_schneidet_schaltbox"
   },
   {
-   "id": "590.1/Mutter_116_M8_BT-440/1",
-   "name": "Mutter_116_M8_BT-440",
-   "bt": "BT-590",
-   "pos": "590.1",
-   "generator": "normteile.schraube",
-   "werkstoff": "Stahl",
-   "art_quelle": "cad",
-   "volumen_mm3": 653.431,
-   "masse_kg": 0.005129,
-   "masse_quelle": "CAD-Volumen",
-   "huellquader": {
-    "min": [
-     1874.734,
-     617.95,
-     133.75
-    ],
-    "max": [
-     1889.746,
-     624.75,
-     146.75
-    ]
-   },
-   "schwerpunkt": [
-    1882.24,
-    621.35,
-    140.25
-   ],
-   "in_schaltbox": true,
-   "auswahl": "huellquader_schneidet_schaltbox"
-  },
-  {
-   "id": "590.1/Mutter_117_M8_BT-440/1",
-   "name": "Mutter_117_M8_BT-440",
+   "id": "590.1/Mutter_113_M8_BT-440/1",
+   "name": "Mutter_113_M8_BT-440",
    "bt": "BT-590",
    "pos": "590.1",
    "generator": "normteile.schraube",
@@ -2472,8 +2348,8 @@
    "auswahl": "huellquader_schneidet_schaltbox"
   },
   {
-   "id": "590.1/Sechskant_126_M5_BT-711/1",
-   "name": "Sechskant_126_M5_BT-711",
+   "id": "590.1/Sechskant_122_M5_BT-711/1",
+   "name": "Sechskant_122_M5_BT-711",
    "bt": "BT-590",
    "pos": "590.1",
    "generator": "normteile.schraube",
@@ -2503,8 +2379,8 @@
    "auswahl": "huellquader_schneidet_schaltbox"
   },
   {
-   "id": "590.1/Sechskant_127_M5_BT-711/1",
-   "name": "Sechskant_127_M5_BT-711",
+   "id": "590.1/Sechskant_123_M5_BT-711/1",
+   "name": "Sechskant_123_M5_BT-711",
    "bt": "BT-590",
    "pos": "590.1",
    "generator": "normteile.schraube",
@@ -2534,8 +2410,8 @@
    "auswahl": "huellquader_schneidet_schaltbox"
   },
   {
-   "id": "590.1/Sechskant_128_M5_BT-711/1",
-   "name": "Sechskant_128_M5_BT-711",
+   "id": "590.1/Sechskant_124_M5_BT-711/1",
+   "name": "Sechskant_124_M5_BT-711",
    "bt": "BT-590",
    "pos": "590.1",
    "generator": "normteile.schraube",
@@ -2565,8 +2441,8 @@
    "auswahl": "huellquader_schneidet_schaltbox"
   },
   {
-   "id": "590.1/Sechskant_129_M5_BT-711/1",
-   "name": "Sechskant_129_M5_BT-711",
+   "id": "590.1/Sechskant_125_M5_BT-711/1",
+   "name": "Sechskant_125_M5_BT-711",
    "bt": "BT-590",
    "pos": "590.1",
    "generator": "normteile.schraube",
@@ -2596,8 +2472,8 @@
    "auswahl": "huellquader_schneidet_schaltbox"
   },
   {
-   "id": "590.1/Linsenkopf_130_M5_BT-730/1",
-   "name": "Linsenkopf_130_M5_BT-730",
+   "id": "590.1/Linsenkopf_126_M5_BT-730/1",
+   "name": "Linsenkopf_126_M5_BT-730",
    "bt": "BT-590",
    "pos": "590.1",
    "generator": "normteile.schraube",
@@ -2627,8 +2503,8 @@
    "auswahl": "normteil_bt_endung_in_gruppe"
   },
   {
-   "id": "590.1/Linsenkopf_131_M5_BT-730/1",
-   "name": "Linsenkopf_131_M5_BT-730",
+   "id": "590.1/Linsenkopf_127_M5_BT-730/1",
+   "name": "Linsenkopf_127_M5_BT-730",
    "bt": "BT-590",
    "pos": "590.1",
    "generator": "normteile.schraube",
@@ -2658,8 +2534,8 @@
    "auswahl": "normteil_bt_endung_in_gruppe"
   },
   {
-   "id": "590.1/Linsenkopf_132_M5_BT-730/1",
-   "name": "Linsenkopf_132_M5_BT-730",
+   "id": "590.1/Linsenkopf_128_M5_BT-730/1",
+   "name": "Linsenkopf_128_M5_BT-730",
    "bt": "BT-590",
    "pos": "590.1",
    "generator": "normteile.schraube",
@@ -2689,8 +2565,8 @@
    "auswahl": "normteil_bt_endung_in_gruppe"
   },
   {
-   "id": "590.1/Linsenkopf_133_M5_BT-730/1",
-   "name": "Linsenkopf_133_M5_BT-730",
+   "id": "590.1/Linsenkopf_129_M5_BT-730/1",
+   "name": "Linsenkopf_129_M5_BT-730",
    "bt": "BT-590",
    "pos": "590.1",
    "generator": "normteile.schraube",
@@ -2720,8 +2596,8 @@
    "auswahl": "normteil_bt_endung_in_gruppe"
   },
   {
-   "id": "590.1/Linsenkopf_134_M4_BT-730/1",
-   "name": "Linsenkopf_134_M4_BT-730",
+   "id": "590.1/Linsenkopf_130_M4_BT-730/1",
+   "name": "Linsenkopf_130_M4_BT-730",
    "bt": "BT-590",
    "pos": "590.1",
    "generator": "normteile.schraube",
@@ -2751,8 +2627,8 @@
    "auswahl": "normteil_bt_endung_in_gruppe"
   },
   {
-   "id": "590.1/Linsenkopf_135_M4_BT-730/1",
-   "name": "Linsenkopf_135_M4_BT-730",
+   "id": "590.1/Linsenkopf_131_M4_BT-730/1",
+   "name": "Linsenkopf_131_M4_BT-730",
    "bt": "BT-590",
    "pos": "590.1",
    "generator": "normteile.schraube",
@@ -2782,8 +2658,8 @@
    "auswahl": "normteil_bt_endung_in_gruppe"
   },
   {
-   "id": "590.1/Linsenkopf_136_M4_BT-730/1",
-   "name": "Linsenkopf_136_M4_BT-730",
+   "id": "590.1/Linsenkopf_132_M4_BT-730/1",
+   "name": "Linsenkopf_132_M4_BT-730",
    "bt": "BT-590",
    "pos": "590.1",
    "generator": "normteile.schraube",
@@ -2813,8 +2689,8 @@
    "auswahl": "normteil_bt_endung_in_gruppe"
   },
   {
-   "id": "590.1/Linsenkopf_137_M4_BT-730/1",
-   "name": "Linsenkopf_137_M4_BT-730",
+   "id": "590.1/Linsenkopf_133_M4_BT-730/1",
+   "name": "Linsenkopf_133_M4_BT-730",
    "bt": "BT-590",
    "pos": "590.1",
    "generator": "normteile.schraube",
@@ -2844,8 +2720,8 @@
    "auswahl": "normteil_bt_endung_in_gruppe"
   },
   {
-   "id": "590.1/Linsenkopf_138_M4_BT-740/1",
-   "name": "Linsenkopf_138_M4_BT-740",
+   "id": "590.1/Linsenkopf_134_M4_BT-740/1",
+   "name": "Linsenkopf_134_M4_BT-740",
    "bt": "BT-590",
    "pos": "590.1",
    "generator": "normteile.schraube",
@@ -2875,8 +2751,8 @@
    "auswahl": "normteil_bt_endung_in_gruppe"
   },
   {
-   "id": "590.1/Linsenkopf_139_M4_BT-740/1",
-   "name": "Linsenkopf_139_M4_BT-740",
+   "id": "590.1/Linsenkopf_135_M4_BT-740/1",
+   "name": "Linsenkopf_135_M4_BT-740",
    "bt": "BT-590",
    "pos": "590.1",
    "generator": "normteile.schraube",
@@ -2975,25 +2851,25 @@
    "generator": "normteile.schrumpfschlauch",
    "werkstoff": "Kunststoff",
    "art_quelle": "cad",
-   "volumen_mm3": 545.562,
-   "masse_kg": 0.000655,
+   "volumen_mm3": 555.201,
+   "masse_kg": 0.000666,
    "masse_quelle": "CAD-Volumen",
    "huellquader": {
     "min": [
      1625.0,
      564.75,
-     175.0
+     178.0
     ],
     "max": [
-     1662.625,
+     1673.625,
      590.75,
-     178.5
+     181.5
     ]
    },
    "schwerpunkt": [
-    1643.812,
-    579.069,
-    178.069
+    1652.759,
+    576.944,
+    181.133
    ],
    "in_schaltbox": true,
    "auswahl": "huellquader_schneidet_schaltbox"
@@ -3006,25 +2882,25 @@
    "generator": "normteile.schrumpfschlauch",
    "werkstoff": "Kunststoff",
    "art_quelle": "cad",
-   "volumen_mm3": 1550.66,
-   "masse_kg": 0.001861,
+   "volumen_mm3": 1549.613,
+   "masse_kg": 0.00186,
    "masse_quelle": "CAD-Volumen",
    "huellquader": {
     "min": [
-     1669.25,
-     613.25,
+     1658.25,
+     590.25,
      175.0
     ],
     "max": [
-     1768.51,
-     639.25,
+     1779.51,
+     616.25,
      178.5
     ]
    },
    "schwerpunkt": [
-    1719.43,
-    626.558,
-    177.956
+    1722.452,
+    602.746,
+    177.911
    ],
    "in_schaltbox": true,
    "auswahl": "huellquader_schneidet_schaltbox"
@@ -3037,25 +2913,25 @@
    "generator": "normteile.schrumpfschlauch",
    "werkstoff": "Kunststoff",
    "art_quelle": "cad",
-   "volumen_mm3": 2294.5,
-   "masse_kg": 0.002753,
+   "volumen_mm3": 2432.438,
+   "masse_kg": 0.002919,
    "masse_quelle": "CAD-Volumen",
    "huellquader": {
     "min": [
-     1669.25,
-     613.25,
-     175.0
+     1658.25,
+     562.75,
+     178.0
     ],
     "max": [
      1815.0,
-     639.25,
-     178.5
+     588.75,
+     181.5
     ]
    },
    "schwerpunkt": [
-    1742.877,
-    626.458,
-    177.945
+    1738.277,
+    575.354,
+    180.966
    ],
    "in_schaltbox": true,
    "auswahl": "huellquader_schneidet_schaltbox"
@@ -3068,25 +2944,25 @@
    "generator": "normteile.schrumpfschlauch",
    "werkstoff": "Kunststoff",
    "art_quelle": "cad",
-   "volumen_mm3": 189.25,
-   "masse_kg": 0.000227,
+   "volumen_mm3": 372.0,
+   "masse_kg": 0.000446,
    "masse_quelle": "CAD-Volumen",
    "huellquader": {
     "min": [
      1590.0,
-     613.25,
-     175.0
+     580.25,
+     181.0
     ],
     "max": [
-     1602.25,
-     639.25,
-     178.5
+     1613.25,
+     606.25,
+     184.5
     ]
    },
    "schwerpunkt": [
-    1595.987,
-    626.705,
-    177.973
+    1601.625,
+    593.25,
+    183.922
    ],
    "in_schaltbox": true,
    "auswahl": "huellquader_schneidet_schaltbox"
@@ -3099,12 +2975,12 @@
    "generator": "normteile.schrumpfschlauch",
    "werkstoff": "Kunststoff",
    "art_quelle": "cad",
-   "volumen_mm3": 1475.5,
-   "masse_kg": 0.001771,
+   "volumen_mm3": 12.916,
+   "masse_kg": 1.5e-05,
    "masse_quelle": "CAD-Volumen",
    "huellquader": {
     "min": [
-     1590.0,
+     1664.0,
      562.75,
      175.0
     ],
@@ -3115,9 +2991,9 @@
     ]
    },
    "schwerpunkt": [
-    1640.945,
-    574.57,
-    178.088
+    1672.968,
+    574.188,
+    177.482
    ],
    "in_schaltbox": true,
    "auswahl": "huellquader_schneidet_schaltbox"
@@ -3130,24 +3006,24 @@
    "generator": "normteile.schrumpfschlauch",
    "werkstoff": "Kunststoff",
    "art_quelle": "cad",
-   "volumen_mm3": 774.4,
-   "masse_kg": 0.000929,
+   "volumen_mm3": 950.4,
+   "masse_kg": 0.00114,
    "masse_quelle": "CAD-Volumen",
    "huellquader": {
     "min": [
-     1665.5,
-     799.35,
+     1640.5,
+     788.35,
      175.0
     ],
     "max": [
-     1691.5,
+     1666.5,
      847.75,
      178.5
     ]
    },
    "schwerpunkt": [
-    1678.5,
-    823.55,
+    1653.5,
+    818.05,
     177.922
    ],
    "in_schaltbox": true,
@@ -3161,8 +3037,8 @@
    "generator": "normteile.schrumpfschlauch",
    "werkstoff": "Kunststoff",
    "art_quelle": "cad",
-   "volumen_mm3": 2750.34,
-   "masse_kg": 0.0033,
+   "volumen_mm3": 2933.676,
+   "masse_kg": 0.00352,
    "masse_quelle": "CAD-Volumen",
    "huellquader": {
     "min": [
@@ -3171,15 +3047,15 @@
      175.0
     ],
     "max": [
-     1823.24,
+     1834.24,
      778.85,
      178.5
     ]
    },
    "schwerpunkt": [
-    1736.906,
-    765.676,
-    177.941
+    1742.469,
+    765.719,
+    177.936
    ],
    "in_schaltbox": true,
    "auswahl": "huellquader_schneidet_schaltbox"
@@ -3192,25 +3068,25 @@
    "generator": "normteile.schrumpfschlauch",
    "werkstoff": "Kunststoff",
    "art_quelle": "cad",
-   "volumen_mm3": 4038.98,
-   "masse_kg": 0.004847,
+   "volumen_mm3": 3074.455,
+   "masse_kg": 0.003689,
    "masse_quelle": "CAD-Volumen",
    "huellquader": {
     "min": [
      1590.0,
-     613.25,
+     545.25,
      175.0
     ],
     "max": [
-     1848.74,
-     639.25,
+     1859.74,
+     571.25,
      178.5
     ]
    },
    "schwerpunkt": [
-    1719.805,
-    626.526,
-    177.957
+    1729.807,
+    554.639,
+    177.902
    ],
    "in_schaltbox": true,
    "auswahl": "huellquader_schneidet_schaltbox"
@@ -3223,25 +3099,25 @@
    "generator": "normteile.schrumpfschlauch",
    "werkstoff": "Kunststoff",
    "art_quelle": "cad",
-   "volumen_mm3": 4038.98,
-   "masse_kg": 0.004847,
+   "volumen_mm3": 3724.242,
+   "masse_kg": 0.004469,
    "masse_quelle": "CAD-Volumen",
    "huellquader": {
     "min": [
      1590.0,
-     613.25,
+     617.9,
      175.0
     ],
     "max": [
-     1848.74,
-     639.25,
+     1859.74,
+     643.9,
      178.5
     ]
    },
    "schwerpunkt": [
-    1719.805,
-    626.526,
-    177.957
+    1732.648,
+    631.659,
+    178.016
    ],
    "in_schaltbox": true,
    "auswahl": "huellquader_schneidet_schaltbox"

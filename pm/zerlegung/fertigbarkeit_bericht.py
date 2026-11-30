@@ -18,6 +18,15 @@ A = L.append
 A("| Dok.-Nr. | – (Arbeitsordner) | Version | 0.1 | Status | Entwurf |\n|---|---|---|---|---|---|\n| Titel | Fertigbarkeit der Schaltbox-Bauteile BT-710: Messung am CAD und Bewertung (VER-005) | Ersteller | Claude Sonnet 5.5 (KI) | Prüfer | – (Mensch offen, Opus-Prüfung offen) |\n")
 A(f"> **KI-generiert** (Claude Sonnet 5.5, {J['datum'][:10]}). Entwurf, nicht vom Menschen freigegeben. Alle Zahlen stammen aus `fertigbarkeit.json` in diesem Ordner (Skript `pm/zerlegung/fertigbarkeit.py`, Messung am CAD der Generatoren `cad/baukasten`, Variante LFP).\n")
 A("**VER-005** · ASPICE MEE.2 „Architektur und Entwurf analysieren“ (Fertigbarkeit), HWE.2 für die Platine. Auftrag: `auftraege/2026-11-30_sonnet_fertigbarkeit_BT-710.md`. Kriterien und Richtwerte: `ERWARTUNG_FERTIGBARKEIT.md` §2. **Alle Richtwerte sind Annahmen** (übliche Konstruktionsregeln, nicht recherchiert, kein Beleg).\n")
+VJ = json.load(open(R / "bilder/vorher/fertigbarkeit_vorher.json", encoding="utf-8")); VT = {x["name"]: x for x in VJ["teile"]}
+A("## Nachher: Stand nach der Nachbesserung (ENT-212 bis ENT-215, Regress VER-004/VER-005, 2026-11-30)\n")
+A(f"Zählung Teile A/B/C vorher {VJ['zaehlung_teile']} → nachher {Z}; Kriterien vorher {VJ['zaehlung_kriterien']} → nachher {ZK} (Quellen: `bilder/vorher/fertigbarkeit_vorher.json`, `fertigbarkeit.json`). Neu ab diesem Stand: Kriterium „Frei von Schienenüberlappung und Restkanten (B-BAT-063)“ nach `schienen_staffelung.json`. **Alle 12 Stromschienen bleiben C**, weil sich unverbundene Schienen im jetzigen Layout überlappen (Umrouten = Auslegungsfrage des Autors) und 3 Schienen Restkanten haben, die nicht verrundet werden konnten. Das Messskript wurde geändert (Innen-/Außenkantentest am Flächenrand, Biegekriterium, Naht-Kanten der Wanne); die Vorher-Zahlen sind mit dem alten Skript gemessen.\n")
+A("| Teil | vorher | nachher | maßgebend nachher |\n|---|---|---|---|")
+for t_n in TT:
+    v = VT.get(t_n["name"]); mk = mass(t_n)
+    if v is None or v["gesamt"] != t_n["gesamt"] or t_n["name"].startswith(("Schiene_", "Schaltbox_Wanne", "Dichtung")):
+        A(f"| {esc(kurz(t_n['name']))} | {v['gesamt'] if v else '–'} | {t_n['gesamt']} | {esc(mk['kriterium'])}: {esc(mk['messwert'])[:110]} |")
+A("")
 A("## 1 Umfang und Regeln\n")
 A(f"- **Bewertet** werden {sum(Z.values())} Teile: Wanne, Deckel, Dichtung, Typschild, {len(sch)} Stromschienen, {len(sl)} Schrumpfschläuche und die BMS-Platine mit Bestückung (Einzelteile 17, Schrumpfschläuche 9, Platine).")
 A(f"- **Nicht bewertet** (Vorgabe Autor 2026-11-30: „kaufteile brauchen auch nicht analysiert werden“, Normteile auch nicht): {NBZ['kaufteil']} Kaufteile und {NBZ['normteil']} Normteile, Liste in Abschnitt 5.")

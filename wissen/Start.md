@@ -165,6 +165,7 @@ Weiter: [[Dokument/PLAN]] · [[Dokument/BEFUNDE]] · [[Dokument/03_anforderungsv
 | [[Recherche/W50\|W50]] | fertig | 11 Belege bestaetigt, 0 Fehler |
 | [[Recherche/W51\|W51]] | fertig | 9 Belege bestaetigt, 0 Fehler |
 | [[Recherche/W52\|W52]] | fertig | 6 Belege bestaetigt, 0 Fehler |
+| [[Recherche/W53\|W53]] | fertig | 22 Belege bestaetigt, 0 Fehler |
 
 ---
 *KI-generiert, erzeugt aus pm/plan/wissensnetz.json – nicht von Hand bearbeiten*

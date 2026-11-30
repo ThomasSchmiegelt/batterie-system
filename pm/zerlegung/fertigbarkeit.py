@@ -52,7 +52,9 @@ def kanten(shape):
     """Gerade Kanten zwischen zwei ebenen Flächen (nicht tangential): konvex/konkav, Länge, Winkel der Flächennormalen."""
     konkav, konvex = [], []
     for e in shape.Edges:
-        if e.Curve.TypeId != "Part::GeomLine": continue
+        try:
+            if e.Curve.TypeId != "Part::GeomLine": continue
+        except Exception: continue      # Naht-/Entartungskanten der Kegelflächen (Entformungsschräge): keine Kurve
         fs = shape.ancestorsOfType(e, Part.Face)
         if len(fs) != 2 or not all(f.Surface.TypeId == "Part::GeomPlane" for f in fs): continue
         d = e.Vertexes[-1].Point - e.Vertexes[0].Point; L = d.Length
@@ -62,8 +64,10 @@ def kanten(shape):
         cs = max(-1.0, min(1.0, n[0].dot(n[1])))
         if cs > 0.9999: continue
         t = []
-        for f in fs:
-            v = f.CenterOfMass - mid; v = v - d * v.dot(d); v.normalize(); t.append(v)
+        for f, nf in zip(fs, n):      # Richtung von der Kante in die Fläche hinein (senkrecht zur Kante, in der Flächenebene); Test am Flächenrand statt am Schwerpunkt (L-förmige Flächen: Schwerpunkt kann im Leeren liegen, Korrektur 2026-11-30)
+            u = d.cross(nf); u.normalize()
+            if f.distToShape(Part.Vertex(mid + u * 0.05))[0] > 1e-4: u = u * -1
+            t.append(u)
         probe = mid + (t[0] + t[1]) * 0.02
         info = dict(laenge=L, winkel_normalen=math.degrees(math.acos(cs)), mitte=(mid.x, mid.y, mid.z), richtung=(d.x, d.y, d.z), kante=e)
         (konvex if shape.isInside(probe, 1e-7, True) else konkav).append(info)
@@ -247,15 +251,21 @@ def schienen():
         n_knick = len(knick_c)
         k1 = krit("Konstante Dicke (abwickelbar)", f"Dicke je Abschnitt {min(dicken):.2f}…{max(dicken):.2f} mm ({len(dicken)} Abschnitte, Strahl durch Abschnittsmitte)", "konstant (Annahme)", "A" if konst else "C", "A: alle Abschnitte gleich dick; sonst C")
         k2 = krit("Biegeradius innen ≥ 1 × Dicke", f"{n_knick} konkave 90°-Kanten (innere Knickkanten) im Körper, alle scharf (Radius 0): {'ja' if (n_knick and not biege_r) else 'nein'}; modellierte Biegeradien: {len(biege_r)}", f"Radius ≥ {tdim:.1f} mm (1 × Dicke, Annahme)",
-                  "A" if (biege_r and n_knick == len(biege_r) and min(c['r'] for c in biege_r) >= tdim) else "C",
+                  "A" if (biege_r and n_knick == 0 and min(c['r'] for c in biege_r) >= tdim) else "C",     # Korrektur 2026-11-30: A, wenn keine scharfe Innenkante mehr bleibt und alle Biegeradien ≥ Dicke (vorher Gleichheit der Zahlen verlangt)
                   "A: alle Knicke mit Radius ≥ Dicke; scharfe Knicke = Körper nicht abwickelbar wie modelliert = C",
                   "Biegungen mit Innenradius ≥ Dicke (3 mm) modellieren (Generator: Zug als Sweep/Biegung statt Quader-Vereinigung), danach Abwicklung prüfen",
                   f"Abschnitte des Generators mit verschiedenen Breitenachsen: {len(breitenachsen)} (bei einfachen Biegungen um parallele Linien bleibt die Breitenachse gleich)")
+        if dmin_k is None and biege_r and loecher:     # keine scharfe Innenkante: Abstand Lochrand zur Biegefläche (Innenzylinder)
+            dmin_k = min(c["flaeche"].distToShape(Part.Vertex(Vec(x, y, z)))[0] - r for (x, y, z), r in loecher.items() for c in biege_r)
         dk_txt = f"{dmin_k:.2f} mm" if dmin_k is not None else "–"
         k3 = krit("Lochabstand zur Biegekante ≥ 2 × Dicke", f"kleinster Abstand Lochrand–Knickkante {dk_txt} ({len(loecher)} Löcher, Abstand zur inneren Knickkante, 3D)", f"≥ {2*tdim:.1f} mm (2 × Dicke, Annahme)",
                   "–" if dmin_k is None else ("A" if dmin_k >= 2 * tdim else "B"), "A: erfüllt; B: nicht erfüllt (Loch versetzen); –: Messung nicht möglich", "Loch weiter von der Biegekante setzen" if (dmin_k is not None and dmin_k < 2 * tdim) else None)
         k4 = krit("Abwicklung passt in Blechtafel", f"Länge des Polygonzugs (Mittellinie, Generator) {lab:.0f} mm", "Tafelmaß liegt im Projekt nicht vor", "–", "– : Richtwert fehlt (kein Tafelmaß)", None, "Abwicklung nicht gemessen, weil Biegungen fehlen")
-        kk2 = [k1, k2, k3, k4]
+        _sg = json.load(open(Path("/home/cae/hermes/batterie/pm/zerlegung/BT-710/schienen_staffelung.json"), encoding="utf-8")); _snm = nm.replace("Schiene_", "")
+        _ue = [x for x in _sg["ueberlappungen_schiene_schiene"] if _snm in x["paar"] and not x.get("verbunden")]; _rest = [x for x in _sg["schienen_mit_restkanten"] if x["schiene"] == _snm]
+        k5 = krit("Frei von Schienenüberlappung und Restkanten (B-BAT-063)", f"{len(_ue)} Überlappungen mit unverbundenen Schienen (schienen_staffelung.json); Restkanten nicht verrundet: {len(_rest[0]['nicht_verrundet']) if _rest else 0}", "0 Überlappungen, 0 Restkanten",
+                  "C" if (_ue or _rest) else "A", "A: keine Überlappung, alle Kanten verrundet; sonst C (Schienen kreuzen sich im jetzigen Layout, Umrouten = Auslegungsfrage, B-BAT-063)", "Schienenführung/Geräteordnung ändern (VER-006), 7 Höhenebenen nötig, 4 verfügbar" if (_ue or _rest) else None)
+        kk2 = [k1, k2, k3, k4, k5]
         out.append(dict(id=tid, name=nm, verfahren="Stanz-Biegeteil Cu", gruppe="G2", kriterien=kk2, gesamt=worst([k["bewertung"] for k in kk2]),
                         rohmessung=dict(dicken=[r3(x) for x in dicken], knickkanten=n_knick, biegeradien=[r3(c["r"]) for c in biege_r], loecher=len(loecher), loch_knick_min=r3(dmin_k),
                                         polygonzug_laenge_mm=r3(lab), durchdringungen_b_bat_061=len(dur), polygon_knicke_generator=len(pts) - 2, breitenachsen=len(breitenachsen))))

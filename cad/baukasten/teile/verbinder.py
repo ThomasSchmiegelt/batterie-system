@@ -2,7 +2,7 @@
 """Verbinder: Zellverbinder/Abgriffe/Gruppenverbinder (BT-410/420), HV-Leitung BT-430, Pol-Lasche und Stromschiene BT-440, Berührschutz BT-450,
 Trennbrücke BT-720/721, Servicedeckel BT-520 (Pos 520.2, LFP). Verschaltung aus teile/_verdrahtung.py (LFP Schleife ENT-148, NMC Mäander ENT-145).
 Logik der Lage aus cad/pack/pack_e2d.py; Maße nur über p() und a(). Stufe K, HV-Leitung F."""
-import math
+import math, os
 from kern import teil, p, a, Teil, quader, zylinder, bohrungen, rohr, setze, einbau, VAR, Part, V
 from teile._verdrahtung import verdr
 
@@ -270,69 +270,216 @@ def hv_leitung(ctx, pos):
 
 
 # ------------------------------------------------------------------ Stromschienen der Schaltbox
+def _plan_waagerecht(S, ta, E, te, s0, Lend, Lmid):
+    """Waagerechter Zug der Schiene in der Leitungsebene von S (Fahrachse ta) nach E (Ankunftsachse te). Beine wechseln die Achse; das erste Bein fährt längs der Padnormalen
+    des Startpads (Biegung um die Breitenachse), das letzte längs der des Zielpads. Mindestlängen aus dem Biegeradius abgeleitet (Lend: Biegung + Eckrundung, Lmid: zwei Eckrundungen).
+    Rückgabe (Beine [(achse, signierte Länge)], ok). ok=False: Beine kürzer als Mindestlänge (Rundungen überlappen, Rückfall auf den einfachen Zug)."""
+    d = [E[0] - S[0], E[1] - S[1]]; o = 1 - ta
+
+    def zwei(D, m1, m2):
+        if abs(D) < m1 + m2 - 1e-9: return None
+        sg = 1.0 if D >= 0 else -1.0; ex = (abs(D) - m1 - m2) / 2
+        return [sg * (m1 + ex), sg * (m2 + ex)]
+    if ta != te:
+        if abs(d[ta]) >= Lend - 1e-9 and abs(d[te]) >= Lend - 1e-9: return [(ta, d[ta]), (te, d[te])], True
+        sa, sb = zwei(d[ta], Lend, Lmid), zwei(d[te], Lmid, Lend)
+        if sa and sb: return [(ta, sa[0]), (te, sb[0]), (ta, sa[1]), (te, sb[1])], True
+        return [b for b in ((ta, d[ta]), (te, d[te])) if abs(b[1]) > 1e-6], False
+    if abs(d[o]) < 1e-6:
+        return ([(ta, d[ta])] if abs(d[ta]) > 1e-6 else []), abs(d[ta]) >= 2 * Lend / 2
+    if abs(d[o]) >= Lmid - 1e-9:
+        sp = zwei(d[ta], Lend, Lend)
+        if sp: return [(ta, sp[0]), (o, d[o]), (ta, sp[1])], True
+    l1 = s0 * Lend; l3 = d[ta] - l1
+    if abs(l3) < Lend: l3 = (1.0 if l3 >= 0 else -1.0) * Lend; l1 = d[ta] - l3
+    return [b for b in ((ta, l1), (o, d[o]), (ta, l3)) if abs(b[1]) > 1e-6], abs(d[o]) >= Lmid - 1e-9
+
+
+def _kante_bei(shape, pt, achse, laenge):
+    """Gerade Kanten parallel zur Achse, deren Mitte bei pt liegt (die beiden anderen Koordinaten, Toleranz 0,05 mm), Länge ≈ laenge."""
+    out = []
+    for e in shape.Edges:
+        if e.Curve.TypeId != "Part::GeomLine": continue
+        a_, b_ = e.Vertexes[0].Point, e.Vertexes[-1].Point; dv = b_ - a_
+        if abs(abs(dv[achse]) - dv.Length) > 1e-6 or abs(dv.Length - laenge) > 0.05: continue
+        m = (a_ + b_) * 0.5
+        if all(abs(m[k] - pt[k]) < 0.05 for k in range(3) if k != achse): out.append(e)
+    return out
+
+
 def _schienen(ctx):
-    """Stromschienen der Schaltbox: je Verbindung aus ctx.schaltbox['schienen'] Pad (Breite × Breite × Dicke, Bohrung) an jedem Ende 12 mm vor der Gerätefläche
-    (A_g54_schiene_pad_abstand_mm), senkrechte Stücke zur Leitungsebene über allen Geräten, dort waagerecht (erst x, dann y), zwei Ebenen im Wechsel. Ebene Stücke, keine Biegung (Stufe K).
-    Pads mit Normale z (Shunt) bekommen ein Stück von Breite in +x vor dem senkrechten Stück."""
+    """Stromschienen der Schaltbox als Stanz-Biegeteil (ENT-212, ENT-215): je Verbindung aus ctx.schaltbox['schienen'] Pad (Breite × Breite × Dicke, Bohrung) an jedem Ende
+    A_g54_schiene_pad_abstand_mm vor der Gerätefläche, Steg zur Leitungsebene, dort waagerechter Zug. Fahrachse des ersten Beins = Padnormale (Biegung um die
+    Breitenachse), des letzten Beins = Padnormale des Ziels; Wechsel der Fahrachse in der Ebene = gestanzte Ecke. Innenradius A_g6_schiene_biegeradius_mm (4,5), wo die Beine es erlauben,
+    sonst A_g6_schiene_biegeradius_klein_mm (3); Biegung außen +Dicke, gestanzte Ecken innen und außen. Schienen am gleichen Bolzen sind in Achsrichtung gestapelt (Versatz = Dicke,
+    verschachtelte Biegungen), eine Mutter je Bolzen (oberste Lage). Höhenstaffelung: Schienen, die sich 
+    (Überlappung im Grundriss, in z näher als die Luftstrecke) liegen auf verschiedenen Ebenen im Abstand Dicke + Luftstrecke (Suche in Python, Ergebnis in _verb(ctx)['staffelung']). Mindestlängen der Beine aus dem Radius R:
+    Lend = (R + t/2) + (w/2 + R), Lmid = 2 (w/2 + R). Pro Schiene: biegungen = dict(ok, ausgelassen, ebene_ok, ebene, R_innen). Stufe K."""
     if "schienen" in _verb(ctx): return _verb(ctx)["schienen"]
     from teile.schaltbox import _layout
     S = _layout(ctx); K = dict(S["klemmen"]); w, t = a(f"A_e2d_schiene_cu_{VAR}_mm"); e = a("A_g54_schiene_pad_abstand_mm"); bo = a("A_e2d_schiene_bohrung_mm") / 2
+    Rb, Rk, luft = a("A_g6_schiene_biegeradius_mm"), a("A_g6_schiene_biegeradius_klein_mm"), a("A_g6_schienen_luftstrecke_mm")
+    mins = lambda R: (R + t / 2 + w / 2 + R, 2 * (w / 2 + R))
     kab = _kabel(ctx); res = []
-    hmax = max(g["l"][2] for g in S["geraete"].values() if g["klemmen"]); zf = S["innen"][2]
+    hmax = max(g["l"][2] for g in S["geraete"].values() if g["klemmen"]); zf = S["innen"][2]; zr0 = zf + hmax + t / 2; pitch = t + luft
+    zlim = S["box"][5] + S["dichtung"][1] - luft          # Deckel-Unterseite − Luftstrecke: Oberkante der Schiene darf nicht darüber
     def term(n):
         if n in ("HV_ein_plus", "HV_ein_minus"):
             k = kab["Plus" if n.endswith("plus") else "Minus"]; x, y, z, d = k["pad"]; return V(x, y, z), V(*d), False
         x, y, z, d = K[n]; dv = V(*d); return V(x, y, z) + dv * e, dv, True
-    for i, (na, nb) in enumerate(S["schienen"]):
-        A, da, bolzA = term(na); B, db, bolzB = term(nb); zr = zf + hmax + t / 2
-        pts = [A]
-        def hoch(P, d):
-            if _ax(d) == 2:                                                   # Pad liegt waagerecht: erst w seitwärts (+x), dann senkrecht
-                Q = V(P.x + w, P.y, P.z); return [Q, V(Q.x, Q.y, zr)]
-            return [V(P.x, P.y, zr)]
-        pa_ = hoch(A, da); pb_ = hoch(B, db)
-        pts += pa_; last = pa_[-1]
-        mid = [V(pb_[-1].x, last.y, zr), V(pb_[-1].x, pb_[-1].y, zr)]
-        pts += [q for q in mid if (q - pts[-1]).Length > 1e-6]
-        pts += list(reversed(pb_[:-1])) if False else []
-        # Rückweg zum Pad B: senkrecht nach unten
-        for q in reversed([V(*c) for c in [(B.x, B.y, B.z)]] + (pb_[:-1][::-1] if len(pb_) > 1 else [])):
-            pass
-        ab = ([V(q.x, q.y, q.z) for q in reversed(pb_[:-1])] + [B]) if len(pb_) > 1 else [B]
-        pts += [q for q in ab if (q - pts[-1]).Length > 1e-6]
-        shapes = []; beine = []
-        for j in range(len(pts) - 1):
-            P_, Q_ = pts[j], pts[j + 1]; u = _ax(Q_ - P_)
-            if u == 2:                                                         # senkrechtes Stück: Normale = Padnormale des nächstgelegenen Endes
-                dd = da if j < len(pts) / 2 else db; n = _ax(dd) if _ax(dd) != 2 else 0
-            else: n = 2
-            m_ = 3 - u - n; lo = [min(P_[k], Q_[k]) for k in range(3)]; hi = [max(P_[k], Q_[k]) for k in range(3)]
-            lo[u] -= t / 2; hi[u] += t / 2
-            lo[n] = P_[n] - t / 2; hi[n] = P_[n] + t / 2; lo[m_] = P_[m_] - w / 2; hi[m_] = P_[m_] + w / 2
-            shapes.append(quader(*lo, *hi)); beine.append((list(lo), list(hi), u, (P_ - Q_).Length))
-        for c_, d_ in ((A, da), (B, db)):
-            ax = _ax(d_); lo = [c_[k] - w / 2 for k in range(3)]; hi = [c_[k] + w / 2 for k in range(3)]; lo[ax] = c_[ax] - t / 2; hi[ax] = c_[ax] + t / 2
-            shapes.append(quader(*lo, *hi))
-        sh = shapes[0]
-        for q in shapes[1:]: sh = sh.fuse(q)
-        for c_, d_ in ((A, da), (B, db)): sh = sh.cut(Part.makeCylinder(bo, 3 * t, c_ - d_ * 1.5 * t, d_))
-        sh = sh.common(quader(S["innen"][0] - 1000, S["innen"][1] - 1000, zf, S["innen"][3] + 1000, S["innen"][4] + 1000, zf + 1000))      # nicht unter den Boxboden (Wannenboden bleibt)
-        res.append(dict(name=f"{na}__{nb}", shape=sh.removeSplitter(), A=(A, da, bolzA), B=(B, db, bolzB), pts=pts, w=w, t=t, beine=beine))
-    _verb(ctx)["schienen"] = res
+
+    def zug(P, d):
+        ax = _ax(d)
+        if ax == 2:
+            Q = V(P.x + w, P.y, P.z); return [P, Q], (Q.x, Q.y), 0, 1.0
+        return [P], (P.x, P.y), ax, (1.0 if d[ax] > 0 else -1.0)
+    ver = S["schienen"]; term_ = {i: (term(na), term(nb)) for i, (na, nb) in enumerate(ver)}
+    def richtung(i, ende):
+        (A, da, _), (B, db, _) = term_[i]; pa, Sa, ta, s0a = zug(A, da); pb, Sb, tb, s0b = zug(B, db)
+        legs, ok = (_plan_waagerecht(Sa, ta, Sb, tb, s0a, *mins(Rb)) if ende == "A" else _plan_waagerecht(Sb, tb, Sa, ta, s0b, *mins(Rb)))
+        return legs[0][1] if legs else 0.0
+    gruppen = {}
+    for i, (na, nb) in enumerate(ver):
+        for ende, n in (("A", na), ("B", nb)):
+            if term_[i][0 if ende == "A" else 1][2]: gruppen.setdefault(n, []).append((i, ende))
+    versatz = {}
+    for n, mem in gruppen.items():
+        if len(mem) < 2: continue
+        dv = term_[mem[0][0]][0 if mem[0][1] == "A" else 1][1]; ax = _ax(dv)
+        pos = [m for m in mem if richtung(*m) * dv[ax] > 0]; neg = [m for m in mem if richtung(*m) * dv[ax] <= 0]
+        for j, m in enumerate(pos): versatz[m] = (-j, j)
+        for j, m in enumerate(neg): versatz[m] = (-(len(pos) + len(neg) - 1 - j), j)
+    # ---- Grundriss-Zug je Schiene (Radiuswahl) und Komponenten (Schienen am gleichen Bolzen = elektrisch verbunden)
+    info = {}
+    for i, (na, nb) in enumerate(ver):
+        (A, da, bolzA), (B, db, bolzB) = term_[i]
+        vA = versatz.get((i, "A"), (0, 0)); vB = versatz.get((i, "B"), (0, 0)); Au = A + da * (vA[0] * t); Bu = B + db * (vB[0] * t)
+        pa, Sa, ta, s0a = zug(Au, da); pb, Sb, tb, s0b = zug(Bu, db)
+        for R in (Rb, Rk):
+            legs, ok = _plan_waagerecht(Sa, ta, Sb, tb, s0a, *mins(R))
+            if ok: break
+        info[i] = dict(Au=Au, Bu=Bu, da=da, db=db, pa=pa, pb=pb, Sa=Sa, Sb=Sb, legs=legs, ok=ok, R=R, stufe=max(vA[1], vB[1]))
+    comp = list(range(len(ver)))
+    def fd_(x):
+        while comp[x] != x: x = comp[x]
+        return x
+    for n, mem in gruppen.items():
+        for m in mem[1:]: comp[fd_(m[0])] = fd_(mem[0][0])
+
+    def pfad(i, zr):
+        I = info[i]; pts = I["pa"] + [V(I["Sa"][0], I["Sa"][1], zr)]; cur = [I["Sa"][0], I["Sa"][1]]
+        for ax_, ln in I["legs"]:
+            cur[ax_] += ln; pts.append(V(cur[0], cur[1], zr))
+        dd = lambda L: [q for j, q in enumerate(L) if j == 0 or (q - L[j - 1]).Length > 1e-6]
+        pts = dd(pts)
+        if (pts[-1] - V(I["Sb"][0], I["Sb"][1], zr)).Length > 1e-3: pts.append(V(I["Sb"][0], I["Sb"][1], zr))
+        return dd(dd(pts) + list(reversed(I["pb"])))
+
+    def gestalt(pts):
+        """Dicken-/Breitenachse und Quader je Bein. Rückgabe (U, N, M, boxen[(lo, hi)], beine)."""
+        nseg = len(pts) - 1; U = [_ax(pts[j + 1] - pts[j]) for j in range(nseg)]; N = [None] * nseg; M = [None] * nseg
+        for j in range(nseg):
+            if U[j] != 2: N[j] = 2; M[j] = 1 - U[j]
+        for j in range(nseg):
+            if U[j] == 2:
+                nb_ = [U[k] for k in (j - 1, j + 1) if 0 <= k < nseg and U[k] != 2]
+                N[j] = nb_[0] if nb_ else 0; M[j] = 1 - N[j]
+        boxen = []; beine = []
+        for j in range(nseg):
+            P_, Q_ = pts[j], pts[j + 1]; u, n, m = U[j], N[j], M[j]
+            def ext(k):
+                nb = j - 1 if k == 0 else j + 1
+                if nb < 0 or nb >= nseg: return w / 2
+                return w / 2 if (U[nb] != 2 and U[j] != 2) else t / 2
+            e0, e1 = ext(0), ext(1); lo = [0.0] * 3; hi = [0.0] * 3
+            lo[u] = min(P_[u], Q_[u]) - (e0 if P_[u] <= Q_[u] else e1); hi[u] = max(P_[u], Q_[u]) + (e1 if P_[u] <= Q_[u] else e0)
+            lo[n] = P_[n] - t / 2; hi[n] = P_[n] + t / 2; lo[m] = P_[m] - w / 2; hi[m] = P_[m] + w / 2
+            boxen.append((lo, hi)); beine.append((list(lo), list(hi), u, (P_ - Q_).Length))
+        return U, N, M, boxen, beine
+    # ---- Höhenstaffelung: Ebenen 0…nmax, Konflikt = Quader überlappen sich im Grundriss und näher als die Luftstrecke in z; Schienen derselben Komponente zählen nicht
+    nmax = 0
+    while zr0 + (nmax + 1) * pitch + 2 * t + t / 2 <= zlim: nmax += 1
+    nmax = int(os.environ.get("G5_STAFFELUNG_NMAX", nmax))      # nur für die Analyse (pm/zerlegung/schienen_staffelung.py): mehr Ebenen zulassen
+    BX = {(i, L): [([lo[0], lo[1], lo[2] - luft / 2], [hi[0], hi[1], hi[2] + luft / 2]) for lo, hi in gestalt(pfad(i, zr0 + L * pitch + info[i]["stufe"] * t))[3]]
+          for i in info for L in range(nmax + 1)}
+    def koll(i, li, j, lj):
+        for lo1, hi1 in BX[(i, li)]:
+            for lo2, hi2 in BX[(j, lj)]:
+                if all(lo1[k] < hi2[k] - 1e-9 and lo2[k] < hi1[k] - 1e-9 for k in range(3)): return True
+        return False
+    paare = [(i, j) for i in info for j in info if i < j and fd_(i) != fd_(j)]
+    unver = [(i, j) for (i, j) in paare if all(koll(i, li, j, lj) for li in range(nmax + 1) for lj in range(nmax + 1))]
+    aktiv = [p_ for p_ in paare if p_ not in unver]
+    lev = {}
+    def suche(k, order):
+        if k == len(order): return True
+        i = order[k]; fix = [j for j in lev if fd_(j) == fd_(i)]
+        cand = [lev[fix[0]]] if fix else range(nmax + 1)
+        for L in cand:
+            if all(not koll(i, L, j, lev[j]) for j in lev if fd_(j) != fd_(i) and (min(i, j), max(i, j)) in aktiv):
+                lev[i] = L
+                if suche(k + 1, order): return True
+                del lev[i]
+        return False
+    order = sorted(info, key=lambda i: (fd_(i), i))
+    gefunden = suche(0, order)
+    if not gefunden:                       # keine Lösung: Rückfall alle auf Ebene 0, gemeldet
+        lev = {i: 0 for i in info}
+    konf0 = [(i + 1, j + 1) for (i, j) in paare if koll(i, 0, j, 0)]
+    _verb(ctx)["staffelung"] = dict(konflikte_ebene0=konf0, ebenen=nmax + 1, abstand_ebenen_mm=pitch, luft_mm=luft, gefunden=gefunden, unvermeidbar=[(ver[i][0] + ">" + ver[i][1], ver[j][0] + ">" + ver[j][1]) for i, j in unver], level={i + 1: lev[i] for i in lev}, zlim=zlim)
+    muttern = {}
+    for i, (na, nb) in enumerate(ver):
+        I = info[i]; (A, da, bolzA), (B, db, bolzB) = term_[i]; Rr = I["R"]; zr = zr0 + lev[i] * pitch + I["stufe"] * t
+        pts = pfad(i, zr); U, N, M, boxen, beine = gestalt(pts); nseg = len(pts) - 1
+        sh = quader(*boxen[0][0], *boxen[0][1])
+        for lo, hi in boxen[1:]: sh = sh.fuse(quader(lo[0], lo[1], lo[2], hi[0], hi[1], hi[2]))
+        sh = sh.removeSplitter()
+        ok_n = 0; aus = []
+        def runde(shape, r, pt, achse, laenge, was):
+            nonlocal ok_n
+            ks = _kante_bei(shape, pt, achse, laenge)
+            if not ks: aus.append(f"{was}: Kante nicht gefunden"); return shape
+            try:
+                s2 = shape.makeFillet(r, ks[:1])
+                if not s2.isValid() or len(s2.Solids) != 1: raise ValueError("Ergebnis ungültig")
+                ok_n += 1; return s2
+            except Exception as ex_:
+                aus.append(f"{was}: Verrundung R{r:g} scheitert ({str(ex_)[:40]})"); return shape
+        for j in range(1, nseg):
+            if U[j - 1] != 2 and U[j] != 2:
+                C = pts[j]; p_ = pts[j - 1] - C; p_.normalize(); n_ = pts[j + 1] - C; n_.normalize()
+                for vz, was in ((1, "innen"), (-1, "außen")):
+                    sh = runde(sh, Rr, C + (p_ + n_) * (vz * w / 2), 2, t, f"Ecke {j} (Ebene) {was}")
+        for j in range(1, nseg):
+            if (U[j - 1] == 2) != (U[j] == 2):
+                if M[j - 1] != M[j]:
+                    aus.append(f"Knick {j}: Breitenachsen verschieden (Verdrehung), keine Biegung"); continue
+                C = pts[j]; p_ = pts[j - 1] - C; p_.normalize(); n_ = pts[j + 1] - C; n_.normalize()
+                for vz, r_, was in ((1, Rr, "innen"), (-1, Rr + t, "außen")):
+                    sh = runde(sh, r_, C + (p_ + n_) * (vz * t / 2), M[j], w, f"Knick {j} (Biegung) {was}")
+        Au, Bu = I["Au"], I["Bu"]
+        for (c_, d_) in ((Au, I["da"]), (Bu, I["db"])):
+            sh = sh.cut(Part.makeCylinder(bo, 3 * t, c_ - d_ * 1.5 * t, d_))
+        sh = sh.common(quader(S["innen"][0] - 1000, S["innen"][1] - 1000, zf, S["innen"][3] + 1000, S["innen"][4] + 1000, zf + 1000))
+        for (c_, d_, bolz, n_) in ((A, da, bolzA, na), (B, db, bolzB, nb)):
+            if bolz and n_ not in muttern: muttern[n_] = (c_, d_)
+        res.append(dict(name=f"{na}__{nb}", shape=sh.removeSplitter(), A=(Au, da, bolzA), B=(Bu, db, bolzB), pts=pts, w=w, t=t, beine=beine,
+                        biegungen=dict(ok=ok_n, ausgelassen=aus, ebene_ok=I["ok"], ebene=lev[i], stufe=I["stufe"], R_innen=Rr, verbunden=fd_(i))))
+    _verb(ctx)["schienen"] = res; _verb(ctx)["muttern"] = muttern
     return res
 
 
 @teil("verbinder.stromschiene", "BT-440", "K")
 def stromschiene(ctx, pos):
     """Stromschiene BT-440 in der Schaltbox (Cu 25 × 3 LFP / 20 × 3 NMC, A_e2d_schiene_cu_<V>_mm; Bohrung A_e2d_schiene_bohrung_mm 8,5): eine je Verbindung aus
-    ctx.schaltbox['schienen'] (12 Stück, Stromlaufplan E2). Pad (Breite × Breite) 12 mm vor der Gerätefläche auf dem Bolzen, dazwischen rechtwinkliger Zug
-    aus ebenen Stücken (Biegung nicht modelliert, Stufe K). Legt je Pad eine Mutter M8 in ctx.schrauben. Hinweis: Stückzahl 12, nicht 6 wie SL3 (Stückzahl aus CAD)."""
-    teile = []
+    ctx.schaltbox['schienen'] (12 Stück, Stromlaufplan E2). Stanz-Biegeteil mit Innenradius A_g6_schiene_biegeradius_mm (ENT-212), am gemeinsamen Bolzen gestapelt (Versatz = Dicke).
+    Legt je Bolzen eine Mutter M8 (oberste Lage) in ctx.schrauben (nicht je Schiene). Hinweis: Stückzahl 12, nicht 6 wie SL3 (Stückzahl aus CAD)."""
+    teile = []; Pl = __import__("FreeCAD").Placement; Ro = __import__("FreeCAD").Rotation
     for s in _schienen(ctx):
         teile.append(Teil("Schiene_" + s["name"], s["shape"], "Cu"))
         ctx.schneide(s["shape"], ["BT-710"], "wanddurchfuehrung")      # Durchführung der Schiene durch die Boxwand (Stecker liegen vor der Box)
-        for (c_, d_, bolz) in (s["A"], s["B"]):
-            if bolz: ctx.schrauben.append(dict(typ="Mutter", d=a("A_g54_mutter_mm")[0], l=0.0, placement=einbau(c_.x, c_.y, c_.z, (d_.x, d_.y, d_.z)).multiply(__import__("FreeCAD").Placement(V(0, 0, s["t"] / 2), __import__("FreeCAD").Rotation())), bt="BT-440"))
+    for n, (c_, d_) in _verb(ctx)["muttern"].items():
+        ctx.schrauben.append(dict(typ="Mutter", d=a("A_g54_mutter_mm")[0], l=0.0, placement=einbau(c_.x, c_.y, c_.z, (d_.x, d_.y, d_.z)).multiply(Pl(V(0, 0, a("A_e2d_schiene_cu_%s_mm" % VAR)[1] / 2), Ro())), bt="BT-440"))
     return teile
 
 

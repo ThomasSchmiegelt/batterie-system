@@ -5,7 +5,7 @@ der Kühlung kommen erst danach und fehlen hier (Wunsch an Opus, siehe Rückgabe
 Schraubenlage: Placement mit Ursprung in der Kopfauflage, +z vom Material weg, Schaft nach −z (wie schaltbox.py). Normmaße: A_g54_iso7380_mm, _iso4017_mm, _iso10642_mm, _mutter_mm."""
 import math
 import FreeCAD
-from kern import teil, p, a, Teil, quader, zylinder, sechskant, flachkopf, setze, einbau, VAR, Part, V
+from kern import teil, p, a, Teil, quader, quader_r, zylinder, sechskant, flachkopf, setze, einbau, VAR, Part, V
 from teile.verbinder import _verb, _kabel, _schienen, _service
 
 
@@ -105,16 +105,21 @@ def schrumpfschlauch(ctx, pos):
 
 @teil("normteile.dichtung", "BT-580", "F")
 def dichtung(ctx, pos):
-    """Dichtungen BT-580 (EPDM, Schnur A_e2d_box_dichtung_mm / A_e2d_servicedeckel_dichtung_mm 3 × 3): Schaltbox (Rahmen auf dem Flansch, 3 mm von der Außenkante nach innen) und
+    """Dichtungen BT-580 (EPDM, Schnur A_e2d_box_dichtung_mm / A_e2d_servicedeckel_dichtung_mm 3 × 3): Schaltbox (Rahmen auf dem Flansch, 3 mm von der Außenkante nach innen, Eckradius A_g6_dichtung_eckradius_mm, ENT-214) und
     Servicedeckel (LFP; Rahmen 9 mm nach innen von der Deckelkante, zwischen Schrauben und Öffnung). Eine Deckel-Dichtung am Rahmen gibt es nicht (kein Spalt im Stapel,
     Deckel liegt direkt auf dem Rahmen). Stufe F."""
     S = ctx.schaltbox; teile = []
-    def ring(x0, y0, x1, y1, w, z0, h, nm):
+    def ring(x0, y0, x1, y1, w, z0, h, nm, r=0.0):
+        if r > 0:      # ENT-214: Flachdichtung mit Eckradius r außen, innen r − w (konzentrisch)
+            hh = 4 * r      # quader_r begrenzt r auf < halbe kleinste Kante: erst hoch bauen, dann auf die Dichtungshöhe kürzen
+            aus_ = quader_r(x0, y0, z0, x1, y1, z0 + hh, r, "z").common(quader(x0, y0, z0, x1, y1, z0 + h))
+            in_ = quader_r(x0 + w, y0 + w, z0 - hh, x1 - w, y1 - w, z0 + hh, max(r - w, 0.5), "z")
+            return Teil(nm, aus_.cut(in_), "EPDM")
         return Teil(nm, quader(x0, y0, z0, x1, y1, z0 + h).cut(quader(x0 + w, y0 + w, z0 - 1, x1 - w, y1 - w, z0 + h + 1)), "EPDM")
     if S.get("fertig"):
         x0, y0, z0, x1, y1, zw = S["box"]; fl, fd = S["flansch"]; dw, dh = S["dichtung"]
         o = fl - dw - 0.5                                                   # Mitte des Flanschrandes außen, frei von den Schraubenlöchern (Flansch außen 12, Schrauben ~5 vom Boxrand)
-        teile.append(ring(x0 - fl + 0.5, y0 - fl + 0.5, x1 + fl - 0.5, y1 + fl - 0.5, dw, zw, dh, "Dichtung_Schaltbox"))
+        teile.append(ring(x0 - fl + 0.5, y0 - fl + 0.5, x1 + fl - 0.5, y1 + fl - 0.5, dw, zw, dh, "Dichtung_Schaltbox", a("A_g6_dichtung_eckradius_mm")))
     if VAR == "LFP":
         g = _service(ctx); teile.append(ring(g["x0"] + 7.5, g["py"] - g["sl"] / 2 + 7.5, g["x0"] + g["sb"] - 7.5, g["py"] + g["sl"] / 2 - 7.5, g["dgw"], ctx.z_deckel_o, g["dgh"], "Dichtung_Servicedeckel"))
     return teile

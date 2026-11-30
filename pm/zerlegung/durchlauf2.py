@@ -104,6 +104,10 @@ for p in P:
         grund(a, b, "Anlage: Kabelschuh liegt an der Schiene an; Klemmung (Bolzen/Mutter) und Kabel im CAD nicht modelliert: Rückfrage R8")
     elif "Schaltbox_Druckausgleich_Kappe" in ab:
         grund(a, b, "Anlage: Druckausgleichskappe liegt im Deckel an, Halterung (Einpressen/Gewinde) im CAD nicht modelliert: Rückfrage R5")
+    elif "Schiene" in a and "Schiene" in b:
+        grund(a, b, "Anlage: Schiene/Schiene berühren sich ohne Durchdringung auf gleicher Ebene; Höhenstaffelung offen, B-BAT-063 (Nachbesserung 2026-11-30)")
+    elif any("Schiene" in x or "Schrumpfschlauch" in x for x in ab):
+        grund(a, b, "Anlage: Schiene/Schlauch liegt auf dem Gerät auf (Leitungsebene = Oberkante des höchsten Geräts); Isolation/Abstand offen: Rückfrage R7")
     else: bem.setdefault("unerledigt", []).append((a, b))
     covered.add(frozenset(p["paar"]))
 print("unerledigt:", bem.get("unerledigt"))
