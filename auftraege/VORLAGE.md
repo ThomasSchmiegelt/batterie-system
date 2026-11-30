@@ -16,3 +16,10 @@ KI-generiert (Claude Sonnet 5.5, 2026-11-30). Datei: `auftraege/JJJJ-MM-TT_<agen
 
 ---
 *KI-generiert. Status Entwurf.*
+
+## Fortschritt und Wiederaufnahme (Pflicht seit 2026-11-30)
+Grund: Ein Agent kann jederzeit abbrechen (Token-Limit, API-Fehler). Die Arbeit darf dadurch nicht verloren gehen.
+1. **Fortschrittsdatei** `auftraege/<Auftragsname>.fortschritt.md`: Nach jedem abgeschlossenen Teilschritt wird eine Zeile angehängt, mit Uhrzeit, Schritt, geänderten Dateien, Prüfergebnis und nächstem Schritt. Steht vor dem nächsten Schritt.
+2. **Zwischenstand sichern:** Nach jedem Teilschritt, der CAD-Generatoren ändert, `git stash create` bzw. Commit auf den Zweig `wip/<Auftragsname>`, kein Push auf main. So lässt sich bei einem Abbruch zurücksetzen oder fortsetzen.
+3. **Lange Rechnungen losgelöst:** Montage, Render und Suche laufen als `systemd-run --user --unit=…` bzw. über `rechnen/`. Sie laufen weiter, auch wenn der Agent stirbt. Das Ergebnis liegt dann als Datei vor.
+4. **Wiederaufnahme:** Ein neuer Agent liest zuerst Auftrag und Fortschrittsdatei, prüft `git status` und den letzten Schritt und macht dort weiter. Er beginnt nicht neu.
