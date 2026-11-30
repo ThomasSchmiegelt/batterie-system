@@ -2,6 +2,21 @@
 
 KI-generiert (Claude Opus).
 
+## 2026-11-30 abends: Pause, Übergabe Schaltbox-Umordnung (VER-006)
+- **Heruntergefahren:** `rechnen/halt.sh` gesetzt, alle Agenten gestoppt, keine Unit läuft. Weiter mit `bash rechnen/start.sh` und dann „mach weiter“.
+- **Arbeitsstand liegt auf dem Zweig `wip/umordnung-BT-710`** (gepusht, Arbeitsbaum steht darauf). Fortschritt: `auftraege/2026-11-30_sonnet_umordnung_cad_BT-710.fortschritt.md`. Den Sonnet-Auftrag per Fortschrittsdatei fortsetzen (Regel in VORLAGE, „Fortschritt und Wiederaufnahme“).
+- **Erreicht:**
+  - Hauptpfad 6 Schienen, 1 Ebene, 0 Kreuzungen (Autor: „Hauptpfad Schiene, Zweige Kabel“)
+  - ENT-215 abgelehnt, ENT-216 angelegt, aber noch leer
+  - `luftstrecke3d.py` gebaut: S2 fällt durch, 55 Stellen < 10 mm
+  - Lager `pm/lager/lager.py`
+  - Konstruktionsstände in `pm/zerlegung/BT-710/entwicklung/STAENDE.md`, Tags KON-BT710-S1/S2 (Autor: nichts Verworfenes löschen)
+- **Offen, als Nächstes:**
+  1. **Montage LFP bricht bei Zweig 3 ab:** Am Gerät ist zu wenig Abgang für Kabelschuh (36 mm) und Bogen (R30). Vorschlag Opus: Kabel über eine zweite Höhe führen (isoliert, über die Geräte hinweg) oder den Bogenradius aus dem Querschnitt ableiten statt pauschal (10 mm² → R ≈ 5×D ≈ 40 mm prüfen). Erst danach Geräte verschieben.
+  2. Danach: Montage LFP und NMC mit 0 Kollisionen, `luftstrecke3d` auf S3 (Durchfall = Abbruch), Regression, Fertigbarkeit, ENT-216 ausfüllen, Bilder S1→S2→S3, Merge nach main.
+  3. **Erzeugte Dateien** `cad/baukasten/ausgabe/ergebnis_LFP.json`, `pruefung_LFP.txt` und `pack_LFP.FCStd` wurden von einem S2-Lauf überschrieben. Der nächste Hauptlauf schreibt sie neu.
+  4. Lager prüfen: `python3 pm/lager/lager.py --offen`
+
 ## 2026-11-30 – Ablauf an Automotive SPICE 4.1 ausgerichtet (Opus)
 - Auftrag Autor: Ablauf an ASPICE ausrichten, Recherche an Sonnet, Haiku und PI verteilen, danach umgestalten.
 - Recherche:
