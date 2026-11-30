@@ -15,6 +15,7 @@ Quelle: [[Dokument/BEFUNDE]]
 
 ## Text aus BEFUNDE.md
 
+Status: Altbestand vor ASPICE (2026-11-30), nicht rückwirkend bewertet
 - Die Verteilerrechnung (Sonnet, sim/kuehlung/k5_parallel) zeigt: Die Platte hat 120 Kanäle mit zusammen 3 840 mm² Querschnitt. Ein Sammler in Kanalhöhe (25 × 4 mm = 100 mm²) verteilt das Kühlmittel extrem ungleich, einzelne Kanäle bekommen bis zum 11-Fachen des Mittels, mittlere fast nichts. Bei Durchfluss ×3 steigt Δp auf 0,44 bar.
 - Fehler von Opus: Beim Schreiben der Erwartung hatte Opus wenige breite Bahnen vor Augen statt 120 einzelner Kanäle. Die Erwartung war klar verfehlt, Sonnet brach deshalb ab, wie im Auftrag vorgesehen, ohne die Erwartung anzupassen.
 - Neue Variante: k parallele kurze Mäander aus einem außen liegenden Verteilerrohr (ERWARTUNG Nachtrag 1). ENT-158 muss danach überarbeitet werden.

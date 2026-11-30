@@ -980,6 +980,22 @@
   <data key="d7">3.0</data>
   <data key="d8">ENT-197</data>
 </node>
+<node id="BT-311.befestigung">
+  <data key="d0">Merkmal</data>
+</node>
+<node id="BT-311.bohrung_d_mm">
+  <data key="d0">Merkmal</data>
+  <data key="d5">3.2</data>
+  <data key="d6">3.2</data>
+  <data key="d7">3.2</data>
+  <data key="d8">ENT-207</data>
+</node>
+<node id="BT-311.bohrung_anzahl">
+  <data key="d0">Merkmal</data>
+</node>
+<node id="BT-311.steckfreigang_mm">
+  <data key="d0">Merkmal</data>
+</node>
 <node id="BT-320.anzahl">
   <data key="d0">Merkmal</data>
   <data key="d6">14.0</data>
@@ -1052,6 +1068,27 @@
   <data key="d6">8.0</data>
   <data key="d7">8.0</data>
   <data key="d8">ENT-187</data>
+</node>
+<node id="BT-321.befestigung">
+  <data key="d0">Merkmal</data>
+  <data key="d11">"4 × M3 (ISO 14580, A2) mit Abstandsbolzen 6 mm in den Rahmen, Ecken (2,8|2,8)"</data>
+  <data key="d9">"4 × M3 (ISO 14580, A2) mit Abstandsbolzen 6 mm in den Rahmen, Ecken (2,8|2,8)"</data>
+  <data key="d10">"4 × M3 (ISO 14580, A2) mit Abstandsbolzen 6 mm in den Rahmen, Ecken (2,8|2,8)"</data>
+  <data key="d8">ENT-209</data>
+</node>
+<node id="BT-321.bohrung_d_mm">
+  <data key="d0">Merkmal</data>
+  <data key="d5">3.2</data>
+  <data key="d6">3.2</data>
+  <data key="d7">3.2</data>
+  <data key="d8">ENT-210</data>
+</node>
+<node id="BT-321.bohrung_anzahl">
+  <data key="d0">Merkmal</data>
+  <data key="d5">4.0</data>
+  <data key="d6">4.0</data>
+  <data key="d7">4.0</data>
+  <data key="d8">ENT-211</data>
 </node>
 <node id="BT-322.kanaele">
   <data key="d0">Merkmal</data>
@@ -1132,6 +1169,9 @@
   <data key="d0">Merkmal</data>
   <data key="d6">16.0</data>
   <data key="d7">20.0</data>
+</node>
+<node id="BT-360.steckfreigang_mm">
+  <data key="d0">Merkmal</data>
 </node>
 <node id="BT-361.abstand_mm">
   <data key="d0">Merkmal</data>
@@ -1491,6 +1531,9 @@
   <data key="d7">1000.0</data>
   <data key="d8">ENT-124</data>
 </node>
+<node id="BT-711.steckfreigang_mm">
+  <data key="d0">Merkmal</data>
+</node>
 <node id="BT-712.widerstand_Ohm">
   <data key="d0">Merkmal</data>
   <data key="d5">100.0</data>
@@ -1546,6 +1589,9 @@
   <data key="d0">Merkmal</data>
   <data key="d9">trennbruecke_servicedeckel_vorn</data>
 </node>
+<node id="BT-720.steckfreigang_mm">
+  <data key="d0">Merkmal</data>
+</node>
 <node id="BT-721.luecke_mm">
   <data key="d0">Merkmal</data>
 </node>
@@ -1576,12 +1622,18 @@
   <data key="d7">250.0</data>
   <data key="d8">ENT-133</data>
 </node>
+<node id="BT-730.steckfreigang_mm">
+  <data key="d0">Merkmal</data>
+</node>
 <node id="BT-740.polzahl">
   <data key="d0">Merkmal</data>
   <data key="d5">26.0</data>
   <data key="d6">26.0</data>
   <data key="d7">26.0</data>
   <data key="d8">ENT-134</data>
+</node>
+<node id="BT-740.steckfreigang_mm">
+  <data key="d0">Merkmal</data>
 </node>
 <node id="BT-750.durchmesser_mm">
   <data key="d0">Merkmal</data>
@@ -4953,6 +5005,102 @@
   <data key="d18">alle</data>
   <data key="d3">pm/entscheidungen/ENT-199.md</data>
 </node>
+<node id="ENT-200">
+  <data key="d0">Entscheidung</data>
+  <data key="d1">SV1b Steckfreigang Hauptschütze Spulenstecker</data>
+  <data key="d12">vorgeschlagen</data>
+  <data key="d17">2026-11-25</data>
+  <data key="d18">alle</data>
+  <data key="d3">pm/entscheidungen/ENT-200.md</data>
+</node>
+<node id="ENT-201">
+  <data key="d0">Entscheidung</data>
+  <data key="d1">SV1b Steckfreigang Service-Trennstecker</data>
+  <data key="d12">vorgeschlagen</data>
+  <data key="d17">2026-11-25</data>
+  <data key="d18">alle</data>
+  <data key="d3">pm/entscheidungen/ENT-201.md</data>
+</node>
+<node id="ENT-202">
+  <data key="d0">Entscheidung</data>
+  <data key="d1">SV1b Steckfreigang HV-Steckverbinder</data>
+  <data key="d12">vorgeschlagen</data>
+  <data key="d17">2026-11-25</data>
+  <data key="d18">alle</data>
+  <data key="d3">pm/entscheidungen/ENT-202.md</data>
+</node>
+<node id="ENT-203">
+  <data key="d0">Entscheidung</data>
+  <data key="d1">SV1b Steckfreigang NV-Steckverbinder</data>
+  <data key="d12">vorgeschlagen</data>
+  <data key="d17">2026-11-25</data>
+  <data key="d18">alle</data>
+  <data key="d3">pm/entscheidungen/ENT-203.md</data>
+</node>
+<node id="ENT-204">
+  <data key="d0">Entscheidung</data>
+  <data key="d1">SV1b Steckfreigang Messleitungen (FPC und Daisy auf der CMU)</data>
+  <data key="d12">vorgeschlagen</data>
+  <data key="d17">2026-11-25</data>
+  <data key="d18">alle</data>
+  <data key="d3">pm/entscheidungen/ENT-204.md</data>
+</node>
+<node id="ENT-205">
+  <data key="d0">Entscheidung</data>
+  <data key="d1">SV1b Steckfreigang BMS-Stecker</data>
+  <data key="d12">vorgeschlagen</data>
+  <data key="d17">2026-11-25</data>
+  <data key="d18">alle</data>
+  <data key="d3">pm/entscheidungen/ENT-205.md</data>
+</node>
+<node id="ENT-206">
+  <data key="d0">Entscheidung</data>
+  <data key="d1">SV1b Befestigung BMS-Platine</data>
+  <data key="d12">vorgeschlagen</data>
+  <data key="d17">2026-11-25</data>
+  <data key="d18">alle</data>
+  <data key="d3">pm/entscheidungen/ENT-206.md</data>
+</node>
+<node id="ENT-207">
+  <data key="d0">Entscheidung</data>
+  <data key="d1">SV1b Bohrungsdurchmesser BMS-Platine</data>
+  <data key="d12">entschieden (Opus, delegiert durch Autor 2026-11-23)</data>
+  <data key="d17">2026-11-25</data>
+  <data key="d18">alle</data>
+  <data key="d3">pm/entscheidungen/ENT-207.md</data>
+</node>
+<node id="ENT-208">
+  <data key="d0">Entscheidung</data>
+  <data key="d1">SV1b Bohrungsanzahl BMS-Platine</data>
+  <data key="d12">vorgeschlagen</data>
+  <data key="d17">2026-11-25</data>
+  <data key="d18">alle</data>
+  <data key="d3">pm/entscheidungen/ENT-208.md</data>
+</node>
+<node id="ENT-209">
+  <data key="d0">Entscheidung</data>
+  <data key="d1">SV1b Befestigung CMU-Platine</data>
+  <data key="d12">entschieden (Opus, delegiert durch Autor 2026-11-23)</data>
+  <data key="d17">2026-11-25</data>
+  <data key="d18">alle</data>
+  <data key="d3">pm/entscheidungen/ENT-209.md</data>
+</node>
+<node id="ENT-210">
+  <data key="d0">Entscheidung</data>
+  <data key="d1">SV1b Bohrungsdurchmesser CMU-Platine</data>
+  <data key="d12">entschieden (Opus, delegiert durch Autor 2026-11-23)</data>
+  <data key="d17">2026-11-25</data>
+  <data key="d18">alle</data>
+  <data key="d3">pm/entscheidungen/ENT-210.md</data>
+</node>
+<node id="ENT-211">
+  <data key="d0">Entscheidung</data>
+  <data key="d1">SV1b Bohrungsanzahl CMU-Platine</data>
+  <data key="d12">entschieden (Opus, delegiert durch Autor 2026-11-23)</data>
+  <data key="d17">2026-11-25</data>
+  <data key="d18">alle</data>
+  <data key="d3">pm/entscheidungen/ENT-211.md</data>
+</node>
 <node id="B-BAT-001">
   <data key="d0">Befund</data>
   <data key="d1">(2026-11-12) PI-Recherche W01 (LFP): Stufe B funktioniert, Zitatprüfung 12/14</data>
@@ -5305,6 +5453,18 @@
   <data key="d0">Befund</data>
   <data key="d1">SV1 Stecker/Freigang/Verschraubung nur teilweise (2026-11-24)</data>
   <data key="d17">2026-11-24</data>
+  <data key="d3">BEFUNDE.md</data>
+</node>
+<node id="B-BAT-060">
+  <data key="d0">Befund</data>
+  <data key="d1">Lokales PI-Modell qwen-gross fehlt; Recherche W52 brach zweimal ab (2026-11-30)</data>
+  <data key="d17">2026-11-30</data>
+  <data key="d3">BEFUNDE.md</data>
+</node>
+<node id="B-BAT-061">
+  <data key="d0">Befund</data>
+  <data key="d1">Schaltbox-CAD: Teile durchdringen sich, BMS-Platinenmasse 6× zu hoch (2026-11-30)</data>
+  <data key="d17">2026-11-30</data>
   <data key="d3">BEFUNDE.md</data>
 </node>
 <node id="P01">
@@ -5666,6 +5826,11 @@
   <data key="d0">Quelle</data>
   <data key="d12">9 Belege bestaetigt, 0 Fehler</data>
   <data key="d3">forschung/ergebnis/W51.md</data>
+</node>
+<node id="W52">
+  <data key="d0">Quelle</data>
+  <data key="d12">6 Belege bestaetigt, 0 Fehler</data>
+  <data key="d3">forschung/ergebnis/W52.md</data>
 </node>
 <node id="UN-Regelung Nr. 100 (Rev. 3)">
   <data key="d0">Norm</data>
@@ -7546,6 +7711,22 @@
   <data key="d0">Ergebnis</data>
   <data key="d15">sim/elektrik/e3d_fmeda/e3d_fmeda.png</data>
   <data key="d3">sim/elektrik/e3d_fmeda/e3d_fmeda.png</data>
+</node>
+<node id="sim/elektrik/w1_kolibri_waechter">
+  <data key="d0">Rechnung</data>
+  <data key="d1">w1_kolibri_waechter</data>
+  <data key="d3">sim/elektrik/w1_kolibri_waechter</data>
+  <data key="d22">0</data>
+</node>
+<node id="sim/elektrik/w1_kolibri_waechter/ERGEBNIS.md">
+  <data key="d0">Ergebnis</data>
+  <data key="d15">sim/elektrik/w1_kolibri_waechter/ERGEBNIS.md</data>
+  <data key="d3">sim/elektrik/w1_kolibri_waechter/ERGEBNIS.md</data>
+</node>
+<node id="sim/elektrik/w1_kolibri_waechter/offen.png">
+  <data key="d0">Ergebnis</data>
+  <data key="d15">sim/elektrik/w1_kolibri_waechter/offen.png</data>
+  <data key="d3">sim/elektrik/w1_kolibri_waechter/offen.png</data>
 </node>
 <node id="sim/geometrie/g1_anordnung">
   <data key="d0">Rechnung</data>
@@ -14356,6 +14537,21 @@
   <data key="d15">sim/mechanik/sv1_stecker_verschraubung/ergebnis.json</data>
   <data key="d3">sim/mechanik/sv1_stecker_verschraubung/ergebnis.json</data>
 </node>
+<node id="sim/mechanik/sv1_stecker_verschraubung/ergebnis_v02.json">
+  <data key="d0">Ergebnis</data>
+  <data key="d15">sim/mechanik/sv1_stecker_verschraubung/ergebnis_v02.json</data>
+  <data key="d3">sim/mechanik/sv1_stecker_verschraubung/ergebnis_v02.json</data>
+</node>
+<node id="sim/mechanik/sv1_stecker_verschraubung/ergebnis_v03.json">
+  <data key="d0">Ergebnis</data>
+  <data key="d15">sim/mechanik/sv1_stecker_verschraubung/ergebnis_v03.json</data>
+  <data key="d3">sim/mechanik/sv1_stecker_verschraubung/ergebnis_v03.json</data>
+</node>
+<node id="sim/mechanik/sv1_stecker_verschraubung/ergebnis_v04.json">
+  <data key="d0">Ergebnis</data>
+  <data key="d15">sim/mechanik/sv1_stecker_verschraubung/ergebnis_v04.json</data>
+  <data key="d3">sim/mechanik/sv1_stecker_verschraubung/ergebnis_v04.json</data>
+</node>
 <node id="sim/mechanik/sv1_stecker_verschraubung/ERGEBNIS.md">
   <data key="d0">Ergebnis</data>
   <data key="d15">sim/mechanik/sv1_stecker_verschraubung/ERGEBNIS.md</data>
@@ -16663,6 +16859,36 @@
   <data key="d3">docs/25_loesungen_aus_kreativmethoden.md</data>
   <data key="d4">docs</data>
 </node>
+<node id="docs/26_modelltest_kolibri.md">
+  <data key="d0">Dokument</data>
+  <data key="d1">26_modelltest_kolibri</data>
+  <data key="d3">docs/26_modelltest_kolibri.md</data>
+  <data key="d4">docs</data>
+</node>
+<node id="docs/27_prozess_aspice.md">
+  <data key="d0">Dokument</data>
+  <data key="d1">27_prozess_aspice</data>
+  <data key="d3">docs/27_prozess_aspice.md</data>
+  <data key="d4">docs</data>
+</node>
+<node id="docs/27a_aspice_nachweise.md">
+  <data key="d0">Dokument</data>
+  <data key="d1">27a_aspice_nachweise</data>
+  <data key="d3">docs/27a_aspice_nachweise.md</data>
+  <data key="d4">docs</data>
+</node>
+<node id="docs/28_qs_kriterien.md">
+  <data key="d0">Dokument</data>
+  <data key="d1">28_qs_kriterien</data>
+  <data key="d3">docs/28_qs_kriterien.md</data>
+  <data key="d4">docs</data>
+</node>
+<node id="docs/29_ki_werkzeuge.md">
+  <data key="d0">Dokument</data>
+  <data key="d1">29_ki_werkzeuge</data>
+  <data key="d3">docs/29_ki_werkzeuge.md</data>
+  <data key="d4">docs</data>
+</node>
 <node id="docs/AUFTRAG_FOERDERUNG.md">
   <data key="d0">Dokument</data>
   <data key="d1">AUFTRAG_FOERDERUNG</data>
@@ -16931,6 +17157,12 @@
   <data key="d0">Dokument</data>
   <data key="d1">V_Modell</data>
   <data key="d3">praesentation/bausteine/V_Modell.md</data>
+  <data key="d4">bausteine</data>
+</node>
+<node id="praesentation/bausteine/W1.md">
+  <data key="d0">Dokument</data>
+  <data key="d1">W1</data>
+  <data key="d3">praesentation/bausteine/W1.md</data>
   <data key="d4">bausteine</data>
 </node>
 <node id="praesentation/bausteine/X1.md">
@@ -17403,6 +17635,22 @@
   <data key="d23">hat_merkmal</data>
   <data key="d24">struktur.json merkmale</data>
 </edge>
+<edge source="BT-311" target="BT-311.befestigung" id="hat_merkmal">
+  <data key="d23">hat_merkmal</data>
+  <data key="d24">struktur.json merkmale</data>
+</edge>
+<edge source="BT-311" target="BT-311.bohrung_d_mm" id="hat_merkmal">
+  <data key="d23">hat_merkmal</data>
+  <data key="d24">struktur.json merkmale</data>
+</edge>
+<edge source="BT-311" target="BT-311.bohrung_anzahl" id="hat_merkmal">
+  <data key="d23">hat_merkmal</data>
+  <data key="d24">struktur.json merkmale</data>
+</edge>
+<edge source="BT-311" target="BT-311.steckfreigang_mm" id="hat_merkmal">
+  <data key="d23">hat_merkmal</data>
+  <data key="d24">struktur.json merkmale</data>
+</edge>
 <edge source="BT-320" target="BT-300" id="teil_von">
   <data key="d23">teil_von</data>
   <data key="d24">struktur.json eltern</data>
@@ -17468,6 +17716,18 @@
   <data key="d24">struktur.json merkmale</data>
 </edge>
 <edge source="BT-321" target="BT-321.vias_je_widerstandspaar" id="hat_merkmal">
+  <data key="d23">hat_merkmal</data>
+  <data key="d24">struktur.json merkmale</data>
+</edge>
+<edge source="BT-321" target="BT-321.befestigung" id="hat_merkmal">
+  <data key="d23">hat_merkmal</data>
+  <data key="d24">struktur.json merkmale</data>
+</edge>
+<edge source="BT-321" target="BT-321.bohrung_d_mm" id="hat_merkmal">
+  <data key="d23">hat_merkmal</data>
+  <data key="d24">struktur.json merkmale</data>
+</edge>
+<edge source="BT-321" target="BT-321.bohrung_anzahl" id="hat_merkmal">
   <data key="d23">hat_merkmal</data>
   <data key="d24">struktur.json merkmale</data>
 </edge>
@@ -17580,6 +17840,10 @@
   <data key="d24">struktur.json merkmale</data>
 </edge>
 <edge source="BT-360" target="BT-360.breite_mm" id="hat_merkmal">
+  <data key="d23">hat_merkmal</data>
+  <data key="d24">struktur.json merkmale</data>
+</edge>
+<edge source="BT-360" target="BT-360.steckfreigang_mm" id="hat_merkmal">
   <data key="d23">hat_merkmal</data>
   <data key="d24">struktur.json merkmale</data>
 </edge>
@@ -18075,6 +18339,10 @@
   <data key="d23">hat_merkmal</data>
   <data key="d24">struktur.json merkmale</data>
 </edge>
+<edge source="BT-711" target="BT-711.steckfreigang_mm" id="hat_merkmal">
+  <data key="d23">hat_merkmal</data>
+  <data key="d24">struktur.json merkmale</data>
+</edge>
 <edge source="BT-712" target="BT-710" id="teil_von">
   <data key="d23">teil_von</data>
   <data key="d24">struktur.json eltern</data>
@@ -18139,6 +18407,10 @@
   <data key="d23">hat_merkmal</data>
   <data key="d24">struktur.json merkmale</data>
 </edge>
+<edge source="BT-720" target="BT-720.steckfreigang_mm" id="hat_merkmal">
+  <data key="d23">hat_merkmal</data>
+  <data key="d24">struktur.json merkmale</data>
+</edge>
 <edge source="BT-721" target="BT-720" id="teil_von">
   <data key="d23">teil_von</data>
   <data key="d24">struktur.json eltern</data>
@@ -18175,11 +18447,19 @@
   <data key="d23">hat_merkmal</data>
   <data key="d24">struktur.json merkmale</data>
 </edge>
+<edge source="BT-730" target="BT-730.steckfreigang_mm" id="hat_merkmal">
+  <data key="d23">hat_merkmal</data>
+  <data key="d24">struktur.json merkmale</data>
+</edge>
 <edge source="BT-740" target="BT-700" id="teil_von">
   <data key="d23">teil_von</data>
   <data key="d24">struktur.json eltern</data>
 </edge>
 <edge source="BT-740" target="BT-740.polzahl" id="hat_merkmal">
+  <data key="d23">hat_merkmal</data>
+  <data key="d24">struktur.json merkmale</data>
+</edge>
+<edge source="BT-740" target="BT-740.steckfreigang_mm" id="hat_merkmal">
   <data key="d23">hat_merkmal</data>
   <data key="d24">struktur.json merkmale</data>
 </edge>
@@ -18927,6 +19207,38 @@
   <data key="d23">eingang_cad</data>
   <data key="d24">Schema Nachtrag 1: CAD liest alle Merkmale</data>
 </edge>
+<edge source="BT-311.befestigung" target="cad:LFP" id="eingang_cad">
+  <data key="d23">eingang_cad</data>
+  <data key="d24">Schema Nachtrag 1: CAD liest alle Merkmale</data>
+</edge>
+<edge source="BT-311.befestigung" target="cad:NMC" id="eingang_cad">
+  <data key="d23">eingang_cad</data>
+  <data key="d24">Schema Nachtrag 1: CAD liest alle Merkmale</data>
+</edge>
+<edge source="BT-311.bohrung_d_mm" target="cad:LFP" id="eingang_cad">
+  <data key="d23">eingang_cad</data>
+  <data key="d24">Schema Nachtrag 1: CAD liest alle Merkmale</data>
+</edge>
+<edge source="BT-311.bohrung_d_mm" target="cad:NMC" id="eingang_cad">
+  <data key="d23">eingang_cad</data>
+  <data key="d24">Schema Nachtrag 1: CAD liest alle Merkmale</data>
+</edge>
+<edge source="BT-311.bohrung_anzahl" target="cad:LFP" id="eingang_cad">
+  <data key="d23">eingang_cad</data>
+  <data key="d24">Schema Nachtrag 1: CAD liest alle Merkmale</data>
+</edge>
+<edge source="BT-311.bohrung_anzahl" target="cad:NMC" id="eingang_cad">
+  <data key="d23">eingang_cad</data>
+  <data key="d24">Schema Nachtrag 1: CAD liest alle Merkmale</data>
+</edge>
+<edge source="BT-311.steckfreigang_mm" target="cad:LFP" id="eingang_cad">
+  <data key="d23">eingang_cad</data>
+  <data key="d24">Schema Nachtrag 1: CAD liest alle Merkmale</data>
+</edge>
+<edge source="BT-311.steckfreigang_mm" target="cad:NMC" id="eingang_cad">
+  <data key="d23">eingang_cad</data>
+  <data key="d24">Schema Nachtrag 1: CAD liest alle Merkmale</data>
+</edge>
 <edge source="BT-320.anzahl" target="cad:LFP" id="eingang_cad">
   <data key="d23">eingang_cad</data>
   <data key="d24">Schema Nachtrag 1: CAD liest alle Merkmale</data>
@@ -19044,6 +19356,30 @@
   <data key="d24">Schema Nachtrag 1: CAD liest alle Merkmale</data>
 </edge>
 <edge source="BT-321.vias_je_widerstandspaar" target="cad:NMC" id="eingang_cad">
+  <data key="d23">eingang_cad</data>
+  <data key="d24">Schema Nachtrag 1: CAD liest alle Merkmale</data>
+</edge>
+<edge source="BT-321.befestigung" target="cad:LFP" id="eingang_cad">
+  <data key="d23">eingang_cad</data>
+  <data key="d24">Schema Nachtrag 1: CAD liest alle Merkmale</data>
+</edge>
+<edge source="BT-321.befestigung" target="cad:NMC" id="eingang_cad">
+  <data key="d23">eingang_cad</data>
+  <data key="d24">Schema Nachtrag 1: CAD liest alle Merkmale</data>
+</edge>
+<edge source="BT-321.bohrung_d_mm" target="cad:LFP" id="eingang_cad">
+  <data key="d23">eingang_cad</data>
+  <data key="d24">Schema Nachtrag 1: CAD liest alle Merkmale</data>
+</edge>
+<edge source="BT-321.bohrung_d_mm" target="cad:NMC" id="eingang_cad">
+  <data key="d23">eingang_cad</data>
+  <data key="d24">Schema Nachtrag 1: CAD liest alle Merkmale</data>
+</edge>
+<edge source="BT-321.bohrung_anzahl" target="cad:LFP" id="eingang_cad">
+  <data key="d23">eingang_cad</data>
+  <data key="d24">Schema Nachtrag 1: CAD liest alle Merkmale</data>
+</edge>
+<edge source="BT-321.bohrung_anzahl" target="cad:NMC" id="eingang_cad">
   <data key="d23">eingang_cad</data>
   <data key="d24">Schema Nachtrag 1: CAD liest alle Merkmale</data>
 </edge>
@@ -19204,6 +19540,14 @@
   <data key="d24">Schema Nachtrag 1: CAD liest alle Merkmale</data>
 </edge>
 <edge source="BT-360.breite_mm" target="cad:NMC" id="eingang_cad">
+  <data key="d23">eingang_cad</data>
+  <data key="d24">Schema Nachtrag 1: CAD liest alle Merkmale</data>
+</edge>
+<edge source="BT-360.steckfreigang_mm" target="cad:LFP" id="eingang_cad">
+  <data key="d23">eingang_cad</data>
+  <data key="d24">Schema Nachtrag 1: CAD liest alle Merkmale</data>
+</edge>
+<edge source="BT-360.steckfreigang_mm" target="cad:NMC" id="eingang_cad">
   <data key="d23">eingang_cad</data>
   <data key="d24">Schema Nachtrag 1: CAD liest alle Merkmale</data>
 </edge>
@@ -19935,6 +20279,14 @@
   <data key="d23">eingang_cad</data>
   <data key="d24">Schema Nachtrag 1: CAD liest alle Merkmale</data>
 </edge>
+<edge source="BT-711.steckfreigang_mm" target="cad:LFP" id="eingang_cad">
+  <data key="d23">eingang_cad</data>
+  <data key="d24">Schema Nachtrag 1: CAD liest alle Merkmale</data>
+</edge>
+<edge source="BT-711.steckfreigang_mm" target="cad:NMC" id="eingang_cad">
+  <data key="d23">eingang_cad</data>
+  <data key="d24">Schema Nachtrag 1: CAD liest alle Merkmale</data>
+</edge>
 <edge source="BT-712.widerstand_Ohm" target="cad:LFP" id="eingang_cad">
   <data key="d23">eingang_cad</data>
   <data key="d24">Schema Nachtrag 1: CAD liest alle Merkmale</data>
@@ -20031,6 +20383,14 @@
   <data key="d23">eingang_cad</data>
   <data key="d24">Schema Nachtrag 1: CAD liest alle Merkmale</data>
 </edge>
+<edge source="BT-720.steckfreigang_mm" target="cad:LFP" id="eingang_cad">
+  <data key="d23">eingang_cad</data>
+  <data key="d24">Schema Nachtrag 1: CAD liest alle Merkmale</data>
+</edge>
+<edge source="BT-720.steckfreigang_mm" target="cad:NMC" id="eingang_cad">
+  <data key="d23">eingang_cad</data>
+  <data key="d24">Schema Nachtrag 1: CAD liest alle Merkmale</data>
+</edge>
 <edge source="BT-721.luecke_mm" target="cad:LFP" id="eingang_cad">
   <data key="d23">eingang_cad</data>
   <data key="d24">Schema Nachtrag 1: CAD liest alle Merkmale</data>
@@ -20079,11 +20439,27 @@
   <data key="d23">eingang_cad</data>
   <data key="d24">Schema Nachtrag 1: CAD liest alle Merkmale</data>
 </edge>
+<edge source="BT-730.steckfreigang_mm" target="cad:LFP" id="eingang_cad">
+  <data key="d23">eingang_cad</data>
+  <data key="d24">Schema Nachtrag 1: CAD liest alle Merkmale</data>
+</edge>
+<edge source="BT-730.steckfreigang_mm" target="cad:NMC" id="eingang_cad">
+  <data key="d23">eingang_cad</data>
+  <data key="d24">Schema Nachtrag 1: CAD liest alle Merkmale</data>
+</edge>
 <edge source="BT-740.polzahl" target="cad:LFP" id="eingang_cad">
   <data key="d23">eingang_cad</data>
   <data key="d24">Schema Nachtrag 1: CAD liest alle Merkmale</data>
 </edge>
 <edge source="BT-740.polzahl" target="cad:NMC" id="eingang_cad">
+  <data key="d23">eingang_cad</data>
+  <data key="d24">Schema Nachtrag 1: CAD liest alle Merkmale</data>
+</edge>
+<edge source="BT-740.steckfreigang_mm" target="cad:LFP" id="eingang_cad">
+  <data key="d23">eingang_cad</data>
+  <data key="d24">Schema Nachtrag 1: CAD liest alle Merkmale</data>
+</edge>
+<edge source="BT-740.steckfreigang_mm" target="cad:NMC" id="eingang_cad">
   <data key="d23">eingang_cad</data>
   <data key="d24">Schema Nachtrag 1: CAD liest alle Merkmale</data>
 </edge>
@@ -20806,6 +21182,10 @@
   <data key="d23">erwaehnt</data>
   <data key="d24">Textvorkommen</data>
 </edge>
+<edge source="docs/08_ki_einsatz_protokoll.md" target="B-BAT-061" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen</data>
+</edge>
 <edge source="docs/08_ki_einsatz_protokoll.md" target="BT-000" id="erwaehnt">
   <data key="d23">erwaehnt</data>
   <data key="d24">Textvorkommen</data>
@@ -20823,6 +21203,10 @@
   <data key="d24">Textvorkommen</data>
 </edge>
 <edge source="docs/08_ki_einsatz_protokoll.md" target="BT-610" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen</data>
+</edge>
+<edge source="docs/08_ki_einsatz_protokoll.md" target="BT-710" id="erwaehnt">
   <data key="d23">erwaehnt</data>
   <data key="d24">Textvorkommen</data>
 </edge>
@@ -20935,6 +21319,14 @@
   <data key="d24">Textvorkommen</data>
 </edge>
 <edge source="docs/08_ki_einsatz_protokoll.md" target="ENT-198" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen</data>
+</edge>
+<edge source="docs/08_ki_einsatz_protokoll.md" target="ENT-200" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen</data>
+</edge>
+<edge source="docs/08_ki_einsatz_protokoll.md" target="ENT-209" id="erwaehnt">
   <data key="d23">erwaehnt</data>
   <data key="d24">Textvorkommen</data>
 </edge>
@@ -21162,6 +21554,10 @@
   <data key="d23">erwaehnt</data>
   <data key="d24">Textvorkommen</data>
 </edge>
+<edge source="docs/08_ki_einsatz_protokoll.md" target="W52" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen</data>
+</edge>
 <edge source="docs/08_ki_einsatz_protokoll.md" target="docs/03_anforderungsverfolgung.md" id="erwaehnt">
   <data key="d23">erwaehnt</data>
   <data key="d24">Textvorkommen Pfad</data>
@@ -21215,6 +21611,10 @@
   <data key="d24">Textvorkommen Pfad</data>
 </edge>
 <edge source="docs/08_ki_einsatz_protokoll.md" target="sim/elektrik/e3d_fmeda/ERGEBNIS.md" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen Pfad</data>
+</edge>
+<edge source="docs/08_ki_einsatz_protokoll.md" target="sim/elektrik/w1_kolibri_waechter/ERGEBNIS.md" id="erwaehnt">
   <data key="d23">erwaehnt</data>
   <data key="d24">Textvorkommen Pfad</data>
 </edge>
@@ -21285,6 +21685,10 @@
   <data key="d25">Nachweisdatei</data>
 </edge>
 <edge source="docs/00_dokumentenlenkung.md" target="BT-000" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen</data>
+</edge>
+<edge source="docs/00_dokumentenlenkung.md" target="REQ-D13" id="erwaehnt">
   <data key="d23">erwaehnt</data>
   <data key="d24">Textvorkommen</data>
 </edge>
@@ -26436,6 +26840,310 @@
   <data key="d23">belegt_durch</data>
   <data key="d24">ENT belege</data>
 </edge>
+<edge source="ENT-200" target="BT-711.steckfreigang_mm" id="legt_fest">
+  <data key="d23">legt_fest</data>
+  <data key="d24">ENT bauteile+merkmal</data>
+  <data key="d27">"Steckerlänge + Steckweg 8 + Greifraum 25; quer je 10"</data>
+</edge>
+<edge source="ENT-200" target="REQ-P13" id="erfuellt_beitrag">
+  <data key="d23">erfuellt_beitrag</data>
+  <data key="d24">ENT anforderungen</data>
+</edge>
+<edge source="ENT-200" target="REQ-P13" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen</data>
+</edge>
+<edge source="ENT-200" target="REQ-P14" id="erfuellt_beitrag">
+  <data key="d23">erfuellt_beitrag</data>
+  <data key="d24">ENT anforderungen</data>
+</edge>
+<edge source="ENT-200" target="sim/mechanik/sv1_stecker_verschraubung/ERGEBNIS.md" id="belegt_durch">
+  <data key="d23">belegt_durch</data>
+  <data key="d24">ENT belege</data>
+</edge>
+<edge source="ENT-200" target="REQ-P20" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen</data>
+</edge>
+<edge source="ENT-201" target="BT-720.steckfreigang_mm" id="legt_fest">
+  <data key="d23">legt_fest</data>
+  <data key="d24">ENT bauteile+merkmal</data>
+  <data key="d27">"Steckerhöhe + Steckweg 10 + Greifraum 25; quer je 10; Handraum Ø 75"</data>
+</edge>
+<edge source="ENT-201" target="REQ-P13" id="erfuellt_beitrag">
+  <data key="d23">erfuellt_beitrag</data>
+  <data key="d24">ENT anforderungen</data>
+</edge>
+<edge source="ENT-201" target="REQ-P13" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen</data>
+</edge>
+<edge source="ENT-201" target="REQ-P07" id="erfuellt_beitrag">
+  <data key="d23">erfuellt_beitrag</data>
+  <data key="d24">ENT anforderungen</data>
+</edge>
+<edge source="ENT-201" target="sim/mechanik/sv1_stecker_verschraubung/ERGEBNIS.md" id="belegt_durch">
+  <data key="d23">belegt_durch</data>
+  <data key="d24">ENT belege</data>
+</edge>
+<edge source="ENT-201" target="REQ-P20" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen</data>
+</edge>
+<edge source="ENT-202" target="BT-730.steckfreigang_mm" id="legt_fest">
+  <data key="d23">legt_fest</data>
+  <data key="d24">ENT bauteile+merkmal</data>
+  <data key="d27">"HV 250 A: Steckweg 30 + Länge 40 + Greifraum 25 (gesamt 95), quer je 10; HV 40 A: Steckerhöhe + Kappe 10 + Greifraum 25, quer je 10; Handraum Ø 75"</data>
+</edge>
+<edge source="ENT-202" target="REQ-P13" id="erfuellt_beitrag">
+  <data key="d23">erfuellt_beitrag</data>
+  <data key="d24">ENT anforderungen</data>
+</edge>
+<edge source="ENT-202" target="REQ-P13" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen</data>
+</edge>
+<edge source="ENT-202" target="REQ-P07" id="erfuellt_beitrag">
+  <data key="d23">erfuellt_beitrag</data>
+  <data key="d24">ENT anforderungen</data>
+</edge>
+<edge source="ENT-202" target="sim/mechanik/sv1_stecker_verschraubung/ERGEBNIS.md" id="belegt_durch">
+  <data key="d23">belegt_durch</data>
+  <data key="d24">ENT belege</data>
+</edge>
+<edge source="ENT-202" target="REQ-P20" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen</data>
+</edge>
+<edge source="ENT-203" target="BT-740.steckfreigang_mm" id="legt_fest">
+  <data key="d23">legt_fest</data>
+  <data key="d24">ENT bauteile+merkmal</data>
+  <data key="d27">"Steckerhöhe + Kappe 10 + Greifraum 25; quer je 10; Handraum Ø 75"</data>
+</edge>
+<edge source="ENT-203" target="REQ-P13" id="erfuellt_beitrag">
+  <data key="d23">erfuellt_beitrag</data>
+  <data key="d24">ENT anforderungen</data>
+</edge>
+<edge source="ENT-203" target="REQ-P13" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen</data>
+</edge>
+<edge source="ENT-203" target="REQ-P07" id="erfuellt_beitrag">
+  <data key="d23">erfuellt_beitrag</data>
+  <data key="d24">ENT anforderungen</data>
+</edge>
+<edge source="ENT-203" target="sim/mechanik/sv1_stecker_verschraubung/ERGEBNIS.md" id="belegt_durch">
+  <data key="d23">belegt_durch</data>
+  <data key="d24">ENT belege</data>
+</edge>
+<edge source="ENT-203" target="REQ-P20" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen</data>
+</edge>
+<edge source="ENT-204" target="BT-360.steckfreigang_mm" id="legt_fest">
+  <data key="d23">legt_fest</data>
+  <data key="d24">ENT bauteile+merkmal</data>
+  <data key="d27">"Steckerlänge + Steckweg 8 + Greifraum 25; quer je 10 (parallel zur Platine, ±y)"</data>
+</edge>
+<edge source="ENT-204" target="REQ-P13" id="erfuellt_beitrag">
+  <data key="d23">erfuellt_beitrag</data>
+  <data key="d24">ENT anforderungen</data>
+</edge>
+<edge source="ENT-204" target="REQ-P13" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen</data>
+</edge>
+<edge source="ENT-204" target="REQ-P14" id="erfuellt_beitrag">
+  <data key="d23">erfuellt_beitrag</data>
+  <data key="d24">ENT anforderungen</data>
+</edge>
+<edge source="ENT-204" target="sim/mechanik/sv1_stecker_verschraubung/ERGEBNIS.md" id="belegt_durch">
+  <data key="d23">belegt_durch</data>
+  <data key="d24">ENT belege</data>
+</edge>
+<edge source="ENT-204" target="REQ-P20" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen</data>
+</edge>
+<edge source="ENT-205" target="BT-311.steckfreigang_mm" id="legt_fest">
+  <data key="d23">legt_fest</data>
+  <data key="d24">ENT bauteile+merkmal</data>
+  <data key="d27">"Steckerlänge 12 + Steckweg 8 + Greifraum 25; quer je 10 (parallel zur Platine, zum nächsten Platinenrand)"</data>
+</edge>
+<edge source="ENT-205" target="REQ-P13" id="erfuellt_beitrag">
+  <data key="d23">erfuellt_beitrag</data>
+  <data key="d24">ENT anforderungen</data>
+</edge>
+<edge source="ENT-205" target="REQ-P13" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen</data>
+</edge>
+<edge source="ENT-205" target="REQ-P14" id="erfuellt_beitrag">
+  <data key="d23">erfuellt_beitrag</data>
+  <data key="d24">ENT anforderungen</data>
+</edge>
+<edge source="ENT-205" target="sim/mechanik/sv1_stecker_verschraubung/ERGEBNIS.md" id="belegt_durch">
+  <data key="d23">belegt_durch</data>
+  <data key="d24">ENT belege</data>
+</edge>
+<edge source="ENT-205" target="REQ-P20" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen</data>
+</edge>
+<edge source="ENT-206" target="BT-311.befestigung" id="legt_fest">
+  <data key="d23">legt_fest</data>
+  <data key="d24">ENT bauteile+merkmal</data>
+  <data key="d27">"6 × M3 (ISO 14580, A2) mit Abstandsbolzen 8 mm auf den Boden der Schaltbox"</data>
+</edge>
+<edge source="ENT-206" target="REQ-P14" id="erfuellt_beitrag">
+  <data key="d23">erfuellt_beitrag</data>
+  <data key="d24">ENT anforderungen</data>
+</edge>
+<edge source="ENT-206" target="REQ-P20" id="erfuellt_beitrag">
+  <data key="d23">erfuellt_beitrag</data>
+  <data key="d24">ENT anforderungen</data>
+</edge>
+<edge source="ENT-206" target="REQ-P20" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen</data>
+</edge>
+<edge source="ENT-206" target="sim/mechanik/sv1_stecker_verschraubung/ERGEBNIS.md" id="belegt_durch">
+  <data key="d23">belegt_durch</data>
+  <data key="d24">ENT belege</data>
+</edge>
+<edge source="ENT-206" target="REQ-P13" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen</data>
+</edge>
+<edge source="ENT-207" target="BT-311.bohrung_d_mm" id="legt_fest">
+  <data key="d23">legt_fest</data>
+  <data key="d24">ENT bauteile+merkmal</data>
+  <data key="d27">3.2</data>
+</edge>
+<edge source="ENT-207" target="REQ-P14" id="erfuellt_beitrag">
+  <data key="d23">erfuellt_beitrag</data>
+  <data key="d24">ENT anforderungen</data>
+</edge>
+<edge source="ENT-207" target="REQ-P20" id="erfuellt_beitrag">
+  <data key="d23">erfuellt_beitrag</data>
+  <data key="d24">ENT anforderungen</data>
+</edge>
+<edge source="ENT-207" target="REQ-P20" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen</data>
+</edge>
+<edge source="ENT-207" target="sim/mechanik/sv1_stecker_verschraubung/ERGEBNIS.md" id="belegt_durch">
+  <data key="d23">belegt_durch</data>
+  <data key="d24">ENT belege</data>
+</edge>
+<edge source="ENT-207" target="REQ-P13" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen</data>
+</edge>
+<edge source="ENT-208" target="BT-311.bohrung_anzahl" id="legt_fest">
+  <data key="d23">legt_fest</data>
+  <data key="d24">ENT bauteile+merkmal</data>
+  <data key="d27">6</data>
+</edge>
+<edge source="ENT-208" target="REQ-P14" id="erfuellt_beitrag">
+  <data key="d23">erfuellt_beitrag</data>
+  <data key="d24">ENT anforderungen</data>
+</edge>
+<edge source="ENT-208" target="REQ-P20" id="erfuellt_beitrag">
+  <data key="d23">erfuellt_beitrag</data>
+  <data key="d24">ENT anforderungen</data>
+</edge>
+<edge source="ENT-208" target="REQ-P20" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen</data>
+</edge>
+<edge source="ENT-208" target="sim/mechanik/sv1_stecker_verschraubung/ERGEBNIS.md" id="belegt_durch">
+  <data key="d23">belegt_durch</data>
+  <data key="d24">ENT belege</data>
+</edge>
+<edge source="ENT-208" target="REQ-P13" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen</data>
+</edge>
+<edge source="ENT-209" target="BT-321.befestigung" id="legt_fest">
+  <data key="d23">legt_fest</data>
+  <data key="d24">ENT bauteile+merkmal</data>
+  <data key="d27">"4 × M3 (ISO 14580, A2) mit Abstandsbolzen 6 mm in den Rahmen, Ecken (2,8|2,8)"</data>
+</edge>
+<edge source="ENT-209" target="REQ-P14" id="erfuellt_beitrag">
+  <data key="d23">erfuellt_beitrag</data>
+  <data key="d24">ENT anforderungen</data>
+</edge>
+<edge source="ENT-209" target="REQ-P20" id="erfuellt_beitrag">
+  <data key="d23">erfuellt_beitrag</data>
+  <data key="d24">ENT anforderungen</data>
+</edge>
+<edge source="ENT-209" target="REQ-P20" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen</data>
+</edge>
+<edge source="ENT-209" target="sim/mechanik/sv1_stecker_verschraubung/ERGEBNIS.md" id="belegt_durch">
+  <data key="d23">belegt_durch</data>
+  <data key="d24">ENT belege</data>
+</edge>
+<edge source="ENT-209" target="ENT-185" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen</data>
+</edge>
+<edge source="ENT-209" target="REQ-P13" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen</data>
+</edge>
+<edge source="ENT-210" target="BT-321.bohrung_d_mm" id="legt_fest">
+  <data key="d23">legt_fest</data>
+  <data key="d24">ENT bauteile+merkmal</data>
+  <data key="d27">3.2</data>
+</edge>
+<edge source="ENT-210" target="REQ-P14" id="erfuellt_beitrag">
+  <data key="d23">erfuellt_beitrag</data>
+  <data key="d24">ENT anforderungen</data>
+</edge>
+<edge source="ENT-210" target="REQ-P20" id="erfuellt_beitrag">
+  <data key="d23">erfuellt_beitrag</data>
+  <data key="d24">ENT anforderungen</data>
+</edge>
+<edge source="ENT-210" target="REQ-P20" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen</data>
+</edge>
+<edge source="ENT-210" target="sim/mechanik/sv1_stecker_verschraubung/ERGEBNIS.md" id="belegt_durch">
+  <data key="d23">belegt_durch</data>
+  <data key="d24">ENT belege</data>
+</edge>
+<edge source="ENT-210" target="REQ-P13" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen</data>
+</edge>
+<edge source="ENT-211" target="BT-321.bohrung_anzahl" id="legt_fest">
+  <data key="d23">legt_fest</data>
+  <data key="d24">ENT bauteile+merkmal</data>
+  <data key="d27">4</data>
+</edge>
+<edge source="ENT-211" target="REQ-P14" id="erfuellt_beitrag">
+  <data key="d23">erfuellt_beitrag</data>
+  <data key="d24">ENT anforderungen</data>
+</edge>
+<edge source="ENT-211" target="REQ-P20" id="erfuellt_beitrag">
+  <data key="d23">erfuellt_beitrag</data>
+  <data key="d24">ENT anforderungen</data>
+</edge>
+<edge source="ENT-211" target="REQ-P20" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen</data>
+</edge>
+<edge source="ENT-211" target="sim/mechanik/sv1_stecker_verschraubung/ERGEBNIS.md" id="belegt_durch">
+  <data key="d23">belegt_durch</data>
+  <data key="d24">ENT belege</data>
+</edge>
+<edge source="ENT-211" target="REQ-P13" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen</data>
+</edge>
 <edge source="B-BAT-001" target="W01" id="erwaehnt">
   <data key="d23">erwaehnt</data>
   <data key="d24">Textvorkommen</data>
@@ -27233,6 +27941,14 @@
   <data key="d24">Textvorkommen</data>
 </edge>
 <edge source="B-BAT-058" target="W51" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen</data>
+</edge>
+<edge source="B-BAT-060" target="W52" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen</data>
+</edge>
+<edge source="B-BAT-061" target="BT-710" id="erwaehnt">
   <data key="d23">erwaehnt</data>
   <data key="d24">Textvorkommen</data>
 </edge>
@@ -28204,19 +28920,19 @@
   <data key="d23">erwaehnt</data>
   <data key="d24">Textvorkommen</data>
 </edge>
-<edge source="sim/elektrik/e2_elektronik" target="REQ-P13" id="gehoert_zu">
-  <data key="d23">gehoert_zu</data>
-  <data key="d24">ERWARTUNG ## Anforderung</data>
-</edge>
-<edge source="sim/elektrik/e2_elektronik" target="REQ-P13" id="erwaehnt">
-  <data key="d23">erwaehnt</data>
-  <data key="d24">Textvorkommen</data>
-</edge>
 <edge source="sim/elektrik/e2_elektronik" target="REQ-P11" id="gehoert_zu">
   <data key="d23">gehoert_zu</data>
   <data key="d24">ERWARTUNG ## Anforderung</data>
 </edge>
 <edge source="sim/elektrik/e2_elektronik" target="REQ-P11" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen</data>
+</edge>
+<edge source="sim/elektrik/e2_elektronik" target="REQ-P13" id="gehoert_zu">
+  <data key="d23">gehoert_zu</data>
+  <data key="d24">ERWARTUNG ## Anforderung</data>
+</edge>
+<edge source="sim/elektrik/e2_elektronik" target="REQ-P13" id="erwaehnt">
   <data key="d23">erwaehnt</data>
   <data key="d24">Textvorkommen</data>
 </edge>
@@ -28548,6 +29264,14 @@
   <data key="d23">erwaehnt</data>
   <data key="d24">Textvorkommen</data>
 </edge>
+<edge source="sim/elektrik/e3_platine" target="REQ-P20" id="gehoert_zu">
+  <data key="d23">gehoert_zu</data>
+  <data key="d24">ERWARTUNG ## Anforderung</data>
+</edge>
+<edge source="sim/elektrik/e3_platine" target="REQ-P20" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen</data>
+</edge>
 <edge source="sim/elektrik/e3_platine" target="REQ-P17" id="gehoert_zu">
   <data key="d23">gehoert_zu</data>
   <data key="d24">ERWARTUNG ## Anforderung</data>
@@ -28577,14 +29301,6 @@
   <data key="d24">ERWARTUNG ## Anforderung</data>
 </edge>
 <edge source="sim/elektrik/e3_platine" target="REQ-P15" id="erwaehnt">
-  <data key="d23">erwaehnt</data>
-  <data key="d24">Textvorkommen</data>
-</edge>
-<edge source="sim/elektrik/e3_platine" target="REQ-P20" id="gehoert_zu">
-  <data key="d23">gehoert_zu</data>
-  <data key="d24">ERWARTUNG ## Anforderung</data>
-</edge>
-<edge source="sim/elektrik/e3_platine" target="REQ-P20" id="erwaehnt">
   <data key="d23">erwaehnt</data>
   <data key="d24">Textvorkommen</data>
 </edge>
@@ -28824,14 +29540,6 @@
   <data key="d23">erwaehnt</data>
   <data key="d24">Textvorkommen</data>
 </edge>
-<edge source="sim/elektrik/e3b_platine_waerme" target="REQ-P15" id="gehoert_zu">
-  <data key="d23">gehoert_zu</data>
-  <data key="d24">ERWARTUNG ## Anforderung</data>
-</edge>
-<edge source="sim/elektrik/e3b_platine_waerme" target="REQ-P15" id="erwaehnt">
-  <data key="d23">erwaehnt</data>
-  <data key="d24">Textvorkommen</data>
-</edge>
 <edge source="sim/elektrik/e3b_platine_waerme" target="REQ-P09" id="gehoert_zu">
   <data key="d23">gehoert_zu</data>
   <data key="d24">ERWARTUNG ## Anforderung</data>
@@ -28845,6 +29553,14 @@
   <data key="d24">ERWARTUNG ## Anforderung</data>
 </edge>
 <edge source="sim/elektrik/e3b_platine_waerme" target="REQ-P20" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen</data>
+</edge>
+<edge source="sim/elektrik/e3b_platine_waerme" target="REQ-P15" id="gehoert_zu">
+  <data key="d23">gehoert_zu</data>
+  <data key="d24">ERWARTUNG ## Anforderung</data>
+</edge>
+<edge source="sim/elektrik/e3b_platine_waerme" target="REQ-P15" id="erwaehnt">
   <data key="d23">erwaehnt</data>
   <data key="d24">Textvorkommen</data>
 </edge>
@@ -28869,6 +29585,14 @@
   <data key="d24">Textvorkommen</data>
 </edge>
 <edge source="sim/elektrik/e3b_platine_waerme" target="ENT-185" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen</data>
+</edge>
+<edge source="sim/elektrik/e3c_bms_platine" target="REQ-P20" id="gehoert_zu">
+  <data key="d23">gehoert_zu</data>
+  <data key="d24">ERWARTUNG ## Anforderung</data>
+</edge>
+<edge source="sim/elektrik/e3c_bms_platine" target="REQ-P20" id="erwaehnt">
   <data key="d23">erwaehnt</data>
   <data key="d24">Textvorkommen</data>
 </edge>
@@ -28909,14 +29633,6 @@
   <data key="d24">ERWARTUNG ## Anforderung</data>
 </edge>
 <edge source="sim/elektrik/e3c_bms_platine" target="REQ-P15" id="erwaehnt">
-  <data key="d23">erwaehnt</data>
-  <data key="d24">Textvorkommen</data>
-</edge>
-<edge source="sim/elektrik/e3c_bms_platine" target="REQ-P20" id="gehoert_zu">
-  <data key="d23">gehoert_zu</data>
-  <data key="d24">ERWARTUNG ## Anforderung</data>
-</edge>
-<edge source="sim/elektrik/e3c_bms_platine" target="REQ-P20" id="erwaehnt">
   <data key="d23">erwaehnt</data>
   <data key="d24">Textvorkommen</data>
 </edge>
@@ -29097,6 +29813,54 @@
   <data key="d24">Textvorkommen</data>
 </edge>
 <edge source="sim/elektrik/e3d_fmeda" target="ENT-192" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen</data>
+</edge>
+<edge source="sim/elektrik/w1_kolibri_waechter" target="REQ-P20" id="gehoert_zu">
+  <data key="d23">gehoert_zu</data>
+  <data key="d24">ERWARTUNG ## Anforderung</data>
+</edge>
+<edge source="sim/elektrik/w1_kolibri_waechter" target="REQ-P20" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen</data>
+</edge>
+<edge source="sim/elektrik/w1_kolibri_waechter" target="REQ-D15" id="gehoert_zu">
+  <data key="d23">gehoert_zu</data>
+  <data key="d24">ERWARTUNG ## Anforderung</data>
+</edge>
+<edge source="sim/elektrik/w1_kolibri_waechter" target="REQ-D15" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen</data>
+</edge>
+<edge source="sim/elektrik/w1_kolibri_waechter" target="REQ-P15" id="gehoert_zu">
+  <data key="d23">gehoert_zu</data>
+  <data key="d24">ERWARTUNG ## Anforderung</data>
+</edge>
+<edge source="sim/elektrik/w1_kolibri_waechter" target="REQ-P15" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen</data>
+</edge>
+<edge source="sim/elektrik/w1_kolibri_waechter" target="sim/elektrik/w1_kolibri_waechter/ERGEBNIS.md" id="erzeugt">
+  <data key="d23">erzeugt</data>
+  <data key="d24">Ergebnisdatei im Ordner</data>
+</edge>
+<edge source="sim/elektrik/w1_kolibri_waechter" target="sim/elektrik/w1_kolibri_waechter/offen.png" id="erzeugt">
+  <data key="d23">erzeugt</data>
+  <data key="d24">Ergebnisdatei im Ordner</data>
+</edge>
+<edge source="sim/elektrik/w1_kolibri_waechter" target="B-BAT-059" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen</data>
+</edge>
+<edge source="sim/elektrik/w1_kolibri_waechter" target="BT-321" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen</data>
+</edge>
+<edge source="sim/elektrik/w1_kolibri_waechter" target="ENT-168" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen</data>
+</edge>
+<edge source="sim/elektrik/w1_kolibri_waechter" target="ENT-183" id="erwaehnt">
   <data key="d23">erwaehnt</data>
   <data key="d24">Textvorkommen</data>
 </edge>
@@ -29392,19 +30156,19 @@
   <data key="d23">erwaehnt</data>
   <data key="d24">Textvorkommen</data>
 </edge>
-<edge source="sim/kuehlung/k1_schnellladen" target="REQ-D06" id="gehoert_zu">
-  <data key="d23">gehoert_zu</data>
-  <data key="d24">ERWARTUNG ## Anforderung</data>
-</edge>
-<edge source="sim/kuehlung/k1_schnellladen" target="REQ-D06" id="erwaehnt">
-  <data key="d23">erwaehnt</data>
-  <data key="d24">Textvorkommen</data>
-</edge>
 <edge source="sim/kuehlung/k1_schnellladen" target="REQ-P09" id="gehoert_zu">
   <data key="d23">gehoert_zu</data>
   <data key="d24">ERWARTUNG ## Anforderung</data>
 </edge>
 <edge source="sim/kuehlung/k1_schnellladen" target="REQ-P09" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen</data>
+</edge>
+<edge source="sim/kuehlung/k1_schnellladen" target="REQ-D06" id="gehoert_zu">
+  <data key="d23">gehoert_zu</data>
+  <data key="d24">ERWARTUNG ## Anforderung</data>
+</edge>
+<edge source="sim/kuehlung/k1_schnellladen" target="REQ-D06" id="erwaehnt">
   <data key="d23">erwaehnt</data>
   <data key="d24">Textvorkommen</data>
 </edge>
@@ -34680,19 +35444,19 @@
   <data key="d23">erwaehnt</data>
   <data key="d24">Textvorkommen</data>
 </edge>
-<edge source="sim/kuehlung/k5_parallel" target="REQ-D06" id="gehoert_zu">
-  <data key="d23">gehoert_zu</data>
-  <data key="d24">ERWARTUNG ## Anforderung</data>
-</edge>
-<edge source="sim/kuehlung/k5_parallel" target="REQ-D06" id="erwaehnt">
-  <data key="d23">erwaehnt</data>
-  <data key="d24">Textvorkommen</data>
-</edge>
 <edge source="sim/kuehlung/k5_parallel" target="REQ-P09" id="gehoert_zu">
   <data key="d23">gehoert_zu</data>
   <data key="d24">ERWARTUNG ## Anforderung</data>
 </edge>
 <edge source="sim/kuehlung/k5_parallel" target="REQ-P09" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen</data>
+</edge>
+<edge source="sim/kuehlung/k5_parallel" target="REQ-D06" id="gehoert_zu">
+  <data key="d23">gehoert_zu</data>
+  <data key="d24">ERWARTUNG ## Anforderung</data>
+</edge>
+<edge source="sim/kuehlung/k5_parallel" target="REQ-D06" id="erwaehnt">
   <data key="d23">erwaehnt</data>
   <data key="d24">Textvorkommen</data>
 </edge>
@@ -34776,19 +35540,19 @@
   <data key="d23">erwaehnt</data>
   <data key="d24">Textvorkommen</data>
 </edge>
-<edge source="sim/mechanik/l1_leichtbau" target="REQ-P07" id="gehoert_zu">
-  <data key="d23">gehoert_zu</data>
-  <data key="d24">ERWARTUNG ## Anforderung</data>
-</edge>
-<edge source="sim/mechanik/l1_leichtbau" target="REQ-P07" id="erwaehnt">
-  <data key="d23">erwaehnt</data>
-  <data key="d24">Textvorkommen</data>
-</edge>
 <edge source="sim/mechanik/l1_leichtbau" target="REQ-P13" id="gehoert_zu">
   <data key="d23">gehoert_zu</data>
   <data key="d24">ERWARTUNG ## Anforderung</data>
 </edge>
 <edge source="sim/mechanik/l1_leichtbau" target="REQ-P13" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen</data>
+</edge>
+<edge source="sim/mechanik/l1_leichtbau" target="REQ-P07" id="gehoert_zu">
+  <data key="d23">gehoert_zu</data>
+  <data key="d24">ERWARTUNG ## Anforderung</data>
+</edge>
+<edge source="sim/mechanik/l1_leichtbau" target="REQ-P07" id="erwaehnt">
   <data key="d23">erwaehnt</data>
   <data key="d24">Textvorkommen</data>
 </edge>
@@ -34888,14 +35652,6 @@
   <data key="d23">erwaehnt</data>
   <data key="d24">Textvorkommen</data>
 </edge>
-<edge source="sim/mechanik/sv1_stecker_verschraubung" target="REQ-P07" id="gehoert_zu">
-  <data key="d23">gehoert_zu</data>
-  <data key="d24">ERWARTUNG ## Anforderung</data>
-</edge>
-<edge source="sim/mechanik/sv1_stecker_verschraubung" target="REQ-P07" id="erwaehnt">
-  <data key="d23">erwaehnt</data>
-  <data key="d24">Textvorkommen</data>
-</edge>
 <edge source="sim/mechanik/sv1_stecker_verschraubung" target="REQ-P13" id="gehoert_zu">
   <data key="d23">gehoert_zu</data>
   <data key="d24">ERWARTUNG ## Anforderung</data>
@@ -34912,7 +35668,27 @@
   <data key="d23">erwaehnt</data>
   <data key="d24">Textvorkommen</data>
 </edge>
+<edge source="sim/mechanik/sv1_stecker_verschraubung" target="REQ-P07" id="gehoert_zu">
+  <data key="d23">gehoert_zu</data>
+  <data key="d24">ERWARTUNG ## Anforderung</data>
+</edge>
+<edge source="sim/mechanik/sv1_stecker_verschraubung" target="REQ-P07" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen</data>
+</edge>
 <edge source="sim/mechanik/sv1_stecker_verschraubung" target="sim/mechanik/sv1_stecker_verschraubung/ergebnis.json" id="erzeugt">
+  <data key="d23">erzeugt</data>
+  <data key="d24">Ergebnisdatei im Ordner</data>
+</edge>
+<edge source="sim/mechanik/sv1_stecker_verschraubung" target="sim/mechanik/sv1_stecker_verschraubung/ergebnis_v02.json" id="erzeugt">
+  <data key="d23">erzeugt</data>
+  <data key="d24">Ergebnisdatei im Ordner</data>
+</edge>
+<edge source="sim/mechanik/sv1_stecker_verschraubung" target="sim/mechanik/sv1_stecker_verschraubung/ergebnis_v03.json" id="erzeugt">
+  <data key="d23">erzeugt</data>
+  <data key="d24">Ergebnisdatei im Ordner</data>
+</edge>
+<edge source="sim/mechanik/sv1_stecker_verschraubung" target="sim/mechanik/sv1_stecker_verschraubung/ergebnis_v04.json" id="erzeugt">
   <data key="d23">erzeugt</data>
   <data key="d24">Ergebnisdatei im Ordner</data>
 </edge>
@@ -34948,6 +35724,18 @@
   <data key="d23">erwaehnt</data>
   <data key="d24">Textvorkommen</data>
 </edge>
+<edge source="sim/mechanik/sv1_stecker_verschraubung" target="ENT-183" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen</data>
+</edge>
+<edge source="sim/mechanik/sv1_stecker_verschraubung" target="ENT-207" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen</data>
+</edge>
+<edge source="sim/mechanik/sv1_stecker_verschraubung" target="ENT-209" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen</data>
+</edge>
 <edge source="sim/mechanik/sv1_stecker_verschraubung" target="BT-360" id="erwaehnt">
   <data key="d23">erwaehnt</data>
   <data key="d24">Textvorkommen</data>
@@ -34969,6 +35757,46 @@
   <data key="d24">Textvorkommen</data>
 </edge>
 <edge source="sim/mechanik/sv1_stecker_verschraubung" target="ENT-185" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen</data>
+</edge>
+<edge source="sim/mechanik/sv1_stecker_verschraubung" target="ENT-200" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen</data>
+</edge>
+<edge source="sim/mechanik/sv1_stecker_verschraubung" target="ENT-201" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen</data>
+</edge>
+<edge source="sim/mechanik/sv1_stecker_verschraubung" target="ENT-202" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen</data>
+</edge>
+<edge source="sim/mechanik/sv1_stecker_verschraubung" target="ENT-203" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen</data>
+</edge>
+<edge source="sim/mechanik/sv1_stecker_verschraubung" target="ENT-204" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen</data>
+</edge>
+<edge source="sim/mechanik/sv1_stecker_verschraubung" target="ENT-205" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen</data>
+</edge>
+<edge source="sim/mechanik/sv1_stecker_verschraubung" target="ENT-206" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen</data>
+</edge>
+<edge source="sim/mechanik/sv1_stecker_verschraubung" target="ENT-208" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen</data>
+</edge>
+<edge source="sim/mechanik/sv1_stecker_verschraubung" target="ENT-210" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen</data>
+</edge>
+<edge source="sim/mechanik/sv1_stecker_verschraubung" target="ENT-211" id="erwaehnt">
   <data key="d23">erwaehnt</data>
   <data key="d24">Textvorkommen</data>
 </edge>
@@ -36736,19 +37564,19 @@
   <data key="d23">erwaehnt</data>
   <data key="d24">Textvorkommen</data>
 </edge>
-<edge source="sim/vergleich_produkte" target="REQ-P07" id="gehoert_zu">
-  <data key="d23">gehoert_zu</data>
-  <data key="d24">ERWARTUNG ## Anforderung</data>
-</edge>
-<edge source="sim/vergleich_produkte" target="REQ-P07" id="erwaehnt">
-  <data key="d23">erwaehnt</data>
-  <data key="d24">Textvorkommen</data>
-</edge>
 <edge source="sim/vergleich_produkte" target="REQ-P02" id="gehoert_zu">
   <data key="d23">gehoert_zu</data>
   <data key="d24">ERWARTUNG ## Anforderung</data>
 </edge>
 <edge source="sim/vergleich_produkte" target="REQ-P02" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen</data>
+</edge>
+<edge source="sim/vergleich_produkte" target="REQ-P07" id="gehoert_zu">
+  <data key="d23">gehoert_zu</data>
+  <data key="d24">ERWARTUNG ## Anforderung</data>
+</edge>
+<edge source="sim/vergleich_produkte" target="REQ-P07" id="erwaehnt">
   <data key="d23">erwaehnt</data>
   <data key="d24">Textvorkommen</data>
 </edge>
@@ -36780,19 +37608,19 @@
   <data key="d23">erwaehnt</data>
   <data key="d24">Textvorkommen</data>
 </edge>
-<edge source="sim/verifikation_werkzeuge" target="REQ-D09" id="gehoert_zu">
-  <data key="d23">gehoert_zu</data>
-  <data key="d24">ERWARTUNG ## Anforderung</data>
-</edge>
-<edge source="sim/verifikation_werkzeuge" target="REQ-D09" id="erwaehnt">
-  <data key="d23">erwaehnt</data>
-  <data key="d24">Textvorkommen</data>
-</edge>
 <edge source="sim/verifikation_werkzeuge" target="REQ-D01" id="gehoert_zu">
   <data key="d23">gehoert_zu</data>
   <data key="d24">ERWARTUNG ## Anforderung</data>
 </edge>
 <edge source="sim/verifikation_werkzeuge" target="REQ-D01" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen</data>
+</edge>
+<edge source="sim/verifikation_werkzeuge" target="REQ-D09" id="gehoert_zu">
+  <data key="d23">gehoert_zu</data>
+  <data key="d24">ERWARTUNG ## Anforderung</data>
+</edge>
+<edge source="sim/verifikation_werkzeuge" target="REQ-D09" id="erwaehnt">
   <data key="d23">erwaehnt</data>
   <data key="d24">Textvorkommen</data>
 </edge>
@@ -38336,6 +39164,54 @@
   <data key="d23">erwaehnt</data>
   <data key="d24">Textvorkommen</data>
 </edge>
+<edge source="docs/04_entscheidungen.md" target="ENT-200" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen</data>
+</edge>
+<edge source="docs/04_entscheidungen.md" target="ENT-201" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen</data>
+</edge>
+<edge source="docs/04_entscheidungen.md" target="ENT-202" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen</data>
+</edge>
+<edge source="docs/04_entscheidungen.md" target="ENT-203" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen</data>
+</edge>
+<edge source="docs/04_entscheidungen.md" target="ENT-204" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen</data>
+</edge>
+<edge source="docs/04_entscheidungen.md" target="ENT-205" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen</data>
+</edge>
+<edge source="docs/04_entscheidungen.md" target="ENT-206" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen</data>
+</edge>
+<edge source="docs/04_entscheidungen.md" target="ENT-207" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen</data>
+</edge>
+<edge source="docs/04_entscheidungen.md" target="ENT-208" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen</data>
+</edge>
+<edge source="docs/04_entscheidungen.md" target="ENT-209" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen</data>
+</edge>
+<edge source="docs/04_entscheidungen.md" target="ENT-210" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen</data>
+</edge>
+<edge source="docs/04_entscheidungen.md" target="ENT-211" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen</data>
+</edge>
 <edge source="docs/04_entscheidungen.md" target="REQ-D01" id="erwaehnt">
   <data key="d23">erwaehnt</data>
   <data key="d24">Textvorkommen</data>
@@ -38485,6 +39361,10 @@
   <data key="d24">Textvorkommen Pfad</data>
 </edge>
 <edge source="docs/04_entscheidungen.md" target="sim/kuehlung/k5_parallel/ergebnis_verteiler.json" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen Pfad</data>
+</edge>
+<edge source="docs/04_entscheidungen.md" target="sim/mechanik/sv1_stecker_verschraubung/ERGEBNIS.md" id="erwaehnt">
   <data key="d23">erwaehnt</data>
   <data key="d24">Textvorkommen Pfad</data>
 </edge>
@@ -38744,6 +39624,10 @@
   <data key="d23">erwaehnt</data>
   <data key="d24">Textvorkommen</data>
 </edge>
+<edge source="docs/09_aenderungen.md" target="B-BAT-060" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen</data>
+</edge>
 <edge source="docs/09_aenderungen.md" target="BT-100" id="erwaehnt">
   <data key="d23">erwaehnt</data>
   <data key="d24">Textvorkommen</data>
@@ -38921,6 +39805,10 @@
   <data key="d24">Textvorkommen</data>
 </edge>
 <edge source="docs/09_aenderungen.md" target="W51" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen</data>
+</edge>
+<edge source="docs/09_aenderungen.md" target="W52" id="erwaehnt">
   <data key="d23">erwaehnt</data>
   <data key="d24">Textvorkommen</data>
 </edge>
@@ -41960,6 +42848,82 @@
   <data key="d23">erwaehnt</data>
   <data key="d24">Textvorkommen</data>
 </edge>
+<edge source="docs/26_modelltest_kolibri.md" target="W35" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen</data>
+</edge>
+<edge source="docs/26_modelltest_kolibri.md" target="W48" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen</data>
+</edge>
+<edge source="docs/26_modelltest_kolibri.md" target="W51" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen</data>
+</edge>
+<edge source="docs/26_modelltest_kolibri.md" target="pm/gespraech.sh" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen Pfad</data>
+</edge>
+<edge source="docs/27_prozess_aspice.md" target="B-BAT-001" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen</data>
+</edge>
+<edge source="docs/27_prozess_aspice.md" target="W52" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen</data>
+</edge>
+<edge source="docs/27_prozess_aspice.md" target=".gitignore" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen Pfad</data>
+</edge>
+<edge source="docs/27a_aspice_nachweise.md" target="REQ-D15" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen</data>
+</edge>
+<edge source="docs/27a_aspice_nachweise.md" target="REQ-G01" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen</data>
+</edge>
+<edge source="docs/27a_aspice_nachweise.md" target="REQ-G02" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen</data>
+</edge>
+<edge source="docs/27a_aspice_nachweise.md" target="REQ-P17" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen</data>
+</edge>
+<edge source="docs/27a_aspice_nachweise.md" target="REQ-P18" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen</data>
+</edge>
+<edge source="docs/27a_aspice_nachweise.md" target="REQ-P19" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen</data>
+</edge>
+<edge source="docs/27a_aspice_nachweise.md" target="REQ-P20" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen</data>
+</edge>
+<edge source="docs/27a_aspice_nachweise.md" target="REQ-P21" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen</data>
+</edge>
+<edge source="docs/27a_aspice_nachweise.md" target="docs/08_ki_einsatz_protokoll.md" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen Pfad</data>
+</edge>
+<edge source="docs/28_qs_kriterien.md" target="docs/08_ki_einsatz_protokoll.md" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen Pfad</data>
+</edge>
+<edge source="docs/28_qs_kriterien.md" target="docs/00_dokumentenlenkung.md" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen Pfad</data>
+</edge>
+<edge source="docs/29_ki_werkzeuge.md" target="B-BAT-060" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen</data>
+</edge>
 <edge source="docs/ersatzmodell_einsatz.md" target="T01" id="erwaehnt">
   <data key="d23">erwaehnt</data>
   <data key="d24">Textvorkommen</data>
@@ -43620,6 +44584,10 @@
   <data key="d23">erwaehnt</data>
   <data key="d24">Textvorkommen</data>
 </edge>
+<edge source="ERINNERUNGEN.md" target="B-BAT-060" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen</data>
+</edge>
 <edge source="ERINNERUNGEN.md" target="BT-000" id="erwaehnt">
   <data key="d23">erwaehnt</data>
   <data key="d24">Textvorkommen</data>
@@ -43852,6 +44820,10 @@
   <data key="d23">erwaehnt</data>
   <data key="d24">Textvorkommen</data>
 </edge>
+<edge source="ERINNERUNGEN.md" target="REQ-G01" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen</data>
+</edge>
 <edge source="ERINNERUNGEN.md" target="REQ-P01" id="erwaehnt">
   <data key="d23">erwaehnt</data>
   <data key="d24">Textvorkommen</data>
@@ -43977,6 +44949,10 @@
   <data key="d24">Textvorkommen</data>
 </edge>
 <edge source="ERINNERUNGEN.md" target="W50" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen</data>
+</edge>
+<edge source="ERINNERUNGEN.md" target="W52" id="erwaehnt">
   <data key="d23">erwaehnt</data>
   <data key="d24">Textvorkommen</data>
 </edge>
@@ -44312,7 +45288,19 @@
   <data key="d23">erwaehnt</data>
   <data key="d24">Textvorkommen</data>
 </edge>
-<edge source="praesentation/bausteine/SV1.md" target="sim/mechanik/sv1_stecker_verschraubung/ergebnis.json" id="erwaehnt">
+<edge source="praesentation/bausteine/SV1.md" target="sim/mechanik/sv1_stecker_verschraubung/ergebnis_v02.json" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen Pfad</data>
+</edge>
+<edge source="praesentation/bausteine/SV1.md" target="sim/mechanik/sv1_stecker_verschraubung/ergebnis_v03.json" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen Pfad</data>
+</edge>
+<edge source="praesentation/bausteine/SV1.md" target="sim/mechanik/sv1_stecker_verschraubung/ergebnis_v04.json" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen Pfad</data>
+</edge>
+<edge source="praesentation/bausteine/SV1.md" target="sim/mechanik/sv1_stecker_verschraubung/ERGEBNIS.md" id="erwaehnt">
   <data key="d23">erwaehnt</data>
   <data key="d24">Textvorkommen Pfad</data>
 </edge>
@@ -44321,6 +45309,10 @@
   <data key="d24">Textvorkommen Pfad</data>
 </edge>
 <edge source="praesentation/bausteine/V_Modell.md" target="praesentation/unternehmenspraesentation.pptx" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen Pfad</data>
+</edge>
+<edge source="praesentation/bausteine/W1.md" target="sim/elektrik/w1_kolibri_waechter/offen.png" id="erwaehnt">
   <data key="d23">erwaehnt</data>
   <data key="d24">Textvorkommen Pfad</data>
 </edge>

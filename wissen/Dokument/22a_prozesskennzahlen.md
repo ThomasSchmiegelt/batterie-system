@@ -1,17 +1,17 @@
 ---
 typ: dokument
-nr: ""
-version: ""
-status: ""
+nr: "– (Register klären)"
+version: "0.1"
+status: "Entwurf"
 tags: ["dokument"]
 ---
-# 22a_prozesskennzahlen – Prozesskennzahlen (Zählung)
+# – (Register klären) – Prozesskennzahlen (Zählung)
 
 > KI-generiert, erzeugt aus pm/plan/wissensnetz.json – nicht von Hand bearbeiten
 
 - Datei: `docs/22a_prozesskennzahlen`
-- Version: –
-- Status: –
+- Version: 0.1
+- Status: Entwurf
 - Typ: Projektdokument (Dokumentenlenkung [[Dokument/00_dokumentenlenkung]])
 
 ## Genannte Anforderungen (Textvorkommen)
@@ -76,6 +76,10 @@ tags: ["dokument"]
 - –
 
 ## Inhalt (Kopie aus `docs/22a_prozesskennzahlen.md`)
+
+| Dok.-Nr. | – (Register klären) | Version | 0.1 | Status | Entwurf |
+|---|---|---|---|---|---|
+| Titel | Prozesskennzahlen (Zählung) | Ersteller | Claude Haiku (KI) | Prüfer | – (Mensch offen) |
 
 # Prozesskennzahlen (Zählung)
 

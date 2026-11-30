@@ -15,6 +15,7 @@ Quelle: [[Dokument/BEFUNDE]]
 
 ## Text aus BEFUNDE.md
 
+Status: Altbestand vor ASPICE (2026-11-30), nicht rückwirkend bewertet
 - Montage LFP 1343 Teile, 628,8 kg und NMC 3601 Teile, 480,0 kg: 0 Kollisionen (cad/baukasten/ausgabe/pruefung_<V>.txt).
 - Die Kühlplatte (Wunsch Autor) bleibt unverändert. Kabelschuhe und Kühlmittelfühler bekommen Durchführungen mit wasserfreiem Kragen bzw. sitzen hinter der Plattenlasche. Die Steckerschrauben enden im Deckel (Einnietmutter). Das Typschild ist verschoben. Über dem HV-Eintritt sitzt keine Flanschschraube.
 - DB2 (Sonnet): 7 Datenblattwerte in cad/baukasten/annahmen_datenblatt.json (wird zuletzt gelesen), forschung/datenblaetter_eingearbeitet.md.

@@ -17,6 +17,7 @@ Quelle: [[Dokument/BEFUNDE]]
 
 ## Text aus BEFUNDE.md
 
+Status: Altbestand vor ASPICE (2026-11-30), nicht rückwirkend bewertet
 - PI (qwen, lokal) las Zusammenfassung, Anforderungsübersicht, Verbesserungen und Lehren von Bericht 1.1 als Gutachter (bericht/pi_gutachten_1.1.md) und fand 8 berechtigte Schwächen: zwei Massen ohne Angabe, welche maßgeblich ist; REQ-P16 und REQ-P03 zu großzügig als „erfüllt“ eingestuft (P03 hatte Opus selbst so gesetzt); drei NMC-Verlustwerte; kein Auslegungswert für Δp; keine Gesamtbeurteilung.
 - Alles eingearbeitet als Bericht 1.2. REQ P01–P16: 1 erfüllt, 2 verfehlt, 10 offen, 3 nicht untersucht.
 - Lehre: Das kleine lokale Modell fand als unabhängiger Prüfer Fehler, die bei der Prüfung durch Opus durchgingen. Eine Gutachter-Rolle ohne Werkzeuge gehört vor jede Freigabe.

@@ -1,17 +1,17 @@
 ---
 typ: dokument
-nr: ""
-version: ""
-status: ""
+nr: "– (Register klären)"
+version: "0.1"
+status: "Entwurf"
 tags: ["dokument"]
 ---
-# ersatzmodell_einsatz – Ersatzmodelle (Surrogate): wo und wie sie im Batterieprojekt helfen
+# – (Register klären) – Ersatzmodelle (Surrogate): wo und wie sie im Batterieprojekt helfen
 
 > KI-generiert, erzeugt aus pm/plan/wissensnetz.json – nicht von Hand bearbeiten
 
 - Datei: `docs/ersatzmodell_einsatz`
-- Version: –
-- Status: –
+- Version: 0.1
+- Status: Entwurf
 - Typ: Projektdokument (Dokumentenlenkung [[Dokument/00_dokumentenlenkung]])
 
 ## Genannte Anforderungen (Textvorkommen)
@@ -24,6 +24,10 @@ tags: ["dokument"]
 - [[Vorgang/U1|U1]] – ERWARTUNG Ersatzmodell: Zielgröße, Gültigkeitsbereich, Mindestgüte (z. B. Rangkorrelation)
 
 ## Inhalt (Kopie aus `docs/ersatzmodell_einsatz.md`)
+
+| Dok.-Nr. | – (Register klären) | Version | 0.1 | Status | Entwurf |
+|---|---|---|---|---|---|
+| Titel | Ersatzmodelle (Surrogate): wo und wie sie im Batterieprojekt helfen | Ersteller | Claude Opus (KI) | Prüfer | – (Mensch offen) |
 
 # Ersatzmodelle (Surrogate): wo und wie sie im Batterieprojekt helfen
 

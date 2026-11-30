@@ -1,17 +1,17 @@
 ---
 typ: dokument
-nr: ""
-version: ""
-status: ""
+nr: "– (Register klären)"
+version: "0.1"
+status: "Entwurf"
 tags: ["dokument", "auftrag"]
 ---
-# AUFTRAG_FOERDERUNG – Auftrag an Sonnet: Recherche staatliche Förderung (2026-11-13, von Claude Opus)
+# – (Register klären) – Auftrag an Sonnet: Recherche staatliche Förderung (2026-11-13, von Claude Opus)
 
 > KI-generiert, erzeugt aus pm/plan/wissensnetz.json – nicht von Hand bearbeiten
 
 - Datei: `docs/AUFTRAG_FOERDERUNG`
-- Version: –
-- Status: –
+- Version: 0.1
+- Status: Entwurf
 - Typ: Auftrag an einen Agenten
 
 ## Genannte Anforderungen (Textvorkommen)
@@ -24,6 +24,10 @@ tags: ["dokument", "auftrag"]
 - –
 
 ## Inhalt (Kopie aus `docs/AUFTRAG_FOERDERUNG.md`)
+
+| Dok.-Nr. | – (Register klären) | Version | 0.1 | Status | Entwurf |
+|---|---|---|---|---|---|
+| Titel | Auftrag an Sonnet: Recherche staatliche Förderung (2026-11-13, von Claude Opus) | Ersteller | – | Prüfer | – (Mensch offen) |
 
 # Auftrag an Sonnet: Recherche staatliche Förderung (2026-11-13, von Claude Opus)
 

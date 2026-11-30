@@ -113,6 +113,32 @@ for b in ST:
     notes[f"Bauteil/{i_}"] = (fm("bauteil", art=b.get("art", ""), tags=["bauteil"]) + f"# {i_} – {b['name']}\n\n{KOPF}\n\n"
         f"- Rolle: {b.get('rolle', '–')}\n- Art: {b.get('art') or '–'}\n- Anforderungen: {rq}\n- Eltern: {el}\n\n## Kinder\n{kl}\n\n"
         f"## Merkmale (offen = noch keine entschiedene Akte)\n{mk}\n\n## Entscheidungen\n{es_}\n\n## Stückliste\n{sl_}\n\n## Vorgänge\n{vliste(v['v'])}\n")
+# Zerlegungsbäume (Sonnet 2026-11-30, Auftrag sonnet_zerlegung_obsidian): eine Notiz je Knoten, Bauteil-Notiz bekommt Abschnitt "Zerlegung"
+ZER = D.get("zerlegung", {})
+def zl(bt0, k): return f"[[wissen/Zerlegung/{bt0}/{k['datei']}|{k['name']} ({k['knoten']})]]".replace("\n", " ")
+ZERL_ARTEN = ["normteil", "kaufteil", "bauelement", "einzelteil", "werkstoff", "verbindung", "baugruppe", "unbestimmt"]
+for bt0, zb in ZER.items():
+    zk = {k["id"]: k for k in zb["knoten"]}
+    kid = {}
+    for e_ in zb["kanten"]:
+        if e_["typ"] == "teil_von" and e_["nach"] in zk: kid.setdefault(e_["nach"], []).append(e_["von"])
+    for k in zb["knoten"]:
+        eltern = [zl(bt0, zk[e_["nach"]]) if e_["nach"] in zk else (f"[[wissen/{e_['nach']}|{e_['nach'].split('/')[-1]}]]" if e_["nach"].startswith("Bauteil/") and e_["nach"].split("/")[-1] in STD else e_["nach"])
+                  for e_ in zb["kanten"] if e_["von"] == k["id"] and e_["typ"] == "teil_von"]
+        verb = [zl(bt0, zk[e_["nach"]]) for e_ in zb["kanten"] if e_["von"] == k["id"] and e_["typ"] == "verbindet" and e_["nach"] in zk]
+        ents = [e_["nach"].split("/")[-1] for e_ in zb["kanten"] if e_["von"] == k["id"] and e_["typ"] == "beleg"]
+        gz = [e_["nach"].split("/")[-1] for e_ in zb["kanten"] if e_["von"] == k["id"] and e_["typ"] == "gehoert_zu"]
+        bel = k.get("beleg") or "–"
+        bel_l = ", ".join(f"[[wissen/Entscheidung/{x}|{x}]]" if ex(f"pm/entscheidungen/{x}.md") else x for x in ents) if ents else f"{bel} (Annahme oder Quelle, kein Akten-Link)"
+        felder = "\n".join(f"- {n}: {k[f]}" for n, f in (("Menge", "menge"), ("Einheit", "einheit"), ("Werkstoff", "werkstoff"), ("Norm", "norm"), ("Größe", "groesse"), ("Masse kg", "masse_kg")) if k.get(f) not in (None, ""))
+        kl = "\n".join(f"- {zl(bt0, zk[c_])} ({zk[c_]['art']})" for c_ in kid.get(k["id"], [])) or "- –"
+        vl_ = "\n".join(f"- {x}" for x in verb) or "- –"
+        notes[f"Zerlegung/{bt0}/{k['datei']}"] = (fm("zerlegung", art=k["art"], tags=["zerlegung", k["art"]], teil_von=eltern, verbindet=verb)
+            + f"# {k['name']}\n\n{KOPF}\n\n- Knoten: `{k['knoten']}`\n- Art: {k['art']}\n- Teil von: {', '.join(eltern) or '–'}\n"
+            + (f"- Gehört zu Bauteil: " + ", ".join(f"[[wissen/Bauteil/{x}|{x}]]" if x in STD else x for x in gz) + "\n" if gz else "")
+            + (felder + "\n" if felder else "") + f"\n## Kinder\n{kl}\n\n## Verbindungen\n{vl_}\n\n## Beleg\n- {bel_l}\n")
+    if f"Bauteil/{bt0}" in notes and zb.get("wurzel") in zk:
+        notes[f"Bauteil/{bt0}"] = notes[f"Bauteil/{bt0}"].rstrip("\n") + f"\n\n## Zerlegung\n- Wurzel: {zl(bt0, zk[zb['wurzel']])}\n- Knoten: {len(zb['knoten'])}\n"
 for w, v in wis.items():
     x = v["w"]; z = f"- Prüfung: {x.get('pruefung', '–')}\n"
     z += f"- Ergebnis: [[{x['datei'][:-3]}]]\n" if x.get("datei") and ex(x["datei"]) else (f"- Ergebnis: `forschung/ergebnis/{w}.md` (noch nicht vorhanden)\n")
@@ -403,7 +429,9 @@ def merge(name, upd):
 merge("app.json", {"userIgnoreFilters": []})
 farben = {"Vorgang": 0xE74C3C, "Anforderung": 0x3498DB, "Bauteil": 0xF39C12, "Recherche": 0x2ECC71, "Software": 0x9B59B6, "Befund": 0xE67E22, "Entscheidung": 0x1ABC9C,
           "Teil": 0xF1C40F, "Dokument": 0x7F8C8D, "Bericht": 0x2C3E50, "Baustein": 0xE91E63, "Steckbrief": 0x8E44AD, "Nachweis": 0x16A085}
-merge("graph.json", {"colorGroups": [{"query": f"path:{p}", "color": {"a": 1, "rgb": c}} for p, c in farben.items()]})
+ZF = {"baugruppe": 0x7F7F7F, "unbestimmt": 0xBDBDBD, "normteil": 0x1F77B4, "kaufteil": 0xFF7F0E, "bauelement": 0x2CA02C, "einzelteil": 0x9467BD, "werkstoff": 0x8C564B, "verbindung": 0xD62728}   # wie pm/zerlegung/bild_baum.py
+merge("graph.json", {"colorGroups": [{"query": f"path:{p}", "color": {"a": 1, "rgb": c}} for p, c in farben.items()]
+                     + [{"query": f"tag:#{a_}", "color": {"a": 1, "rgb": c}} for a_, c in ZF.items()]})
 gi = ROOT / ".gitignore"; g = gi.read_text()
 if "wissen/.obsidian/workspace*.json" not in g: gi.write_text(g + ("" if g.endswith("\n") else "\n") + "wissen/.obsidian/workspace*.json\n")
 # Linkprüfung

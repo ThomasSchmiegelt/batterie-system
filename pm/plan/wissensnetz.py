@@ -212,6 +212,36 @@ def lese_teile():
     return json.loads(f.read_text())["positionen"]
 
 
+def lese_zerlegung():
+    """Zerlegungsbäume pm/zerlegung/*/baum.json -> Knoten Typ "Zerlegung" und Kanten teil_von / verbindet / beleg / gehoert_zu.
+    Sonnet 2026-11-30 (Auftrag sonnet_zerlegung_obsidian). Robust gegen Zwischenzustände (fehlende Felder, art unbestimmt)."""
+    out = {}
+    for f in sorted((ROOT / "pm/zerlegung").glob("*/baum.json")):
+        b = json.loads(f.read_text()); wz = b.get("wurzel"); bt0 = f.parent.name
+        kn = {k["id"]: k for k in b.get("knoten", [])}
+        datei, benutzt = {}, set()
+        for i in kn:
+            d = re.sub(r"[^\w.\-]+", "_", i).strip("_") or "knoten"; n = 2; d0 = d
+            while d in benutzt: d = f"{d0}_{n}"; n += 1
+            benutzt.add(d); datei[i] = d
+        zid = lambda i: f"Z:{bt0}:{i}"
+        knoten, kanten = [], []
+        for i, k in kn.items():
+            v = k.get("verbindung") if isinstance(k.get("verbindung"), dict) else {}
+            knoten.append(dict(id=zid(i), knoten=i, datei=datei[i], typ="Zerlegung", name=k.get("name", i), art=k.get("art") or "unbestimmt",
+                               menge=k.get("menge"), einheit=k.get("einheit"), werkstoff=k.get("werkstoff"), norm=k.get("norm"), groesse=k.get("groesse"),
+                               masse_kg=k.get("masse_kg"), beleg=k.get("beleg"), bt=k.get("bt"), verbindung=v))
+            e = k.get("eltern")
+            if e in kn: kanten.append(dict(typ="teil_von", von=zid(i), nach=zid(e)))
+            elif i == wz or not e: kanten.append(dict(typ="teil_von", von=zid(i), nach=f"Bauteil/{bt0}"))
+            for t in (v.get("verbindet") or []):
+                if t in kn: kanten.append(dict(typ="verbindet", von=zid(i), nach=zid(t)))
+            for m in sorted(set(re.findall(r"ENT-\d+", str(k.get("beleg") or "")))): kanten.append(dict(typ="beleg", von=zid(i), nach=f"Entscheidung/{m}"))
+            if k.get("bt"): kanten.append(dict(typ="gehoert_zu", von=zid(i), nach=f"Bauteil/{k['bt']}"))
+        out[bt0] = dict(wurzel=zid(wz) if wz else None, knoten=knoten, kanten=kanten)
+    return out
+
+
 def main():
     teile_alle = lese_teile()
     req = lese_req(); bef = lese_befunde(); ent = lese_ent()
@@ -245,7 +275,7 @@ def main():
     netz = dict(hinweis="KI-generiert (pm/plan/wissensnetz.py). Dauern sind Annahmen.", projektdauer_AT=ende, knoten=knoten, stueckliste=teile_alle,
                 anforderungen_ohne_vorgang=ohne, pruef_fehler=fehler,
                 anforderungen=lese_anf_voll(), dokumente=lese_dokumente(), bericht=lese_bericht(), bausteine=lese_bausteine(),
-                steckbriefe=lese_steckbriefe(), recherche_alle=lese_recherche_alle())
+                steckbriefe=lese_steckbriefe(), recherche_alle=lese_recherche_alle(), zerlegung=lese_zerlegung())
     (HIER / "wissensnetz.json").write_text(json.dumps(netz, ensure_ascii=False, indent=1))
 
     # Anforderungsverfolgung erzeugen (REQ-D03): REQ -> Vorgänge -> Nachweise

@@ -15,6 +15,7 @@ Quelle: [[Dokument/BEFUNDE]]
 
 ## Text aus BEFUNDE.md
 
+Status: Altbestand vor ASPICE (2026-11-30), nicht rückwirkend bewertet
 - Bei t = 5,16 ms brach im Kontakt Zellknoten–Schalen der Zeitschritt auf 1e-12 ms ein, die Energien stiegen auf 1e19. Der Löser meldete trotzdem „NORMAL TERMINATION“, schrieb keine Restart-Datei, und erst der nächste Abschnitt brach ab. Weder Warteschlange noch Auswertung hatten ein Kriterium dafür.
 - Korrektur ERWARTUNG Nachtrag 4: für Fall b Kontaktsteifigkeit Istf = 4, Massenzugabe statt Zeitschrittkollaps (/DT/NODA/CST), Wächter in lauf.sh (Abschnitt > 45 min oder ohne Restart-Datei = FEHLER). Umsetzung Sonnet mit Probelauf bis 8 ms.
 - Lehre: Neben „Erwartung vor dem Ergebnis“ braucht auch die Maschine Abbruchkriterien, sonst verbraucht ein unsinniger Lauf stundenlang Rechenzeit.

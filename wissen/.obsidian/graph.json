@@ -97,6 +97,62 @@
         "a": 1,
         "rgb": 1482885
       }
+    },
+    {
+      "query": "tag:#baugruppe",
+      "color": {
+        "a": 1,
+        "rgb": 8355711
+      }
+    },
+    {
+      "query": "tag:#unbestimmt",
+      "color": {
+        "a": 1,
+        "rgb": 12434877
+      }
+    },
+    {
+      "query": "tag:#normteil",
+      "color": {
+        "a": 1,
+        "rgb": 2062260
+      }
+    },
+    {
+      "query": "tag:#kaufteil",
+      "color": {
+        "a": 1,
+        "rgb": 16744206
+      }
+    },
+    {
+      "query": "tag:#bauelement",
+      "color": {
+        "a": 1,
+        "rgb": 2924588
+      }
+    },
+    {
+      "query": "tag:#einzelteil",
+      "color": {
+        "a": 1,
+        "rgb": 9725885
+      }
+    },
+    {
+      "query": "tag:#werkstoff",
+      "color": {
+        "a": 1,
+        "rgb": 9197131
+      }
+    },
+    {
+      "query": "tag:#verbindung",
+      "color": {
+        "a": 1,
+        "rgb": 14034728
+      }
     }
   ],
   "collapse-display": false,

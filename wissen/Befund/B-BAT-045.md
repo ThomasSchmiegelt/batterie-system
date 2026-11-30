@@ -16,6 +16,7 @@ Quelle: [[Dokument/BEFUNDE]]
 
 ## Text aus BEFUNDE.md
 
+Status: Altbestand vor ASPICE (2026-11-30), nicht rückwirkend bewertet
 Werkzeuge nach BAT-DOC-23 (Sonnet), Vorschläge für Methode, Ebene und Lastfall von Opus (pm/anforderungen.json, Autor offen).
 - `verifikation.py`: von 31 REQ sind 2 verfehlt (P07 Länge 2373 gegen 1950 mm, P09 Spreizung LFP 9,6 K), 1 offen und 28 nicht definiert. 28 Anforderungen haben also kein prüfbares Kriterium. Das bestätigt Lehre L7.
 - Das Lastenheft nennt noch L = 1950 mm (ENT-013). Im Bericht steht 2030 mm (ENT-102), die Vorgabe des Autors erlaubt Längenwachstum. Der Widerspruch muss in der Freigaberunde geklärt werden.

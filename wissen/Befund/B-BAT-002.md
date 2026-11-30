@@ -22,6 +22,7 @@ Quelle: [[Dokument/BEFUNDE]]
 
 ## Text aus BEFUNDE.md
 
+Status: Altbestand vor ASPICE (2026-11-30), nicht rückwirkend bewertet
 - T02, T05, T06, T08 (und W05) meldeten 0 bestätigte Belege. Ursache: PI zitierte wörtlich, aber ohne das Schlüsselwort, z. B. `Zweck: „foxBMS is a free, open …“ (URL)`; pruefe.py erkannte nur `Beleg: „…“ (URL)`.
 - Gefahr: solche Zitate wären ungeprüft in die Ergebnisse gegangen. Behoben: pruefe.py prüft jedes Zitat ≥ 12 Zeichen mit Quellenangabe in Klammern (Skill web-recherche, auch Fusion).
 - Neu geprüft: T05 6/0, T06 4/0, T08 9/0 (vorher 0/0). W05: 0/0 bleibt, PI meldet ehrlich „nicht gefunden“ (die Wikipedia-Seite zum BMS enthält kaum Kennwerte). T02: 0/1, Zitate kursiv mit angehängter Wortzählung, ein Satz ins Deutsche übersetzt → T02 bei R4 neu rechnen.

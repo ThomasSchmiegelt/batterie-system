@@ -15,6 +15,7 @@ Quelle: [[Dokument/BEFUNDE]]
 
 ## Text aus BEFUNDE.md
 
+Status: Altbestand vor ASPICE (2026-11-30), nicht rückwirkend bewertet
 - Elmer, CPU, Bilanz < 0,001 %, Netz 0,017 K. 1C: LFP 30,1 °C/3,0 K, NMC 33,5 °C/4,8 K (Vorgabe erfüllt). 2,1C 20 min: LFP 43,1 °C/10,6 K, NMC Boden 53,6 °C/16,0 K, NMC Mantel 49,9 °C/18,1 K.
 - Verfehlte Erwartung NMC: Opus-Fehler (Filmwiderstand am 16,6-cm²-Boden vergessen, 18 K bei 2,1C). DEUTUNG.md.
 - pvbatch ohne Python-Modul → Blender-Workbench-Render und 3 MP4. VTU (595 MB) nach /home/cae/cae_projekte/batterie/k0_zelle/elmer verschoben (Link).

@@ -1,17 +1,17 @@
 ---
 typ: dokument
-nr: ""
-version: ""
-status: ""
+nr: "– (Register klären)"
+version: "0.1"
+status: "Entwurf"
 tags: ["dokument"]
 ---
-# konzept_werkzeuge_kuehlung_kabel_crash – Konzept: Pre-/Postprocessing, Kühlart, Kabelverlegung, Seitencrash
+# – (Register klären) – Konzept: Pre-/Postprocessing, Kühlart, Kabelverlegung, Seitencrash
 
 > KI-generiert, erzeugt aus pm/plan/wissensnetz.json – nicht von Hand bearbeiten
 
 - Datei: `docs/konzept_werkzeuge_kuehlung_kabel_crash`
-- Version: –
-- Status: –
+- Version: 0.1
+- Status: Entwurf
 - Typ: Projektdokument (Dokumentenlenkung [[Dokument/00_dokumentenlenkung]])
 
 ## Genannte Anforderungen (Textvorkommen)
@@ -27,6 +27,10 @@ tags: ["dokument"]
 - [[Vorgang/L1|L1]] – Kabelverlegung: Weg skizzieren (Sketch-to-Prompt), Prüfskript Biegeradius/Abstand HV-NV/Kühlleitung, FreeCAD-Sweep
 
 ## Inhalt (Kopie aus `docs/konzept_werkzeuge_kuehlung_kabel_crash.md`)
+
+| Dok.-Nr. | – (Register klären) | Version | 0.1 | Status | Entwurf |
+|---|---|---|---|---|---|
+| Titel | Konzept: Pre-/Postprocessing, Kühlart, Kabelverlegung, Seitencrash | Ersteller | Claude Opus (KI) | Prüfer | – (Mensch offen) |
 
 # Konzept: Pre-/Postprocessing, Kühlart, Kabelverlegung, Seitencrash
 

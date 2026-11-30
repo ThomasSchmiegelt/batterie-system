@@ -16,6 +16,7 @@ Quelle: [[Dokument/BEFUNDE]]
 
 ## Text aus BEFUNDE.md
 
+Status: Altbestand vor ASPICE (2026-11-30), nicht rückwirkend bewertet
 - Autor: „ja mach“ (Zellmaße als Akten vorschlagen).
 - LFP [LFP]: Blade-Querschnitt verkürzt, 660 × 90 × 14 mm, 92,4 Ah, 3,2 V, ~1850 g (Annahme: Masse ∝ Ah), Z-gefalteter Einzelstapel mit 38 Kathodenlagen, Gehäuse Aluminium (PET-isoliert), Wand 0,3 mm. Länge ∝ Ah ist **Annahme** (Polzonen vernachlässigt).
 - NMC [NMC]: 4680 Ø 46 × 80 mm, Wickel (tabless), Stahl vernickelt (Quelle: „presumably“), Wand 0,4 mm.

@@ -42,11 +42,13 @@ tags: ["dokument"]
 - [[Befund/B-BAT-047|B-BAT-047]]
 - [[Befund/B-BAT-048|B-BAT-048]]
 - [[Befund/B-BAT-049|B-BAT-049]]
+- [[Befund/B-BAT-061|B-BAT-061]]
 - [[Bauteil/BT-000|BT-000]]
 - [[Bauteil/BT-100|BT-100]]
 - [[Bauteil/BT-220|BT-220]]
 - [[Bauteil/BT-311|BT-311]]
 - [[Bauteil/BT-610|BT-610]]
+- [[Bauteil/BT-710|BT-710]]
 - [[Bauteil/BT-722|BT-722]]
 - [[Bauteil/BT-770|BT-770]]
 - [[Entscheidung/ENT-001|ENT-001]]
@@ -90,6 +92,8 @@ tags: ["dokument"]
 > **KI-generiert.** Entwurf, nicht vom Menschen freigegeben. Testprojekt „KI im Engineering“, kein Produkt.
 
 Eine Zeile je verteiltem Auftrag (CLAUDE.md, Regel 3). Dauer aus `date`, nicht geschätzt.
+
+**Hinweis ab 2026-11-30:** Spalte „Auftrag“ nennt Modell-ID (`docs/29_ki_werkzeuge.md`) und Auftragsdatei (`auftraege/`). Ältere Zeilen bleiben unverändert (Altbestand vor ASPICE).
 
 | Datum Zeit | Agent / Modell | Auftrag | Ergebnisdatei | Geprüft von / wie | Ergebnis der Prüfung | Dauer |
 |---|---|---|---|---|---|---|
@@ -292,4 +296,11 @@ Eine Zeile je verteiltem Auftrag (CLAUDE.md, Regel 3). Dauer aus `date`, nicht g
 | 2026-11-29 | Sonnet 5.5 (Agent) | Video v4, Teilstand: Graph-Versatz-Ursache gefunden (layout.json 716 Knoten, Graphbilder 622 Knoten), Graphbilder neu (video/graph_v4.py), Kamera/Einsatz-Platzierung und Platinenmaske vorbereitet; 3D-Render und Schnitt blockiert (rechnen/STOP seit 2026-11-25, GPU belegt) | video/pruefe_video_v4.py, video/szenen_elektronik3d.py | nicht abgeschlossen; 15 Test-Renders (niedrige Samples) liefen trotz belegter GPU, siehe Rueckmeldung | Entwurf |
 | 2026-11-29 | Sonnet 5.5 (Agent) | Video v4 fertig: Graph neu mit passendem Layout, Einsaetze rechts neben der Bildschirm-BBox (Pack/Platine), Platinenmaske, Schnitt, 8 Standbilder angesehen; Begleittext nachgefuehrt | video/elektronik_nachverfolgung.mp4, /home/cae/cae_projekte/batterie_video/elektronik/pruefung_v4.log | Graph 0,000 px formelgleich (Bildpruefung bis 6,5 px = gleichfarbige Nachbarn), 0 Ueberlappungen in 715 Bildern (Opus-Pruefung offen) | Entwurf |
 | 2026-11-29 | Sonnet 5.5 (Agent) | LinkedIn-Kurzfassung 30 s aus Video v4 (nur vorhandene Graph- und 3D-Bilder, CPU, ohne Kurven/Tabellen/Einsätze, Agentenband und Schlusstafel aus agenten.json), 8 Standbilder angesehen | video/elektronik_linkedin.mp4, video/erzeuge_video_linkedin.py | Opus-Stichprobe offen | offen |
+| 2026-11-30 | claude-sonnet-5-5 (Agent sonnet-umsetzer) | Webrecherche Automotive SPICE 4.1 für Prozesshandbuch (auftraege/2026-11-30_sonnet_aspice_webrecherche.md, nachträglich) | forschung/aspice/RECHERCHE_SONNET.md | Opus Stichprobe SYS.2.BP5 (PAM 4.1) und GL 2.5.5 (VDA-Leitfaden) am PDF | bestätigt | – |
+| 2026-11-30 | claude-sonnet-5-5 (Agent sonnet-umsetzer) | ASPICE-Sofortmaßnahmen M4/M9, M5, M7: Prüfskript, QS-Agent und Kriterien, KI-Werkzeugliste, Auftragsvorlage (Auftragsdatei auftraege/2026-11-30_sonnet_aspice_sofortmassnahmen.md) | pm/aspice/nachweise.py, docs/27a_aspice_nachweise.md, .claude/agents/qs-pruefer.md, docs/28_qs_kriterien.md, docs/29_ki_werkzeuge.md, auftraege/VORLAGE.md | Opus: 27a nach Haiku-Lauf neu erzeugt, B-BAT 59/59 und AEN 23 gegen grep, docs/29 ohne Schlüssel, Freigaben von Opus gesetzt | ok | – |
+| 2026-11-30 | Haiku (claude-haiku-5-5), SYS/MAN Bestandsaufnahme, auftraege/2026-11-30_haiku_ist_prozess.md | Ist-Prozess für ASPICE erfassen | forschung/aspice/IST_PROZESS.md | Opus Stichprobe ENT-Zählung (211 ✔; „entschieden (Mensch)“ 111 statt 114) | ok, kleine Abweichung ohne Folge | – |
+| 2026-11-30 | PI lokal (qwen3.8:27b-mtp-q4_K_M-ctx100k), Thema W52 | ASPICE PAM 4.1, Leitfaden, VDA KI im QM | forschung/ergebnis/W52.md | pruefe.py 6/6, Opus liest Folgerungen | Zitate ok; 2 Folgerungen falsch (SUP.2, MAN.5 im Scope), nicht übernommen | – |
+| 2026-11-30 | Kolibri 1 (Franconia, PI ohne Werkzeuge), SUP.1 Zweitmeinung, forschung/aspice/AUFTRAG_ZWEITMEINUNG.md | Zweitmeinung BAT-DOC-27 v0.1 | forschung/aspice/ZWEITMEINUNG_KOLIBRI.md | Opus am Text beider Dokumente | 2 von 5 Punkten übernommen, docs/27 §8 | – |
+| 2026-11-30 | Haiku (claude-haiku-5-5), SUP.9/10, PA 2.2, auftraege/2026-11-30_haiku_m8_m11.md | Status-Zeilen B-BAT, AEN-Spalten, Dokumentköpfe | BEFUNDE.md, docs/09, 4 docs | Opus: 59/59 Status-Zeilen, AEN-Tabelle; Fußzeilenfehler docs/09 von Opus behoben | ok | – |
+| 2026-11-30 | claude-sonnet-5-5 (sonnet-umsetzer), MEE.2/HWE.2 VER-004, auftraege/2026-11-30_sonnet_zerlegung_stufe0.md | Zerlegung Schaltbox Stufe 0: stufe0.py, pruefe.py, bild_baum.py | pm/zerlegung/BT-710/{teile,beruehrungen,baum,zustand}.json, bilder/ebene_0*.png | Opus: 104 Körper, Generatorzählung, Stichprobe 3 Teile (Dichtung EPDM, 2 Muttern M8), Bild gesehen | ok; Auswahlregel übernommen; Funde → B-BAT-061 | – |
 
