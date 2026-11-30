@@ -15,7 +15,7 @@ tags: ["dokument"]
 - Typ: Projektdokument (Dokumentenlenkung `docs/00_dokumentenlenkung`)
 
 ## Genannte Anforderungen (Textvorkommen)
-- –
+- [[Anforderung/REQ-D13|REQ-D13]]
 
 ## Genannte Entscheidungen, Befunde, Bauteile (Textvorkommen)
 - [[Bauteil/BT-000|BT-000]]
@@ -68,6 +68,7 @@ Dokumentkopf (Nummer, Version, Status, Ersteller, Prüfer), Hinweis „KI-generi
 | BAT-DOC-13 | 13_stueckliste.md | Grobe Stückliste (Baugruppen, Hauptkomponenten), erzeugt von pm/bauteile/stueckliste.py aus Startsatz und Annahmen |
 | BAT-DOC-13 | ../video/STORYBOARD.md | Abschlussvideo |
 | BAT-DOC-13b | ../video/begleittext_wissen.md | Zweites Abschlussvideo „Batterie und Wissensgraph“ (Begleittext; Video abschluss_wissen.mp4, Auftrag video/AUFTRAG_VIDEO_WISSEN.md), freigegeben (Autor 2026-11-23: „das video ist gut“); Zeitraffer 20 s für LinkedIn: video/abschluss_wissen_linkedin.mp4 |
+| BAT-DOC-13c | ../video/begleittext_elektronik.md | Drittes Video „Batterie, Nachverfolgung, Normen, Elektronik“ (REQ-D13; Video elektronik_nachverfolgung.mp4, Auftrag video/AUFTRAG_VIDEO_ELEKTRONIK.md), Entwurf, KI-generiert, Prüfung Opus offen |
 | BAT-DOC-14 | ../praesentation/STORYBOARD.md | Unternehmenspräsentation: Folienplan, Bausteine je Vorgang |
 | BAT-DOC-15 | 15_foerdermoeglichkeiten.md | Recherche staatliche Förderung (KI/Open Source, Batterie, Wasserstoff), privat und KMU, Voraussetzungen |
 | BAT-DOC-16 | 16_ergebnisbilder.md | Ergebnisbilder mit Lesehilfe, erzeugt von pm/plan/bilder.py |
@@ -82,6 +83,8 @@ Dokumentkopf (Nummer, Version, Status, Ersteller, Prüfer), Hinweis „KI-generi
 | BAT-PM-OPT | ../pm/optimierungen.md | Optimierungsliste (erst konservativ, Bewertung Kosten/Sicherheit/Effizienz) |
 | BAT-KR-00 | ../pm/kreativ/METHODE.md | Kreativmethoden mit Paarvergleich (Werkzeug pm/kreativ) |
 | BAT-DOC-25 | 25_loesungen_aus_kreativmethoden.md | Lösungen aus Kreativsitzungen und Opus-Abwägung, mit Zuschreibung und verworfenen Alternativen |
+| BAT-DOC-26 | 26_modelltest_kolibri.md | Modelltest Kolibri 1: Einsatz, Monitoring, Bewertung |
+| BAT-DOC-26b | ../bericht/Bericht_Modelltest_Kolibri-1_Qwen-3.8.md | Neutraler Bericht Modelltest Kolibri 1 und Qwen 3.8 27B, v2.0 (ohne Personen- und Projektdaten), PDF daneben |
 
 ---
 *KI-generiert (Claude Opus, 2026-11-11). Status Entwurf. Freigabe nur durch den Autor.*

@@ -2766,3 +2766,46 @@ Das Cell-to-Pack-Massenverhältnis (Cell to Pack Mass Ratio) ist eine zentrale K
 
 
 Prüfung: 9 Belege bestaetigt, 0 Fehler
+
+## W52
+
+# W52 – Automotive SPICE & KI im Qualitätsmanagement
+
+## Erklärung
+
+Automotive SPICE (Automotive Software Process Improvement and Capability Determination) ist ein Prozess-Referenz- und Bewertungsmodell der Automobilindustrie, das festlegt, welche Entwicklungsprozesse existieren müssen und wie reif diese Prozesse organisiert sein sollten. Das Modell definiert eine Prozessdimension (welche Tätigkeiten: System-Engineering, Software, Hardware, Supply) und eine Fähigkeitsdimension (wie gut: sechs Stufen von 0 „unvollständig" bis 5 „innovativ"). Ein Prozess wird anhand sogenannter Base Practices und Information Items bewertet; daraus leitet ein „Process Capability Level Model" die erreichte Stufe ab (Fähigkeitsstufen). Die praktische Bedeutung: Automobilzulieferer und OEMs nutzen die Bewertung, um die Entwicklungskompetenz von Lieferanten objektiv zu vergleichen – typischerweise werden Stufen 1 bis 3 gefordert. Das vorliegende Paket enthält das offizielle Bewertungsmodell (PAM v4.1, August 2026), die zugehörigen Bewertungsrichtlinien (Blue-Gold-Book) sowie ein VDA-Dokument zur Einbindung künstlicher Intelligenz in Qualitätsmanagementprozesse (8D-Reports, FMEA, Review von Arbeitsprodukten). Für ein Batteriesystem bedeutet das: Die Entwicklungs- und Lieferantenprozesse (BMS-Software, Zell-Integration, Pack-System) sollen nach diesen Kriterien nachweisbar gesteuert sein.
+
+## Kennwerte
+
+| Größe | Wert | Einheit | Beleg |
+|---|---|---|---|
+| Anzahl Fähigkeitsstufen | 6 | Stufen (0–5) | Beleg: "There are six capability levels as listed in Table 3" (file:///home/cae/hermes/batterie/quellen/aspice/Automotive-SPICE-PAM-v41.pdf) |
+| Max. in der Praxis bewertete Stufe | 3 | Level | Beleg: "Most of the assessments in the automotive domain do not address capability levels higher than 3" (file:///home/cae/hermes/batterie/quellen/aspice/ASPICE_BGB_2.1_Yellow-Volume_final-2.pdf) |
+| BGB-Ausgabenummer | 1.0 | – | Beleg: "version 1.0 based on the Process Assessment Model Automotive SPICE® 4.0" (file:///home/cae/hermes/batterie/quellen/aspice/ASPICE_BGB_2.1_Yellow-Volume_final-2.pdf) |
+| PAM-Veröffentlichungsdatum | 2026-08-24 | Datum | Beleg: "Date: 2026-08-24 Status: Released" (file:///home/cae/hermes/batterie/quellen/aspice/Automotive-SPICE-PAM-v41.pdf) |
+| PAM-Stufencharakterisierung | 1+ Attribute/Level | – | Beleg: "A capability level is characterized by one or more process attributes" (file:///home/cae/hermes/batterie/quellen/aspice/Automotive-SPICE-PAM-v41.pdf) |
+| KI-Einsatzzweck (8D) | Freigabe-Unterstützung | – | Beleg: "The aim is to reduce recurring documentation effort and at the same time improve the quality" (file:///home/cae/hermes/batterie/quellen/aspice/vda_ai_in_qm_yellow.pdf) |
+
+## Bedeutung für unser Batteriesystem
+
+- **Elektrik / BMS-Software (Folgerung):** Die Prozesse SWE.1–SWE.3 und SYS.2–SYS.4 decken Anforderungserhebung, Design und Verifikation der BMS-Software ab; eine Zielstufe 2 (Managed) würde bedeuten, dass Work Products kontrolliert und Performance gemanagt werden – relevant für den Lieferanten-Nachweis.
+- **Zusammenbau / Hardware (Folgerung):** Die HWE-Prozesse (HWE.1–HWE.3) und SUP.2 (Supplier Management) beschreiben, wie Zell- und Pack-Integration spezifiziert, eingekauft und verifiziert wird; „Verification measures" umfassen u. a. Simulationen und Messungen – direkt auf thermische und mechanische Validierung des Packs anwendbar.
+- **Sicherheit / Problemmanagement (Folgerung):** SUP.9 (Problem Resolution Management) und MAN.5 (Risk Management) sind im VDA-Scope enthalten; für Batterie-Sicherheitsanforderungen (Thermal Runaway, Isolationswiderstand) ist ein dokumentierter 8D-Ablauf mit Nachweis der Wirksamkeit plausibel erforderlich.
+- **KI im QM (Folgerung):** Das VDA-Dokument beschreibt rule-basierte KI-Agenten, die 8D-Reports und FMEA-Beiträge prüfen; für unser System heißt das: Freigabeprozesse sollen durch KI unterstützt, aber nicht ersetzt werden – die Verantwortung bleibt beim Menschen („release exclusively by humans").
+- **Kühlung / System (Folgerung):** Die BP „Verification measure" nennt explizit „Simulations under real-life conditions" und „Highly accelerated life testing (HALT)" – beides auf die thermische Auslegung des Kühlsystems übertragbar.
+
+## Offene Fragen
+
+1. Welche Ziel-Fähigkeitsstufe (Level) verlangt der jeweilige OEM für die BMS-Software und die Pack-Integration – Level 2 oder Level 3? (BGB: „Most of the assessments … do not address capability levels higher than 3" – aber die Vorgabe je Kunde variiert.)
+2. Wie wird die Stufe 0 („Incomplete process") bei der ersten Bewertung behandelt – wird sie als Nicht-Erreichen gewertet oder separat dokumentiert?
+3. In welchem Umfang darf KI-generierte Dokumentation (z. B. 8D-D2/D3-Texte) als objektiver Beleg (Information Item) in einer ASPICE-Bewertung anerkannt werden?
+4. Welche konkreten Base Practices sind für die thermische und mechanische Verifikation des Batteriepacks im HWE.2/HWE.3-Prozess festgelegt (im Paket nur allgemein erwähnt, nicht detailliert)?
+
+## Auffälliges
+
+- **Widerspruch in der Stufenzahl:** Das PAM v4.1 spricht von *„six capability levels"* (0–5), während das Blue-Gold-Book an einer Stelle *„There are five capability"* (Ausschnitt, Satz abgebrochen) formuliert. Mögliche Erklärung: Das BGB zählt nur die bewertbaren Stufen 1–5, das PAM zählt Level 0 zusätzlich. Die Formulierung ist im BGB-Auszug unvollständig – Klärung im Volltext erforderlich.
+- **Keine expliziten Anweisungen an den Leser** (im Sinne von Prompt-Injection) wurden in den drei Quellen erkannt.
+- **Normativer Wortschatz:** Beide ASPICE-Dokumente verwenden durchgehend „shall" (Pflicht) und „should" (Empfehlung) – für die interne Umsetzung des Batteriesystems ist die Unterscheidung relevant, wird im Paket aber nicht weiter erläutert.
+
+
+Prüfung: 6 Belege bestaetigt, 0 Fehler

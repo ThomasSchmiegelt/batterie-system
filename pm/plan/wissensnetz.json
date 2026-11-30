@@ -5287,6 +5287,36 @@
      "variante": [],
      "status": "?",
      "datei": "pm/entscheidungen/ENT-187.md"
+    },
+    {
+     "id": "ENT-209",
+     "titel": "Frage",
+     "bt": [
+      "BT-321"
+     ],
+     "variante": [],
+     "status": "vorgeschlagen",
+     "datei": "pm/entscheidungen/ENT-209.md"
+    },
+    {
+     "id": "ENT-210",
+     "titel": "Frage",
+     "bt": [
+      "BT-321"
+     ],
+     "variante": [],
+     "status": "vorgeschlagen",
+     "datei": "pm/entscheidungen/ENT-210.md"
+    },
+    {
+     "id": "ENT-211",
+     "titel": "Frage",
+     "bt": [
+      "BT-321"
+     ],
+     "variante": [],
+     "status": "vorgeschlagen",
+     "datei": "pm/entscheidungen/ENT-211.md"
     }
    ],
    "software": [
@@ -5791,6 +5821,36 @@
      "variante": [],
      "status": "?",
      "datei": "pm/entscheidungen/ENT-187.md"
+    },
+    {
+     "id": "ENT-209",
+     "titel": "Frage",
+     "bt": [
+      "BT-321"
+     ],
+     "variante": [],
+     "status": "vorgeschlagen",
+     "datei": "pm/entscheidungen/ENT-209.md"
+    },
+    {
+     "id": "ENT-210",
+     "titel": "Frage",
+     "bt": [
+      "BT-321"
+     ],
+     "variante": [],
+     "status": "vorgeschlagen",
+     "datei": "pm/entscheidungen/ENT-210.md"
+    },
+    {
+     "id": "ENT-211",
+     "titel": "Frage",
+     "bt": [
+      "BT-321"
+     ],
+     "variante": [],
+     "status": "vorgeschlagen",
+     "datei": "pm/entscheidungen/ENT-211.md"
     }
    ],
    "software": [],
@@ -5952,6 +6012,36 @@
      "variante": [],
      "status": "?",
      "datei": "pm/entscheidungen/ENT-187.md"
+    },
+    {
+     "id": "ENT-209",
+     "titel": "Frage",
+     "bt": [
+      "BT-321"
+     ],
+     "variante": [],
+     "status": "vorgeschlagen",
+     "datei": "pm/entscheidungen/ENT-209.md"
+    },
+    {
+     "id": "ENT-210",
+     "titel": "Frage",
+     "bt": [
+      "BT-321"
+     ],
+     "variante": [],
+     "status": "vorgeschlagen",
+     "datei": "pm/entscheidungen/ENT-210.md"
+    },
+    {
+     "id": "ENT-211",
+     "titel": "Frage",
+     "bt": [
+      "BT-321"
+     ],
+     "variante": [],
+     "status": "vorgeschlagen",
+     "datei": "pm/entscheidungen/ENT-211.md"
     }
    ],
    "software": [],
@@ -9425,6 +9515,15 @@
    "auftrag": false
   },
   {
+   "datei": "docs/26_modelltest_kolibri.md",
+   "stem": "26_modelltest_kolibri",
+   "nr": "BAT-DOC-26",
+   "titel": "Modelltest Kolibri 1 (Aleph Alpha) im Projektablauf: Einsatz, Messwerte, Bewertung",
+   "version": "0.1",
+   "status": "Entwurf",
+   "auftrag": false
+  },
+  {
    "datei": "docs/AUFTRAG_FOERDERUNG.md",
    "stem": "AUFTRAG_FOERDERUNG",
    "nr": "",
@@ -10228,10 +10327,13 @@
   {
    "datei": "praesentation/bausteine/SV1.md",
    "stem": "SV1",
-   "titel": "Folienbaustein SV1: Stecker, Steckfreigang, Verschraubung (KI-generiert, Entwurf)",
+   "titel": "Folienbaustein SV1: Stecker, Steckfreigang, Verschraubung (KI-generiert, Entwurf, v0.2 2026-11-25)",
    "ids": [],
    "quellen": [
-    "sim/mechanik/sv1_stecker_verschraubung/ergebnis.json",
+    "sim/mechanik/sv1_stecker_verschraubung/ERGEBNIS.md",
+    "sim/mechanik/sv1_stecker_verschraubung/ergebnis_v02.json",
+    "sim/mechanik/sv1_stecker_verschraubung/ergebnis_v03.json",
+    "sim/mechanik/sv1_stecker_verschraubung/ergebnis_v04.json",
     "sim/mechanik/sv1_stecker_verschraubung/sv1_LFP_schaltbox.png"
    ]
   },
@@ -10242,6 +10344,16 @@
    "ids": [],
    "quellen": [
     "docs/06_verifikationsplan.md"
+   ]
+  },
+  {
+   "datei": "praesentation/bausteine/W1.md",
+   "stem": "W1",
+   "titel": "Folienbaustein W1 – KI-Wächter über eine Rechnung (KI-generiert, Entwurf)",
+   "ids": [],
+   "quellen": [
+    "sim/elektrik/w1_kolibri_waechter/offen.png",
+    "sim/elektrik/w1_kolibri_waechter/status.json"
    ]
   },
   {
@@ -10691,6 +10803,13 @@
    "pruefung": "9 Belege bestaetigt, 0 Fehler",
    "datei": "forschung/ergebnis/W51.md",
    "thema": "Zellanteil an der Packmasse (Cell-to-Pack-Massenverhältnis) je Chemie und Format, Serienbeispiele (OPT-012, REQ-P07 neu ableiten)"
+  },
+  {
+   "id": "W52",
+   "status": "fertig",
+   "pruefung": "6 Belege bestaetigt, 0 Fehler",
+   "datei": "forschung/ergebnis/W52.md",
+   "thema": "Automotive SPICE PAM 4.1 + VDA-Leitfaden + VDA KI im QM: Pflichten zu Rückverfolgbarkeit, Verifikation durch Rechnung/Simulation, Konfiguration, Review, KI-Assistenz (Prozessumbau ASPICE)"
   },
   {
    "id": "T01",

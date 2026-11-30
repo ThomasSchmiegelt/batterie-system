@@ -755,7 +755,7 @@
           "rate": 0
         }
       ],
-      "notes": "Stufe 4 | Status: fertig | REQ: REQ-P15, REQ-P17, REQ-P19, REQ-P20 | Bauteil: BT-300, BT-320, BT-321 | Wissen: W05, W14, T06, P07 | Befunde: B-BAT-002, B-BAT-004, B-BAT-013, B-BAT-045, B-BAT-058 | ENT: ENT-004, ENT-110, ENT-111, ENT-112, ENT-113, ENT-114, ENT-115, ENT-146, ENT-163, ENT-164, ENT-165, ENT-166, ENT-167, ENT-168, ENT-183, ENT-184, ENT-185, ENT-186, ENT-187 | Stückliste: 300.1, 300.2, 300.3, 300.4, 300.6, 600.4, 700.7, 700.10 | Software: foxBMS | Doku: sim/elektrik/e3_platine/ERWARTUNG.md | Ergebnis: sim/elektrik/e3_platine/ERGEBNIS.md ✓",
+      "notes": "Stufe 4 | Status: fertig | REQ: REQ-P15, REQ-P17, REQ-P19, REQ-P20 | Bauteil: BT-300, BT-320, BT-321 | Wissen: W05, W14, T06, P07 | Befunde: B-BAT-002, B-BAT-004, B-BAT-013, B-BAT-045, B-BAT-058 | ENT: ENT-004, ENT-110, ENT-111, ENT-112, ENT-113, ENT-114, ENT-115, ENT-146, ENT-163, ENT-164, ENT-165, ENT-166, ENT-167, ENT-168, ENT-183, ENT-184, ENT-185, ENT-186, ENT-187, ENT-209, ENT-210, ENT-211 | Stückliste: 300.1, 300.2, 300.3, 300.4, 300.6, 600.4, 700.7, 700.10 | Software: foxBMS | Doku: sim/elektrik/e3_platine/ERWARTUNG.md | Ergebnis: sim/elektrik/e3_platine/ERGEBNIS.md ✓",
       "is_start": false,
       "is_end": false
     },
@@ -847,7 +847,7 @@
           "rate": 0
         }
       ],
-      "notes": "Autor 2026-11-24 | Status: fertig | REQ: REQ-D15 | Bauteil: BT-321 | ENT: ENT-163, ENT-164, ENT-165, ENT-166, ENT-167, ENT-168, ENT-183, ENT-184, ENT-185, ENT-186, ENT-187 | Doku: pm/kreativ/METHODE.md, docs/25_loesungen_aus_kreativmethoden.md | Ergebnis: pm/kreativ/KR1/ERGEBNIS.md ✓",
+      "notes": "Autor 2026-11-24 | Status: fertig | REQ: REQ-D15 | Bauteil: BT-321 | ENT: ENT-163, ENT-164, ENT-165, ENT-166, ENT-167, ENT-168, ENT-183, ENT-184, ENT-185, ENT-186, ENT-187, ENT-209, ENT-210, ENT-211 | Doku: pm/kreativ/METHODE.md, docs/25_loesungen_aus_kreativmethoden.md | Ergebnis: pm/kreativ/KR1/ERGEBNIS.md ✓",
       "is_start": false,
       "is_end": false
     },
@@ -875,7 +875,7 @@
           "rate": 0
         }
       ],
-      "notes": "Autor 2026-11-24 | Status: fertig | REQ: REQ-P20, REQ-P15 | Bauteil: BT-321 | ENT: ENT-163, ENT-164, ENT-165, ENT-166, ENT-167, ENT-168, ENT-183, ENT-184, ENT-185, ENT-186, ENT-187 | Doku: sim/elektrik/e3b_platine_waerme/ERWARTUNG.md | Ergebnis: sim/elektrik/e3b_platine_waerme/ERGEBNIS.md ✓",
+      "notes": "Autor 2026-11-24 | Status: fertig | REQ: REQ-P20, REQ-P15 | Bauteil: BT-321 | ENT: ENT-163, ENT-164, ENT-165, ENT-166, ENT-167, ENT-168, ENT-183, ENT-184, ENT-185, ENT-186, ENT-187, ENT-209, ENT-210, ENT-211 | Doku: sim/elektrik/e3b_platine_waerme/ERWARTUNG.md | Ergebnis: sim/elektrik/e3b_platine_waerme/ERGEBNIS.md ✓",
       "is_start": false,
       "is_end": true
     },
