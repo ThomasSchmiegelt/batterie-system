@@ -1,3 +1,7 @@
+| Dok.-Nr. | – (Register klären) | Version | 0.1 | Status | Entwurf |
+|---|---|---|---|---|---|
+| Titel | Konzept: Pre-/Postprocessing, Kühlart, Kabelverlegung, Seitencrash | Ersteller | Claude Opus (KI) | Prüfer | – (Mensch offen) |
+
 # Konzept: Pre-/Postprocessing, Kühlart, Kabelverlegung, Seitencrash
 
 > **KI-generiert** (Claude Opus, 2026-11-12). Status: Entwurf, Vorschlag. Anlass: Nutzer 2026-11-12: „für die Kühlung muss wahrscheinlich auch das Sketch-to-Prompt genutzt werden … wie sieht es mit Kabelverlegung aus? auch sollen Kühlmöglichkeiten betrachtet werden, Luft und Wasser. Geht ein Seitencrash?“

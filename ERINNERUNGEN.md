@@ -2,6 +2,38 @@
 
 KI-generiert (Claude Opus).
 
+## 2026-11-30 – Ablauf an Automotive SPICE 4.1 ausgerichtet (Opus)
+- Auftrag Autor: Ablauf an ASPICE ausrichten, Recherche an Sonnet, Haiku und PI verteilen, danach umgestalten.
+- Recherche:
+  - Sonnet: `forschung/aspice/RECHERCHE_SONNET.md`, 26 Quellen. PAM 4.1 (2026-08-24), Leitfaden, VDA KI im QM liegen nur lokal in `quellen/aspice/`, Weitergabe nicht erlaubt.
+  - PI: W52 mit 6/6 Belegen.
+  - Haiku: Ist-Stand.
+  - Kolibri: Zweitmeinung, davon 2 Punkte übernommen.
+- Neues Handbuch `docs/27_prozess_aspice.md` v0.2 (Entwurf, Freigabe Autor offen):
+  - Zuschnitt: VDA-Basis, SYS, HWE (Elektronik), MEE (Mechanik, Annahme) und Flex-Prozesse
+  - Lückentabelle, Maßnahmen M1–M11, RASIC, Prüfregeln für KI-Ausgaben
+- Umgesetzt:
+  - Prüfskript `pm/aspice/nachweise.py` → `docs/27a`
+  - QS-Agent `qs-pruefer` mit Kriterien `docs/28`
+  - Werkzeugliste `docs/29`
+  - `auftraege/` mit Vorlage
+  - B-BAT mit Status-Zeile, AEN mit Spalten für Auslöser, Genehmigung und Bestätigung
+  - Regeln in CLAUDE.md und AGENTS.md
+  - Baseline `BL-2026-11-30-aspice`
+- **Neue Pflichten:**
+  - jeder Auftrag als Datei mit ASPICE-Prozess
+  - jede neue ERWARTUNG mit VER-ID
+  - QS-Stichprobe je Schleife und vor jedem Release
+  - Tag bei jeder Freigabe oder Abgabe
+- Offen für die nächste Schleife:
+  - M1–M3 Anforderungsebenen REQ-S/P/H/M mit Verifikationsspalte
+  - VER-IDs in den 25 ERWARTUNG-Dateien
+  - REQ-D15 und P17–P21 fehlen in `docs/06`, REQ-G01/G02 fehlen im Lastenheft
+  - erste QS-Stichprobe
+  - Ziele zu den Kennzahlen (M9)
+- Modell: `qwen-gross` fehlt in ollama, `lauf.sh` nutzt jetzt `qwen3.8` (B-BAT-060, AEN-024). Beim Wiederanlauf **beide** STOP-Dateien prüfen (`rechnen/STOP`, `forschung/STOP`).
+- SV1 Nachtrag 6 weiter offen (siehe unten).
+
 ## 2026-11-25 abends – heruntergefahren, weiter Freitag (Opus)
 - Erledigt heute: Kolibri 1 und Qwen 3.8 (Franconia) eingerichtet und gemessen, Bericht `bericht/Bericht_Modelltest_Kolibri-1_Qwen-3.8.pdf` v2.1 (für Außenstehende, Status Entwurf, Freigabe Autor offen). Kolibri-Buchkapitel Versuch 2 (`~/hermes/buch/kapitel/entwurf_kolibri2_14c_fortsetzung.md`, Rohfassung, erfundene Personenangabe „ohne Ingenieursabschluss“ streichen). Video v3 mit Agentenband, CFD/Crash, Steuergeräte am Einbauort. SV1 v0.5: CMU 4×M3, DRC 0, Kollisionen 0/0, STEP mit Bohrungen in abgabe_2026-11-24/.
 - **Offen SV1 Nachtrag 6** (ERWARTUNG.md): Drucksensor verlegen, Außenstecker-Abstände, Innenstecker-Regel; Ziel 0 Freigangsverletzungen (Stand 29 LFP / 26 NMC). Sonnet brach am Nutzungslimit ab; Teilstand als `sim/mechanik/sv1_stecker_verschraubung/n6_teilstand.patch` gesichert, pack_e2d.py auf HEAD zurück. Danach Einbaubilder neu.

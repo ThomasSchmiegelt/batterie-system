@@ -1,0 +1,179 @@
+{
+ "erzeugt": "2026-11-30 14:54",
+ "kennzahlen": {
+  "REQ im Lastenheft (eindeutig)": {
+   "wert": 36,
+   "quelle": "docs/01_lastenheft.md, Zeilen `| REQ-`"
+  },
+  "Zeilen im Verifikationsplan": {
+   "wert": 32,
+   "quelle": "docs/06_verifikationsplan.md, Zeilen `| REQ-`"
+  },
+  "AEN-Zeilen": {
+   "wert": 24,
+   "quelle": "docs/09_aenderungen.md, Zeilen `| AEN-`"
+  },
+  "Zeilen KI-Protokoll": {
+   "wert": 193,
+   "quelle": "docs/08_ki_einsatz_protokoll.md, Zeilen `| 20..-`"
+  },
+  "ENT gesamt": {
+   "wert": 211,
+   "quelle": "pm/entscheidungen/ENT-*.md, Feld status"
+  },
+  "B-BAT gesamt": {
+   "wert": 60,
+   "quelle": "BEFUNDE.md, Überschriften `## B-BAT-`"
+  },
+  "BL-Tags": {
+   "wert": 0,
+   "quelle": "git tag -l 'BL-*'"
+  }
+ },
+ "bewertungen_docs06": {
+  "nachgewiesen": 18,
+  "offen": 9,
+  "blockiert": 1,
+  "verfehlt": 3,
+  "rechnerisch erfüllt (nicht validiert)": 1
+ },
+ "bewertung_mit_annahmezusatz": 7,
+ "req_ohne_zeile_06": [
+  "REQ-D15",
+  "REQ-P17",
+  "REQ-P18",
+  "REQ-P19",
+  "REQ-P20",
+  "REQ-P21"
+ ],
+ "req_06_ohne_bewertung": [],
+ "sim_nur_erwartung": [],
+ "sim_nur_ergebnis": [],
+ "erwartung_ohne_ver": [
+  "sim/chemie/c1_zellmodell",
+  "sim/chemie/c2_kalibrierung",
+  "sim/chemie/varianten_lfp_nmc",
+  "sim/chemie/vergleich_lfp_nmc",
+  "sim/elektrik/e1_querschnitte",
+  "sim/elektrik/e2_elektronik",
+  "sim/elektrik/e3_platine",
+  "sim/elektrik/e3b_platine_waerme",
+  "sim/elektrik/e3c_bms_platine",
+  "sim/elektrik/e3d_fmeda",
+  "sim/elektrik/w1_kolibri_waechter",
+  "sim/geometrie/g1_anordnung",
+  "sim/kuehlung/k0_zelle",
+  "sim/kuehlung/k1_schnellladen",
+  "sim/kuehlung/k2_kuehlplatte",
+  "sim/kuehlung/k3_gesamt",
+  "sim/kuehlung/k5_parallel",
+  "sim/mechanik/l1_leichtbau",
+  "sim/mechanik/m0_gehaeuse",
+  "sim/mechanik/sv1_stecker_verschraubung",
+  "sim/mechanik/x1_seitencrash",
+  "sim/mechanik/x1b_knautschzone",
+  "sim/mechanik/x3_crash_g5",
+  "sim/vergleich_produkte",
+  "sim/verifikation_werkzeuge"
+ ],
+ "ver_ids": [],
+ "bbat_mit_status": [
+  "B-BAT-001",
+  "B-BAT-002",
+  "B-BAT-003",
+  "B-BAT-004",
+  "B-BAT-005",
+  "B-BAT-025",
+  "B-BAT-038",
+  "B-BAT-037",
+  "B-BAT-036",
+  "B-BAT-035",
+  "B-BAT-034",
+  "B-BAT-033",
+  "B-BAT-032",
+  "B-BAT-031",
+  "B-BAT-030",
+  "B-BAT-029",
+  "B-BAT-028",
+  "B-BAT-027",
+  "B-BAT-026",
+  "B-BAT-024",
+  "B-BAT-023",
+  "B-BAT-022",
+  "B-BAT-021",
+  "B-BAT-020",
+  "B-BAT-019",
+  "B-BAT-018",
+  "B-BAT-017",
+  "B-BAT-016",
+  "B-BAT-015",
+  "B-BAT-014",
+  "B-BAT-013",
+  "B-BAT-012",
+  "B-BAT-011",
+  "B-BAT-010",
+  "B-BAT-009",
+  "B-BAT-008",
+  "B-BAT-007",
+  "B-BAT-006",
+  "B-BAT-039",
+  "B-BAT-040",
+  "B-BAT-041",
+  "B-BAT-042",
+  "B-BAT-043",
+  "B-BAT-044",
+  "B-BAT-045",
+  "B-BAT-046",
+  "B-BAT-047",
+  "B-BAT-048",
+  "B-BAT-049",
+  "B-BAT-050",
+  "B-BAT-051",
+  "B-BAT-052",
+  "B-BAT-053",
+  "B-BAT-054",
+  "B-BAT-055",
+  "B-BAT-056",
+  "B-BAT-057",
+  "B-BAT-058",
+  "B-BAT-059",
+  "B-BAT-060"
+ ],
+ "bbat_ohne_status": [],
+ "bbat_offen": [],
+ "aen_spalten": [
+  "Nr",
+  "Datum",
+  "Änderung",
+  "Dokumente",
+  "Grund",
+  "Auslöser (B-BAT/Autor)",
+  "genehmigt von",
+  "Umsetzung bestätigt"
+ ],
+ "aen_neue_spalten": [
+  "Auslöser (B-BAT/Autor)",
+  "genehmigt von",
+  "Umsetzung bestätigt"
+ ],
+ "ent_status": {
+  "entschieden": 174,
+  "ersetzt": 5,
+  "vorgeschlagen": 32
+ },
+ "ent_status_roh": {
+  "entschieden (Autor, Regel aus Moltbot 2026-11-11)": 1,
+  "entschieden (Mensch)": 114,
+  "entschieden (Autor)": 1,
+  "ersetzt durch ENT-153": 1,
+  "ersetzt durch ENT-154": 1,
+  "ersetzt durch ENT-155": 1,
+  "ersetzt durch ENT-144": 1,
+  "entschieden (Opus, delegiert durch Autor 2026-11-23)": 55,
+  "vorgeschlagen": 30,
+  "ersetzt (durch ENT-192)": 1,
+  "entschieden (Opus, delegiert durch Autor 2026-11-24)": 3,
+  "vorgeschlagen (Opus, delegiert durch Autor 2026-11-23)": 2
+ },
+ "tags_BL": []
+}

@@ -12,6 +12,12 @@ KI-generiert (Claude Opus, 2026-11-11). Regeln übernommen aus den Projekten Fus
 7. **Kennzeichnung „KI-generiert“** in jedem Dokument (Titelkasten und Fußzeile).
 8. **Herkunft nennen:** Bei jeder Zelle und jedem Parametersatz steht, woher er kommt (z. B. PyBaMM `Prada2013`, Literatur, eigene Anpassung).
 
+9. **Automotive SPICE (seit 2026-11-30, `docs/27_prozess_aspice.md`):**
+   - Jeder Auftrag nennt seinen ASPICE-Prozess und liegt als Datei in `auftraege/`.
+   - Eine KI gibt ihre eigene Ausgabe nicht frei.
+   - Prüft eine KI eine KI-Ausgabe, stützt sie sich auf Rohdaten, Quelle oder ein zweites Werkzeug, nie auf den Bericht.
+   - Die Zitatprüfung sichert den Wortlaut, nicht die Schlussfolgerung. Deshalb liest Opus die Folgerungen von PI und Kolibri selbst.
+
 ## Sicherheit
 - **PI arbeitet ohne Werkzeuge** (`--no-tools`), solange es keine Sandbox gibt. bwrap ist auf diesem Rechner durch AppArmor gesperrt. Fremde Texte bekommt PI nur als Paket von `paket.py` (Stufe A, keine KI).
 - **Keine Geheimnisse lesen oder ausgeben:** auth.json, credentials/, API-Schlüssel, .env, Passwörter.

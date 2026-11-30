@@ -1,3 +1,7 @@
+| Dok.-Nr. | – (Register klären) | Version | 0.1 | Status | Entwurf |
+|---|---|---|---|---|---|
+| Titel | Ersatzmodelle (Surrogate): wo und wie sie im Batterieprojekt helfen | Ersteller | Claude Opus (KI) | Prüfer | – (Mensch offen) |
+
 # Ersatzmodelle (Surrogate): wo und wie sie im Batterieprojekt helfen
 
 > **KI-generiert** (Claude Opus, 2026-11-12). Status: Entwurf, Einschätzung von Opus, nicht freigegeben.

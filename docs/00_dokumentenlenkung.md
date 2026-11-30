@@ -58,6 +58,10 @@ Dokumentkopf (Nummer, Version, Status, Ersteller, Prüfer), Hinweis „KI-generi
 | BAT-DOC-25 | 25_loesungen_aus_kreativmethoden.md | Lösungen aus Kreativsitzungen und Opus-Abwägung, mit Zuschreibung und verworfenen Alternativen |
 | BAT-DOC-26 | 26_modelltest_kolibri.md | Modelltest Kolibri 1: Einsatz, Monitoring, Bewertung |
 | BAT-DOC-26b | ../bericht/Bericht_Modelltest_Kolibri-1_Qwen-3.8.md | Neutraler Bericht Modelltest Kolibri 1 und Qwen 3.8 27B, v2.0 (ohne Personen- und Projektdaten), PDF daneben |
+| BAT-DOC-27 | 27_prozess_aspice.md | Prozesshandbuch nach Automotive SPICE 4.1: Zuschnitt, Zuordnung, Lücken, Maßnahmen, neuer Ablauf (Entwurf) |
+| BAT-DOC-27a | 27a_aspice_nachweise.md | ASPICE-Nachweise: Waisen, Befunde, Änderungen, Baselines, Kennzahlen (erzeugt von pm/aspice/nachweise.py) |
+| BAT-DOC-28 | 28_qs_kriterien.md | QS-Kriterien Q1–Q9 für die unabhängige Stichprobenprüfung (Agent qs-pruefer, Berichte pm/qs/QS-NNN.md) |
+| BAT-DOC-29 | 29_ki_werkzeuge.md | KI-Werkzeuge und Konfiguration: Modell-ID, Einstellungen, Prüfregel, Änderungen (Aufträge in auftraege/) |
 
 ---
 *KI-generiert (Claude Opus, 2026-11-11). Status Entwurf. Freigabe nur durch den Autor.*

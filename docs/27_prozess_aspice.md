@@ -1,4 +1,4 @@
-| Dok.-Nr. | BAT-DOC-27 | Version | 0.1 | Status | Entwurf |
+| Dok.-Nr. | BAT-DOC-27 | Version | 0.2 | Status | Entwurf |
 |---|---|---|---|---|---|
 | Titel | Prozesshandbuch nach Automotive SPICE 4.1 (Zuschnitt, Zuordnung, Lücken, neuer Ablauf) | Ersteller | Claude Opus (KI) | Prüfer | – (Mensch offen) |
 
@@ -50,7 +50,8 @@ Grundlage ist der empfohlene VDA-Scope [GL 1.3.2]. Er besteht aus einer Basis, m
 | Flex | REU.2 Wiederverwendung | ja | 1 | Zelldatenblätter, PyBaMM-Parametersätze, Bibliotheksbauteile |
 | – | SWE.1–6 | **nein** | – | Es gibt keine BMS-Software im Umfang. Kommt sie dazu, folgt SWE mit eigener Zuordnung. |
 | – | MLE.1–4, SUP.11 | **nein** | – | Das Produkt enthält kein ML. KI wird nur als Werkzeug eingesetzt, das regelt Abschnitt 5. |
-| – | ACQ.4, PIM.3 | nein | – | Kein Lieferant und keine Organisation. PIM.3 wird durch die Rückschau je Schleife ersetzt (`docs/17`). |
+| – | ACQ.4 | nein | – | Kein Lieferant unter Vertrag. |
+| – | PIM.3 | nein | – | Es gibt keine Organisation mit Standardprozess. Die Verbesserung läuft über die Rückschau je Schleife (`docs/17`, Regeln L1–L11) und Anpassungen dieses Handbuchs. |
 
 Der Zielwert liegt bewusst niedrig. Stufe 3 verlangt einen Standardprozess über Projekte hinweg [P41 5.4], den gibt es in einem Einzelprojekt nicht. Eine Ausnahme ohne Begründung ist nicht erlaubt [GL 1.3.2]. Die Begründungen oben sind die dokumentierte Abweichung.
 
@@ -88,7 +89,7 @@ Reihenfolge nach Nutzen. **Sofort** setzt Opus mit Sonnet und Haiku in dieser Si
 | M3 | Architektursicht „Betriebszustände“ (Laden, Fahren, Parken, Crash, Thermal Runaway) als Tabelle mit beteiligten BT und ENT | SYS.3 | Opus, Sonnet (Tabelle) | nächste Schleife |
 | M4 | **Verifikationsmaßnahmen mit ID.** Jede `ERWARTUNG.md` bekommt eine ID VER-NNN, Ebene (SYS.4/SYS.5/HWE.3/HWE.4/MEE.4/MEE.5/VAL.1), Pass/Fail-Kriterium und eine Regel für die erneute Verifikation („neu rechnen, wenn ENT-x oder parameter y sich ändert“). `docs/06` zeigt VER-ID und Ergebnisdatei. | SYS.4/5, HWE.3/4, VAL.1 | Sonnet (Skript `pm/aspice/nachweise.py`) | sofort: Prüfskript; Nachtrag der IDs nächste Schleife |
 | M5 | **Unabhängige QS-Rolle.** Neuer Agent `qs-pruefer`, eine frische Instanz ohne Arbeitsauftrag am Prüfobjekt. Er prüft Stichproben nach QS-Kriterien `docs/28_qs_kriterien.md` und berichtet **direkt an den Autor** in `pm/qs/QS-NNN.md`, nicht an Opus. Eskalation bei Abweichung, die Opus nicht löst: Eintrag in `ERINNERUNGEN.md` oben, Rubrik „Eskalation an Autor“. Eine Stichprobe je Schleife und vor jedem Release. Grenze: dasselbe Modellhaus. Organisatorisch unabhängig ist das nicht. Für ein Einpersonenprojekt verlangt [GL 3.23.2.1] mindestens einen unabhängigen Berichtsweg. | SUP.1 | Opus (Kriterien), Sonnet (Agent) | sofort |
-| M6 | **Baselines und Releases.** Git-Tag `BL-JJJJ-MM-TT-<Anlass>` bei jeder Freigaberunde, Abgabe und Schleifenende. Abgaben heißen `REL-NN` und werden aus einem Tag gebaut. Release Note mit Inhalt, offenen Punkten, Prüfsummen der großen Dateien und **Freigabe des Autors**. Erste Baseline: `BL-2026-11-30-aspice` nach dieser Umstellung. | SUP.8, SPL.2 | Opus | sofort |
+| M6 | **Baselines und Releases.** Git-Tag `BL-JJJJ-MM-TT-<Anlass>` bei jeder Freigaberunde, Abgabe und Schleifenende. Abgaben heißen `REL-NN` und werden aus einem Tag gebaut. **Backup (SUP.8.BP8):** Das Repo liegt zusätzlich auf GitHub. Große Daten in `/home/cae/cae_projekte` werden je Release mit Prüfsumme auf `/mnt/chaostotal` gesichert, eine Wiederherstellung wird einmal je Release stichprobenartig geprüft. Release Note mit Inhalt, offenen Punkten, Prüfsummen der großen Dateien und **Freigabe des Autors**. Erste Baseline: `BL-2026-11-30-aspice` nach dieser Umstellung. | SUP.8, SPL.2 | Opus | sofort |
 | M7 | **KI-Konfiguration.** `docs/29_ki_werkzeuge.md` ist die Werkzeugliste mit Freigabe je Einsatz (Modell, Version/ID, Anbieter, Einstellungen, zulässige Aufgaben, Prüfregel). Jeder Auftrag an Sonnet, Haiku oder PI wird als Datei `auftraege/JJJJ-MM-TT_<agent>_<thema>.md` abgelegt (Prompt = Konfigurationselement). `docs/08` bekommt die Spalten „Modell-ID“ und „Auftrag“. | SUP.8, SUP.1, [GL 2.5.5] | Sonnet (Liste, Vorlage), Opus (Freigabe je Werkzeug) | sofort |
 | M8 | **Befund → Änderung.** B-BAT bekommt die Zeile `Status: offen / analysiert / gelöst (AEN-NNN) / geschlossen (geprüft von …)`. AEN bekommt die Spalten Auslöser (B-BAT/Autor), Auswirkung (`pm.py folgen`), genehmigt von, Umsetzung bestätigt. Alte Einträge: „Altbestand vor ASPICE“, nicht rückwirkend ausgefüllt. | SUP.9, SUP.10 | Haiku (Spalten), Opus (Regel) | sofort |
 | M9 | **Prozessziele und Kennzahlen** (GP 2.1.1, MAN.6) in `docs/12` §ASPICE: zum Beispiel Anteil REQ mit bestandener Verifikation, offene B-BAT älter als 7 Tage, Anteil Akten mit Beleg, Anteil KI-Ergebnisse mit Prüfvermerk. Das Prüfskript (M4) rechnet die Zahlen. | MAN.3, MAN.6 | Opus (Ziele), Sonnet (Zählung) | sofort: Zählung; Ziele nächste Schleife |
@@ -161,7 +162,19 @@ Jeder Pfeil ist eine Verknüpfung im Wissensgraphen. Das Prüfskript `pm/aspice/
 | Git und Commit nach jedem Abschnitt | Baselines als Tags, Releases aus Tags mit Release Note |
 | BEFUNDE, docs/09 | mit Status, Auslöser, Genehmigung, Bestätigung |
 
-## 8 Grenzen dieser Ausrichtung
+## 8 Zweitmeinung Kolibri 1 und Bewertung durch Opus
+Kolibri 1 (Franconia, über PI ohne Werkzeuge) hat in 81 s eine Zweitmeinung zu Fassung 0.1 erstellt, `forschung/aspice/ZWEITMEINUNG_KOLIBRI.md`. Bewertung von Opus:
+
+| Punkt Kolibri | Bewertung | Folge |
+|---|---|---|
+| PIM.3 mit „kein Lieferant“ begründet, das gehört zu ACQ.4 | zutreffend | Zeilen in Abschnitt 2 getrennt |
+| SUP.8.BP8 Backup nicht abgedeckt | zutreffend | in M6 ergänzt |
+| SUP.1 ohne QS-Kriterien und Eskalation | nicht zutreffend. M5 enthält beides, die Kriterien stehen in `docs/28` | – |
+| HWE.4 fehlt | als Lücke schon genannt (Abschnitt 3), M4 deckt sie über die VER-Ebene HWE.4 ab | – |
+| M5: unabhängiger Berichtsweg nicht gegeben | nicht zutreffend. Der QS-Bericht geht direkt an den Autor. Zutreffend bleibt, dass die Unabhängigkeit eingeschränkt ist (Abschnitt 9). | – |
+| M7 streichen, die Werkzeugliste genüge nach [GL 2.5.5] | widerspricht der Quelle. [GL 2.5.5] nennt Prompts ausdrücklich als neue Konfigurationselemente | M7 bleibt. Der Aufwand ist gering, weil der Auftragstext ohnehin geschrieben wird. |
+
+## 9 Grenzen dieser Ausrichtung
 - **Kein Assessment.** Die Einstufung ✔/◐/✘ ist eine Selbsteinschätzung der KI. Ein Assessment können nur intacs-zertifizierte Assessoren durchführen.
 - **Mechanical SPICE 2.1** ist nur über Sekundärquellen erfasst, das Original liegt bei intacs hinter einem Login. Die MEE-Zuordnung ist eine **Annahme**.
 - **ISO 26262-8 (Werkzeugvertrauen) und ISO/SAE 21434** wurden nicht im Original gelesen (kostenpflichtig). Für KI-Werkzeuge wird deshalb kein Tool Confidence Level festgelegt, sondern die Prüfung jeder Ausgabe nach 5.2 verlangt. Ein TCL ist ein offener Punkt für einen sicherheitsrelevanten Einsatz.

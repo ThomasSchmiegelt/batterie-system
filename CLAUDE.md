@@ -37,6 +37,29 @@ Regeln zur Verteilung:
 5. **Warten auf eine Rechnung** übernimmt ein Hintergrundbefehl, der sich selbst meldet. Kein Abfragen in Schleife.
 6. **Zurück an Opus geht**, was eine neue Annahme, eine verfehlte Erwartung, einen Widerspruch oder eine Grenzwertfrage enthält.
 
+## Prozess nach Automotive SPICE 4.1 (Autor 2026-11-30, BAT-DOC-27)
+Vorgabe des Autors: „ich möchte, das der ablauf an automotive spice ausgerichtet wird.“ Zuschnitt, Zuordnung und Maßnahmen stehen in `docs/27_prozess_aspice.md`. Die Nachweise prüft `python3 pm/aspice/nachweise.py`, es erzeugt `docs/27a`. Zusätzlich zu den Regeln oben gilt:
+1. **Ebene nennen:** Jede Arbeit gehört zu einem ASPICE-Prozess.
+   - System: SYS.1–5
+   - Elektronik: HWE.1–4
+   - Mechanik: MEE.1–5 (Annahme)
+   - Unterstützung: SUP.1/8/9/10
+   - Management: MAN.3/5/6
+   - Release: SPL.2
+   - Validierung: VAL.1
+
+   Der Auftrag und die Zeile in `docs/08` nennen den Prozess.
+2. **Auftrag als Datei:** Jeder Auftrag an Sonnet, Haiku, PI oder Kolibri wird vor dem Start als Datei abgelegt, `auftraege/JJJJ-MM-TT_<agent>_<thema>.md` nach `auftraege/VORLAGE.md`. Prompts sind Konfigurationselemente (SUP.8). Die Modelle stehen mit exakter ID in `docs/29_ki_werkzeuge.md`. Ein Modellwechsel bekommt dort einen Eintrag und eine AEN-Zeile.
+3. **Verifikation mit ID:** Jede neue `ERWARTUNG.md` trägt Folgendes:
+   - eine ID `VER-NNN` und die Ebene (SYS.4/SYS.5/HWE.3/HWE.4/MEE.4/MEE.5/VAL.1)
+   - ein Pass/Fail-Kriterium
+   - die Regel, wann neu verifiziert wird
+
+   `ERGEBNIS.md` verweist auf die VER-ID.
+4. **Befund → Änderung:** Neue Einträge in `BEFUNDE.md` tragen `Status:`. Neue Zeilen in `docs/09` tragen Auslöser, Genehmigung vor der Umsetzung und Bestätigung nach der Umsetzung. Die Auswirkung ermittelt `pm.py folgen`.
+5. **Unabhängige QS:** Der Agent `qs-pruefer` prüft Stichproben nach `docs/28_qs_kriterien.md`, einmal je Schleife und vor jedem Release. Er berichtet direkt an den Autor in `pm/qs/`. Opus beauftragt ihn, ändert seine Befunde aber nicht. Delegierte Freigaben durch Opus sind immer Teil der Stichprobe.
+6. **Baseline und Release:** Bei jeder Freigaberunde, jeder Abgabe und jedem Schleifenende setzt Opus den Git-Tag `BL-JJJJ-MM-TT-<anlass>`. Abgaben heißen `REL-NN`. Sie werden aus einem Tag gebaut, mit Release Note und Prüfsummen. Freigeben darf nur der Autor.
+
 ## Projektmanagement (BAT-DOC-12)
 - Jede Auslegungsentscheidung: `python3 pm/pm.py neu "Titel" BT-xxx merkmal`, Akte ausfüllen, Status „vorgeschlagen“, dem Autor vorlegen. Danach `pm.py pruefe`, `register`, `parameter`.
 - CAD-Skripte lesen Maße **nur** aus `pm/bauteile/parameter.json`. Kein Maß im Code ohne Akte.

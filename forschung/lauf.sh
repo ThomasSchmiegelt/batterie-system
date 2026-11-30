@@ -9,7 +9,7 @@
 # sähe PI mit Lese-Werkzeug das ganze Home (auth.json). So kann das Modell nur antworten.
 # Pausieren: ~/bin/rechnung pause (Scope hermes-batterie-recherche). Abbruch: touch STOP. Fertige Themen werden übersprungen.
 # Dauer: je Thema ca. 1 min Stufe A, 3-8 min Stufe B (qwen-gross, GPU; nicht gleichzeitig mit GX auf der GPU).
-cd "$(dirname "$0")"; ART="${1:-alle}"; NUR="${2:-}"; MODELL="${MODELL:-qwen-gross:latest}"
+cd "$(dirname "$0")"; ART="${1:-alle}"; NUR="${2:-}"; MODELL="${MODELL:-qwen3.8:27b-mtp-q4_K_M-ctx100k}"   # bis 2026-11-30 qwen-gross (Qwen 3.5 27B, aus ollama entfernt), AEN-024
 S=~/.hermes/skills/cae/patent-recherche; W=~/.hermes/skills/cae/web-recherche; mkdir -p pakete ergebnis
 log() { echo "$(date '+%F %T') $*" | tee -a verlauf.log; }
 sammeln() {   # Zwischenstand: Sammeldateien nach JEDEM Thema neu schreiben (Nutzer 2026-11-12: „denk daran das pi zwischenspeichert“)

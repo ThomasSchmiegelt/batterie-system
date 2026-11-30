@@ -1,3 +1,7 @@
+| Dok.-Nr. | – (Register klären) | Version | 0.1 | Status | Entwurf |
+|---|---|---|---|---|---|
+| Titel | Auftrag an Sonnet: Recherche staatliche Förderung (2026-11-13, von Claude Opus) | Ersteller | – | Prüfer | – (Mensch offen) |
+
 # Auftrag an Sonnet: Recherche staatliche Förderung (2026-11-13, von Claude Opus)
 
 KI-generiert. Anforderung des Autors (2026-11-13): „Staatliche Fördermöglichkeiten im Bereich KI und Open Source, Batterietechnik, Wasserstoff. Natürlich für das Batterieprojekt. Auch die Frage, was müssten wir/ich tun, um Fördergelder abzugreifen. Welche Voraussetzungen gibt es. Bitte einmal für Privat und einmal für ein KMU.“

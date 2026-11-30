@@ -1,3 +1,7 @@
+| Dok.-Nr. | – (Register klären) | Version | 0.1 | Status | Entwurf |
+|---|---|---|---|---|---|
+| Titel | Prozesskennzahlen (Zählung) | Ersteller | Claude Haiku (KI) | Prüfer | – (Mensch offen) |
+
 # Prozesskennzahlen (Zählung)
 
 KI-generiert (Claude Haiku, 2026-11-23), Entwurf, Zählung für BAT-DOC-22 QN4.
