@@ -744,6 +744,37 @@
    }
   },
   {
+   "pos": "400.4",
+   "bt": "BT-430",
+   "benennung": "HV-Leitung Zweige in der Schaltbox (Vorlade 4 mm², 40 A 10 mm²)",
+   "art": "K",
+   "werkstoff": "Cu (Leiter, Isolierung ohne Wert)",
+   "bemerkung": "",
+   "quelle": "VER-006 ERWARTUNG_UMORDNUNG §6, CAD verbinder.schaltbox_leitung",
+   "menge_NMC": 6,
+   "masse_ges_kg": 0.1,
+   "masse_je_kg": 0.0167,
+   "masse_quelle": "CAD-Volumen x Dichte (Länge x A_CAD x Dichte Cu)",
+   "geometrie": {
+    "generator": "verbinder.schaltbox_leitung",
+    "detailstufe": "F",
+    "lage": "Schaltbox, Zweige, Radius >= 5 D, Kabelschuhe M8",
+    "farbe": "hv_orange"
+   },
+   "akten": [
+    "ENT-216"
+   ],
+   "kosten_je_eur": null,
+   "kosten_ges_eur": null,
+   "baugruppe": "BT-400",
+   "bt_name": "HV-Hauptleitung",
+   "hinweis_opus": "Neu VER-006 (Sonnet): Stückzahl und Masse aus CAD; Werte Entwurf",
+   "hersteller_typ": null,
+   "datenblatt": [],
+   "preis": null,
+   "menge_quelle": "CAD"
+  },
+  {
    "pos": "440.1",
    "bt": "BT-440",
    "benennung": "Plus-/Minus-Anschlusslasche (Pol)",

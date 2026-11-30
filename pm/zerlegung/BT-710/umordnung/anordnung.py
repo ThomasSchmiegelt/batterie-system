@@ -54,12 +54,12 @@ def kabel_laenge(st, Tm=None):
         A, B = Tm[na], Tm[nb]; d = abs(A["pos"][0] - B["pos"][0]) + abs(A["pos"][1] - B["pos"][1]); je.append(d); tot += d
     return tot, je
 
-W_KABEL, W_SHUNT = 1.0, 1.0
+W_KABEL, W_SHUNT = float(os.environ.get("W_KABEL", "1.0")), 1.0
 _alt_energie = s.energie
 def energie(st, voll_ausgabe=False):
     r = _alt_energie(st, voll_ausgabe); Tm = s.terminals(st); kl, _ = kabel_laenge(st, Tm)
     sh, bm = st["pos"]["Shunt"], st["pos"]["BMS_Platine"]; dsb = abs(sh[0] - bm[0]) + abs(sh[1] - bm[1])
-    zus = W_KABEL * kl + 1e4 * max(0.0, kl - 900.0) + W_SHUNT * dsb
+    zus = W_KABEL * kl + 3e3 * max(0.0, kl - 1150.0) + W_SHUNT * dsb + 5e5 * s.layout_verletzung(st)
     if voll_ausgabe:
         E, m = r; m["kabel_mm"] = kl; return E + zus, m
     return r + zus
@@ -150,7 +150,7 @@ def bild(st, datei, titel_zusatz=""):
     return E, m
 
 if __name__ == "__main__" and sys.argv[1] == "bild":
-    d = json.load(open(HIER / sys.argv[2])); bild(d["zustand"], sys.argv[3])
+    d = json.load(open(HIER / sys.argv[2])); bild(d.get("zustand", d), sys.argv[3])
 
 # ---------------------------------------------------------------- Befestigung (Regel 8) und Ausgabe
 FL_LASCHE = (20.0, 9.0, 2.0)          # wie A_g54_schuetz_fusslasche_mm (Breite, Tiefe, Dicke); Annahme für alle Geräte (A_g7_geraet_fusslasche_mm)
@@ -227,4 +227,4 @@ s.NAMEBAR_ALT = [f"{x}>{y}" for x, y in [S12[i] for i in range(len(S12))]]
 s.NAMEBAR_ALT = [f"{S12[i][0]}>{S12[i][1]}" for i in HAUPT]
 
 if __name__ == "__main__" and sys.argv[1] == "ausgabe":
-    d = json.load(open(HIER / sys.argv[2])); ausgabe(d["zustand"], sys.argv[2], sys.argv[3] if len(sys.argv) > 3 else "anordnung")
+    d = json.load(open(HIER / sys.argv[2])); ausgabe(d.get("zustand", d), sys.argv[2], sys.argv[3] if len(sys.argv) > 3 else "anordnung")

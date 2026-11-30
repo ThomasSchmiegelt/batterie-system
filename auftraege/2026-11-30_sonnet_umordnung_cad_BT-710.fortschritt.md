@@ -5,3 +5,10 @@
 - FEHLT: kaufteile.py/elektronik.py Laschen+Schrauben einbinden (lasche_form), Stückliste Pos 400.4 (6 Kabel), struktur.json BT-710 anordnung, ENT-Akte, ENT-215 abgelehnt, Montage LFP/NMC, Regress, fertigbarkeit, stand_umgeordnet.json.
 - 19:58 lauf2 Seeds 301-308 gestartet (Start = beste Läufe, T0 1500, 300 s), Ziel lv=0
 - 19:59 kaufteile/elektronik: Laschen+M5 Linsenkopf generisch eingebunden (BMS: 4 Schrauben an Abstandsbolzen)
+- 20:02 Zusatz Opus: fertige Ergebnisse mit pm/lager/lager.py <datei> umordnung_cad "<hinweis>" --warte 30 ablegen (PNG zusätzlich --beschreibe)
+- 20:04 lauf2 Seeds 401-408 (Start start2.json: BMS korrigiert), 150 s
+- 20:07 lauf2 Seeds 501-508 (start3.json: BMS/HS-/Schmelz/Vorlade/Gas von Hand verschoben), 150 s; lv blieb vorher 16 (BMS am Rand, Schmelz-HS- 7,8 mm)
+- 20:15 Ursache lv/stat: Plus-Schiene 3 (y 106-131) überlappt HS- (Körper y>=128) wenn x überlappt -> HS+ x=55, HS- x>=185 (start6.json), Seeds 701-708
+- 20:19 start8.json (von Hand): 0 Kreuzungen, 1 Ebene, lv 0, stat 0, Schiene 802 mm, Kabel Luftlinie 1468 mm (>1200). Seeds 801-808 (T0 250) versuchen Kabel zu kürzen. BMS gedreht (rot 1) unten rechts, Schmelz horizontal oben
+- 20:23 Energie: lv-Gewicht +5e5, Kabelschwelle 1150; Seeds 901-908
+- 20:26 start8 hält lv 0 (Kabel 1468). Seeds 1001-1008 mit W_KABEL 6, T0 2500, 240 s

@@ -318,7 +318,7 @@ def lege_schienen(st, env=None, durchgaenge=2):
     for dg in range(durchgaenge):
         for i in range(NB):
             P, nl = cand[i]
-            if len(P) == 0: routen[i] = None; statmap[i] = 1; continue
+            if len(P) == 0: routen[i] = None; statmap[i] = 5; continue   # keine Route: schwerer Verstoß (Zählwert 5)
             plat = [(j, routen[j]) for j in range(NB) if routen[j] is not None and j != i]
             cost, stat, cross, conf, length = eval_kand(P, nl, env, i, plat); b = int(np.argmin(cost))
             pts = [tuple(q) for q in P[b][: nl[b] + 1]]; routen[i] = voll(pts, Tm[SCHIENEN[i][0]], Tm[SCHIENEN[i][1]]); statmap[i] = int(stat[b])
@@ -329,7 +329,7 @@ def energie(st, voll_ausgabe=False):
     env = Umgebung(st); lv = layout_verletzung(st); routen, stat, statmap = lege_schienen(st, env)
     cr, co, ov, dm, kp = alle_paare(routen); k, farbe = faerbung(co)
     laenge = sum(polylaenge(r) for r in routen if r); area = st["L"] * st["B"]
-    E = 1e6 * stat + 5e3 * lv + 2e4 * len(cr) + 6e3 * max(0, k - 1) + 3e4 * max(0, k - 2) + 300 * len(co) + laenge + W_AREA * area
+    E = 1e6 * stat + 3e4 * lv + 2e4 * len(cr) + 6e3 * max(0, k - 1) + 3e4 * max(0, k - 2) + 300 * len(co) + laenge + W_AREA * area
     if not voll_ausgabe: return E
     return E, dict(routen=routen, stat=stat, statmap=statmap, lv=lv, cr=cr, co=co, ov=ov, dm=dm, kp=kp, ebenen=k, farbe=farbe, laenge=laenge, area=area)
 
@@ -384,6 +384,140 @@ def lauf(seed, sekunden, lmax, start):
     json.dump(ausg, open(HIER / f"lauf_{seed}.json", "w"), indent=1)
     print(seed, start, n, "Kreuz", len(m["cr"]), "Konf", len(m["co"]), "Ebenen", m["ebenen"], "Laenge", round(m["laenge"]), "Fl", m["area"], "stat", m["stat"], "lv", round(m["lv"], 1), "E", round(E))
 
+
+# ---------------------------------------------------------------- Ausgabe: modell.json, Bilder, Auswahl
+def modell():
+    h = heute_zustand(); Tm = terminals(h); sl, yend = stecker_lage(h)
+    geraete_j = {}
+    for n, d in G.items():
+        geraete_j[n] = dict(bt=d["bt"], lx_ly_lz_mm=list(d["l"]), fussabdruck_lokal_mm=list(d["fuss_lokal"]), klasse=d["klasse"],
+                            klemmen_lokal=[dict(name=k[0], x=k[1], y=k[2], z=k[3], richtung=list(k[4])) for k in d["klemmen"]])
+    ver = [dict(nr=i + 1, name=NAMEBAR[i], von=SCHIENEN[i][0], nach=SCHIENEN[i][1], potential=POT[i], komponente=COMP[i]) for i in range(NB)]
+    ln_heute = [polylaenge(r) for r in heutige_routen(h)]
+    ausg = dict(hinweis="KI-generiert (Claude Sonnet 5.5, suche.py modell), Entwurf. Abgeleitet aus cad/baukasten/teile/schaltbox.py (_geraete, _layout, SCHIENEN) und annahmen*.json, nur gelesen.",
+                datum=time.strftime("%Y-%m-%d %H:%M"), variante="LFP", koordinaten="Box-Außenecke vorn-links = (0,0), x nach hinten, y quer, mm; Stecker vor der Box bei x < 0",
+                geraete=geraete_j, verbindungen=ver,
+                stecker={n: dict(laenge_x=v[0], breite_y=v[1], hoehe=v[2], klemmen=(["plus", "minus"] if n != "NV" else []), klemme_dy=v[1] / 4 if n != "NV" else None,
+                                 klemmrichtung="+x (in die Box)", pad_x_vor_boxfront=-(FL + GAP) + E_PAD) for n, v in STECKER.items()},
+                stecker_heute=dict(reihenfolge=h["stecker"], ys_mm=h["ys"], lage={n: dict(ys=v["ys"], mitte_y=v["cy"]) for n, v in sl.items()}),
+                hv_eingaenge=dict(plus=dict(wand="y min", pad_y=WD + DPAL, x_heute=h["hv_x"]["plus"], richtung="+y"), minus=dict(wand="y max", pad_y_von_oben=WD + DPAL, x_heute=h["hv_x"]["minus"], richtung="-y"),
+                                  quelle="verbinder._kabel: Pad = Wand + A_e2_box_wand_mm + A_g54_kabelschuh_box_abstand_mm"),
+                box_heute=dict(aussen_L_mm=h["L"], aussen_B_mm=h["B"], innen_L_mm=h["L"] - 2 * WD, innen_B_mm=h["B"] - 2 * WD, flaeche_aussen_mm2=h["L"] * h["B"], wand_mm=WD, rand_gerat_zu_aussen_mm=RM,
+                               teilabstand_mm=GAP, schienengasse_mm=GASSE, freiraum_oben_mm=FREI, flansch_mm=FL,
+                               innenhoehe_ohne_HV_eintritt_mm=max(d["l"][2] for d in G.values()) + FREI, hinweis_hoehe="Innenhöhe im CAD kann durch HV-Eintrittshöhe (zin) größer sein; ergebnis_LFP.json"),
+                schiene=dict(breite_mm=W, dicke_mm=T, pad_abstand_mm=E_PAD, luftstrecke_mm=LUFT, radius_innen_mm=RB, radius_klein_mm=RK, lend_R45_mm=LEND_B, lmid_R45_mm=LMID_B, lend_R3_mm=LEND, lmid_R3_mm=LMID),
+                heute_anordnung={n: dict(mitte=list(h["pos"][n]), drehung_grad=90 * h["rot"][n]) for n in G},
+                heute_schienenlaenge_mm=dict(zip(NAMEBAR, [round(x, 1) for x in ln_heute]), summe=round(sum(ln_heute), 1)),
+                regeln="ERWARTUNG_UMORDNUNG.md §2, Umsetzung siehe suche.py Kopf")
+    json.dump(ausg, open(HIER / "modell.json", "w"), indent=1, ensure_ascii=False)
+    print("modell.json geschrieben")
+
+import matplotlib; matplotlib.use("Agg")
+import matplotlib.pyplot as plt
+from matplotlib.patches import Rectangle, Circle
+FARB = dict(plus="#c0392b", minus="#1f5fa8", zwischen="#e08a00")
+def zeichne(st, routen, cr, kp, farbe, ebenen, titel, datei, ziel, zusatz=""):
+    fig, ax = plt.subplots(figsize=(15, 9.6), dpi=110)
+    L, B = st["L"], st["B"]
+    ax.add_patch(Rectangle((0, 0), L, B, fill=False, ec="#222", lw=2.2, ls="--")); ax.add_patch(Rectangle((WD, WD), L - 2 * WD, B - 2 * WD, fill=False, ec="#666", lw=0.8))
+    ax.add_patch(Rectangle((WD + LUFT, WD + LUFT), L - 2 * WD - 2 * LUFT, B - 2 * WD - 2 * LUFT, fill=False, ec="#999", lw=0.6, ls=":"))
+    ax.text(L - 6, B - 4, "Wand + 10 mm Luftstrecke (gepunktet)", ha="right", va="top", fontsize=7, color="#777")
+    sl, _ = stecker_lage(st)
+    for n, s in sl.items():
+        ax.add_patch(Rectangle((-FL - GAP - s["sl"], s["ys"]), s["sl"], s["sb"], fc="#dfe6ee", ec="#445", lw=1)); ax.text(-FL - GAP - s["sl"] / 2, s["cy"], n, ha="center", va="center", fontsize=8)
+    r = geraete_rechtecke(st)
+    for n, b in r.items():
+        col = "#d8efd8" if G[n]["klasse"] == "messung" else "#eceff4"
+        ax.add_patch(Rectangle((b[0], b[1]), b[2] - b[0], b[3] - b[1], fc=col, ec="#333", lw=1.2, zorder=1))
+        ax.text((b[0] + b[2]) / 2, (b[1] + b[3]) / 2, n.replace("_", "\n"), ha="center", va="center", fontsize=7, zorder=5)
+    Tm = terminals(st)
+    for i, rt in enumerate(routen):
+        if not rt: continue
+        c = FARB[POT[i]]; lw_ = W * 72 / 110 / 25.4 * 0.0 + 0
+        for b in segkisten(rt):
+            f = fp(b); ax.add_patch(Rectangle((f[0], f[1]), f[2] - f[0], f[3] - f[1], fc=c, ec="none", alpha=0.20 + 0.08 * farbe.get(i, 0), zorder=2))
+        xs, ys = zip(*rt); ax.plot(xs, ys, color=c, lw=2.2, ls=["-", "--", ":", "-.", (0, (1, 3))][min(farbe.get(i, 0), 4)], zorder=3)
+        ax.text(rt[0][0], rt[0][1], str(i + 1), fontsize=8, color="white", ha="center", va="center", zorder=6, bbox=dict(boxstyle="circle,pad=0.2", fc=c, ec="none"))
+    for k, t in Tm.items():
+        pd = t["pad"]; ax.add_patch(Rectangle((pd[0], pd[1]), pd[2] - pd[0], pd[3] - pd[1], fill=False, ec="#555", lw=0.6, ls=(0, (2, 2)), zorder=4))
+    for (i, j), pts in kp.items():
+        for q in pts: ax.add_patch(Circle(q, 9, fill=False, ec="#d4007a", lw=2.4, zorder=7))
+    ax.set_xlim(-FL - GAP - 100, L + 15); ax.set_ylim(B + 15, -15); ax.set_aspect("equal")
+    ax.set_xlabel("x in mm (nach hinten; vorn = Stecker links)"); ax.set_ylabel("y in mm (Plus-Wand oben, Minus-Wand unten)")
+    ax.set_title(titel, fontsize=11, loc="left")
+    handles = [plt.Line2D([], [], color=FARB["plus"], lw=3, label="Schiene Plus"), plt.Line2D([], [], color=FARB["minus"], lw=3, label="Schiene Minus"), plt.Line2D([], [], color=FARB["zwischen"], lw=3, label="Zwischenpotential (Vorladung)"),
+               plt.Line2D([], [], marker="o", mfc="none", mec="#d4007a", mew=2, ls="", ms=11, label="Kreuzung (Mittellinien schneiden sich)"), plt.Line2D([], [], color="#555", ls=(0, (2, 2)), label="Schraubpad (Werkzeug frei)")]
+    ax.legend(handles=handles, loc="lower left", fontsize=8, framealpha=0.9)
+    ax.text(1.0, 0.0, ziel, transform=ax.transAxes, ha="right", va="bottom", fontsize=8, family="monospace", bbox=dict(fc="#fff8dc", ec="#aa8", boxstyle="round,pad=0.4"))
+    fig.text(0.01, 0.005, "Lesehilfe: Draufsicht auf die Schaltbox. Grau = Geräte, Linien = Stromschienen (Zahl = Verbindung 1 bis 12, Linienart = Ebene), helle Streifen = Schienenbreite 25 mm. "
+             "Rosa Kreis = zwei Schienen kreuzen sich. Ziel: keine Kreise. " + zusatz + "   KI-generiert (Claude Sonnet 5.5), Entwurf, 2026-11-30.", fontsize=7, color="#444", wrap=True)
+    fig.tight_layout(rect=(0, 0.03, 1, 1)); fig.savefig(HIER / datei); plt.close(fig)
+
+def ziel_text(laenge_heute, flaeche_heute):
+    return ("Zielband (ERWARTUNG_UMORDNUNG §4)\n Kreuzungen: Ziel 0 (zulaessig bis 1 auf 2 Ebenen)\n Ebenen:     Ziel 1, hoechstens 2\n"
+            f" Laenge:     {0.75 * laenge_heute:.0f} ... {1.25 * laenge_heute:.0f} mm (heute {laenge_heute:.0f})\n Boxflaeche: <= {flaeche_heute:.0f} mm2 (heute)")
+def heute():
+    h = heute_zustand(); R = heutige_routen(h); cr, co, ov, dm, kp = alle_paare(R); k, farbe = faerbung(co); ln = [polylaenge(r) for r in R]
+    real = json.load(open(ROOT / "pm/zerlegung/BT-710/schienen_staffelung.json")); n3d = sum(1 for u in real["ueberlappungen_schiene_schiene"] if not u["verbunden"])
+    zeichne(h, R, cr, kp, farbe, k, f"Heute (Reihen nach Typ): {len(cr)} Kreuzungen (Mittellinien), {len(ov)} Grundriss-Ueberlappungspaare, {n3d} Schnittpaare im CAD, Laenge {sum(ln):.0f} mm, Box {h['L']:.0f} x {h['B']:.1f} mm",
+            "heute.png", ziel_text(sum(ln), h["L"] * h["B"]), f"Modell-Ebenen (Konflikt < 10 mm): {k}.")
+    out = dict(hinweis="KI-generiert (Claude Sonnet 5.5, suche.py heute), Entwurf.", kreuzungen_mittellinien=len(cr), ueberlappungspaare_grundriss=len(ov), konfliktpaare_unter_10mm=len(co), ebenen_modell=k,
+               schnittpaare_cad_unverbunden=n3d, quelle_cad="pm/zerlegung/BT-710/schienen_staffelung.json (ueberlappungen_schiene_schiene, ohne verbundene Paare)",
+               laenge_gesamt_mm=round(sum(ln), 1), laenge_je_verbindung_mm={NAMEBAR[i]: round(ln[i], 1) for i in range(NB)},
+               kreuzungspaare=[[NAMEBAR[i], NAMEBAR[j]] for i, j in sorted(cr)], ueberlappungspaare=[[NAMEBAR[i], NAMEBAR[j]] for i, j in sorted(ov)],
+               box_aussen=[h["L"], h["B"]], flaeche_mm2=h["L"] * h["B"])
+    json.dump(out, open(HIER / "heute.json", "w"), indent=1, ensure_ascii=False); print({k: v for k, v in out.items() if not isinstance(v, (list, dict))})
+
+def kennzahlen(st):
+    E, m = energie(st, True); routen = m["routen"]; k = m["ebenen"]; farbe = m["farbe"]; dm = m["dm"]
+    gl = [d for (i, j), d in dm.items() if farbe[i] == farbe[j]]
+    verl = []
+    if m["lv"] > 0.5: verl.append(f"Geraete-/Randabstand verletzt, Summe Eindringtiefe {m['lv']:.1f} mm")
+    for i, c in m["statmap"].items():
+        if c: verl.append(f"Verbindung {i + 1} {NAMEBAR[i]}: " + ("keine Route gefunden (Kandidatenfamilie bis 4 Beine reicht nicht)" if routen[i] is None else f"{c} Verstoesse (Wand/Fremdgeraet/Schraubpad)"))
+    if k > 2: verl.append(f"Ebenen {k} > 2")
+    r45 = {}
+    for i, rt in enumerate(routen):
+        if not rt: continue
+        legs = [abs(b[2] - b[0]) + abs(b[3] - b[1]) for b in segkisten(rt)]; core = legs[1:-1] if len(legs) > 2 else []
+        r45[NAMEBAR[i]] = RB if (all(x >= LEND_B - 1e-6 for x in (legs[0], legs[-1])) and all(x >= LMID_B - 1e-6 for x in core)) else RK
+    return E, m, dict(zustand=st, kreuzungen=len(m["cr"]), kreuzungspaare=[[NAMEBAR[i], NAMEBAR[j]] for i, j in sorted(m["cr"])], konfliktpaare_unter_10mm=len(m["co"]), ebenen=k,
+                      ebene_je_verbindung={NAMEBAR[i]: farbe[i] for i in range(NB)}, laenge_gesamt_mm=round(m["laenge"], 1),
+                      laenge_je_verbindung_mm={NAMEBAR[i]: round(polylaenge(routen[i]), 1) if routen[i] else None for i in range(NB)},
+                      boxinnenmass_mm=[st["L"] - 2 * WD, st["B"] - 2 * WD], boxaussen_mm=[st["L"], st["B"]], flaeche_aussen_mm2=m["area"],
+                      min_grundrissabstand_gleiche_ebene_mm=round(min(gl), 2) if gl else None, min_grundrissabstand_alle_paare_mm=round(min(m["dm"].values()), 2) if m["dm"] else None,
+                      radius_innen_je_verbindung_mm=r45, regelverletzungen=verl, polylinien={NAMEBAR[i]: [list(q) for q in routen[i]] for i in range(NB) if routen[i]})
+def auswahl(nmax=3):
+    zust = []
+    for f in sorted(HIER.glob("lauf_*.json")):
+        d = json.load(open(f)); zust.append((d["zustand"], f.name))
+    res = []
+    for st, nm in zust:
+        E, m, kz = kennzahlen(st); zul = (m["stat"] == 0 and m["lv"] < 0.5)
+        res.append(((m["stat"] + (1 if m["lv"] >= 0.5 else 0), len(m["cr"]), m["ebenen"], round(m["laenge"]), m["area"]), nm, st, kz, m))
+    res.sort(key=lambda x: x[0]); wahl = []
+    def dist(s1, s2):
+        d = sum(abs(s1["pos"][n][0] - s2["pos"][n][0]) + abs(s1["pos"][n][1] - s2["pos"][n][1]) for n in NAMEN) + 100 * sum(s1["rot"][n] != s2["rot"][n] for n in NAMEN) + 100 * (s1["stecker"] != s2["stecker"])
+        return d
+    for r in res:
+        if all(dist(r[2], w[2]) > 150 for w in wahl): wahl.append(r)
+        if len(wahl) == nmax: break
+    h = heute_zustand(); lh = sum(polylaenge(x) for x in heutige_routen(h)); out = []
+    for n_, (key, nm, st, kz, m) in enumerate(wahl, 1):
+        kz["rang"] = n_; kz["herkunft_lauf"] = nm; kz["zulaessig_nach_Regeln"] = (key[0] == 0); kz["verstoss_zaehlwert"] = key[0]; kz["laenge_gegen_heute_prozent"] = round(100 * (kz["laenge_gesamt_mm"] / lh - 1), 1)
+        kz["lage_je_geraet"] = {n: dict(mitte_x=st["pos"][n][0], mitte_y=st["pos"][n][1], drehung_grad=90 * st["rot"][n]) for n in NAMEN}
+        kz["stecker_reihenfolge"] = st["stecker"]; kz["stecker_start_y_mm"] = st["ys"]; kz["hv_eingang_x_mm"] = st["hv_x"]
+        del kz["zustand"]; out.append(kz)
+        zeichne(st, m["routen"], m["cr"], m["kp"], m["farbe"], kz["ebenen"],
+                f"Kandidat {n_}: {kz['kreuzungen']} Kreuzungen, {kz['ebenen']} Ebenen, Laenge {kz['laenge_gesamt_mm']:.0f} mm ({kz['laenge_gegen_heute_prozent']:+.0f} % gegen heute), Box {st['L']:.0f} x {st['B']:.1f} mm, Verstoesse: {len(kz['regelverletzungen'])}",
+                f"kandidat_{n_}.png", ziel_text(lh, h["L"] * h["B"]), f"Regelverstoesse: {len(kz['regelverletzungen'])}.")
+    json.dump(dict(hinweis="KI-generiert (Claude Sonnet 5.5, suche.py auswahl), Entwurf. Top 3 nach Kreuzungen, Ebenen, Laenge, Flaeche (zulaessige zuerst).", datum=time.strftime("%Y-%m-%d %H:%M"),
+                   laenge_heute_mm=round(lh, 1), flaeche_heute_mm2=h["L"] * h["B"], laeufe_gesamt=len(zust), kandidaten=out), open(HIER / "kandidaten.json", "w"), indent=1, ensure_ascii=False)
+    for kz in out: print(kz["rang"], kz["herkunft_lauf"], "Kreuz", kz["kreuzungen"], "Ebenen", kz["ebenen"], "Laenge", kz["laenge_gesamt_mm"], kz["boxaussen_mm"], "Verl", len(kz["regelverletzungen"]))
+
 if __name__ == "__main__":
     cmd = sys.argv[1] if len(sys.argv) > 1 else ""
-    if cmd == "lauf": lauf(int(sys.argv[2]), float(sys.argv[3]), float(sys.argv[4]) if len(sys.argv) > 4 else heute_zustand()["L"], sys.argv[5] if len(sys.argv) > 5 else "heute")
+    if cmd == "modell": modell()
+    elif cmd == "heute": heute()
+    elif cmd == "auswahl": auswahl()
+    elif cmd == "lauf": lauf(int(sys.argv[2]), float(sys.argv[3]), float(sys.argv[4]) if len(sys.argv) > 4 else heute_zustand()["L"], sys.argv[5] if len(sys.argv) > 5 else "heute")
