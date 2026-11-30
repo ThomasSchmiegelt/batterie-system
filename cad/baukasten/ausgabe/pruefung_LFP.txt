@@ -1,5 +1,6 @@
 G5 Montage LFP: 1343 Teile, 629.60 kg, L×B×H 2373×1430×245 mm, Stufen {'F': 28, 'K': 18, 'H': 4}
-14 Fehler
+15 Fehler
+Position 400.4: Generator verbinder.schaltbox_leitung fehlt im Code
 700.1 schaltbox.gehaeuse: Masse CAD 1.933 kg gegen Stückliste 1.369 kg (+41.2 %)
 700.1b schaltbox.deckel: Masse CAD 0.937 kg gegen Stückliste 0.598 kg (+56.7 %)
 400.2 verbinder.zellverbinder_lfp: Masse CAD 1.180 kg gegen Stückliste 1.921 kg (-38.6 %)

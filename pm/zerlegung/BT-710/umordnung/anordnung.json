@@ -1,7 +1,7 @@
 {
  "hinweis": "KI-generiert (Claude Sonnet 5.5, anordnung.py), Entwurf. VER-006 Schritt 2, Auftrag auftraege/2026-11-30_sonnet_umordnung_cad_BT-710.md. Koordinaten: Box-Außenecke vorn-links = (0,0), x nach hinten, y quer, mm.",
- "datum": "2026-11-30 20:47",
- "quelle_lauf": "start12.json",
+ "datum": "2026-11-30 21:24",
+ "quelle_lauf": "start17_1701.json",
  "stecker_plus_y": "min",
  "box_aussen_mm": [
   443.0,
@@ -64,33 +64,20 @@
   },
   "Vorladeschuetz": {
    "mitte_mm": [
-    310.0,
+    335.0,
     65.0
    ],
-   "drehung_k": 1,
-   "drehung_grad": 90,
+   "drehung_k": 0,
+   "drehung_grad": 0,
    "befestigung": {
-    "seite": "-x",
-    "y_lokal_mm": [
-     -20.0,
-     20.0
-    ],
-    "schrauben_welt_mm": [
-     [
-      330.0,
-      24.2
-     ],
-     [
-      290.0,
-      24.2
-     ]
-    ]
+    "seite": null,
+    "hinweis": "keine zulaessige Seite"
    }
   },
   "Vorladewiderstand": {
    "mitte_mm": [
-    165.0,
-    95.0
+    245.0,
+    90.0
    ],
    "drehung_k": 1,
    "drehung_grad": 90,
@@ -102,19 +89,19 @@
     ],
     "schrauben_welt_mm": [
      [
-      180.0,
-      76.02
+      260.0,
+      71.02
      ],
      [
-      150.0,
-      76.02
+      230.0,
+      71.02
      ]
     ]
    }
   },
   "Pyrosicherung": {
    "mitte_mm": [
-    180.0,
+    210.0,
     40.5
    ],
    "drehung_k": 1,
@@ -127,11 +114,11 @@
     ],
     "schrauben_welt_mm": [
      [
-      200.0,
+      230.0,
       14.0
      ],
      [
-      160.0,
+      190.0,
       14.0
      ]
     ]
@@ -140,31 +127,31 @@
   "Schmelzsicherung": {
    "mitte_mm": [
     300.0,
-    145.0
+    150.0
    ],
-   "drehung_k": 1,
-   "drehung_grad": 90,
+   "drehung_k": 3,
+   "drehung_grad": 270,
    "befestigung": {
-    "seite": "+x",
+    "seite": "-x",
     "y_lokal_mm": [
      -20.0,
      20.0
     ],
     "schrauben_welt_mm": [
      [
-      320.0,
-      169.5
+      280.0,
+      174.5
      ],
      [
-      280.0,
-      169.5
+      320.0,
+      174.5
      ]
     ]
    }
   },
   "Shunt": {
    "mitte_mm": [
-    110.0,
+    105.0,
     266.0
    ],
    "drehung_k": 1,
@@ -177,11 +164,11 @@
     ],
     "schrauben_welt_mm": [
      [
-      130.0,
+      125.0,
       219.9
      ],
      [
-      90.0,
+      85.0,
       219.9
      ]
     ]
@@ -192,8 +179,8 @@
     326.0,
     255.0
    ],
-   "drehung_k": 3,
-   "drehung_grad": 270,
+   "drehung_k": 1,
+   "drehung_grad": 90,
    "befestigung": {
     "seite": "Abstandsbolzen",
     "hinweis": "vier Schrauben an den Abstandsbolzen der Platine, keine Lasche"
@@ -201,11 +188,11 @@
   },
   "Isolationswaechter": {
    "mitte_mm": [
-    395.0,
-    55.0
+    405.0,
+    140.0
    ],
-   "drehung_k": 2,
-   "drehung_grad": 180,
+   "drehung_k": 0,
+   "drehung_grad": 0,
    "befestigung": {
     "seite": "-x",
     "y_lokal_mm": [
@@ -214,23 +201,23 @@
     ],
     "schrauben_welt_mm": [
      [
-      419.5,
-      75.0
+      380.5,
+      120.0
      ],
      [
-      419.5,
-      35.0
+      380.5,
+      160.0
      ]
     ]
    }
   },
   "Gassensor": {
    "mitte_mm": [
-    240.0,
-    90.0
+    170.0,
+    95.0
    ],
-   "drehung_k": 3,
-   "drehung_grad": 270,
+   "drehung_k": 1,
+   "drehung_grad": 90,
    "befestigung": {
     "seite": "-x",
     "y_lokal_mm": [
@@ -239,12 +226,12 @@
     ],
     "schrauben_welt_mm": [
      [
-      230.5,
-      112.0
+      179.5,
+      73.0
      ],
      [
-      249.5,
-      112.0
+      160.5,
+      73.0
      ]
     ]
    }
@@ -259,8 +246,8 @@
   "start_y_mm": 50.4
  },
  "hv_eingang_x_mm": {
-  "plus": 255,
-  "minus": 190
+  "plus": 285,
+  "minus": 150
  },
  "lasche": {
   "versatz_mm_LFP": {
@@ -292,15 +279,15 @@
    "potential": "plus",
    "polylinie_mm": [
     [
-     255.0,
+     285.0,
      8.0
     ],
     [
-     255.0,
+     285.0,
      40.5
     ],
     [
-     231.0,
+     261.0,
      40.5
     ]
    ],
@@ -314,7 +301,7 @@
    "potential": "plus",
    "polylinie_mm": [
     [
-     129.0,
+     159.0,
      40.5
     ],
     [
@@ -322,7 +309,7 @@
      40.5
     ]
    ],
-   "laenge_mm": 23.2
+   "laenge_mm": 53.2
   },
   {
    "nr": 3,
@@ -358,23 +345,31 @@
    "potential": "minus",
    "polylinie_mm": [
     [
-     190.0,
+     150.0,
      340.5
     ],
     [
-     190.0,
+     150.0,
+     320.5
+    ],
+    [
+     181.5,
+     320.5
+    ],
+    [
+     181.5,
      266.0
     ],
     [
-     166.5,
+     161.5,
      266.0
     ],
     [
-     141.5,
+     136.5,
      266.0
     ]
    ],
-   "laenge_mm": 123.0
+   "laenge_mm": 151.0
   },
   {
    "nr": 5,
@@ -384,19 +379,19 @@
    "potential": "minus",
    "polylinie_mm": [
     [
-     78.5,
+     73.5,
      266.0
     ],
     [
-     103.5,
+     98.5,
      266.0
     ],
     [
-     55.0,
+     50.0,
      266.0
     ],
     [
-     55.0,
+     50.0,
      188.5
     ],
     [
@@ -404,7 +399,7 @@
      188.5
     ]
    ],
-   "laenge_mm": 223.2
+   "laenge_mm": 228.2
   },
   {
    "nr": 6,
@@ -431,35 +426,35 @@
    "von": "Pyrosicherung.b",
    "nach": "Vorladeschuetz.a",
    "potential": "plus",
-   "luftlinie_manhattan_mm": 248.4
+   "luftlinie_manhattan_mm": 203.2
   },
   {
    "nr": 2,
    "von": "Vorladeschuetz.b",
    "nach": "Vorladewiderstand.a",
    "potential": "zwischen",
-   "luftlinie_manhattan_mm": 122.5
+   "luftlinie_manhattan_mm": 135.1
   },
   {
    "nr": 3,
    "von": "Vorladewiderstand.b",
    "nach": "Hauptschuetz_plus.b",
    "potential": "plus",
-   "luftlinie_manhattan_mm": 101.0
+   "luftlinie_manhattan_mm": 176.0
   },
   {
    "nr": 4,
    "von": "Hauptschuetz_plus.b",
    "nach": "Schmelzsicherung.a",
    "potential": "plus",
-   "luftlinie_manhattan_mm": 329.5
+   "luftlinie_manhattan_mm": 239.5
   },
   {
    "nr": 5,
    "von": "Schmelzsicherung.b",
    "nach": "HV40.plus",
    "potential": "plus",
-   "luftlinie_manhattan_mm": 358.9
+   "luftlinie_manhattan_mm": 458.9
   },
   {
    "nr": 6,
@@ -474,21 +469,23 @@
   "kreuzungspaare": [],
   "konflikte_unter_10mm": 0,
   "ebenen_modell": 1,
-  "schienenlaenge_mm": 759.0,
+  "schienenlaenge_mm": 822.0,
   "schienenlaenge_heute_hauptpfad_mm": 1186.8,
-  "kabel_luftlinie_mm": 1400.5,
+  "kabel_luftlinie_mm": 1452.9,
   "min_grundrissabstand_mm": 10.0,
   "flaeche_aussen_mm2": 154385.5,
   "flaeche_heute_mm2": 154385.5,
-  "regelverletzungen": [],
-  "zulaessig": true
+  "regelverletzungen": [
+   "Befestigung Vorladeschuetz: keine zulaessige Seite"
+  ],
+  "zulaessig": false
  },
  "zustand": {
   "L": 443.0,
   "B": 348.5,
   "pos": {
    "Pyrosicherung": [
-    180.0,
+    210.0,
     40.5
    ],
    "Hauptschuetz_plus": [
@@ -500,7 +497,7 @@
     171.0
    ],
    "Shunt": [
-    110.0,
+    105.0,
     266.0
    ],
    "BMS_Platine": [
@@ -509,23 +506,23 @@
    ],
    "Schmelzsicherung": [
     300.0,
-    145.0
+    150.0
    ],
    "Vorladeschuetz": [
-    310.0,
+    335.0,
     65.0
    ],
    "Vorladewiderstand": [
-    165.0,
-    95.0
+    245.0,
+    90.0
    ],
    "Isolationswaechter": [
-    395.0,
-    55.0
+    405.0,
+    140.0
    ],
    "Gassensor": [
-    240.0,
-    90.0
+    170.0,
+    95.0
    ]
   },
   "rot": {
@@ -533,12 +530,12 @@
    "Hauptschuetz_plus": 0,
    "Hauptschuetz_minus": 2,
    "Shunt": 1,
-   "BMS_Platine": 3,
-   "Schmelzsicherung": 1,
-   "Vorladeschuetz": 1,
+   "BMS_Platine": 1,
+   "Schmelzsicherung": 3,
+   "Vorladeschuetz": 0,
    "Vorladewiderstand": 1,
-   "Isolationswaechter": 2,
-   "Gassensor": 3
+   "Isolationswaechter": 0,
+   "Gassensor": 1
   },
   "stecker": [
    "HV40",
@@ -547,8 +544,8 @@
   ],
   "ys": 50.4,
   "hv_x": {
-   "plus": 255,
-   "minus": 190
+   "plus": 285,
+   "minus": 150
   }
  }
 }
