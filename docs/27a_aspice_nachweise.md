@@ -34,8 +34,8 @@ VER-IDs in sim/**/*.md gefunden: keine. VER-IDs im Anhang von docs/06 (Altstand 
 ## 4 SUP.8 Konfiguration
 | Größe | Wert | Quelle |
 |---|---|---|
-| Baselines (Git-Tags `BL-*`) | 0 | git tag -l 'BL-*' |
-| letzter Tag | keiner (erste Baseline `BL-2026-11-30-aspice` ist nach M6 geplant) | git tag |
+| Baselines (Git-Tags `BL-*`) | 1 | git tag -l 'BL-*' |
+| letzter Tag | BL-2026-11-30-aspice | git tag |
 | Zeilen in docs/08 (KI-Protokoll) | 193 | docs/08_ki_einsatz_protokoll.md |
 
 ## 5 Kennzahlen (M9)
