@@ -12685,11 +12685,11 @@
      "datei": "590.2_Kabelschuh_Plus_Box_1",
      "typ": "Zerlegung",
      "name": "Kabelschuh_Plus_Box",
-     "art": "kaufteil",
+     "art": "normteil",
      "menge": 1,
      "einheit": "Stk",
      "werkstoff": "Cu",
-     "norm": null,
+     "norm": "DIN 46235 (Annahme, Maß in D3 prüfen)",
      "groesse": "20.0 x 44.0 x 20.0 mm (Hüllquader)",
      "masse_kg": 0.084595,
      "beleg": "cad:590.2/Kabelschuh_Plus_Box/1",
@@ -12702,11 +12702,11 @@
      "datei": "590.2_Kabelschuh_Minus_Box_1",
      "typ": "Zerlegung",
      "name": "Kabelschuh_Minus_Box",
-     "art": "kaufteil",
+     "art": "normteil",
      "menge": 1,
      "einheit": "Stk",
      "werkstoff": "Cu",
-     "norm": null,
+     "norm": "DIN 46235 (Annahme, Maß in D3 prüfen)",
      "groesse": "20.0 x 44.0 x 20.0 mm (Hüllquader)",
      "masse_kg": 0.084595,
      "beleg": "cad:590.2/Kabelschuh_Minus_Box/1",
@@ -15143,6 +15143,1622 @@
      "beleg": "kicad:R34",
      "bt": null,
      "verbindung": {}
+    },
+    {
+     "id": "Z:BT-710:V01",
+     "knoten": "V01",
+     "datei": "V01",
+     "typ": "Zerlegung",
+     "name": "Schraubverbindung Linsenkopf 068",
+     "art": "verbindung",
+     "menge": 1,
+     "einheit": "Stk",
+     "werkstoff": null,
+     "norm": null,
+     "groesse": null,
+     "masse_kg": null,
+     "beleg": "cad:beruehrung:19,51",
+     "bt": null,
+     "verbindung": {
+      "art": "schrauben",
+      "loesbar": true,
+      "verbindet": [
+       "700.1/Schaltbox_Wanne/1",
+       "700.1b/Schaltbox_Deckel/1"
+      ]
+     }
+    },
+    {
+     "id": "Z:BT-710:V02",
+     "knoten": "V02",
+     "datei": "V02",
+     "typ": "Zerlegung",
+     "name": "Schraubverbindung Linsenkopf 069",
+     "art": "verbindung",
+     "menge": 1,
+     "einheit": "Stk",
+     "werkstoff": null,
+     "norm": null,
+     "groesse": null,
+     "masse_kg": null,
+     "beleg": "cad:beruehrung:20,52",
+     "bt": null,
+     "verbindung": {
+      "art": "schrauben",
+      "loesbar": true,
+      "verbindet": [
+       "700.1/Schaltbox_Wanne/1",
+       "700.1b/Schaltbox_Deckel/1"
+      ]
+     }
+    },
+    {
+     "id": "Z:BT-710:V03",
+     "knoten": "V03",
+     "datei": "V03",
+     "typ": "Zerlegung",
+     "name": "Schraubverbindung Linsenkopf 070",
+     "art": "verbindung",
+     "menge": 1,
+     "einheit": "Stk",
+     "werkstoff": null,
+     "norm": null,
+     "groesse": null,
+     "masse_kg": null,
+     "beleg": "cad:beruehrung:21,53",
+     "bt": null,
+     "verbindung": {
+      "art": "schrauben",
+      "loesbar": true,
+      "verbindet": [
+       "700.1/Schaltbox_Wanne/1",
+       "700.1b/Schaltbox_Deckel/1"
+      ]
+     }
+    },
+    {
+     "id": "Z:BT-710:V04",
+     "knoten": "V04",
+     "datei": "V04",
+     "typ": "Zerlegung",
+     "name": "Schraubverbindung Linsenkopf 071",
+     "art": "verbindung",
+     "menge": 1,
+     "einheit": "Stk",
+     "werkstoff": null,
+     "norm": null,
+     "groesse": null,
+     "masse_kg": null,
+     "beleg": "cad:beruehrung:22,54",
+     "bt": null,
+     "verbindung": {
+      "art": "schrauben",
+      "loesbar": true,
+      "verbindet": [
+       "700.1/Schaltbox_Wanne/1",
+       "700.1b/Schaltbox_Deckel/1"
+      ]
+     }
+    },
+    {
+     "id": "Z:BT-710:V05",
+     "knoten": "V05",
+     "datei": "V05",
+     "typ": "Zerlegung",
+     "name": "Schraubverbindung Linsenkopf 072",
+     "art": "verbindung",
+     "menge": 1,
+     "einheit": "Stk",
+     "werkstoff": null,
+     "norm": null,
+     "groesse": null,
+     "masse_kg": null,
+     "beleg": "cad:beruehrung:23,55",
+     "bt": null,
+     "verbindung": {
+      "art": "schrauben",
+      "loesbar": true,
+      "verbindet": [
+       "700.1/Schaltbox_Wanne/1",
+       "700.1b/Schaltbox_Deckel/1"
+      ]
+     }
+    },
+    {
+     "id": "Z:BT-710:V06",
+     "knoten": "V06",
+     "datei": "V06",
+     "typ": "Zerlegung",
+     "name": "Schraubverbindung Linsenkopf 073",
+     "art": "verbindung",
+     "menge": 1,
+     "einheit": "Stk",
+     "werkstoff": null,
+     "norm": null,
+     "groesse": null,
+     "masse_kg": null,
+     "beleg": "cad:beruehrung:24,56",
+     "bt": null,
+     "verbindung": {
+      "art": "schrauben",
+      "loesbar": true,
+      "verbindet": [
+       "700.1/Schaltbox_Wanne/1",
+       "700.1b/Schaltbox_Deckel/1"
+      ]
+     }
+    },
+    {
+     "id": "Z:BT-710:V07",
+     "knoten": "V07",
+     "datei": "V07",
+     "typ": "Zerlegung",
+     "name": "Schraubverbindung Linsenkopf 074",
+     "art": "verbindung",
+     "menge": 1,
+     "einheit": "Stk",
+     "werkstoff": null,
+     "norm": null,
+     "groesse": null,
+     "masse_kg": null,
+     "beleg": "cad:beruehrung:25,57",
+     "bt": null,
+     "verbindung": {
+      "art": "schrauben",
+      "loesbar": true,
+      "verbindet": [
+       "700.1/Schaltbox_Wanne/1",
+       "700.1b/Schaltbox_Deckel/1"
+      ]
+     }
+    },
+    {
+     "id": "Z:BT-710:V08",
+     "knoten": "V08",
+     "datei": "V08",
+     "typ": "Zerlegung",
+     "name": "Schraubverbindung Linsenkopf 075",
+     "art": "verbindung",
+     "menge": 1,
+     "einheit": "Stk",
+     "werkstoff": null,
+     "norm": null,
+     "groesse": null,
+     "masse_kg": null,
+     "beleg": "cad:beruehrung:26,58",
+     "bt": null,
+     "verbindung": {
+      "art": "schrauben",
+      "loesbar": true,
+      "verbindet": [
+       "700.1/Schaltbox_Wanne/1",
+       "700.1b/Schaltbox_Deckel/1"
+      ]
+     }
+    },
+    {
+     "id": "Z:BT-710:V09",
+     "knoten": "V09",
+     "datei": "V09",
+     "typ": "Zerlegung",
+     "name": "Schraubverbindung Linsenkopf 076",
+     "art": "verbindung",
+     "menge": 1,
+     "einheit": "Stk",
+     "werkstoff": null,
+     "norm": null,
+     "groesse": null,
+     "masse_kg": null,
+     "beleg": "cad:beruehrung:27,59",
+     "bt": null,
+     "verbindung": {
+      "art": "schrauben",
+      "loesbar": true,
+      "verbindet": [
+       "700.1/Schaltbox_Wanne/1",
+       "700.1b/Schaltbox_Deckel/1"
+      ]
+     }
+    },
+    {
+     "id": "Z:BT-710:V10",
+     "knoten": "V10",
+     "datei": "V10",
+     "typ": "Zerlegung",
+     "name": "Schraubverbindung Linsenkopf 077",
+     "art": "verbindung",
+     "menge": 1,
+     "einheit": "Stk",
+     "werkstoff": null,
+     "norm": null,
+     "groesse": null,
+     "masse_kg": null,
+     "beleg": "cad:beruehrung:28,60",
+     "bt": null,
+     "verbindung": {
+      "art": "schrauben",
+      "loesbar": true,
+      "verbindet": [
+       "700.1/Schaltbox_Wanne/1",
+       "700.1b/Schaltbox_Deckel/1"
+      ]
+     }
+    },
+    {
+     "id": "Z:BT-710:V11",
+     "knoten": "V11",
+     "datei": "V11",
+     "typ": "Zerlegung",
+     "name": "Schraubverbindung Linsenkopf 078",
+     "art": "verbindung",
+     "menge": 1,
+     "einheit": "Stk",
+     "werkstoff": null,
+     "norm": null,
+     "groesse": null,
+     "masse_kg": null,
+     "beleg": "cad:beruehrung:29,61",
+     "bt": null,
+     "verbindung": {
+      "art": "schrauben",
+      "loesbar": true,
+      "verbindet": [
+       "700.1/Schaltbox_Wanne/1",
+       "700.1b/Schaltbox_Deckel/1"
+      ]
+     }
+    },
+    {
+     "id": "Z:BT-710:V12",
+     "knoten": "V12",
+     "datei": "V12",
+     "typ": "Zerlegung",
+     "name": "Schraubverbindung Linsenkopf 079",
+     "art": "verbindung",
+     "menge": 1,
+     "einheit": "Stk",
+     "werkstoff": null,
+     "norm": null,
+     "groesse": null,
+     "masse_kg": null,
+     "beleg": "cad:beruehrung:30,62",
+     "bt": null,
+     "verbindung": {
+      "art": "schrauben",
+      "loesbar": true,
+      "verbindet": [
+       "700.1/Schaltbox_Wanne/1",
+       "700.1b/Schaltbox_Deckel/1"
+      ]
+     }
+    },
+    {
+     "id": "Z:BT-710:V13",
+     "knoten": "V13",
+     "datei": "V13",
+     "typ": "Zerlegung",
+     "name": "Schraubverbindung Linsenkopf 080",
+     "art": "verbindung",
+     "menge": 1,
+     "einheit": "Stk",
+     "werkstoff": null,
+     "norm": null,
+     "groesse": null,
+     "masse_kg": null,
+     "beleg": "cad:beruehrung:31,63",
+     "bt": null,
+     "verbindung": {
+      "art": "schrauben",
+      "loesbar": true,
+      "verbindet": [
+       "700.1/Schaltbox_Wanne/1",
+       "700.1b/Schaltbox_Deckel/1"
+      ]
+     }
+    },
+    {
+     "id": "Z:BT-710:V14",
+     "knoten": "V14",
+     "datei": "V14",
+     "typ": "Zerlegung",
+     "name": "Schraubverbindung Linsenkopf 081",
+     "art": "verbindung",
+     "menge": 1,
+     "einheit": "Stk",
+     "werkstoff": null,
+     "norm": null,
+     "groesse": null,
+     "masse_kg": null,
+     "beleg": "cad:beruehrung:32,64",
+     "bt": null,
+     "verbindung": {
+      "art": "schrauben",
+      "loesbar": true,
+      "verbindet": [
+       "700.1/Schaltbox_Wanne/1",
+       "700.1b/Schaltbox_Deckel/1"
+      ]
+     }
+    },
+    {
+     "id": "Z:BT-710:V15",
+     "knoten": "V15",
+     "datei": "V15",
+     "typ": "Zerlegung",
+     "name": "Schraubverbindung Linsenkopf 082",
+     "art": "verbindung",
+     "menge": 1,
+     "einheit": "Stk",
+     "werkstoff": null,
+     "norm": null,
+     "groesse": null,
+     "masse_kg": null,
+     "beleg": "cad:beruehrung:33,65",
+     "bt": null,
+     "verbindung": {
+      "art": "schrauben",
+      "loesbar": true,
+      "verbindet": [
+       "700.1/Schaltbox_Wanne/1",
+       "700.1b/Schaltbox_Deckel/1"
+      ]
+     }
+    },
+    {
+     "id": "Z:BT-710:V16",
+     "knoten": "V16",
+     "datei": "V16",
+     "typ": "Zerlegung",
+     "name": "Schraubverbindung Linsenkopf 083",
+     "art": "verbindung",
+     "menge": 1,
+     "einheit": "Stk",
+     "werkstoff": null,
+     "norm": null,
+     "groesse": null,
+     "masse_kg": null,
+     "beleg": "cad:beruehrung:34,66",
+     "bt": null,
+     "verbindung": {
+      "art": "schrauben",
+      "loesbar": true,
+      "verbindet": [
+       "700.1/Schaltbox_Wanne/1",
+       "700.1b/Schaltbox_Deckel/1"
+      ]
+     }
+    },
+    {
+     "id": "Z:BT-710:V17",
+     "knoten": "V17",
+     "datei": "V17",
+     "typ": "Zerlegung",
+     "name": "Schraubverbindung Linsenkopf 084",
+     "art": "verbindung",
+     "menge": 1,
+     "einheit": "Stk",
+     "werkstoff": null,
+     "norm": null,
+     "groesse": null,
+     "masse_kg": null,
+     "beleg": "cad:beruehrung:35,67",
+     "bt": null,
+     "verbindung": {
+      "art": "schrauben",
+      "loesbar": true,
+      "verbindet": [
+       "700.1/Schaltbox_Wanne/1",
+       "700.1b/Schaltbox_Deckel/1"
+      ]
+     }
+    },
+    {
+     "id": "Z:BT-710:V18",
+     "knoten": "V18",
+     "datei": "V18",
+     "typ": "Zerlegung",
+     "name": "Schraubverbindung Linsenkopf 085",
+     "art": "verbindung",
+     "menge": 1,
+     "einheit": "Stk",
+     "werkstoff": null,
+     "norm": null,
+     "groesse": null,
+     "masse_kg": null,
+     "beleg": "cad:beruehrung:36,68",
+     "bt": null,
+     "verbindung": {
+      "art": "schrauben",
+      "loesbar": true,
+      "verbindet": [
+       "700.1/Schaltbox_Wanne/1",
+       "700.1b/Schaltbox_Deckel/1"
+      ]
+     }
+    },
+    {
+     "id": "Z:BT-710:V19",
+     "knoten": "V19",
+     "datei": "V19",
+     "typ": "Zerlegung",
+     "name": "Schraubverbindung Linsenkopf 086",
+     "art": "verbindung",
+     "menge": 1,
+     "einheit": "Stk",
+     "werkstoff": null,
+     "norm": null,
+     "groesse": null,
+     "masse_kg": null,
+     "beleg": "cad:beruehrung:37,69",
+     "bt": null,
+     "verbindung": {
+      "art": "schrauben",
+      "loesbar": true,
+      "verbindet": [
+       "700.1/Schaltbox_Wanne/1",
+       "700.1b/Schaltbox_Deckel/1"
+      ]
+     }
+    },
+    {
+     "id": "Z:BT-710:V20",
+     "knoten": "V20",
+     "datei": "V20",
+     "typ": "Zerlegung",
+     "name": "Schraubverbindung Linsenkopf 087",
+     "art": "verbindung",
+     "menge": 1,
+     "einheit": "Stk",
+     "werkstoff": null,
+     "norm": null,
+     "groesse": null,
+     "masse_kg": null,
+     "beleg": "cad:beruehrung:38,70",
+     "bt": null,
+     "verbindung": {
+      "art": "schrauben",
+      "loesbar": true,
+      "verbindet": [
+       "700.1/Schaltbox_Wanne/1",
+       "700.1b/Schaltbox_Deckel/1"
+      ]
+     }
+    },
+    {
+     "id": "Z:BT-710:V21",
+     "knoten": "V21",
+     "datei": "V21",
+     "typ": "Zerlegung",
+     "name": "Schraubverbindung Linsenkopf 088",
+     "art": "verbindung",
+     "menge": 1,
+     "einheit": "Stk",
+     "werkstoff": null,
+     "norm": null,
+     "groesse": null,
+     "masse_kg": null,
+     "beleg": "cad:beruehrung:39,71",
+     "bt": null,
+     "verbindung": {
+      "art": "schrauben",
+      "loesbar": true,
+      "verbindet": [
+       "700.1/Schaltbox_Wanne/1",
+       "700.1b/Schaltbox_Deckel/1"
+      ]
+     }
+    },
+    {
+     "id": "Z:BT-710:V22",
+     "knoten": "V22",
+     "datei": "V22",
+     "typ": "Zerlegung",
+     "name": "Schraubverbindung Linsenkopf 089",
+     "art": "verbindung",
+     "menge": 1,
+     "einheit": "Stk",
+     "werkstoff": null,
+     "norm": null,
+     "groesse": null,
+     "masse_kg": null,
+     "beleg": "cad:beruehrung:40,72",
+     "bt": null,
+     "verbindung": {
+      "art": "schrauben",
+      "loesbar": true,
+      "verbindet": [
+       "700.1/Schaltbox_Wanne/1",
+       "700.1b/Schaltbox_Deckel/1"
+      ]
+     }
+    },
+    {
+     "id": "Z:BT-710:V23",
+     "knoten": "V23",
+     "datei": "V23",
+     "typ": "Zerlegung",
+     "name": "Schraubverbindung Linsenkopf 090",
+     "art": "verbindung",
+     "menge": 1,
+     "einheit": "Stk",
+     "werkstoff": null,
+     "norm": null,
+     "groesse": null,
+     "masse_kg": null,
+     "beleg": "cad:beruehrung:41,73",
+     "bt": null,
+     "verbindung": {
+      "art": "schrauben",
+      "loesbar": true,
+      "verbindet": [
+       "700.1/Schaltbox_Wanne/1",
+       "700.1b/Schaltbox_Deckel/1"
+      ]
+     }
+    },
+    {
+     "id": "Z:BT-710:V24",
+     "knoten": "V24",
+     "datei": "V24",
+     "typ": "Zerlegung",
+     "name": "Schraubverbindung Linsenkopf 091",
+     "art": "verbindung",
+     "menge": 1,
+     "einheit": "Stk",
+     "werkstoff": null,
+     "norm": null,
+     "groesse": null,
+     "masse_kg": null,
+     "beleg": "cad:beruehrung:42,74",
+     "bt": null,
+     "verbindung": {
+      "art": "schrauben",
+      "loesbar": true,
+      "verbindet": [
+       "700.1/Schaltbox_Wanne/1",
+       "700.1b/Schaltbox_Deckel/1"
+      ]
+     }
+    },
+    {
+     "id": "Z:BT-710:V25",
+     "knoten": "V25",
+     "datei": "V25",
+     "typ": "Zerlegung",
+     "name": "Schraubverbindung Linsenkopf 092",
+     "art": "verbindung",
+     "menge": 1,
+     "einheit": "Stk",
+     "werkstoff": null,
+     "norm": null,
+     "groesse": null,
+     "masse_kg": null,
+     "beleg": "cad:beruehrung:43,75",
+     "bt": null,
+     "verbindung": {
+      "art": "schrauben",
+      "loesbar": true,
+      "verbindet": [
+       "700.1/Schaltbox_Wanne/1",
+       "700.1b/Schaltbox_Deckel/1"
+      ]
+     }
+    },
+    {
+     "id": "Z:BT-710:V26",
+     "knoten": "V26",
+     "datei": "V26",
+     "typ": "Zerlegung",
+     "name": "Schraubverbindung Linsenkopf 093",
+     "art": "verbindung",
+     "menge": 1,
+     "einheit": "Stk",
+     "werkstoff": null,
+     "norm": null,
+     "groesse": null,
+     "masse_kg": null,
+     "beleg": "cad:beruehrung:44,76",
+     "bt": null,
+     "verbindung": {
+      "art": "schrauben",
+      "loesbar": true,
+      "verbindet": [
+       "700.1/Schaltbox_Wanne/1",
+       "700.1b/Schaltbox_Deckel/1"
+      ]
+     }
+    },
+    {
+     "id": "Z:BT-710:V27",
+     "knoten": "V27",
+     "datei": "V27",
+     "typ": "Zerlegung",
+     "name": "Schraubverbindung Linsenkopf 130",
+     "art": "verbindung",
+     "menge": 1,
+     "einheit": "Stk",
+     "werkstoff": null,
+     "norm": null,
+     "groesse": null,
+     "masse_kg": null,
+     "beleg": "cad:beruehrung:209",
+     "bt": null,
+     "verbindung": {
+      "art": "schrauben",
+      "loesbar": true,
+      "verbindet": [
+       "700.6/HV250/1"
+      ]
+     }
+    },
+    {
+     "id": "Z:BT-710:V28",
+     "knoten": "V28",
+     "datei": "V28",
+     "typ": "Zerlegung",
+     "name": "Schraubverbindung Linsenkopf 131",
+     "art": "verbindung",
+     "menge": 1,
+     "einheit": "Stk",
+     "werkstoff": null,
+     "norm": null,
+     "groesse": null,
+     "masse_kg": null,
+     "beleg": "cad:beruehrung:210",
+     "bt": null,
+     "verbindung": {
+      "art": "schrauben",
+      "loesbar": true,
+      "verbindet": [
+       "700.6/HV250/1"
+      ]
+     }
+    },
+    {
+     "id": "Z:BT-710:V29",
+     "knoten": "V29",
+     "datei": "V29",
+     "typ": "Zerlegung",
+     "name": "Schraubverbindung Linsenkopf 132",
+     "art": "verbindung",
+     "menge": 1,
+     "einheit": "Stk",
+     "werkstoff": null,
+     "norm": null,
+     "groesse": null,
+     "masse_kg": null,
+     "beleg": "cad:beruehrung:211",
+     "bt": null,
+     "verbindung": {
+      "art": "schrauben",
+      "loesbar": true,
+      "verbindet": [
+       "700.6/HV250/1"
+      ]
+     }
+    },
+    {
+     "id": "Z:BT-710:V30",
+     "knoten": "V30",
+     "datei": "V30",
+     "typ": "Zerlegung",
+     "name": "Schraubverbindung Linsenkopf 133",
+     "art": "verbindung",
+     "menge": 1,
+     "einheit": "Stk",
+     "werkstoff": null,
+     "norm": null,
+     "groesse": null,
+     "masse_kg": null,
+     "beleg": "cad:beruehrung:212",
+     "bt": null,
+     "verbindung": {
+      "art": "schrauben",
+      "loesbar": true,
+      "verbindet": [
+       "700.6/HV250/1"
+      ]
+     }
+    },
+    {
+     "id": "Z:BT-710:V31",
+     "knoten": "V31",
+     "datei": "V31",
+     "typ": "Zerlegung",
+     "name": "Schraubverbindung Linsenkopf 134",
+     "art": "verbindung",
+     "menge": 1,
+     "einheit": "Stk",
+     "werkstoff": null,
+     "norm": null,
+     "groesse": null,
+     "masse_kg": null,
+     "beleg": "cad:beruehrung:215",
+     "bt": null,
+     "verbindung": {
+      "art": "schrauben",
+      "loesbar": true,
+      "verbindet": [
+       "700.6/HV40/1"
+      ]
+     }
+    },
+    {
+     "id": "Z:BT-710:V32",
+     "knoten": "V32",
+     "datei": "V32",
+     "typ": "Zerlegung",
+     "name": "Schraubverbindung Linsenkopf 135",
+     "art": "verbindung",
+     "menge": 1,
+     "einheit": "Stk",
+     "werkstoff": null,
+     "norm": null,
+     "groesse": null,
+     "masse_kg": null,
+     "beleg": "cad:beruehrung:216",
+     "bt": null,
+     "verbindung": {
+      "art": "schrauben",
+      "loesbar": true,
+      "verbindet": [
+       "700.6/HV40/1"
+      ]
+     }
+    },
+    {
+     "id": "Z:BT-710:V33",
+     "knoten": "V33",
+     "datei": "V33",
+     "typ": "Zerlegung",
+     "name": "Schraubverbindung Linsenkopf 136",
+     "art": "verbindung",
+     "menge": 1,
+     "einheit": "Stk",
+     "werkstoff": null,
+     "norm": null,
+     "groesse": null,
+     "masse_kg": null,
+     "beleg": "cad:beruehrung:217",
+     "bt": null,
+     "verbindung": {
+      "art": "schrauben",
+      "loesbar": true,
+      "verbindet": [
+       "700.6/HV40/1"
+      ]
+     }
+    },
+    {
+     "id": "Z:BT-710:V34",
+     "knoten": "V34",
+     "datei": "V34",
+     "typ": "Zerlegung",
+     "name": "Schraubverbindung Linsenkopf 137",
+     "art": "verbindung",
+     "menge": 1,
+     "einheit": "Stk",
+     "werkstoff": null,
+     "norm": null,
+     "groesse": null,
+     "masse_kg": null,
+     "beleg": "cad:beruehrung:218",
+     "bt": null,
+     "verbindung": {
+      "art": "schrauben",
+      "loesbar": true,
+      "verbindet": [
+       "700.6/HV40/1"
+      ]
+     }
+    },
+    {
+     "id": "Z:BT-710:V35",
+     "knoten": "V35",
+     "datei": "V35",
+     "typ": "Zerlegung",
+     "name": "Schraubverbindung Linsenkopf 138",
+     "art": "verbindung",
+     "menge": 1,
+     "einheit": "Stk",
+     "werkstoff": null,
+     "norm": null,
+     "groesse": null,
+     "masse_kg": null,
+     "beleg": "cad:beruehrung:219",
+     "bt": null,
+     "verbindung": {
+      "art": "schrauben",
+      "loesbar": true,
+      "verbindet": [
+       "700.7/NV/1"
+      ]
+     }
+    },
+    {
+     "id": "Z:BT-710:V36",
+     "knoten": "V36",
+     "datei": "V36",
+     "typ": "Zerlegung",
+     "name": "Schraubverbindung Linsenkopf 139",
+     "art": "verbindung",
+     "menge": 1,
+     "einheit": "Stk",
+     "werkstoff": null,
+     "norm": null,
+     "groesse": null,
+     "masse_kg": null,
+     "beleg": "cad:beruehrung:220",
+     "bt": null,
+     "verbindung": {
+      "art": "schrauben",
+      "loesbar": true,
+      "verbindet": [
+       "700.7/NV/1"
+      ]
+     }
+    },
+    {
+     "id": "Z:BT-710:V37",
+     "knoten": "V37",
+     "datei": "V37",
+     "typ": "Zerlegung",
+     "name": "Schraubverbindung Mutter 096",
+     "art": "verbindung",
+     "menge": 1,
+     "einheit": "Stk",
+     "werkstoff": null,
+     "norm": null,
+     "groesse": null,
+     "masse_kg": null,
+     "beleg": "cad:beruehrung:79,202",
+     "bt": null,
+     "verbindung": {
+      "art": "schrauben",
+      "loesbar": true,
+      "verbindet": [
+       "440.2/Schiene_HV_ein_plus__Pyrosicherung.a/1",
+       "700.4/Pyrosicherung/1"
+      ]
+     }
+    },
+    {
+     "id": "Z:BT-710:V38",
+     "knoten": "V38",
+     "datei": "V38",
+     "typ": "Zerlegung",
+     "name": "Schraubverbindung Mutter 097/099",
+     "art": "verbindung",
+     "menge": 1,
+     "einheit": "Stk",
+     "werkstoff": null,
+     "norm": null,
+     "groesse": null,
+     "masse_kg": null,
+     "beleg": "cad:beruehrung:87,89,99,100,203,204,221",
+     "bt": null,
+     "verbindung": {
+      "art": "schrauben",
+      "loesbar": true,
+      "verbindet": [
+       "440.2/Schiene_Pyrosicherung.b__Hauptschuetz_plus.a/1",
+       "440.2/Schiene_Pyrosicherung.b__Vorladeschuetz.a/1",
+       "700.4/Pyrosicherung/1"
+      ]
+     }
+    },
+    {
+     "id": "Z:BT-710:V39",
+     "knoten": "V39",
+     "datei": "V39",
+     "typ": "Zerlegung",
+     "name": "Schraubverbindung Mutter 098",
+     "art": "verbindung",
+     "menge": 1,
+     "einheit": "Stk",
+     "werkstoff": null,
+     "norm": null,
+     "groesse": null,
+     "masse_kg": null,
+     "beleg": "cad:beruehrung:88,187",
+     "bt": null,
+     "verbindung": {
+      "art": "schrauben",
+      "loesbar": true,
+      "verbindet": [
+       "440.2/Schiene_Pyrosicherung.b__Hauptschuetz_plus.a/1",
+       "700.2/Hauptschuetz_plus/1"
+      ]
+     }
+    },
+    {
+     "id": "Z:BT-710:V40",
+     "knoten": "V40",
+     "datei": "V40",
+     "typ": "Zerlegung",
+     "name": "Schraubverbindung Mutter 100",
+     "art": "verbindung",
+     "menge": 1,
+     "einheit": "Stk",
+     "werkstoff": null,
+     "norm": null,
+     "groesse": null,
+     "masse_kg": null,
+     "beleg": "cad:beruehrung:101,198",
+     "bt": null,
+     "verbindung": {
+      "art": "schrauben",
+      "loesbar": true,
+      "verbindet": [
+       "440.2/Schiene_Pyrosicherung.b__Vorladeschuetz.a/1",
+       "700.3/Vorladeschuetz/1"
+      ]
+     }
+    },
+    {
+     "id": "Z:BT-710:V41",
+     "knoten": "V41",
+     "datei": "V41",
+     "typ": "Zerlegung",
+     "name": "Schraubverbindung Mutter 101",
+     "art": "verbindung",
+     "menge": 1,
+     "einheit": "Stk",
+     "werkstoff": null,
+     "norm": null,
+     "groesse": null,
+     "masse_kg": null,
+     "beleg": "cad:beruehrung:112,199",
+     "bt": null,
+     "verbindung": {
+      "art": "schrauben",
+      "loesbar": true,
+      "verbindet": [
+       "440.2/Schiene_Vorladeschuetz.b__Vorladewiderstand.a/1",
+       "700.3/Vorladeschuetz/1"
+      ]
+     }
+    },
+    {
+     "id": "Z:BT-710:V42",
+     "knoten": "V42",
+     "datei": "V42",
+     "typ": "Zerlegung",
+     "name": "Schraubverbindung Mutter 102",
+     "art": "verbindung",
+     "menge": 1,
+     "einheit": "Stk",
+     "werkstoff": null,
+     "norm": null,
+     "groesse": null,
+     "masse_kg": null,
+     "beleg": "cad:beruehrung:113,200",
+     "bt": null,
+     "verbindung": {
+      "art": "schrauben",
+      "loesbar": true,
+      "verbindet": [
+       "440.2/Schiene_Vorladeschuetz.b__Vorladewiderstand.a/1",
+       "700.3/Vorladewiderstand/1"
+      ]
+     }
+    },
+    {
+     "id": "Z:BT-710:V43",
+     "knoten": "V43",
+     "datei": "V43",
+     "typ": "Zerlegung",
+     "name": "Schraubverbindung Mutter 103",
+     "art": "verbindung",
+     "menge": 1,
+     "einheit": "Stk",
+     "werkstoff": null,
+     "norm": null,
+     "groesse": null,
+     "masse_kg": null,
+     "beleg": "cad:beruehrung:122,201",
+     "bt": null,
+     "verbindung": {
+      "art": "schrauben",
+      "loesbar": true,
+      "verbindet": [
+       "440.2/Schiene_Vorladewiderstand.b__Hauptschuetz_plus.b/1",
+       "700.3/Vorladewiderstand/1"
+      ]
+     }
+    },
+    {
+     "id": "Z:BT-710:V44",
+     "knoten": "V44",
+     "datei": "V44",
+     "typ": "Zerlegung",
+     "name": "Schraubverbindung Mutter 104/105/107",
+     "art": "verbindung",
+     "menge": 1,
+     "einheit": "Stk",
+     "werkstoff": null,
+     "norm": null,
+     "groesse": null,
+     "masse_kg": null,
+     "beleg": "cad:beruehrung:123,124,125,134,135,137,145,146,147,188,189,190,222,223,224",
+     "bt": null,
+     "verbindung": {
+      "art": "schrauben",
+      "loesbar": true,
+      "verbindet": [
+       "440.2/Schiene_Hauptschuetz_plus.b__HV250.plus/1",
+       "440.2/Schiene_Hauptschuetz_plus.b__Schmelzsicherung.a/1",
+       "440.2/Schiene_Vorladewiderstand.b__Hauptschuetz_plus.b/1",
+       "700.2/Hauptschuetz_plus/1"
+      ]
+     }
+    },
+    {
+     "id": "Z:BT-710:V45",
+     "knoten": "V45",
+     "datei": "V45",
+     "typ": "Zerlegung",
+     "name": "Schraubverbindung Mutter 106",
+     "art": "verbindung",
+     "menge": 1,
+     "einheit": "Stk",
+     "werkstoff": null,
+     "norm": null,
+     "groesse": null,
+     "masse_kg": null,
+     "beleg": "cad:beruehrung:136,205",
+     "bt": null,
+     "verbindung": {
+      "art": "schrauben",
+      "loesbar": true,
+      "verbindet": [
+       "440.2/Schiene_Hauptschuetz_plus.b__Schmelzsicherung.a/1",
+       "700.4/Schmelzsicherung/1"
+      ]
+     }
+    },
+    {
+     "id": "Z:BT-710:V46",
+     "knoten": "V46",
+     "datei": "V46",
+     "typ": "Zerlegung",
+     "name": "Schraubverbindung Mutter 108",
+     "art": "verbindung",
+     "menge": 1,
+     "einheit": "Stk",
+     "werkstoff": null,
+     "norm": null,
+     "groesse": null,
+     "masse_kg": null,
+     "beleg": "cad:beruehrung:148,207",
+     "bt": null,
+     "verbindung": {
+      "art": "schrauben",
+      "loesbar": true,
+      "verbindet": [
+       "440.2/Schiene_Hauptschuetz_plus.b__HV250.plus/1",
+       "700.6/HV250/1"
+      ]
+     }
+    },
+    {
+     "id": "Z:BT-710:V47",
+     "knoten": "V47",
+     "datei": "V47",
+     "typ": "Zerlegung",
+     "name": "Schraubverbindung Mutter 109",
+     "art": "verbindung",
+     "menge": 1,
+     "einheit": "Stk",
+     "werkstoff": null,
+     "norm": null,
+     "groesse": null,
+     "masse_kg": null,
+     "beleg": "cad:beruehrung:154,206",
+     "bt": null,
+     "verbindung": {
+      "art": "schrauben",
+      "loesbar": true,
+      "verbindet": [
+       "440.2/Schiene_Schmelzsicherung.b__HV40.plus/1",
+       "700.4/Schmelzsicherung/1"
+      ]
+     }
+    },
+    {
+     "id": "Z:BT-710:V48",
+     "knoten": "V48",
+     "datei": "V48",
+     "typ": "Zerlegung",
+     "name": "Schraubverbindung Mutter 110",
+     "art": "verbindung",
+     "menge": 1,
+     "einheit": "Stk",
+     "werkstoff": null,
+     "norm": null,
+     "groesse": null,
+     "masse_kg": null,
+     "beleg": "cad:beruehrung:155,213",
+     "bt": null,
+     "verbindung": {
+      "art": "schrauben",
+      "loesbar": true,
+      "verbindet": [
+       "440.2/Schiene_Schmelzsicherung.b__HV40.plus/1",
+       "700.6/HV40/1"
+      ]
+     }
+    },
+    {
+     "id": "Z:BT-710:V49",
+     "knoten": "V49",
+     "datei": "V49",
+     "typ": "Zerlegung",
+     "name": "Schraubverbindung Mutter 111",
+     "art": "verbindung",
+     "menge": 1,
+     "einheit": "Stk",
+     "werkstoff": null,
+     "norm": null,
+     "groesse": null,
+     "masse_kg": null,
+     "beleg": "cad:beruehrung:159",
+     "bt": null,
+     "verbindung": {
+      "art": "schrauben",
+      "loesbar": true,
+      "verbindet": [
+       "440.2/Schiene_HV_ein_minus__Shunt.a/1"
+      ]
+     }
+    },
+    {
+     "id": "Z:BT-710:V50",
+     "knoten": "V50",
+     "datei": "V50",
+     "typ": "Zerlegung",
+     "name": "Schraubverbindung Mutter 112",
+     "art": "verbindung",
+     "menge": 1,
+     "einheit": "Stk",
+     "werkstoff": null,
+     "norm": null,
+     "groesse": null,
+     "masse_kg": null,
+     "beleg": "cad:beruehrung:165",
+     "bt": null,
+     "verbindung": {
+      "art": "schrauben",
+      "loesbar": true,
+      "verbindet": [
+       "440.2/Schiene_Shunt.b__Hauptschuetz_minus.a/1"
+      ]
+     }
+    },
+    {
+     "id": "Z:BT-710:V51",
+     "knoten": "V51",
+     "datei": "V51",
+     "typ": "Zerlegung",
+     "name": "Schraubverbindung Mutter 113",
+     "art": "verbindung",
+     "menge": 1,
+     "einheit": "Stk",
+     "werkstoff": null,
+     "norm": null,
+     "groesse": null,
+     "masse_kg": null,
+     "beleg": "cad:beruehrung:166,193",
+     "bt": null,
+     "verbindung": {
+      "art": "schrauben",
+      "loesbar": true,
+      "verbindet": [
+       "440.2/Schiene_Shunt.b__Hauptschuetz_minus.a/1",
+       "700.2/Hauptschuetz_minus/1"
+      ]
+     }
+    },
+    {
+     "id": "Z:BT-710:V52",
+     "knoten": "V52",
+     "datei": "V52",
+     "typ": "Zerlegung",
+     "name": "Schraubverbindung Mutter 114/116",
+     "art": "verbindung",
+     "menge": 1,
+     "einheit": "Stk",
+     "werkstoff": null,
+     "norm": null,
+     "groesse": null,
+     "masse_kg": null,
+     "beleg": "cad:beruehrung:171,173,179,180,194,195,225",
+     "bt": null,
+     "verbindung": {
+      "art": "schrauben",
+      "loesbar": true,
+      "verbindet": [
+       "440.2/Schiene_Hauptschuetz_minus.b__HV250.minus/1",
+       "440.2/Schiene_Hauptschuetz_minus.b__HV40.minus/1",
+       "700.2/Hauptschuetz_minus/1"
+      ]
+     }
+    },
+    {
+     "id": "Z:BT-710:V53",
+     "knoten": "V53",
+     "datei": "V53",
+     "typ": "Zerlegung",
+     "name": "Schraubverbindung Mutter 115",
+     "art": "verbindung",
+     "menge": 1,
+     "einheit": "Stk",
+     "werkstoff": null,
+     "norm": null,
+     "groesse": null,
+     "masse_kg": null,
+     "beleg": "cad:beruehrung:172,208",
+     "bt": null,
+     "verbindung": {
+      "art": "schrauben",
+      "loesbar": true,
+      "verbindet": [
+       "440.2/Schiene_Hauptschuetz_minus.b__HV250.minus/1",
+       "700.6/HV250/1"
+      ]
+     }
+    },
+    {
+     "id": "Z:BT-710:V54",
+     "knoten": "V54",
+     "datei": "V54",
+     "typ": "Zerlegung",
+     "name": "Schraubverbindung Mutter 117",
+     "art": "verbindung",
+     "menge": 1,
+     "einheit": "Stk",
+     "werkstoff": null,
+     "norm": null,
+     "groesse": null,
+     "masse_kg": null,
+     "beleg": "cad:beruehrung:181,214",
+     "bt": null,
+     "verbindung": {
+      "art": "schrauben",
+      "loesbar": true,
+      "verbindet": [
+       "440.2/Schiene_Hauptschuetz_minus.b__HV40.minus/1",
+       "700.6/HV40/1"
+      ]
+     }
+    },
+    {
+     "id": "Z:BT-710:V55",
+     "knoten": "V55",
+     "datei": "V55",
+     "typ": "Zerlegung",
+     "name": "Schraubverbindung Sechskant 126",
+     "art": "verbindung",
+     "menge": 1,
+     "einheit": "Stk",
+     "werkstoff": null,
+     "norm": null,
+     "groesse": null,
+     "masse_kg": null,
+     "beleg": "cad:beruehrung:45,191",
+     "bt": null,
+     "verbindung": {
+      "art": "schrauben",
+      "loesbar": true,
+      "verbindet": [
+       "700.1/Schaltbox_Wanne/1",
+       "700.2/Hauptschuetz_plus/1"
+      ]
+     }
+    },
+    {
+     "id": "Z:BT-710:V56",
+     "knoten": "V56",
+     "datei": "V56",
+     "typ": "Zerlegung",
+     "name": "Schraubverbindung Sechskant 127",
+     "art": "verbindung",
+     "menge": 1,
+     "einheit": "Stk",
+     "werkstoff": null,
+     "norm": null,
+     "groesse": null,
+     "masse_kg": null,
+     "beleg": "cad:beruehrung:46,192",
+     "bt": null,
+     "verbindung": {
+      "art": "schrauben",
+      "loesbar": true,
+      "verbindet": [
+       "700.1/Schaltbox_Wanne/1",
+       "700.2/Hauptschuetz_plus/1"
+      ]
+     }
+    },
+    {
+     "id": "Z:BT-710:V57",
+     "knoten": "V57",
+     "datei": "V57",
+     "typ": "Zerlegung",
+     "name": "Schraubverbindung Sechskant 128",
+     "art": "verbindung",
+     "menge": 1,
+     "einheit": "Stk",
+     "werkstoff": null,
+     "norm": null,
+     "groesse": null,
+     "masse_kg": null,
+     "beleg": "cad:beruehrung:47,196",
+     "bt": null,
+     "verbindung": {
+      "art": "schrauben",
+      "loesbar": true,
+      "verbindet": [
+       "700.1/Schaltbox_Wanne/1",
+       "700.2/Hauptschuetz_minus/1"
+      ]
+     }
+    },
+    {
+     "id": "Z:BT-710:V58",
+     "knoten": "V58",
+     "datei": "V58",
+     "typ": "Zerlegung",
+     "name": "Schraubverbindung Sechskant 129",
+     "art": "verbindung",
+     "menge": 1,
+     "einheit": "Stk",
+     "werkstoff": null,
+     "norm": null,
+     "groesse": null,
+     "masse_kg": null,
+     "beleg": "cad:beruehrung:48,197",
+     "bt": null,
+     "verbindung": {
+      "art": "schrauben",
+      "loesbar": true,
+      "verbindet": [
+       "700.1/Schaltbox_Wanne/1",
+       "700.2/Hauptschuetz_minus/1"
+      ]
+     }
+    },
+    {
+     "id": "Z:BT-710:V59",
+     "knoten": "V59",
+     "datei": "V59",
+     "typ": "Zerlegung",
+     "name": "Dichtung geklemmt (Deckel/Wanne)",
+     "art": "verbindung",
+     "menge": 1,
+     "einheit": "Stk",
+     "werkstoff": null,
+     "norm": null,
+     "groesse": null,
+     "masse_kg": null,
+     "beleg": "cad:beruehrung:18,50",
+     "bt": null,
+     "verbindung": {
+      "art": "klemmen",
+      "loesbar": true,
+      "verbindet": [
+       "580.1/Dichtung_Schaltbox/1",
+       "700.1b/Schaltbox_Deckel/1",
+       "700.1/Schaltbox_Wanne/1"
+      ]
+     }
+    },
+    {
+     "id": "Z:BT-710:V60",
+     "knoten": "V60",
+     "datei": "V60",
+     "typ": "Zerlegung",
+     "name": "Schrumpfschlauch auf Pyrosicherung.b__Vorladeschuetz.a",
+     "art": "verbindung",
+     "menge": 1,
+     "einheit": "Stk",
+     "werkstoff": null,
+     "norm": null,
+     "groesse": null,
+     "masse_kg": null,
+     "beleg": "cad:beruehrung:102",
+     "bt": null,
+     "verbindung": {
+      "art": "aufschrumpfen",
+      "loesbar": false,
+      "verbindet": [
+       "440.2/Schiene_Pyrosicherung.b__Vorladeschuetz.a/1"
+      ]
+     }
+    },
+    {
+     "id": "Z:BT-710:V61",
+     "knoten": "V61",
+     "datei": "V61",
+     "typ": "Zerlegung",
+     "name": "Schrumpfschlauch auf Vorladewiderstand.b__Hauptschuetz_plus.b",
+     "art": "verbindung",
+     "menge": 1,
+     "einheit": "Stk",
+     "werkstoff": null,
+     "norm": null,
+     "groesse": null,
+     "masse_kg": null,
+     "beleg": "cad:beruehrung:126",
+     "bt": null,
+     "verbindung": {
+      "art": "aufschrumpfen",
+      "loesbar": false,
+      "verbindet": [
+       "440.2/Schiene_Vorladewiderstand.b__Hauptschuetz_plus.b/1"
+      ]
+     }
+    },
+    {
+     "id": "Z:BT-710:V62",
+     "knoten": "V62",
+     "datei": "V62",
+     "typ": "Zerlegung",
+     "name": "Schrumpfschlauch auf Hauptschuetz_plus.b__Schmelzsicherung.a",
+     "art": "verbindung",
+     "menge": 1,
+     "einheit": "Stk",
+     "werkstoff": null,
+     "norm": null,
+     "groesse": null,
+     "masse_kg": null,
+     "beleg": "cad:beruehrung:139",
+     "bt": null,
+     "verbindung": {
+      "art": "aufschrumpfen",
+      "loesbar": false,
+      "verbindet": [
+       "440.2/Schiene_Hauptschuetz_plus.b__Schmelzsicherung.a/1"
+      ]
+     }
+    },
+    {
+     "id": "Z:BT-710:V63",
+     "knoten": "V63",
+     "datei": "V63",
+     "typ": "Zerlegung",
+     "name": "Schrumpfschlauch auf Hauptschuetz_plus.b__HV250.plus",
+     "art": "verbindung",
+     "menge": 1,
+     "einheit": "Stk",
+     "werkstoff": null,
+     "norm": null,
+     "groesse": null,
+     "masse_kg": null,
+     "beleg": "cad:beruehrung:149",
+     "bt": null,
+     "verbindung": {
+      "art": "aufschrumpfen",
+      "loesbar": false,
+      "verbindet": [
+       "440.2/Schiene_Hauptschuetz_plus.b__HV250.plus/1"
+      ]
+     }
+    },
+    {
+     "id": "Z:BT-710:V64",
+     "knoten": "V64",
+     "datei": "V64",
+     "typ": "Zerlegung",
+     "name": "Schrumpfschlauch auf Schmelzsicherung.b__HV40.plus",
+     "art": "verbindung",
+     "menge": 1,
+     "einheit": "Stk",
+     "werkstoff": null,
+     "norm": null,
+     "groesse": null,
+     "masse_kg": null,
+     "beleg": "cad:beruehrung:157",
+     "bt": null,
+     "verbindung": {
+      "art": "aufschrumpfen",
+      "loesbar": false,
+      "verbindet": [
+       "440.2/Schiene_Schmelzsicherung.b__HV40.plus/1"
+      ]
+     }
+    },
+    {
+     "id": "Z:BT-710:V65",
+     "knoten": "V65",
+     "datei": "V65",
+     "typ": "Zerlegung",
+     "name": "Schrumpfschlauch auf HV_ein_minus__Shunt.a",
+     "art": "verbindung",
+     "menge": 1,
+     "einheit": "Stk",
+     "werkstoff": null,
+     "norm": null,
+     "groesse": null,
+     "masse_kg": null,
+     "beleg": "cad:beruehrung:161",
+     "bt": null,
+     "verbindung": {
+      "art": "aufschrumpfen",
+      "loesbar": false,
+      "verbindet": [
+       "440.2/Schiene_HV_ein_minus__Shunt.a/1"
+      ]
+     }
+    },
+    {
+     "id": "Z:BT-710:V66",
+     "knoten": "V66",
+     "datei": "V66",
+     "typ": "Zerlegung",
+     "name": "Schrumpfschlauch auf Shunt.b__Hauptschuetz_minus.a",
+     "art": "verbindung",
+     "menge": 1,
+     "einheit": "Stk",
+     "werkstoff": null,
+     "norm": null,
+     "groesse": null,
+     "masse_kg": null,
+     "beleg": "cad:beruehrung:167",
+     "bt": null,
+     "verbindung": {
+      "art": "aufschrumpfen",
+      "loesbar": false,
+      "verbindet": [
+       "440.2/Schiene_Shunt.b__Hauptschuetz_minus.a/1"
+      ]
+     }
+    },
+    {
+     "id": "Z:BT-710:V67",
+     "knoten": "V67",
+     "datei": "V67",
+     "typ": "Zerlegung",
+     "name": "Schrumpfschlauch auf Hauptschuetz_minus.b__HV250.minus",
+     "art": "verbindung",
+     "menge": 1,
+     "einheit": "Stk",
+     "werkstoff": null,
+     "norm": null,
+     "groesse": null,
+     "masse_kg": null,
+     "beleg": "cad:beruehrung:177",
+     "bt": null,
+     "verbindung": {
+      "art": "aufschrumpfen",
+      "loesbar": false,
+      "verbindet": [
+       "440.2/Schiene_Hauptschuetz_minus.b__HV250.minus/1"
+      ]
+     }
+    },
+    {
+     "id": "Z:BT-710:V68",
+     "knoten": "V68",
+     "datei": "V68",
+     "typ": "Zerlegung",
+     "name": "Schrumpfschlauch auf Hauptschuetz_minus.b__HV40.minus",
+     "art": "verbindung",
+     "menge": 1,
+     "einheit": "Stk",
+     "werkstoff": null,
+     "norm": null,
+     "groesse": null,
+     "masse_kg": null,
+     "beleg": "cad:beruehrung:186",
+     "bt": null,
+     "verbindung": {
+      "art": "aufschrumpfen",
+      "loesbar": false,
+      "verbindet": [
+       "440.2/Schiene_Hauptschuetz_minus.b__HV40.minus/1"
+      ]
+     }
     }
    ],
    "kanten": [
@@ -15329,312 +16945,312 @@
     {
      "typ": "teil_von",
      "von": "Z:BT-710:590.1/Linsenkopf_068_M5_BT-710/1",
-     "nach": "Z:BT-710:G1"
+     "nach": "Z:BT-710:V01"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:590.1/Linsenkopf_069_M5_BT-710/1",
-     "nach": "Z:BT-710:G1"
+     "nach": "Z:BT-710:V02"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:590.1/Linsenkopf_070_M5_BT-710/1",
-     "nach": "Z:BT-710:G1"
+     "nach": "Z:BT-710:V03"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:590.1/Linsenkopf_071_M5_BT-710/1",
-     "nach": "Z:BT-710:G1"
+     "nach": "Z:BT-710:V04"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:590.1/Linsenkopf_072_M5_BT-710/1",
-     "nach": "Z:BT-710:G1"
+     "nach": "Z:BT-710:V05"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:590.1/Linsenkopf_073_M5_BT-710/1",
-     "nach": "Z:BT-710:G1"
+     "nach": "Z:BT-710:V06"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:590.1/Linsenkopf_074_M5_BT-710/1",
-     "nach": "Z:BT-710:G1"
+     "nach": "Z:BT-710:V07"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:590.1/Linsenkopf_075_M5_BT-710/1",
-     "nach": "Z:BT-710:G1"
+     "nach": "Z:BT-710:V08"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:590.1/Linsenkopf_076_M5_BT-710/1",
-     "nach": "Z:BT-710:G1"
+     "nach": "Z:BT-710:V09"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:590.1/Linsenkopf_077_M5_BT-710/1",
-     "nach": "Z:BT-710:G1"
+     "nach": "Z:BT-710:V10"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:590.1/Linsenkopf_078_M5_BT-710/1",
-     "nach": "Z:BT-710:G1"
+     "nach": "Z:BT-710:V11"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:590.1/Linsenkopf_079_M5_BT-710/1",
-     "nach": "Z:BT-710:G1"
+     "nach": "Z:BT-710:V12"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:590.1/Linsenkopf_080_M5_BT-710/1",
-     "nach": "Z:BT-710:G1"
+     "nach": "Z:BT-710:V13"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:590.1/Linsenkopf_081_M5_BT-710/1",
-     "nach": "Z:BT-710:G1"
+     "nach": "Z:BT-710:V14"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:590.1/Linsenkopf_082_M5_BT-710/1",
-     "nach": "Z:BT-710:G1"
+     "nach": "Z:BT-710:V15"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:590.1/Linsenkopf_083_M5_BT-710/1",
-     "nach": "Z:BT-710:G1"
+     "nach": "Z:BT-710:V16"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:590.1/Linsenkopf_084_M5_BT-710/1",
-     "nach": "Z:BT-710:G1"
+     "nach": "Z:BT-710:V17"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:590.1/Linsenkopf_085_M5_BT-710/1",
-     "nach": "Z:BT-710:G1"
+     "nach": "Z:BT-710:V18"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:590.1/Linsenkopf_086_M5_BT-710/1",
-     "nach": "Z:BT-710:G1"
+     "nach": "Z:BT-710:V19"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:590.1/Linsenkopf_087_M5_BT-710/1",
-     "nach": "Z:BT-710:G1"
+     "nach": "Z:BT-710:V20"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:590.1/Linsenkopf_088_M5_BT-710/1",
-     "nach": "Z:BT-710:G1"
+     "nach": "Z:BT-710:V21"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:590.1/Linsenkopf_089_M5_BT-710/1",
-     "nach": "Z:BT-710:G1"
+     "nach": "Z:BT-710:V22"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:590.1/Linsenkopf_090_M5_BT-710/1",
-     "nach": "Z:BT-710:G1"
+     "nach": "Z:BT-710:V23"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:590.1/Linsenkopf_091_M5_BT-710/1",
-     "nach": "Z:BT-710:G1"
+     "nach": "Z:BT-710:V24"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:590.1/Linsenkopf_092_M5_BT-710/1",
-     "nach": "Z:BT-710:G1"
+     "nach": "Z:BT-710:V25"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:590.1/Linsenkopf_093_M5_BT-710/1",
-     "nach": "Z:BT-710:G1"
+     "nach": "Z:BT-710:V26"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:590.1/Mutter_096_M8_BT-440/1",
-     "nach": "Z:BT-710:G2"
+     "nach": "Z:BT-710:V37"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:590.1/Mutter_097_M8_BT-440/1",
-     "nach": "Z:BT-710:G2"
+     "nach": "Z:BT-710:V38"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:590.1/Mutter_098_M8_BT-440/1",
-     "nach": "Z:BT-710:G2"
+     "nach": "Z:BT-710:V39"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:590.1/Mutter_099_M8_BT-440/1",
-     "nach": "Z:BT-710:G2"
+     "nach": "Z:BT-710:V38"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:590.1/Mutter_100_M8_BT-440/1",
-     "nach": "Z:BT-710:G2"
+     "nach": "Z:BT-710:V40"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:590.1/Mutter_101_M8_BT-440/1",
-     "nach": "Z:BT-710:G2"
+     "nach": "Z:BT-710:V41"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:590.1/Mutter_102_M8_BT-440/1",
-     "nach": "Z:BT-710:G2"
+     "nach": "Z:BT-710:V42"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:590.1/Mutter_103_M8_BT-440/1",
-     "nach": "Z:BT-710:G2"
+     "nach": "Z:BT-710:V43"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:590.1/Mutter_104_M8_BT-440/1",
-     "nach": "Z:BT-710:G2"
+     "nach": "Z:BT-710:V44"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:590.1/Mutter_105_M8_BT-440/1",
-     "nach": "Z:BT-710:G2"
+     "nach": "Z:BT-710:V44"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:590.1/Mutter_106_M8_BT-440/1",
-     "nach": "Z:BT-710:G2"
+     "nach": "Z:BT-710:V45"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:590.1/Mutter_107_M8_BT-440/1",
-     "nach": "Z:BT-710:G2"
+     "nach": "Z:BT-710:V44"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:590.1/Mutter_108_M8_BT-440/1",
-     "nach": "Z:BT-710:G2"
+     "nach": "Z:BT-710:V46"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:590.1/Mutter_109_M8_BT-440/1",
-     "nach": "Z:BT-710:G2"
+     "nach": "Z:BT-710:V47"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:590.1/Mutter_110_M8_BT-440/1",
-     "nach": "Z:BT-710:G2"
+     "nach": "Z:BT-710:V48"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:590.1/Mutter_111_M8_BT-440/1",
-     "nach": "Z:BT-710:G2"
+     "nach": "Z:BT-710:V49"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:590.1/Mutter_112_M8_BT-440/1",
-     "nach": "Z:BT-710:G2"
+     "nach": "Z:BT-710:V50"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:590.1/Mutter_113_M8_BT-440/1",
-     "nach": "Z:BT-710:G2"
+     "nach": "Z:BT-710:V51"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:590.1/Mutter_114_M8_BT-440/1",
-     "nach": "Z:BT-710:G2"
+     "nach": "Z:BT-710:V52"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:590.1/Mutter_115_M8_BT-440/1",
-     "nach": "Z:BT-710:G2"
+     "nach": "Z:BT-710:V53"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:590.1/Mutter_116_M8_BT-440/1",
-     "nach": "Z:BT-710:G2"
+     "nach": "Z:BT-710:V52"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:590.1/Mutter_117_M8_BT-440/1",
-     "nach": "Z:BT-710:G2"
+     "nach": "Z:BT-710:V54"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:590.1/Sechskant_126_M5_BT-711/1",
-     "nach": "Z:BT-710:G2"
+     "nach": "Z:BT-710:V55"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:590.1/Sechskant_127_M5_BT-711/1",
-     "nach": "Z:BT-710:G2"
+     "nach": "Z:BT-710:V56"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:590.1/Sechskant_128_M5_BT-711/1",
-     "nach": "Z:BT-710:G2"
+     "nach": "Z:BT-710:V57"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:590.1/Sechskant_129_M5_BT-711/1",
-     "nach": "Z:BT-710:G2"
+     "nach": "Z:BT-710:V58"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:590.1/Linsenkopf_130_M5_BT-730/1",
-     "nach": "Z:BT-710:G4"
+     "nach": "Z:BT-710:V27"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:590.1/Linsenkopf_131_M5_BT-730/1",
-     "nach": "Z:BT-710:G4"
+     "nach": "Z:BT-710:V28"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:590.1/Linsenkopf_132_M5_BT-730/1",
-     "nach": "Z:BT-710:G4"
+     "nach": "Z:BT-710:V29"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:590.1/Linsenkopf_133_M5_BT-730/1",
-     "nach": "Z:BT-710:G4"
+     "nach": "Z:BT-710:V30"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:590.1/Linsenkopf_134_M4_BT-730/1",
-     "nach": "Z:BT-710:G4"
+     "nach": "Z:BT-710:V31"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:590.1/Linsenkopf_135_M4_BT-730/1",
-     "nach": "Z:BT-710:G4"
+     "nach": "Z:BT-710:V32"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:590.1/Linsenkopf_136_M4_BT-730/1",
-     "nach": "Z:BT-710:G4"
+     "nach": "Z:BT-710:V33"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:590.1/Linsenkopf_137_M4_BT-730/1",
-     "nach": "Z:BT-710:G4"
+     "nach": "Z:BT-710:V34"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:590.1/Linsenkopf_138_M4_BT-740/1",
-     "nach": "Z:BT-710:G4"
+     "nach": "Z:BT-710:V35"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:590.1/Linsenkopf_139_M4_BT-740/1",
-     "nach": "Z:BT-710:G4"
+     "nach": "Z:BT-710:V36"
     },
     {
      "typ": "teil_von",
@@ -15649,47 +17265,47 @@
     {
      "typ": "teil_von",
      "von": "Z:BT-710:590.4/Schrumpfschlauch_Pyrosicherung.b__Vorladeschuetz.a/1",
-     "nach": "Z:BT-710:G2"
+     "nach": "Z:BT-710:V60"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:590.4/Schrumpfschlauch_Vorladewiderstand.b__Hauptschuetz_plus.b/1",
-     "nach": "Z:BT-710:G2"
+     "nach": "Z:BT-710:V61"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:590.4/Schrumpfschlauch_Hauptschuetz_plus.b__Schmelzsicherung.a/1",
-     "nach": "Z:BT-710:G2"
+     "nach": "Z:BT-710:V62"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:590.4/Schrumpfschlauch_Hauptschuetz_plus.b__HV250.plus/1",
-     "nach": "Z:BT-710:G2"
+     "nach": "Z:BT-710:V63"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:590.4/Schrumpfschlauch_Schmelzsicherung.b__HV40.plus/1",
-     "nach": "Z:BT-710:G2"
+     "nach": "Z:BT-710:V64"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:590.4/Schrumpfschlauch_HV_ein_minus__Shunt.a/1",
-     "nach": "Z:BT-710:G2"
+     "nach": "Z:BT-710:V65"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:590.4/Schrumpfschlauch_Shunt.b__Hauptschuetz_minus.a/1",
-     "nach": "Z:BT-710:G2"
+     "nach": "Z:BT-710:V66"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:590.4/Schrumpfschlauch_Hauptschuetz_minus.b__HV250.minus/1",
-     "nach": "Z:BT-710:G2"
+     "nach": "Z:BT-710:V67"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:590.4/Schrumpfschlauch_Hauptschuetz_minus.b__HV40.minus/1",
-     "nach": "Z:BT-710:G2"
+     "nach": "Z:BT-710:V68"
     },
     {
      "typ": "teil_von",
@@ -16360,6 +17976,946 @@
      "typ": "teil_von",
      "von": "Z:BT-710:300.1/R34",
      "nach": "Z:BT-710:300.1/BMS_Platine/1"
+    },
+    {
+     "typ": "teil_von",
+     "von": "Z:BT-710:V01",
+     "nach": "Z:BT-710:G1"
+    },
+    {
+     "typ": "verbindet",
+     "von": "Z:BT-710:V01",
+     "nach": "Z:BT-710:700.1/Schaltbox_Wanne/1"
+    },
+    {
+     "typ": "verbindet",
+     "von": "Z:BT-710:V01",
+     "nach": "Z:BT-710:700.1b/Schaltbox_Deckel/1"
+    },
+    {
+     "typ": "teil_von",
+     "von": "Z:BT-710:V02",
+     "nach": "Z:BT-710:G1"
+    },
+    {
+     "typ": "verbindet",
+     "von": "Z:BT-710:V02",
+     "nach": "Z:BT-710:700.1/Schaltbox_Wanne/1"
+    },
+    {
+     "typ": "verbindet",
+     "von": "Z:BT-710:V02",
+     "nach": "Z:BT-710:700.1b/Schaltbox_Deckel/1"
+    },
+    {
+     "typ": "teil_von",
+     "von": "Z:BT-710:V03",
+     "nach": "Z:BT-710:G1"
+    },
+    {
+     "typ": "verbindet",
+     "von": "Z:BT-710:V03",
+     "nach": "Z:BT-710:700.1/Schaltbox_Wanne/1"
+    },
+    {
+     "typ": "verbindet",
+     "von": "Z:BT-710:V03",
+     "nach": "Z:BT-710:700.1b/Schaltbox_Deckel/1"
+    },
+    {
+     "typ": "teil_von",
+     "von": "Z:BT-710:V04",
+     "nach": "Z:BT-710:G1"
+    },
+    {
+     "typ": "verbindet",
+     "von": "Z:BT-710:V04",
+     "nach": "Z:BT-710:700.1/Schaltbox_Wanne/1"
+    },
+    {
+     "typ": "verbindet",
+     "von": "Z:BT-710:V04",
+     "nach": "Z:BT-710:700.1b/Schaltbox_Deckel/1"
+    },
+    {
+     "typ": "teil_von",
+     "von": "Z:BT-710:V05",
+     "nach": "Z:BT-710:G1"
+    },
+    {
+     "typ": "verbindet",
+     "von": "Z:BT-710:V05",
+     "nach": "Z:BT-710:700.1/Schaltbox_Wanne/1"
+    },
+    {
+     "typ": "verbindet",
+     "von": "Z:BT-710:V05",
+     "nach": "Z:BT-710:700.1b/Schaltbox_Deckel/1"
+    },
+    {
+     "typ": "teil_von",
+     "von": "Z:BT-710:V06",
+     "nach": "Z:BT-710:G1"
+    },
+    {
+     "typ": "verbindet",
+     "von": "Z:BT-710:V06",
+     "nach": "Z:BT-710:700.1/Schaltbox_Wanne/1"
+    },
+    {
+     "typ": "verbindet",
+     "von": "Z:BT-710:V06",
+     "nach": "Z:BT-710:700.1b/Schaltbox_Deckel/1"
+    },
+    {
+     "typ": "teil_von",
+     "von": "Z:BT-710:V07",
+     "nach": "Z:BT-710:G1"
+    },
+    {
+     "typ": "verbindet",
+     "von": "Z:BT-710:V07",
+     "nach": "Z:BT-710:700.1/Schaltbox_Wanne/1"
+    },
+    {
+     "typ": "verbindet",
+     "von": "Z:BT-710:V07",
+     "nach": "Z:BT-710:700.1b/Schaltbox_Deckel/1"
+    },
+    {
+     "typ": "teil_von",
+     "von": "Z:BT-710:V08",
+     "nach": "Z:BT-710:G1"
+    },
+    {
+     "typ": "verbindet",
+     "von": "Z:BT-710:V08",
+     "nach": "Z:BT-710:700.1/Schaltbox_Wanne/1"
+    },
+    {
+     "typ": "verbindet",
+     "von": "Z:BT-710:V08",
+     "nach": "Z:BT-710:700.1b/Schaltbox_Deckel/1"
+    },
+    {
+     "typ": "teil_von",
+     "von": "Z:BT-710:V09",
+     "nach": "Z:BT-710:G1"
+    },
+    {
+     "typ": "verbindet",
+     "von": "Z:BT-710:V09",
+     "nach": "Z:BT-710:700.1/Schaltbox_Wanne/1"
+    },
+    {
+     "typ": "verbindet",
+     "von": "Z:BT-710:V09",
+     "nach": "Z:BT-710:700.1b/Schaltbox_Deckel/1"
+    },
+    {
+     "typ": "teil_von",
+     "von": "Z:BT-710:V10",
+     "nach": "Z:BT-710:G1"
+    },
+    {
+     "typ": "verbindet",
+     "von": "Z:BT-710:V10",
+     "nach": "Z:BT-710:700.1/Schaltbox_Wanne/1"
+    },
+    {
+     "typ": "verbindet",
+     "von": "Z:BT-710:V10",
+     "nach": "Z:BT-710:700.1b/Schaltbox_Deckel/1"
+    },
+    {
+     "typ": "teil_von",
+     "von": "Z:BT-710:V11",
+     "nach": "Z:BT-710:G1"
+    },
+    {
+     "typ": "verbindet",
+     "von": "Z:BT-710:V11",
+     "nach": "Z:BT-710:700.1/Schaltbox_Wanne/1"
+    },
+    {
+     "typ": "verbindet",
+     "von": "Z:BT-710:V11",
+     "nach": "Z:BT-710:700.1b/Schaltbox_Deckel/1"
+    },
+    {
+     "typ": "teil_von",
+     "von": "Z:BT-710:V12",
+     "nach": "Z:BT-710:G1"
+    },
+    {
+     "typ": "verbindet",
+     "von": "Z:BT-710:V12",
+     "nach": "Z:BT-710:700.1/Schaltbox_Wanne/1"
+    },
+    {
+     "typ": "verbindet",
+     "von": "Z:BT-710:V12",
+     "nach": "Z:BT-710:700.1b/Schaltbox_Deckel/1"
+    },
+    {
+     "typ": "teil_von",
+     "von": "Z:BT-710:V13",
+     "nach": "Z:BT-710:G1"
+    },
+    {
+     "typ": "verbindet",
+     "von": "Z:BT-710:V13",
+     "nach": "Z:BT-710:700.1/Schaltbox_Wanne/1"
+    },
+    {
+     "typ": "verbindet",
+     "von": "Z:BT-710:V13",
+     "nach": "Z:BT-710:700.1b/Schaltbox_Deckel/1"
+    },
+    {
+     "typ": "teil_von",
+     "von": "Z:BT-710:V14",
+     "nach": "Z:BT-710:G1"
+    },
+    {
+     "typ": "verbindet",
+     "von": "Z:BT-710:V14",
+     "nach": "Z:BT-710:700.1/Schaltbox_Wanne/1"
+    },
+    {
+     "typ": "verbindet",
+     "von": "Z:BT-710:V14",
+     "nach": "Z:BT-710:700.1b/Schaltbox_Deckel/1"
+    },
+    {
+     "typ": "teil_von",
+     "von": "Z:BT-710:V15",
+     "nach": "Z:BT-710:G1"
+    },
+    {
+     "typ": "verbindet",
+     "von": "Z:BT-710:V15",
+     "nach": "Z:BT-710:700.1/Schaltbox_Wanne/1"
+    },
+    {
+     "typ": "verbindet",
+     "von": "Z:BT-710:V15",
+     "nach": "Z:BT-710:700.1b/Schaltbox_Deckel/1"
+    },
+    {
+     "typ": "teil_von",
+     "von": "Z:BT-710:V16",
+     "nach": "Z:BT-710:G1"
+    },
+    {
+     "typ": "verbindet",
+     "von": "Z:BT-710:V16",
+     "nach": "Z:BT-710:700.1/Schaltbox_Wanne/1"
+    },
+    {
+     "typ": "verbindet",
+     "von": "Z:BT-710:V16",
+     "nach": "Z:BT-710:700.1b/Schaltbox_Deckel/1"
+    },
+    {
+     "typ": "teil_von",
+     "von": "Z:BT-710:V17",
+     "nach": "Z:BT-710:G1"
+    },
+    {
+     "typ": "verbindet",
+     "von": "Z:BT-710:V17",
+     "nach": "Z:BT-710:700.1/Schaltbox_Wanne/1"
+    },
+    {
+     "typ": "verbindet",
+     "von": "Z:BT-710:V17",
+     "nach": "Z:BT-710:700.1b/Schaltbox_Deckel/1"
+    },
+    {
+     "typ": "teil_von",
+     "von": "Z:BT-710:V18",
+     "nach": "Z:BT-710:G1"
+    },
+    {
+     "typ": "verbindet",
+     "von": "Z:BT-710:V18",
+     "nach": "Z:BT-710:700.1/Schaltbox_Wanne/1"
+    },
+    {
+     "typ": "verbindet",
+     "von": "Z:BT-710:V18",
+     "nach": "Z:BT-710:700.1b/Schaltbox_Deckel/1"
+    },
+    {
+     "typ": "teil_von",
+     "von": "Z:BT-710:V19",
+     "nach": "Z:BT-710:G1"
+    },
+    {
+     "typ": "verbindet",
+     "von": "Z:BT-710:V19",
+     "nach": "Z:BT-710:700.1/Schaltbox_Wanne/1"
+    },
+    {
+     "typ": "verbindet",
+     "von": "Z:BT-710:V19",
+     "nach": "Z:BT-710:700.1b/Schaltbox_Deckel/1"
+    },
+    {
+     "typ": "teil_von",
+     "von": "Z:BT-710:V20",
+     "nach": "Z:BT-710:G1"
+    },
+    {
+     "typ": "verbindet",
+     "von": "Z:BT-710:V20",
+     "nach": "Z:BT-710:700.1/Schaltbox_Wanne/1"
+    },
+    {
+     "typ": "verbindet",
+     "von": "Z:BT-710:V20",
+     "nach": "Z:BT-710:700.1b/Schaltbox_Deckel/1"
+    },
+    {
+     "typ": "teil_von",
+     "von": "Z:BT-710:V21",
+     "nach": "Z:BT-710:G1"
+    },
+    {
+     "typ": "verbindet",
+     "von": "Z:BT-710:V21",
+     "nach": "Z:BT-710:700.1/Schaltbox_Wanne/1"
+    },
+    {
+     "typ": "verbindet",
+     "von": "Z:BT-710:V21",
+     "nach": "Z:BT-710:700.1b/Schaltbox_Deckel/1"
+    },
+    {
+     "typ": "teil_von",
+     "von": "Z:BT-710:V22",
+     "nach": "Z:BT-710:G1"
+    },
+    {
+     "typ": "verbindet",
+     "von": "Z:BT-710:V22",
+     "nach": "Z:BT-710:700.1/Schaltbox_Wanne/1"
+    },
+    {
+     "typ": "verbindet",
+     "von": "Z:BT-710:V22",
+     "nach": "Z:BT-710:700.1b/Schaltbox_Deckel/1"
+    },
+    {
+     "typ": "teil_von",
+     "von": "Z:BT-710:V23",
+     "nach": "Z:BT-710:G1"
+    },
+    {
+     "typ": "verbindet",
+     "von": "Z:BT-710:V23",
+     "nach": "Z:BT-710:700.1/Schaltbox_Wanne/1"
+    },
+    {
+     "typ": "verbindet",
+     "von": "Z:BT-710:V23",
+     "nach": "Z:BT-710:700.1b/Schaltbox_Deckel/1"
+    },
+    {
+     "typ": "teil_von",
+     "von": "Z:BT-710:V24",
+     "nach": "Z:BT-710:G1"
+    },
+    {
+     "typ": "verbindet",
+     "von": "Z:BT-710:V24",
+     "nach": "Z:BT-710:700.1/Schaltbox_Wanne/1"
+    },
+    {
+     "typ": "verbindet",
+     "von": "Z:BT-710:V24",
+     "nach": "Z:BT-710:700.1b/Schaltbox_Deckel/1"
+    },
+    {
+     "typ": "teil_von",
+     "von": "Z:BT-710:V25",
+     "nach": "Z:BT-710:G1"
+    },
+    {
+     "typ": "verbindet",
+     "von": "Z:BT-710:V25",
+     "nach": "Z:BT-710:700.1/Schaltbox_Wanne/1"
+    },
+    {
+     "typ": "verbindet",
+     "von": "Z:BT-710:V25",
+     "nach": "Z:BT-710:700.1b/Schaltbox_Deckel/1"
+    },
+    {
+     "typ": "teil_von",
+     "von": "Z:BT-710:V26",
+     "nach": "Z:BT-710:G1"
+    },
+    {
+     "typ": "verbindet",
+     "von": "Z:BT-710:V26",
+     "nach": "Z:BT-710:700.1/Schaltbox_Wanne/1"
+    },
+    {
+     "typ": "verbindet",
+     "von": "Z:BT-710:V26",
+     "nach": "Z:BT-710:700.1b/Schaltbox_Deckel/1"
+    },
+    {
+     "typ": "teil_von",
+     "von": "Z:BT-710:V27",
+     "nach": "Z:BT-710:G4"
+    },
+    {
+     "typ": "verbindet",
+     "von": "Z:BT-710:V27",
+     "nach": "Z:BT-710:700.6/HV250/1"
+    },
+    {
+     "typ": "teil_von",
+     "von": "Z:BT-710:V28",
+     "nach": "Z:BT-710:G4"
+    },
+    {
+     "typ": "verbindet",
+     "von": "Z:BT-710:V28",
+     "nach": "Z:BT-710:700.6/HV250/1"
+    },
+    {
+     "typ": "teil_von",
+     "von": "Z:BT-710:V29",
+     "nach": "Z:BT-710:G4"
+    },
+    {
+     "typ": "verbindet",
+     "von": "Z:BT-710:V29",
+     "nach": "Z:BT-710:700.6/HV250/1"
+    },
+    {
+     "typ": "teil_von",
+     "von": "Z:BT-710:V30",
+     "nach": "Z:BT-710:G4"
+    },
+    {
+     "typ": "verbindet",
+     "von": "Z:BT-710:V30",
+     "nach": "Z:BT-710:700.6/HV250/1"
+    },
+    {
+     "typ": "teil_von",
+     "von": "Z:BT-710:V31",
+     "nach": "Z:BT-710:G4"
+    },
+    {
+     "typ": "verbindet",
+     "von": "Z:BT-710:V31",
+     "nach": "Z:BT-710:700.6/HV40/1"
+    },
+    {
+     "typ": "teil_von",
+     "von": "Z:BT-710:V32",
+     "nach": "Z:BT-710:G4"
+    },
+    {
+     "typ": "verbindet",
+     "von": "Z:BT-710:V32",
+     "nach": "Z:BT-710:700.6/HV40/1"
+    },
+    {
+     "typ": "teil_von",
+     "von": "Z:BT-710:V33",
+     "nach": "Z:BT-710:G4"
+    },
+    {
+     "typ": "verbindet",
+     "von": "Z:BT-710:V33",
+     "nach": "Z:BT-710:700.6/HV40/1"
+    },
+    {
+     "typ": "teil_von",
+     "von": "Z:BT-710:V34",
+     "nach": "Z:BT-710:G4"
+    },
+    {
+     "typ": "verbindet",
+     "von": "Z:BT-710:V34",
+     "nach": "Z:BT-710:700.6/HV40/1"
+    },
+    {
+     "typ": "teil_von",
+     "von": "Z:BT-710:V35",
+     "nach": "Z:BT-710:G4"
+    },
+    {
+     "typ": "verbindet",
+     "von": "Z:BT-710:V35",
+     "nach": "Z:BT-710:700.7/NV/1"
+    },
+    {
+     "typ": "teil_von",
+     "von": "Z:BT-710:V36",
+     "nach": "Z:BT-710:G4"
+    },
+    {
+     "typ": "verbindet",
+     "von": "Z:BT-710:V36",
+     "nach": "Z:BT-710:700.7/NV/1"
+    },
+    {
+     "typ": "teil_von",
+     "von": "Z:BT-710:V37",
+     "nach": "Z:BT-710:G2"
+    },
+    {
+     "typ": "verbindet",
+     "von": "Z:BT-710:V37",
+     "nach": "Z:BT-710:440.2/Schiene_HV_ein_plus__Pyrosicherung.a/1"
+    },
+    {
+     "typ": "verbindet",
+     "von": "Z:BT-710:V37",
+     "nach": "Z:BT-710:700.4/Pyrosicherung/1"
+    },
+    {
+     "typ": "teil_von",
+     "von": "Z:BT-710:V38",
+     "nach": "Z:BT-710:G2"
+    },
+    {
+     "typ": "verbindet",
+     "von": "Z:BT-710:V38",
+     "nach": "Z:BT-710:440.2/Schiene_Pyrosicherung.b__Hauptschuetz_plus.a/1"
+    },
+    {
+     "typ": "verbindet",
+     "von": "Z:BT-710:V38",
+     "nach": "Z:BT-710:440.2/Schiene_Pyrosicherung.b__Vorladeschuetz.a/1"
+    },
+    {
+     "typ": "verbindet",
+     "von": "Z:BT-710:V38",
+     "nach": "Z:BT-710:700.4/Pyrosicherung/1"
+    },
+    {
+     "typ": "teil_von",
+     "von": "Z:BT-710:V39",
+     "nach": "Z:BT-710:G2"
+    },
+    {
+     "typ": "verbindet",
+     "von": "Z:BT-710:V39",
+     "nach": "Z:BT-710:440.2/Schiene_Pyrosicherung.b__Hauptschuetz_plus.a/1"
+    },
+    {
+     "typ": "verbindet",
+     "von": "Z:BT-710:V39",
+     "nach": "Z:BT-710:700.2/Hauptschuetz_plus/1"
+    },
+    {
+     "typ": "teil_von",
+     "von": "Z:BT-710:V40",
+     "nach": "Z:BT-710:G2"
+    },
+    {
+     "typ": "verbindet",
+     "von": "Z:BT-710:V40",
+     "nach": "Z:BT-710:440.2/Schiene_Pyrosicherung.b__Vorladeschuetz.a/1"
+    },
+    {
+     "typ": "verbindet",
+     "von": "Z:BT-710:V40",
+     "nach": "Z:BT-710:700.3/Vorladeschuetz/1"
+    },
+    {
+     "typ": "teil_von",
+     "von": "Z:BT-710:V41",
+     "nach": "Z:BT-710:G2"
+    },
+    {
+     "typ": "verbindet",
+     "von": "Z:BT-710:V41",
+     "nach": "Z:BT-710:440.2/Schiene_Vorladeschuetz.b__Vorladewiderstand.a/1"
+    },
+    {
+     "typ": "verbindet",
+     "von": "Z:BT-710:V41",
+     "nach": "Z:BT-710:700.3/Vorladeschuetz/1"
+    },
+    {
+     "typ": "teil_von",
+     "von": "Z:BT-710:V42",
+     "nach": "Z:BT-710:G2"
+    },
+    {
+     "typ": "verbindet",
+     "von": "Z:BT-710:V42",
+     "nach": "Z:BT-710:440.2/Schiene_Vorladeschuetz.b__Vorladewiderstand.a/1"
+    },
+    {
+     "typ": "verbindet",
+     "von": "Z:BT-710:V42",
+     "nach": "Z:BT-710:700.3/Vorladewiderstand/1"
+    },
+    {
+     "typ": "teil_von",
+     "von": "Z:BT-710:V43",
+     "nach": "Z:BT-710:G2"
+    },
+    {
+     "typ": "verbindet",
+     "von": "Z:BT-710:V43",
+     "nach": "Z:BT-710:440.2/Schiene_Vorladewiderstand.b__Hauptschuetz_plus.b/1"
+    },
+    {
+     "typ": "verbindet",
+     "von": "Z:BT-710:V43",
+     "nach": "Z:BT-710:700.3/Vorladewiderstand/1"
+    },
+    {
+     "typ": "teil_von",
+     "von": "Z:BT-710:V44",
+     "nach": "Z:BT-710:G2"
+    },
+    {
+     "typ": "verbindet",
+     "von": "Z:BT-710:V44",
+     "nach": "Z:BT-710:440.2/Schiene_Hauptschuetz_plus.b__HV250.plus/1"
+    },
+    {
+     "typ": "verbindet",
+     "von": "Z:BT-710:V44",
+     "nach": "Z:BT-710:440.2/Schiene_Hauptschuetz_plus.b__Schmelzsicherung.a/1"
+    },
+    {
+     "typ": "verbindet",
+     "von": "Z:BT-710:V44",
+     "nach": "Z:BT-710:440.2/Schiene_Vorladewiderstand.b__Hauptschuetz_plus.b/1"
+    },
+    {
+     "typ": "verbindet",
+     "von": "Z:BT-710:V44",
+     "nach": "Z:BT-710:700.2/Hauptschuetz_plus/1"
+    },
+    {
+     "typ": "teil_von",
+     "von": "Z:BT-710:V45",
+     "nach": "Z:BT-710:G2"
+    },
+    {
+     "typ": "verbindet",
+     "von": "Z:BT-710:V45",
+     "nach": "Z:BT-710:440.2/Schiene_Hauptschuetz_plus.b__Schmelzsicherung.a/1"
+    },
+    {
+     "typ": "verbindet",
+     "von": "Z:BT-710:V45",
+     "nach": "Z:BT-710:700.4/Schmelzsicherung/1"
+    },
+    {
+     "typ": "teil_von",
+     "von": "Z:BT-710:V46",
+     "nach": "Z:BT-710:G2"
+    },
+    {
+     "typ": "verbindet",
+     "von": "Z:BT-710:V46",
+     "nach": "Z:BT-710:440.2/Schiene_Hauptschuetz_plus.b__HV250.plus/1"
+    },
+    {
+     "typ": "verbindet",
+     "von": "Z:BT-710:V46",
+     "nach": "Z:BT-710:700.6/HV250/1"
+    },
+    {
+     "typ": "teil_von",
+     "von": "Z:BT-710:V47",
+     "nach": "Z:BT-710:G2"
+    },
+    {
+     "typ": "verbindet",
+     "von": "Z:BT-710:V47",
+     "nach": "Z:BT-710:440.2/Schiene_Schmelzsicherung.b__HV40.plus/1"
+    },
+    {
+     "typ": "verbindet",
+     "von": "Z:BT-710:V47",
+     "nach": "Z:BT-710:700.4/Schmelzsicherung/1"
+    },
+    {
+     "typ": "teil_von",
+     "von": "Z:BT-710:V48",
+     "nach": "Z:BT-710:G2"
+    },
+    {
+     "typ": "verbindet",
+     "von": "Z:BT-710:V48",
+     "nach": "Z:BT-710:440.2/Schiene_Schmelzsicherung.b__HV40.plus/1"
+    },
+    {
+     "typ": "verbindet",
+     "von": "Z:BT-710:V48",
+     "nach": "Z:BT-710:700.6/HV40/1"
+    },
+    {
+     "typ": "teil_von",
+     "von": "Z:BT-710:V49",
+     "nach": "Z:BT-710:G2"
+    },
+    {
+     "typ": "verbindet",
+     "von": "Z:BT-710:V49",
+     "nach": "Z:BT-710:440.2/Schiene_HV_ein_minus__Shunt.a/1"
+    },
+    {
+     "typ": "teil_von",
+     "von": "Z:BT-710:V50",
+     "nach": "Z:BT-710:G2"
+    },
+    {
+     "typ": "verbindet",
+     "von": "Z:BT-710:V50",
+     "nach": "Z:BT-710:440.2/Schiene_Shunt.b__Hauptschuetz_minus.a/1"
+    },
+    {
+     "typ": "teil_von",
+     "von": "Z:BT-710:V51",
+     "nach": "Z:BT-710:G2"
+    },
+    {
+     "typ": "verbindet",
+     "von": "Z:BT-710:V51",
+     "nach": "Z:BT-710:440.2/Schiene_Shunt.b__Hauptschuetz_minus.a/1"
+    },
+    {
+     "typ": "verbindet",
+     "von": "Z:BT-710:V51",
+     "nach": "Z:BT-710:700.2/Hauptschuetz_minus/1"
+    },
+    {
+     "typ": "teil_von",
+     "von": "Z:BT-710:V52",
+     "nach": "Z:BT-710:G2"
+    },
+    {
+     "typ": "verbindet",
+     "von": "Z:BT-710:V52",
+     "nach": "Z:BT-710:440.2/Schiene_Hauptschuetz_minus.b__HV250.minus/1"
+    },
+    {
+     "typ": "verbindet",
+     "von": "Z:BT-710:V52",
+     "nach": "Z:BT-710:440.2/Schiene_Hauptschuetz_minus.b__HV40.minus/1"
+    },
+    {
+     "typ": "verbindet",
+     "von": "Z:BT-710:V52",
+     "nach": "Z:BT-710:700.2/Hauptschuetz_minus/1"
+    },
+    {
+     "typ": "teil_von",
+     "von": "Z:BT-710:V53",
+     "nach": "Z:BT-710:G2"
+    },
+    {
+     "typ": "verbindet",
+     "von": "Z:BT-710:V53",
+     "nach": "Z:BT-710:440.2/Schiene_Hauptschuetz_minus.b__HV250.minus/1"
+    },
+    {
+     "typ": "verbindet",
+     "von": "Z:BT-710:V53",
+     "nach": "Z:BT-710:700.6/HV250/1"
+    },
+    {
+     "typ": "teil_von",
+     "von": "Z:BT-710:V54",
+     "nach": "Z:BT-710:G2"
+    },
+    {
+     "typ": "verbindet",
+     "von": "Z:BT-710:V54",
+     "nach": "Z:BT-710:440.2/Schiene_Hauptschuetz_minus.b__HV40.minus/1"
+    },
+    {
+     "typ": "verbindet",
+     "von": "Z:BT-710:V54",
+     "nach": "Z:BT-710:700.6/HV40/1"
+    },
+    {
+     "typ": "teil_von",
+     "von": "Z:BT-710:V55",
+     "nach": "Z:BT-710:G1"
+    },
+    {
+     "typ": "verbindet",
+     "von": "Z:BT-710:V55",
+     "nach": "Z:BT-710:700.1/Schaltbox_Wanne/1"
+    },
+    {
+     "typ": "verbindet",
+     "von": "Z:BT-710:V55",
+     "nach": "Z:BT-710:700.2/Hauptschuetz_plus/1"
+    },
+    {
+     "typ": "teil_von",
+     "von": "Z:BT-710:V56",
+     "nach": "Z:BT-710:G1"
+    },
+    {
+     "typ": "verbindet",
+     "von": "Z:BT-710:V56",
+     "nach": "Z:BT-710:700.1/Schaltbox_Wanne/1"
+    },
+    {
+     "typ": "verbindet",
+     "von": "Z:BT-710:V56",
+     "nach": "Z:BT-710:700.2/Hauptschuetz_plus/1"
+    },
+    {
+     "typ": "teil_von",
+     "von": "Z:BT-710:V57",
+     "nach": "Z:BT-710:G1"
+    },
+    {
+     "typ": "verbindet",
+     "von": "Z:BT-710:V57",
+     "nach": "Z:BT-710:700.1/Schaltbox_Wanne/1"
+    },
+    {
+     "typ": "verbindet",
+     "von": "Z:BT-710:V57",
+     "nach": "Z:BT-710:700.2/Hauptschuetz_minus/1"
+    },
+    {
+     "typ": "teil_von",
+     "von": "Z:BT-710:V58",
+     "nach": "Z:BT-710:G1"
+    },
+    {
+     "typ": "verbindet",
+     "von": "Z:BT-710:V58",
+     "nach": "Z:BT-710:700.1/Schaltbox_Wanne/1"
+    },
+    {
+     "typ": "verbindet",
+     "von": "Z:BT-710:V58",
+     "nach": "Z:BT-710:700.2/Hauptschuetz_minus/1"
+    },
+    {
+     "typ": "teil_von",
+     "von": "Z:BT-710:V59",
+     "nach": "Z:BT-710:G1"
+    },
+    {
+     "typ": "verbindet",
+     "von": "Z:BT-710:V59",
+     "nach": "Z:BT-710:580.1/Dichtung_Schaltbox/1"
+    },
+    {
+     "typ": "verbindet",
+     "von": "Z:BT-710:V59",
+     "nach": "Z:BT-710:700.1b/Schaltbox_Deckel/1"
+    },
+    {
+     "typ": "verbindet",
+     "von": "Z:BT-710:V59",
+     "nach": "Z:BT-710:700.1/Schaltbox_Wanne/1"
+    },
+    {
+     "typ": "teil_von",
+     "von": "Z:BT-710:V60",
+     "nach": "Z:BT-710:G2"
+    },
+    {
+     "typ": "verbindet",
+     "von": "Z:BT-710:V60",
+     "nach": "Z:BT-710:440.2/Schiene_Pyrosicherung.b__Vorladeschuetz.a/1"
+    },
+    {
+     "typ": "teil_von",
+     "von": "Z:BT-710:V61",
+     "nach": "Z:BT-710:G2"
+    },
+    {
+     "typ": "verbindet",
+     "von": "Z:BT-710:V61",
+     "nach": "Z:BT-710:440.2/Schiene_Vorladewiderstand.b__Hauptschuetz_plus.b/1"
+    },
+    {
+     "typ": "teil_von",
+     "von": "Z:BT-710:V62",
+     "nach": "Z:BT-710:G2"
+    },
+    {
+     "typ": "verbindet",
+     "von": "Z:BT-710:V62",
+     "nach": "Z:BT-710:440.2/Schiene_Hauptschuetz_plus.b__Schmelzsicherung.a/1"
+    },
+    {
+     "typ": "teil_von",
+     "von": "Z:BT-710:V63",
+     "nach": "Z:BT-710:G2"
+    },
+    {
+     "typ": "verbindet",
+     "von": "Z:BT-710:V63",
+     "nach": "Z:BT-710:440.2/Schiene_Hauptschuetz_plus.b__HV250.plus/1"
+    },
+    {
+     "typ": "teil_von",
+     "von": "Z:BT-710:V64",
+     "nach": "Z:BT-710:G2"
+    },
+    {
+     "typ": "verbindet",
+     "von": "Z:BT-710:V64",
+     "nach": "Z:BT-710:440.2/Schiene_Schmelzsicherung.b__HV40.plus/1"
+    },
+    {
+     "typ": "teil_von",
+     "von": "Z:BT-710:V65",
+     "nach": "Z:BT-710:G2"
+    },
+    {
+     "typ": "verbindet",
+     "von": "Z:BT-710:V65",
+     "nach": "Z:BT-710:440.2/Schiene_HV_ein_minus__Shunt.a/1"
+    },
+    {
+     "typ": "teil_von",
+     "von": "Z:BT-710:V66",
+     "nach": "Z:BT-710:G2"
+    },
+    {
+     "typ": "verbindet",
+     "von": "Z:BT-710:V66",
+     "nach": "Z:BT-710:440.2/Schiene_Shunt.b__Hauptschuetz_minus.a/1"
+    },
+    {
+     "typ": "teil_von",
+     "von": "Z:BT-710:V67",
+     "nach": "Z:BT-710:G2"
+    },
+    {
+     "typ": "verbindet",
+     "von": "Z:BT-710:V67",
+     "nach": "Z:BT-710:440.2/Schiene_Hauptschuetz_minus.b__HV250.minus/1"
+    },
+    {
+     "typ": "teil_von",
+     "von": "Z:BT-710:V68",
+     "nach": "Z:BT-710:G2"
+    },
+    {
+     "typ": "verbindet",
+     "von": "Z:BT-710:V68",
+     "nach": "Z:BT-710:440.2/Schiene_Hauptschuetz_minus.b__HV40.minus/1"
     }
    ]
   }

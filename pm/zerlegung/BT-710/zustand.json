@@ -1,12 +1,10 @@
 {
- "durchlauf": 1,
+ "durchlauf": 2,
  "offen": [
-  "G1",
-  "G2",
-  "G3",
-  "G4"
+  "D3",
+  "D4"
  ],
- "blaetter": 237,
+ "blaetter": 238,
  "pruefung": {
   "P1": {
    "ok": true,
@@ -17,7 +15,7 @@
   },
   "P2": {
    "ok": true,
-   "blaetter": 237,
+   "blaetter": 238,
    "ohne_beleg": 0
   },
   "P3": {
@@ -27,17 +25,26 @@
    "abweichung_prozent": 0.0
   },
   "P4": {
-   "ok": false,
+   "ok": true,
    "paare": 235,
-   "ohne_verbindung": 235,
-   "verbindungsknoten": 0
+   "ohne_verbindung": 0,
+   "verbindungsknoten": 68
   },
   "P5": {
    "ok": true,
-   "blaetter": 237,
+   "blaetter": 238,
    "ungueltig": 0,
    "beispiel": []
   }
  },
- "abbruch": null
+ "abbruch": null,
+ "ohne_beruehrung": [
+  "700.8/Entgasungsventil/1",
+  "700.11/Typschild/1"
+ ],
+ "offen_detail": {
+  "D3": "64 Normteile: Größe/Länge/Norm aus CAD-Maßen prüfen",
+  "D4": "BMS-Platine 300.1 (134 Bauelemente)"
+ },
+ "hinweis_opus_d2": "R5–R8 mit Auslegungsfolge gemeldet; kein Abbruch, weil kein Schritt eine neue Annahme braucht (ERWARTUNG §5): Baum bildet CAD-Stand mit markierten Lücken ab"
 }

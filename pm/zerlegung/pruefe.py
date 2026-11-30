@@ -27,7 +27,7 @@ soll = [x["id"] for x in T["teile"]] + [x["id"] for x in T["bauelemente"]]
 beleg_zaehl = {}
 for k in kn:
     m = re.match(r"(cad|kicad):(.+)", k.get("beleg") or "")
-    if m:
+    if m and not (k.get("beleg") or "").startswith("cad:beruehrung:"):   # D2: Verbindungsknoten belegen sich mit Berührungsindizes, nicht mit einem Körper
         key = m.group(2) if m.group(1) == "cad" else f"300.1/{m.group(2)}"
         beleg_zaehl[key] = beleg_zaehl.get(key, 0) + 1
 fehlt = [i for i in soll if beleg_zaehl.get(i, 0) == 0]
@@ -37,7 +37,7 @@ res["P1"] = dict(ok=not fehlt and not doppelt and not fremd, soll=len(soll), feh
 
 # P2: jedes Blatt hat CAD-, KiCad-, Akten- oder Annahmeverweis
 gueltig = re.compile(r"^(cad:|kicad:|ENT-|annahme:)")
-ohne = [k["id"] for k in blaetter if not gueltig.match(k.get("beleg") or "") or (k["beleg"].startswith("cad:") and k["beleg"][4:] not in soll)]
+ohne = [k["id"] for k in blaetter if k["art"] != "verbindung" and (not gueltig.match(k.get("beleg") or "") or (k["beleg"].startswith("cad:") and k["beleg"][4:] not in soll))]
 res["P2"] = dict(ok=not ohne, blaetter=len(blaetter), ohne_beleg=len(ohne))
 
 # P3: Massenbilanz
@@ -57,7 +57,8 @@ res["P3"] = dict(ok=abw <= 2.0, soll_kg=round(m_soll, 4), ist_kg=round(m_ist, 4)
 verb = [k for k in kn if k["art"] == "verbindung"]
 abgedeckt = set(); 
 for k in verb:
-    v = (k.get("verbindung") or {}).get("verbindet") or []
+    # D2: abgedeckt sind Paare innerhalb von verbindet plus Verbindungselementen (Kinder der Verbindung); sonst blieben die Paare Schraube/Teil offen
+    v = list((k.get("verbindung") or {}).get("verbindet") or []) + kinder.get(k["id"], [])
     for i in range(len(v)):
         for j in range(i + 1, len(v)): abgedeckt.add(frozenset((v[i], v[j])))
 for b in Bm.get("begruendungen_anlage", []): abgedeckt.add(frozenset(b["paar"]))

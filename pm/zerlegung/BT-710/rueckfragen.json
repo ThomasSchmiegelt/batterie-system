@@ -5,7 +5,8 @@
   "knoten": "580.1/Dichtung_Schaltbox/1",
   "eingetragen": "einzelteil, Annahme",
   "entscheidung_opus": "einzelteil (Formdichtung EPDM, Körper im CAD); Fertigung: Annahme",
-  "status": "entschieden (Opus, Einordnung ohne Auslegungsfolge)"
+  "status": "entschieden (Opus, Einordnung ohne Auslegungsfolge)",
+  "durchlauf": 1
  },
  {
   "id": "R2",
@@ -13,7 +14,8 @@
   "knoten": "590.2/*",
   "eingetragen": "kaufteil, Annahme",
   "entscheidung_opus": "normteil, Norm „DIN 46235 Rohrkabelschuh (Annahme, Maß in D3 prüfen)“",
-  "status": "entschieden (Opus, Einordnung ohne Auslegungsfolge)"
+  "status": "entschieden (Opus, Einordnung ohne Auslegungsfolge)",
+  "durchlauf": 1
  },
  {
   "id": "R3",
@@ -21,7 +23,8 @@
   "knoten": "700.3/*",
   "eingetragen": "kaufteil, Annahme",
   "entscheidung_opus": "kein Zerlegungsthema: gleiche Maße von Vorladeschütz und -widerstand sind eine CAD-Annahme (annahmen.json, Datenblatt-Maßbuchstaben ungeprüft) → als Beobachtung zu B-BAT-061, keine Auslegungsfolge",
-  "status": "entschieden (Opus, Einordnung ohne Auslegungsfolge)"
+  "status": "entschieden (Opus, Einordnung ohne Auslegungsfolge)",
+  "durchlauf": 1
  },
  {
   "id": "R4",
@@ -29,6 +32,55 @@
   "knoten": "300.5/*, 300.4/*",
   "eingetragen": "kaufteil, Annahme",
   "entscheidung_opus": "kaufteil, typ „Annahme“; Werkstoff für Kaufteile nicht Pflicht, Masse aus CAD",
-  "status": "entschieden (Opus, Einordnung ohne Auslegungsfolge)"
+  "status": "entschieden (Opus, Einordnung ohne Auslegungsfolge)",
+  "durchlauf": 1
+ },
+ {
+  "id": "R5",
+  "durchlauf": 2,
+  "thema": "Befestigung fehlt im CAD: Pyro-/Schmelzsicherung, Shunt, Vorladeschütz, Vorladewiderstand, Isolationswächter, Gassensor, BMS-Platine liegen auf der Wanne, keine Schraube berührt beide Teile; Druckausgleichskappe ohne Halterung im Deckel",
+  "knoten": "siehe baum.json begruendungen_anlage (Text Rückfrage R5)",
+  "auslegungsfolge": true,
+  "status": "an Autor gemeldet (B-BAT-062), Konstruktionsänderung in der nächsten Schleife; Zerlegung bildet den CAD-Stand ab, keine Annahme eingesetzt"
+ },
+ {
+  "id": "R6",
+  "durchlauf": 2,
+  "thema": "Stecker HV250/HV40/NV: Flanschschrauben (V27..V36) berühren nur das Gerät, kein Gegenstück (Gehäusewand) im CAD; Hüllquader von HV250/HV40 überlappen die Wanne in x um 5 mm ohne Berührungspaar",
+  "knoten": "V27..V36",
+  "auslegungsfolge": true,
+  "status": "an Autor gemeldet (B-BAT-062), Konstruktionsänderung in der nächsten Schleife; Zerlegung bildet den CAD-Stand ab, keine Annahme eingesetzt"
+ },
+ {
+  "id": "R7",
+  "durchlauf": 2,
+  "thema": "8 Stromschienen berühren die Alu-Wanne (Anlage, kein Befestigungselement): Isolation/Abstand zur Wanne nicht modelliert",
+  "knoten": "440.2/* gegen 700.1",
+  "auslegungsfolge": true,
+  "status": "an Autor gemeldet (B-BAT-062), Konstruktionsänderung in der nächsten Schleife; Zerlegung bildet den CAD-Stand ab, keine Annahme eingesetzt"
+ },
+ {
+  "id": "R8",
+  "durchlauf": 2,
+  "thema": "Kabelschuhe Plus/Minus Box liegen an Schienen an; Klemmung (Bolzen/Mutter) und Kabel nicht im CAD",
+  "knoten": "590.2/Kabelschuh_*",
+  "auslegungsfolge": true,
+  "status": "an Autor gemeldet (B-BAT-062), Konstruktionsänderung in der nächsten Schleife; Zerlegung bildet den CAD-Stand ab, keine Annahme eingesetzt"
+ },
+ {
+  "id": "R9",
+  "durchlauf": 2,
+  "thema": "Entgasungsventil 700.8 (30 mm Abstand zur Wanne) und Typschild 700.11 (1203 mm Abstand) berühren kein Teil: ohne Befestigung im CAD (zustand.json ohne_beruehrung)",
+  "knoten": "700.8, 700.11",
+  "auslegungsfolge": false,
+  "status": "Teil von B-BAT-062"
+ },
+ {
+  "id": "R10",
+  "durchlauf": 2,
+  "thema": "Änderung an pruefe.py für D2: P4 zählt Paare innerhalb verbindet plus Kinder der Verbindung (sonst bleiben Paare Schraube/Teil offen); P1/P2 ignorieren Beleg cad:beruehrung: der Verbindungsknoten. Begründungsliste liegt in baum.json begruendungen_anlage (Feld typ anlage|modellfehler)",
+  "knoten": "pruefe.py",
+  "auslegungsfolge": false,
+  "status": "geprüft Opus: Änderung pruefe.py angenommen (Verbindungsknoten ohne CAD-Körper; Verbindungselemente decken ihre Paare)"
  }
 ]
