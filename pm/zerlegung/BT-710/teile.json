@@ -1,0 +1,5396 @@
+{
+ "meta": {
+  "hinweis": "KI-generiert (Claude Sonnet 5.5, stufe0.py), Entwurf",
+  "datum": "2026-11-30 15:19",
+  "variante": "LFP",
+  "quelle_cad": "cad/baukasten/ausgabe/ergebnis_LFP.json + Generatoren (wie montage.py)",
+  "stueckliste_version": "0.3",
+  "huellquader_schaltbox": [
+   1553.0,
+   528.75,
+   117.0,
+   2020.0,
+   901.25,
+   242.0
+  ],
+  "zahl_koerper": 104,
+  "zahl_bauelemente": 134,
+  "masse_summe_kg": 8.480444,
+  "masse_in_schaltbox_kg": 8.279416,
+  "masse_ohne_wert": [],
+  "auswahlregel": "siehe Kopf von stufe0.py",
+  "dauer_s": 20.5
+ },
+ "teile": [
+  {
+   "id": "700.1/Schaltbox_Wanne/1",
+   "name": "Schaltbox_Wanne",
+   "bt": "BT-710",
+   "pos": "700.1",
+   "generator": "schaltbox.gehaeuse",
+   "werkstoff": "Al",
+   "art_quelle": "cad",
+   "volumen_mm3": 714837.766,
+   "masse_kg": 1.930062,
+   "masse_quelle": "CAD-Volumen",
+   "huellquader": {
+    "min": [
+     1553.0,
+     528.75,
+     117.0
+    ],
+    "max": [
+     2020.0,
+     901.25,
+     237.0
+    ]
+   },
+   "schwerpunkt": [
+    1786.906,
+    715.071,
+    155.124
+   ],
+   "in_schaltbox": true,
+   "auswahl": "position_700_oder_300.1"
+  },
+  {
+   "id": "700.1b/Schaltbox_Deckel/1",
+   "name": "Schaltbox_Deckel",
+   "bt": "BT-710",
+   "pos": "700.1b",
+   "generator": "schaltbox.deckel",
+   "werkstoff": "Al_eloxiert",
+   "art_quelle": "cad",
+   "volumen_mm3": 346796.766,
+   "masse_kg": 0.936351,
+   "masse_quelle": "CAD-Volumen",
+   "huellquader": {
+    "min": [
+     1553.0,
+     528.75,
+     240.0
+    ],
+    "max": [
+     2020.0,
+     901.25,
+     242.0
+    ]
+   },
+   "schwerpunkt": [
+    1786.474,
+    715.0,
+    241.0
+   ],
+   "in_schaltbox": true,
+   "auswahl": "position_700_oder_300.1"
+  },
+  {
+   "id": "700.1b/Schaltbox_Druckausgleich_Kappe/1",
+   "name": "Schaltbox_Druckausgleich_Kappe",
+   "bt": "BT-710",
+   "pos": "700.1b",
+   "generator": "schaltbox.deckel",
+   "werkstoff": "PA66GF30",
+   "art_quelle": "cad",
+   "volumen_mm3": 232.333,
+   "masse_kg": 0.000314,
+   "masse_quelle": "CAD-Volumen",
+   "huellquader": {
+    "min": [
+     1780.65,
+     709.15,
+     240.0
+    ],
+    "max": [
+     1792.35,
+     720.85,
+     243.95
+    ]
+   },
+   "schwerpunkt": [
+    1786.5,
+    715.0,
+    242.782
+   ],
+   "in_schaltbox": true,
+   "auswahl": "position_700_oder_300.1"
+  },
+  {
+   "id": "440.2/Schiene_HV_ein_plus__Pyrosicherung.a/1",
+   "name": "Schiene_HV_ein_plus__Pyrosicherung.a",
+   "bt": "BT-440",
+   "pos": "440.2",
+   "generator": "verbinder.stromschiene",
+   "werkstoff": "Cu",
+   "art_quelle": "cad",
+   "volumen_mm3": 10857.03,
+   "masse_kg": 0.097279,
+   "masse_quelle": "CAD-Volumen",
+   "huellquader": {
+    "min": [
+     1667.5,
+     536.25,
+     128.5
+    ],
+    "max": [
+     1706.0,
+     590.25,
+     237.5
+    ]
+   },
+   "schwerpunkt": [
+    1687.504,
+    560.846,
+    181.19
+   ],
+   "in_schaltbox": true,
+   "auswahl": "huellquader_schneidet_schaltbox"
+  },
+  {
+   "id": "440.2/Schiene_Pyrosicherung.b__Hauptschuetz_plus.a/1",
+   "name": "Schiene_Pyrosicherung.b__Hauptschuetz_plus.a",
+   "bt": "BT-440",
+   "pos": "440.2",
+   "generator": "verbinder.stromschiene",
+   "werkstoff": "Cu",
+   "art_quelle": "cad",
+   "volumen_mm3": 11596.53,
+   "masse_kg": 0.103905,
+   "masse_quelle": "CAD-Volumen",
+   "huellquader": {
+    "min": [
+     1590.0,
+     565.25,
+     127.75
+    ],
+    "max": [
+     1622.75,
+     627.75,
+     178.0
+    ]
+   },
+   "schwerpunkt": [
+    1603.847,
+    599.657,
+    162.432
+   ],
+   "in_schaltbox": true,
+   "auswahl": "huellquader_schneidet_schaltbox"
+  },
+  {
+   "id": "440.2/Schiene_Pyrosicherung.b__Vorladeschuetz.a/1",
+   "name": "Schiene_Pyrosicherung.b__Vorladeschuetz.a",
+   "bt": "BT-440",
+   "pos": "440.2",
+   "generator": "verbinder.stromschiene",
+   "werkstoff": "Cu",
+   "art_quelle": "cad",
+   "volumen_mm3": 17530.905,
+   "masse_kg": 0.157077,
+   "masse_quelle": "CAD-Volumen",
+   "huellquader": {
+    "min": [
+     1590.0,
+     565.25,
+     128.5
+    ],
+    "max": [
+     1708.625,
+     627.75,
+     178.0
+    ]
+   },
+   "schwerpunkt": [
+    1652.425,
+    590.841,
+    168.439
+   ],
+   "in_schaltbox": true,
+   "auswahl": "huellquader_schneidet_schaltbox"
+  },
+  {
+   "id": "440.2/Schiene_Vorladeschuetz.b__Vorladewiderstand.a/1",
+   "name": "Schiene_Vorladeschuetz.b__Vorladewiderstand.a",
+   "bt": "BT-440",
+   "pos": "440.2",
+   "generator": "verbinder.stromschiene",
+   "werkstoff": "Cu",
+   "art_quelle": "cad",
+   "volumen_mm3": 10665.405,
+   "masse_kg": 0.095562,
+   "masse_quelle": "CAD-Volumen",
+   "huellquader": {
+    "min": [
+     1723.875,
+     613.75,
+     119.0
+    ],
+    "max": [
+     1793.48,
+     638.75,
+     178.0
+    ]
+   },
+   "schwerpunkt": [
+    1761.108,
+    626.25,
+    159.906
+   ],
+   "in_schaltbox": true,
+   "auswahl": "huellquader_schneidet_schaltbox"
+  },
+  {
+   "id": "440.2/Schiene_Vorladewiderstand.b__Hauptschuetz_plus.b/1",
+   "name": "Schiene_Vorladewiderstand.b__Hauptschuetz_plus.b",
+   "bt": "BT-440",
+   "pos": "440.2",
+   "generator": "verbinder.stromschiene",
+   "werkstoff": "Cu",
+   "art_quelle": "cad",
+   "volumen_mm3": 20295.78,
+   "masse_kg": 0.18185,
+   "masse_quelle": "CAD-Volumen",
+   "huellquader": {
+    "min": [
+     1623.25,
+     613.75,
+     119.0
+    ],
+    "max": [
+     1814.51,
+     638.75,
+     178.0
+    ]
+   },
+   "schwerpunkt": [
+    1721.568,
+    626.25,
+    166.705
+   ],
+   "in_schaltbox": true,
+   "auswahl": "huellquader_schneidet_schaltbox"
+  },
+  {
+   "id": "440.2/Schiene_Hauptschuetz_plus.b__Schmelzsicherung.a/1",
+   "name": "Schiene_Hauptschuetz_plus.b__Schmelzsicherung.a",
+   "bt": "BT-440",
+   "pos": "440.2",
+   "generator": "verbinder.stromschiene",
+   "werkstoff": "Cu",
+   "art_quelle": "cad",
+   "volumen_mm3": 26644.53,
+   "masse_kg": 0.238735,
+   "masse_quelle": "CAD-Volumen",
+   "huellquader": {
+    "min": [
+     1623.25,
+     563.25,
+     126.5
+    ],
+    "max": [
+     1861.0,
+     638.75,
+     178.0
+    ]
+   },
+   "schwerpunkt": [
+    1756.267,
+    615.784,
+    170.114
+   ],
+   "in_schaltbox": true,
+   "auswahl": "huellquader_schneidet_schaltbox"
+  },
+  {
+   "id": "440.2/Schiene_Hauptschuetz_plus.b__HV250.plus/1",
+   "name": "Schiene_Hauptschuetz_plus.b__HV250.plus",
+   "bt": "BT-440",
+   "pos": "440.2",
+   "generator": "verbinder.stromschiene",
+   "werkstoff": "Cu",
+   "art_quelle": "cad",
+   "volumen_mm3": 14719.53,
+   "masse_kg": 0.131887,
+   "masse_quelle": "CAD-Volumen",
+   "huellquader": {
+    "min": [
+     1544.0,
+     580.75,
+     127.75
+    ],
+    "max": [
+     1648.25,
+     638.75,
+     178.0
+    ]
+   },
+   "schwerpunkt": [
+    1591.63,
+    616.746,
+    166.723
+   ],
+   "in_schaltbox": true,
+   "auswahl": "huellquader_schneidet_schaltbox"
+  },
+  {
+   "id": "440.2/Schiene_Schmelzsicherung.b__HV40.plus/1",
+   "name": "Schiene_Schmelzsicherung.b__HV40.plus",
+   "bt": "BT-440",
+   "pos": "440.2",
+   "generator": "verbinder.stromschiene",
+   "werkstoff": "Cu",
+   "art_quelle": "cad",
+   "volumen_mm3": 25116.78,
+   "masse_kg": 0.225046,
+   "masse_quelle": "CAD-Volumen",
+   "huellquader": {
+    "min": [
+     1544.0,
+     563.25,
+     126.5
+    ],
+    "max": [
+     1728.0,
+     663.7,
+     178.0
+    ]
+   },
+   "schwerpunkt": [
+    1623.749,
+    594.636,
+    169.897
+   ],
+   "in_schaltbox": true,
+   "auswahl": "huellquader_schneidet_schaltbox"
+  },
+  {
+   "id": "440.2/Schiene_HV_ein_minus__Shunt.a/1",
+   "name": "Schiene_HV_ein_minus__Shunt.a",
+   "bt": "BT-440",
+   "pos": "440.2",
+   "generator": "verbinder.stromschiene",
+   "werkstoff": "Cu",
+   "art_quelle": "cad",
+   "volumen_mm3": 19572.03,
+   "masse_kg": 0.175365,
+   "masse_quelle": "CAD-Volumen",
+   "huellquader": {
+    "min": [
+     1641.0,
+     753.35,
+     146.2
+    ],
+    "max": [
+     1691.0,
+     893.75,
+     237.5
+    ]
+   },
+   "schwerpunkt": [
+    1669.207,
+    826.965,
+    177.726
+   ],
+   "in_schaltbox": true,
+   "auswahl": "huellquader_schneidet_schaltbox"
+  },
+  {
+   "id": "440.2/Schiene_Shunt.b__Hauptschuetz_minus.a/1",
+   "name": "Schiene_Shunt.b__Hauptschuetz_minus.a",
+   "bt": "BT-440",
+   "pos": "440.2",
+   "generator": "verbinder.stromschiene",
+   "werkstoff": "Cu",
+   "art_quelle": "cad",
+   "volumen_mm3": 36488.28,
+   "masse_kg": 0.326935,
+   "masse_quelle": "CAD-Volumen",
+   "huellquader": {
+    "min": [
+     1578.0,
+     624.75,
+     127.75
+    ],
+    "max": [
+     1869.24,
+     778.35,
+     178.0
+    ]
+   },
+   "schwerpunkt": [
+    1763.942,
+    732.573,
+    171.291
+   ],
+   "in_schaltbox": true,
+   "auswahl": "huellquader_schneidet_schaltbox"
+  },
+  {
+   "id": "440.2/Schiene_Hauptschuetz_minus.b__HV250.minus/1",
+   "name": "Schiene_Hauptschuetz_minus.b__HV250.minus",
+   "bt": "BT-440",
+   "pos": "440.2",
+   "generator": "verbinder.stromschiene",
+   "werkstoff": "Cu",
+   "art_quelle": "cad",
+   "volumen_mm3": 35831.28,
+   "masse_kg": 0.321048,
+   "masse_quelle": "CAD-Volumen",
+   "huellquader": {
+    "min": [
+     1544.0,
+     545.75,
+     127.75
+    ],
+    "max": [
+     1894.74,
+     638.75,
+     178.0
+    ]
+   },
+   "schwerpunkt": [
+    1700.068,
+    615.639,
+    172.484
+   ],
+   "in_schaltbox": true,
+   "auswahl": "huellquader_schneidet_schaltbox"
+  },
+  {
+   "id": "440.2/Schiene_Hauptschuetz_minus.b__HV40.minus/1",
+   "name": "Schiene_Hauptschuetz_minus.b__HV40.minus",
+   "bt": "BT-440",
+   "pos": "440.2",
+   "generator": "verbinder.stromschiene",
+   "werkstoff": "Cu",
+   "art_quelle": "cad",
+   "volumen_mm3": 31702.08,
+   "masse_kg": 0.284051,
+   "masse_quelle": "CAD-Volumen",
+   "huellquader": {
+    "min": [
+     1544.0,
+     613.75,
+     127.75
+    ],
+    "max": [
+     1894.74,
+     643.4,
+     178.0
+    ]
+   },
+   "schwerpunkt": [
+    1718.814,
+    626.769,
+    171.408
+   ],
+   "in_schaltbox": true,
+   "auswahl": "huellquader_schneidet_schaltbox"
+  },
+  {
+   "id": "300.1/BMS_Platine/1",
+   "name": "BMS_Platine",
+   "bt": "BT-310",
+   "pos": "300.1",
+   "generator": "elektronik.bms_platine",
+   "werkstoff": "Leiterplatte",
+   "art_quelle": "cad",
+   "volumen_mm3": 65431.504,
+   "masse_kg": 0.4,
+   "masse_quelle": "Akte/Stückliste",
+   "huellquader": {
+    "min": [
+     1674.0,
+     724.25,
+     119.0
+    ],
+    "max": [
+     1874.0,
+     874.25,
+     140.6
+    ]
+   },
+   "schwerpunkt": [
+    1778.539,
+    813.486,
+    129.393
+   ],
+   "in_schaltbox": true,
+   "auswahl": "position_700_oder_300.1"
+  },
+  {
+   "id": "300.4/Shunt/1",
+   "name": "Shunt",
+   "bt": "BT-340",
+   "pos": "300.4",
+   "generator": "elektronik.shunt",
+   "werkstoff": "Cu",
+   "art_quelle": "cad",
+   "volumen_mm3": 104686.296,
+   "masse_kg": 0.1,
+   "masse_quelle": "Akte/Stückliste",
+   "huellquader": {
+    "min": [
+     1580.0,
+     724.25,
+     119.0
+    ],
+    "max": [
+     1664.0,
+     807.45,
+     134.2
+    ]
+   },
+   "schwerpunkt": [
+    1622.0,
+    765.85,
+    126.588
+   ],
+   "in_schaltbox": true,
+   "auswahl": "huellquader_schneidet_schaltbox"
+  },
+  {
+   "id": "300.5/Isolationswaechter/1",
+   "name": "Isolationswaechter",
+   "bt": "BT-350",
+   "pos": "300.5",
+   "generator": "elektronik.isolationswaechter",
+   "werkstoff": "Leiterplatte",
+   "art_quelle": "cad",
+   "volumen_mm3": 35615.846,
+   "masse_kg": 0.065889,
+   "masse_quelle": "CAD-Volumen",
+   "huellquader": {
+    "min": [
+     1884.0,
+     724.25,
+     119.0
+    ],
+    "max": [
+     1944.0,
+     764.25,
+     134.0
+    ]
+   },
+   "schwerpunkt": [
+    1914.0,
+    744.25,
+    126.5
+   ],
+   "in_schaltbox": true,
+   "auswahl": "huellquader_schneidet_schaltbox"
+  },
+  {
+   "id": "700.2/Hauptschuetz_plus/1",
+   "name": "Hauptschuetz_plus",
+   "bt": "BT-711",
+   "pos": "700.2",
+   "generator": "kaufteile.schuetz_haupt",
+   "werkstoff": "Stahl",
+   "art_quelle": "cad",
+   "volumen_mm3": 274446.925,
+   "masse_kg": 0.4,
+   "masse_quelle": "Akte/Stückliste",
+   "huellquader": {
+    "min": [
+     1580.0,
+     624.75,
+     119.0
+    ],
+    "max": [
+     1666.0,
+     723.25,
+     161.5
+    ]
+   },
+   "schwerpunkt": [
+    1623.0,
+    676.852,
+    140.203
+   ],
+   "in_schaltbox": true,
+   "auswahl": "position_700_oder_300.1"
+  },
+  {
+   "id": "700.2/Hauptschuetz_minus/1",
+   "name": "Hauptschuetz_minus",
+   "bt": "BT-711",
+   "pos": "700.2",
+   "generator": "kaufteile.schuetz_haupt",
+   "werkstoff": "Stahl",
+   "art_quelle": "cad",
+   "volumen_mm3": 274446.925,
+   "masse_kg": 0.4,
+   "masse_quelle": "Akte/Stückliste",
+   "huellquader": {
+    "min": [
+     1826.49,
+     624.75,
+     119.0
+    ],
+    "max": [
+     1912.49,
+     723.25,
+     161.5
+    ]
+   },
+   "schwerpunkt": [
+    1869.49,
+    676.852,
+    140.203
+   ],
+   "in_schaltbox": true,
+   "auswahl": "position_700_oder_300.1"
+  },
+  {
+   "id": "700.3/Vorladeschuetz/1",
+   "name": "Vorladeschuetz",
+   "bt": "BT-712",
+   "pos": "700.3",
+   "generator": "kaufteile.schuetz_vorlade",
+   "werkstoff": "Stahl",
+   "art_quelle": "cad",
+   "volumen_mm3": 328788.764,
+   "masse_kg": 0.205,
+   "masse_quelle": "Akte/Stückliste",
+   "huellquader": {
+    "min": [
+     1676.0,
+     624.75,
+     119.0
+    ],
+    "max": [
+     1756.5,
+     712.35,
+     175.0
+    ]
+   },
+   "schwerpunkt": [
+    1716.25,
+    675.849,
+    147.0
+   ],
+   "in_schaltbox": true,
+   "auswahl": "position_700_oder_300.1"
+  },
+  {
+   "id": "700.3/Vorladewiderstand/1",
+   "name": "Vorladewiderstand",
+   "bt": "BT-712",
+   "pos": "700.3",
+   "generator": "kaufteile.schuetz_vorlade",
+   "werkstoff": "Stahl",
+   "art_quelle": "cad",
+   "volumen_mm3": 32546.875,
+   "masse_kg": 0.205,
+   "masse_quelle": "Akte/Stückliste",
+   "huellquader": {
+    "min": [
+     1766.5,
+     624.75,
+     119.0
+    ],
+    "max": [
+     1816.49,
+     668.71,
+     140.44
+    ]
+   },
+   "schwerpunkt": [
+    1791.495,
+    653.212,
+    129.72
+   ],
+   "in_schaltbox": true,
+   "auswahl": "position_700_oder_300.1"
+  },
+  {
+   "id": "700.4/Pyrosicherung/1",
+   "name": "Pyrosicherung",
+   "bt": "BT-713",
+   "pos": "700.4",
+   "generator": "kaufteile.sicherungen",
+   "werkstoff": "Stahl",
+   "art_quelle": "cad",
+   "volumen_mm3": 115547.778,
+   "masse_kg": 0.23,
+   "masse_quelle": "Akte/Stückliste",
+   "huellquader": {
+    "min": [
+     1590.0,
+     555.75,
+     119.0
+    ],
+    "max": [
+     1695.0,
+     599.75,
+     163.0
+    ]
+   },
+   "schwerpunkt": [
+    1642.5,
+    577.75,
+    141.0
+   ],
+   "in_schaltbox": true,
+   "auswahl": "position_700_oder_300.1"
+  },
+  {
+   "id": "700.4/Schmelzsicherung/1",
+   "name": "Schmelzsicherung",
+   "bt": "BT-713",
+   "pos": "700.4",
+   "generator": "kaufteile.sicherungen",
+   "werkstoff": "Kunststoff",
+   "art_quelle": "cad",
+   "volumen_mm3": 153198.938,
+   "masse_kg": 0.1,
+   "masse_quelle": "Akte/Stückliste",
+   "huellquader": {
+    "min": [
+     1725.0,
+     555.75,
+     119.0
+    ],
+    "max": [
+     1850.0,
+     595.75,
+     159.0
+    ]
+   },
+   "schwerpunkt": [
+    1787.5,
+    575.75,
+    139.0
+   ],
+   "in_schaltbox": true,
+   "auswahl": "position_700_oder_300.1"
+  },
+  {
+   "id": "700.6/HV250/1",
+   "name": "HV250",
+   "bt": "BT-730",
+   "pos": "700.6",
+   "generator": "kaufteile.hv_stecker",
+   "werkstoff": "PA66GF30",
+   "art_quelle": "cad",
+   "volumen_mm3": 213252.177,
+   "masse_kg": 0.4,
+   "masse_quelle": "Akte/Stückliste",
+   "huellquader": {
+    "min": [
+     1453.0,
+     540.75,
+     117.0
+    ],
+    "max": [
+     1558.0,
+     610.75,
+     187.0
+    ]
+   },
+   "schwerpunkt": [
+    1513.213,
+    575.75,
+    144.846
+   ],
+   "in_schaltbox": true,
+   "auswahl": "position_700_oder_300.1"
+  },
+  {
+   "id": "700.6/HV40/1",
+   "name": "HV40",
+   "bt": "BT-730",
+   "pos": "700.6",
+   "generator": "kaufteile.hv_stecker",
+   "werkstoff": "PA66GF30",
+   "art_quelle": "cad",
+   "volumen_mm3": 52747.49,
+   "masse_kg": 0.15,
+   "masse_quelle": "Akte/Stückliste",
+   "huellquader": {
+    "min": [
+     1495.3,
+     621.05,
+     117.0
+    ],
+    "max": [
+     1558.0,
+     661.05,
+     166.0
+    ]
+   },
+   "schwerpunkt": [
+    1524.163,
+    641.05,
+    138.99
+   ],
+   "in_schaltbox": true,
+   "auswahl": "position_700_oder_300.1"
+  },
+  {
+   "id": "700.7/NV/1",
+   "name": "NV",
+   "bt": "BT-740",
+   "pos": "700.7",
+   "generator": "kaufteile.nv_stecker",
+   "werkstoff": "PA66GF30",
+   "art_quelle": "cad",
+   "volumen_mm3": 27937.168,
+   "masse_kg": 0.05,
+   "masse_quelle": "Akte/Stückliste",
+   "huellquader": {
+    "min": [
+     1493.0,
+     671.35,
+     117.0
+    ],
+    "max": [
+     1543.0,
+     701.35,
+     157.0
+    ]
+   },
+   "schwerpunkt": [
+    1521.041,
+    686.35,
+    134.233
+   ],
+   "in_schaltbox": false,
+   "auswahl": "position_700_oder_300.1"
+  },
+  {
+   "id": "700.8/Entgasungsventil/1",
+   "name": "Entgasungsventil",
+   "bt": "BT-750",
+   "pos": "700.8",
+   "generator": "kaufteile.entgasungsventil",
+   "werkstoff": "PA66GF30",
+   "art_quelle": "cad",
+   "volumen_mm3": 95287.5,
+   "masse_kg": 0.128638,
+   "masse_quelle": "CAD-Volumen",
+   "huellquader": {
+    "min": [
+     2050.0,
+     526.5,
+     35.5
+    ],
+    "max": [
+     2072.5,
+     603.5,
+     90.5
+    ]
+   },
+   "schwerpunkt": [
+    2061.25,
+    565.0,
+    63.0
+   ],
+   "in_schaltbox": false,
+   "auswahl": "position_700_oder_300.1"
+  },
+  {
+   "id": "700.10/Gassensor/1",
+   "name": "Gassensor",
+   "bt": "BT-770",
+   "pos": "700.10",
+   "generator": "kaufteile.gassensor",
+   "werkstoff": "PA66GF30",
+   "art_quelle": "cad",
+   "volumen_mm3": 36855.0,
+   "masse_kg": 0.015,
+   "masse_quelle": "Akte/Stückliste",
+   "huellquader": {
+    "min": [
+     1954.0,
+     724.25,
+     119.0
+    ],
+    "max": [
+     1993.0,
+     759.25,
+     146.0
+    ]
+   },
+   "schwerpunkt": [
+    1973.5,
+    741.75,
+    132.5
+   ],
+   "in_schaltbox": true,
+   "auswahl": "position_700_oder_300.1"
+  },
+  {
+   "id": "700.11/Typschild/1",
+   "name": "Typschild",
+   "bt": "BT-780",
+   "pos": "700.11",
+   "generator": "kaufteile.typschild",
+   "werkstoff": "Al",
+   "art_quelle": "cad",
+   "volumen_mm3": 1800.0,
+   "masse_kg": 0.00486,
+   "masse_quelle": "CAD-Volumen",
+   "huellquader": {
+    "min": [
+     250.0,
+     1300.0,
+     117.0
+    ],
+    "max": [
+     350.0,
+     1360.0,
+     117.3
+    ]
+   },
+   "schwerpunkt": [
+    300.0,
+    1330.0,
+    117.15
+   ],
+   "in_schaltbox": false,
+   "auswahl": "position_700_oder_300.1"
+  },
+  {
+   "id": "580.1/Dichtung_Schaltbox/1",
+   "name": "Dichtung_Schaltbox",
+   "bt": "BT-580",
+   "pos": "580.1",
+   "generator": "normteile.dichtung",
+   "werkstoff": "EPDM",
+   "art_quelle": "cad",
+   "volumen_mm3": 14967.0,
+   "masse_kg": 0.017212,
+   "masse_quelle": "CAD-Volumen",
+   "huellquader": {
+    "min": [
+     1553.5,
+     529.25,
+     237.0
+    ],
+    "max": [
+     2019.5,
+     900.75,
+     240.0
+    ]
+   },
+   "schwerpunkt": [
+    1786.5,
+    715.0,
+    238.5
+   ],
+   "in_schaltbox": true,
+   "auswahl": "huellquader_schneidet_schaltbox"
+  },
+  {
+   "id": "590.1/Linsenkopf_068_M5_BT-710/1",
+   "name": "Linsenkopf_068_M5_BT-710",
+   "bt": "BT-590",
+   "pos": "590.1",
+   "generator": "normteile.schraube",
+   "werkstoff": "Stahl",
+   "art_quelle": "cad",
+   "volumen_mm3": 362.971,
+   "masse_kg": 0.002849,
+   "masse_quelle": "CAD-Volumen",
+   "huellquader": {
+    "min": [
+     1555.25,
+     531.0,
+     230.0
+    ],
+    "max": [
+     1564.75,
+     540.5,
+     244.75
+    ]
+   },
+   "schwerpunkt": [
+    1560.0,
+    535.75,
+    238.509
+   ],
+   "in_schaltbox": true,
+   "auswahl": "huellquader_schneidet_schaltbox"
+  },
+  {
+   "id": "590.1/Linsenkopf_069_M5_BT-710/1",
+   "name": "Linsenkopf_069_M5_BT-710",
+   "bt": "BT-590",
+   "pos": "590.1",
+   "generator": "normteile.schraube",
+   "werkstoff": "Stahl",
+   "art_quelle": "cad",
+   "volumen_mm3": 362.971,
+   "masse_kg": 0.002849,
+   "masse_quelle": "CAD-Volumen",
+   "huellquader": {
+    "min": [
+     1611.875,
+     531.0,
+     230.0
+    ],
+    "max": [
+     1621.375,
+     540.5,
+     244.75
+    ]
+   },
+   "schwerpunkt": [
+    1616.625,
+    535.75,
+    238.509
+   ],
+   "in_schaltbox": true,
+   "auswahl": "huellquader_schneidet_schaltbox"
+  },
+  {
+   "id": "590.1/Linsenkopf_070_M5_BT-710/1",
+   "name": "Linsenkopf_070_M5_BT-710",
+   "bt": "BT-590",
+   "pos": "590.1",
+   "generator": "normteile.schraube",
+   "werkstoff": "Stahl",
+   "art_quelle": "cad",
+   "volumen_mm3": 362.971,
+   "masse_kg": 0.002849,
+   "masse_quelle": "CAD-Volumen",
+   "huellquader": {
+    "min": [
+     1725.125,
+     531.0,
+     230.0
+    ],
+    "max": [
+     1734.625,
+     540.5,
+     244.75
+    ]
+   },
+   "schwerpunkt": [
+    1729.875,
+    535.75,
+    238.509
+   ],
+   "in_schaltbox": true,
+   "auswahl": "huellquader_schneidet_schaltbox"
+  },
+  {
+   "id": "590.1/Linsenkopf_071_M5_BT-710/1",
+   "name": "Linsenkopf_071_M5_BT-710",
+   "bt": "BT-590",
+   "pos": "590.1",
+   "generator": "normteile.schraube",
+   "werkstoff": "Stahl",
+   "art_quelle": "cad",
+   "volumen_mm3": 362.971,
+   "masse_kg": 0.002849,
+   "masse_quelle": "CAD-Volumen",
+   "huellquader": {
+    "min": [
+     1781.75,
+     531.0,
+     230.0
+    ],
+    "max": [
+     1791.25,
+     540.5,
+     244.75
+    ]
+   },
+   "schwerpunkt": [
+    1786.5,
+    535.75,
+    238.509
+   ],
+   "in_schaltbox": true,
+   "auswahl": "huellquader_schneidet_schaltbox"
+  },
+  {
+   "id": "590.1/Linsenkopf_072_M5_BT-710/1",
+   "name": "Linsenkopf_072_M5_BT-710",
+   "bt": "BT-590",
+   "pos": "590.1",
+   "generator": "normteile.schraube",
+   "werkstoff": "Stahl",
+   "art_quelle": "cad",
+   "volumen_mm3": 362.971,
+   "masse_kg": 0.002849,
+   "masse_quelle": "CAD-Volumen",
+   "huellquader": {
+    "min": [
+     1838.375,
+     531.0,
+     230.0
+    ],
+    "max": [
+     1847.875,
+     540.5,
+     244.75
+    ]
+   },
+   "schwerpunkt": [
+    1843.125,
+    535.75,
+    238.509
+   ],
+   "in_schaltbox": true,
+   "auswahl": "huellquader_schneidet_schaltbox"
+  },
+  {
+   "id": "590.1/Linsenkopf_073_M5_BT-710/1",
+   "name": "Linsenkopf_073_M5_BT-710",
+   "bt": "BT-590",
+   "pos": "590.1",
+   "generator": "normteile.schraube",
+   "werkstoff": "Stahl",
+   "art_quelle": "cad",
+   "volumen_mm3": 362.971,
+   "masse_kg": 0.002849,
+   "masse_quelle": "CAD-Volumen",
+   "huellquader": {
+    "min": [
+     1895.0,
+     531.0,
+     230.0
+    ],
+    "max": [
+     1904.5,
+     540.5,
+     244.75
+    ]
+   },
+   "schwerpunkt": [
+    1899.75,
+    535.75,
+    238.509
+   ],
+   "in_schaltbox": true,
+   "auswahl": "huellquader_schneidet_schaltbox"
+  },
+  {
+   "id": "590.1/Linsenkopf_074_M5_BT-710/1",
+   "name": "Linsenkopf_074_M5_BT-710",
+   "bt": "BT-590",
+   "pos": "590.1",
+   "generator": "normteile.schraube",
+   "werkstoff": "Stahl",
+   "art_quelle": "cad",
+   "volumen_mm3": 362.971,
+   "masse_kg": 0.002849,
+   "masse_quelle": "CAD-Volumen",
+   "huellquader": {
+    "min": [
+     1951.625,
+     531.0,
+     230.0
+    ],
+    "max": [
+     1961.125,
+     540.5,
+     244.75
+    ]
+   },
+   "schwerpunkt": [
+    1956.375,
+    535.75,
+    238.509
+   ],
+   "in_schaltbox": true,
+   "auswahl": "huellquader_schneidet_schaltbox"
+  },
+  {
+   "id": "590.1/Linsenkopf_075_M5_BT-710/1",
+   "name": "Linsenkopf_075_M5_BT-710",
+   "bt": "BT-590",
+   "pos": "590.1",
+   "generator": "normteile.schraube",
+   "werkstoff": "Stahl",
+   "art_quelle": "cad",
+   "volumen_mm3": 362.971,
+   "masse_kg": 0.002849,
+   "masse_quelle": "CAD-Volumen",
+   "huellquader": {
+    "min": [
+     2008.25,
+     531.0,
+     230.0
+    ],
+    "max": [
+     2017.75,
+     540.5,
+     244.75
+    ]
+   },
+   "schwerpunkt": [
+    2013.0,
+    535.75,
+    238.509
+   ],
+   "in_schaltbox": true,
+   "auswahl": "huellquader_schneidet_schaltbox"
+  },
+  {
+   "id": "590.1/Linsenkopf_076_M5_BT-710/1",
+   "name": "Linsenkopf_076_M5_BT-710",
+   "bt": "BT-590",
+   "pos": "590.1",
+   "generator": "normteile.schraube",
+   "werkstoff": "Stahl",
+   "art_quelle": "cad",
+   "volumen_mm3": 362.971,
+   "masse_kg": 0.002849,
+   "masse_quelle": "CAD-Volumen",
+   "huellquader": {
+    "min": [
+     2008.25,
+     590.75,
+     230.0
+    ],
+    "max": [
+     2017.75,
+     600.25,
+     244.75
+    ]
+   },
+   "schwerpunkt": [
+    2013.0,
+    595.5,
+    238.509
+   ],
+   "in_schaltbox": true,
+   "auswahl": "huellquader_schneidet_schaltbox"
+  },
+  {
+   "id": "590.1/Linsenkopf_077_M5_BT-710/1",
+   "name": "Linsenkopf_077_M5_BT-710",
+   "bt": "BT-590",
+   "pos": "590.1",
+   "generator": "normteile.schraube",
+   "werkstoff": "Stahl",
+   "art_quelle": "cad",
+   "volumen_mm3": 362.971,
+   "masse_kg": 0.002849,
+   "masse_quelle": "CAD-Volumen",
+   "huellquader": {
+    "min": [
+     2008.25,
+     650.5,
+     230.0
+    ],
+    "max": [
+     2017.75,
+     660.0,
+     244.75
+    ]
+   },
+   "schwerpunkt": [
+    2013.0,
+    655.25,
+    238.509
+   ],
+   "in_schaltbox": true,
+   "auswahl": "huellquader_schneidet_schaltbox"
+  },
+  {
+   "id": "590.1/Linsenkopf_078_M5_BT-710/1",
+   "name": "Linsenkopf_078_M5_BT-710",
+   "bt": "BT-590",
+   "pos": "590.1",
+   "generator": "normteile.schraube",
+   "werkstoff": "Stahl",
+   "art_quelle": "cad",
+   "volumen_mm3": 362.971,
+   "masse_kg": 0.002849,
+   "masse_quelle": "CAD-Volumen",
+   "huellquader": {
+    "min": [
+     2008.25,
+     710.25,
+     230.0
+    ],
+    "max": [
+     2017.75,
+     719.75,
+     244.75
+    ]
+   },
+   "schwerpunkt": [
+    2013.0,
+    715.0,
+    238.509
+   ],
+   "in_schaltbox": true,
+   "auswahl": "huellquader_schneidet_schaltbox"
+  },
+  {
+   "id": "590.1/Linsenkopf_079_M5_BT-710/1",
+   "name": "Linsenkopf_079_M5_BT-710",
+   "bt": "BT-590",
+   "pos": "590.1",
+   "generator": "normteile.schraube",
+   "werkstoff": "Stahl",
+   "art_quelle": "cad",
+   "volumen_mm3": 362.971,
+   "masse_kg": 0.002849,
+   "masse_quelle": "CAD-Volumen",
+   "huellquader": {
+    "min": [
+     2008.25,
+     770.0,
+     230.0
+    ],
+    "max": [
+     2017.75,
+     779.5,
+     244.75
+    ]
+   },
+   "schwerpunkt": [
+    2013.0,
+    774.75,
+    238.509
+   ],
+   "in_schaltbox": true,
+   "auswahl": "huellquader_schneidet_schaltbox"
+  },
+  {
+   "id": "590.1/Linsenkopf_080_M5_BT-710/1",
+   "name": "Linsenkopf_080_M5_BT-710",
+   "bt": "BT-590",
+   "pos": "590.1",
+   "generator": "normteile.schraube",
+   "werkstoff": "Stahl",
+   "art_quelle": "cad",
+   "volumen_mm3": 362.971,
+   "masse_kg": 0.002849,
+   "masse_quelle": "CAD-Volumen",
+   "huellquader": {
+    "min": [
+     2008.25,
+     829.75,
+     230.0
+    ],
+    "max": [
+     2017.75,
+     839.25,
+     244.75
+    ]
+   },
+   "schwerpunkt": [
+    2013.0,
+    834.5,
+    238.509
+   ],
+   "in_schaltbox": true,
+   "auswahl": "huellquader_schneidet_schaltbox"
+  },
+  {
+   "id": "590.1/Linsenkopf_081_M5_BT-710/1",
+   "name": "Linsenkopf_081_M5_BT-710",
+   "bt": "BT-590",
+   "pos": "590.1",
+   "generator": "normteile.schraube",
+   "werkstoff": "Stahl",
+   "art_quelle": "cad",
+   "volumen_mm3": 362.971,
+   "masse_kg": 0.002849,
+   "masse_quelle": "CAD-Volumen",
+   "huellquader": {
+    "min": [
+     2008.25,
+     889.5,
+     230.0
+    ],
+    "max": [
+     2017.75,
+     899.0,
+     244.75
+    ]
+   },
+   "schwerpunkt": [
+    2013.0,
+    894.25,
+    238.509
+   ],
+   "in_schaltbox": true,
+   "auswahl": "huellquader_schneidet_schaltbox"
+  },
+  {
+   "id": "590.1/Linsenkopf_082_M5_BT-710/1",
+   "name": "Linsenkopf_082_M5_BT-710",
+   "bt": "BT-590",
+   "pos": "590.1",
+   "generator": "normteile.schraube",
+   "werkstoff": "Stahl",
+   "art_quelle": "cad",
+   "volumen_mm3": 362.971,
+   "masse_kg": 0.002849,
+   "masse_quelle": "CAD-Volumen",
+   "huellquader": {
+    "min": [
+     1951.625,
+     889.5,
+     230.0
+    ],
+    "max": [
+     1961.125,
+     899.0,
+     244.75
+    ]
+   },
+   "schwerpunkt": [
+    1956.375,
+    894.25,
+    238.509
+   ],
+   "in_schaltbox": true,
+   "auswahl": "huellquader_schneidet_schaltbox"
+  },
+  {
+   "id": "590.1/Linsenkopf_083_M5_BT-710/1",
+   "name": "Linsenkopf_083_M5_BT-710",
+   "bt": "BT-590",
+   "pos": "590.1",
+   "generator": "normteile.schraube",
+   "werkstoff": "Stahl",
+   "art_quelle": "cad",
+   "volumen_mm3": 362.971,
+   "masse_kg": 0.002849,
+   "masse_quelle": "CAD-Volumen",
+   "huellquader": {
+    "min": [
+     1895.0,
+     889.5,
+     230.0
+    ],
+    "max": [
+     1904.5,
+     899.0,
+     244.75
+    ]
+   },
+   "schwerpunkt": [
+    1899.75,
+    894.25,
+    238.509
+   ],
+   "in_schaltbox": true,
+   "auswahl": "huellquader_schneidet_schaltbox"
+  },
+  {
+   "id": "590.1/Linsenkopf_084_M5_BT-710/1",
+   "name": "Linsenkopf_084_M5_BT-710",
+   "bt": "BT-590",
+   "pos": "590.1",
+   "generator": "normteile.schraube",
+   "werkstoff": "Stahl",
+   "art_quelle": "cad",
+   "volumen_mm3": 362.971,
+   "masse_kg": 0.002849,
+   "masse_quelle": "CAD-Volumen",
+   "huellquader": {
+    "min": [
+     1838.375,
+     889.5,
+     230.0
+    ],
+    "max": [
+     1847.875,
+     899.0,
+     244.75
+    ]
+   },
+   "schwerpunkt": [
+    1843.125,
+    894.25,
+    238.509
+   ],
+   "in_schaltbox": true,
+   "auswahl": "huellquader_schneidet_schaltbox"
+  },
+  {
+   "id": "590.1/Linsenkopf_085_M5_BT-710/1",
+   "name": "Linsenkopf_085_M5_BT-710",
+   "bt": "BT-590",
+   "pos": "590.1",
+   "generator": "normteile.schraube",
+   "werkstoff": "Stahl",
+   "art_quelle": "cad",
+   "volumen_mm3": 362.971,
+   "masse_kg": 0.002849,
+   "masse_quelle": "CAD-Volumen",
+   "huellquader": {
+    "min": [
+     1781.75,
+     889.5,
+     230.0
+    ],
+    "max": [
+     1791.25,
+     899.0,
+     244.75
+    ]
+   },
+   "schwerpunkt": [
+    1786.5,
+    894.25,
+    238.509
+   ],
+   "in_schaltbox": true,
+   "auswahl": "huellquader_schneidet_schaltbox"
+  },
+  {
+   "id": "590.1/Linsenkopf_086_M5_BT-710/1",
+   "name": "Linsenkopf_086_M5_BT-710",
+   "bt": "BT-590",
+   "pos": "590.1",
+   "generator": "normteile.schraube",
+   "werkstoff": "Stahl",
+   "art_quelle": "cad",
+   "volumen_mm3": 362.971,
+   "masse_kg": 0.002849,
+   "masse_quelle": "CAD-Volumen",
+   "huellquader": {
+    "min": [
+     1725.125,
+     889.5,
+     230.0
+    ],
+    "max": [
+     1734.625,
+     899.0,
+     244.75
+    ]
+   },
+   "schwerpunkt": [
+    1729.875,
+    894.25,
+    238.509
+   ],
+   "in_schaltbox": true,
+   "auswahl": "huellquader_schneidet_schaltbox"
+  },
+  {
+   "id": "590.1/Linsenkopf_087_M5_BT-710/1",
+   "name": "Linsenkopf_087_M5_BT-710",
+   "bt": "BT-590",
+   "pos": "590.1",
+   "generator": "normteile.schraube",
+   "werkstoff": "Stahl",
+   "art_quelle": "cad",
+   "volumen_mm3": 362.971,
+   "masse_kg": 0.002849,
+   "masse_quelle": "CAD-Volumen",
+   "huellquader": {
+    "min": [
+     1611.875,
+     889.5,
+     230.0
+    ],
+    "max": [
+     1621.375,
+     899.0,
+     244.75
+    ]
+   },
+   "schwerpunkt": [
+    1616.625,
+    894.25,
+    238.509
+   ],
+   "in_schaltbox": true,
+   "auswahl": "huellquader_schneidet_schaltbox"
+  },
+  {
+   "id": "590.1/Linsenkopf_088_M5_BT-710/1",
+   "name": "Linsenkopf_088_M5_BT-710",
+   "bt": "BT-590",
+   "pos": "590.1",
+   "generator": "normteile.schraube",
+   "werkstoff": "Stahl",
+   "art_quelle": "cad",
+   "volumen_mm3": 362.971,
+   "masse_kg": 0.002849,
+   "masse_quelle": "CAD-Volumen",
+   "huellquader": {
+    "min": [
+     1555.25,
+     889.5,
+     230.0
+    ],
+    "max": [
+     1564.75,
+     899.0,
+     244.75
+    ]
+   },
+   "schwerpunkt": [
+    1560.0,
+    894.25,
+    238.509
+   ],
+   "in_schaltbox": true,
+   "auswahl": "huellquader_schneidet_schaltbox"
+  },
+  {
+   "id": "590.1/Linsenkopf_089_M5_BT-710/1",
+   "name": "Linsenkopf_089_M5_BT-710",
+   "bt": "BT-590",
+   "pos": "590.1",
+   "generator": "normteile.schraube",
+   "werkstoff": "Stahl",
+   "art_quelle": "cad",
+   "volumen_mm3": 362.971,
+   "masse_kg": 0.002849,
+   "masse_quelle": "CAD-Volumen",
+   "huellquader": {
+    "min": [
+     1555.25,
+     829.75,
+     230.0
+    ],
+    "max": [
+     1564.75,
+     839.25,
+     244.75
+    ]
+   },
+   "schwerpunkt": [
+    1560.0,
+    834.5,
+    238.509
+   ],
+   "in_schaltbox": true,
+   "auswahl": "huellquader_schneidet_schaltbox"
+  },
+  {
+   "id": "590.1/Linsenkopf_090_M5_BT-710/1",
+   "name": "Linsenkopf_090_M5_BT-710",
+   "bt": "BT-590",
+   "pos": "590.1",
+   "generator": "normteile.schraube",
+   "werkstoff": "Stahl",
+   "art_quelle": "cad",
+   "volumen_mm3": 362.971,
+   "masse_kg": 0.002849,
+   "masse_quelle": "CAD-Volumen",
+   "huellquader": {
+    "min": [
+     1555.25,
+     770.0,
+     230.0
+    ],
+    "max": [
+     1564.75,
+     779.5,
+     244.75
+    ]
+   },
+   "schwerpunkt": [
+    1560.0,
+    774.75,
+    238.509
+   ],
+   "in_schaltbox": true,
+   "auswahl": "huellquader_schneidet_schaltbox"
+  },
+  {
+   "id": "590.1/Linsenkopf_091_M5_BT-710/1",
+   "name": "Linsenkopf_091_M5_BT-710",
+   "bt": "BT-590",
+   "pos": "590.1",
+   "generator": "normteile.schraube",
+   "werkstoff": "Stahl",
+   "art_quelle": "cad",
+   "volumen_mm3": 362.971,
+   "masse_kg": 0.002849,
+   "masse_quelle": "CAD-Volumen",
+   "huellquader": {
+    "min": [
+     1555.25,
+     710.25,
+     230.0
+    ],
+    "max": [
+     1564.75,
+     719.75,
+     244.75
+    ]
+   },
+   "schwerpunkt": [
+    1560.0,
+    715.0,
+    238.509
+   ],
+   "in_schaltbox": true,
+   "auswahl": "huellquader_schneidet_schaltbox"
+  },
+  {
+   "id": "590.1/Linsenkopf_092_M5_BT-710/1",
+   "name": "Linsenkopf_092_M5_BT-710",
+   "bt": "BT-590",
+   "pos": "590.1",
+   "generator": "normteile.schraube",
+   "werkstoff": "Stahl",
+   "art_quelle": "cad",
+   "volumen_mm3": 362.971,
+   "masse_kg": 0.002849,
+   "masse_quelle": "CAD-Volumen",
+   "huellquader": {
+    "min": [
+     1555.25,
+     650.5,
+     230.0
+    ],
+    "max": [
+     1564.75,
+     660.0,
+     244.75
+    ]
+   },
+   "schwerpunkt": [
+    1560.0,
+    655.25,
+    238.509
+   ],
+   "in_schaltbox": true,
+   "auswahl": "huellquader_schneidet_schaltbox"
+  },
+  {
+   "id": "590.1/Linsenkopf_093_M5_BT-710/1",
+   "name": "Linsenkopf_093_M5_BT-710",
+   "bt": "BT-590",
+   "pos": "590.1",
+   "generator": "normteile.schraube",
+   "werkstoff": "Stahl",
+   "art_quelle": "cad",
+   "volumen_mm3": 362.971,
+   "masse_kg": 0.002849,
+   "masse_quelle": "CAD-Volumen",
+   "huellquader": {
+    "min": [
+     1555.25,
+     590.75,
+     230.0
+    ],
+    "max": [
+     1564.75,
+     600.25,
+     244.75
+    ]
+   },
+   "schwerpunkt": [
+    1560.0,
+    595.5,
+    238.509
+   ],
+   "in_schaltbox": true,
+   "auswahl": "huellquader_schneidet_schaltbox"
+  },
+  {
+   "id": "590.1/Mutter_096_M8_BT-440/1",
+   "name": "Mutter_096_M8_BT-440",
+   "bt": "BT-590",
+   "pos": "590.1",
+   "generator": "normteile.schraube",
+   "werkstoff": "Stahl",
+   "art_quelle": "cad",
+   "volumen_mm3": 653.431,
+   "masse_kg": 0.005129,
+   "masse_quelle": "CAD-Volumen",
+   "huellquader": {
+    "min": [
+     1695.0,
+     571.25,
+     133.494
+    ],
+    "max": [
+     1701.8,
+     584.25,
+     148.506
+    ]
+   },
+   "schwerpunkt": [
+    1698.4,
+    577.75,
+    141.0
+   ],
+   "in_schaltbox": true,
+   "auswahl": "huellquader_schneidet_schaltbox"
+  },
+  {
+   "id": "590.1/Mutter_097_M8_BT-440/1",
+   "name": "Mutter_097_M8_BT-440",
+   "bt": "BT-590",
+   "pos": "590.1",
+   "generator": "normteile.schraube",
+   "werkstoff": "Stahl",
+   "art_quelle": "cad",
+   "volumen_mm3": 653.431,
+   "masse_kg": 0.005129,
+   "masse_quelle": "CAD-Volumen",
+   "huellquader": {
+    "min": [
+     1583.2,
+     571.25,
+     133.494
+    ],
+    "max": [
+     1590.0,
+     584.25,
+     148.506
+    ]
+   },
+   "schwerpunkt": [
+    1586.6,
+    577.75,
+    141.0
+   ],
+   "in_schaltbox": true,
+   "auswahl": "huellquader_schneidet_schaltbox"
+  },
+  {
+   "id": "590.1/Mutter_098_M8_BT-440/1",
+   "name": "Mutter_098_M8_BT-440",
+   "bt": "BT-590",
+   "pos": "590.1",
+   "generator": "normteile.schraube",
+   "werkstoff": "Stahl",
+   "art_quelle": "cad",
+   "volumen_mm3": 653.431,
+   "masse_kg": 0.005129,
+   "masse_quelle": "CAD-Volumen",
+   "huellquader": {
+    "min": [
+     1602.744,
+     617.95,
+     133.75
+    ],
+    "max": [
+     1617.756,
+     624.75,
+     146.75
+    ]
+   },
+   "schwerpunkt": [
+    1610.25,
+    621.35,
+    140.25
+   ],
+   "in_schaltbox": true,
+   "auswahl": "huellquader_schneidet_schaltbox"
+  },
+  {
+   "id": "590.1/Mutter_099_M8_BT-440/1",
+   "name": "Mutter_099_M8_BT-440",
+   "bt": "BT-590",
+   "pos": "590.1",
+   "generator": "normteile.schraube",
+   "werkstoff": "Stahl",
+   "art_quelle": "cad",
+   "volumen_mm3": 653.431,
+   "masse_kg": 0.005129,
+   "masse_quelle": "CAD-Volumen",
+   "huellquader": {
+    "min": [
+     1583.2,
+     571.25,
+     133.494
+    ],
+    "max": [
+     1590.0,
+     584.25,
+     148.506
+    ]
+   },
+   "schwerpunkt": [
+    1586.6,
+    577.75,
+    141.0
+   ],
+   "in_schaltbox": true,
+   "auswahl": "huellquader_schneidet_schaltbox"
+  },
+  {
+   "id": "590.1/Mutter_100_M8_BT-440/1",
+   "name": "Mutter_100_M8_BT-440",
+   "bt": "BT-590",
+   "pos": "590.1",
+   "generator": "normteile.schraube",
+   "werkstoff": "Stahl",
+   "art_quelle": "cad",
+   "volumen_mm3": 653.431,
+   "masse_kg": 0.005129,
+   "masse_quelle": "CAD-Volumen",
+   "huellquader": {
+    "min": [
+     1688.619,
+     617.95,
+     140.5
+    ],
+    "max": [
+     1703.631,
+     624.75,
+     153.5
+    ]
+   },
+   "schwerpunkt": [
+    1696.125,
+    621.35,
+    147.0
+   ],
+   "in_schaltbox": true,
+   "auswahl": "huellquader_schneidet_schaltbox"
+  },
+  {
+   "id": "590.1/Mutter_101_M8_BT-440/1",
+   "name": "Mutter_101_M8_BT-440",
+   "bt": "BT-590",
+   "pos": "590.1",
+   "generator": "normteile.schraube",
+   "werkstoff": "Stahl",
+   "art_quelle": "cad",
+   "volumen_mm3": 653.431,
+   "masse_kg": 0.005129,
+   "masse_quelle": "CAD-Volumen",
+   "huellquader": {
+    "min": [
+     1728.869,
+     617.95,
+     140.5
+    ],
+    "max": [
+     1743.881,
+     624.75,
+     153.5
+    ]
+   },
+   "schwerpunkt": [
+    1736.375,
+    621.35,
+    147.0
+   ],
+   "in_schaltbox": true,
+   "auswahl": "huellquader_schneidet_schaltbox"
+  },
+  {
+   "id": "590.1/Mutter_102_M8_BT-440/1",
+   "name": "Mutter_102_M8_BT-440",
+   "bt": "BT-590",
+   "pos": "590.1",
+   "generator": "normteile.schraube",
+   "werkstoff": "Stahl",
+   "art_quelle": "cad",
+   "volumen_mm3": 653.431,
+   "masse_kg": 0.005129,
+   "masse_quelle": "CAD-Volumen",
+   "huellquader": {
+    "min": [
+     1773.474,
+     617.95,
+     123.22
+    ],
+    "max": [
+     1788.486,
+     624.75,
+     136.22
+    ]
+   },
+   "schwerpunkt": [
+    1780.98,
+    621.35,
+    129.72
+   ],
+   "in_schaltbox": true,
+   "auswahl": "huellquader_schneidet_schaltbox"
+  },
+  {
+   "id": "590.1/Mutter_103_M8_BT-440/1",
+   "name": "Mutter_103_M8_BT-440",
+   "bt": "BT-590",
+   "pos": "590.1",
+   "generator": "normteile.schraube",
+   "werkstoff": "Stahl",
+   "art_quelle": "cad",
+   "volumen_mm3": 653.431,
+   "masse_kg": 0.005129,
+   "masse_quelle": "CAD-Volumen",
+   "huellquader": {
+    "min": [
+     1794.504,
+     617.95,
+     123.22
+    ],
+    "max": [
+     1809.516,
+     624.75,
+     136.22
+    ]
+   },
+   "schwerpunkt": [
+    1802.01,
+    621.35,
+    129.72
+   ],
+   "in_schaltbox": true,
+   "auswahl": "huellquader_schneidet_schaltbox"
+  },
+  {
+   "id": "590.1/Mutter_104_M8_BT-440/1",
+   "name": "Mutter_104_M8_BT-440",
+   "bt": "BT-590",
+   "pos": "590.1",
+   "generator": "normteile.schraube",
+   "werkstoff": "Stahl",
+   "art_quelle": "cad",
+   "volumen_mm3": 653.431,
+   "masse_kg": 0.005129,
+   "masse_quelle": "CAD-Volumen",
+   "huellquader": {
+    "min": [
+     1628.244,
+     617.95,
+     133.75
+    ],
+    "max": [
+     1643.256,
+     624.75,
+     146.75
+    ]
+   },
+   "schwerpunkt": [
+    1635.75,
+    621.35,
+    140.25
+   ],
+   "in_schaltbox": true,
+   "auswahl": "huellquader_schneidet_schaltbox"
+  },
+  {
+   "id": "590.1/Mutter_105_M8_BT-440/1",
+   "name": "Mutter_105_M8_BT-440",
+   "bt": "BT-590",
+   "pos": "590.1",
+   "generator": "normteile.schraube",
+   "werkstoff": "Stahl",
+   "art_quelle": "cad",
+   "volumen_mm3": 653.431,
+   "masse_kg": 0.005129,
+   "masse_quelle": "CAD-Volumen",
+   "huellquader": {
+    "min": [
+     1628.244,
+     617.95,
+     133.75
+    ],
+    "max": [
+     1643.256,
+     624.75,
+     146.75
+    ]
+   },
+   "schwerpunkt": [
+    1635.75,
+    621.35,
+    140.25
+   ],
+   "in_schaltbox": true,
+   "auswahl": "huellquader_schneidet_schaltbox"
+  },
+  {
+   "id": "590.1/Mutter_106_M8_BT-440/1",
+   "name": "Mutter_106_M8_BT-440",
+   "bt": "BT-590",
+   "pos": "590.1",
+   "generator": "normteile.schraube",
+   "werkstoff": "Stahl",
+   "art_quelle": "cad",
+   "volumen_mm3": 653.431,
+   "masse_kg": 0.005129,
+   "masse_quelle": "CAD-Volumen",
+   "huellquader": {
+    "min": [
+     1850.0,
+     569.25,
+     131.494
+    ],
+    "max": [
+     1856.8,
+     582.25,
+     146.506
+    ]
+   },
+   "schwerpunkt": [
+    1853.4,
+    575.75,
+    139.0
+   ],
+   "in_schaltbox": true,
+   "auswahl": "huellquader_schneidet_schaltbox"
+  },
+  {
+   "id": "590.1/Mutter_107_M8_BT-440/1",
+   "name": "Mutter_107_M8_BT-440",
+   "bt": "BT-590",
+   "pos": "590.1",
+   "generator": "normteile.schraube",
+   "werkstoff": "Stahl",
+   "art_quelle": "cad",
+   "volumen_mm3": 653.431,
+   "masse_kg": 0.005129,
+   "masse_quelle": "CAD-Volumen",
+   "huellquader": {
+    "min": [
+     1628.244,
+     617.95,
+     133.75
+    ],
+    "max": [
+     1643.256,
+     624.75,
+     146.75
+    ]
+   },
+   "schwerpunkt": [
+    1635.75,
+    621.35,
+    140.25
+   ],
+   "in_schaltbox": true,
+   "auswahl": "huellquader_schneidet_schaltbox"
+  },
+  {
+   "id": "590.1/Mutter_108_M8_BT-440/1",
+   "name": "Mutter_108_M8_BT-440",
+   "bt": "BT-590",
+   "pos": "590.1",
+   "generator": "normteile.schraube",
+   "werkstoff": "Stahl",
+   "art_quelle": "cad",
+   "volumen_mm3": 653.431,
+   "masse_kg": 0.005129,
+   "masse_quelle": "CAD-Volumen",
+   "huellquader": {
+    "min": [
+     1558.0,
+     586.75,
+     139.494
+    ],
+    "max": [
+     1564.8,
+     599.75,
+     154.506
+    ]
+   },
+   "schwerpunkt": [
+    1561.4,
+    593.25,
+    147.0
+   ],
+   "in_schaltbox": true,
+   "auswahl": "huellquader_schneidet_schaltbox"
+  },
+  {
+   "id": "590.1/Mutter_109_M8_BT-440/1",
+   "name": "Mutter_109_M8_BT-440",
+   "bt": "BT-590",
+   "pos": "590.1",
+   "generator": "normteile.schraube",
+   "werkstoff": "Stahl",
+   "art_quelle": "cad",
+   "volumen_mm3": 653.431,
+   "masse_kg": 0.005129,
+   "masse_quelle": "CAD-Volumen",
+   "huellquader": {
+    "min": [
+     1718.2,
+     569.25,
+     131.494
+    ],
+    "max": [
+     1725.0,
+     582.25,
+     146.506
+    ]
+   },
+   "schwerpunkt": [
+    1721.6,
+    575.75,
+    139.0
+   ],
+   "in_schaltbox": true,
+   "auswahl": "huellquader_schneidet_schaltbox"
+  },
+  {
+   "id": "590.1/Mutter_110_M8_BT-440/1",
+   "name": "Mutter_110_M8_BT-440",
+   "bt": "BT-590",
+   "pos": "590.1",
+   "generator": "normteile.schraube",
+   "werkstoff": "Stahl",
+   "art_quelle": "cad",
+   "volumen_mm3": 653.431,
+   "masse_kg": 0.005129,
+   "masse_quelle": "CAD-Volumen",
+   "huellquader": {
+    "min": [
+     1558.0,
+     644.7,
+     133.994
+    ],
+    "max": [
+     1564.8,
+     657.7,
+     149.006
+    ]
+   },
+   "schwerpunkt": [
+    1561.4,
+    651.2,
+    141.5
+   ],
+   "in_schaltbox": true,
+   "auswahl": "huellquader_schneidet_schaltbox"
+  },
+  {
+   "id": "590.1/Mutter_111_M8_BT-440/1",
+   "name": "Mutter_111_M8_BT-440",
+   "bt": "BT-590",
+   "pos": "590.1",
+   "generator": "normteile.schraube",
+   "werkstoff": "Stahl",
+   "art_quelle": "cad",
+   "volumen_mm3": 653.431,
+   "masse_kg": 0.005129,
+   "masse_quelle": "CAD-Volumen",
+   "huellquader": {
+    "min": [
+     1645.994,
+     759.35,
+     149.2
+    ],
+    "max": [
+     1661.006,
+     772.35,
+     156.0
+    ]
+   },
+   "schwerpunkt": [
+    1653.5,
+    765.85,
+    152.6
+   ],
+   "in_schaltbox": true,
+   "auswahl": "huellquader_schneidet_schaltbox"
+  },
+  {
+   "id": "590.1/Mutter_112_M8_BT-440/1",
+   "name": "Mutter_112_M8_BT-440",
+   "bt": "BT-590",
+   "pos": "590.1",
+   "generator": "normteile.schraube",
+   "werkstoff": "Stahl",
+   "art_quelle": "cad",
+   "volumen_mm3": 653.431,
+   "masse_kg": 0.005129,
+   "masse_quelle": "CAD-Volumen",
+   "huellquader": {
+    "min": [
+     1582.994,
+     759.35,
+     149.2
+    ],
+    "max": [
+     1598.006,
+     772.35,
+     156.0
+    ]
+   },
+   "schwerpunkt": [
+    1590.5,
+    765.85,
+    152.6
+   ],
+   "in_schaltbox": true,
+   "auswahl": "huellquader_schneidet_schaltbox"
+  },
+  {
+   "id": "590.1/Mutter_113_M8_BT-440/1",
+   "name": "Mutter_113_M8_BT-440",
+   "bt": "BT-590",
+   "pos": "590.1",
+   "generator": "normteile.schraube",
+   "werkstoff": "Stahl",
+   "art_quelle": "cad",
+   "volumen_mm3": 653.431,
+   "masse_kg": 0.005129,
+   "masse_quelle": "CAD-Volumen",
+   "huellquader": {
+    "min": [
+     1849.234,
+     617.95,
+     133.75
+    ],
+    "max": [
+     1864.246,
+     624.75,
+     146.75
+    ]
+   },
+   "schwerpunkt": [
+    1856.74,
+    621.35,
+    140.25
+   ],
+   "in_schaltbox": true,
+   "auswahl": "huellquader_schneidet_schaltbox"
+  },
+  {
+   "id": "590.1/Mutter_114_M8_BT-440/1",
+   "name": "Mutter_114_M8_BT-440",
+   "bt": "BT-590",
+   "pos": "590.1",
+   "generator": "normteile.schraube",
+   "werkstoff": "Stahl",
+   "art_quelle": "cad",
+   "volumen_mm3": 653.431,
+   "masse_kg": 0.005129,
+   "masse_quelle": "CAD-Volumen",
+   "huellquader": {
+    "min": [
+     1874.734,
+     617.95,
+     133.75
+    ],
+    "max": [
+     1889.746,
+     624.75,
+     146.75
+    ]
+   },
+   "schwerpunkt": [
+    1882.24,
+    621.35,
+    140.25
+   ],
+   "in_schaltbox": true,
+   "auswahl": "huellquader_schneidet_schaltbox"
+  },
+  {
+   "id": "590.1/Mutter_115_M8_BT-440/1",
+   "name": "Mutter_115_M8_BT-440",
+   "bt": "BT-590",
+   "pos": "590.1",
+   "generator": "normteile.schraube",
+   "werkstoff": "Stahl",
+   "art_quelle": "cad",
+   "volumen_mm3": 653.431,
+   "masse_kg": 0.005129,
+   "masse_quelle": "CAD-Volumen",
+   "huellquader": {
+    "min": [
+     1558.0,
+     551.75,
+     139.494
+    ],
+    "max": [
+     1564.8,
+     564.75,
+     154.506
+    ]
+   },
+   "schwerpunkt": [
+    1561.4,
+    558.25,
+    147.0
+   ],
+   "in_schaltbox": true,
+   "auswahl": "huellquader_schneidet_schaltbox"
+  },
+  {
+   "id": "590.1/Mutter_116_M8_BT-440/1",
+   "name": "Mutter_116_M8_BT-440",
+   "bt": "BT-590",
+   "pos": "590.1",
+   "generator": "normteile.schraube",
+   "werkstoff": "Stahl",
+   "art_quelle": "cad",
+   "volumen_mm3": 653.431,
+   "masse_kg": 0.005129,
+   "masse_quelle": "CAD-Volumen",
+   "huellquader": {
+    "min": [
+     1874.734,
+     617.95,
+     133.75
+    ],
+    "max": [
+     1889.746,
+     624.75,
+     146.75
+    ]
+   },
+   "schwerpunkt": [
+    1882.24,
+    621.35,
+    140.25
+   ],
+   "in_schaltbox": true,
+   "auswahl": "huellquader_schneidet_schaltbox"
+  },
+  {
+   "id": "590.1/Mutter_117_M8_BT-440/1",
+   "name": "Mutter_117_M8_BT-440",
+   "bt": "BT-590",
+   "pos": "590.1",
+   "generator": "normteile.schraube",
+   "werkstoff": "Stahl",
+   "art_quelle": "cad",
+   "volumen_mm3": 653.431,
+   "masse_kg": 0.005129,
+   "masse_quelle": "CAD-Volumen",
+   "huellquader": {
+    "min": [
+     1558.0,
+     624.4,
+     133.994
+    ],
+    "max": [
+     1564.8,
+     637.4,
+     149.006
+    ]
+   },
+   "schwerpunkt": [
+    1561.4,
+    630.9,
+    141.5
+   ],
+   "in_schaltbox": true,
+   "auswahl": "huellquader_schneidet_schaltbox"
+  },
+  {
+   "id": "590.1/Sechskant_126_M5_BT-711/1",
+   "name": "Sechskant_126_M5_BT-711",
+   "bt": "BT-590",
+   "pos": "590.1",
+   "generator": "normteile.schraube",
+   "werkstoff": "Stahl",
+   "art_quelle": "cad",
+   "volumen_mm3": 272.53,
+   "masse_kg": 0.002139,
+   "masse_quelle": "CAD-Volumen",
+   "huellquader": {
+    "min": [
+     1598.381,
+     714.75,
+     117.0
+    ],
+    "max": [
+     1607.619,
+     722.75,
+     124.5
+    ]
+   },
+   "schwerpunkt": [
+    1603.0,
+    718.75,
+    121.669
+   ],
+   "in_schaltbox": true,
+   "auswahl": "huellquader_schneidet_schaltbox"
+  },
+  {
+   "id": "590.1/Sechskant_127_M5_BT-711/1",
+   "name": "Sechskant_127_M5_BT-711",
+   "bt": "BT-590",
+   "pos": "590.1",
+   "generator": "normteile.schraube",
+   "werkstoff": "Stahl",
+   "art_quelle": "cad",
+   "volumen_mm3": 272.53,
+   "masse_kg": 0.002139,
+   "masse_quelle": "CAD-Volumen",
+   "huellquader": {
+    "min": [
+     1638.381,
+     714.75,
+     117.0
+    ],
+    "max": [
+     1647.619,
+     722.75,
+     124.5
+    ]
+   },
+   "schwerpunkt": [
+    1643.0,
+    718.75,
+    121.669
+   ],
+   "in_schaltbox": true,
+   "auswahl": "huellquader_schneidet_schaltbox"
+  },
+  {
+   "id": "590.1/Sechskant_128_M5_BT-711/1",
+   "name": "Sechskant_128_M5_BT-711",
+   "bt": "BT-590",
+   "pos": "590.1",
+   "generator": "normteile.schraube",
+   "werkstoff": "Stahl",
+   "art_quelle": "cad",
+   "volumen_mm3": 272.53,
+   "masse_kg": 0.002139,
+   "masse_quelle": "CAD-Volumen",
+   "huellquader": {
+    "min": [
+     1844.871,
+     714.75,
+     117.0
+    ],
+    "max": [
+     1854.109,
+     722.75,
+     124.5
+    ]
+   },
+   "schwerpunkt": [
+    1849.49,
+    718.75,
+    121.669
+   ],
+   "in_schaltbox": true,
+   "auswahl": "huellquader_schneidet_schaltbox"
+  },
+  {
+   "id": "590.1/Sechskant_129_M5_BT-711/1",
+   "name": "Sechskant_129_M5_BT-711",
+   "bt": "BT-590",
+   "pos": "590.1",
+   "generator": "normteile.schraube",
+   "werkstoff": "Stahl",
+   "art_quelle": "cad",
+   "volumen_mm3": 272.53,
+   "masse_kg": 0.002139,
+   "masse_quelle": "CAD-Volumen",
+   "huellquader": {
+    "min": [
+     1884.871,
+     714.75,
+     117.0
+    ],
+    "max": [
+     1894.109,
+     722.75,
+     124.5
+    ]
+   },
+   "schwerpunkt": [
+    1889.49,
+    718.75,
+    121.669
+   ],
+   "in_schaltbox": true,
+   "auswahl": "huellquader_schneidet_schaltbox"
+  },
+  {
+   "id": "590.1/Linsenkopf_130_M5_BT-730/1",
+   "name": "Linsenkopf_130_M5_BT-730",
+   "bt": "BT-590",
+   "pos": "590.1",
+   "generator": "normteile.schraube",
+   "werkstoff": "Stahl",
+   "art_quelle": "cad",
+   "volumen_mm3": 319.774,
+   "masse_kg": 0.00251,
+   "masse_quelle": "CAD-Volumen",
+   "huellquader": {
+    "min": [
+     1481.25,
+     598.0,
+     115.2
+    ],
+    "max": [
+     1490.75,
+     607.5,
+     127.75
+    ]
+   },
+   "schwerpunkt": [
+    1486.0,
+    602.75,
+    122.51
+   ],
+   "in_schaltbox": false,
+   "auswahl": "normteil_bt_endung_in_gruppe"
+  },
+  {
+   "id": "590.1/Linsenkopf_131_M5_BT-730/1",
+   "name": "Linsenkopf_131_M5_BT-730",
+   "bt": "BT-590",
+   "pos": "590.1",
+   "generator": "normteile.schraube",
+   "werkstoff": "Stahl",
+   "art_quelle": "cad",
+   "volumen_mm3": 319.774,
+   "masse_kg": 0.00251,
+   "masse_quelle": "CAD-Volumen",
+   "huellquader": {
+    "min": [
+     1481.25,
+     544.0,
+     115.2
+    ],
+    "max": [
+     1490.75,
+     553.5,
+     127.75
+    ]
+   },
+   "schwerpunkt": [
+    1486.0,
+    548.75,
+    122.51
+   ],
+   "in_schaltbox": false,
+   "auswahl": "normteil_bt_endung_in_gruppe"
+  },
+  {
+   "id": "590.1/Linsenkopf_132_M5_BT-730/1",
+   "name": "Linsenkopf_132_M5_BT-730",
+   "bt": "BT-590",
+   "pos": "590.1",
+   "generator": "normteile.schraube",
+   "werkstoff": "Stahl",
+   "art_quelle": "cad",
+   "volumen_mm3": 319.774,
+   "masse_kg": 0.00251,
+   "masse_quelle": "CAD-Volumen",
+   "huellquader": {
+    "min": [
+     1457.25,
+     598.0,
+     115.2
+    ],
+    "max": [
+     1466.75,
+     607.5,
+     127.75
+    ]
+   },
+   "schwerpunkt": [
+    1462.0,
+    602.75,
+    122.51
+   ],
+   "in_schaltbox": false,
+   "auswahl": "normteil_bt_endung_in_gruppe"
+  },
+  {
+   "id": "590.1/Linsenkopf_133_M5_BT-730/1",
+   "name": "Linsenkopf_133_M5_BT-730",
+   "bt": "BT-590",
+   "pos": "590.1",
+   "generator": "normteile.schraube",
+   "werkstoff": "Stahl",
+   "art_quelle": "cad",
+   "volumen_mm3": 319.774,
+   "masse_kg": 0.00251,
+   "masse_quelle": "CAD-Volumen",
+   "huellquader": {
+    "min": [
+     1457.25,
+     544.0,
+     115.2
+    ],
+    "max": [
+     1466.75,
+     553.5,
+     127.75
+    ]
+   },
+   "schwerpunkt": [
+    1462.0,
+    548.75,
+    122.51
+   ],
+   "in_schaltbox": false,
+   "auswahl": "normteil_bt_endung_in_gruppe"
+  },
+  {
+   "id": "590.1/Linsenkopf_134_M4_BT-730/1",
+   "name": "Linsenkopf_134_M4_BT-730",
+   "bt": "BT-590",
+   "pos": "590.1",
+   "generator": "normteile.schraube",
+   "werkstoff": "Stahl",
+   "art_quelle": "cad",
+   "volumen_mm3": 163.222,
+   "masse_kg": 0.001281,
+   "masse_quelle": "CAD-Volumen",
+   "huellquader": {
+    "min": [
+     1535.5,
+     653.25,
+     115.2
+    ],
+    "max": [
+     1543.1,
+     660.85,
+     125.2
+    ]
+   },
+   "schwerpunkt": [
+    1539.3,
+    657.05,
+    121.026
+   ],
+   "in_schaltbox": false,
+   "auswahl": "normteil_bt_endung_in_gruppe"
+  },
+  {
+   "id": "590.1/Linsenkopf_135_M4_BT-730/1",
+   "name": "Linsenkopf_135_M4_BT-730",
+   "bt": "BT-590",
+   "pos": "590.1",
+   "generator": "normteile.schraube",
+   "werkstoff": "Stahl",
+   "art_quelle": "cad",
+   "volumen_mm3": 163.222,
+   "masse_kg": 0.001281,
+   "masse_quelle": "CAD-Volumen",
+   "huellquader": {
+    "min": [
+     1535.5,
+     621.25,
+     115.2
+    ],
+    "max": [
+     1543.1,
+     628.85,
+     125.2
+    ]
+   },
+   "schwerpunkt": [
+    1539.3,
+    625.05,
+    121.026
+   ],
+   "in_schaltbox": false,
+   "auswahl": "normteil_bt_endung_in_gruppe"
+  },
+  {
+   "id": "590.1/Linsenkopf_136_M4_BT-730/1",
+   "name": "Linsenkopf_136_M4_BT-730",
+   "bt": "BT-590",
+   "pos": "590.1",
+   "generator": "normteile.schraube",
+   "werkstoff": "Stahl",
+   "art_quelle": "cad",
+   "volumen_mm3": 163.222,
+   "masse_kg": 0.001281,
+   "masse_quelle": "CAD-Volumen",
+   "huellquader": {
+    "min": [
+     1497.5,
+     653.25,
+     115.2
+    ],
+    "max": [
+     1505.1,
+     660.85,
+     125.2
+    ]
+   },
+   "schwerpunkt": [
+    1501.3,
+    657.05,
+    121.026
+   ],
+   "in_schaltbox": false,
+   "auswahl": "normteil_bt_endung_in_gruppe"
+  },
+  {
+   "id": "590.1/Linsenkopf_137_M4_BT-730/1",
+   "name": "Linsenkopf_137_M4_BT-730",
+   "bt": "BT-590",
+   "pos": "590.1",
+   "generator": "normteile.schraube",
+   "werkstoff": "Stahl",
+   "art_quelle": "cad",
+   "volumen_mm3": 163.222,
+   "masse_kg": 0.001281,
+   "masse_quelle": "CAD-Volumen",
+   "huellquader": {
+    "min": [
+     1497.5,
+     621.25,
+     115.2
+    ],
+    "max": [
+     1505.1,
+     628.85,
+     125.2
+    ]
+   },
+   "schwerpunkt": [
+    1501.3,
+    625.05,
+    121.026
+   ],
+   "in_schaltbox": false,
+   "auswahl": "normteil_bt_endung_in_gruppe"
+  },
+  {
+   "id": "590.1/Linsenkopf_138_M4_BT-740/1",
+   "name": "Linsenkopf_138_M4_BT-740",
+   "bt": "BT-590",
+   "pos": "590.1",
+   "generator": "normteile.schraube",
+   "werkstoff": "Stahl",
+   "art_quelle": "cad",
+   "volumen_mm3": 150.655,
+   "masse_kg": 0.001183,
+   "masse_quelle": "CAD-Volumen",
+   "huellquader": {
+    "min": [
+     1493.2,
+     690.55,
+     115.2
+    ],
+    "max": [
+     1500.8,
+     698.15,
+     124.2
+    ]
+   },
+   "schwerpunkt": [
+    1497.0,
+    694.35,
+    120.47
+   ],
+   "in_schaltbox": false,
+   "auswahl": "normteil_bt_endung_in_gruppe"
+  },
+  {
+   "id": "590.1/Linsenkopf_139_M4_BT-740/1",
+   "name": "Linsenkopf_139_M4_BT-740",
+   "bt": "BT-590",
+   "pos": "590.1",
+   "generator": "normteile.schraube",
+   "werkstoff": "Stahl",
+   "art_quelle": "cad",
+   "volumen_mm3": 150.655,
+   "masse_kg": 0.001183,
+   "masse_quelle": "CAD-Volumen",
+   "huellquader": {
+    "min": [
+     1493.2,
+     674.55,
+     115.2
+    ],
+    "max": [
+     1500.8,
+     682.15,
+     124.2
+    ]
+   },
+   "schwerpunkt": [
+    1497.0,
+    678.35,
+    120.47
+   ],
+   "in_schaltbox": false,
+   "auswahl": "normteil_bt_endung_in_gruppe"
+  },
+  {
+   "id": "590.2/Kabelschuh_Plus_Box/1",
+   "name": "Kabelschuh_Plus_Box",
+   "bt": "BT-590",
+   "pos": "590.2",
+   "generator": "normteile.kabelschuh",
+   "werkstoff": "Cu",
+   "art_quelle": "cad",
+   "volumen_mm3": 9441.415,
+   "masse_kg": 0.084595,
+   "masse_quelle": "CAD-Volumen",
+   "huellquader": {
+    "min": [
+     1670.0,
+     503.25,
+     215.0
+    ],
+    "max": [
+     1690.0,
+     547.25,
+     235.0
+    ]
+   },
+   "schwerpunkt": [
+    1680.0,
+    526.51,
+    225.0
+   ],
+   "in_schaltbox": true,
+   "auswahl": "huellquader_schneidet_schaltbox"
+  },
+  {
+   "id": "590.2/Kabelschuh_Minus_Box/1",
+   "name": "Kabelschuh_Minus_Box",
+   "bt": "BT-590",
+   "pos": "590.2",
+   "generator": "normteile.kabelschuh",
+   "werkstoff": "Cu",
+   "art_quelle": "cad",
+   "volumen_mm3": 9441.415,
+   "masse_kg": 0.084595,
+   "masse_quelle": "CAD-Volumen",
+   "huellquader": {
+    "min": [
+     1643.5,
+     882.75,
+     215.0
+    ],
+    "max": [
+     1663.5,
+     926.75,
+     235.0
+    ]
+   },
+   "schwerpunkt": [
+    1653.5,
+    903.49,
+    225.0
+   ],
+   "in_schaltbox": true,
+   "auswahl": "huellquader_schneidet_schaltbox"
+  },
+  {
+   "id": "590.4/Schrumpfschlauch_Pyrosicherung.b__Vorladeschuetz.a/1",
+   "name": "Schrumpfschlauch_Pyrosicherung.b__Vorladeschuetz.a",
+   "bt": "BT-590",
+   "pos": "590.4",
+   "generator": "normteile.schrumpfschlauch",
+   "werkstoff": "Kunststoff",
+   "art_quelle": "cad",
+   "volumen_mm3": 545.562,
+   "masse_kg": 0.000655,
+   "masse_quelle": "CAD-Volumen",
+   "huellquader": {
+    "min": [
+     1625.0,
+     564.75,
+     175.0
+    ],
+    "max": [
+     1662.625,
+     590.75,
+     178.5
+    ]
+   },
+   "schwerpunkt": [
+    1643.812,
+    579.069,
+    178.069
+   ],
+   "in_schaltbox": true,
+   "auswahl": "huellquader_schneidet_schaltbox"
+  },
+  {
+   "id": "590.4/Schrumpfschlauch_Vorladewiderstand.b__Hauptschuetz_plus.b/1",
+   "name": "Schrumpfschlauch_Vorladewiderstand.b__Hauptschuetz_plus.b",
+   "bt": "BT-590",
+   "pos": "590.4",
+   "generator": "normteile.schrumpfschlauch",
+   "werkstoff": "Kunststoff",
+   "art_quelle": "cad",
+   "volumen_mm3": 1550.66,
+   "masse_kg": 0.001861,
+   "masse_quelle": "CAD-Volumen",
+   "huellquader": {
+    "min": [
+     1669.25,
+     613.25,
+     175.0
+    ],
+    "max": [
+     1768.51,
+     639.25,
+     178.5
+    ]
+   },
+   "schwerpunkt": [
+    1719.43,
+    626.558,
+    177.956
+   ],
+   "in_schaltbox": true,
+   "auswahl": "huellquader_schneidet_schaltbox"
+  },
+  {
+   "id": "590.4/Schrumpfschlauch_Hauptschuetz_plus.b__Schmelzsicherung.a/1",
+   "name": "Schrumpfschlauch_Hauptschuetz_plus.b__Schmelzsicherung.a",
+   "bt": "BT-590",
+   "pos": "590.4",
+   "generator": "normteile.schrumpfschlauch",
+   "werkstoff": "Kunststoff",
+   "art_quelle": "cad",
+   "volumen_mm3": 2294.5,
+   "masse_kg": 0.002753,
+   "masse_quelle": "CAD-Volumen",
+   "huellquader": {
+    "min": [
+     1669.25,
+     613.25,
+     175.0
+    ],
+    "max": [
+     1815.0,
+     639.25,
+     178.5
+    ]
+   },
+   "schwerpunkt": [
+    1742.877,
+    626.458,
+    177.945
+   ],
+   "in_schaltbox": true,
+   "auswahl": "huellquader_schneidet_schaltbox"
+  },
+  {
+   "id": "590.4/Schrumpfschlauch_Hauptschuetz_plus.b__HV250.plus/1",
+   "name": "Schrumpfschlauch_Hauptschuetz_plus.b__HV250.plus",
+   "bt": "BT-590",
+   "pos": "590.4",
+   "generator": "normteile.schrumpfschlauch",
+   "werkstoff": "Kunststoff",
+   "art_quelle": "cad",
+   "volumen_mm3": 189.25,
+   "masse_kg": 0.000227,
+   "masse_quelle": "CAD-Volumen",
+   "huellquader": {
+    "min": [
+     1590.0,
+     613.25,
+     175.0
+    ],
+    "max": [
+     1602.25,
+     639.25,
+     178.5
+    ]
+   },
+   "schwerpunkt": [
+    1595.987,
+    626.705,
+    177.973
+   ],
+   "in_schaltbox": true,
+   "auswahl": "huellquader_schneidet_schaltbox"
+  },
+  {
+   "id": "590.4/Schrumpfschlauch_Schmelzsicherung.b__HV40.plus/1",
+   "name": "Schrumpfschlauch_Schmelzsicherung.b__HV40.plus",
+   "bt": "BT-590",
+   "pos": "590.4",
+   "generator": "normteile.schrumpfschlauch",
+   "werkstoff": "Kunststoff",
+   "art_quelle": "cad",
+   "volumen_mm3": 1475.5,
+   "masse_kg": 0.001771,
+   "masse_quelle": "CAD-Volumen",
+   "huellquader": {
+    "min": [
+     1590.0,
+     562.75,
+     175.0
+    ],
+    "max": [
+     1693.0,
+     588.75,
+     178.5
+    ]
+   },
+   "schwerpunkt": [
+    1640.945,
+    574.57,
+    178.088
+   ],
+   "in_schaltbox": true,
+   "auswahl": "huellquader_schneidet_schaltbox"
+  },
+  {
+   "id": "590.4/Schrumpfschlauch_HV_ein_minus__Shunt.a/1",
+   "name": "Schrumpfschlauch_HV_ein_minus__Shunt.a",
+   "bt": "BT-590",
+   "pos": "590.4",
+   "generator": "normteile.schrumpfschlauch",
+   "werkstoff": "Kunststoff",
+   "art_quelle": "cad",
+   "volumen_mm3": 774.4,
+   "masse_kg": 0.000929,
+   "masse_quelle": "CAD-Volumen",
+   "huellquader": {
+    "min": [
+     1665.5,
+     799.35,
+     175.0
+    ],
+    "max": [
+     1691.5,
+     847.75,
+     178.5
+    ]
+   },
+   "schwerpunkt": [
+    1678.5,
+    823.55,
+    177.922
+   ],
+   "in_schaltbox": true,
+   "auswahl": "huellquader_schneidet_schaltbox"
+  },
+  {
+   "id": "590.4/Schrumpfschlauch_Shunt.b__Hauptschuetz_minus.a/1",
+   "name": "Schrumpfschlauch_Shunt.b__Hauptschuetz_minus.a",
+   "bt": "BT-590",
+   "pos": "590.4",
+   "generator": "normteile.schrumpfschlauch",
+   "werkstoff": "Kunststoff",
+   "art_quelle": "cad",
+   "volumen_mm3": 2750.34,
+   "masse_kg": 0.0033,
+   "masse_quelle": "CAD-Volumen",
+   "huellquader": {
+    "min": [
+     1649.0,
+     752.85,
+     175.0
+    ],
+    "max": [
+     1823.24,
+     778.85,
+     178.5
+    ]
+   },
+   "schwerpunkt": [
+    1736.906,
+    765.676,
+    177.941
+   ],
+   "in_schaltbox": true,
+   "auswahl": "huellquader_schneidet_schaltbox"
+  },
+  {
+   "id": "590.4/Schrumpfschlauch_Hauptschuetz_minus.b__HV250.minus/1",
+   "name": "Schrumpfschlauch_Hauptschuetz_minus.b__HV250.minus",
+   "bt": "BT-590",
+   "pos": "590.4",
+   "generator": "normteile.schrumpfschlauch",
+   "werkstoff": "Kunststoff",
+   "art_quelle": "cad",
+   "volumen_mm3": 4038.98,
+   "masse_kg": 0.004847,
+   "masse_quelle": "CAD-Volumen",
+   "huellquader": {
+    "min": [
+     1590.0,
+     613.25,
+     175.0
+    ],
+    "max": [
+     1848.74,
+     639.25,
+     178.5
+    ]
+   },
+   "schwerpunkt": [
+    1719.805,
+    626.526,
+    177.957
+   ],
+   "in_schaltbox": true,
+   "auswahl": "huellquader_schneidet_schaltbox"
+  },
+  {
+   "id": "590.4/Schrumpfschlauch_Hauptschuetz_minus.b__HV40.minus/1",
+   "name": "Schrumpfschlauch_Hauptschuetz_minus.b__HV40.minus",
+   "bt": "BT-590",
+   "pos": "590.4",
+   "generator": "normteile.schrumpfschlauch",
+   "werkstoff": "Kunststoff",
+   "art_quelle": "cad",
+   "volumen_mm3": 4038.98,
+   "masse_kg": 0.004847,
+   "masse_quelle": "CAD-Volumen",
+   "huellquader": {
+    "min": [
+     1590.0,
+     613.25,
+     175.0
+    ],
+    "max": [
+     1848.74,
+     639.25,
+     178.5
+    ]
+   },
+   "schwerpunkt": [
+    1719.805,
+    626.526,
+    177.957
+   ],
+   "in_schaltbox": true,
+   "auswahl": "huellquader_schneidet_schaltbox"
+  }
+ ],
+ "bauelemente": [
+  {
+   "id": "300.1/J1",
+   "name": "J1",
+   "bt": "BT-310",
+   "pos": "300.1",
+   "art": "bauelement",
+   "eltern": "300.1/BMS_Platine/1",
+   "referenz": "J1",
+   "wert": "Stecker 12 V (VBAT, GND, KL15)",
+   "footprint": "Connector_JST:JST_PH_S4B-PH-SM4-TB_1x04-1MP_P2.00mm_Horizontal",
+   "bauteilklasse": "Stecker_4",
+   "seite": "NV",
+   "masse_kg": null,
+   "masse_quelle": "offen",
+   "beleg": "kicad:J1"
+  },
+  {
+   "id": "300.1/Q1",
+   "name": "Q1",
+   "bt": "BT-310",
+   "pos": "300.1",
+   "art": "bauelement",
+   "eltern": "300.1/BMS_Platine/1",
+   "referenz": "Q1",
+   "wert": "PMOS Verpolschutz generisch",
+   "footprint": "Package_TO_SOT_SMD:SOT-23",
+   "bauteilklasse": "PMOS_Verpolschutz",
+   "seite": "NV",
+   "masse_kg": null,
+   "masse_quelle": "offen",
+   "beleg": "kicad:Q1"
+  },
+  {
+   "id": "300.1/R1",
+   "name": "R1",
+   "bt": "BT-310",
+   "pos": "300.1",
+   "art": "bauelement",
+   "eltern": "300.1/BMS_Platine/1",
+   "referenz": "R1",
+   "wert": "R Gate Verpolschutz (Wert offen)",
+   "footprint": "Resistor_SMD:R_0603_1608Metric",
+   "bauteilklasse": "R",
+   "seite": "NV",
+   "masse_kg": null,
+   "masse_quelle": "offen",
+   "beleg": "kicad:R1"
+  },
+  {
+   "id": "300.1/D1",
+   "name": "D1",
+   "bt": "BT-310",
+   "pos": "300.1",
+   "art": "bauelement",
+   "eltern": "300.1/BMS_Platine/1",
+   "referenz": "D1",
+   "wert": "Z-Diode Gate-Schutz generisch",
+   "footprint": "Diode_SMD:D_SOD-123",
+   "bauteilklasse": "Z_Diode_Gate",
+   "seite": "NV",
+   "masse_kg": null,
+   "masse_quelle": "offen",
+   "beleg": "kicad:D1"
+  },
+  {
+   "id": "300.1/D2",
+   "name": "D2",
+   "bt": "BT-310",
+   "pos": "300.1",
+   "art": "bauelement",
+   "eltern": "300.1/BMS_Platine/1",
+   "referenz": "D2",
+   "wert": "TVS ISO 7637-2 generisch",
+   "footprint": "Diode_SMD:D_SMB",
+   "bauteilklasse": "TVS_ISO7637",
+   "seite": "NV",
+   "masse_kg": null,
+   "masse_quelle": "offen",
+   "beleg": "kicad:D2"
+  },
+  {
+   "id": "300.1/L1",
+   "name": "L1",
+   "bt": "BT-310",
+   "pos": "300.1",
+   "art": "bauelement",
+   "eltern": "300.1/BMS_Platine/1",
+   "referenz": "L1",
+   "wert": "Drossel Eingangsfilter (Wert offen)",
+   "footprint": "Inductor_SMD:L_1210_3225Metric",
+   "bauteilklasse": "L_Drossel",
+   "seite": "NV",
+   "masse_kg": null,
+   "masse_quelle": "offen",
+   "beleg": "kicad:L1"
+  },
+  {
+   "id": "300.1/C1",
+   "name": "C1",
+   "bt": "BT-310",
+   "pos": "300.1",
+   "art": "bauelement",
+   "eltern": "300.1/BMS_Platine/1",
+   "referenz": "C1",
+   "wert": "C Pufferung (Wert offen)",
+   "footprint": "Capacitor_SMD:C_1206_3216Metric",
+   "bauteilklasse": "C_12",
+   "seite": "NV",
+   "masse_kg": null,
+   "masse_quelle": "offen",
+   "beleg": "kicad:C1"
+  },
+  {
+   "id": "300.1/C2",
+   "name": "C2",
+   "bt": "BT-310",
+   "pos": "300.1",
+   "art": "bauelement",
+   "eltern": "300.1/BMS_Platine/1",
+   "referenz": "C2",
+   "wert": "C Pufferung (Wert offen)",
+   "footprint": "Capacitor_SMD:C_1206_3216Metric",
+   "bauteilklasse": "C_12",
+   "seite": "NV",
+   "masse_kg": null,
+   "masse_quelle": "offen",
+   "beleg": "kicad:C2"
+  },
+  {
+   "id": "300.1/C3",
+   "name": "C3",
+   "bt": "BT-310",
+   "pos": "300.1",
+   "art": "bauelement",
+   "eltern": "300.1/BMS_Platine/1",
+   "referenz": "C3",
+   "wert": "C Elko Pufferung (Wert offen)",
+   "footprint": "Capacitor_SMD:CP_Elec_6.3x7.7",
+   "bauteilklasse": "C_Elko",
+   "seite": "NV",
+   "masse_kg": null,
+   "masse_quelle": "offen",
+   "beleg": "kicad:C3"
+  },
+  {
+   "id": "300.1/C4",
+   "name": "C4",
+   "bt": "BT-310",
+   "pos": "300.1",
+   "art": "bauelement",
+   "eltern": "300.1/BMS_Platine/1",
+   "referenz": "C4",
+   "wert": "C Entkopplung (Wert offen)",
+   "footprint": "Capacitor_SMD:C_0603_1608Metric",
+   "bauteilklasse": "C",
+   "seite": "NV",
+   "masse_kg": null,
+   "masse_quelle": "offen",
+   "beleg": "kicad:C4"
+  },
+  {
+   "id": "300.1/U1",
+   "name": "U1",
+   "bt": "BT-310",
+   "pos": "300.1",
+   "art": "bauelement",
+   "eltern": "300.1/BMS_Platine/1",
+   "referenz": "U1",
+   "wert": "Systembasis-IC generisch mit Watchdog, ASIL D",
+   "footprint": "Package_QFP:LQFP-48_7x7mm_P0.5mm",
+   "bauteilklasse": "SBC_generisch_Watchdog",
+   "seite": "NV",
+   "masse_kg": null,
+   "masse_quelle": "offen",
+   "beleg": "kicad:U1"
+  },
+  {
+   "id": "300.1/R2",
+   "name": "R2",
+   "bt": "BT-310",
+   "pos": "300.1",
+   "art": "bauelement",
+   "eltern": "300.1/BMS_Platine/1",
+   "referenz": "R2",
+   "wert": "R Weckeingang KL15 (Wert offen)",
+   "footprint": "Resistor_SMD:R_0603_1608Metric",
+   "bauteilklasse": "R",
+   "seite": "NV",
+   "masse_kg": null,
+   "masse_quelle": "offen",
+   "beleg": "kicad:R2"
+  },
+  {
+   "id": "300.1/C5",
+   "name": "C5",
+   "bt": "BT-310",
+   "pos": "300.1",
+   "art": "bauelement",
+   "eltern": "300.1/BMS_Platine/1",
+   "referenz": "C5",
+   "wert": "C Ausgang SBC (Wert offen)",
+   "footprint": "Capacitor_SMD:C_0805_2012Metric",
+   "bauteilklasse": "C_8",
+   "seite": "NV",
+   "masse_kg": null,
+   "masse_quelle": "offen",
+   "beleg": "kicad:C5"
+  },
+  {
+   "id": "300.1/C6",
+   "name": "C6",
+   "bt": "BT-310",
+   "pos": "300.1",
+   "art": "bauelement",
+   "eltern": "300.1/BMS_Platine/1",
+   "referenz": "C6",
+   "wert": "C Ausgang SBC (Wert offen)",
+   "footprint": "Capacitor_SMD:C_0805_2012Metric",
+   "bauteilklasse": "C_8",
+   "seite": "NV",
+   "masse_kg": null,
+   "masse_quelle": "offen",
+   "beleg": "kicad:C6"
+  },
+  {
+   "id": "300.1/C7",
+   "name": "C7",
+   "bt": "BT-310",
+   "pos": "300.1",
+   "art": "bauelement",
+   "eltern": "300.1/BMS_Platine/1",
+   "referenz": "C7",
+   "wert": "C Entkopplung (Wert offen)",
+   "footprint": "Capacitor_SMD:C_0603_1608Metric",
+   "bauteilklasse": "C",
+   "seite": "NV",
+   "masse_kg": null,
+   "masse_quelle": "offen",
+   "beleg": "kicad:C7"
+  },
+  {
+   "id": "300.1/U2",
+   "name": "U2",
+   "bt": "BT-310",
+   "pos": "300.1",
+   "art": "bauelement",
+   "eltern": "300.1/BMS_Platine/1",
+   "referenz": "U2",
+   "wert": "Mikrocontroller generisch ASIL D Lockstep LQFP-144",
+   "footprint": "Package_QFP:LQFP-144_20x20mm_P0.5mm",
+   "bauteilklasse": "MCU_ASIL_D_Lockstep_generisch",
+   "seite": "NV",
+   "masse_kg": null,
+   "masse_quelle": "offen",
+   "beleg": "kicad:U2"
+  },
+  {
+   "id": "300.1/C8",
+   "name": "C8",
+   "bt": "BT-310",
+   "pos": "300.1",
+   "art": "bauelement",
+   "eltern": "300.1/BMS_Platine/1",
+   "referenz": "C8",
+   "wert": "C Entkopplung (Wert offen)",
+   "footprint": "Capacitor_SMD:C_0603_1608Metric",
+   "bauteilklasse": "C",
+   "seite": "NV",
+   "masse_kg": null,
+   "masse_quelle": "offen",
+   "beleg": "kicad:C8"
+  },
+  {
+   "id": "300.1/C9",
+   "name": "C9",
+   "bt": "BT-310",
+   "pos": "300.1",
+   "art": "bauelement",
+   "eltern": "300.1/BMS_Platine/1",
+   "referenz": "C9",
+   "wert": "C Entkopplung (Wert offen)",
+   "footprint": "Capacitor_SMD:C_0603_1608Metric",
+   "bauteilklasse": "C",
+   "seite": "NV",
+   "masse_kg": null,
+   "masse_quelle": "offen",
+   "beleg": "kicad:C9"
+  },
+  {
+   "id": "300.1/C10",
+   "name": "C10",
+   "bt": "BT-310",
+   "pos": "300.1",
+   "art": "bauelement",
+   "eltern": "300.1/BMS_Platine/1",
+   "referenz": "C10",
+   "wert": "C Entkopplung (Wert offen)",
+   "footprint": "Capacitor_SMD:C_0603_1608Metric",
+   "bauteilklasse": "C",
+   "seite": "NV",
+   "masse_kg": null,
+   "masse_quelle": "offen",
+   "beleg": "kicad:C10"
+  },
+  {
+   "id": "300.1/C11",
+   "name": "C11",
+   "bt": "BT-310",
+   "pos": "300.1",
+   "art": "bauelement",
+   "eltern": "300.1/BMS_Platine/1",
+   "referenz": "C11",
+   "wert": "C Entkopplung (Wert offen)",
+   "footprint": "Capacitor_SMD:C_0603_1608Metric",
+   "bauteilklasse": "C",
+   "seite": "NV",
+   "masse_kg": null,
+   "masse_quelle": "offen",
+   "beleg": "kicad:C11"
+  },
+  {
+   "id": "300.1/C12",
+   "name": "C12",
+   "bt": "BT-310",
+   "pos": "300.1",
+   "art": "bauelement",
+   "eltern": "300.1/BMS_Platine/1",
+   "referenz": "C12",
+   "wert": "C Entkopplung (Wert offen)",
+   "footprint": "Capacitor_SMD:C_0603_1608Metric",
+   "bauteilklasse": "C",
+   "seite": "NV",
+   "masse_kg": null,
+   "masse_quelle": "offen",
+   "beleg": "kicad:C12"
+  },
+  {
+   "id": "300.1/C13",
+   "name": "C13",
+   "bt": "BT-310",
+   "pos": "300.1",
+   "art": "bauelement",
+   "eltern": "300.1/BMS_Platine/1",
+   "referenz": "C13",
+   "wert": "C Entkopplung (Wert offen)",
+   "footprint": "Capacitor_SMD:C_0603_1608Metric",
+   "bauteilklasse": "C",
+   "seite": "NV",
+   "masse_kg": null,
+   "masse_quelle": "offen",
+   "beleg": "kicad:C13"
+  },
+  {
+   "id": "300.1/C14",
+   "name": "C14",
+   "bt": "BT-310",
+   "pos": "300.1",
+   "art": "bauelement",
+   "eltern": "300.1/BMS_Platine/1",
+   "referenz": "C14",
+   "wert": "C Entkopplung (Wert offen)",
+   "footprint": "Capacitor_SMD:C_0603_1608Metric",
+   "bauteilklasse": "C",
+   "seite": "NV",
+   "masse_kg": null,
+   "masse_quelle": "offen",
+   "beleg": "kicad:C14"
+  },
+  {
+   "id": "300.1/C15",
+   "name": "C15",
+   "bt": "BT-310",
+   "pos": "300.1",
+   "art": "bauelement",
+   "eltern": "300.1/BMS_Platine/1",
+   "referenz": "C15",
+   "wert": "C Entkopplung (Wert offen)",
+   "footprint": "Capacitor_SMD:C_0603_1608Metric",
+   "bauteilklasse": "C",
+   "seite": "NV",
+   "masse_kg": null,
+   "masse_quelle": "offen",
+   "beleg": "kicad:C15"
+  },
+  {
+   "id": "300.1/C16",
+   "name": "C16",
+   "bt": "BT-310",
+   "pos": "300.1",
+   "art": "bauelement",
+   "eltern": "300.1/BMS_Platine/1",
+   "referenz": "C16",
+   "wert": "C Entkopplung (Wert offen)",
+   "footprint": "Capacitor_SMD:C_0603_1608Metric",
+   "bauteilklasse": "C",
+   "seite": "NV",
+   "masse_kg": null,
+   "masse_quelle": "offen",
+   "beleg": "kicad:C16"
+  },
+  {
+   "id": "300.1/C17",
+   "name": "C17",
+   "bt": "BT-310",
+   "pos": "300.1",
+   "art": "bauelement",
+   "eltern": "300.1/BMS_Platine/1",
+   "referenz": "C17",
+   "wert": "C Entkopplung (Wert offen)",
+   "footprint": "Capacitor_SMD:C_0603_1608Metric",
+   "bauteilklasse": "C",
+   "seite": "NV",
+   "masse_kg": null,
+   "masse_quelle": "offen",
+   "beleg": "kicad:C17"
+  },
+  {
+   "id": "300.1/C18",
+   "name": "C18",
+   "bt": "BT-310",
+   "pos": "300.1",
+   "art": "bauelement",
+   "eltern": "300.1/BMS_Platine/1",
+   "referenz": "C18",
+   "wert": "C Entkopplung analog (Wert offen)",
+   "footprint": "Capacitor_SMD:C_0603_1608Metric",
+   "bauteilklasse": "C",
+   "seite": "NV",
+   "masse_kg": null,
+   "masse_quelle": "offen",
+   "beleg": "kicad:C18"
+  },
+  {
+   "id": "300.1/C19",
+   "name": "C19",
+   "bt": "BT-310",
+   "pos": "300.1",
+   "art": "bauelement",
+   "eltern": "300.1/BMS_Platine/1",
+   "referenz": "C19",
+   "wert": "C Entkopplung analog (Wert offen)",
+   "footprint": "Capacitor_SMD:C_0603_1608Metric",
+   "bauteilklasse": "C",
+   "seite": "NV",
+   "masse_kg": null,
+   "masse_quelle": "offen",
+   "beleg": "kicad:C19"
+  },
+  {
+   "id": "300.1/C20",
+   "name": "C20",
+   "bt": "BT-310",
+   "pos": "300.1",
+   "art": "bauelement",
+   "eltern": "300.1/BMS_Platine/1",
+   "referenz": "C20",
+   "wert": "C Entkopplung analog (Wert offen)",
+   "footprint": "Capacitor_SMD:C_0603_1608Metric",
+   "bauteilklasse": "C",
+   "seite": "NV",
+   "masse_kg": null,
+   "masse_quelle": "offen",
+   "beleg": "kicad:C20"
+  },
+  {
+   "id": "300.1/C21",
+   "name": "C21",
+   "bt": "BT-310",
+   "pos": "300.1",
+   "art": "bauelement",
+   "eltern": "300.1/BMS_Platine/1",
+   "referenz": "C21",
+   "wert": "C Puffer Rechner (Wert offen)",
+   "footprint": "Capacitor_SMD:C_0805_2012Metric",
+   "bauteilklasse": "C_8",
+   "seite": "NV",
+   "masse_kg": null,
+   "masse_quelle": "offen",
+   "beleg": "kicad:C21"
+  },
+  {
+   "id": "300.1/C22",
+   "name": "C22",
+   "bt": "BT-310",
+   "pos": "300.1",
+   "art": "bauelement",
+   "eltern": "300.1/BMS_Platine/1",
+   "referenz": "C22",
+   "wert": "C Puffer Rechner (Wert offen)",
+   "footprint": "Capacitor_SMD:C_0805_2012Metric",
+   "bauteilklasse": "C_8",
+   "seite": "NV",
+   "masse_kg": null,
+   "masse_quelle": "offen",
+   "beleg": "kicad:C22"
+  },
+  {
+   "id": "300.1/C23",
+   "name": "C23",
+   "bt": "BT-310",
+   "pos": "300.1",
+   "art": "bauelement",
+   "eltern": "300.1/BMS_Platine/1",
+   "referenz": "C23",
+   "wert": "C Reset (Wert offen)",
+   "footprint": "Capacitor_SMD:C_0603_1608Metric",
+   "bauteilklasse": "C",
+   "seite": "NV",
+   "masse_kg": null,
+   "masse_quelle": "offen",
+   "beleg": "kicad:C23"
+  },
+  {
+   "id": "300.1/Y1",
+   "name": "Y1",
+   "bt": "BT-310",
+   "pos": "300.1",
+   "art": "bauelement",
+   "eltern": "300.1/BMS_Platine/1",
+   "referenz": "Y1",
+   "wert": "Quarz Rechner (Wert offen)",
+   "footprint": "Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm",
+   "bauteilklasse": "Quarz",
+   "seite": "NV",
+   "masse_kg": null,
+   "masse_quelle": "offen",
+   "beleg": "kicad:Y1"
+  },
+  {
+   "id": "300.1/C24",
+   "name": "C24",
+   "bt": "BT-310",
+   "pos": "300.1",
+   "art": "bauelement",
+   "eltern": "300.1/BMS_Platine/1",
+   "referenz": "C24",
+   "wert": "C Quarz (Wert offen)",
+   "footprint": "Capacitor_SMD:C_0603_1608Metric",
+   "bauteilklasse": "C",
+   "seite": "NV",
+   "masse_kg": null,
+   "masse_quelle": "offen",
+   "beleg": "kicad:C24"
+  },
+  {
+   "id": "300.1/C25",
+   "name": "C25",
+   "bt": "BT-310",
+   "pos": "300.1",
+   "art": "bauelement",
+   "eltern": "300.1/BMS_Platine/1",
+   "referenz": "C25",
+   "wert": "C Quarz (Wert offen)",
+   "footprint": "Capacitor_SMD:C_0603_1608Metric",
+   "bauteilklasse": "C",
+   "seite": "NV",
+   "masse_kg": null,
+   "masse_quelle": "offen",
+   "beleg": "kicad:C25"
+  },
+  {
+   "id": "300.1/J2",
+   "name": "J2",
+   "bt": "BT-310",
+   "pos": "300.1",
+   "art": "bauelement",
+   "eltern": "300.1/BMS_Platine/1",
+   "referenz": "J2",
+   "wert": "Debug-Stecker SWD",
+   "footprint": "Connector_PinHeader_1.27mm:PinHeader_2x05_P1.27mm_Vertical_SMD",
+   "bauteilklasse": "Debug_Stecker",
+   "seite": "NV",
+   "masse_kg": null,
+   "masse_quelle": "offen",
+   "beleg": "kicad:J2"
+  },
+  {
+   "id": "300.1/D3",
+   "name": "D3",
+   "bt": "BT-310",
+   "pos": "300.1",
+   "art": "bauelement",
+   "eltern": "300.1/BMS_Platine/1",
+   "referenz": "D3",
+   "wert": "LED Status",
+   "footprint": "LED_SMD:LED_0603_1608Metric",
+   "bauteilklasse": "LED",
+   "seite": "NV",
+   "masse_kg": null,
+   "masse_quelle": "offen",
+   "beleg": "kicad:D3"
+  },
+  {
+   "id": "300.1/R3",
+   "name": "R3",
+   "bt": "BT-310",
+   "pos": "300.1",
+   "art": "bauelement",
+   "eltern": "300.1/BMS_Platine/1",
+   "referenz": "R3",
+   "wert": "R LED (Wert offen)",
+   "footprint": "Resistor_SMD:R_0603_1608Metric",
+   "bauteilklasse": "R",
+   "seite": "NV",
+   "masse_kg": null,
+   "masse_quelle": "offen",
+   "beleg": "kicad:R3"
+  },
+  {
+   "id": "300.1/D4",
+   "name": "D4",
+   "bt": "BT-310",
+   "pos": "300.1",
+   "art": "bauelement",
+   "eltern": "300.1/BMS_Platine/1",
+   "referenz": "D4",
+   "wert": "LED Status",
+   "footprint": "LED_SMD:LED_0603_1608Metric",
+   "bauteilklasse": "LED",
+   "seite": "NV",
+   "masse_kg": null,
+   "masse_quelle": "offen",
+   "beleg": "kicad:D4"
+  },
+  {
+   "id": "300.1/R4",
+   "name": "R4",
+   "bt": "BT-310",
+   "pos": "300.1",
+   "art": "bauelement",
+   "eltern": "300.1/BMS_Platine/1",
+   "referenz": "R4",
+   "wert": "R LED (Wert offen)",
+   "footprint": "Resistor_SMD:R_0603_1608Metric",
+   "bauteilklasse": "R",
+   "seite": "NV",
+   "masse_kg": null,
+   "masse_quelle": "offen",
+   "beleg": "kicad:R4"
+  },
+  {
+   "id": "300.1/D5",
+   "name": "D5",
+   "bt": "BT-310",
+   "pos": "300.1",
+   "art": "bauelement",
+   "eltern": "300.1/BMS_Platine/1",
+   "referenz": "D5",
+   "wert": "LED Status",
+   "footprint": "LED_SMD:LED_0603_1608Metric",
+   "bauteilklasse": "LED",
+   "seite": "NV",
+   "masse_kg": null,
+   "masse_quelle": "offen",
+   "beleg": "kicad:D5"
+  },
+  {
+   "id": "300.1/R5",
+   "name": "R5",
+   "bt": "BT-310",
+   "pos": "300.1",
+   "art": "bauelement",
+   "eltern": "300.1/BMS_Platine/1",
+   "referenz": "R5",
+   "wert": "R LED (Wert offen)",
+   "footprint": "Resistor_SMD:R_0603_1608Metric",
+   "bauteilklasse": "R",
+   "seite": "NV",
+   "masse_kg": null,
+   "masse_quelle": "offen",
+   "beleg": "kicad:R5"
+  },
+  {
+   "id": "300.1/R6",
+   "name": "R6",
+   "bt": "BT-310",
+   "pos": "300.1",
+   "art": "bauelement",
+   "eltern": "300.1/BMS_Platine/1",
+   "referenz": "R6",
+   "wert": "NTC Platinentemperatur (extern bestückt, Wert offen)",
+   "footprint": "Resistor_SMD:R_0603_1608Metric",
+   "bauteilklasse": "R",
+   "seite": "NV",
+   "masse_kg": null,
+   "masse_quelle": "offen",
+   "beleg": "kicad:R6"
+  },
+  {
+   "id": "300.1/R7",
+   "name": "R7",
+   "bt": "BT-310",
+   "pos": "300.1",
+   "art": "bauelement",
+   "eltern": "300.1/BMS_Platine/1",
+   "referenz": "R7",
+   "wert": "R Pull-up NTC (Wert offen)",
+   "footprint": "Resistor_SMD:R_0603_1608Metric",
+   "bauteilklasse": "R",
+   "seite": "NV",
+   "masse_kg": null,
+   "masse_quelle": "offen",
+   "beleg": "kicad:R7"
+  },
+  {
+   "id": "300.1/U3",
+   "name": "U3",
+   "bt": "BT-310",
+   "pos": "300.1",
+   "art": "bauelement",
+   "eltern": "300.1/BMS_Platine/1",
+   "referenz": "U3",
+   "wert": "CAN-FD-Transceiver Fahrzeug",
+   "footprint": "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm",
+   "bauteilklasse": "CAN_FD_Transceiver",
+   "seite": "NV",
+   "masse_kg": null,
+   "masse_quelle": "offen",
+   "beleg": "kicad:U3"
+  },
+  {
+   "id": "300.1/R8",
+   "name": "R8",
+   "bt": "BT-310",
+   "pos": "300.1",
+   "art": "bauelement",
+   "eltern": "300.1/BMS_Platine/1",
+   "referenz": "R8",
+   "wert": "R Standby (Wert offen)",
+   "footprint": "Resistor_SMD:R_0603_1608Metric",
+   "bauteilklasse": "R",
+   "seite": "NV",
+   "masse_kg": null,
+   "masse_quelle": "offen",
+   "beleg": "kicad:R8"
+  },
+  {
+   "id": "300.1/L2",
+   "name": "L2",
+   "bt": "BT-310",
+   "pos": "300.1",
+   "art": "bauelement",
+   "eltern": "300.1/BMS_Platine/1",
+   "referenz": "L2",
+   "wert": "Gleichtaktdrossel CAN",
+   "footprint": "Inductor_SMD:L_CommonModeChoke_Coilcraft_1812CAN",
+   "bauteilklasse": "CAN_Gleichtaktdrossel",
+   "seite": "NV",
+   "masse_kg": null,
+   "masse_quelle": "offen",
+   "beleg": "kicad:L2"
+  },
+  {
+   "id": "300.1/R9",
+   "name": "R9",
+   "bt": "BT-310",
+   "pos": "300.1",
+   "art": "bauelement",
+   "eltern": "300.1/BMS_Platine/1",
+   "referenz": "R9",
+   "wert": "R Terminierung geteilt (Wert offen)",
+   "footprint": "Resistor_SMD:R_0603_1608Metric",
+   "bauteilklasse": "R",
+   "seite": "NV",
+   "masse_kg": null,
+   "masse_quelle": "offen",
+   "beleg": "kicad:R9"
+  },
+  {
+   "id": "300.1/R10",
+   "name": "R10",
+   "bt": "BT-310",
+   "pos": "300.1",
+   "art": "bauelement",
+   "eltern": "300.1/BMS_Platine/1",
+   "referenz": "R10",
+   "wert": "R Terminierung geteilt (Wert offen)",
+   "footprint": "Resistor_SMD:R_0603_1608Metric",
+   "bauteilklasse": "R",
+   "seite": "NV",
+   "masse_kg": null,
+   "masse_quelle": "offen",
+   "beleg": "kicad:R10"
+  },
+  {
+   "id": "300.1/C26",
+   "name": "C26",
+   "bt": "BT-310",
+   "pos": "300.1",
+   "art": "bauelement",
+   "eltern": "300.1/BMS_Platine/1",
+   "referenz": "C26",
+   "wert": "C Terminierung (Wert offen)",
+   "footprint": "Capacitor_SMD:C_0603_1608Metric",
+   "bauteilklasse": "C",
+   "seite": "NV",
+   "masse_kg": null,
+   "masse_quelle": "offen",
+   "beleg": "kicad:C26"
+  },
+  {
+   "id": "300.1/D6",
+   "name": "D6",
+   "bt": "BT-310",
+   "pos": "300.1",
+   "art": "bauelement",
+   "eltern": "300.1/BMS_Platine/1",
+   "referenz": "D6",
+   "wert": "ESD-Diode CAN",
+   "footprint": "Diode_SMD:D_SOD-323",
+   "bauteilklasse": "ESD_Diode",
+   "seite": "NV",
+   "masse_kg": null,
+   "masse_quelle": "offen",
+   "beleg": "kicad:D6"
+  },
+  {
+   "id": "300.1/D7",
+   "name": "D7",
+   "bt": "BT-310",
+   "pos": "300.1",
+   "art": "bauelement",
+   "eltern": "300.1/BMS_Platine/1",
+   "referenz": "D7",
+   "wert": "ESD-Diode CAN",
+   "footprint": "Diode_SMD:D_SOD-323",
+   "bauteilklasse": "ESD_Diode",
+   "seite": "NV",
+   "masse_kg": null,
+   "masse_quelle": "offen",
+   "beleg": "kicad:D7"
+  },
+  {
+   "id": "300.1/C27",
+   "name": "C27",
+   "bt": "BT-310",
+   "pos": "300.1",
+   "art": "bauelement",
+   "eltern": "300.1/BMS_Platine/1",
+   "referenz": "C27",
+   "wert": "C Entkopplung (Wert offen)",
+   "footprint": "Capacitor_SMD:C_0603_1608Metric",
+   "bauteilklasse": "C",
+   "seite": "NV",
+   "masse_kg": null,
+   "masse_quelle": "offen",
+   "beleg": "kicad:C27"
+  },
+  {
+   "id": "300.1/C28",
+   "name": "C28",
+   "bt": "BT-310",
+   "pos": "300.1",
+   "art": "bauelement",
+   "eltern": "300.1/BMS_Platine/1",
+   "referenz": "C28",
+   "wert": "C Entkopplung (Wert offen)",
+   "footprint": "Capacitor_SMD:C_0603_1608Metric",
+   "bauteilklasse": "C",
+   "seite": "NV",
+   "masse_kg": null,
+   "masse_quelle": "offen",
+   "beleg": "kicad:C28"
+  },
+  {
+   "id": "300.1/J3",
+   "name": "J3",
+   "bt": "BT-310",
+   "pos": "300.1",
+   "art": "bauelement",
+   "eltern": "300.1/BMS_Platine/1",
+   "referenz": "J3",
+   "wert": "Stecker CAN Fahrzeug (CANH, CANL, GND)",
+   "footprint": "Connector_JST:JST_PH_S4B-PH-SM4-TB_1x04-1MP_P2.00mm_Horizontal",
+   "bauteilklasse": "Stecker_4",
+   "seite": "NV",
+   "masse_kg": null,
+   "masse_quelle": "offen",
+   "beleg": "kicad:J3"
+  },
+  {
+   "id": "300.1/U4",
+   "name": "U4",
+   "bt": "BT-310",
+   "pos": "300.1",
+   "art": "bauelement",
+   "eltern": "300.1/BMS_Platine/1",
+   "referenz": "U4",
+   "wert": "CAN-FD-Transceiver Laden",
+   "footprint": "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm",
+   "bauteilklasse": "CAN_FD_Transceiver",
+   "seite": "NV",
+   "masse_kg": null,
+   "masse_quelle": "offen",
+   "beleg": "kicad:U4"
+  },
+  {
+   "id": "300.1/R11",
+   "name": "R11",
+   "bt": "BT-310",
+   "pos": "300.1",
+   "art": "bauelement",
+   "eltern": "300.1/BMS_Platine/1",
+   "referenz": "R11",
+   "wert": "R Standby (Wert offen)",
+   "footprint": "Resistor_SMD:R_0603_1608Metric",
+   "bauteilklasse": "R",
+   "seite": "NV",
+   "masse_kg": null,
+   "masse_quelle": "offen",
+   "beleg": "kicad:R11"
+  },
+  {
+   "id": "300.1/L3",
+   "name": "L3",
+   "bt": "BT-310",
+   "pos": "300.1",
+   "art": "bauelement",
+   "eltern": "300.1/BMS_Platine/1",
+   "referenz": "L3",
+   "wert": "Gleichtaktdrossel CAN",
+   "footprint": "Inductor_SMD:L_CommonModeChoke_Coilcraft_1812CAN",
+   "bauteilklasse": "CAN_Gleichtaktdrossel",
+   "seite": "NV",
+   "masse_kg": null,
+   "masse_quelle": "offen",
+   "beleg": "kicad:L3"
+  },
+  {
+   "id": "300.1/R12",
+   "name": "R12",
+   "bt": "BT-310",
+   "pos": "300.1",
+   "art": "bauelement",
+   "eltern": "300.1/BMS_Platine/1",
+   "referenz": "R12",
+   "wert": "R Terminierung geteilt (Wert offen)",
+   "footprint": "Resistor_SMD:R_0603_1608Metric",
+   "bauteilklasse": "R",
+   "seite": "NV",
+   "masse_kg": null,
+   "masse_quelle": "offen",
+   "beleg": "kicad:R12"
+  },
+  {
+   "id": "300.1/R13",
+   "name": "R13",
+   "bt": "BT-310",
+   "pos": "300.1",
+   "art": "bauelement",
+   "eltern": "300.1/BMS_Platine/1",
+   "referenz": "R13",
+   "wert": "R Terminierung geteilt (Wert offen)",
+   "footprint": "Resistor_SMD:R_0603_1608Metric",
+   "bauteilklasse": "R",
+   "seite": "NV",
+   "masse_kg": null,
+   "masse_quelle": "offen",
+   "beleg": "kicad:R13"
+  },
+  {
+   "id": "300.1/C29",
+   "name": "C29",
+   "bt": "BT-310",
+   "pos": "300.1",
+   "art": "bauelement",
+   "eltern": "300.1/BMS_Platine/1",
+   "referenz": "C29",
+   "wert": "C Terminierung (Wert offen)",
+   "footprint": "Capacitor_SMD:C_0603_1608Metric",
+   "bauteilklasse": "C",
+   "seite": "NV",
+   "masse_kg": null,
+   "masse_quelle": "offen",
+   "beleg": "kicad:C29"
+  },
+  {
+   "id": "300.1/D8",
+   "name": "D8",
+   "bt": "BT-310",
+   "pos": "300.1",
+   "art": "bauelement",
+   "eltern": "300.1/BMS_Platine/1",
+   "referenz": "D8",
+   "wert": "ESD-Diode CAN",
+   "footprint": "Diode_SMD:D_SOD-323",
+   "bauteilklasse": "ESD_Diode",
+   "seite": "NV",
+   "masse_kg": null,
+   "masse_quelle": "offen",
+   "beleg": "kicad:D8"
+  },
+  {
+   "id": "300.1/D9",
+   "name": "D9",
+   "bt": "BT-310",
+   "pos": "300.1",
+   "art": "bauelement",
+   "eltern": "300.1/BMS_Platine/1",
+   "referenz": "D9",
+   "wert": "ESD-Diode CAN",
+   "footprint": "Diode_SMD:D_SOD-323",
+   "bauteilklasse": "ESD_Diode",
+   "seite": "NV",
+   "masse_kg": null,
+   "masse_quelle": "offen",
+   "beleg": "kicad:D9"
+  },
+  {
+   "id": "300.1/C30",
+   "name": "C30",
+   "bt": "BT-310",
+   "pos": "300.1",
+   "art": "bauelement",
+   "eltern": "300.1/BMS_Platine/1",
+   "referenz": "C30",
+   "wert": "C Entkopplung (Wert offen)",
+   "footprint": "Capacitor_SMD:C_0603_1608Metric",
+   "bauteilklasse": "C",
+   "seite": "NV",
+   "masse_kg": null,
+   "masse_quelle": "offen",
+   "beleg": "kicad:C30"
+  },
+  {
+   "id": "300.1/C31",
+   "name": "C31",
+   "bt": "BT-310",
+   "pos": "300.1",
+   "art": "bauelement",
+   "eltern": "300.1/BMS_Platine/1",
+   "referenz": "C31",
+   "wert": "C Entkopplung (Wert offen)",
+   "footprint": "Capacitor_SMD:C_0603_1608Metric",
+   "bauteilklasse": "C",
+   "seite": "NV",
+   "masse_kg": null,
+   "masse_quelle": "offen",
+   "beleg": "kicad:C31"
+  },
+  {
+   "id": "300.1/J4",
+   "name": "J4",
+   "bt": "BT-310",
+   "pos": "300.1",
+   "art": "bauelement",
+   "eltern": "300.1/BMS_Platine/1",
+   "referenz": "J4",
+   "wert": "Stecker CAN Laden (CANH, CANL, GND)",
+   "footprint": "Connector_JST:JST_PH_S4B-PH-SM4-TB_1x04-1MP_P2.00mm_Horizontal",
+   "bauteilklasse": "Stecker_4",
+   "seite": "NV",
+   "masse_kg": null,
+   "masse_quelle": "offen",
+   "beleg": "kicad:J4"
+  },
+  {
+   "id": "300.1/U5",
+   "name": "U5",
+   "bt": "BT-310",
+   "pos": "300.1",
+   "art": "bauelement",
+   "eltern": "300.1/BMS_Platine/1",
+   "referenz": "U5",
+   "wert": "UND-Gatter 4fach (Hardware-UND Sekundärpfad, FSR-06)",
+   "footprint": "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm",
+   "bauteilklasse": "UND_Gatter_4fach",
+   "seite": "NV",
+   "masse_kg": null,
+   "masse_quelle": "offen",
+   "beleg": "kicad:U5"
+  },
+  {
+   "id": "300.1/U6",
+   "name": "U6",
+   "bt": "BT-310",
+   "pos": "300.1",
+   "art": "bauelement",
+   "eltern": "300.1/BMS_Platine/1",
+   "referenz": "U6",
+   "wert": "UND-Gatter 4fach (Hardware-UND Sekundärpfad, FSR-06)",
+   "footprint": "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm",
+   "bauteilklasse": "UND_Gatter_4fach",
+   "seite": "NV",
+   "masse_kg": null,
+   "masse_quelle": "offen",
+   "beleg": "kicad:U6"
+  },
+  {
+   "id": "300.1/C32",
+   "name": "C32",
+   "bt": "BT-310",
+   "pos": "300.1",
+   "art": "bauelement",
+   "eltern": "300.1/BMS_Platine/1",
+   "referenz": "C32",
+   "wert": "C Entkopplung (Wert offen)",
+   "footprint": "Capacitor_SMD:C_0603_1608Metric",
+   "bauteilklasse": "C",
+   "seite": "NV",
+   "masse_kg": null,
+   "masse_quelle": "offen",
+   "beleg": "kicad:C32"
+  },
+  {
+   "id": "300.1/C33",
+   "name": "C33",
+   "bt": "BT-310",
+   "pos": "300.1",
+   "art": "bauelement",
+   "eltern": "300.1/BMS_Platine/1",
+   "referenz": "C33",
+   "wert": "C Entkopplung (Wert offen)",
+   "footprint": "Capacitor_SMD:C_0603_1608Metric",
+   "bauteilklasse": "C",
+   "seite": "NV",
+   "masse_kg": null,
+   "masse_quelle": "offen",
+   "beleg": "kicad:C33"
+  },
+  {
+   "id": "300.1/U7",
+   "name": "U7",
+   "bt": "BT-310",
+   "pos": "300.1",
+   "art": "bauelement",
+   "eltern": "300.1/BMS_Platine/1",
+   "referenz": "U7",
+   "wert": "High-Side-Schalter generisch, Schütz P",
+   "footprint": "Package_TO_SOT_SMD:SOT-23-5",
+   "bauteilklasse": "HighSide_Schalter_generisch",
+   "seite": "NV",
+   "masse_kg": null,
+   "masse_quelle": "offen",
+   "beleg": "kicad:U7"
+  },
+  {
+   "id": "300.1/R14",
+   "name": "R14",
+   "bt": "BT-310",
+   "pos": "300.1",
+   "art": "bauelement",
+   "eltern": "300.1/BMS_Platine/1",
+   "referenz": "R14",
+   "wert": "R Pull-down Eingang (Wert offen)",
+   "footprint": "Resistor_SMD:R_0603_1608Metric",
+   "bauteilklasse": "R",
+   "seite": "NV",
+   "masse_kg": null,
+   "masse_quelle": "offen",
+   "beleg": "kicad:R14"
+  },
+  {
+   "id": "300.1/Q2",
+   "name": "Q2",
+   "bt": "BT-310",
+   "pos": "300.1",
+   "art": "bauelement",
+   "eltern": "300.1/BMS_Platine/1",
+   "referenz": "Q2",
+   "wert": "NMOS Low-Side, Schütz P",
+   "footprint": "Package_TO_SOT_SMD:SOT-23",
+   "bauteilklasse": "NMOS_Low_Side",
+   "seite": "NV",
+   "masse_kg": null,
+   "masse_quelle": "offen",
+   "beleg": "kicad:Q2"
+  },
+  {
+   "id": "300.1/R15",
+   "name": "R15",
+   "bt": "BT-310",
+   "pos": "300.1",
+   "art": "bauelement",
+   "eltern": "300.1/BMS_Platine/1",
+   "referenz": "R15",
+   "wert": "R Gate (Wert offen)",
+   "footprint": "Resistor_SMD:R_0603_1608Metric",
+   "bauteilklasse": "R",
+   "seite": "NV",
+   "masse_kg": null,
+   "masse_quelle": "offen",
+   "beleg": "kicad:R15"
+  },
+  {
+   "id": "300.1/R16",
+   "name": "R16",
+   "bt": "BT-310",
+   "pos": "300.1",
+   "art": "bauelement",
+   "eltern": "300.1/BMS_Platine/1",
+   "referenz": "R16",
+   "wert": "R Gate-Pull-down (Wert offen)",
+   "footprint": "Resistor_SMD:R_0603_1608Metric",
+   "bauteilklasse": "R",
+   "seite": "NV",
+   "masse_kg": null,
+   "masse_quelle": "offen",
+   "beleg": "kicad:R16"
+  },
+  {
+   "id": "300.1/R17",
+   "name": "R17",
+   "bt": "BT-310",
+   "pos": "300.1",
+   "art": "bauelement",
+   "eltern": "300.1/BMS_Platine/1",
+   "referenz": "R17",
+   "wert": "R Messwiderstand Spulenstrom (Wert offen)",
+   "footprint": "Resistor_SMD:R_0603_1608Metric",
+   "bauteilklasse": "R_Sense",
+   "seite": "NV",
+   "masse_kg": null,
+   "masse_quelle": "offen",
+   "beleg": "kicad:R17"
+  },
+  {
+   "id": "300.1/R18",
+   "name": "R18",
+   "bt": "BT-310",
+   "pos": "300.1",
+   "art": "bauelement",
+   "eltern": "300.1/BMS_Platine/1",
+   "referenz": "R18",
+   "wert": "R Filter Strommessung (Wert offen)",
+   "footprint": "Resistor_SMD:R_0603_1608Metric",
+   "bauteilklasse": "R",
+   "seite": "NV",
+   "masse_kg": null,
+   "masse_quelle": "offen",
+   "beleg": "kicad:R18"
+  },
+  {
+   "id": "300.1/C34",
+   "name": "C34",
+   "bt": "BT-310",
+   "pos": "300.1",
+   "art": "bauelement",
+   "eltern": "300.1/BMS_Platine/1",
+   "referenz": "C34",
+   "wert": "C Filter Strommessung (Wert offen)",
+   "footprint": "Capacitor_SMD:C_0603_1608Metric",
+   "bauteilklasse": "C",
+   "seite": "NV",
+   "masse_kg": null,
+   "masse_quelle": "offen",
+   "beleg": "kicad:C34"
+  },
+  {
+   "id": "300.1/D10",
+   "name": "D10",
+   "bt": "BT-310",
+   "pos": "300.1",
+   "art": "bauelement",
+   "eltern": "300.1/BMS_Platine/1",
+   "referenz": "D10",
+   "wert": "Diode Löschpfad in Reihe zur Z-Diode",
+   "footprint": "Diode_SMD:D_SMA",
+   "bauteilklasse": "Diode_Freilauf",
+   "seite": "NV",
+   "masse_kg": null,
+   "masse_quelle": "offen",
+   "beleg": "kicad:D10"
+  },
+  {
+   "id": "300.1/D11",
+   "name": "D11",
+   "bt": "BT-310",
+   "pos": "300.1",
+   "art": "bauelement",
+   "eltern": "300.1/BMS_Platine/1",
+   "referenz": "D11",
+   "wert": "Z-Diode Löschung 36 V generisch (ENT-199)",
+   "footprint": "Diode_SMD:D_SMA",
+   "bauteilklasse": "Z_Diode_Loeschung",
+   "seite": "NV",
+   "masse_kg": null,
+   "masse_quelle": "offen",
+   "beleg": "kicad:D11"
+  },
+  {
+   "id": "300.1/D12",
+   "name": "D12",
+   "bt": "BT-310",
+   "pos": "300.1",
+   "art": "bauelement",
+   "eltern": "300.1/BMS_Platine/1",
+   "referenz": "D12",
+   "wert": "Diode PWM-Freilauf GND -> HS-Ende der Spule (ENT-198/199)",
+   "footprint": "Diode_SMD:D_SMA",
+   "bauteilklasse": "Diode_Freilauf",
+   "seite": "NV",
+   "masse_kg": null,
+   "masse_quelle": "offen",
+   "beleg": "kicad:D12"
+  },
+  {
+   "id": "300.1/J5",
+   "name": "J5",
+   "bt": "BT-310",
+   "pos": "300.1",
+   "art": "bauelement",
+   "eltern": "300.1/BMS_Platine/1",
+   "referenz": "J5",
+   "wert": "Stecker Spule Schütz P (BT-715)",
+   "footprint": "Connector_JST:JST_PH_S2B-PH-SM4-TB_1x02-1MP_P2.00mm_Horizontal",
+   "bauteilklasse": "Stecker_2",
+   "seite": "NV",
+   "masse_kg": null,
+   "masse_quelle": "offen",
+   "beleg": "kicad:J5"
+  },
+  {
+   "id": "300.1/U8",
+   "name": "U8",
+   "bt": "BT-310",
+   "pos": "300.1",
+   "art": "bauelement",
+   "eltern": "300.1/BMS_Platine/1",
+   "referenz": "U8",
+   "wert": "High-Side-Schalter generisch, Schütz M",
+   "footprint": "Package_TO_SOT_SMD:SOT-23-5",
+   "bauteilklasse": "HighSide_Schalter_generisch",
+   "seite": "NV",
+   "masse_kg": null,
+   "masse_quelle": "offen",
+   "beleg": "kicad:U8"
+  },
+  {
+   "id": "300.1/R19",
+   "name": "R19",
+   "bt": "BT-310",
+   "pos": "300.1",
+   "art": "bauelement",
+   "eltern": "300.1/BMS_Platine/1",
+   "referenz": "R19",
+   "wert": "R Pull-down Eingang (Wert offen)",
+   "footprint": "Resistor_SMD:R_0603_1608Metric",
+   "bauteilklasse": "R",
+   "seite": "NV",
+   "masse_kg": null,
+   "masse_quelle": "offen",
+   "beleg": "kicad:R19"
+  },
+  {
+   "id": "300.1/Q3",
+   "name": "Q3",
+   "bt": "BT-310",
+   "pos": "300.1",
+   "art": "bauelement",
+   "eltern": "300.1/BMS_Platine/1",
+   "referenz": "Q3",
+   "wert": "NMOS Low-Side, Schütz M",
+   "footprint": "Package_TO_SOT_SMD:SOT-23",
+   "bauteilklasse": "NMOS_Low_Side",
+   "seite": "NV",
+   "masse_kg": null,
+   "masse_quelle": "offen",
+   "beleg": "kicad:Q3"
+  },
+  {
+   "id": "300.1/R20",
+   "name": "R20",
+   "bt": "BT-310",
+   "pos": "300.1",
+   "art": "bauelement",
+   "eltern": "300.1/BMS_Platine/1",
+   "referenz": "R20",
+   "wert": "R Gate (Wert offen)",
+   "footprint": "Resistor_SMD:R_0603_1608Metric",
+   "bauteilklasse": "R",
+   "seite": "NV",
+   "masse_kg": null,
+   "masse_quelle": "offen",
+   "beleg": "kicad:R20"
+  },
+  {
+   "id": "300.1/R21",
+   "name": "R21",
+   "bt": "BT-310",
+   "pos": "300.1",
+   "art": "bauelement",
+   "eltern": "300.1/BMS_Platine/1",
+   "referenz": "R21",
+   "wert": "R Gate-Pull-down (Wert offen)",
+   "footprint": "Resistor_SMD:R_0603_1608Metric",
+   "bauteilklasse": "R",
+   "seite": "NV",
+   "masse_kg": null,
+   "masse_quelle": "offen",
+   "beleg": "kicad:R21"
+  },
+  {
+   "id": "300.1/R22",
+   "name": "R22",
+   "bt": "BT-310",
+   "pos": "300.1",
+   "art": "bauelement",
+   "eltern": "300.1/BMS_Platine/1",
+   "referenz": "R22",
+   "wert": "R Messwiderstand Spulenstrom (Wert offen)",
+   "footprint": "Resistor_SMD:R_0603_1608Metric",
+   "bauteilklasse": "R_Sense",
+   "seite": "NV",
+   "masse_kg": null,
+   "masse_quelle": "offen",
+   "beleg": "kicad:R22"
+  },
+  {
+   "id": "300.1/R23",
+   "name": "R23",
+   "bt": "BT-310",
+   "pos": "300.1",
+   "art": "bauelement",
+   "eltern": "300.1/BMS_Platine/1",
+   "referenz": "R23",
+   "wert": "R Filter Strommessung (Wert offen)",
+   "footprint": "Resistor_SMD:R_0603_1608Metric",
+   "bauteilklasse": "R",
+   "seite": "NV",
+   "masse_kg": null,
+   "masse_quelle": "offen",
+   "beleg": "kicad:R23"
+  },
+  {
+   "id": "300.1/C35",
+   "name": "C35",
+   "bt": "BT-310",
+   "pos": "300.1",
+   "art": "bauelement",
+   "eltern": "300.1/BMS_Platine/1",
+   "referenz": "C35",
+   "wert": "C Filter Strommessung (Wert offen)",
+   "footprint": "Capacitor_SMD:C_0603_1608Metric",
+   "bauteilklasse": "C",
+   "seite": "NV",
+   "masse_kg": null,
+   "masse_quelle": "offen",
+   "beleg": "kicad:C35"
+  },
+  {
+   "id": "300.1/D13",
+   "name": "D13",
+   "bt": "BT-310",
+   "pos": "300.1",
+   "art": "bauelement",
+   "eltern": "300.1/BMS_Platine/1",
+   "referenz": "D13",
+   "wert": "Diode Löschpfad in Reihe zur Z-Diode",
+   "footprint": "Diode_SMD:D_SMA",
+   "bauteilklasse": "Diode_Freilauf",
+   "seite": "NV",
+   "masse_kg": null,
+   "masse_quelle": "offen",
+   "beleg": "kicad:D13"
+  },
+  {
+   "id": "300.1/D14",
+   "name": "D14",
+   "bt": "BT-310",
+   "pos": "300.1",
+   "art": "bauelement",
+   "eltern": "300.1/BMS_Platine/1",
+   "referenz": "D14",
+   "wert": "Z-Diode Löschung 36 V generisch (ENT-199)",
+   "footprint": "Diode_SMD:D_SMA",
+   "bauteilklasse": "Z_Diode_Loeschung",
+   "seite": "NV",
+   "masse_kg": null,
+   "masse_quelle": "offen",
+   "beleg": "kicad:D14"
+  },
+  {
+   "id": "300.1/D15",
+   "name": "D15",
+   "bt": "BT-310",
+   "pos": "300.1",
+   "art": "bauelement",
+   "eltern": "300.1/BMS_Platine/1",
+   "referenz": "D15",
+   "wert": "Diode PWM-Freilauf GND -> HS-Ende der Spule (ENT-198/199)",
+   "footprint": "Diode_SMD:D_SMA",
+   "bauteilklasse": "Diode_Freilauf",
+   "seite": "NV",
+   "masse_kg": null,
+   "masse_quelle": "offen",
+   "beleg": "kicad:D15"
+  },
+  {
+   "id": "300.1/J6",
+   "name": "J6",
+   "bt": "BT-310",
+   "pos": "300.1",
+   "art": "bauelement",
+   "eltern": "300.1/BMS_Platine/1",
+   "referenz": "J6",
+   "wert": "Stecker Spule Schütz M (BT-715)",
+   "footprint": "Connector_JST:JST_PH_S2B-PH-SM4-TB_1x02-1MP_P2.00mm_Horizontal",
+   "bauteilklasse": "Stecker_2",
+   "seite": "NV",
+   "masse_kg": null,
+   "masse_quelle": "offen",
+   "beleg": "kicad:J6"
+  },
+  {
+   "id": "300.1/U9",
+   "name": "U9",
+   "bt": "BT-310",
+   "pos": "300.1",
+   "art": "bauelement",
+   "eltern": "300.1/BMS_Platine/1",
+   "referenz": "U9",
+   "wert": "High-Side-Schalter generisch, Schütz V",
+   "footprint": "Package_TO_SOT_SMD:SOT-23-5",
+   "bauteilklasse": "HighSide_Schalter_generisch",
+   "seite": "NV",
+   "masse_kg": null,
+   "masse_quelle": "offen",
+   "beleg": "kicad:U9"
+  },
+  {
+   "id": "300.1/R24",
+   "name": "R24",
+   "bt": "BT-310",
+   "pos": "300.1",
+   "art": "bauelement",
+   "eltern": "300.1/BMS_Platine/1",
+   "referenz": "R24",
+   "wert": "R Pull-down Eingang (Wert offen)",
+   "footprint": "Resistor_SMD:R_0603_1608Metric",
+   "bauteilklasse": "R",
+   "seite": "NV",
+   "masse_kg": null,
+   "masse_quelle": "offen",
+   "beleg": "kicad:R24"
+  },
+  {
+   "id": "300.1/Q4",
+   "name": "Q4",
+   "bt": "BT-310",
+   "pos": "300.1",
+   "art": "bauelement",
+   "eltern": "300.1/BMS_Platine/1",
+   "referenz": "Q4",
+   "wert": "NMOS Low-Side, Schütz V",
+   "footprint": "Package_TO_SOT_SMD:SOT-23",
+   "bauteilklasse": "NMOS_Low_Side",
+   "seite": "NV",
+   "masse_kg": null,
+   "masse_quelle": "offen",
+   "beleg": "kicad:Q4"
+  },
+  {
+   "id": "300.1/R25",
+   "name": "R25",
+   "bt": "BT-310",
+   "pos": "300.1",
+   "art": "bauelement",
+   "eltern": "300.1/BMS_Platine/1",
+   "referenz": "R25",
+   "wert": "R Gate (Wert offen)",
+   "footprint": "Resistor_SMD:R_0603_1608Metric",
+   "bauteilklasse": "R",
+   "seite": "NV",
+   "masse_kg": null,
+   "masse_quelle": "offen",
+   "beleg": "kicad:R25"
+  },
+  {
+   "id": "300.1/R26",
+   "name": "R26",
+   "bt": "BT-310",
+   "pos": "300.1",
+   "art": "bauelement",
+   "eltern": "300.1/BMS_Platine/1",
+   "referenz": "R26",
+   "wert": "R Gate-Pull-down (Wert offen)",
+   "footprint": "Resistor_SMD:R_0603_1608Metric",
+   "bauteilklasse": "R",
+   "seite": "NV",
+   "masse_kg": null,
+   "masse_quelle": "offen",
+   "beleg": "kicad:R26"
+  },
+  {
+   "id": "300.1/R27",
+   "name": "R27",
+   "bt": "BT-310",
+   "pos": "300.1",
+   "art": "bauelement",
+   "eltern": "300.1/BMS_Platine/1",
+   "referenz": "R27",
+   "wert": "R Messwiderstand Spulenstrom (Wert offen)",
+   "footprint": "Resistor_SMD:R_0603_1608Metric",
+   "bauteilklasse": "R_Sense",
+   "seite": "NV",
+   "masse_kg": null,
+   "masse_quelle": "offen",
+   "beleg": "kicad:R27"
+  },
+  {
+   "id": "300.1/R28",
+   "name": "R28",
+   "bt": "BT-310",
+   "pos": "300.1",
+   "art": "bauelement",
+   "eltern": "300.1/BMS_Platine/1",
+   "referenz": "R28",
+   "wert": "R Filter Strommessung (Wert offen)",
+   "footprint": "Resistor_SMD:R_0603_1608Metric",
+   "bauteilklasse": "R",
+   "seite": "NV",
+   "masse_kg": null,
+   "masse_quelle": "offen",
+   "beleg": "kicad:R28"
+  },
+  {
+   "id": "300.1/C36",
+   "name": "C36",
+   "bt": "BT-310",
+   "pos": "300.1",
+   "art": "bauelement",
+   "eltern": "300.1/BMS_Platine/1",
+   "referenz": "C36",
+   "wert": "C Filter Strommessung (Wert offen)",
+   "footprint": "Capacitor_SMD:C_0603_1608Metric",
+   "bauteilklasse": "C",
+   "seite": "NV",
+   "masse_kg": null,
+   "masse_quelle": "offen",
+   "beleg": "kicad:C36"
+  },
+  {
+   "id": "300.1/D16",
+   "name": "D16",
+   "bt": "BT-310",
+   "pos": "300.1",
+   "art": "bauelement",
+   "eltern": "300.1/BMS_Platine/1",
+   "referenz": "D16",
+   "wert": "Diode Löschpfad in Reihe zur Z-Diode",
+   "footprint": "Diode_SMD:D_SMA",
+   "bauteilklasse": "Diode_Freilauf",
+   "seite": "NV",
+   "masse_kg": null,
+   "masse_quelle": "offen",
+   "beleg": "kicad:D16"
+  },
+  {
+   "id": "300.1/D17",
+   "name": "D17",
+   "bt": "BT-310",
+   "pos": "300.1",
+   "art": "bauelement",
+   "eltern": "300.1/BMS_Platine/1",
+   "referenz": "D17",
+   "wert": "Z-Diode Löschung 36 V generisch (ENT-199)",
+   "footprint": "Diode_SMD:D_SMA",
+   "bauteilklasse": "Z_Diode_Loeschung",
+   "seite": "NV",
+   "masse_kg": null,
+   "masse_quelle": "offen",
+   "beleg": "kicad:D17"
+  },
+  {
+   "id": "300.1/D18",
+   "name": "D18",
+   "bt": "BT-310",
+   "pos": "300.1",
+   "art": "bauelement",
+   "eltern": "300.1/BMS_Platine/1",
+   "referenz": "D18",
+   "wert": "Diode PWM-Freilauf GND -> HS-Ende der Spule (ENT-198/199)",
+   "footprint": "Diode_SMD:D_SMA",
+   "bauteilklasse": "Diode_Freilauf",
+   "seite": "NV",
+   "masse_kg": null,
+   "masse_quelle": "offen",
+   "beleg": "kicad:D18"
+  },
+  {
+   "id": "300.1/J7",
+   "name": "J7",
+   "bt": "BT-310",
+   "pos": "300.1",
+   "art": "bauelement",
+   "eltern": "300.1/BMS_Platine/1",
+   "referenz": "J7",
+   "wert": "Stecker Spule Schütz V (BT-715)",
+   "footprint": "Connector_JST:JST_PH_S2B-PH-SM4-TB_1x02-1MP_P2.00mm_Horizontal",
+   "bauteilklasse": "Stecker_2",
+   "seite": "NV",
+   "masse_kg": null,
+   "masse_quelle": "offen",
+   "beleg": "kicad:J7"
+  },
+  {
+   "id": "300.1/J8",
+   "name": "J8",
+   "bt": "BT-310",
+   "pos": "300.1",
+   "art": "bauelement",
+   "eltern": "300.1/BMS_Platine/1",
+   "referenz": "J8",
+   "wert": "Stecker Shunt (BT-340, HV-Seite): Shunt+, Shunt-, HV_VDD, HV_GND",
+   "footprint": "Connector_JST:JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal",
+   "bauteilklasse": "Stecker_4_HV",
+   "seite": "HV",
+   "masse_kg": null,
+   "masse_quelle": "offen",
+   "beleg": "kicad:J8"
+  },
+  {
+   "id": "300.1/R29",
+   "name": "R29",
+   "bt": "BT-310",
+   "pos": "300.1",
+   "art": "bauelement",
+   "eltern": "300.1/BMS_Platine/1",
+   "referenz": "R29",
+   "wert": "R Eingangsfilter Shunt (Wert offen)",
+   "footprint": "Resistor_SMD:R_0603_1608Metric",
+   "bauteilklasse": "R",
+   "seite": "HV",
+   "masse_kg": null,
+   "masse_quelle": "offen",
+   "beleg": "kicad:R29"
+  },
+  {
+   "id": "300.1/R30",
+   "name": "R30",
+   "bt": "BT-310",
+   "pos": "300.1",
+   "art": "bauelement",
+   "eltern": "300.1/BMS_Platine/1",
+   "referenz": "R30",
+   "wert": "R Eingangsfilter Shunt (Wert offen)",
+   "footprint": "Resistor_SMD:R_0603_1608Metric",
+   "bauteilklasse": "R",
+   "seite": "HV",
+   "masse_kg": null,
+   "masse_quelle": "offen",
+   "beleg": "kicad:R30"
+  },
+  {
+   "id": "300.1/C37",
+   "name": "C37",
+   "bt": "BT-310",
+   "pos": "300.1",
+   "art": "bauelement",
+   "eltern": "300.1/BMS_Platine/1",
+   "referenz": "C37",
+   "wert": "C Differenzfilter Shunt (Wert offen)",
+   "footprint": "Capacitor_SMD:C_0603_1608Metric",
+   "bauteilklasse": "C",
+   "seite": "HV",
+   "masse_kg": null,
+   "masse_quelle": "offen",
+   "beleg": "kicad:C37"
+  },
+  {
+   "id": "300.1/C38",
+   "name": "C38",
+   "bt": "BT-310",
+   "pos": "300.1",
+   "art": "bauelement",
+   "eltern": "300.1/BMS_Platine/1",
+   "referenz": "C38",
+   "wert": "C Filter nach HV_GND (Wert offen)",
+   "footprint": "Capacitor_SMD:C_0603_1608Metric",
+   "bauteilklasse": "C",
+   "seite": "HV",
+   "masse_kg": null,
+   "masse_quelle": "offen",
+   "beleg": "kicad:C38"
+  },
+  {
+   "id": "300.1/C39",
+   "name": "C39",
+   "bt": "BT-310",
+   "pos": "300.1",
+   "art": "bauelement",
+   "eltern": "300.1/BMS_Platine/1",
+   "referenz": "C39",
+   "wert": "C Filter nach HV_GND (Wert offen)",
+   "footprint": "Capacitor_SMD:C_0603_1608Metric",
+   "bauteilklasse": "C",
+   "seite": "HV",
+   "masse_kg": null,
+   "masse_quelle": "offen",
+   "beleg": "kicad:C39"
+  },
+  {
+   "id": "300.1/U10",
+   "name": "U10",
+   "bt": "BT-310",
+   "pos": "300.1",
+   "art": "bauelement",
+   "eltern": "300.1/BMS_Platine/1",
+   "referenz": "U10",
+   "wert": "Shunt-ADC generisch (Sigma-Delta, HV-Seite)",
+   "footprint": "Package_SO:SOIC-16_3.9x9.9mm_P1.27mm",
+   "bauteilklasse": "Shunt_ADC_generisch_HV",
+   "seite": "HV",
+   "masse_kg": null,
+   "masse_quelle": "offen",
+   "beleg": "kicad:U10"
+  },
+  {
+   "id": "300.1/C40",
+   "name": "C40",
+   "bt": "BT-310",
+   "pos": "300.1",
+   "art": "bauelement",
+   "eltern": "300.1/BMS_Platine/1",
+   "referenz": "C40",
+   "wert": "C Entkopplung HV (Wert offen)",
+   "footprint": "Capacitor_SMD:C_0603_1608Metric",
+   "bauteilklasse": "C",
+   "seite": "HV",
+   "masse_kg": null,
+   "masse_quelle": "offen",
+   "beleg": "kicad:C40"
+  },
+  {
+   "id": "300.1/C41",
+   "name": "C41",
+   "bt": "BT-310",
+   "pos": "300.1",
+   "art": "bauelement",
+   "eltern": "300.1/BMS_Platine/1",
+   "referenz": "C41",
+   "wert": "C Entkopplung HV (Wert offen)",
+   "footprint": "Capacitor_SMD:C_0603_1608Metric",
+   "bauteilklasse": "C",
+   "seite": "HV",
+   "masse_kg": null,
+   "masse_quelle": "offen",
+   "beleg": "kicad:C41"
+  },
+  {
+   "id": "300.1/U11",
+   "name": "U11",
+   "bt": "BT-310",
+   "pos": "300.1",
+   "art": "bauelement",
+   "eltern": "300.1/BMS_Platine/1",
+   "referenz": "U11",
+   "wert": "Shunt-ADC-Isolator: digitaler Isolator, verstärkt (HV/NV)",
+   "footprint": "E3c:ISO_Bruecke_8",
+   "bauteilklasse": "Digital_Isolator_verstaerkt",
+   "seite": "BR",
+   "masse_kg": null,
+   "masse_quelle": "offen",
+   "beleg": "kicad:U11"
+  },
+  {
+   "id": "300.1/C42",
+   "name": "C42",
+   "bt": "BT-310",
+   "pos": "300.1",
+   "art": "bauelement",
+   "eltern": "300.1/BMS_Platine/1",
+   "referenz": "C42",
+   "wert": "C Entkopplung HV (Wert offen)",
+   "footprint": "Capacitor_SMD:C_0603_1608Metric",
+   "bauteilklasse": "C",
+   "seite": "HV",
+   "masse_kg": null,
+   "masse_quelle": "offen",
+   "beleg": "kicad:C42"
+  },
+  {
+   "id": "300.1/C43",
+   "name": "C43",
+   "bt": "BT-310",
+   "pos": "300.1",
+   "art": "bauelement",
+   "eltern": "300.1/BMS_Platine/1",
+   "referenz": "C43",
+   "wert": "C Entkopplung NV (Wert offen)",
+   "footprint": "Capacitor_SMD:C_0603_1608Metric",
+   "bauteilklasse": "C",
+   "seite": "NV",
+   "masse_kg": null,
+   "masse_quelle": "offen",
+   "beleg": "kicad:C43"
+  },
+  {
+   "id": "300.1/J9",
+   "name": "J9",
+   "bt": "BT-310",
+   "pos": "300.1",
+   "art": "bauelement",
+   "eltern": "300.1/BMS_Platine/1",
+   "referenz": "J9",
+   "wert": "Stecker Sekundärpfad der CMUs (ABSCHALT, HV_GND, HV_VDD)",
+   "footprint": "Connector_JST:JST_SH_SM03B-SRSS-TB_1x03-1MP_P1.00mm_Horizontal",
+   "bauteilklasse": "Stecker_3_HV",
+   "seite": "HV",
+   "masse_kg": null,
+   "masse_quelle": "offen",
+   "beleg": "kicad:J9"
+  },
+  {
+   "id": "300.1/U12",
+   "name": "U12",
+   "bt": "BT-310",
+   "pos": "300.1",
+   "art": "bauelement",
+   "eltern": "300.1/BMS_Platine/1",
+   "referenz": "U12",
+   "wert": "Isolator Sekundärpfad: digitaler Isolator, verstärkt (HV/NV)",
+   "footprint": "E3c:ISO_Bruecke_8",
+   "bauteilklasse": "Digital_Isolator_verstaerkt",
+   "seite": "BR",
+   "masse_kg": null,
+   "masse_quelle": "offen",
+   "beleg": "kicad:U12"
+  },
+  {
+   "id": "300.1/R31",
+   "name": "R31",
+   "bt": "BT-310",
+   "pos": "300.1",
+   "art": "bauelement",
+   "eltern": "300.1/BMS_Platine/1",
+   "referenz": "R31",
+   "wert": "R Eingang Sekundärpfad HV (Wert offen)",
+   "footprint": "Resistor_SMD:R_0603_1608Metric",
+   "bauteilklasse": "R",
+   "seite": "HV",
+   "masse_kg": null,
+   "masse_quelle": "offen",
+   "beleg": "kicad:R31"
+  },
+  {
+   "id": "300.1/C44",
+   "name": "C44",
+   "bt": "BT-310",
+   "pos": "300.1",
+   "art": "bauelement",
+   "eltern": "300.1/BMS_Platine/1",
+   "referenz": "C44",
+   "wert": "C Entkopplung HV (Wert offen)",
+   "footprint": "Capacitor_SMD:C_0603_1608Metric",
+   "bauteilklasse": "C",
+   "seite": "HV",
+   "masse_kg": null,
+   "masse_quelle": "offen",
+   "beleg": "kicad:C44"
+  },
+  {
+   "id": "300.1/C45",
+   "name": "C45",
+   "bt": "BT-310",
+   "pos": "300.1",
+   "art": "bauelement",
+   "eltern": "300.1/BMS_Platine/1",
+   "referenz": "C45",
+   "wert": "C Entkopplung NV (Wert offen)",
+   "footprint": "Capacitor_SMD:C_0603_1608Metric",
+   "bauteilklasse": "C",
+   "seite": "NV",
+   "masse_kg": null,
+   "masse_quelle": "offen",
+   "beleg": "kicad:C45"
+  },
+  {
+   "id": "300.1/R32",
+   "name": "R32",
+   "bt": "BT-310",
+   "pos": "300.1",
+   "art": "bauelement",
+   "eltern": "300.1/BMS_Platine/1",
+   "referenz": "R32",
+   "wert": "R Pull-down SEK_OK (Wert offen)",
+   "footprint": "Resistor_SMD:R_0603_1608Metric",
+   "bauteilklasse": "R",
+   "seite": "NV",
+   "masse_kg": null,
+   "masse_quelle": "offen",
+   "beleg": "kicad:R32"
+  },
+  {
+   "id": "300.1/U13",
+   "name": "U13",
+   "bt": "BT-310",
+   "pos": "300.1",
+   "art": "bauelement",
+   "eltern": "300.1/BMS_Platine/1",
+   "referenz": "U13",
+   "wert": "Daisy-Chain-Master generisch (BT-322-Gegenstück)",
+   "footprint": "Package_SO:SOIC-16_3.9x9.9mm_P1.27mm",
+   "bauteilklasse": "Daisy_Master_generisch",
+   "seite": "NV",
+   "masse_kg": null,
+   "masse_quelle": "offen",
+   "beleg": "kicad:U13"
+  },
+  {
+   "id": "300.1/C46",
+   "name": "C46",
+   "bt": "BT-310",
+   "pos": "300.1",
+   "art": "bauelement",
+   "eltern": "300.1/BMS_Platine/1",
+   "referenz": "C46",
+   "wert": "C Entkopplung (Wert offen)",
+   "footprint": "Capacitor_SMD:C_0603_1608Metric",
+   "bauteilklasse": "C",
+   "seite": "NV",
+   "masse_kg": null,
+   "masse_quelle": "offen",
+   "beleg": "kicad:C46"
+  },
+  {
+   "id": "300.1/T1",
+   "name": "T1",
+   "bt": "BT-310",
+   "pos": "300.1",
+   "art": "bauelement",
+   "eltern": "300.1/BMS_Platine/1",
+   "referenz": "T1",
+   "wert": "Übertrager verstärkte Isolation zur ersten CMU (Senden)",
+   "footprint": "E3c:Uebertrager_Bruecke_4",
+   "bauteilklasse": "Uebertrager_verstaerkt",
+   "seite": "BR",
+   "masse_kg": null,
+   "masse_quelle": "offen",
+   "beleg": "kicad:T1"
+  },
+  {
+   "id": "300.1/J10",
+   "name": "J10",
+   "bt": "BT-310",
+   "pos": "300.1",
+   "art": "bauelement",
+   "eltern": "300.1/BMS_Platine/1",
+   "referenz": "J10",
+   "wert": "Daisy-Chain-Stecker Ausgang zur ersten CMU",
+   "footprint": "Connector_JST:JST_SH_SM02B-SRSS-TB_1x02-1MP_P1.00mm_Horizontal",
+   "bauteilklasse": "Daisy_Stecker",
+   "seite": "HV",
+   "masse_kg": null,
+   "masse_quelle": "offen",
+   "beleg": "kicad:J10"
+  },
+  {
+   "id": "300.1/D19",
+   "name": "D19",
+   "bt": "BT-310",
+   "pos": "300.1",
+   "art": "bauelement",
+   "eltern": "300.1/BMS_Platine/1",
+   "referenz": "D19",
+   "wert": "TVS Daisy-Chain (analog E3 N2)",
+   "footprint": "Diode_SMD:D_SOD-323",
+   "bauteilklasse": "TVS_Daisy",
+   "seite": "HV",
+   "masse_kg": null,
+   "masse_quelle": "offen",
+   "beleg": "kicad:D19"
+  },
+  {
+   "id": "300.1/R33",
+   "name": "R33",
+   "bt": "BT-310",
+   "pos": "300.1",
+   "art": "bauelement",
+   "eltern": "300.1/BMS_Platine/1",
+   "referenz": "R33",
+   "wert": "R Abschluss Daisy-Chain (Wert offen)",
+   "footprint": "Resistor_SMD:R_0603_1608Metric",
+   "bauteilklasse": "R",
+   "seite": "HV",
+   "masse_kg": null,
+   "masse_quelle": "offen",
+   "beleg": "kicad:R33"
+  },
+  {
+   "id": "300.1/T2",
+   "name": "T2",
+   "bt": "BT-310",
+   "pos": "300.1",
+   "art": "bauelement",
+   "eltern": "300.1/BMS_Platine/1",
+   "referenz": "T2",
+   "wert": "Übertrager verstärkte Isolation zur ersten CMU (Empfang)",
+   "footprint": "E3c:Uebertrager_Bruecke_4",
+   "bauteilklasse": "Uebertrager_verstaerkt",
+   "seite": "BR",
+   "masse_kg": null,
+   "masse_quelle": "offen",
+   "beleg": "kicad:T2"
+  },
+  {
+   "id": "300.1/J11",
+   "name": "J11",
+   "bt": "BT-310",
+   "pos": "300.1",
+   "art": "bauelement",
+   "eltern": "300.1/BMS_Platine/1",
+   "referenz": "J11",
+   "wert": "Daisy-Chain-Stecker Eingang zur ersten CMU",
+   "footprint": "Connector_JST:JST_SH_SM02B-SRSS-TB_1x02-1MP_P1.00mm_Horizontal",
+   "bauteilklasse": "Daisy_Stecker",
+   "seite": "HV",
+   "masse_kg": null,
+   "masse_quelle": "offen",
+   "beleg": "kicad:J11"
+  },
+  {
+   "id": "300.1/D20",
+   "name": "D20",
+   "bt": "BT-310",
+   "pos": "300.1",
+   "art": "bauelement",
+   "eltern": "300.1/BMS_Platine/1",
+   "referenz": "D20",
+   "wert": "TVS Daisy-Chain (analog E3 N2)",
+   "footprint": "Diode_SMD:D_SOD-323",
+   "bauteilklasse": "TVS_Daisy",
+   "seite": "HV",
+   "masse_kg": null,
+   "masse_quelle": "offen",
+   "beleg": "kicad:D20"
+  },
+  {
+   "id": "300.1/R34",
+   "name": "R34",
+   "bt": "BT-310",
+   "pos": "300.1",
+   "art": "bauelement",
+   "eltern": "300.1/BMS_Platine/1",
+   "referenz": "R34",
+   "wert": "R Abschluss Daisy-Chain (Wert offen)",
+   "footprint": "Resistor_SMD:R_0603_1608Metric",
+   "bauteilklasse": "R",
+   "seite": "HV",
+   "masse_kg": null,
+   "masse_quelle": "offen",
+   "beleg": "kicad:R34"
+  }
+ ]
+}

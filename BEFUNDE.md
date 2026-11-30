@@ -452,3 +452,16 @@ Pack mit Gegenstücken und Freigängen modelliert. LFP 0 harte Kollisionen, NMC 
 ## B-BAT-060 Lokales PI-Modell qwen-gross fehlt; Recherche W52 brach zweimal ab (2026-11-30)
 Status: gelöst (AEN-024), Bestätigung durch Lauf W52 mit qwen3.8 (6/6 Belege)
 1. Lauf: `forschung/STOP` vom Herunterfahren am 2026-11-25 lag noch → sofort „STOP“. 2. Lauf: ollama meldet `model 'qwen-gross:latest' not found` (Qwen 3.5 27B vom Autor versehentlich gelöscht, Auskunft Autor 2026-11-30; Vorgabe Autor: qwen3.8:27b-mtp-q4_K_M-ctx100k nutzen). Lösung: `lauf.sh`-Vorgabe auf `qwen3.8:27b-mtp-q4_K_M-ctx100k`, Werkzeugliste docs/29 §4. Lehre: Beim Wiederanlauf nach „herunterfahren“ alle STOP-Dateien prüfen (rechnen/STOP und forschung/STOP).
+
+## B-BAT-061 Schaltbox-CAD: Teile durchdringen sich, BMS-Platinenmasse 6× zu hoch (2026-11-30)
+Status: offen
+Gefunden bei der Zerlegung BT-710 Stufe 0 (`pm/zerlegung/BT-710/beruehrungen.json`, 47 Durchdringungen > 1 mm³ unter 235 Berührungen):
+- **Stromschienen 440.2:** Die 12 Schienen durchdringen sich in 33 Paaren, bis 28 227 mm³. Ursache vermutlich: Schienen, die sich am selben Klemmbolzen treffen, sind übereinander statt gestapelt modelliert.
+- **Muttern:** 5 Paare liegen deckungsgleich, je 653 mm³, zum Beispiel Mutter 097/099. Doppelt erzeugt oder ein Bolzen zweimal belegt.
+- **Schrumpfschläuche:** 9 Paare durchdringen sich.
+
+`montage.py` prüft Kollisionen nur zwischen Positionen, nicht innerhalb einer Position. Deshalb blieb das bisher unentdeckt.
+
+**BMS-Platine:** CAD 0,40 kg gegen 66,6 g in `sim/elektrik/e3c_bms_platine/ERGEBNIS.md`.
+
+Folge für die Zerlegung: In P4 sind diese Paare mit dem Grund „Modellfehler B-BAT-061“ zulässig. Die Reparatur im Generator wird nur angekündigt (AGENTS.md Regel 4), sie kommt nicht in dieser Schleife.

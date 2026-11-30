@@ -1,0 +1,44 @@
+{
+ "durchlauf": 0,
+ "offen": [
+  "BT-710"
+ ],
+ "blaetter": 237,
+ "pruefung": {
+  "P1": {
+   "ok": true,
+   "soll": 238,
+   "fehlend": 0,
+   "doppelt": 0,
+   "unbekannt": 0
+  },
+  "P2": {
+   "ok": true,
+   "blaetter": 237,
+   "ohne_beleg": 0
+  },
+  "P3": {
+   "ok": true,
+   "soll_kg": 8.4804,
+   "ist_kg": 8.4804,
+   "abweichung_prozent": 0.0
+  },
+  "P4": {
+   "ok": false,
+   "paare": 235,
+   "ohne_verbindung": 235,
+   "verbindungsknoten": 0
+  },
+  "P5": {
+   "ok": false,
+   "blaetter": 237,
+   "ungueltig": 103,
+   "beispiel": [
+    "700.1/Schaltbox_Wanne/1 art=unbestimmt",
+    "700.1b/Schaltbox_Deckel/1 art=unbestimmt",
+    "700.1b/Schaltbox_Druckausgleich_Kappe/1 art=unbestimmt"
+   ]
+  }
+ },
+ "abbruch": null
+}
