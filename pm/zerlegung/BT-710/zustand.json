@@ -1,7 +1,10 @@
 {
- "durchlauf": 0,
+ "durchlauf": 1,
  "offen": [
-  "BT-710"
+  "G1",
+  "G2",
+  "G3",
+  "G4"
  ],
  "blaetter": 237,
  "pruefung": {
@@ -30,14 +33,10 @@
    "verbindungsknoten": 0
   },
   "P5": {
-   "ok": false,
+   "ok": true,
    "blaetter": 237,
-   "ungueltig": 103,
-   "beispiel": [
-    "700.1/Schaltbox_Wanne/1 art=unbestimmt",
-    "700.1b/Schaltbox_Deckel/1 art=unbestimmt",
-    "700.1b/Schaltbox_Druckausgleich_Kappe/1 art=unbestimmt"
-   ]
+   "ungueltig": 0,
+   "beispiel": []
   }
  },
  "abbruch": null

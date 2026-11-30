@@ -11014,6 +11014,74 @@
    "wurzel": "Z:BT-710:BT-710",
    "knoten": [
     {
+     "id": "Z:BT-710:G1",
+     "knoten": "G1",
+     "datei": "G1",
+     "typ": "Zerlegung",
+     "name": "Gehäuse und Abdichtung",
+     "art": "baugruppe",
+     "menge": 1,
+     "einheit": "Stk",
+     "werkstoff": null,
+     "norm": null,
+     "groesse": null,
+     "masse_kg": null,
+     "beleg": "gliederung:D1",
+     "bt": null,
+     "verbindung": {}
+    },
+    {
+     "id": "Z:BT-710:G2",
+     "knoten": "G2",
+     "datei": "G2",
+     "typ": "Zerlegung",
+     "name": "Leistungspfad HV",
+     "art": "baugruppe",
+     "menge": 1,
+     "einheit": "Stk",
+     "werkstoff": null,
+     "norm": null,
+     "groesse": null,
+     "masse_kg": null,
+     "beleg": "gliederung:D1",
+     "bt": null,
+     "verbindung": {}
+    },
+    {
+     "id": "Z:BT-710:G3",
+     "knoten": "G3",
+     "datei": "G3",
+     "typ": "Zerlegung",
+     "name": "Messung und Steuerung",
+     "art": "baugruppe",
+     "menge": 1,
+     "einheit": "Stk",
+     "werkstoff": null,
+     "norm": null,
+     "groesse": null,
+     "masse_kg": null,
+     "beleg": "gliederung:D1",
+     "bt": null,
+     "verbindung": {}
+    },
+    {
+     "id": "Z:BT-710:G4",
+     "knoten": "G4",
+     "datei": "G4",
+     "typ": "Zerlegung",
+     "name": "Anschlüsse nach außen",
+     "art": "baugruppe",
+     "menge": 1,
+     "einheit": "Stk",
+     "werkstoff": null,
+     "norm": null,
+     "groesse": null,
+     "masse_kg": null,
+     "beleg": "gliederung:D1",
+     "bt": null,
+     "verbindung": {}
+    },
+    {
      "id": "Z:BT-710:BT-710",
      "knoten": "BT-710",
      "datei": "BT-710",
@@ -11036,7 +11104,7 @@
      "datei": "700.1_Schaltbox_Wanne_1",
      "typ": "Zerlegung",
      "name": "Schaltbox_Wanne",
-     "art": "unbestimmt",
+     "art": "einzelteil",
      "menge": 1,
      "einheit": "Stk",
      "werkstoff": "Al",
@@ -11053,7 +11121,7 @@
      "datei": "700.1b_Schaltbox_Deckel_1",
      "typ": "Zerlegung",
      "name": "Schaltbox_Deckel",
-     "art": "unbestimmt",
+     "art": "einzelteil",
      "menge": 1,
      "einheit": "Stk",
      "werkstoff": "Al_eloxiert",
@@ -11070,7 +11138,7 @@
      "datei": "700.1b_Schaltbox_Druckausgleich_Kappe_1",
      "typ": "Zerlegung",
      "name": "Schaltbox_Druckausgleich_Kappe",
-     "art": "unbestimmt",
+     "art": "kaufteil",
      "menge": 1,
      "einheit": "Stk",
      "werkstoff": "PA66GF30",
@@ -11087,7 +11155,7 @@
      "datei": "440.2_Schiene_HV_ein_plus__Pyrosicherung.a_1",
      "typ": "Zerlegung",
      "name": "Schiene_HV_ein_plus__Pyrosicherung.a",
-     "art": "unbestimmt",
+     "art": "einzelteil",
      "menge": 1,
      "einheit": "Stk",
      "werkstoff": "Cu",
@@ -11104,7 +11172,7 @@
      "datei": "440.2_Schiene_Pyrosicherung.b__Hauptschuetz_plus.a_1",
      "typ": "Zerlegung",
      "name": "Schiene_Pyrosicherung.b__Hauptschuetz_plus.a",
-     "art": "unbestimmt",
+     "art": "einzelteil",
      "menge": 1,
      "einheit": "Stk",
      "werkstoff": "Cu",
@@ -11121,7 +11189,7 @@
      "datei": "440.2_Schiene_Pyrosicherung.b__Vorladeschuetz.a_1",
      "typ": "Zerlegung",
      "name": "Schiene_Pyrosicherung.b__Vorladeschuetz.a",
-     "art": "unbestimmt",
+     "art": "einzelteil",
      "menge": 1,
      "einheit": "Stk",
      "werkstoff": "Cu",
@@ -11138,7 +11206,7 @@
      "datei": "440.2_Schiene_Vorladeschuetz.b__Vorladewiderstand.a_1",
      "typ": "Zerlegung",
      "name": "Schiene_Vorladeschuetz.b__Vorladewiderstand.a",
-     "art": "unbestimmt",
+     "art": "einzelteil",
      "menge": 1,
      "einheit": "Stk",
      "werkstoff": "Cu",
@@ -11155,7 +11223,7 @@
      "datei": "440.2_Schiene_Vorladewiderstand.b__Hauptschuetz_plus.b_1",
      "typ": "Zerlegung",
      "name": "Schiene_Vorladewiderstand.b__Hauptschuetz_plus.b",
-     "art": "unbestimmt",
+     "art": "einzelteil",
      "menge": 1,
      "einheit": "Stk",
      "werkstoff": "Cu",
@@ -11172,7 +11240,7 @@
      "datei": "440.2_Schiene_Hauptschuetz_plus.b__Schmelzsicherung.a_1",
      "typ": "Zerlegung",
      "name": "Schiene_Hauptschuetz_plus.b__Schmelzsicherung.a",
-     "art": "unbestimmt",
+     "art": "einzelteil",
      "menge": 1,
      "einheit": "Stk",
      "werkstoff": "Cu",
@@ -11189,7 +11257,7 @@
      "datei": "440.2_Schiene_Hauptschuetz_plus.b__HV250.plus_1",
      "typ": "Zerlegung",
      "name": "Schiene_Hauptschuetz_plus.b__HV250.plus",
-     "art": "unbestimmt",
+     "art": "einzelteil",
      "menge": 1,
      "einheit": "Stk",
      "werkstoff": "Cu",
@@ -11206,7 +11274,7 @@
      "datei": "440.2_Schiene_Schmelzsicherung.b__HV40.plus_1",
      "typ": "Zerlegung",
      "name": "Schiene_Schmelzsicherung.b__HV40.plus",
-     "art": "unbestimmt",
+     "art": "einzelteil",
      "menge": 1,
      "einheit": "Stk",
      "werkstoff": "Cu",
@@ -11223,7 +11291,7 @@
      "datei": "440.2_Schiene_HV_ein_minus__Shunt.a_1",
      "typ": "Zerlegung",
      "name": "Schiene_HV_ein_minus__Shunt.a",
-     "art": "unbestimmt",
+     "art": "einzelteil",
      "menge": 1,
      "einheit": "Stk",
      "werkstoff": "Cu",
@@ -11240,7 +11308,7 @@
      "datei": "440.2_Schiene_Shunt.b__Hauptschuetz_minus.a_1",
      "typ": "Zerlegung",
      "name": "Schiene_Shunt.b__Hauptschuetz_minus.a",
-     "art": "unbestimmt",
+     "art": "einzelteil",
      "menge": 1,
      "einheit": "Stk",
      "werkstoff": "Cu",
@@ -11257,7 +11325,7 @@
      "datei": "440.2_Schiene_Hauptschuetz_minus.b__HV250.minus_1",
      "typ": "Zerlegung",
      "name": "Schiene_Hauptschuetz_minus.b__HV250.minus",
-     "art": "unbestimmt",
+     "art": "einzelteil",
      "menge": 1,
      "einheit": "Stk",
      "werkstoff": "Cu",
@@ -11274,7 +11342,7 @@
      "datei": "440.2_Schiene_Hauptschuetz_minus.b__HV40.minus_1",
      "typ": "Zerlegung",
      "name": "Schiene_Hauptschuetz_minus.b__HV40.minus",
-     "art": "unbestimmt",
+     "art": "einzelteil",
      "menge": 1,
      "einheit": "Stk",
      "werkstoff": "Cu",
@@ -11291,7 +11359,7 @@
      "datei": "300.1_BMS_Platine_1",
      "typ": "Zerlegung",
      "name": "BMS_Platine",
-     "art": "unbestimmt",
+     "art": "baugruppe",
      "menge": 1,
      "einheit": "Stk",
      "werkstoff": "Leiterplatte",
@@ -11308,7 +11376,7 @@
      "datei": "300.4_Shunt_1",
      "typ": "Zerlegung",
      "name": "Shunt",
-     "art": "unbestimmt",
+     "art": "kaufteil",
      "menge": 1,
      "einheit": "Stk",
      "werkstoff": "Cu",
@@ -11325,7 +11393,7 @@
      "datei": "300.5_Isolationswaechter_1",
      "typ": "Zerlegung",
      "name": "Isolationswaechter",
-     "art": "unbestimmt",
+     "art": "kaufteil",
      "menge": 1,
      "einheit": "Stk",
      "werkstoff": "Leiterplatte",
@@ -11342,7 +11410,7 @@
      "datei": "700.2_Hauptschuetz_plus_1",
      "typ": "Zerlegung",
      "name": "Hauptschuetz_plus",
-     "art": "unbestimmt",
+     "art": "kaufteil",
      "menge": 1,
      "einheit": "Stk",
      "werkstoff": "Stahl",
@@ -11359,7 +11427,7 @@
      "datei": "700.2_Hauptschuetz_minus_1",
      "typ": "Zerlegung",
      "name": "Hauptschuetz_minus",
-     "art": "unbestimmt",
+     "art": "kaufteil",
      "menge": 1,
      "einheit": "Stk",
      "werkstoff": "Stahl",
@@ -11376,7 +11444,7 @@
      "datei": "700.3_Vorladeschuetz_1",
      "typ": "Zerlegung",
      "name": "Vorladeschuetz",
-     "art": "unbestimmt",
+     "art": "kaufteil",
      "menge": 1,
      "einheit": "Stk",
      "werkstoff": "Stahl",
@@ -11393,7 +11461,7 @@
      "datei": "700.3_Vorladewiderstand_1",
      "typ": "Zerlegung",
      "name": "Vorladewiderstand",
-     "art": "unbestimmt",
+     "art": "kaufteil",
      "menge": 1,
      "einheit": "Stk",
      "werkstoff": "Stahl",
@@ -11410,7 +11478,7 @@
      "datei": "700.4_Pyrosicherung_1",
      "typ": "Zerlegung",
      "name": "Pyrosicherung",
-     "art": "unbestimmt",
+     "art": "kaufteil",
      "menge": 1,
      "einheit": "Stk",
      "werkstoff": "Stahl",
@@ -11427,7 +11495,7 @@
      "datei": "700.4_Schmelzsicherung_1",
      "typ": "Zerlegung",
      "name": "Schmelzsicherung",
-     "art": "unbestimmt",
+     "art": "kaufteil",
      "menge": 1,
      "einheit": "Stk",
      "werkstoff": "Kunststoff",
@@ -11444,7 +11512,7 @@
      "datei": "700.6_HV250_1",
      "typ": "Zerlegung",
      "name": "HV250",
-     "art": "unbestimmt",
+     "art": "kaufteil",
      "menge": 1,
      "einheit": "Stk",
      "werkstoff": "PA66GF30",
@@ -11461,7 +11529,7 @@
      "datei": "700.6_HV40_1",
      "typ": "Zerlegung",
      "name": "HV40",
-     "art": "unbestimmt",
+     "art": "kaufteil",
      "menge": 1,
      "einheit": "Stk",
      "werkstoff": "PA66GF30",
@@ -11478,7 +11546,7 @@
      "datei": "700.7_NV_1",
      "typ": "Zerlegung",
      "name": "NV",
-     "art": "unbestimmt",
+     "art": "kaufteil",
      "menge": 1,
      "einheit": "Stk",
      "werkstoff": "PA66GF30",
@@ -11495,7 +11563,7 @@
      "datei": "700.8_Entgasungsventil_1",
      "typ": "Zerlegung",
      "name": "Entgasungsventil",
-     "art": "unbestimmt",
+     "art": "kaufteil",
      "menge": 1,
      "einheit": "Stk",
      "werkstoff": "PA66GF30",
@@ -11512,7 +11580,7 @@
      "datei": "700.10_Gassensor_1",
      "typ": "Zerlegung",
      "name": "Gassensor",
-     "art": "unbestimmt",
+     "art": "kaufteil",
      "menge": 1,
      "einheit": "Stk",
      "werkstoff": "PA66GF30",
@@ -11529,7 +11597,7 @@
      "datei": "700.11_Typschild_1",
      "typ": "Zerlegung",
      "name": "Typschild",
-     "art": "unbestimmt",
+     "art": "einzelteil",
      "menge": 1,
      "einheit": "Stk",
      "werkstoff": "Al",
@@ -11546,7 +11614,7 @@
      "datei": "580.1_Dichtung_Schaltbox_1",
      "typ": "Zerlegung",
      "name": "Dichtung_Schaltbox",
-     "art": "unbestimmt",
+     "art": "einzelteil",
      "menge": 1,
      "einheit": "Stk",
      "werkstoff": "EPDM",
@@ -11563,12 +11631,12 @@
      "datei": "590.1_Linsenkopf_068_M5_BT-710_1",
      "typ": "Zerlegung",
      "name": "Linsenkopf_068_M5_BT-710",
-     "art": "unbestimmt",
+     "art": "normteil",
      "menge": 1,
      "einheit": "Stk",
      "werkstoff": "Stahl",
-     "norm": null,
-     "groesse": "9.5 x 9.5 x 14.8 mm (Hüllquader)",
+     "norm": "D3",
+     "groesse": "M5 (Gewinde aus Name; Länge/Norm D3)",
      "masse_kg": 0.002849,
      "beleg": "cad:590.1/Linsenkopf_068_M5_BT-710/1",
      "bt": null,
@@ -11580,12 +11648,12 @@
      "datei": "590.1_Linsenkopf_069_M5_BT-710_1",
      "typ": "Zerlegung",
      "name": "Linsenkopf_069_M5_BT-710",
-     "art": "unbestimmt",
+     "art": "normteil",
      "menge": 1,
      "einheit": "Stk",
      "werkstoff": "Stahl",
-     "norm": null,
-     "groesse": "9.5 x 9.5 x 14.8 mm (Hüllquader)",
+     "norm": "D3",
+     "groesse": "M5 (Gewinde aus Name; Länge/Norm D3)",
      "masse_kg": 0.002849,
      "beleg": "cad:590.1/Linsenkopf_069_M5_BT-710/1",
      "bt": null,
@@ -11597,12 +11665,12 @@
      "datei": "590.1_Linsenkopf_070_M5_BT-710_1",
      "typ": "Zerlegung",
      "name": "Linsenkopf_070_M5_BT-710",
-     "art": "unbestimmt",
+     "art": "normteil",
      "menge": 1,
      "einheit": "Stk",
      "werkstoff": "Stahl",
-     "norm": null,
-     "groesse": "9.5 x 9.5 x 14.8 mm (Hüllquader)",
+     "norm": "D3",
+     "groesse": "M5 (Gewinde aus Name; Länge/Norm D3)",
      "masse_kg": 0.002849,
      "beleg": "cad:590.1/Linsenkopf_070_M5_BT-710/1",
      "bt": null,
@@ -11614,12 +11682,12 @@
      "datei": "590.1_Linsenkopf_071_M5_BT-710_1",
      "typ": "Zerlegung",
      "name": "Linsenkopf_071_M5_BT-710",
-     "art": "unbestimmt",
+     "art": "normteil",
      "menge": 1,
      "einheit": "Stk",
      "werkstoff": "Stahl",
-     "norm": null,
-     "groesse": "9.5 x 9.5 x 14.8 mm (Hüllquader)",
+     "norm": "D3",
+     "groesse": "M5 (Gewinde aus Name; Länge/Norm D3)",
      "masse_kg": 0.002849,
      "beleg": "cad:590.1/Linsenkopf_071_M5_BT-710/1",
      "bt": null,
@@ -11631,12 +11699,12 @@
      "datei": "590.1_Linsenkopf_072_M5_BT-710_1",
      "typ": "Zerlegung",
      "name": "Linsenkopf_072_M5_BT-710",
-     "art": "unbestimmt",
+     "art": "normteil",
      "menge": 1,
      "einheit": "Stk",
      "werkstoff": "Stahl",
-     "norm": null,
-     "groesse": "9.5 x 9.5 x 14.8 mm (Hüllquader)",
+     "norm": "D3",
+     "groesse": "M5 (Gewinde aus Name; Länge/Norm D3)",
      "masse_kg": 0.002849,
      "beleg": "cad:590.1/Linsenkopf_072_M5_BT-710/1",
      "bt": null,
@@ -11648,12 +11716,12 @@
      "datei": "590.1_Linsenkopf_073_M5_BT-710_1",
      "typ": "Zerlegung",
      "name": "Linsenkopf_073_M5_BT-710",
-     "art": "unbestimmt",
+     "art": "normteil",
      "menge": 1,
      "einheit": "Stk",
      "werkstoff": "Stahl",
-     "norm": null,
-     "groesse": "9.5 x 9.5 x 14.8 mm (Hüllquader)",
+     "norm": "D3",
+     "groesse": "M5 (Gewinde aus Name; Länge/Norm D3)",
      "masse_kg": 0.002849,
      "beleg": "cad:590.1/Linsenkopf_073_M5_BT-710/1",
      "bt": null,
@@ -11665,12 +11733,12 @@
      "datei": "590.1_Linsenkopf_074_M5_BT-710_1",
      "typ": "Zerlegung",
      "name": "Linsenkopf_074_M5_BT-710",
-     "art": "unbestimmt",
+     "art": "normteil",
      "menge": 1,
      "einheit": "Stk",
      "werkstoff": "Stahl",
-     "norm": null,
-     "groesse": "9.5 x 9.5 x 14.8 mm (Hüllquader)",
+     "norm": "D3",
+     "groesse": "M5 (Gewinde aus Name; Länge/Norm D3)",
      "masse_kg": 0.002849,
      "beleg": "cad:590.1/Linsenkopf_074_M5_BT-710/1",
      "bt": null,
@@ -11682,12 +11750,12 @@
      "datei": "590.1_Linsenkopf_075_M5_BT-710_1",
      "typ": "Zerlegung",
      "name": "Linsenkopf_075_M5_BT-710",
-     "art": "unbestimmt",
+     "art": "normteil",
      "menge": 1,
      "einheit": "Stk",
      "werkstoff": "Stahl",
-     "norm": null,
-     "groesse": "9.5 x 9.5 x 14.8 mm (Hüllquader)",
+     "norm": "D3",
+     "groesse": "M5 (Gewinde aus Name; Länge/Norm D3)",
      "masse_kg": 0.002849,
      "beleg": "cad:590.1/Linsenkopf_075_M5_BT-710/1",
      "bt": null,
@@ -11699,12 +11767,12 @@
      "datei": "590.1_Linsenkopf_076_M5_BT-710_1",
      "typ": "Zerlegung",
      "name": "Linsenkopf_076_M5_BT-710",
-     "art": "unbestimmt",
+     "art": "normteil",
      "menge": 1,
      "einheit": "Stk",
      "werkstoff": "Stahl",
-     "norm": null,
-     "groesse": "9.5 x 9.5 x 14.8 mm (Hüllquader)",
+     "norm": "D3",
+     "groesse": "M5 (Gewinde aus Name; Länge/Norm D3)",
      "masse_kg": 0.002849,
      "beleg": "cad:590.1/Linsenkopf_076_M5_BT-710/1",
      "bt": null,
@@ -11716,12 +11784,12 @@
      "datei": "590.1_Linsenkopf_077_M5_BT-710_1",
      "typ": "Zerlegung",
      "name": "Linsenkopf_077_M5_BT-710",
-     "art": "unbestimmt",
+     "art": "normteil",
      "menge": 1,
      "einheit": "Stk",
      "werkstoff": "Stahl",
-     "norm": null,
-     "groesse": "9.5 x 9.5 x 14.8 mm (Hüllquader)",
+     "norm": "D3",
+     "groesse": "M5 (Gewinde aus Name; Länge/Norm D3)",
      "masse_kg": 0.002849,
      "beleg": "cad:590.1/Linsenkopf_077_M5_BT-710/1",
      "bt": null,
@@ -11733,12 +11801,12 @@
      "datei": "590.1_Linsenkopf_078_M5_BT-710_1",
      "typ": "Zerlegung",
      "name": "Linsenkopf_078_M5_BT-710",
-     "art": "unbestimmt",
+     "art": "normteil",
      "menge": 1,
      "einheit": "Stk",
      "werkstoff": "Stahl",
-     "norm": null,
-     "groesse": "9.5 x 9.5 x 14.8 mm (Hüllquader)",
+     "norm": "D3",
+     "groesse": "M5 (Gewinde aus Name; Länge/Norm D3)",
      "masse_kg": 0.002849,
      "beleg": "cad:590.1/Linsenkopf_078_M5_BT-710/1",
      "bt": null,
@@ -11750,12 +11818,12 @@
      "datei": "590.1_Linsenkopf_079_M5_BT-710_1",
      "typ": "Zerlegung",
      "name": "Linsenkopf_079_M5_BT-710",
-     "art": "unbestimmt",
+     "art": "normteil",
      "menge": 1,
      "einheit": "Stk",
      "werkstoff": "Stahl",
-     "norm": null,
-     "groesse": "9.5 x 9.5 x 14.8 mm (Hüllquader)",
+     "norm": "D3",
+     "groesse": "M5 (Gewinde aus Name; Länge/Norm D3)",
      "masse_kg": 0.002849,
      "beleg": "cad:590.1/Linsenkopf_079_M5_BT-710/1",
      "bt": null,
@@ -11767,12 +11835,12 @@
      "datei": "590.1_Linsenkopf_080_M5_BT-710_1",
      "typ": "Zerlegung",
      "name": "Linsenkopf_080_M5_BT-710",
-     "art": "unbestimmt",
+     "art": "normteil",
      "menge": 1,
      "einheit": "Stk",
      "werkstoff": "Stahl",
-     "norm": null,
-     "groesse": "9.5 x 9.5 x 14.8 mm (Hüllquader)",
+     "norm": "D3",
+     "groesse": "M5 (Gewinde aus Name; Länge/Norm D3)",
      "masse_kg": 0.002849,
      "beleg": "cad:590.1/Linsenkopf_080_M5_BT-710/1",
      "bt": null,
@@ -11784,12 +11852,12 @@
      "datei": "590.1_Linsenkopf_081_M5_BT-710_1",
      "typ": "Zerlegung",
      "name": "Linsenkopf_081_M5_BT-710",
-     "art": "unbestimmt",
+     "art": "normteil",
      "menge": 1,
      "einheit": "Stk",
      "werkstoff": "Stahl",
-     "norm": null,
-     "groesse": "9.5 x 9.5 x 14.8 mm (Hüllquader)",
+     "norm": "D3",
+     "groesse": "M5 (Gewinde aus Name; Länge/Norm D3)",
      "masse_kg": 0.002849,
      "beleg": "cad:590.1/Linsenkopf_081_M5_BT-710/1",
      "bt": null,
@@ -11801,12 +11869,12 @@
      "datei": "590.1_Linsenkopf_082_M5_BT-710_1",
      "typ": "Zerlegung",
      "name": "Linsenkopf_082_M5_BT-710",
-     "art": "unbestimmt",
+     "art": "normteil",
      "menge": 1,
      "einheit": "Stk",
      "werkstoff": "Stahl",
-     "norm": null,
-     "groesse": "9.5 x 9.5 x 14.8 mm (Hüllquader)",
+     "norm": "D3",
+     "groesse": "M5 (Gewinde aus Name; Länge/Norm D3)",
      "masse_kg": 0.002849,
      "beleg": "cad:590.1/Linsenkopf_082_M5_BT-710/1",
      "bt": null,
@@ -11818,12 +11886,12 @@
      "datei": "590.1_Linsenkopf_083_M5_BT-710_1",
      "typ": "Zerlegung",
      "name": "Linsenkopf_083_M5_BT-710",
-     "art": "unbestimmt",
+     "art": "normteil",
      "menge": 1,
      "einheit": "Stk",
      "werkstoff": "Stahl",
-     "norm": null,
-     "groesse": "9.5 x 9.5 x 14.8 mm (Hüllquader)",
+     "norm": "D3",
+     "groesse": "M5 (Gewinde aus Name; Länge/Norm D3)",
      "masse_kg": 0.002849,
      "beleg": "cad:590.1/Linsenkopf_083_M5_BT-710/1",
      "bt": null,
@@ -11835,12 +11903,12 @@
      "datei": "590.1_Linsenkopf_084_M5_BT-710_1",
      "typ": "Zerlegung",
      "name": "Linsenkopf_084_M5_BT-710",
-     "art": "unbestimmt",
+     "art": "normteil",
      "menge": 1,
      "einheit": "Stk",
      "werkstoff": "Stahl",
-     "norm": null,
-     "groesse": "9.5 x 9.5 x 14.8 mm (Hüllquader)",
+     "norm": "D3",
+     "groesse": "M5 (Gewinde aus Name; Länge/Norm D3)",
      "masse_kg": 0.002849,
      "beleg": "cad:590.1/Linsenkopf_084_M5_BT-710/1",
      "bt": null,
@@ -11852,12 +11920,12 @@
      "datei": "590.1_Linsenkopf_085_M5_BT-710_1",
      "typ": "Zerlegung",
      "name": "Linsenkopf_085_M5_BT-710",
-     "art": "unbestimmt",
+     "art": "normteil",
      "menge": 1,
      "einheit": "Stk",
      "werkstoff": "Stahl",
-     "norm": null,
-     "groesse": "9.5 x 9.5 x 14.8 mm (Hüllquader)",
+     "norm": "D3",
+     "groesse": "M5 (Gewinde aus Name; Länge/Norm D3)",
      "masse_kg": 0.002849,
      "beleg": "cad:590.1/Linsenkopf_085_M5_BT-710/1",
      "bt": null,
@@ -11869,12 +11937,12 @@
      "datei": "590.1_Linsenkopf_086_M5_BT-710_1",
      "typ": "Zerlegung",
      "name": "Linsenkopf_086_M5_BT-710",
-     "art": "unbestimmt",
+     "art": "normteil",
      "menge": 1,
      "einheit": "Stk",
      "werkstoff": "Stahl",
-     "norm": null,
-     "groesse": "9.5 x 9.5 x 14.8 mm (Hüllquader)",
+     "norm": "D3",
+     "groesse": "M5 (Gewinde aus Name; Länge/Norm D3)",
      "masse_kg": 0.002849,
      "beleg": "cad:590.1/Linsenkopf_086_M5_BT-710/1",
      "bt": null,
@@ -11886,12 +11954,12 @@
      "datei": "590.1_Linsenkopf_087_M5_BT-710_1",
      "typ": "Zerlegung",
      "name": "Linsenkopf_087_M5_BT-710",
-     "art": "unbestimmt",
+     "art": "normteil",
      "menge": 1,
      "einheit": "Stk",
      "werkstoff": "Stahl",
-     "norm": null,
-     "groesse": "9.5 x 9.5 x 14.8 mm (Hüllquader)",
+     "norm": "D3",
+     "groesse": "M5 (Gewinde aus Name; Länge/Norm D3)",
      "masse_kg": 0.002849,
      "beleg": "cad:590.1/Linsenkopf_087_M5_BT-710/1",
      "bt": null,
@@ -11903,12 +11971,12 @@
      "datei": "590.1_Linsenkopf_088_M5_BT-710_1",
      "typ": "Zerlegung",
      "name": "Linsenkopf_088_M5_BT-710",
-     "art": "unbestimmt",
+     "art": "normteil",
      "menge": 1,
      "einheit": "Stk",
      "werkstoff": "Stahl",
-     "norm": null,
-     "groesse": "9.5 x 9.5 x 14.8 mm (Hüllquader)",
+     "norm": "D3",
+     "groesse": "M5 (Gewinde aus Name; Länge/Norm D3)",
      "masse_kg": 0.002849,
      "beleg": "cad:590.1/Linsenkopf_088_M5_BT-710/1",
      "bt": null,
@@ -11920,12 +11988,12 @@
      "datei": "590.1_Linsenkopf_089_M5_BT-710_1",
      "typ": "Zerlegung",
      "name": "Linsenkopf_089_M5_BT-710",
-     "art": "unbestimmt",
+     "art": "normteil",
      "menge": 1,
      "einheit": "Stk",
      "werkstoff": "Stahl",
-     "norm": null,
-     "groesse": "9.5 x 9.5 x 14.8 mm (Hüllquader)",
+     "norm": "D3",
+     "groesse": "M5 (Gewinde aus Name; Länge/Norm D3)",
      "masse_kg": 0.002849,
      "beleg": "cad:590.1/Linsenkopf_089_M5_BT-710/1",
      "bt": null,
@@ -11937,12 +12005,12 @@
      "datei": "590.1_Linsenkopf_090_M5_BT-710_1",
      "typ": "Zerlegung",
      "name": "Linsenkopf_090_M5_BT-710",
-     "art": "unbestimmt",
+     "art": "normteil",
      "menge": 1,
      "einheit": "Stk",
      "werkstoff": "Stahl",
-     "norm": null,
-     "groesse": "9.5 x 9.5 x 14.8 mm (Hüllquader)",
+     "norm": "D3",
+     "groesse": "M5 (Gewinde aus Name; Länge/Norm D3)",
      "masse_kg": 0.002849,
      "beleg": "cad:590.1/Linsenkopf_090_M5_BT-710/1",
      "bt": null,
@@ -11954,12 +12022,12 @@
      "datei": "590.1_Linsenkopf_091_M5_BT-710_1",
      "typ": "Zerlegung",
      "name": "Linsenkopf_091_M5_BT-710",
-     "art": "unbestimmt",
+     "art": "normteil",
      "menge": 1,
      "einheit": "Stk",
      "werkstoff": "Stahl",
-     "norm": null,
-     "groesse": "9.5 x 9.5 x 14.8 mm (Hüllquader)",
+     "norm": "D3",
+     "groesse": "M5 (Gewinde aus Name; Länge/Norm D3)",
      "masse_kg": 0.002849,
      "beleg": "cad:590.1/Linsenkopf_091_M5_BT-710/1",
      "bt": null,
@@ -11971,12 +12039,12 @@
      "datei": "590.1_Linsenkopf_092_M5_BT-710_1",
      "typ": "Zerlegung",
      "name": "Linsenkopf_092_M5_BT-710",
-     "art": "unbestimmt",
+     "art": "normteil",
      "menge": 1,
      "einheit": "Stk",
      "werkstoff": "Stahl",
-     "norm": null,
-     "groesse": "9.5 x 9.5 x 14.8 mm (Hüllquader)",
+     "norm": "D3",
+     "groesse": "M5 (Gewinde aus Name; Länge/Norm D3)",
      "masse_kg": 0.002849,
      "beleg": "cad:590.1/Linsenkopf_092_M5_BT-710/1",
      "bt": null,
@@ -11988,12 +12056,12 @@
      "datei": "590.1_Linsenkopf_093_M5_BT-710_1",
      "typ": "Zerlegung",
      "name": "Linsenkopf_093_M5_BT-710",
-     "art": "unbestimmt",
+     "art": "normteil",
      "menge": 1,
      "einheit": "Stk",
      "werkstoff": "Stahl",
-     "norm": null,
-     "groesse": "9.5 x 9.5 x 14.8 mm (Hüllquader)",
+     "norm": "D3",
+     "groesse": "M5 (Gewinde aus Name; Länge/Norm D3)",
      "masse_kg": 0.002849,
      "beleg": "cad:590.1/Linsenkopf_093_M5_BT-710/1",
      "bt": null,
@@ -12005,12 +12073,12 @@
      "datei": "590.1_Mutter_096_M8_BT-440_1",
      "typ": "Zerlegung",
      "name": "Mutter_096_M8_BT-440",
-     "art": "unbestimmt",
+     "art": "normteil",
      "menge": 1,
      "einheit": "Stk",
      "werkstoff": "Stahl",
-     "norm": null,
-     "groesse": "6.8 x 13.0 x 15.0 mm (Hüllquader)",
+     "norm": "D3",
+     "groesse": "M8 (Gewinde aus Name; Länge/Norm D3)",
      "masse_kg": 0.005129,
      "beleg": "cad:590.1/Mutter_096_M8_BT-440/1",
      "bt": null,
@@ -12022,12 +12090,12 @@
      "datei": "590.1_Mutter_097_M8_BT-440_1",
      "typ": "Zerlegung",
      "name": "Mutter_097_M8_BT-440",
-     "art": "unbestimmt",
+     "art": "normteil",
      "menge": 1,
      "einheit": "Stk",
      "werkstoff": "Stahl",
-     "norm": null,
-     "groesse": "6.8 x 13.0 x 15.0 mm (Hüllquader)",
+     "norm": "D3",
+     "groesse": "M8 (Gewinde aus Name; Länge/Norm D3)",
      "masse_kg": 0.005129,
      "beleg": "cad:590.1/Mutter_097_M8_BT-440/1",
      "bt": null,
@@ -12039,12 +12107,12 @@
      "datei": "590.1_Mutter_098_M8_BT-440_1",
      "typ": "Zerlegung",
      "name": "Mutter_098_M8_BT-440",
-     "art": "unbestimmt",
+     "art": "normteil",
      "menge": 1,
      "einheit": "Stk",
      "werkstoff": "Stahl",
-     "norm": null,
-     "groesse": "15.0 x 6.8 x 13.0 mm (Hüllquader)",
+     "norm": "D3",
+     "groesse": "M8 (Gewinde aus Name; Länge/Norm D3)",
      "masse_kg": 0.005129,
      "beleg": "cad:590.1/Mutter_098_M8_BT-440/1",
      "bt": null,
@@ -12056,12 +12124,12 @@
      "datei": "590.1_Mutter_099_M8_BT-440_1",
      "typ": "Zerlegung",
      "name": "Mutter_099_M8_BT-440",
-     "art": "unbestimmt",
+     "art": "normteil",
      "menge": 1,
      "einheit": "Stk",
      "werkstoff": "Stahl",
-     "norm": null,
-     "groesse": "6.8 x 13.0 x 15.0 mm (Hüllquader)",
+     "norm": "D3",
+     "groesse": "M8 (Gewinde aus Name; Länge/Norm D3)",
      "masse_kg": 0.005129,
      "beleg": "cad:590.1/Mutter_099_M8_BT-440/1",
      "bt": null,
@@ -12073,12 +12141,12 @@
      "datei": "590.1_Mutter_100_M8_BT-440_1",
      "typ": "Zerlegung",
      "name": "Mutter_100_M8_BT-440",
-     "art": "unbestimmt",
+     "art": "normteil",
      "menge": 1,
      "einheit": "Stk",
      "werkstoff": "Stahl",
-     "norm": null,
-     "groesse": "15.0 x 6.8 x 13.0 mm (Hüllquader)",
+     "norm": "D3",
+     "groesse": "M8 (Gewinde aus Name; Länge/Norm D3)",
      "masse_kg": 0.005129,
      "beleg": "cad:590.1/Mutter_100_M8_BT-440/1",
      "bt": null,
@@ -12090,12 +12158,12 @@
      "datei": "590.1_Mutter_101_M8_BT-440_1",
      "typ": "Zerlegung",
      "name": "Mutter_101_M8_BT-440",
-     "art": "unbestimmt",
+     "art": "normteil",
      "menge": 1,
      "einheit": "Stk",
      "werkstoff": "Stahl",
-     "norm": null,
-     "groesse": "15.0 x 6.8 x 13.0 mm (Hüllquader)",
+     "norm": "D3",
+     "groesse": "M8 (Gewinde aus Name; Länge/Norm D3)",
      "masse_kg": 0.005129,
      "beleg": "cad:590.1/Mutter_101_M8_BT-440/1",
      "bt": null,
@@ -12107,12 +12175,12 @@
      "datei": "590.1_Mutter_102_M8_BT-440_1",
      "typ": "Zerlegung",
      "name": "Mutter_102_M8_BT-440",
-     "art": "unbestimmt",
+     "art": "normteil",
      "menge": 1,
      "einheit": "Stk",
      "werkstoff": "Stahl",
-     "norm": null,
-     "groesse": "15.0 x 6.8 x 13.0 mm (Hüllquader)",
+     "norm": "D3",
+     "groesse": "M8 (Gewinde aus Name; Länge/Norm D3)",
      "masse_kg": 0.005129,
      "beleg": "cad:590.1/Mutter_102_M8_BT-440/1",
      "bt": null,
@@ -12124,12 +12192,12 @@
      "datei": "590.1_Mutter_103_M8_BT-440_1",
      "typ": "Zerlegung",
      "name": "Mutter_103_M8_BT-440",
-     "art": "unbestimmt",
+     "art": "normteil",
      "menge": 1,
      "einheit": "Stk",
      "werkstoff": "Stahl",
-     "norm": null,
-     "groesse": "15.0 x 6.8 x 13.0 mm (Hüllquader)",
+     "norm": "D3",
+     "groesse": "M8 (Gewinde aus Name; Länge/Norm D3)",
      "masse_kg": 0.005129,
      "beleg": "cad:590.1/Mutter_103_M8_BT-440/1",
      "bt": null,
@@ -12141,12 +12209,12 @@
      "datei": "590.1_Mutter_104_M8_BT-440_1",
      "typ": "Zerlegung",
      "name": "Mutter_104_M8_BT-440",
-     "art": "unbestimmt",
+     "art": "normteil",
      "menge": 1,
      "einheit": "Stk",
      "werkstoff": "Stahl",
-     "norm": null,
-     "groesse": "15.0 x 6.8 x 13.0 mm (Hüllquader)",
+     "norm": "D3",
+     "groesse": "M8 (Gewinde aus Name; Länge/Norm D3)",
      "masse_kg": 0.005129,
      "beleg": "cad:590.1/Mutter_104_M8_BT-440/1",
      "bt": null,
@@ -12158,12 +12226,12 @@
      "datei": "590.1_Mutter_105_M8_BT-440_1",
      "typ": "Zerlegung",
      "name": "Mutter_105_M8_BT-440",
-     "art": "unbestimmt",
+     "art": "normteil",
      "menge": 1,
      "einheit": "Stk",
      "werkstoff": "Stahl",
-     "norm": null,
-     "groesse": "15.0 x 6.8 x 13.0 mm (Hüllquader)",
+     "norm": "D3",
+     "groesse": "M8 (Gewinde aus Name; Länge/Norm D3)",
      "masse_kg": 0.005129,
      "beleg": "cad:590.1/Mutter_105_M8_BT-440/1",
      "bt": null,
@@ -12175,12 +12243,12 @@
      "datei": "590.1_Mutter_106_M8_BT-440_1",
      "typ": "Zerlegung",
      "name": "Mutter_106_M8_BT-440",
-     "art": "unbestimmt",
+     "art": "normteil",
      "menge": 1,
      "einheit": "Stk",
      "werkstoff": "Stahl",
-     "norm": null,
-     "groesse": "6.8 x 13.0 x 15.0 mm (Hüllquader)",
+     "norm": "D3",
+     "groesse": "M8 (Gewinde aus Name; Länge/Norm D3)",
      "masse_kg": 0.005129,
      "beleg": "cad:590.1/Mutter_106_M8_BT-440/1",
      "bt": null,
@@ -12192,12 +12260,12 @@
      "datei": "590.1_Mutter_107_M8_BT-440_1",
      "typ": "Zerlegung",
      "name": "Mutter_107_M8_BT-440",
-     "art": "unbestimmt",
+     "art": "normteil",
      "menge": 1,
      "einheit": "Stk",
      "werkstoff": "Stahl",
-     "norm": null,
-     "groesse": "15.0 x 6.8 x 13.0 mm (Hüllquader)",
+     "norm": "D3",
+     "groesse": "M8 (Gewinde aus Name; Länge/Norm D3)",
      "masse_kg": 0.005129,
      "beleg": "cad:590.1/Mutter_107_M8_BT-440/1",
      "bt": null,
@@ -12209,12 +12277,12 @@
      "datei": "590.1_Mutter_108_M8_BT-440_1",
      "typ": "Zerlegung",
      "name": "Mutter_108_M8_BT-440",
-     "art": "unbestimmt",
+     "art": "normteil",
      "menge": 1,
      "einheit": "Stk",
      "werkstoff": "Stahl",
-     "norm": null,
-     "groesse": "6.8 x 13.0 x 15.0 mm (Hüllquader)",
+     "norm": "D3",
+     "groesse": "M8 (Gewinde aus Name; Länge/Norm D3)",
      "masse_kg": 0.005129,
      "beleg": "cad:590.1/Mutter_108_M8_BT-440/1",
      "bt": null,
@@ -12226,12 +12294,12 @@
      "datei": "590.1_Mutter_109_M8_BT-440_1",
      "typ": "Zerlegung",
      "name": "Mutter_109_M8_BT-440",
-     "art": "unbestimmt",
+     "art": "normteil",
      "menge": 1,
      "einheit": "Stk",
      "werkstoff": "Stahl",
-     "norm": null,
-     "groesse": "6.8 x 13.0 x 15.0 mm (Hüllquader)",
+     "norm": "D3",
+     "groesse": "M8 (Gewinde aus Name; Länge/Norm D3)",
      "masse_kg": 0.005129,
      "beleg": "cad:590.1/Mutter_109_M8_BT-440/1",
      "bt": null,
@@ -12243,12 +12311,12 @@
      "datei": "590.1_Mutter_110_M8_BT-440_1",
      "typ": "Zerlegung",
      "name": "Mutter_110_M8_BT-440",
-     "art": "unbestimmt",
+     "art": "normteil",
      "menge": 1,
      "einheit": "Stk",
      "werkstoff": "Stahl",
-     "norm": null,
-     "groesse": "6.8 x 13.0 x 15.0 mm (Hüllquader)",
+     "norm": "D3",
+     "groesse": "M8 (Gewinde aus Name; Länge/Norm D3)",
      "masse_kg": 0.005129,
      "beleg": "cad:590.1/Mutter_110_M8_BT-440/1",
      "bt": null,
@@ -12260,12 +12328,12 @@
      "datei": "590.1_Mutter_111_M8_BT-440_1",
      "typ": "Zerlegung",
      "name": "Mutter_111_M8_BT-440",
-     "art": "unbestimmt",
+     "art": "normteil",
      "menge": 1,
      "einheit": "Stk",
      "werkstoff": "Stahl",
-     "norm": null,
-     "groesse": "15.0 x 13.0 x 6.8 mm (Hüllquader)",
+     "norm": "D3",
+     "groesse": "M8 (Gewinde aus Name; Länge/Norm D3)",
      "masse_kg": 0.005129,
      "beleg": "cad:590.1/Mutter_111_M8_BT-440/1",
      "bt": null,
@@ -12277,12 +12345,12 @@
      "datei": "590.1_Mutter_112_M8_BT-440_1",
      "typ": "Zerlegung",
      "name": "Mutter_112_M8_BT-440",
-     "art": "unbestimmt",
+     "art": "normteil",
      "menge": 1,
      "einheit": "Stk",
      "werkstoff": "Stahl",
-     "norm": null,
-     "groesse": "15.0 x 13.0 x 6.8 mm (Hüllquader)",
+     "norm": "D3",
+     "groesse": "M8 (Gewinde aus Name; Länge/Norm D3)",
      "masse_kg": 0.005129,
      "beleg": "cad:590.1/Mutter_112_M8_BT-440/1",
      "bt": null,
@@ -12294,12 +12362,12 @@
      "datei": "590.1_Mutter_113_M8_BT-440_1",
      "typ": "Zerlegung",
      "name": "Mutter_113_M8_BT-440",
-     "art": "unbestimmt",
+     "art": "normteil",
      "menge": 1,
      "einheit": "Stk",
      "werkstoff": "Stahl",
-     "norm": null,
-     "groesse": "15.0 x 6.8 x 13.0 mm (Hüllquader)",
+     "norm": "D3",
+     "groesse": "M8 (Gewinde aus Name; Länge/Norm D3)",
      "masse_kg": 0.005129,
      "beleg": "cad:590.1/Mutter_113_M8_BT-440/1",
      "bt": null,
@@ -12311,12 +12379,12 @@
      "datei": "590.1_Mutter_114_M8_BT-440_1",
      "typ": "Zerlegung",
      "name": "Mutter_114_M8_BT-440",
-     "art": "unbestimmt",
+     "art": "normteil",
      "menge": 1,
      "einheit": "Stk",
      "werkstoff": "Stahl",
-     "norm": null,
-     "groesse": "15.0 x 6.8 x 13.0 mm (Hüllquader)",
+     "norm": "D3",
+     "groesse": "M8 (Gewinde aus Name; Länge/Norm D3)",
      "masse_kg": 0.005129,
      "beleg": "cad:590.1/Mutter_114_M8_BT-440/1",
      "bt": null,
@@ -12328,12 +12396,12 @@
      "datei": "590.1_Mutter_115_M8_BT-440_1",
      "typ": "Zerlegung",
      "name": "Mutter_115_M8_BT-440",
-     "art": "unbestimmt",
+     "art": "normteil",
      "menge": 1,
      "einheit": "Stk",
      "werkstoff": "Stahl",
-     "norm": null,
-     "groesse": "6.8 x 13.0 x 15.0 mm (Hüllquader)",
+     "norm": "D3",
+     "groesse": "M8 (Gewinde aus Name; Länge/Norm D3)",
      "masse_kg": 0.005129,
      "beleg": "cad:590.1/Mutter_115_M8_BT-440/1",
      "bt": null,
@@ -12345,12 +12413,12 @@
      "datei": "590.1_Mutter_116_M8_BT-440_1",
      "typ": "Zerlegung",
      "name": "Mutter_116_M8_BT-440",
-     "art": "unbestimmt",
+     "art": "normteil",
      "menge": 1,
      "einheit": "Stk",
      "werkstoff": "Stahl",
-     "norm": null,
-     "groesse": "15.0 x 6.8 x 13.0 mm (Hüllquader)",
+     "norm": "D3",
+     "groesse": "M8 (Gewinde aus Name; Länge/Norm D3)",
      "masse_kg": 0.005129,
      "beleg": "cad:590.1/Mutter_116_M8_BT-440/1",
      "bt": null,
@@ -12362,12 +12430,12 @@
      "datei": "590.1_Mutter_117_M8_BT-440_1",
      "typ": "Zerlegung",
      "name": "Mutter_117_M8_BT-440",
-     "art": "unbestimmt",
+     "art": "normteil",
      "menge": 1,
      "einheit": "Stk",
      "werkstoff": "Stahl",
-     "norm": null,
-     "groesse": "6.8 x 13.0 x 15.0 mm (Hüllquader)",
+     "norm": "D3",
+     "groesse": "M8 (Gewinde aus Name; Länge/Norm D3)",
      "masse_kg": 0.005129,
      "beleg": "cad:590.1/Mutter_117_M8_BT-440/1",
      "bt": null,
@@ -12379,12 +12447,12 @@
      "datei": "590.1_Sechskant_126_M5_BT-711_1",
      "typ": "Zerlegung",
      "name": "Sechskant_126_M5_BT-711",
-     "art": "unbestimmt",
+     "art": "normteil",
      "menge": 1,
      "einheit": "Stk",
      "werkstoff": "Stahl",
-     "norm": null,
-     "groesse": "9.2 x 8.0 x 7.5 mm (Hüllquader)",
+     "norm": "D3",
+     "groesse": "M5 (Gewinde aus Name; Länge/Norm D3)",
      "masse_kg": 0.002139,
      "beleg": "cad:590.1/Sechskant_126_M5_BT-711/1",
      "bt": null,
@@ -12396,12 +12464,12 @@
      "datei": "590.1_Sechskant_127_M5_BT-711_1",
      "typ": "Zerlegung",
      "name": "Sechskant_127_M5_BT-711",
-     "art": "unbestimmt",
+     "art": "normteil",
      "menge": 1,
      "einheit": "Stk",
      "werkstoff": "Stahl",
-     "norm": null,
-     "groesse": "9.2 x 8.0 x 7.5 mm (Hüllquader)",
+     "norm": "D3",
+     "groesse": "M5 (Gewinde aus Name; Länge/Norm D3)",
      "masse_kg": 0.002139,
      "beleg": "cad:590.1/Sechskant_127_M5_BT-711/1",
      "bt": null,
@@ -12413,12 +12481,12 @@
      "datei": "590.1_Sechskant_128_M5_BT-711_1",
      "typ": "Zerlegung",
      "name": "Sechskant_128_M5_BT-711",
-     "art": "unbestimmt",
+     "art": "normteil",
      "menge": 1,
      "einheit": "Stk",
      "werkstoff": "Stahl",
-     "norm": null,
-     "groesse": "9.2 x 8.0 x 7.5 mm (Hüllquader)",
+     "norm": "D3",
+     "groesse": "M5 (Gewinde aus Name; Länge/Norm D3)",
      "masse_kg": 0.002139,
      "beleg": "cad:590.1/Sechskant_128_M5_BT-711/1",
      "bt": null,
@@ -12430,12 +12498,12 @@
      "datei": "590.1_Sechskant_129_M5_BT-711_1",
      "typ": "Zerlegung",
      "name": "Sechskant_129_M5_BT-711",
-     "art": "unbestimmt",
+     "art": "normteil",
      "menge": 1,
      "einheit": "Stk",
      "werkstoff": "Stahl",
-     "norm": null,
-     "groesse": "9.2 x 8.0 x 7.5 mm (Hüllquader)",
+     "norm": "D3",
+     "groesse": "M5 (Gewinde aus Name; Länge/Norm D3)",
      "masse_kg": 0.002139,
      "beleg": "cad:590.1/Sechskant_129_M5_BT-711/1",
      "bt": null,
@@ -12447,12 +12515,12 @@
      "datei": "590.1_Linsenkopf_130_M5_BT-730_1",
      "typ": "Zerlegung",
      "name": "Linsenkopf_130_M5_BT-730",
-     "art": "unbestimmt",
+     "art": "normteil",
      "menge": 1,
      "einheit": "Stk",
      "werkstoff": "Stahl",
-     "norm": null,
-     "groesse": "9.5 x 9.5 x 12.5 mm (Hüllquader)",
+     "norm": "D3",
+     "groesse": "M5 (Gewinde aus Name; Länge/Norm D3)",
      "masse_kg": 0.00251,
      "beleg": "cad:590.1/Linsenkopf_130_M5_BT-730/1",
      "bt": null,
@@ -12464,12 +12532,12 @@
      "datei": "590.1_Linsenkopf_131_M5_BT-730_1",
      "typ": "Zerlegung",
      "name": "Linsenkopf_131_M5_BT-730",
-     "art": "unbestimmt",
+     "art": "normteil",
      "menge": 1,
      "einheit": "Stk",
      "werkstoff": "Stahl",
-     "norm": null,
-     "groesse": "9.5 x 9.5 x 12.5 mm (Hüllquader)",
+     "norm": "D3",
+     "groesse": "M5 (Gewinde aus Name; Länge/Norm D3)",
      "masse_kg": 0.00251,
      "beleg": "cad:590.1/Linsenkopf_131_M5_BT-730/1",
      "bt": null,
@@ -12481,12 +12549,12 @@
      "datei": "590.1_Linsenkopf_132_M5_BT-730_1",
      "typ": "Zerlegung",
      "name": "Linsenkopf_132_M5_BT-730",
-     "art": "unbestimmt",
+     "art": "normteil",
      "menge": 1,
      "einheit": "Stk",
      "werkstoff": "Stahl",
-     "norm": null,
-     "groesse": "9.5 x 9.5 x 12.5 mm (Hüllquader)",
+     "norm": "D3",
+     "groesse": "M5 (Gewinde aus Name; Länge/Norm D3)",
      "masse_kg": 0.00251,
      "beleg": "cad:590.1/Linsenkopf_132_M5_BT-730/1",
      "bt": null,
@@ -12498,12 +12566,12 @@
      "datei": "590.1_Linsenkopf_133_M5_BT-730_1",
      "typ": "Zerlegung",
      "name": "Linsenkopf_133_M5_BT-730",
-     "art": "unbestimmt",
+     "art": "normteil",
      "menge": 1,
      "einheit": "Stk",
      "werkstoff": "Stahl",
-     "norm": null,
-     "groesse": "9.5 x 9.5 x 12.5 mm (Hüllquader)",
+     "norm": "D3",
+     "groesse": "M5 (Gewinde aus Name; Länge/Norm D3)",
      "masse_kg": 0.00251,
      "beleg": "cad:590.1/Linsenkopf_133_M5_BT-730/1",
      "bt": null,
@@ -12515,12 +12583,12 @@
      "datei": "590.1_Linsenkopf_134_M4_BT-730_1",
      "typ": "Zerlegung",
      "name": "Linsenkopf_134_M4_BT-730",
-     "art": "unbestimmt",
+     "art": "normteil",
      "menge": 1,
      "einheit": "Stk",
      "werkstoff": "Stahl",
-     "norm": null,
-     "groesse": "7.6 x 7.6 x 10.0 mm (Hüllquader)",
+     "norm": "D3",
+     "groesse": "M4 (Gewinde aus Name; Länge/Norm D3)",
      "masse_kg": 0.001281,
      "beleg": "cad:590.1/Linsenkopf_134_M4_BT-730/1",
      "bt": null,
@@ -12532,12 +12600,12 @@
      "datei": "590.1_Linsenkopf_135_M4_BT-730_1",
      "typ": "Zerlegung",
      "name": "Linsenkopf_135_M4_BT-730",
-     "art": "unbestimmt",
+     "art": "normteil",
      "menge": 1,
      "einheit": "Stk",
      "werkstoff": "Stahl",
-     "norm": null,
-     "groesse": "7.6 x 7.6 x 10.0 mm (Hüllquader)",
+     "norm": "D3",
+     "groesse": "M4 (Gewinde aus Name; Länge/Norm D3)",
      "masse_kg": 0.001281,
      "beleg": "cad:590.1/Linsenkopf_135_M4_BT-730/1",
      "bt": null,
@@ -12549,12 +12617,12 @@
      "datei": "590.1_Linsenkopf_136_M4_BT-730_1",
      "typ": "Zerlegung",
      "name": "Linsenkopf_136_M4_BT-730",
-     "art": "unbestimmt",
+     "art": "normteil",
      "menge": 1,
      "einheit": "Stk",
      "werkstoff": "Stahl",
-     "norm": null,
-     "groesse": "7.6 x 7.6 x 10.0 mm (Hüllquader)",
+     "norm": "D3",
+     "groesse": "M4 (Gewinde aus Name; Länge/Norm D3)",
      "masse_kg": 0.001281,
      "beleg": "cad:590.1/Linsenkopf_136_M4_BT-730/1",
      "bt": null,
@@ -12566,12 +12634,12 @@
      "datei": "590.1_Linsenkopf_137_M4_BT-730_1",
      "typ": "Zerlegung",
      "name": "Linsenkopf_137_M4_BT-730",
-     "art": "unbestimmt",
+     "art": "normteil",
      "menge": 1,
      "einheit": "Stk",
      "werkstoff": "Stahl",
-     "norm": null,
-     "groesse": "7.6 x 7.6 x 10.0 mm (Hüllquader)",
+     "norm": "D3",
+     "groesse": "M4 (Gewinde aus Name; Länge/Norm D3)",
      "masse_kg": 0.001281,
      "beleg": "cad:590.1/Linsenkopf_137_M4_BT-730/1",
      "bt": null,
@@ -12583,12 +12651,12 @@
      "datei": "590.1_Linsenkopf_138_M4_BT-740_1",
      "typ": "Zerlegung",
      "name": "Linsenkopf_138_M4_BT-740",
-     "art": "unbestimmt",
+     "art": "normteil",
      "menge": 1,
      "einheit": "Stk",
      "werkstoff": "Stahl",
-     "norm": null,
-     "groesse": "7.6 x 7.6 x 9.0 mm (Hüllquader)",
+     "norm": "D3",
+     "groesse": "M4 (Gewinde aus Name; Länge/Norm D3)",
      "masse_kg": 0.001183,
      "beleg": "cad:590.1/Linsenkopf_138_M4_BT-740/1",
      "bt": null,
@@ -12600,12 +12668,12 @@
      "datei": "590.1_Linsenkopf_139_M4_BT-740_1",
      "typ": "Zerlegung",
      "name": "Linsenkopf_139_M4_BT-740",
-     "art": "unbestimmt",
+     "art": "normteil",
      "menge": 1,
      "einheit": "Stk",
      "werkstoff": "Stahl",
-     "norm": null,
-     "groesse": "7.6 x 7.6 x 9.0 mm (Hüllquader)",
+     "norm": "D3",
+     "groesse": "M4 (Gewinde aus Name; Länge/Norm D3)",
      "masse_kg": 0.001183,
      "beleg": "cad:590.1/Linsenkopf_139_M4_BT-740/1",
      "bt": null,
@@ -12617,7 +12685,7 @@
      "datei": "590.2_Kabelschuh_Plus_Box_1",
      "typ": "Zerlegung",
      "name": "Kabelschuh_Plus_Box",
-     "art": "unbestimmt",
+     "art": "kaufteil",
      "menge": 1,
      "einheit": "Stk",
      "werkstoff": "Cu",
@@ -12634,7 +12702,7 @@
      "datei": "590.2_Kabelschuh_Minus_Box_1",
      "typ": "Zerlegung",
      "name": "Kabelschuh_Minus_Box",
-     "art": "unbestimmt",
+     "art": "kaufteil",
      "menge": 1,
      "einheit": "Stk",
      "werkstoff": "Cu",
@@ -12651,9 +12719,9 @@
      "datei": "590.4_Schrumpfschlauch_Pyrosicherung.b__Vorladeschuetz.a_1",
      "typ": "Zerlegung",
      "name": "Schrumpfschlauch_Pyrosicherung.b__Vorladeschuetz.a",
-     "art": "unbestimmt",
-     "menge": 1,
-     "einheit": "Stk",
+     "art": "werkstoff",
+     "menge": 37.6,
+     "einheit": "mm",
      "werkstoff": "Kunststoff",
      "norm": null,
      "groesse": "37.6 x 26.0 x 3.5 mm (Hüllquader)",
@@ -12668,9 +12736,9 @@
      "datei": "590.4_Schrumpfschlauch_Vorladewiderstand.b__Hauptschuetz_plus.b_1",
      "typ": "Zerlegung",
      "name": "Schrumpfschlauch_Vorladewiderstand.b__Hauptschuetz_plus.b",
-     "art": "unbestimmt",
-     "menge": 1,
-     "einheit": "Stk",
+     "art": "werkstoff",
+     "menge": 99.3,
+     "einheit": "mm",
      "werkstoff": "Kunststoff",
      "norm": null,
      "groesse": "99.3 x 26.0 x 3.5 mm (Hüllquader)",
@@ -12685,9 +12753,9 @@
      "datei": "590.4_Schrumpfschlauch_Hauptschuetz_plus.b__Schmelzsicherung.a_1",
      "typ": "Zerlegung",
      "name": "Schrumpfschlauch_Hauptschuetz_plus.b__Schmelzsicherung.a",
-     "art": "unbestimmt",
-     "menge": 1,
-     "einheit": "Stk",
+     "art": "werkstoff",
+     "menge": 145.8,
+     "einheit": "mm",
      "werkstoff": "Kunststoff",
      "norm": null,
      "groesse": "145.8 x 26.0 x 3.5 mm (Hüllquader)",
@@ -12702,9 +12770,9 @@
      "datei": "590.4_Schrumpfschlauch_Hauptschuetz_plus.b__HV250.plus_1",
      "typ": "Zerlegung",
      "name": "Schrumpfschlauch_Hauptschuetz_plus.b__HV250.plus",
-     "art": "unbestimmt",
-     "menge": 1,
-     "einheit": "Stk",
+     "art": "werkstoff",
+     "menge": 26.0,
+     "einheit": "mm",
      "werkstoff": "Kunststoff",
      "norm": null,
      "groesse": "12.2 x 26.0 x 3.5 mm (Hüllquader)",
@@ -12719,9 +12787,9 @@
      "datei": "590.4_Schrumpfschlauch_Schmelzsicherung.b__HV40.plus_1",
      "typ": "Zerlegung",
      "name": "Schrumpfschlauch_Schmelzsicherung.b__HV40.plus",
-     "art": "unbestimmt",
-     "menge": 1,
-     "einheit": "Stk",
+     "art": "werkstoff",
+     "menge": 103.0,
+     "einheit": "mm",
      "werkstoff": "Kunststoff",
      "norm": null,
      "groesse": "103.0 x 26.0 x 3.5 mm (Hüllquader)",
@@ -12736,9 +12804,9 @@
      "datei": "590.4_Schrumpfschlauch_HV_ein_minus__Shunt.a_1",
      "typ": "Zerlegung",
      "name": "Schrumpfschlauch_HV_ein_minus__Shunt.a",
-     "art": "unbestimmt",
-     "menge": 1,
-     "einheit": "Stk",
+     "art": "werkstoff",
+     "menge": 48.4,
+     "einheit": "mm",
      "werkstoff": "Kunststoff",
      "norm": null,
      "groesse": "26.0 x 48.4 x 3.5 mm (Hüllquader)",
@@ -12753,9 +12821,9 @@
      "datei": "590.4_Schrumpfschlauch_Shunt.b__Hauptschuetz_minus.a_1",
      "typ": "Zerlegung",
      "name": "Schrumpfschlauch_Shunt.b__Hauptschuetz_minus.a",
-     "art": "unbestimmt",
-     "menge": 1,
-     "einheit": "Stk",
+     "art": "werkstoff",
+     "menge": 174.2,
+     "einheit": "mm",
      "werkstoff": "Kunststoff",
      "norm": null,
      "groesse": "174.2 x 26.0 x 3.5 mm (Hüllquader)",
@@ -12770,9 +12838,9 @@
      "datei": "590.4_Schrumpfschlauch_Hauptschuetz_minus.b__HV250.minus_1",
      "typ": "Zerlegung",
      "name": "Schrumpfschlauch_Hauptschuetz_minus.b__HV250.minus",
-     "art": "unbestimmt",
-     "menge": 1,
-     "einheit": "Stk",
+     "art": "werkstoff",
+     "menge": 258.7,
+     "einheit": "mm",
      "werkstoff": "Kunststoff",
      "norm": null,
      "groesse": "258.7 x 26.0 x 3.5 mm (Hüllquader)",
@@ -12787,9 +12855,9 @@
      "datei": "590.4_Schrumpfschlauch_Hauptschuetz_minus.b__HV40.minus_1",
      "typ": "Zerlegung",
      "name": "Schrumpfschlauch_Hauptschuetz_minus.b__HV40.minus",
-     "art": "unbestimmt",
-     "menge": 1,
-     "einheit": "Stk",
+     "art": "werkstoff",
+     "menge": 258.7,
+     "einheit": "mm",
      "werkstoff": "Kunststoff",
      "norm": null,
      "groesse": "258.7 x 26.0 x 3.5 mm (Hüllquader)",
@@ -15080,528 +15148,548 @@
    "kanten": [
     {
      "typ": "teil_von",
+     "von": "Z:BT-710:G1",
+     "nach": "Z:BT-710:BT-710"
+    },
+    {
+     "typ": "teil_von",
+     "von": "Z:BT-710:G2",
+     "nach": "Z:BT-710:BT-710"
+    },
+    {
+     "typ": "teil_von",
+     "von": "Z:BT-710:G3",
+     "nach": "Z:BT-710:BT-710"
+    },
+    {
+     "typ": "teil_von",
+     "von": "Z:BT-710:G4",
+     "nach": "Z:BT-710:BT-710"
+    },
+    {
+     "typ": "teil_von",
      "von": "Z:BT-710:BT-710",
      "nach": "Bauteil/BT-710"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:700.1/Schaltbox_Wanne/1",
-     "nach": "Z:BT-710:BT-710"
+     "nach": "Z:BT-710:G1"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:700.1b/Schaltbox_Deckel/1",
-     "nach": "Z:BT-710:BT-710"
+     "nach": "Z:BT-710:G1"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:700.1b/Schaltbox_Druckausgleich_Kappe/1",
-     "nach": "Z:BT-710:BT-710"
+     "nach": "Z:BT-710:G1"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:440.2/Schiene_HV_ein_plus__Pyrosicherung.a/1",
-     "nach": "Z:BT-710:BT-710"
+     "nach": "Z:BT-710:G2"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:440.2/Schiene_Pyrosicherung.b__Hauptschuetz_plus.a/1",
-     "nach": "Z:BT-710:BT-710"
+     "nach": "Z:BT-710:G2"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:440.2/Schiene_Pyrosicherung.b__Vorladeschuetz.a/1",
-     "nach": "Z:BT-710:BT-710"
+     "nach": "Z:BT-710:G2"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:440.2/Schiene_Vorladeschuetz.b__Vorladewiderstand.a/1",
-     "nach": "Z:BT-710:BT-710"
+     "nach": "Z:BT-710:G2"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:440.2/Schiene_Vorladewiderstand.b__Hauptschuetz_plus.b/1",
-     "nach": "Z:BT-710:BT-710"
+     "nach": "Z:BT-710:G2"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:440.2/Schiene_Hauptschuetz_plus.b__Schmelzsicherung.a/1",
-     "nach": "Z:BT-710:BT-710"
+     "nach": "Z:BT-710:G2"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:440.2/Schiene_Hauptschuetz_plus.b__HV250.plus/1",
-     "nach": "Z:BT-710:BT-710"
+     "nach": "Z:BT-710:G2"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:440.2/Schiene_Schmelzsicherung.b__HV40.plus/1",
-     "nach": "Z:BT-710:BT-710"
+     "nach": "Z:BT-710:G2"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:440.2/Schiene_HV_ein_minus__Shunt.a/1",
-     "nach": "Z:BT-710:BT-710"
+     "nach": "Z:BT-710:G2"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:440.2/Schiene_Shunt.b__Hauptschuetz_minus.a/1",
-     "nach": "Z:BT-710:BT-710"
+     "nach": "Z:BT-710:G2"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:440.2/Schiene_Hauptschuetz_minus.b__HV250.minus/1",
-     "nach": "Z:BT-710:BT-710"
+     "nach": "Z:BT-710:G2"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:440.2/Schiene_Hauptschuetz_minus.b__HV40.minus/1",
-     "nach": "Z:BT-710:BT-710"
+     "nach": "Z:BT-710:G2"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:300.1/BMS_Platine/1",
-     "nach": "Z:BT-710:BT-710"
+     "nach": "Z:BT-710:G3"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:300.4/Shunt/1",
-     "nach": "Z:BT-710:BT-710"
+     "nach": "Z:BT-710:G2"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:300.5/Isolationswaechter/1",
-     "nach": "Z:BT-710:BT-710"
+     "nach": "Z:BT-710:G3"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:700.2/Hauptschuetz_plus/1",
-     "nach": "Z:BT-710:BT-710"
+     "nach": "Z:BT-710:G2"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:700.2/Hauptschuetz_minus/1",
-     "nach": "Z:BT-710:BT-710"
+     "nach": "Z:BT-710:G2"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:700.3/Vorladeschuetz/1",
-     "nach": "Z:BT-710:BT-710"
+     "nach": "Z:BT-710:G2"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:700.3/Vorladewiderstand/1",
-     "nach": "Z:BT-710:BT-710"
+     "nach": "Z:BT-710:G2"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:700.4/Pyrosicherung/1",
-     "nach": "Z:BT-710:BT-710"
+     "nach": "Z:BT-710:G2"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:700.4/Schmelzsicherung/1",
-     "nach": "Z:BT-710:BT-710"
+     "nach": "Z:BT-710:G2"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:700.6/HV250/1",
-     "nach": "Z:BT-710:BT-710"
+     "nach": "Z:BT-710:G4"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:700.6/HV40/1",
-     "nach": "Z:BT-710:BT-710"
+     "nach": "Z:BT-710:G4"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:700.7/NV/1",
-     "nach": "Z:BT-710:BT-710"
+     "nach": "Z:BT-710:G4"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:700.8/Entgasungsventil/1",
-     "nach": "Z:BT-710:BT-710"
+     "nach": "Z:BT-710:G1"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:700.10/Gassensor/1",
-     "nach": "Z:BT-710:BT-710"
+     "nach": "Z:BT-710:G3"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:700.11/Typschild/1",
-     "nach": "Z:BT-710:BT-710"
+     "nach": "Z:BT-710:G1"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:580.1/Dichtung_Schaltbox/1",
-     "nach": "Z:BT-710:BT-710"
+     "nach": "Z:BT-710:G1"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:590.1/Linsenkopf_068_M5_BT-710/1",
-     "nach": "Z:BT-710:BT-710"
+     "nach": "Z:BT-710:G1"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:590.1/Linsenkopf_069_M5_BT-710/1",
-     "nach": "Z:BT-710:BT-710"
+     "nach": "Z:BT-710:G1"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:590.1/Linsenkopf_070_M5_BT-710/1",
-     "nach": "Z:BT-710:BT-710"
+     "nach": "Z:BT-710:G1"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:590.1/Linsenkopf_071_M5_BT-710/1",
-     "nach": "Z:BT-710:BT-710"
+     "nach": "Z:BT-710:G1"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:590.1/Linsenkopf_072_M5_BT-710/1",
-     "nach": "Z:BT-710:BT-710"
+     "nach": "Z:BT-710:G1"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:590.1/Linsenkopf_073_M5_BT-710/1",
-     "nach": "Z:BT-710:BT-710"
+     "nach": "Z:BT-710:G1"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:590.1/Linsenkopf_074_M5_BT-710/1",
-     "nach": "Z:BT-710:BT-710"
+     "nach": "Z:BT-710:G1"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:590.1/Linsenkopf_075_M5_BT-710/1",
-     "nach": "Z:BT-710:BT-710"
+     "nach": "Z:BT-710:G1"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:590.1/Linsenkopf_076_M5_BT-710/1",
-     "nach": "Z:BT-710:BT-710"
+     "nach": "Z:BT-710:G1"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:590.1/Linsenkopf_077_M5_BT-710/1",
-     "nach": "Z:BT-710:BT-710"
+     "nach": "Z:BT-710:G1"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:590.1/Linsenkopf_078_M5_BT-710/1",
-     "nach": "Z:BT-710:BT-710"
+     "nach": "Z:BT-710:G1"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:590.1/Linsenkopf_079_M5_BT-710/1",
-     "nach": "Z:BT-710:BT-710"
+     "nach": "Z:BT-710:G1"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:590.1/Linsenkopf_080_M5_BT-710/1",
-     "nach": "Z:BT-710:BT-710"
+     "nach": "Z:BT-710:G1"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:590.1/Linsenkopf_081_M5_BT-710/1",
-     "nach": "Z:BT-710:BT-710"
+     "nach": "Z:BT-710:G1"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:590.1/Linsenkopf_082_M5_BT-710/1",
-     "nach": "Z:BT-710:BT-710"
+     "nach": "Z:BT-710:G1"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:590.1/Linsenkopf_083_M5_BT-710/1",
-     "nach": "Z:BT-710:BT-710"
+     "nach": "Z:BT-710:G1"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:590.1/Linsenkopf_084_M5_BT-710/1",
-     "nach": "Z:BT-710:BT-710"
+     "nach": "Z:BT-710:G1"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:590.1/Linsenkopf_085_M5_BT-710/1",
-     "nach": "Z:BT-710:BT-710"
+     "nach": "Z:BT-710:G1"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:590.1/Linsenkopf_086_M5_BT-710/1",
-     "nach": "Z:BT-710:BT-710"
+     "nach": "Z:BT-710:G1"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:590.1/Linsenkopf_087_M5_BT-710/1",
-     "nach": "Z:BT-710:BT-710"
+     "nach": "Z:BT-710:G1"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:590.1/Linsenkopf_088_M5_BT-710/1",
-     "nach": "Z:BT-710:BT-710"
+     "nach": "Z:BT-710:G1"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:590.1/Linsenkopf_089_M5_BT-710/1",
-     "nach": "Z:BT-710:BT-710"
+     "nach": "Z:BT-710:G1"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:590.1/Linsenkopf_090_M5_BT-710/1",
-     "nach": "Z:BT-710:BT-710"
+     "nach": "Z:BT-710:G1"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:590.1/Linsenkopf_091_M5_BT-710/1",
-     "nach": "Z:BT-710:BT-710"
+     "nach": "Z:BT-710:G1"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:590.1/Linsenkopf_092_M5_BT-710/1",
-     "nach": "Z:BT-710:BT-710"
+     "nach": "Z:BT-710:G1"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:590.1/Linsenkopf_093_M5_BT-710/1",
-     "nach": "Z:BT-710:BT-710"
+     "nach": "Z:BT-710:G1"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:590.1/Mutter_096_M8_BT-440/1",
-     "nach": "Z:BT-710:BT-710"
+     "nach": "Z:BT-710:G2"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:590.1/Mutter_097_M8_BT-440/1",
-     "nach": "Z:BT-710:BT-710"
+     "nach": "Z:BT-710:G2"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:590.1/Mutter_098_M8_BT-440/1",
-     "nach": "Z:BT-710:BT-710"
+     "nach": "Z:BT-710:G2"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:590.1/Mutter_099_M8_BT-440/1",
-     "nach": "Z:BT-710:BT-710"
+     "nach": "Z:BT-710:G2"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:590.1/Mutter_100_M8_BT-440/1",
-     "nach": "Z:BT-710:BT-710"
+     "nach": "Z:BT-710:G2"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:590.1/Mutter_101_M8_BT-440/1",
-     "nach": "Z:BT-710:BT-710"
+     "nach": "Z:BT-710:G2"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:590.1/Mutter_102_M8_BT-440/1",
-     "nach": "Z:BT-710:BT-710"
+     "nach": "Z:BT-710:G2"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:590.1/Mutter_103_M8_BT-440/1",
-     "nach": "Z:BT-710:BT-710"
+     "nach": "Z:BT-710:G2"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:590.1/Mutter_104_M8_BT-440/1",
-     "nach": "Z:BT-710:BT-710"
+     "nach": "Z:BT-710:G2"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:590.1/Mutter_105_M8_BT-440/1",
-     "nach": "Z:BT-710:BT-710"
+     "nach": "Z:BT-710:G2"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:590.1/Mutter_106_M8_BT-440/1",
-     "nach": "Z:BT-710:BT-710"
+     "nach": "Z:BT-710:G2"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:590.1/Mutter_107_M8_BT-440/1",
-     "nach": "Z:BT-710:BT-710"
+     "nach": "Z:BT-710:G2"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:590.1/Mutter_108_M8_BT-440/1",
-     "nach": "Z:BT-710:BT-710"
+     "nach": "Z:BT-710:G2"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:590.1/Mutter_109_M8_BT-440/1",
-     "nach": "Z:BT-710:BT-710"
+     "nach": "Z:BT-710:G2"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:590.1/Mutter_110_M8_BT-440/1",
-     "nach": "Z:BT-710:BT-710"
+     "nach": "Z:BT-710:G2"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:590.1/Mutter_111_M8_BT-440/1",
-     "nach": "Z:BT-710:BT-710"
+     "nach": "Z:BT-710:G2"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:590.1/Mutter_112_M8_BT-440/1",
-     "nach": "Z:BT-710:BT-710"
+     "nach": "Z:BT-710:G2"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:590.1/Mutter_113_M8_BT-440/1",
-     "nach": "Z:BT-710:BT-710"
+     "nach": "Z:BT-710:G2"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:590.1/Mutter_114_M8_BT-440/1",
-     "nach": "Z:BT-710:BT-710"
+     "nach": "Z:BT-710:G2"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:590.1/Mutter_115_M8_BT-440/1",
-     "nach": "Z:BT-710:BT-710"
+     "nach": "Z:BT-710:G2"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:590.1/Mutter_116_M8_BT-440/1",
-     "nach": "Z:BT-710:BT-710"
+     "nach": "Z:BT-710:G2"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:590.1/Mutter_117_M8_BT-440/1",
-     "nach": "Z:BT-710:BT-710"
+     "nach": "Z:BT-710:G2"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:590.1/Sechskant_126_M5_BT-711/1",
-     "nach": "Z:BT-710:BT-710"
+     "nach": "Z:BT-710:G2"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:590.1/Sechskant_127_M5_BT-711/1",
-     "nach": "Z:BT-710:BT-710"
+     "nach": "Z:BT-710:G2"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:590.1/Sechskant_128_M5_BT-711/1",
-     "nach": "Z:BT-710:BT-710"
+     "nach": "Z:BT-710:G2"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:590.1/Sechskant_129_M5_BT-711/1",
-     "nach": "Z:BT-710:BT-710"
+     "nach": "Z:BT-710:G2"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:590.1/Linsenkopf_130_M5_BT-730/1",
-     "nach": "Z:BT-710:BT-710"
+     "nach": "Z:BT-710:G4"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:590.1/Linsenkopf_131_M5_BT-730/1",
-     "nach": "Z:BT-710:BT-710"
+     "nach": "Z:BT-710:G4"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:590.1/Linsenkopf_132_M5_BT-730/1",
-     "nach": "Z:BT-710:BT-710"
+     "nach": "Z:BT-710:G4"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:590.1/Linsenkopf_133_M5_BT-730/1",
-     "nach": "Z:BT-710:BT-710"
+     "nach": "Z:BT-710:G4"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:590.1/Linsenkopf_134_M4_BT-730/1",
-     "nach": "Z:BT-710:BT-710"
+     "nach": "Z:BT-710:G4"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:590.1/Linsenkopf_135_M4_BT-730/1",
-     "nach": "Z:BT-710:BT-710"
+     "nach": "Z:BT-710:G4"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:590.1/Linsenkopf_136_M4_BT-730/1",
-     "nach": "Z:BT-710:BT-710"
+     "nach": "Z:BT-710:G4"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:590.1/Linsenkopf_137_M4_BT-730/1",
-     "nach": "Z:BT-710:BT-710"
+     "nach": "Z:BT-710:G4"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:590.1/Linsenkopf_138_M4_BT-740/1",
-     "nach": "Z:BT-710:BT-710"
+     "nach": "Z:BT-710:G4"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:590.1/Linsenkopf_139_M4_BT-740/1",
-     "nach": "Z:BT-710:BT-710"
+     "nach": "Z:BT-710:G4"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:590.2/Kabelschuh_Plus_Box/1",
-     "nach": "Z:BT-710:BT-710"
+     "nach": "Z:BT-710:G2"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:590.2/Kabelschuh_Minus_Box/1",
-     "nach": "Z:BT-710:BT-710"
+     "nach": "Z:BT-710:G2"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:590.4/Schrumpfschlauch_Pyrosicherung.b__Vorladeschuetz.a/1",
-     "nach": "Z:BT-710:BT-710"
+     "nach": "Z:BT-710:G2"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:590.4/Schrumpfschlauch_Vorladewiderstand.b__Hauptschuetz_plus.b/1",
-     "nach": "Z:BT-710:BT-710"
+     "nach": "Z:BT-710:G2"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:590.4/Schrumpfschlauch_Hauptschuetz_plus.b__Schmelzsicherung.a/1",
-     "nach": "Z:BT-710:BT-710"
+     "nach": "Z:BT-710:G2"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:590.4/Schrumpfschlauch_Hauptschuetz_plus.b__HV250.plus/1",
-     "nach": "Z:BT-710:BT-710"
+     "nach": "Z:BT-710:G2"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:590.4/Schrumpfschlauch_Schmelzsicherung.b__HV40.plus/1",
-     "nach": "Z:BT-710:BT-710"
+     "nach": "Z:BT-710:G2"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:590.4/Schrumpfschlauch_HV_ein_minus__Shunt.a/1",
-     "nach": "Z:BT-710:BT-710"
+     "nach": "Z:BT-710:G2"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:590.4/Schrumpfschlauch_Shunt.b__Hauptschuetz_minus.a/1",
-     "nach": "Z:BT-710:BT-710"
+     "nach": "Z:BT-710:G2"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:590.4/Schrumpfschlauch_Hauptschuetz_minus.b__HV250.minus/1",
-     "nach": "Z:BT-710:BT-710"
+     "nach": "Z:BT-710:G2"
     },
     {
      "typ": "teil_von",
      "von": "Z:BT-710:590.4/Schrumpfschlauch_Hauptschuetz_minus.b__HV40.minus/1",
-     "nach": "Z:BT-710:BT-710"
+     "nach": "Z:BT-710:G2"
     },
     {
      "typ": "teil_von",

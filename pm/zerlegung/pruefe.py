@@ -47,7 +47,7 @@ def nachfahren(i):
         yield c
         yield from nachfahren(c)
 # Blatt im Sinn der Masse: Blatt oder Knoten mit eigener Masse, unter dem kein Nachfahre eine Masse trägt (z. B. Platine mit Bauelementen, Masse offen)
-massenblaetter = [k for k in kn if k["art"] != "baugruppe" and k.get("masse_kg") is not None
+massenblaetter = [k for k in kn if k.get("masse_kg") is not None
                   and not any(byid[c].get("masse_kg") is not None for c in nachfahren(k["id"]))]
 m_ist = sum(k["masse_kg"] for k in massenblaetter)
 abw = abs(m_ist - m_soll) / m_soll * 100 if m_soll else float("inf")

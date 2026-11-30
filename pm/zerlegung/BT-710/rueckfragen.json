@@ -1,0 +1,34 @@
+[
+ {
+  "id": "R1",
+  "thema": "Dichtung 580.1 (EPDM, 466x371,5x3 mm, 17 g): Formteil (einzelteil) oder Werkstoff (Menge)?",
+  "knoten": "580.1/Dichtung_Schaltbox/1",
+  "eingetragen": "einzelteil, Annahme",
+  "entscheidung_opus": "einzelteil (Formdichtung EPDM, Körper im CAD); Fertigung: Annahme",
+  "status": "entschieden (Opus, Einordnung ohne Auslegungsfolge)"
+ },
+ {
+  "id": "R2",
+  "thema": "Kabelschuh 590.2 (Cu, 84,6 g): kaufteil statt normteil, Typ offen",
+  "knoten": "590.2/*",
+  "eingetragen": "kaufteil, Annahme",
+  "entscheidung_opus": "normteil, Norm „DIN 46235 Rohrkabelschuh (Annahme, Maß in D3 prüfen)“",
+  "status": "entschieden (Opus, Einordnung ohne Auslegungsfolge)"
+ },
+ {
+  "id": "R3",
+  "thema": "Vorladeschütz 700.3 und Vorladewiderstand: CAD-Körper tragen beide Stahl/0,205 kg; Typ Annahme",
+  "knoten": "700.3/*",
+  "eingetragen": "kaufteil, Annahme",
+  "entscheidung_opus": "kein Zerlegungsthema: gleiche Maße von Vorladeschütz und -widerstand sind eine CAD-Annahme (annahmen.json, Datenblatt-Maßbuchstaben ungeprüft) → als Beobachtung zu B-BAT-061, keine Auslegungsfolge",
+  "status": "entschieden (Opus, Einordnung ohne Auslegungsfolge)"
+ },
+ {
+  "id": "R4",
+  "thema": "Isolationswächter und Shunt: Werkstoff im CAD (Leiterplatte bzw. Cu) und Typ Annahme",
+  "knoten": "300.5/*, 300.4/*",
+  "eingetragen": "kaufteil, Annahme",
+  "entscheidung_opus": "kaufteil, typ „Annahme“; Werkstoff für Kaufteile nicht Pflicht, Masse aus CAD",
+  "status": "entschieden (Opus, Einordnung ohne Auslegungsfolge)"
+ }
+]
