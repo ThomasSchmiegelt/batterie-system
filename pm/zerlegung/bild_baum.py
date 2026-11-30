@@ -32,7 +32,7 @@ def gewicht(i):
     k = kn[i]
     ks = kinder.get(i, [])
     if not ks:
-        return (k["masse_kg"] or 0.0) if masse else float(k.get("menge") or 1)
+        return (k["masse_kg"] or 0.0) if masse else 1.0        # je Knoten 1 Stück (Menge nur in der Beschriftung, Werkstoffe mit Menge in mm zählen nicht)
     w = sum(gewicht(c) for c in ks)
     if masse and w == 0: return k.get("masse_kg") or 0.0     # Knoten mit Masse, Kinder ohne (Platine)
     return w

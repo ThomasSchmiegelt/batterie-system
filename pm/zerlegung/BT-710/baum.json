@@ -1,5 +1,5 @@
 {
- "hinweis": "KI-generiert (Claude Sonnet 5.5, durchlauf2.py), Entwurf. Durchlauf 2: Verbindungen",
+ "hinweis": "KI-generiert (Claude Sonnet 5.5, durchlauf3.py), Entwurf. Durchlauf 3: Normteile, BMS-Platine",
  "wurzel": "BT-710",
  "knoten": [
   {
@@ -547,11 +547,14 @@
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": "Stahl",
-   "norm": "D3",
-   "groesse": "M5 (Gewinde aus Name; Länge/Norm D3)",
+   "norm": "ISO 7380 (Normmaß aus annahmen_g5.json)",
+   "groesse": "M5 × 12 mm, Kopfhöhe k 2.75 mm (CAD-Hüllquader 14.75)",
    "masse_kg": 0.002849,
    "beleg": "cad:590.1/Linsenkopf_068_M5_BT-710/1",
-   "verbindung": null
+   "verbindung": null,
+   "bezeichnung": "ISO 7380 M5×12 (Linsenkopf)",
+   "festigkeit": "Annahme 8.8",
+   "hinweis": "D3: Norm und Maße aus normteile.py/annahmen_g5.json (Annahme Sonnet G5.4, bestätigt Opus); Festigkeit ohne Akte: Annahme (R11)"
   },
   {
    "id": "590.1/Linsenkopf_069_M5_BT-710/1",
@@ -561,11 +564,14 @@
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": "Stahl",
-   "norm": "D3",
-   "groesse": "M5 (Gewinde aus Name; Länge/Norm D3)",
+   "norm": "ISO 7380 (Normmaß aus annahmen_g5.json)",
+   "groesse": "M5 × 12 mm, Kopfhöhe k 2.75 mm (CAD-Hüllquader 14.75)",
    "masse_kg": 0.002849,
    "beleg": "cad:590.1/Linsenkopf_069_M5_BT-710/1",
-   "verbindung": null
+   "verbindung": null,
+   "bezeichnung": "ISO 7380 M5×12 (Linsenkopf)",
+   "festigkeit": "Annahme 8.8",
+   "hinweis": "D3: Norm und Maße aus normteile.py/annahmen_g5.json (Annahme Sonnet G5.4, bestätigt Opus); Festigkeit ohne Akte: Annahme (R11)"
   },
   {
    "id": "590.1/Linsenkopf_070_M5_BT-710/1",
@@ -575,11 +581,14 @@
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": "Stahl",
-   "norm": "D3",
-   "groesse": "M5 (Gewinde aus Name; Länge/Norm D3)",
+   "norm": "ISO 7380 (Normmaß aus annahmen_g5.json)",
+   "groesse": "M5 × 12 mm, Kopfhöhe k 2.75 mm (CAD-Hüllquader 14.75)",
    "masse_kg": 0.002849,
    "beleg": "cad:590.1/Linsenkopf_070_M5_BT-710/1",
-   "verbindung": null
+   "verbindung": null,
+   "bezeichnung": "ISO 7380 M5×12 (Linsenkopf)",
+   "festigkeit": "Annahme 8.8",
+   "hinweis": "D3: Norm und Maße aus normteile.py/annahmen_g5.json (Annahme Sonnet G5.4, bestätigt Opus); Festigkeit ohne Akte: Annahme (R11)"
   },
   {
    "id": "590.1/Linsenkopf_071_M5_BT-710/1",
@@ -589,11 +598,14 @@
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": "Stahl",
-   "norm": "D3",
-   "groesse": "M5 (Gewinde aus Name; Länge/Norm D3)",
+   "norm": "ISO 7380 (Normmaß aus annahmen_g5.json)",
+   "groesse": "M5 × 12 mm, Kopfhöhe k 2.75 mm (CAD-Hüllquader 14.75)",
    "masse_kg": 0.002849,
    "beleg": "cad:590.1/Linsenkopf_071_M5_BT-710/1",
-   "verbindung": null
+   "verbindung": null,
+   "bezeichnung": "ISO 7380 M5×12 (Linsenkopf)",
+   "festigkeit": "Annahme 8.8",
+   "hinweis": "D3: Norm und Maße aus normteile.py/annahmen_g5.json (Annahme Sonnet G5.4, bestätigt Opus); Festigkeit ohne Akte: Annahme (R11)"
   },
   {
    "id": "590.1/Linsenkopf_072_M5_BT-710/1",
@@ -603,11 +615,14 @@
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": "Stahl",
-   "norm": "D3",
-   "groesse": "M5 (Gewinde aus Name; Länge/Norm D3)",
+   "norm": "ISO 7380 (Normmaß aus annahmen_g5.json)",
+   "groesse": "M5 × 12 mm, Kopfhöhe k 2.75 mm (CAD-Hüllquader 14.75)",
    "masse_kg": 0.002849,
    "beleg": "cad:590.1/Linsenkopf_072_M5_BT-710/1",
-   "verbindung": null
+   "verbindung": null,
+   "bezeichnung": "ISO 7380 M5×12 (Linsenkopf)",
+   "festigkeit": "Annahme 8.8",
+   "hinweis": "D3: Norm und Maße aus normteile.py/annahmen_g5.json (Annahme Sonnet G5.4, bestätigt Opus); Festigkeit ohne Akte: Annahme (R11)"
   },
   {
    "id": "590.1/Linsenkopf_073_M5_BT-710/1",
@@ -617,11 +632,14 @@
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": "Stahl",
-   "norm": "D3",
-   "groesse": "M5 (Gewinde aus Name; Länge/Norm D3)",
+   "norm": "ISO 7380 (Normmaß aus annahmen_g5.json)",
+   "groesse": "M5 × 12 mm, Kopfhöhe k 2.75 mm (CAD-Hüllquader 14.75)",
    "masse_kg": 0.002849,
    "beleg": "cad:590.1/Linsenkopf_073_M5_BT-710/1",
-   "verbindung": null
+   "verbindung": null,
+   "bezeichnung": "ISO 7380 M5×12 (Linsenkopf)",
+   "festigkeit": "Annahme 8.8",
+   "hinweis": "D3: Norm und Maße aus normteile.py/annahmen_g5.json (Annahme Sonnet G5.4, bestätigt Opus); Festigkeit ohne Akte: Annahme (R11)"
   },
   {
    "id": "590.1/Linsenkopf_074_M5_BT-710/1",
@@ -631,11 +649,14 @@
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": "Stahl",
-   "norm": "D3",
-   "groesse": "M5 (Gewinde aus Name; Länge/Norm D3)",
+   "norm": "ISO 7380 (Normmaß aus annahmen_g5.json)",
+   "groesse": "M5 × 12 mm, Kopfhöhe k 2.75 mm (CAD-Hüllquader 14.75)",
    "masse_kg": 0.002849,
    "beleg": "cad:590.1/Linsenkopf_074_M5_BT-710/1",
-   "verbindung": null
+   "verbindung": null,
+   "bezeichnung": "ISO 7380 M5×12 (Linsenkopf)",
+   "festigkeit": "Annahme 8.8",
+   "hinweis": "D3: Norm und Maße aus normteile.py/annahmen_g5.json (Annahme Sonnet G5.4, bestätigt Opus); Festigkeit ohne Akte: Annahme (R11)"
   },
   {
    "id": "590.1/Linsenkopf_075_M5_BT-710/1",
@@ -645,11 +666,14 @@
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": "Stahl",
-   "norm": "D3",
-   "groesse": "M5 (Gewinde aus Name; Länge/Norm D3)",
+   "norm": "ISO 7380 (Normmaß aus annahmen_g5.json)",
+   "groesse": "M5 × 12 mm, Kopfhöhe k 2.75 mm (CAD-Hüllquader 14.75)",
    "masse_kg": 0.002849,
    "beleg": "cad:590.1/Linsenkopf_075_M5_BT-710/1",
-   "verbindung": null
+   "verbindung": null,
+   "bezeichnung": "ISO 7380 M5×12 (Linsenkopf)",
+   "festigkeit": "Annahme 8.8",
+   "hinweis": "D3: Norm und Maße aus normteile.py/annahmen_g5.json (Annahme Sonnet G5.4, bestätigt Opus); Festigkeit ohne Akte: Annahme (R11)"
   },
   {
    "id": "590.1/Linsenkopf_076_M5_BT-710/1",
@@ -659,11 +683,14 @@
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": "Stahl",
-   "norm": "D3",
-   "groesse": "M5 (Gewinde aus Name; Länge/Norm D3)",
+   "norm": "ISO 7380 (Normmaß aus annahmen_g5.json)",
+   "groesse": "M5 × 12 mm, Kopfhöhe k 2.75 mm (CAD-Hüllquader 14.75)",
    "masse_kg": 0.002849,
    "beleg": "cad:590.1/Linsenkopf_076_M5_BT-710/1",
-   "verbindung": null
+   "verbindung": null,
+   "bezeichnung": "ISO 7380 M5×12 (Linsenkopf)",
+   "festigkeit": "Annahme 8.8",
+   "hinweis": "D3: Norm und Maße aus normteile.py/annahmen_g5.json (Annahme Sonnet G5.4, bestätigt Opus); Festigkeit ohne Akte: Annahme (R11)"
   },
   {
    "id": "590.1/Linsenkopf_077_M5_BT-710/1",
@@ -673,11 +700,14 @@
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": "Stahl",
-   "norm": "D3",
-   "groesse": "M5 (Gewinde aus Name; Länge/Norm D3)",
+   "norm": "ISO 7380 (Normmaß aus annahmen_g5.json)",
+   "groesse": "M5 × 12 mm, Kopfhöhe k 2.75 mm (CAD-Hüllquader 14.75)",
    "masse_kg": 0.002849,
    "beleg": "cad:590.1/Linsenkopf_077_M5_BT-710/1",
-   "verbindung": null
+   "verbindung": null,
+   "bezeichnung": "ISO 7380 M5×12 (Linsenkopf)",
+   "festigkeit": "Annahme 8.8",
+   "hinweis": "D3: Norm und Maße aus normteile.py/annahmen_g5.json (Annahme Sonnet G5.4, bestätigt Opus); Festigkeit ohne Akte: Annahme (R11)"
   },
   {
    "id": "590.1/Linsenkopf_078_M5_BT-710/1",
@@ -687,11 +717,14 @@
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": "Stahl",
-   "norm": "D3",
-   "groesse": "M5 (Gewinde aus Name; Länge/Norm D3)",
+   "norm": "ISO 7380 (Normmaß aus annahmen_g5.json)",
+   "groesse": "M5 × 12 mm, Kopfhöhe k 2.75 mm (CAD-Hüllquader 14.75)",
    "masse_kg": 0.002849,
    "beleg": "cad:590.1/Linsenkopf_078_M5_BT-710/1",
-   "verbindung": null
+   "verbindung": null,
+   "bezeichnung": "ISO 7380 M5×12 (Linsenkopf)",
+   "festigkeit": "Annahme 8.8",
+   "hinweis": "D3: Norm und Maße aus normteile.py/annahmen_g5.json (Annahme Sonnet G5.4, bestätigt Opus); Festigkeit ohne Akte: Annahme (R11)"
   },
   {
    "id": "590.1/Linsenkopf_079_M5_BT-710/1",
@@ -701,11 +734,14 @@
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": "Stahl",
-   "norm": "D3",
-   "groesse": "M5 (Gewinde aus Name; Länge/Norm D3)",
+   "norm": "ISO 7380 (Normmaß aus annahmen_g5.json)",
+   "groesse": "M5 × 12 mm, Kopfhöhe k 2.75 mm (CAD-Hüllquader 14.75)",
    "masse_kg": 0.002849,
    "beleg": "cad:590.1/Linsenkopf_079_M5_BT-710/1",
-   "verbindung": null
+   "verbindung": null,
+   "bezeichnung": "ISO 7380 M5×12 (Linsenkopf)",
+   "festigkeit": "Annahme 8.8",
+   "hinweis": "D3: Norm und Maße aus normteile.py/annahmen_g5.json (Annahme Sonnet G5.4, bestätigt Opus); Festigkeit ohne Akte: Annahme (R11)"
   },
   {
    "id": "590.1/Linsenkopf_080_M5_BT-710/1",
@@ -715,11 +751,14 @@
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": "Stahl",
-   "norm": "D3",
-   "groesse": "M5 (Gewinde aus Name; Länge/Norm D3)",
+   "norm": "ISO 7380 (Normmaß aus annahmen_g5.json)",
+   "groesse": "M5 × 12 mm, Kopfhöhe k 2.75 mm (CAD-Hüllquader 14.75)",
    "masse_kg": 0.002849,
    "beleg": "cad:590.1/Linsenkopf_080_M5_BT-710/1",
-   "verbindung": null
+   "verbindung": null,
+   "bezeichnung": "ISO 7380 M5×12 (Linsenkopf)",
+   "festigkeit": "Annahme 8.8",
+   "hinweis": "D3: Norm und Maße aus normteile.py/annahmen_g5.json (Annahme Sonnet G5.4, bestätigt Opus); Festigkeit ohne Akte: Annahme (R11)"
   },
   {
    "id": "590.1/Linsenkopf_081_M5_BT-710/1",
@@ -729,11 +768,14 @@
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": "Stahl",
-   "norm": "D3",
-   "groesse": "M5 (Gewinde aus Name; Länge/Norm D3)",
+   "norm": "ISO 7380 (Normmaß aus annahmen_g5.json)",
+   "groesse": "M5 × 12 mm, Kopfhöhe k 2.75 mm (CAD-Hüllquader 14.75)",
    "masse_kg": 0.002849,
    "beleg": "cad:590.1/Linsenkopf_081_M5_BT-710/1",
-   "verbindung": null
+   "verbindung": null,
+   "bezeichnung": "ISO 7380 M5×12 (Linsenkopf)",
+   "festigkeit": "Annahme 8.8",
+   "hinweis": "D3: Norm und Maße aus normteile.py/annahmen_g5.json (Annahme Sonnet G5.4, bestätigt Opus); Festigkeit ohne Akte: Annahme (R11)"
   },
   {
    "id": "590.1/Linsenkopf_082_M5_BT-710/1",
@@ -743,11 +785,14 @@
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": "Stahl",
-   "norm": "D3",
-   "groesse": "M5 (Gewinde aus Name; Länge/Norm D3)",
+   "norm": "ISO 7380 (Normmaß aus annahmen_g5.json)",
+   "groesse": "M5 × 12 mm, Kopfhöhe k 2.75 mm (CAD-Hüllquader 14.75)",
    "masse_kg": 0.002849,
    "beleg": "cad:590.1/Linsenkopf_082_M5_BT-710/1",
-   "verbindung": null
+   "verbindung": null,
+   "bezeichnung": "ISO 7380 M5×12 (Linsenkopf)",
+   "festigkeit": "Annahme 8.8",
+   "hinweis": "D3: Norm und Maße aus normteile.py/annahmen_g5.json (Annahme Sonnet G5.4, bestätigt Opus); Festigkeit ohne Akte: Annahme (R11)"
   },
   {
    "id": "590.1/Linsenkopf_083_M5_BT-710/1",
@@ -757,11 +802,14 @@
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": "Stahl",
-   "norm": "D3",
-   "groesse": "M5 (Gewinde aus Name; Länge/Norm D3)",
+   "norm": "ISO 7380 (Normmaß aus annahmen_g5.json)",
+   "groesse": "M5 × 12 mm, Kopfhöhe k 2.75 mm (CAD-Hüllquader 14.75)",
    "masse_kg": 0.002849,
    "beleg": "cad:590.1/Linsenkopf_083_M5_BT-710/1",
-   "verbindung": null
+   "verbindung": null,
+   "bezeichnung": "ISO 7380 M5×12 (Linsenkopf)",
+   "festigkeit": "Annahme 8.8",
+   "hinweis": "D3: Norm und Maße aus normteile.py/annahmen_g5.json (Annahme Sonnet G5.4, bestätigt Opus); Festigkeit ohne Akte: Annahme (R11)"
   },
   {
    "id": "590.1/Linsenkopf_084_M5_BT-710/1",
@@ -771,11 +819,14 @@
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": "Stahl",
-   "norm": "D3",
-   "groesse": "M5 (Gewinde aus Name; Länge/Norm D3)",
+   "norm": "ISO 7380 (Normmaß aus annahmen_g5.json)",
+   "groesse": "M5 × 12 mm, Kopfhöhe k 2.75 mm (CAD-Hüllquader 14.75)",
    "masse_kg": 0.002849,
    "beleg": "cad:590.1/Linsenkopf_084_M5_BT-710/1",
-   "verbindung": null
+   "verbindung": null,
+   "bezeichnung": "ISO 7380 M5×12 (Linsenkopf)",
+   "festigkeit": "Annahme 8.8",
+   "hinweis": "D3: Norm und Maße aus normteile.py/annahmen_g5.json (Annahme Sonnet G5.4, bestätigt Opus); Festigkeit ohne Akte: Annahme (R11)"
   },
   {
    "id": "590.1/Linsenkopf_085_M5_BT-710/1",
@@ -785,11 +836,14 @@
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": "Stahl",
-   "norm": "D3",
-   "groesse": "M5 (Gewinde aus Name; Länge/Norm D3)",
+   "norm": "ISO 7380 (Normmaß aus annahmen_g5.json)",
+   "groesse": "M5 × 12 mm, Kopfhöhe k 2.75 mm (CAD-Hüllquader 14.75)",
    "masse_kg": 0.002849,
    "beleg": "cad:590.1/Linsenkopf_085_M5_BT-710/1",
-   "verbindung": null
+   "verbindung": null,
+   "bezeichnung": "ISO 7380 M5×12 (Linsenkopf)",
+   "festigkeit": "Annahme 8.8",
+   "hinweis": "D3: Norm und Maße aus normteile.py/annahmen_g5.json (Annahme Sonnet G5.4, bestätigt Opus); Festigkeit ohne Akte: Annahme (R11)"
   },
   {
    "id": "590.1/Linsenkopf_086_M5_BT-710/1",
@@ -799,11 +853,14 @@
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": "Stahl",
-   "norm": "D3",
-   "groesse": "M5 (Gewinde aus Name; Länge/Norm D3)",
+   "norm": "ISO 7380 (Normmaß aus annahmen_g5.json)",
+   "groesse": "M5 × 12 mm, Kopfhöhe k 2.75 mm (CAD-Hüllquader 14.75)",
    "masse_kg": 0.002849,
    "beleg": "cad:590.1/Linsenkopf_086_M5_BT-710/1",
-   "verbindung": null
+   "verbindung": null,
+   "bezeichnung": "ISO 7380 M5×12 (Linsenkopf)",
+   "festigkeit": "Annahme 8.8",
+   "hinweis": "D3: Norm und Maße aus normteile.py/annahmen_g5.json (Annahme Sonnet G5.4, bestätigt Opus); Festigkeit ohne Akte: Annahme (R11)"
   },
   {
    "id": "590.1/Linsenkopf_087_M5_BT-710/1",
@@ -813,11 +870,14 @@
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": "Stahl",
-   "norm": "D3",
-   "groesse": "M5 (Gewinde aus Name; Länge/Norm D3)",
+   "norm": "ISO 7380 (Normmaß aus annahmen_g5.json)",
+   "groesse": "M5 × 12 mm, Kopfhöhe k 2.75 mm (CAD-Hüllquader 14.75)",
    "masse_kg": 0.002849,
    "beleg": "cad:590.1/Linsenkopf_087_M5_BT-710/1",
-   "verbindung": null
+   "verbindung": null,
+   "bezeichnung": "ISO 7380 M5×12 (Linsenkopf)",
+   "festigkeit": "Annahme 8.8",
+   "hinweis": "D3: Norm und Maße aus normteile.py/annahmen_g5.json (Annahme Sonnet G5.4, bestätigt Opus); Festigkeit ohne Akte: Annahme (R11)"
   },
   {
    "id": "590.1/Linsenkopf_088_M5_BT-710/1",
@@ -827,11 +887,14 @@
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": "Stahl",
-   "norm": "D3",
-   "groesse": "M5 (Gewinde aus Name; Länge/Norm D3)",
+   "norm": "ISO 7380 (Normmaß aus annahmen_g5.json)",
+   "groesse": "M5 × 12 mm, Kopfhöhe k 2.75 mm (CAD-Hüllquader 14.75)",
    "masse_kg": 0.002849,
    "beleg": "cad:590.1/Linsenkopf_088_M5_BT-710/1",
-   "verbindung": null
+   "verbindung": null,
+   "bezeichnung": "ISO 7380 M5×12 (Linsenkopf)",
+   "festigkeit": "Annahme 8.8",
+   "hinweis": "D3: Norm und Maße aus normteile.py/annahmen_g5.json (Annahme Sonnet G5.4, bestätigt Opus); Festigkeit ohne Akte: Annahme (R11)"
   },
   {
    "id": "590.1/Linsenkopf_089_M5_BT-710/1",
@@ -841,11 +904,14 @@
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": "Stahl",
-   "norm": "D3",
-   "groesse": "M5 (Gewinde aus Name; Länge/Norm D3)",
+   "norm": "ISO 7380 (Normmaß aus annahmen_g5.json)",
+   "groesse": "M5 × 12 mm, Kopfhöhe k 2.75 mm (CAD-Hüllquader 14.75)",
    "masse_kg": 0.002849,
    "beleg": "cad:590.1/Linsenkopf_089_M5_BT-710/1",
-   "verbindung": null
+   "verbindung": null,
+   "bezeichnung": "ISO 7380 M5×12 (Linsenkopf)",
+   "festigkeit": "Annahme 8.8",
+   "hinweis": "D3: Norm und Maße aus normteile.py/annahmen_g5.json (Annahme Sonnet G5.4, bestätigt Opus); Festigkeit ohne Akte: Annahme (R11)"
   },
   {
    "id": "590.1/Linsenkopf_090_M5_BT-710/1",
@@ -855,11 +921,14 @@
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": "Stahl",
-   "norm": "D3",
-   "groesse": "M5 (Gewinde aus Name; Länge/Norm D3)",
+   "norm": "ISO 7380 (Normmaß aus annahmen_g5.json)",
+   "groesse": "M5 × 12 mm, Kopfhöhe k 2.75 mm (CAD-Hüllquader 14.75)",
    "masse_kg": 0.002849,
    "beleg": "cad:590.1/Linsenkopf_090_M5_BT-710/1",
-   "verbindung": null
+   "verbindung": null,
+   "bezeichnung": "ISO 7380 M5×12 (Linsenkopf)",
+   "festigkeit": "Annahme 8.8",
+   "hinweis": "D3: Norm und Maße aus normteile.py/annahmen_g5.json (Annahme Sonnet G5.4, bestätigt Opus); Festigkeit ohne Akte: Annahme (R11)"
   },
   {
    "id": "590.1/Linsenkopf_091_M5_BT-710/1",
@@ -869,11 +938,14 @@
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": "Stahl",
-   "norm": "D3",
-   "groesse": "M5 (Gewinde aus Name; Länge/Norm D3)",
+   "norm": "ISO 7380 (Normmaß aus annahmen_g5.json)",
+   "groesse": "M5 × 12 mm, Kopfhöhe k 2.75 mm (CAD-Hüllquader 14.75)",
    "masse_kg": 0.002849,
    "beleg": "cad:590.1/Linsenkopf_091_M5_BT-710/1",
-   "verbindung": null
+   "verbindung": null,
+   "bezeichnung": "ISO 7380 M5×12 (Linsenkopf)",
+   "festigkeit": "Annahme 8.8",
+   "hinweis": "D3: Norm und Maße aus normteile.py/annahmen_g5.json (Annahme Sonnet G5.4, bestätigt Opus); Festigkeit ohne Akte: Annahme (R11)"
   },
   {
    "id": "590.1/Linsenkopf_092_M5_BT-710/1",
@@ -883,11 +955,14 @@
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": "Stahl",
-   "norm": "D3",
-   "groesse": "M5 (Gewinde aus Name; Länge/Norm D3)",
+   "norm": "ISO 7380 (Normmaß aus annahmen_g5.json)",
+   "groesse": "M5 × 12 mm, Kopfhöhe k 2.75 mm (CAD-Hüllquader 14.75)",
    "masse_kg": 0.002849,
    "beleg": "cad:590.1/Linsenkopf_092_M5_BT-710/1",
-   "verbindung": null
+   "verbindung": null,
+   "bezeichnung": "ISO 7380 M5×12 (Linsenkopf)",
+   "festigkeit": "Annahme 8.8",
+   "hinweis": "D3: Norm und Maße aus normteile.py/annahmen_g5.json (Annahme Sonnet G5.4, bestätigt Opus); Festigkeit ohne Akte: Annahme (R11)"
   },
   {
    "id": "590.1/Linsenkopf_093_M5_BT-710/1",
@@ -897,11 +972,14 @@
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": "Stahl",
-   "norm": "D3",
-   "groesse": "M5 (Gewinde aus Name; Länge/Norm D3)",
+   "norm": "ISO 7380 (Normmaß aus annahmen_g5.json)",
+   "groesse": "M5 × 12 mm, Kopfhöhe k 2.75 mm (CAD-Hüllquader 14.75)",
    "masse_kg": 0.002849,
    "beleg": "cad:590.1/Linsenkopf_093_M5_BT-710/1",
-   "verbindung": null
+   "verbindung": null,
+   "bezeichnung": "ISO 7380 M5×12 (Linsenkopf)",
+   "festigkeit": "Annahme 8.8",
+   "hinweis": "D3: Norm und Maße aus normteile.py/annahmen_g5.json (Annahme Sonnet G5.4, bestätigt Opus); Festigkeit ohne Akte: Annahme (R11)"
   },
   {
    "id": "590.1/Mutter_096_M8_BT-440/1",
@@ -911,11 +989,14 @@
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": "Stahl",
-   "norm": "D3",
-   "groesse": "M8 (Gewinde aus Name; Länge/Norm D3)",
+   "norm": "ISO 4032 (Normmaß aus annahmen_g5.json)",
+   "groesse": "M8, Höhe m 6.8 mm (CAD-Hüllquader 6.8)",
    "masse_kg": 0.005129,
    "beleg": "cad:590.1/Mutter_096_M8_BT-440/1",
-   "verbindung": null
+   "verbindung": null,
+   "bezeichnung": "ISO 4032 M8 (Sechskantmutter)",
+   "festigkeit": "Annahme (Mutterklasse offen)",
+   "hinweis": "D3: Norm und Maße aus normteile.py/annahmen_g5.json (Annahme Sonnet G5.4, bestätigt Opus); Festigkeit ohne Akte: Annahme (R11)"
   },
   {
    "id": "590.1/Mutter_097_M8_BT-440/1",
@@ -925,11 +1006,14 @@
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": "Stahl",
-   "norm": "D3",
-   "groesse": "M8 (Gewinde aus Name; Länge/Norm D3)",
+   "norm": "ISO 4032 (Normmaß aus annahmen_g5.json)",
+   "groesse": "M8, Höhe m 6.8 mm (CAD-Hüllquader 6.8)",
    "masse_kg": 0.005129,
    "beleg": "cad:590.1/Mutter_097_M8_BT-440/1",
-   "verbindung": null
+   "verbindung": null,
+   "bezeichnung": "ISO 4032 M8 (Sechskantmutter)",
+   "festigkeit": "Annahme (Mutterklasse offen)",
+   "hinweis": "D3: Norm und Maße aus normteile.py/annahmen_g5.json (Annahme Sonnet G5.4, bestätigt Opus); Festigkeit ohne Akte: Annahme (R11)"
   },
   {
    "id": "590.1/Mutter_098_M8_BT-440/1",
@@ -939,11 +1023,14 @@
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": "Stahl",
-   "norm": "D3",
-   "groesse": "M8 (Gewinde aus Name; Länge/Norm D3)",
+   "norm": "ISO 4032 (Normmaß aus annahmen_g5.json)",
+   "groesse": "M8, Höhe m 6.8 mm (CAD-Hüllquader 6.8)",
    "masse_kg": 0.005129,
    "beleg": "cad:590.1/Mutter_098_M8_BT-440/1",
-   "verbindung": null
+   "verbindung": null,
+   "bezeichnung": "ISO 4032 M8 (Sechskantmutter)",
+   "festigkeit": "Annahme (Mutterklasse offen)",
+   "hinweis": "D3: Norm und Maße aus normteile.py/annahmen_g5.json (Annahme Sonnet G5.4, bestätigt Opus); Festigkeit ohne Akte: Annahme (R11)"
   },
   {
    "id": "590.1/Mutter_099_M8_BT-440/1",
@@ -953,11 +1040,14 @@
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": "Stahl",
-   "norm": "D3",
-   "groesse": "M8 (Gewinde aus Name; Länge/Norm D3)",
+   "norm": "ISO 4032 (Normmaß aus annahmen_g5.json)",
+   "groesse": "M8, Höhe m 6.8 mm (CAD-Hüllquader 6.8)",
    "masse_kg": 0.005129,
    "beleg": "cad:590.1/Mutter_099_M8_BT-440/1",
-   "verbindung": null
+   "verbindung": null,
+   "bezeichnung": "ISO 4032 M8 (Sechskantmutter)",
+   "festigkeit": "Annahme (Mutterklasse offen)",
+   "hinweis": "D3: Norm und Maße aus normteile.py/annahmen_g5.json (Annahme Sonnet G5.4, bestätigt Opus); Festigkeit ohne Akte: Annahme (R11)"
   },
   {
    "id": "590.1/Mutter_100_M8_BT-440/1",
@@ -967,11 +1057,14 @@
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": "Stahl",
-   "norm": "D3",
-   "groesse": "M8 (Gewinde aus Name; Länge/Norm D3)",
+   "norm": "ISO 4032 (Normmaß aus annahmen_g5.json)",
+   "groesse": "M8, Höhe m 6.8 mm (CAD-Hüllquader 6.8)",
    "masse_kg": 0.005129,
    "beleg": "cad:590.1/Mutter_100_M8_BT-440/1",
-   "verbindung": null
+   "verbindung": null,
+   "bezeichnung": "ISO 4032 M8 (Sechskantmutter)",
+   "festigkeit": "Annahme (Mutterklasse offen)",
+   "hinweis": "D3: Norm und Maße aus normteile.py/annahmen_g5.json (Annahme Sonnet G5.4, bestätigt Opus); Festigkeit ohne Akte: Annahme (R11)"
   },
   {
    "id": "590.1/Mutter_101_M8_BT-440/1",
@@ -981,11 +1074,14 @@
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": "Stahl",
-   "norm": "D3",
-   "groesse": "M8 (Gewinde aus Name; Länge/Norm D3)",
+   "norm": "ISO 4032 (Normmaß aus annahmen_g5.json)",
+   "groesse": "M8, Höhe m 6.8 mm (CAD-Hüllquader 6.8)",
    "masse_kg": 0.005129,
    "beleg": "cad:590.1/Mutter_101_M8_BT-440/1",
-   "verbindung": null
+   "verbindung": null,
+   "bezeichnung": "ISO 4032 M8 (Sechskantmutter)",
+   "festigkeit": "Annahme (Mutterklasse offen)",
+   "hinweis": "D3: Norm und Maße aus normteile.py/annahmen_g5.json (Annahme Sonnet G5.4, bestätigt Opus); Festigkeit ohne Akte: Annahme (R11)"
   },
   {
    "id": "590.1/Mutter_102_M8_BT-440/1",
@@ -995,11 +1091,14 @@
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": "Stahl",
-   "norm": "D3",
-   "groesse": "M8 (Gewinde aus Name; Länge/Norm D3)",
+   "norm": "ISO 4032 (Normmaß aus annahmen_g5.json)",
+   "groesse": "M8, Höhe m 6.8 mm (CAD-Hüllquader 6.8)",
    "masse_kg": 0.005129,
    "beleg": "cad:590.1/Mutter_102_M8_BT-440/1",
-   "verbindung": null
+   "verbindung": null,
+   "bezeichnung": "ISO 4032 M8 (Sechskantmutter)",
+   "festigkeit": "Annahme (Mutterklasse offen)",
+   "hinweis": "D3: Norm und Maße aus normteile.py/annahmen_g5.json (Annahme Sonnet G5.4, bestätigt Opus); Festigkeit ohne Akte: Annahme (R11)"
   },
   {
    "id": "590.1/Mutter_103_M8_BT-440/1",
@@ -1009,11 +1108,14 @@
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": "Stahl",
-   "norm": "D3",
-   "groesse": "M8 (Gewinde aus Name; Länge/Norm D3)",
+   "norm": "ISO 4032 (Normmaß aus annahmen_g5.json)",
+   "groesse": "M8, Höhe m 6.8 mm (CAD-Hüllquader 6.8)",
    "masse_kg": 0.005129,
    "beleg": "cad:590.1/Mutter_103_M8_BT-440/1",
-   "verbindung": null
+   "verbindung": null,
+   "bezeichnung": "ISO 4032 M8 (Sechskantmutter)",
+   "festigkeit": "Annahme (Mutterklasse offen)",
+   "hinweis": "D3: Norm und Maße aus normteile.py/annahmen_g5.json (Annahme Sonnet G5.4, bestätigt Opus); Festigkeit ohne Akte: Annahme (R11)"
   },
   {
    "id": "590.1/Mutter_104_M8_BT-440/1",
@@ -1023,11 +1125,14 @@
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": "Stahl",
-   "norm": "D3",
-   "groesse": "M8 (Gewinde aus Name; Länge/Norm D3)",
+   "norm": "ISO 4032 (Normmaß aus annahmen_g5.json)",
+   "groesse": "M8, Höhe m 6.8 mm (CAD-Hüllquader 6.8)",
    "masse_kg": 0.005129,
    "beleg": "cad:590.1/Mutter_104_M8_BT-440/1",
-   "verbindung": null
+   "verbindung": null,
+   "bezeichnung": "ISO 4032 M8 (Sechskantmutter)",
+   "festigkeit": "Annahme (Mutterklasse offen)",
+   "hinweis": "D3: Norm und Maße aus normteile.py/annahmen_g5.json (Annahme Sonnet G5.4, bestätigt Opus); Festigkeit ohne Akte: Annahme (R11)"
   },
   {
    "id": "590.1/Mutter_105_M8_BT-440/1",
@@ -1037,11 +1142,14 @@
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": "Stahl",
-   "norm": "D3",
-   "groesse": "M8 (Gewinde aus Name; Länge/Norm D3)",
+   "norm": "ISO 4032 (Normmaß aus annahmen_g5.json)",
+   "groesse": "M8, Höhe m 6.8 mm (CAD-Hüllquader 6.8)",
    "masse_kg": 0.005129,
    "beleg": "cad:590.1/Mutter_105_M8_BT-440/1",
-   "verbindung": null
+   "verbindung": null,
+   "bezeichnung": "ISO 4032 M8 (Sechskantmutter)",
+   "festigkeit": "Annahme (Mutterklasse offen)",
+   "hinweis": "D3: Norm und Maße aus normteile.py/annahmen_g5.json (Annahme Sonnet G5.4, bestätigt Opus); Festigkeit ohne Akte: Annahme (R11)"
   },
   {
    "id": "590.1/Mutter_106_M8_BT-440/1",
@@ -1051,11 +1159,14 @@
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": "Stahl",
-   "norm": "D3",
-   "groesse": "M8 (Gewinde aus Name; Länge/Norm D3)",
+   "norm": "ISO 4032 (Normmaß aus annahmen_g5.json)",
+   "groesse": "M8, Höhe m 6.8 mm (CAD-Hüllquader 6.8)",
    "masse_kg": 0.005129,
    "beleg": "cad:590.1/Mutter_106_M8_BT-440/1",
-   "verbindung": null
+   "verbindung": null,
+   "bezeichnung": "ISO 4032 M8 (Sechskantmutter)",
+   "festigkeit": "Annahme (Mutterklasse offen)",
+   "hinweis": "D3: Norm und Maße aus normteile.py/annahmen_g5.json (Annahme Sonnet G5.4, bestätigt Opus); Festigkeit ohne Akte: Annahme (R11)"
   },
   {
    "id": "590.1/Mutter_107_M8_BT-440/1",
@@ -1065,11 +1176,14 @@
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": "Stahl",
-   "norm": "D3",
-   "groesse": "M8 (Gewinde aus Name; Länge/Norm D3)",
+   "norm": "ISO 4032 (Normmaß aus annahmen_g5.json)",
+   "groesse": "M8, Höhe m 6.8 mm (CAD-Hüllquader 6.8)",
    "masse_kg": 0.005129,
    "beleg": "cad:590.1/Mutter_107_M8_BT-440/1",
-   "verbindung": null
+   "verbindung": null,
+   "bezeichnung": "ISO 4032 M8 (Sechskantmutter)",
+   "festigkeit": "Annahme (Mutterklasse offen)",
+   "hinweis": "D3: Norm und Maße aus normteile.py/annahmen_g5.json (Annahme Sonnet G5.4, bestätigt Opus); Festigkeit ohne Akte: Annahme (R11)"
   },
   {
    "id": "590.1/Mutter_108_M8_BT-440/1",
@@ -1079,11 +1193,14 @@
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": "Stahl",
-   "norm": "D3",
-   "groesse": "M8 (Gewinde aus Name; Länge/Norm D3)",
+   "norm": "ISO 4032 (Normmaß aus annahmen_g5.json)",
+   "groesse": "M8, Höhe m 6.8 mm (CAD-Hüllquader 6.8)",
    "masse_kg": 0.005129,
    "beleg": "cad:590.1/Mutter_108_M8_BT-440/1",
-   "verbindung": null
+   "verbindung": null,
+   "bezeichnung": "ISO 4032 M8 (Sechskantmutter)",
+   "festigkeit": "Annahme (Mutterklasse offen)",
+   "hinweis": "D3: Norm und Maße aus normteile.py/annahmen_g5.json (Annahme Sonnet G5.4, bestätigt Opus); Festigkeit ohne Akte: Annahme (R11)"
   },
   {
    "id": "590.1/Mutter_109_M8_BT-440/1",
@@ -1093,11 +1210,14 @@
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": "Stahl",
-   "norm": "D3",
-   "groesse": "M8 (Gewinde aus Name; Länge/Norm D3)",
+   "norm": "ISO 4032 (Normmaß aus annahmen_g5.json)",
+   "groesse": "M8, Höhe m 6.8 mm (CAD-Hüllquader 6.8)",
    "masse_kg": 0.005129,
    "beleg": "cad:590.1/Mutter_109_M8_BT-440/1",
-   "verbindung": null
+   "verbindung": null,
+   "bezeichnung": "ISO 4032 M8 (Sechskantmutter)",
+   "festigkeit": "Annahme (Mutterklasse offen)",
+   "hinweis": "D3: Norm und Maße aus normteile.py/annahmen_g5.json (Annahme Sonnet G5.4, bestätigt Opus); Festigkeit ohne Akte: Annahme (R11)"
   },
   {
    "id": "590.1/Mutter_110_M8_BT-440/1",
@@ -1107,11 +1227,14 @@
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": "Stahl",
-   "norm": "D3",
-   "groesse": "M8 (Gewinde aus Name; Länge/Norm D3)",
+   "norm": "ISO 4032 (Normmaß aus annahmen_g5.json)",
+   "groesse": "M8, Höhe m 6.8 mm (CAD-Hüllquader 6.8)",
    "masse_kg": 0.005129,
    "beleg": "cad:590.1/Mutter_110_M8_BT-440/1",
-   "verbindung": null
+   "verbindung": null,
+   "bezeichnung": "ISO 4032 M8 (Sechskantmutter)",
+   "festigkeit": "Annahme (Mutterklasse offen)",
+   "hinweis": "D3: Norm und Maße aus normteile.py/annahmen_g5.json (Annahme Sonnet G5.4, bestätigt Opus); Festigkeit ohne Akte: Annahme (R11)"
   },
   {
    "id": "590.1/Mutter_111_M8_BT-440/1",
@@ -1121,11 +1244,14 @@
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": "Stahl",
-   "norm": "D3",
-   "groesse": "M8 (Gewinde aus Name; Länge/Norm D3)",
+   "norm": "ISO 4032 (Normmaß aus annahmen_g5.json)",
+   "groesse": "M8, Höhe m 6.8 mm (CAD-Hüllquader 6.8)",
    "masse_kg": 0.005129,
    "beleg": "cad:590.1/Mutter_111_M8_BT-440/1",
-   "verbindung": null
+   "verbindung": null,
+   "bezeichnung": "ISO 4032 M8 (Sechskantmutter)",
+   "festigkeit": "Annahme (Mutterklasse offen)",
+   "hinweis": "D3: Norm und Maße aus normteile.py/annahmen_g5.json (Annahme Sonnet G5.4, bestätigt Opus); Festigkeit ohne Akte: Annahme (R11)"
   },
   {
    "id": "590.1/Mutter_112_M8_BT-440/1",
@@ -1135,11 +1261,14 @@
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": "Stahl",
-   "norm": "D3",
-   "groesse": "M8 (Gewinde aus Name; Länge/Norm D3)",
+   "norm": "ISO 4032 (Normmaß aus annahmen_g5.json)",
+   "groesse": "M8, Höhe m 6.8 mm (CAD-Hüllquader 6.8)",
    "masse_kg": 0.005129,
    "beleg": "cad:590.1/Mutter_112_M8_BT-440/1",
-   "verbindung": null
+   "verbindung": null,
+   "bezeichnung": "ISO 4032 M8 (Sechskantmutter)",
+   "festigkeit": "Annahme (Mutterklasse offen)",
+   "hinweis": "D3: Norm und Maße aus normteile.py/annahmen_g5.json (Annahme Sonnet G5.4, bestätigt Opus); Festigkeit ohne Akte: Annahme (R11)"
   },
   {
    "id": "590.1/Mutter_113_M8_BT-440/1",
@@ -1149,11 +1278,14 @@
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": "Stahl",
-   "norm": "D3",
-   "groesse": "M8 (Gewinde aus Name; Länge/Norm D3)",
+   "norm": "ISO 4032 (Normmaß aus annahmen_g5.json)",
+   "groesse": "M8, Höhe m 6.8 mm (CAD-Hüllquader 6.8)",
    "masse_kg": 0.005129,
    "beleg": "cad:590.1/Mutter_113_M8_BT-440/1",
-   "verbindung": null
+   "verbindung": null,
+   "bezeichnung": "ISO 4032 M8 (Sechskantmutter)",
+   "festigkeit": "Annahme (Mutterklasse offen)",
+   "hinweis": "D3: Norm und Maße aus normteile.py/annahmen_g5.json (Annahme Sonnet G5.4, bestätigt Opus); Festigkeit ohne Akte: Annahme (R11)"
   },
   {
    "id": "590.1/Mutter_114_M8_BT-440/1",
@@ -1163,11 +1295,14 @@
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": "Stahl",
-   "norm": "D3",
-   "groesse": "M8 (Gewinde aus Name; Länge/Norm D3)",
+   "norm": "ISO 4032 (Normmaß aus annahmen_g5.json)",
+   "groesse": "M8, Höhe m 6.8 mm (CAD-Hüllquader 6.8)",
    "masse_kg": 0.005129,
    "beleg": "cad:590.1/Mutter_114_M8_BT-440/1",
-   "verbindung": null
+   "verbindung": null,
+   "bezeichnung": "ISO 4032 M8 (Sechskantmutter)",
+   "festigkeit": "Annahme (Mutterklasse offen)",
+   "hinweis": "D3: Norm und Maße aus normteile.py/annahmen_g5.json (Annahme Sonnet G5.4, bestätigt Opus); Festigkeit ohne Akte: Annahme (R11)"
   },
   {
    "id": "590.1/Mutter_115_M8_BT-440/1",
@@ -1177,11 +1312,14 @@
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": "Stahl",
-   "norm": "D3",
-   "groesse": "M8 (Gewinde aus Name; Länge/Norm D3)",
+   "norm": "ISO 4032 (Normmaß aus annahmen_g5.json)",
+   "groesse": "M8, Höhe m 6.8 mm (CAD-Hüllquader 6.8)",
    "masse_kg": 0.005129,
    "beleg": "cad:590.1/Mutter_115_M8_BT-440/1",
-   "verbindung": null
+   "verbindung": null,
+   "bezeichnung": "ISO 4032 M8 (Sechskantmutter)",
+   "festigkeit": "Annahme (Mutterklasse offen)",
+   "hinweis": "D3: Norm und Maße aus normteile.py/annahmen_g5.json (Annahme Sonnet G5.4, bestätigt Opus); Festigkeit ohne Akte: Annahme (R11)"
   },
   {
    "id": "590.1/Mutter_116_M8_BT-440/1",
@@ -1191,11 +1329,14 @@
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": "Stahl",
-   "norm": "D3",
-   "groesse": "M8 (Gewinde aus Name; Länge/Norm D3)",
+   "norm": "ISO 4032 (Normmaß aus annahmen_g5.json)",
+   "groesse": "M8, Höhe m 6.8 mm (CAD-Hüllquader 6.8)",
    "masse_kg": 0.005129,
    "beleg": "cad:590.1/Mutter_116_M8_BT-440/1",
-   "verbindung": null
+   "verbindung": null,
+   "bezeichnung": "ISO 4032 M8 (Sechskantmutter)",
+   "festigkeit": "Annahme (Mutterklasse offen)",
+   "hinweis": "D3: Norm und Maße aus normteile.py/annahmen_g5.json (Annahme Sonnet G5.4, bestätigt Opus); Festigkeit ohne Akte: Annahme (R11)"
   },
   {
    "id": "590.1/Mutter_117_M8_BT-440/1",
@@ -1205,11 +1346,14 @@
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": "Stahl",
-   "norm": "D3",
-   "groesse": "M8 (Gewinde aus Name; Länge/Norm D3)",
+   "norm": "ISO 4032 (Normmaß aus annahmen_g5.json)",
+   "groesse": "M8, Höhe m 6.8 mm (CAD-Hüllquader 6.8)",
    "masse_kg": 0.005129,
    "beleg": "cad:590.1/Mutter_117_M8_BT-440/1",
-   "verbindung": null
+   "verbindung": null,
+   "bezeichnung": "ISO 4032 M8 (Sechskantmutter)",
+   "festigkeit": "Annahme (Mutterklasse offen)",
+   "hinweis": "D3: Norm und Maße aus normteile.py/annahmen_g5.json (Annahme Sonnet G5.4, bestätigt Opus); Festigkeit ohne Akte: Annahme (R11)"
   },
   {
    "id": "590.1/Sechskant_126_M5_BT-711/1",
@@ -1219,11 +1363,14 @@
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": "Stahl",
-   "norm": "D3",
-   "groesse": "M5 (Gewinde aus Name; Länge/Norm D3)",
+   "norm": "ISO 4017 (Normmaß aus annahmen_g5.json)",
+   "groesse": "M5 × 4 mm, Kopfhöhe k 3.5 mm (CAD-Hüllquader 7.50)",
    "masse_kg": 0.002139,
    "beleg": "cad:590.1/Sechskant_126_M5_BT-711/1",
-   "verbindung": null
+   "verbindung": null,
+   "bezeichnung": "ISO 4017 M5×4 (Sechskant)",
+   "festigkeit": "Annahme 8.8",
+   "hinweis": "D3: Norm und Maße aus normteile.py/annahmen_g5.json (Annahme Sonnet G5.4, bestätigt Opus); Festigkeit ohne Akte: Annahme (R11)"
   },
   {
    "id": "590.1/Sechskant_127_M5_BT-711/1",
@@ -1233,11 +1380,14 @@
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": "Stahl",
-   "norm": "D3",
-   "groesse": "M5 (Gewinde aus Name; Länge/Norm D3)",
+   "norm": "ISO 4017 (Normmaß aus annahmen_g5.json)",
+   "groesse": "M5 × 4 mm, Kopfhöhe k 3.5 mm (CAD-Hüllquader 7.50)",
    "masse_kg": 0.002139,
    "beleg": "cad:590.1/Sechskant_127_M5_BT-711/1",
-   "verbindung": null
+   "verbindung": null,
+   "bezeichnung": "ISO 4017 M5×4 (Sechskant)",
+   "festigkeit": "Annahme 8.8",
+   "hinweis": "D3: Norm und Maße aus normteile.py/annahmen_g5.json (Annahme Sonnet G5.4, bestätigt Opus); Festigkeit ohne Akte: Annahme (R11)"
   },
   {
    "id": "590.1/Sechskant_128_M5_BT-711/1",
@@ -1247,11 +1397,14 @@
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": "Stahl",
-   "norm": "D3",
-   "groesse": "M5 (Gewinde aus Name; Länge/Norm D3)",
+   "norm": "ISO 4017 (Normmaß aus annahmen_g5.json)",
+   "groesse": "M5 × 4 mm, Kopfhöhe k 3.5 mm (CAD-Hüllquader 7.50)",
    "masse_kg": 0.002139,
    "beleg": "cad:590.1/Sechskant_128_M5_BT-711/1",
-   "verbindung": null
+   "verbindung": null,
+   "bezeichnung": "ISO 4017 M5×4 (Sechskant)",
+   "festigkeit": "Annahme 8.8",
+   "hinweis": "D3: Norm und Maße aus normteile.py/annahmen_g5.json (Annahme Sonnet G5.4, bestätigt Opus); Festigkeit ohne Akte: Annahme (R11)"
   },
   {
    "id": "590.1/Sechskant_129_M5_BT-711/1",
@@ -1261,11 +1414,14 @@
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": "Stahl",
-   "norm": "D3",
-   "groesse": "M5 (Gewinde aus Name; Länge/Norm D3)",
+   "norm": "ISO 4017 (Normmaß aus annahmen_g5.json)",
+   "groesse": "M5 × 4 mm, Kopfhöhe k 3.5 mm (CAD-Hüllquader 7.50)",
    "masse_kg": 0.002139,
    "beleg": "cad:590.1/Sechskant_129_M5_BT-711/1",
-   "verbindung": null
+   "verbindung": null,
+   "bezeichnung": "ISO 4017 M5×4 (Sechskant)",
+   "festigkeit": "Annahme 8.8",
+   "hinweis": "D3: Norm und Maße aus normteile.py/annahmen_g5.json (Annahme Sonnet G5.4, bestätigt Opus); Festigkeit ohne Akte: Annahme (R11)"
   },
   {
    "id": "590.1/Linsenkopf_130_M5_BT-730/1",
@@ -1275,11 +1431,14 @@
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": "Stahl",
-   "norm": "D3",
-   "groesse": "M5 (Gewinde aus Name; Länge/Norm D3)",
+   "norm": "ISO 7380 (Normmaß aus annahmen_g5.json)",
+   "groesse": "M5 × 9,8 mm, Kopfhöhe k 2.75 mm (CAD-Hüllquader 12.55)",
    "masse_kg": 0.00251,
    "beleg": "cad:590.1/Linsenkopf_130_M5_BT-730/1",
-   "verbindung": null
+   "verbindung": null,
+   "bezeichnung": "ISO 7380 M5×9,8 (Linsenkopf)",
+   "festigkeit": "Annahme 8.8",
+   "hinweis": "D3: Norm und Maße aus normteile.py/annahmen_g5.json (Annahme Sonnet G5.4, bestätigt Opus); Festigkeit ohne Akte: Annahme (R11); Länge aus CAD kein ganzzahliger Wert (R12)"
   },
   {
    "id": "590.1/Linsenkopf_131_M5_BT-730/1",
@@ -1289,11 +1448,14 @@
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": "Stahl",
-   "norm": "D3",
-   "groesse": "M5 (Gewinde aus Name; Länge/Norm D3)",
+   "norm": "ISO 7380 (Normmaß aus annahmen_g5.json)",
+   "groesse": "M5 × 9,8 mm, Kopfhöhe k 2.75 mm (CAD-Hüllquader 12.55)",
    "masse_kg": 0.00251,
    "beleg": "cad:590.1/Linsenkopf_131_M5_BT-730/1",
-   "verbindung": null
+   "verbindung": null,
+   "bezeichnung": "ISO 7380 M5×9,8 (Linsenkopf)",
+   "festigkeit": "Annahme 8.8",
+   "hinweis": "D3: Norm und Maße aus normteile.py/annahmen_g5.json (Annahme Sonnet G5.4, bestätigt Opus); Festigkeit ohne Akte: Annahme (R11); Länge aus CAD kein ganzzahliger Wert (R12)"
   },
   {
    "id": "590.1/Linsenkopf_132_M5_BT-730/1",
@@ -1303,11 +1465,14 @@
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": "Stahl",
-   "norm": "D3",
-   "groesse": "M5 (Gewinde aus Name; Länge/Norm D3)",
+   "norm": "ISO 7380 (Normmaß aus annahmen_g5.json)",
+   "groesse": "M5 × 9,8 mm, Kopfhöhe k 2.75 mm (CAD-Hüllquader 12.55)",
    "masse_kg": 0.00251,
    "beleg": "cad:590.1/Linsenkopf_132_M5_BT-730/1",
-   "verbindung": null
+   "verbindung": null,
+   "bezeichnung": "ISO 7380 M5×9,8 (Linsenkopf)",
+   "festigkeit": "Annahme 8.8",
+   "hinweis": "D3: Norm und Maße aus normteile.py/annahmen_g5.json (Annahme Sonnet G5.4, bestätigt Opus); Festigkeit ohne Akte: Annahme (R11); Länge aus CAD kein ganzzahliger Wert (R12)"
   },
   {
    "id": "590.1/Linsenkopf_133_M5_BT-730/1",
@@ -1317,11 +1482,14 @@
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": "Stahl",
-   "norm": "D3",
-   "groesse": "M5 (Gewinde aus Name; Länge/Norm D3)",
+   "norm": "ISO 7380 (Normmaß aus annahmen_g5.json)",
+   "groesse": "M5 × 9,8 mm, Kopfhöhe k 2.75 mm (CAD-Hüllquader 12.55)",
    "masse_kg": 0.00251,
    "beleg": "cad:590.1/Linsenkopf_133_M5_BT-730/1",
-   "verbindung": null
+   "verbindung": null,
+   "bezeichnung": "ISO 7380 M5×9,8 (Linsenkopf)",
+   "festigkeit": "Annahme 8.8",
+   "hinweis": "D3: Norm und Maße aus normteile.py/annahmen_g5.json (Annahme Sonnet G5.4, bestätigt Opus); Festigkeit ohne Akte: Annahme (R11); Länge aus CAD kein ganzzahliger Wert (R12)"
   },
   {
    "id": "590.1/Linsenkopf_134_M4_BT-730/1",
@@ -1331,11 +1499,14 @@
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": "Stahl",
-   "norm": "D3",
-   "groesse": "M4 (Gewinde aus Name; Länge/Norm D3)",
+   "norm": "ISO 7380 (Normmaß aus annahmen_g5.json)",
+   "groesse": "M4 × 7,8 mm, Kopfhöhe k 2.2 mm (CAD-Hüllquader 10.00)",
    "masse_kg": 0.001281,
    "beleg": "cad:590.1/Linsenkopf_134_M4_BT-730/1",
-   "verbindung": null
+   "verbindung": null,
+   "bezeichnung": "ISO 7380 M4×7,8 (Linsenkopf)",
+   "festigkeit": "Annahme 8.8",
+   "hinweis": "D3: Norm und Maße aus normteile.py/annahmen_g5.json (Annahme Sonnet G5.4, bestätigt Opus); Festigkeit ohne Akte: Annahme (R11); Länge aus CAD kein ganzzahliger Wert (R12)"
   },
   {
    "id": "590.1/Linsenkopf_135_M4_BT-730/1",
@@ -1345,11 +1516,14 @@
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": "Stahl",
-   "norm": "D3",
-   "groesse": "M4 (Gewinde aus Name; Länge/Norm D3)",
+   "norm": "ISO 7380 (Normmaß aus annahmen_g5.json)",
+   "groesse": "M4 × 7,8 mm, Kopfhöhe k 2.2 mm (CAD-Hüllquader 10.00)",
    "masse_kg": 0.001281,
    "beleg": "cad:590.1/Linsenkopf_135_M4_BT-730/1",
-   "verbindung": null
+   "verbindung": null,
+   "bezeichnung": "ISO 7380 M4×7,8 (Linsenkopf)",
+   "festigkeit": "Annahme 8.8",
+   "hinweis": "D3: Norm und Maße aus normteile.py/annahmen_g5.json (Annahme Sonnet G5.4, bestätigt Opus); Festigkeit ohne Akte: Annahme (R11); Länge aus CAD kein ganzzahliger Wert (R12)"
   },
   {
    "id": "590.1/Linsenkopf_136_M4_BT-730/1",
@@ -1359,11 +1533,14 @@
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": "Stahl",
-   "norm": "D3",
-   "groesse": "M4 (Gewinde aus Name; Länge/Norm D3)",
+   "norm": "ISO 7380 (Normmaß aus annahmen_g5.json)",
+   "groesse": "M4 × 7,8 mm, Kopfhöhe k 2.2 mm (CAD-Hüllquader 10.00)",
    "masse_kg": 0.001281,
    "beleg": "cad:590.1/Linsenkopf_136_M4_BT-730/1",
-   "verbindung": null
+   "verbindung": null,
+   "bezeichnung": "ISO 7380 M4×7,8 (Linsenkopf)",
+   "festigkeit": "Annahme 8.8",
+   "hinweis": "D3: Norm und Maße aus normteile.py/annahmen_g5.json (Annahme Sonnet G5.4, bestätigt Opus); Festigkeit ohne Akte: Annahme (R11); Länge aus CAD kein ganzzahliger Wert (R12)"
   },
   {
    "id": "590.1/Linsenkopf_137_M4_BT-730/1",
@@ -1373,11 +1550,14 @@
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": "Stahl",
-   "norm": "D3",
-   "groesse": "M4 (Gewinde aus Name; Länge/Norm D3)",
+   "norm": "ISO 7380 (Normmaß aus annahmen_g5.json)",
+   "groesse": "M4 × 7,8 mm, Kopfhöhe k 2.2 mm (CAD-Hüllquader 10.00)",
    "masse_kg": 0.001281,
    "beleg": "cad:590.1/Linsenkopf_137_M4_BT-730/1",
-   "verbindung": null
+   "verbindung": null,
+   "bezeichnung": "ISO 7380 M4×7,8 (Linsenkopf)",
+   "festigkeit": "Annahme 8.8",
+   "hinweis": "D3: Norm und Maße aus normteile.py/annahmen_g5.json (Annahme Sonnet G5.4, bestätigt Opus); Festigkeit ohne Akte: Annahme (R11); Länge aus CAD kein ganzzahliger Wert (R12)"
   },
   {
    "id": "590.1/Linsenkopf_138_M4_BT-740/1",
@@ -1387,11 +1567,14 @@
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": "Stahl",
-   "norm": "D3",
-   "groesse": "M4 (Gewinde aus Name; Länge/Norm D3)",
+   "norm": "ISO 7380 (Normmaß aus annahmen_g5.json)",
+   "groesse": "M4 × 6,8 mm, Kopfhöhe k 2.2 mm (CAD-Hüllquader 9.00)",
    "masse_kg": 0.001183,
    "beleg": "cad:590.1/Linsenkopf_138_M4_BT-740/1",
-   "verbindung": null
+   "verbindung": null,
+   "bezeichnung": "ISO 7380 M4×6,8 (Linsenkopf)",
+   "festigkeit": "Annahme 8.8",
+   "hinweis": "D3: Norm und Maße aus normteile.py/annahmen_g5.json (Annahme Sonnet G5.4, bestätigt Opus); Festigkeit ohne Akte: Annahme (R11); Länge aus CAD kein ganzzahliger Wert (R12)"
   },
   {
    "id": "590.1/Linsenkopf_139_M4_BT-740/1",
@@ -1401,11 +1584,14 @@
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": "Stahl",
-   "norm": "D3",
-   "groesse": "M4 (Gewinde aus Name; Länge/Norm D3)",
+   "norm": "ISO 7380 (Normmaß aus annahmen_g5.json)",
+   "groesse": "M4 × 6,8 mm, Kopfhöhe k 2.2 mm (CAD-Hüllquader 9.00)",
    "masse_kg": 0.001183,
    "beleg": "cad:590.1/Linsenkopf_139_M4_BT-740/1",
-   "verbindung": null
+   "verbindung": null,
+   "bezeichnung": "ISO 7380 M4×6,8 (Linsenkopf)",
+   "festigkeit": "Annahme 8.8",
+   "hinweis": "D3: Norm und Maße aus normteile.py/annahmen_g5.json (Annahme Sonnet G5.4, bestätigt Opus); Festigkeit ohne Akte: Annahme (R11); Länge aus CAD kein ganzzahliger Wert (R12)"
   },
   {
    "id": "590.2/Kabelschuh_Plus_Box/1",
@@ -1415,12 +1601,13 @@
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": "Cu",
-   "norm": "DIN 46235 (Annahme, Maß in D3 prüfen)",
-   "groesse": "20.0 x 44.0 x 20.0 mm (Hüllquader)",
+   "norm": "DIN 46235 (Datenblatt Pfisterer M8 50 mm², A_g5_kabelschuh_m8_50_mm)",
+   "groesse": "M8, 50 mm²; CAD-Hüllquader 20 x 44 x 20 mm, CAD-Loch 8 mm; Datenblatt L 51, B 22, Hülse Ø10, Loch 8.4",
    "masse_kg": 0.084595,
    "beleg": "cad:590.2/Kabelschuh_Plus_Box/1",
    "verbindung": null,
-   "hinweis": "R2 entschieden: normteil (Opus)"
+   "hinweis": "D3: Loch Datenblatt 8,4 mm trägt M8-Bolzen; CAD-Kabelschuh kleiner als Datenblatt (R13), Variante LFP 50 mm² (ENT-100)",
+   "bezeichnung": "DIN 46235 Rohrkabelschuh M8 50 mm²"
   },
   {
    "id": "590.2/Kabelschuh_Minus_Box/1",
@@ -1430,12 +1617,13 @@
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": "Cu",
-   "norm": "DIN 46235 (Annahme, Maß in D3 prüfen)",
-   "groesse": "20.0 x 44.0 x 20.0 mm (Hüllquader)",
+   "norm": "DIN 46235 (Datenblatt Pfisterer M8 50 mm², A_g5_kabelschuh_m8_50_mm)",
+   "groesse": "M8, 50 mm²; CAD-Hüllquader 20 x 44 x 20 mm, CAD-Loch 8 mm; Datenblatt L 51, B 22, Hülse Ø10, Loch 8.4",
    "masse_kg": 0.084595,
    "beleg": "cad:590.2/Kabelschuh_Minus_Box/1",
    "verbindung": null,
-   "hinweis": "R2 entschieden: normteil (Opus)"
+   "hinweis": "D3: Loch Datenblatt 8,4 mm trägt M8-Bolzen; CAD-Kabelschuh kleiner als Datenblatt (R13), Variante LFP 50 mm² (ENT-100)",
+   "bezeichnung": "DIN 46235 Rohrkabelschuh M8 50 mm²"
   },
   {
    "id": "590.4/Schrumpfschlauch_Pyrosicherung.b__Vorladeschuetz.a/1",
@@ -1576,7 +1764,7 @@
    "id": "300.1/J1",
    "name": "J1 Stecker 12 V (VBAT, GND, KL15)",
    "art": "bauelement",
-   "eltern": "300.1/BMS_Platine/1",
+   "eltern": "PF01",
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": null,
@@ -1590,7 +1778,7 @@
    "id": "300.1/Q1",
    "name": "Q1 PMOS Verpolschutz generisch",
    "art": "bauelement",
-   "eltern": "300.1/BMS_Platine/1",
+   "eltern": "PF01",
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": null,
@@ -1604,7 +1792,7 @@
    "id": "300.1/R1",
    "name": "R1 R Gate Verpolschutz (Wert offen)",
    "art": "bauelement",
-   "eltern": "300.1/BMS_Platine/1",
+   "eltern": "PF01",
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": null,
@@ -1618,7 +1806,7 @@
    "id": "300.1/D1",
    "name": "D1 Z-Diode Gate-Schutz generisch",
    "art": "bauelement",
-   "eltern": "300.1/BMS_Platine/1",
+   "eltern": "PF01",
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": null,
@@ -1632,7 +1820,7 @@
    "id": "300.1/D2",
    "name": "D2 TVS ISO 7637-2 generisch",
    "art": "bauelement",
-   "eltern": "300.1/BMS_Platine/1",
+   "eltern": "PF01",
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": null,
@@ -1646,7 +1834,7 @@
    "id": "300.1/L1",
    "name": "L1 Drossel Eingangsfilter (Wert offen)",
    "art": "bauelement",
-   "eltern": "300.1/BMS_Platine/1",
+   "eltern": "PF01",
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": null,
@@ -1660,7 +1848,7 @@
    "id": "300.1/C1",
    "name": "C1 C Pufferung (Wert offen)",
    "art": "bauelement",
-   "eltern": "300.1/BMS_Platine/1",
+   "eltern": "PF01",
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": null,
@@ -1674,7 +1862,7 @@
    "id": "300.1/C2",
    "name": "C2 C Pufferung (Wert offen)",
    "art": "bauelement",
-   "eltern": "300.1/BMS_Platine/1",
+   "eltern": "PF01",
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": null,
@@ -1688,7 +1876,7 @@
    "id": "300.1/C3",
    "name": "C3 C Elko Pufferung (Wert offen)",
    "art": "bauelement",
-   "eltern": "300.1/BMS_Platine/1",
+   "eltern": "PF01",
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": null,
@@ -1702,7 +1890,7 @@
    "id": "300.1/C4",
    "name": "C4 C Entkopplung (Wert offen)",
    "art": "bauelement",
-   "eltern": "300.1/BMS_Platine/1",
+   "eltern": "PF01",
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": null,
@@ -1716,7 +1904,7 @@
    "id": "300.1/U1",
    "name": "U1 Systembasis-IC generisch mit Watchdog, ASIL D",
    "art": "bauelement",
-   "eltern": "300.1/BMS_Platine/1",
+   "eltern": "PF01",
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": null,
@@ -1730,7 +1918,7 @@
    "id": "300.1/R2",
    "name": "R2 R Weckeingang KL15 (Wert offen)",
    "art": "bauelement",
-   "eltern": "300.1/BMS_Platine/1",
+   "eltern": "PF01",
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": null,
@@ -1744,7 +1932,7 @@
    "id": "300.1/C5",
    "name": "C5 C Ausgang SBC (Wert offen)",
    "art": "bauelement",
-   "eltern": "300.1/BMS_Platine/1",
+   "eltern": "PF01",
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": null,
@@ -1758,7 +1946,7 @@
    "id": "300.1/C6",
    "name": "C6 C Ausgang SBC (Wert offen)",
    "art": "bauelement",
-   "eltern": "300.1/BMS_Platine/1",
+   "eltern": "PF01",
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": null,
@@ -1772,7 +1960,7 @@
    "id": "300.1/C7",
    "name": "C7 C Entkopplung (Wert offen)",
    "art": "bauelement",
-   "eltern": "300.1/BMS_Platine/1",
+   "eltern": "PF01",
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": null,
@@ -1786,7 +1974,7 @@
    "id": "300.1/U2",
    "name": "U2 Mikrocontroller generisch ASIL D Lockstep LQFP-144",
    "art": "bauelement",
-   "eltern": "300.1/BMS_Platine/1",
+   "eltern": "PF02",
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": null,
@@ -1800,7 +1988,7 @@
    "id": "300.1/C8",
    "name": "C8 C Entkopplung (Wert offen)",
    "art": "bauelement",
-   "eltern": "300.1/BMS_Platine/1",
+   "eltern": "PF03",
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": null,
@@ -1814,7 +2002,7 @@
    "id": "300.1/C9",
    "name": "C9 C Entkopplung (Wert offen)",
    "art": "bauelement",
-   "eltern": "300.1/BMS_Platine/1",
+   "eltern": "PF03",
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": null,
@@ -1828,7 +2016,7 @@
    "id": "300.1/C10",
    "name": "C10 C Entkopplung (Wert offen)",
    "art": "bauelement",
-   "eltern": "300.1/BMS_Platine/1",
+   "eltern": "PF03",
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": null,
@@ -1842,7 +2030,7 @@
    "id": "300.1/C11",
    "name": "C11 C Entkopplung (Wert offen)",
    "art": "bauelement",
-   "eltern": "300.1/BMS_Platine/1",
+   "eltern": "PF03",
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": null,
@@ -1856,7 +2044,7 @@
    "id": "300.1/C12",
    "name": "C12 C Entkopplung (Wert offen)",
    "art": "bauelement",
-   "eltern": "300.1/BMS_Platine/1",
+   "eltern": "PF03",
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": null,
@@ -1870,7 +2058,7 @@
    "id": "300.1/C13",
    "name": "C13 C Entkopplung (Wert offen)",
    "art": "bauelement",
-   "eltern": "300.1/BMS_Platine/1",
+   "eltern": "PF03",
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": null,
@@ -1884,7 +2072,7 @@
    "id": "300.1/C14",
    "name": "C14 C Entkopplung (Wert offen)",
    "art": "bauelement",
-   "eltern": "300.1/BMS_Platine/1",
+   "eltern": "PF03",
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": null,
@@ -1898,7 +2086,7 @@
    "id": "300.1/C15",
    "name": "C15 C Entkopplung (Wert offen)",
    "art": "bauelement",
-   "eltern": "300.1/BMS_Platine/1",
+   "eltern": "PF03",
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": null,
@@ -1912,7 +2100,7 @@
    "id": "300.1/C16",
    "name": "C16 C Entkopplung (Wert offen)",
    "art": "bauelement",
-   "eltern": "300.1/BMS_Platine/1",
+   "eltern": "PF03",
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": null,
@@ -1926,7 +2114,7 @@
    "id": "300.1/C17",
    "name": "C17 C Entkopplung (Wert offen)",
    "art": "bauelement",
-   "eltern": "300.1/BMS_Platine/1",
+   "eltern": "PF03",
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": null,
@@ -1940,7 +2128,7 @@
    "id": "300.1/C18",
    "name": "C18 C Entkopplung analog (Wert offen)",
    "art": "bauelement",
-   "eltern": "300.1/BMS_Platine/1",
+   "eltern": "PF03",
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": null,
@@ -1954,7 +2142,7 @@
    "id": "300.1/C19",
    "name": "C19 C Entkopplung analog (Wert offen)",
    "art": "bauelement",
-   "eltern": "300.1/BMS_Platine/1",
+   "eltern": "PF03",
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": null,
@@ -1968,7 +2156,7 @@
    "id": "300.1/C20",
    "name": "C20 C Entkopplung analog (Wert offen)",
    "art": "bauelement",
-   "eltern": "300.1/BMS_Platine/1",
+   "eltern": "PF03",
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": null,
@@ -1982,7 +2170,7 @@
    "id": "300.1/C21",
    "name": "C21 C Puffer Rechner (Wert offen)",
    "art": "bauelement",
-   "eltern": "300.1/BMS_Platine/1",
+   "eltern": "PF03",
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": null,
@@ -1996,7 +2184,7 @@
    "id": "300.1/C22",
    "name": "C22 C Puffer Rechner (Wert offen)",
    "art": "bauelement",
-   "eltern": "300.1/BMS_Platine/1",
+   "eltern": "PF03",
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": null,
@@ -2010,7 +2198,7 @@
    "id": "300.1/C23",
    "name": "C23 C Reset (Wert offen)",
    "art": "bauelement",
-   "eltern": "300.1/BMS_Platine/1",
+   "eltern": "PF03",
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": null,
@@ -2024,7 +2212,7 @@
    "id": "300.1/Y1",
    "name": "Y1 Quarz Rechner (Wert offen)",
    "art": "bauelement",
-   "eltern": "300.1/BMS_Platine/1",
+   "eltern": "PF02",
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": null,
@@ -2038,7 +2226,7 @@
    "id": "300.1/C24",
    "name": "C24 C Quarz (Wert offen)",
    "art": "bauelement",
-   "eltern": "300.1/BMS_Platine/1",
+   "eltern": "PF02",
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": null,
@@ -2052,7 +2240,7 @@
    "id": "300.1/C25",
    "name": "C25 C Quarz (Wert offen)",
    "art": "bauelement",
-   "eltern": "300.1/BMS_Platine/1",
+   "eltern": "PF02",
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": null,
@@ -2066,7 +2254,7 @@
    "id": "300.1/J2",
    "name": "J2 Debug-Stecker SWD",
    "art": "bauelement",
-   "eltern": "300.1/BMS_Platine/1",
+   "eltern": "PF02",
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": null,
@@ -2080,7 +2268,7 @@
    "id": "300.1/D3",
    "name": "D3 LED Status",
    "art": "bauelement",
-   "eltern": "300.1/BMS_Platine/1",
+   "eltern": "PF02",
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": null,
@@ -2094,7 +2282,7 @@
    "id": "300.1/R3",
    "name": "R3 R LED (Wert offen)",
    "art": "bauelement",
-   "eltern": "300.1/BMS_Platine/1",
+   "eltern": "PF02",
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": null,
@@ -2108,7 +2296,7 @@
    "id": "300.1/D4",
    "name": "D4 LED Status",
    "art": "bauelement",
-   "eltern": "300.1/BMS_Platine/1",
+   "eltern": "PF02",
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": null,
@@ -2122,7 +2310,7 @@
    "id": "300.1/R4",
    "name": "R4 R LED (Wert offen)",
    "art": "bauelement",
-   "eltern": "300.1/BMS_Platine/1",
+   "eltern": "PF02",
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": null,
@@ -2136,7 +2324,7 @@
    "id": "300.1/D5",
    "name": "D5 LED Status",
    "art": "bauelement",
-   "eltern": "300.1/BMS_Platine/1",
+   "eltern": "PF02",
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": null,
@@ -2150,7 +2338,7 @@
    "id": "300.1/R5",
    "name": "R5 R LED (Wert offen)",
    "art": "bauelement",
-   "eltern": "300.1/BMS_Platine/1",
+   "eltern": "PF02",
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": null,
@@ -2164,7 +2352,7 @@
    "id": "300.1/R6",
    "name": "R6 NTC Platinentemperatur (extern bestückt, Wert offen)",
    "art": "bauelement",
-   "eltern": "300.1/BMS_Platine/1",
+   "eltern": "PF02",
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": null,
@@ -2178,7 +2366,7 @@
    "id": "300.1/R7",
    "name": "R7 R Pull-up NTC (Wert offen)",
    "art": "bauelement",
-   "eltern": "300.1/BMS_Platine/1",
+   "eltern": "PF02",
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": null,
@@ -2192,7 +2380,7 @@
    "id": "300.1/U3",
    "name": "U3 CAN-FD-Transceiver Fahrzeug",
    "art": "bauelement",
-   "eltern": "300.1/BMS_Platine/1",
+   "eltern": "PF04",
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": null,
@@ -2206,7 +2394,7 @@
    "id": "300.1/R8",
    "name": "R8 R Standby (Wert offen)",
    "art": "bauelement",
-   "eltern": "300.1/BMS_Platine/1",
+   "eltern": "PF04",
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": null,
@@ -2220,7 +2408,7 @@
    "id": "300.1/L2",
    "name": "L2 Gleichtaktdrossel CAN",
    "art": "bauelement",
-   "eltern": "300.1/BMS_Platine/1",
+   "eltern": "PF04",
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": null,
@@ -2234,7 +2422,7 @@
    "id": "300.1/R9",
    "name": "R9 R Terminierung geteilt (Wert offen)",
    "art": "bauelement",
-   "eltern": "300.1/BMS_Platine/1",
+   "eltern": "PF04",
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": null,
@@ -2248,7 +2436,7 @@
    "id": "300.1/R10",
    "name": "R10 R Terminierung geteilt (Wert offen)",
    "art": "bauelement",
-   "eltern": "300.1/BMS_Platine/1",
+   "eltern": "PF04",
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": null,
@@ -2262,7 +2450,7 @@
    "id": "300.1/C26",
    "name": "C26 C Terminierung (Wert offen)",
    "art": "bauelement",
-   "eltern": "300.1/BMS_Platine/1",
+   "eltern": "PF04",
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": null,
@@ -2276,7 +2464,7 @@
    "id": "300.1/D6",
    "name": "D6 ESD-Diode CAN",
    "art": "bauelement",
-   "eltern": "300.1/BMS_Platine/1",
+   "eltern": "PF04",
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": null,
@@ -2290,7 +2478,7 @@
    "id": "300.1/D7",
    "name": "D7 ESD-Diode CAN",
    "art": "bauelement",
-   "eltern": "300.1/BMS_Platine/1",
+   "eltern": "PF04",
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": null,
@@ -2304,7 +2492,7 @@
    "id": "300.1/C27",
    "name": "C27 C Entkopplung (Wert offen)",
    "art": "bauelement",
-   "eltern": "300.1/BMS_Platine/1",
+   "eltern": "PF04",
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": null,
@@ -2318,7 +2506,7 @@
    "id": "300.1/C28",
    "name": "C28 C Entkopplung (Wert offen)",
    "art": "bauelement",
-   "eltern": "300.1/BMS_Platine/1",
+   "eltern": "PF04",
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": null,
@@ -2332,7 +2520,7 @@
    "id": "300.1/J3",
    "name": "J3 Stecker CAN Fahrzeug (CANH, CANL, GND)",
    "art": "bauelement",
-   "eltern": "300.1/BMS_Platine/1",
+   "eltern": "PF04",
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": null,
@@ -2346,7 +2534,7 @@
    "id": "300.1/U4",
    "name": "U4 CAN-FD-Transceiver Laden",
    "art": "bauelement",
-   "eltern": "300.1/BMS_Platine/1",
+   "eltern": "PF05",
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": null,
@@ -2360,7 +2548,7 @@
    "id": "300.1/R11",
    "name": "R11 R Standby (Wert offen)",
    "art": "bauelement",
-   "eltern": "300.1/BMS_Platine/1",
+   "eltern": "PF05",
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": null,
@@ -2374,7 +2562,7 @@
    "id": "300.1/L3",
    "name": "L3 Gleichtaktdrossel CAN",
    "art": "bauelement",
-   "eltern": "300.1/BMS_Platine/1",
+   "eltern": "PF05",
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": null,
@@ -2388,7 +2576,7 @@
    "id": "300.1/R12",
    "name": "R12 R Terminierung geteilt (Wert offen)",
    "art": "bauelement",
-   "eltern": "300.1/BMS_Platine/1",
+   "eltern": "PF05",
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": null,
@@ -2402,7 +2590,7 @@
    "id": "300.1/R13",
    "name": "R13 R Terminierung geteilt (Wert offen)",
    "art": "bauelement",
-   "eltern": "300.1/BMS_Platine/1",
+   "eltern": "PF05",
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": null,
@@ -2416,7 +2604,7 @@
    "id": "300.1/C29",
    "name": "C29 C Terminierung (Wert offen)",
    "art": "bauelement",
-   "eltern": "300.1/BMS_Platine/1",
+   "eltern": "PF05",
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": null,
@@ -2430,7 +2618,7 @@
    "id": "300.1/D8",
    "name": "D8 ESD-Diode CAN",
    "art": "bauelement",
-   "eltern": "300.1/BMS_Platine/1",
+   "eltern": "PF05",
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": null,
@@ -2444,7 +2632,7 @@
    "id": "300.1/D9",
    "name": "D9 ESD-Diode CAN",
    "art": "bauelement",
-   "eltern": "300.1/BMS_Platine/1",
+   "eltern": "PF05",
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": null,
@@ -2458,7 +2646,7 @@
    "id": "300.1/C30",
    "name": "C30 C Entkopplung (Wert offen)",
    "art": "bauelement",
-   "eltern": "300.1/BMS_Platine/1",
+   "eltern": "PF05",
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": null,
@@ -2472,7 +2660,7 @@
    "id": "300.1/C31",
    "name": "C31 C Entkopplung (Wert offen)",
    "art": "bauelement",
-   "eltern": "300.1/BMS_Platine/1",
+   "eltern": "PF05",
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": null,
@@ -2486,7 +2674,7 @@
    "id": "300.1/J4",
    "name": "J4 Stecker CAN Laden (CANH, CANL, GND)",
    "art": "bauelement",
-   "eltern": "300.1/BMS_Platine/1",
+   "eltern": "PF05",
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": null,
@@ -2500,7 +2688,7 @@
    "id": "300.1/U5",
    "name": "U5 UND-Gatter 4fach (Hardware-UND Sekundärpfad, FSR-06)",
    "art": "bauelement",
-   "eltern": "300.1/BMS_Platine/1",
+   "eltern": "PF06",
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": null,
@@ -2514,7 +2702,7 @@
    "id": "300.1/U6",
    "name": "U6 UND-Gatter 4fach (Hardware-UND Sekundärpfad, FSR-06)",
    "art": "bauelement",
-   "eltern": "300.1/BMS_Platine/1",
+   "eltern": "PF08",
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": null,
@@ -2528,7 +2716,7 @@
    "id": "300.1/C32",
    "name": "C32 C Entkopplung (Wert offen)",
    "art": "bauelement",
-   "eltern": "300.1/BMS_Platine/1",
+   "eltern": "PF06",
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": null,
@@ -2542,7 +2730,7 @@
    "id": "300.1/C33",
    "name": "C33 C Entkopplung (Wert offen)",
    "art": "bauelement",
-   "eltern": "300.1/BMS_Platine/1",
+   "eltern": "PF08",
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": null,
@@ -2556,7 +2744,7 @@
    "id": "300.1/U7",
    "name": "U7 High-Side-Schalter generisch, Schütz P",
    "art": "bauelement",
-   "eltern": "300.1/BMS_Platine/1",
+   "eltern": "PF06",
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": null,
@@ -2570,7 +2758,7 @@
    "id": "300.1/R14",
    "name": "R14 R Pull-down Eingang (Wert offen)",
    "art": "bauelement",
-   "eltern": "300.1/BMS_Platine/1",
+   "eltern": "PF06",
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": null,
@@ -2584,7 +2772,7 @@
    "id": "300.1/Q2",
    "name": "Q2 NMOS Low-Side, Schütz P",
    "art": "bauelement",
-   "eltern": "300.1/BMS_Platine/1",
+   "eltern": "PF06",
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": null,
@@ -2598,7 +2786,7 @@
    "id": "300.1/R15",
    "name": "R15 R Gate (Wert offen)",
    "art": "bauelement",
-   "eltern": "300.1/BMS_Platine/1",
+   "eltern": "PF06",
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": null,
@@ -2612,7 +2800,7 @@
    "id": "300.1/R16",
    "name": "R16 R Gate-Pull-down (Wert offen)",
    "art": "bauelement",
-   "eltern": "300.1/BMS_Platine/1",
+   "eltern": "PF06",
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": null,
@@ -2626,7 +2814,7 @@
    "id": "300.1/R17",
    "name": "R17 R Messwiderstand Spulenstrom (Wert offen)",
    "art": "bauelement",
-   "eltern": "300.1/BMS_Platine/1",
+   "eltern": "PF06",
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": null,
@@ -2640,7 +2828,7 @@
    "id": "300.1/R18",
    "name": "R18 R Filter Strommessung (Wert offen)",
    "art": "bauelement",
-   "eltern": "300.1/BMS_Platine/1",
+   "eltern": "PF06",
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": null,
@@ -2654,7 +2842,7 @@
    "id": "300.1/C34",
    "name": "C34 C Filter Strommessung (Wert offen)",
    "art": "bauelement",
-   "eltern": "300.1/BMS_Platine/1",
+   "eltern": "PF06",
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": null,
@@ -2668,7 +2856,7 @@
    "id": "300.1/D10",
    "name": "D10 Diode Löschpfad in Reihe zur Z-Diode",
    "art": "bauelement",
-   "eltern": "300.1/BMS_Platine/1",
+   "eltern": "PF06",
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": null,
@@ -2682,7 +2870,7 @@
    "id": "300.1/D11",
    "name": "D11 Z-Diode Löschung 36 V generisch (ENT-199)",
    "art": "bauelement",
-   "eltern": "300.1/BMS_Platine/1",
+   "eltern": "PF06",
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": null,
@@ -2696,7 +2884,7 @@
    "id": "300.1/D12",
    "name": "D12 Diode PWM-Freilauf GND -> HS-Ende der Spule (ENT-198/199)",
    "art": "bauelement",
-   "eltern": "300.1/BMS_Platine/1",
+   "eltern": "PF06",
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": null,
@@ -2710,7 +2898,7 @@
    "id": "300.1/J5",
    "name": "J5 Stecker Spule Schütz P (BT-715)",
    "art": "bauelement",
-   "eltern": "300.1/BMS_Platine/1",
+   "eltern": "PF06",
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": null,
@@ -2724,7 +2912,7 @@
    "id": "300.1/U8",
    "name": "U8 High-Side-Schalter generisch, Schütz M",
    "art": "bauelement",
-   "eltern": "300.1/BMS_Platine/1",
+   "eltern": "PF07",
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": null,
@@ -2738,7 +2926,7 @@
    "id": "300.1/R19",
    "name": "R19 R Pull-down Eingang (Wert offen)",
    "art": "bauelement",
-   "eltern": "300.1/BMS_Platine/1",
+   "eltern": "PF07",
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": null,
@@ -2752,7 +2940,7 @@
    "id": "300.1/Q3",
    "name": "Q3 NMOS Low-Side, Schütz M",
    "art": "bauelement",
-   "eltern": "300.1/BMS_Platine/1",
+   "eltern": "PF07",
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": null,
@@ -2766,7 +2954,7 @@
    "id": "300.1/R20",
    "name": "R20 R Gate (Wert offen)",
    "art": "bauelement",
-   "eltern": "300.1/BMS_Platine/1",
+   "eltern": "PF07",
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": null,
@@ -2780,7 +2968,7 @@
    "id": "300.1/R21",
    "name": "R21 R Gate-Pull-down (Wert offen)",
    "art": "bauelement",
-   "eltern": "300.1/BMS_Platine/1",
+   "eltern": "PF07",
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": null,
@@ -2794,7 +2982,7 @@
    "id": "300.1/R22",
    "name": "R22 R Messwiderstand Spulenstrom (Wert offen)",
    "art": "bauelement",
-   "eltern": "300.1/BMS_Platine/1",
+   "eltern": "PF07",
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": null,
@@ -2808,7 +2996,7 @@
    "id": "300.1/R23",
    "name": "R23 R Filter Strommessung (Wert offen)",
    "art": "bauelement",
-   "eltern": "300.1/BMS_Platine/1",
+   "eltern": "PF07",
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": null,
@@ -2822,7 +3010,7 @@
    "id": "300.1/C35",
    "name": "C35 C Filter Strommessung (Wert offen)",
    "art": "bauelement",
-   "eltern": "300.1/BMS_Platine/1",
+   "eltern": "PF07",
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": null,
@@ -2836,7 +3024,7 @@
    "id": "300.1/D13",
    "name": "D13 Diode Löschpfad in Reihe zur Z-Diode",
    "art": "bauelement",
-   "eltern": "300.1/BMS_Platine/1",
+   "eltern": "PF07",
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": null,
@@ -2850,7 +3038,7 @@
    "id": "300.1/D14",
    "name": "D14 Z-Diode Löschung 36 V generisch (ENT-199)",
    "art": "bauelement",
-   "eltern": "300.1/BMS_Platine/1",
+   "eltern": "PF07",
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": null,
@@ -2864,7 +3052,7 @@
    "id": "300.1/D15",
    "name": "D15 Diode PWM-Freilauf GND -> HS-Ende der Spule (ENT-198/199)",
    "art": "bauelement",
-   "eltern": "300.1/BMS_Platine/1",
+   "eltern": "PF07",
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": null,
@@ -2878,7 +3066,7 @@
    "id": "300.1/J6",
    "name": "J6 Stecker Spule Schütz M (BT-715)",
    "art": "bauelement",
-   "eltern": "300.1/BMS_Platine/1",
+   "eltern": "PF07",
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": null,
@@ -2892,7 +3080,7 @@
    "id": "300.1/U9",
    "name": "U9 High-Side-Schalter generisch, Schütz V",
    "art": "bauelement",
-   "eltern": "300.1/BMS_Platine/1",
+   "eltern": "PF08",
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": null,
@@ -2906,7 +3094,7 @@
    "id": "300.1/R24",
    "name": "R24 R Pull-down Eingang (Wert offen)",
    "art": "bauelement",
-   "eltern": "300.1/BMS_Platine/1",
+   "eltern": "PF08",
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": null,
@@ -2920,7 +3108,7 @@
    "id": "300.1/Q4",
    "name": "Q4 NMOS Low-Side, Schütz V",
    "art": "bauelement",
-   "eltern": "300.1/BMS_Platine/1",
+   "eltern": "PF08",
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": null,
@@ -2934,7 +3122,7 @@
    "id": "300.1/R25",
    "name": "R25 R Gate (Wert offen)",
    "art": "bauelement",
-   "eltern": "300.1/BMS_Platine/1",
+   "eltern": "PF08",
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": null,
@@ -2948,7 +3136,7 @@
    "id": "300.1/R26",
    "name": "R26 R Gate-Pull-down (Wert offen)",
    "art": "bauelement",
-   "eltern": "300.1/BMS_Platine/1",
+   "eltern": "PF08",
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": null,
@@ -2962,7 +3150,7 @@
    "id": "300.1/R27",
    "name": "R27 R Messwiderstand Spulenstrom (Wert offen)",
    "art": "bauelement",
-   "eltern": "300.1/BMS_Platine/1",
+   "eltern": "PF08",
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": null,
@@ -2976,7 +3164,7 @@
    "id": "300.1/R28",
    "name": "R28 R Filter Strommessung (Wert offen)",
    "art": "bauelement",
-   "eltern": "300.1/BMS_Platine/1",
+   "eltern": "PF08",
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": null,
@@ -2990,7 +3178,7 @@
    "id": "300.1/C36",
    "name": "C36 C Filter Strommessung (Wert offen)",
    "art": "bauelement",
-   "eltern": "300.1/BMS_Platine/1",
+   "eltern": "PF08",
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": null,
@@ -3004,7 +3192,7 @@
    "id": "300.1/D16",
    "name": "D16 Diode Löschpfad in Reihe zur Z-Diode",
    "art": "bauelement",
-   "eltern": "300.1/BMS_Platine/1",
+   "eltern": "PF08",
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": null,
@@ -3018,7 +3206,7 @@
    "id": "300.1/D17",
    "name": "D17 Z-Diode Löschung 36 V generisch (ENT-199)",
    "art": "bauelement",
-   "eltern": "300.1/BMS_Platine/1",
+   "eltern": "PF08",
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": null,
@@ -3032,7 +3220,7 @@
    "id": "300.1/D18",
    "name": "D18 Diode PWM-Freilauf GND -> HS-Ende der Spule (ENT-198/199)",
    "art": "bauelement",
-   "eltern": "300.1/BMS_Platine/1",
+   "eltern": "PF08",
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": null,
@@ -3046,7 +3234,7 @@
    "id": "300.1/J7",
    "name": "J7 Stecker Spule Schütz V (BT-715)",
    "art": "bauelement",
-   "eltern": "300.1/BMS_Platine/1",
+   "eltern": "PF08",
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": null,
@@ -3060,7 +3248,7 @@
    "id": "300.1/J8",
    "name": "J8 Stecker Shunt (BT-340, HV-Seite): Shunt+, Shunt-, HV_VDD, HV_GND",
    "art": "bauelement",
-   "eltern": "300.1/BMS_Platine/1",
+   "eltern": "PF11",
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": null,
@@ -3074,7 +3262,7 @@
    "id": "300.1/R29",
    "name": "R29 R Eingangsfilter Shunt (Wert offen)",
    "art": "bauelement",
-   "eltern": "300.1/BMS_Platine/1",
+   "eltern": "PF11",
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": null,
@@ -3088,7 +3276,7 @@
    "id": "300.1/R30",
    "name": "R30 R Eingangsfilter Shunt (Wert offen)",
    "art": "bauelement",
-   "eltern": "300.1/BMS_Platine/1",
+   "eltern": "PF11",
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": null,
@@ -3102,7 +3290,7 @@
    "id": "300.1/C37",
    "name": "C37 C Differenzfilter Shunt (Wert offen)",
    "art": "bauelement",
-   "eltern": "300.1/BMS_Platine/1",
+   "eltern": "PF11",
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": null,
@@ -3116,7 +3304,7 @@
    "id": "300.1/C38",
    "name": "C38 C Filter nach HV_GND (Wert offen)",
    "art": "bauelement",
-   "eltern": "300.1/BMS_Platine/1",
+   "eltern": "PF11",
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": null,
@@ -3130,7 +3318,7 @@
    "id": "300.1/C39",
    "name": "C39 C Filter nach HV_GND (Wert offen)",
    "art": "bauelement",
-   "eltern": "300.1/BMS_Platine/1",
+   "eltern": "PF11",
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": null,
@@ -3144,7 +3332,7 @@
    "id": "300.1/U10",
    "name": "U10 Shunt-ADC generisch (Sigma-Delta, HV-Seite)",
    "art": "bauelement",
-   "eltern": "300.1/BMS_Platine/1",
+   "eltern": "PF11",
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": null,
@@ -3158,7 +3346,7 @@
    "id": "300.1/C40",
    "name": "C40 C Entkopplung HV (Wert offen)",
    "art": "bauelement",
-   "eltern": "300.1/BMS_Platine/1",
+   "eltern": "PF11",
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": null,
@@ -3172,7 +3360,7 @@
    "id": "300.1/C41",
    "name": "C41 C Entkopplung HV (Wert offen)",
    "art": "bauelement",
-   "eltern": "300.1/BMS_Platine/1",
+   "eltern": "PF11",
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": null,
@@ -3186,7 +3374,7 @@
    "id": "300.1/U11",
    "name": "U11 Shunt-ADC-Isolator: digitaler Isolator, verstärkt (HV/NV)",
    "art": "bauelement",
-   "eltern": "300.1/BMS_Platine/1",
+   "eltern": "PF11",
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": null,
@@ -3200,7 +3388,7 @@
    "id": "300.1/C42",
    "name": "C42 C Entkopplung HV (Wert offen)",
    "art": "bauelement",
-   "eltern": "300.1/BMS_Platine/1",
+   "eltern": "PF11",
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": null,
@@ -3214,7 +3402,7 @@
    "id": "300.1/C43",
    "name": "C43 C Entkopplung NV (Wert offen)",
    "art": "bauelement",
-   "eltern": "300.1/BMS_Platine/1",
+   "eltern": "PF11",
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": null,
@@ -3228,7 +3416,7 @@
    "id": "300.1/J9",
    "name": "J9 Stecker Sekundärpfad der CMUs (ABSCHALT, HV_GND, HV_VDD)",
    "art": "bauelement",
-   "eltern": "300.1/BMS_Platine/1",
+   "eltern": "PF10",
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": null,
@@ -3242,7 +3430,7 @@
    "id": "300.1/U12",
    "name": "U12 Isolator Sekundärpfad: digitaler Isolator, verstärkt (HV/NV)",
    "art": "bauelement",
-   "eltern": "300.1/BMS_Platine/1",
+   "eltern": "PF10",
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": null,
@@ -3256,7 +3444,7 @@
    "id": "300.1/R31",
    "name": "R31 R Eingang Sekundärpfad HV (Wert offen)",
    "art": "bauelement",
-   "eltern": "300.1/BMS_Platine/1",
+   "eltern": "PF10",
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": null,
@@ -3270,7 +3458,7 @@
    "id": "300.1/C44",
    "name": "C44 C Entkopplung HV (Wert offen)",
    "art": "bauelement",
-   "eltern": "300.1/BMS_Platine/1",
+   "eltern": "PF10",
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": null,
@@ -3284,7 +3472,7 @@
    "id": "300.1/C45",
    "name": "C45 C Entkopplung NV (Wert offen)",
    "art": "bauelement",
-   "eltern": "300.1/BMS_Platine/1",
+   "eltern": "PF10",
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": null,
@@ -3298,7 +3486,7 @@
    "id": "300.1/R32",
    "name": "R32 R Pull-down SEK_OK (Wert offen)",
    "art": "bauelement",
-   "eltern": "300.1/BMS_Platine/1",
+   "eltern": "PF10",
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": null,
@@ -3312,7 +3500,7 @@
    "id": "300.1/U13",
    "name": "U13 Daisy-Chain-Master generisch (BT-322-Gegenstück)",
    "art": "bauelement",
-   "eltern": "300.1/BMS_Platine/1",
+   "eltern": "PF09",
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": null,
@@ -3326,7 +3514,7 @@
    "id": "300.1/C46",
    "name": "C46 C Entkopplung (Wert offen)",
    "art": "bauelement",
-   "eltern": "300.1/BMS_Platine/1",
+   "eltern": "PF09",
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": null,
@@ -3340,7 +3528,7 @@
    "id": "300.1/T1",
    "name": "T1 Übertrager verstärkte Isolation zur ersten CMU (Senden)",
    "art": "bauelement",
-   "eltern": "300.1/BMS_Platine/1",
+   "eltern": "PF09",
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": null,
@@ -3354,7 +3542,7 @@
    "id": "300.1/J10",
    "name": "J10 Daisy-Chain-Stecker Ausgang zur ersten CMU",
    "art": "bauelement",
-   "eltern": "300.1/BMS_Platine/1",
+   "eltern": "PF09",
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": null,
@@ -3368,7 +3556,7 @@
    "id": "300.1/D19",
    "name": "D19 TVS Daisy-Chain (analog E3 N2)",
    "art": "bauelement",
-   "eltern": "300.1/BMS_Platine/1",
+   "eltern": "PF09",
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": null,
@@ -3382,7 +3570,7 @@
    "id": "300.1/R33",
    "name": "R33 R Abschluss Daisy-Chain (Wert offen)",
    "art": "bauelement",
-   "eltern": "300.1/BMS_Platine/1",
+   "eltern": "PF09",
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": null,
@@ -3396,7 +3584,7 @@
    "id": "300.1/T2",
    "name": "T2 Übertrager verstärkte Isolation zur ersten CMU (Empfang)",
    "art": "bauelement",
-   "eltern": "300.1/BMS_Platine/1",
+   "eltern": "PF09",
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": null,
@@ -3410,7 +3598,7 @@
    "id": "300.1/J11",
    "name": "J11 Daisy-Chain-Stecker Eingang zur ersten CMU",
    "art": "bauelement",
-   "eltern": "300.1/BMS_Platine/1",
+   "eltern": "PF09",
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": null,
@@ -3424,7 +3612,7 @@
    "id": "300.1/D20",
    "name": "D20 TVS Daisy-Chain (analog E3 N2)",
    "art": "bauelement",
-   "eltern": "300.1/BMS_Platine/1",
+   "eltern": "PF09",
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": null,
@@ -3438,7 +3626,7 @@
    "id": "300.1/R34",
    "name": "R34 R Abschluss Daisy-Chain (Wert offen)",
    "art": "bauelement",
-   "eltern": "300.1/BMS_Platine/1",
+   "eltern": "PF09",
    "menge": 1,
    "einheit": "Stk",
    "werkstoff": null,
@@ -3466,7 +3654,8 @@
     "verbindet": [
      "700.1/Schaltbox_Wanne/1",
      "700.1b/Schaltbox_Deckel/1"
-    ]
+    ],
+    "anzugsmoment": "offen (R16)"
    }
   },
   {
@@ -3487,7 +3676,8 @@
     "verbindet": [
      "700.1/Schaltbox_Wanne/1",
      "700.1b/Schaltbox_Deckel/1"
-    ]
+    ],
+    "anzugsmoment": "offen (R16)"
    }
   },
   {
@@ -3508,7 +3698,8 @@
     "verbindet": [
      "700.1/Schaltbox_Wanne/1",
      "700.1b/Schaltbox_Deckel/1"
-    ]
+    ],
+    "anzugsmoment": "offen (R16)"
    }
   },
   {
@@ -3529,7 +3720,8 @@
     "verbindet": [
      "700.1/Schaltbox_Wanne/1",
      "700.1b/Schaltbox_Deckel/1"
-    ]
+    ],
+    "anzugsmoment": "offen (R16)"
    }
   },
   {
@@ -3550,7 +3742,8 @@
     "verbindet": [
      "700.1/Schaltbox_Wanne/1",
      "700.1b/Schaltbox_Deckel/1"
-    ]
+    ],
+    "anzugsmoment": "offen (R16)"
    }
   },
   {
@@ -3571,7 +3764,8 @@
     "verbindet": [
      "700.1/Schaltbox_Wanne/1",
      "700.1b/Schaltbox_Deckel/1"
-    ]
+    ],
+    "anzugsmoment": "offen (R16)"
    }
   },
   {
@@ -3592,7 +3786,8 @@
     "verbindet": [
      "700.1/Schaltbox_Wanne/1",
      "700.1b/Schaltbox_Deckel/1"
-    ]
+    ],
+    "anzugsmoment": "offen (R16)"
    }
   },
   {
@@ -3613,7 +3808,8 @@
     "verbindet": [
      "700.1/Schaltbox_Wanne/1",
      "700.1b/Schaltbox_Deckel/1"
-    ]
+    ],
+    "anzugsmoment": "offen (R16)"
    }
   },
   {
@@ -3634,7 +3830,8 @@
     "verbindet": [
      "700.1/Schaltbox_Wanne/1",
      "700.1b/Schaltbox_Deckel/1"
-    ]
+    ],
+    "anzugsmoment": "offen (R16)"
    }
   },
   {
@@ -3655,7 +3852,8 @@
     "verbindet": [
      "700.1/Schaltbox_Wanne/1",
      "700.1b/Schaltbox_Deckel/1"
-    ]
+    ],
+    "anzugsmoment": "offen (R16)"
    }
   },
   {
@@ -3676,7 +3874,8 @@
     "verbindet": [
      "700.1/Schaltbox_Wanne/1",
      "700.1b/Schaltbox_Deckel/1"
-    ]
+    ],
+    "anzugsmoment": "offen (R16)"
    }
   },
   {
@@ -3697,7 +3896,8 @@
     "verbindet": [
      "700.1/Schaltbox_Wanne/1",
      "700.1b/Schaltbox_Deckel/1"
-    ]
+    ],
+    "anzugsmoment": "offen (R16)"
    }
   },
   {
@@ -3718,7 +3918,8 @@
     "verbindet": [
      "700.1/Schaltbox_Wanne/1",
      "700.1b/Schaltbox_Deckel/1"
-    ]
+    ],
+    "anzugsmoment": "offen (R16)"
    }
   },
   {
@@ -3739,7 +3940,8 @@
     "verbindet": [
      "700.1/Schaltbox_Wanne/1",
      "700.1b/Schaltbox_Deckel/1"
-    ]
+    ],
+    "anzugsmoment": "offen (R16)"
    }
   },
   {
@@ -3760,7 +3962,8 @@
     "verbindet": [
      "700.1/Schaltbox_Wanne/1",
      "700.1b/Schaltbox_Deckel/1"
-    ]
+    ],
+    "anzugsmoment": "offen (R16)"
    }
   },
   {
@@ -3781,7 +3984,8 @@
     "verbindet": [
      "700.1/Schaltbox_Wanne/1",
      "700.1b/Schaltbox_Deckel/1"
-    ]
+    ],
+    "anzugsmoment": "offen (R16)"
    }
   },
   {
@@ -3802,7 +4006,8 @@
     "verbindet": [
      "700.1/Schaltbox_Wanne/1",
      "700.1b/Schaltbox_Deckel/1"
-    ]
+    ],
+    "anzugsmoment": "offen (R16)"
    }
   },
   {
@@ -3823,7 +4028,8 @@
     "verbindet": [
      "700.1/Schaltbox_Wanne/1",
      "700.1b/Schaltbox_Deckel/1"
-    ]
+    ],
+    "anzugsmoment": "offen (R16)"
    }
   },
   {
@@ -3844,7 +4050,8 @@
     "verbindet": [
      "700.1/Schaltbox_Wanne/1",
      "700.1b/Schaltbox_Deckel/1"
-    ]
+    ],
+    "anzugsmoment": "offen (R16)"
    }
   },
   {
@@ -3865,7 +4072,8 @@
     "verbindet": [
      "700.1/Schaltbox_Wanne/1",
      "700.1b/Schaltbox_Deckel/1"
-    ]
+    ],
+    "anzugsmoment": "offen (R16)"
    }
   },
   {
@@ -3886,7 +4094,8 @@
     "verbindet": [
      "700.1/Schaltbox_Wanne/1",
      "700.1b/Schaltbox_Deckel/1"
-    ]
+    ],
+    "anzugsmoment": "offen (R16)"
    }
   },
   {
@@ -3907,7 +4116,8 @@
     "verbindet": [
      "700.1/Schaltbox_Wanne/1",
      "700.1b/Schaltbox_Deckel/1"
-    ]
+    ],
+    "anzugsmoment": "offen (R16)"
    }
   },
   {
@@ -3928,7 +4138,8 @@
     "verbindet": [
      "700.1/Schaltbox_Wanne/1",
      "700.1b/Schaltbox_Deckel/1"
-    ]
+    ],
+    "anzugsmoment": "offen (R16)"
    }
   },
   {
@@ -3949,7 +4160,8 @@
     "verbindet": [
      "700.1/Schaltbox_Wanne/1",
      "700.1b/Schaltbox_Deckel/1"
-    ]
+    ],
+    "anzugsmoment": "offen (R16)"
    }
   },
   {
@@ -3970,7 +4182,8 @@
     "verbindet": [
      "700.1/Schaltbox_Wanne/1",
      "700.1b/Schaltbox_Deckel/1"
-    ]
+    ],
+    "anzugsmoment": "offen (R16)"
    }
   },
   {
@@ -3991,7 +4204,8 @@
     "verbindet": [
      "700.1/Schaltbox_Wanne/1",
      "700.1b/Schaltbox_Deckel/1"
-    ]
+    ],
+    "anzugsmoment": "offen (R16)"
    }
   },
   {
@@ -4011,7 +4225,8 @@
     "loesbar": true,
     "verbindet": [
      "700.6/HV250/1"
-    ]
+    ],
+    "anzugsmoment": "offen (R16)"
    },
    "hinweis": "Schrauben berühren nur das Gerät, kein Gegenstück (Gehäusewand) im CAD: Rückfrage R6"
   },
@@ -4032,7 +4247,8 @@
     "loesbar": true,
     "verbindet": [
      "700.6/HV250/1"
-    ]
+    ],
+    "anzugsmoment": "offen (R16)"
    },
    "hinweis": "Schrauben berühren nur das Gerät, kein Gegenstück (Gehäusewand) im CAD: Rückfrage R6"
   },
@@ -4053,7 +4269,8 @@
     "loesbar": true,
     "verbindet": [
      "700.6/HV250/1"
-    ]
+    ],
+    "anzugsmoment": "offen (R16)"
    },
    "hinweis": "Schrauben berühren nur das Gerät, kein Gegenstück (Gehäusewand) im CAD: Rückfrage R6"
   },
@@ -4074,7 +4291,8 @@
     "loesbar": true,
     "verbindet": [
      "700.6/HV250/1"
-    ]
+    ],
+    "anzugsmoment": "offen (R16)"
    },
    "hinweis": "Schrauben berühren nur das Gerät, kein Gegenstück (Gehäusewand) im CAD: Rückfrage R6"
   },
@@ -4095,7 +4313,8 @@
     "loesbar": true,
     "verbindet": [
      "700.6/HV40/1"
-    ]
+    ],
+    "anzugsmoment": "offen (R16)"
    },
    "hinweis": "Schrauben berühren nur das Gerät, kein Gegenstück (Gehäusewand) im CAD: Rückfrage R6"
   },
@@ -4116,7 +4335,8 @@
     "loesbar": true,
     "verbindet": [
      "700.6/HV40/1"
-    ]
+    ],
+    "anzugsmoment": "offen (R16)"
    },
    "hinweis": "Schrauben berühren nur das Gerät, kein Gegenstück (Gehäusewand) im CAD: Rückfrage R6"
   },
@@ -4137,7 +4357,8 @@
     "loesbar": true,
     "verbindet": [
      "700.6/HV40/1"
-    ]
+    ],
+    "anzugsmoment": "offen (R16)"
    },
    "hinweis": "Schrauben berühren nur das Gerät, kein Gegenstück (Gehäusewand) im CAD: Rückfrage R6"
   },
@@ -4158,7 +4379,8 @@
     "loesbar": true,
     "verbindet": [
      "700.6/HV40/1"
-    ]
+    ],
+    "anzugsmoment": "offen (R16)"
    },
    "hinweis": "Schrauben berühren nur das Gerät, kein Gegenstück (Gehäusewand) im CAD: Rückfrage R6"
   },
@@ -4179,7 +4401,8 @@
     "loesbar": true,
     "verbindet": [
      "700.7/NV/1"
-    ]
+    ],
+    "anzugsmoment": "offen (R16)"
    },
    "hinweis": "Schrauben berühren nur das Gerät, kein Gegenstück (Gehäusewand) im CAD: Rückfrage R6"
   },
@@ -4200,7 +4423,8 @@
     "loesbar": true,
     "verbindet": [
      "700.7/NV/1"
-    ]
+    ],
+    "anzugsmoment": "offen (R16)"
    },
    "hinweis": "Schrauben berühren nur das Gerät, kein Gegenstück (Gehäusewand) im CAD: Rückfrage R6"
   },
@@ -4222,7 +4446,8 @@
     "verbindet": [
      "440.2/Schiene_HV_ein_plus__Pyrosicherung.a/1",
      "700.4/Pyrosicherung/1"
-    ]
+    ],
+    "anzugsmoment": "offen (R16)"
    }
   },
   {
@@ -4244,7 +4469,8 @@
      "440.2/Schiene_Pyrosicherung.b__Hauptschuetz_plus.a/1",
      "440.2/Schiene_Pyrosicherung.b__Vorladeschuetz.a/1",
      "700.4/Pyrosicherung/1"
-    ]
+    ],
+    "anzugsmoment": "offen (R16)"
    },
    "hinweis": "2 Muttern deckungsgleich am selben Bolzen: Modellfehler B-BAT-061 (doppelt erzeugt)"
   },
@@ -4266,7 +4492,8 @@
     "verbindet": [
      "440.2/Schiene_Pyrosicherung.b__Hauptschuetz_plus.a/1",
      "700.2/Hauptschuetz_plus/1"
-    ]
+    ],
+    "anzugsmoment": "offen (R16)"
    }
   },
   {
@@ -4287,7 +4514,8 @@
     "verbindet": [
      "440.2/Schiene_Pyrosicherung.b__Vorladeschuetz.a/1",
      "700.3/Vorladeschuetz/1"
-    ]
+    ],
+    "anzugsmoment": "offen (R16)"
    }
   },
   {
@@ -4308,7 +4536,8 @@
     "verbindet": [
      "440.2/Schiene_Vorladeschuetz.b__Vorladewiderstand.a/1",
      "700.3/Vorladeschuetz/1"
-    ]
+    ],
+    "anzugsmoment": "offen (R16)"
    }
   },
   {
@@ -4329,7 +4558,8 @@
     "verbindet": [
      "440.2/Schiene_Vorladeschuetz.b__Vorladewiderstand.a/1",
      "700.3/Vorladewiderstand/1"
-    ]
+    ],
+    "anzugsmoment": "offen (R16)"
    }
   },
   {
@@ -4350,7 +4580,8 @@
     "verbindet": [
      "440.2/Schiene_Vorladewiderstand.b__Hauptschuetz_plus.b/1",
      "700.3/Vorladewiderstand/1"
-    ]
+    ],
+    "anzugsmoment": "offen (R16)"
    }
   },
   {
@@ -4373,7 +4604,8 @@
      "440.2/Schiene_Hauptschuetz_plus.b__Schmelzsicherung.a/1",
      "440.2/Schiene_Vorladewiderstand.b__Hauptschuetz_plus.b/1",
      "700.2/Hauptschuetz_plus/1"
-    ]
+    ],
+    "anzugsmoment": "offen (R16)"
    },
    "hinweis": "3 Muttern deckungsgleich am selben Bolzen: Modellfehler B-BAT-061 (doppelt erzeugt)"
   },
@@ -4395,7 +4627,8 @@
     "verbindet": [
      "440.2/Schiene_Hauptschuetz_plus.b__Schmelzsicherung.a/1",
      "700.4/Schmelzsicherung/1"
-    ]
+    ],
+    "anzugsmoment": "offen (R16)"
    }
   },
   {
@@ -4416,7 +4649,8 @@
     "verbindet": [
      "440.2/Schiene_Hauptschuetz_plus.b__HV250.plus/1",
      "700.6/HV250/1"
-    ]
+    ],
+    "anzugsmoment": "offen (R16)"
    }
   },
   {
@@ -4437,7 +4671,8 @@
     "verbindet": [
      "440.2/Schiene_Schmelzsicherung.b__HV40.plus/1",
      "700.4/Schmelzsicherung/1"
-    ]
+    ],
+    "anzugsmoment": "offen (R16)"
    }
   },
   {
@@ -4458,7 +4693,8 @@
     "verbindet": [
      "440.2/Schiene_Schmelzsicherung.b__HV40.plus/1",
      "700.6/HV40/1"
-    ]
+    ],
+    "anzugsmoment": "offen (R16)"
    }
   },
   {
@@ -4478,7 +4714,8 @@
     "loesbar": true,
     "verbindet": [
      "440.2/Schiene_HV_ein_minus__Shunt.a/1"
-    ]
+    ],
+    "anzugsmoment": "offen (R16)"
    }
   },
   {
@@ -4498,7 +4735,8 @@
     "loesbar": true,
     "verbindet": [
      "440.2/Schiene_Shunt.b__Hauptschuetz_minus.a/1"
-    ]
+    ],
+    "anzugsmoment": "offen (R16)"
    }
   },
   {
@@ -4519,7 +4757,8 @@
     "verbindet": [
      "440.2/Schiene_Shunt.b__Hauptschuetz_minus.a/1",
      "700.2/Hauptschuetz_minus/1"
-    ]
+    ],
+    "anzugsmoment": "offen (R16)"
    }
   },
   {
@@ -4541,7 +4780,8 @@
      "440.2/Schiene_Hauptschuetz_minus.b__HV250.minus/1",
      "440.2/Schiene_Hauptschuetz_minus.b__HV40.minus/1",
      "700.2/Hauptschuetz_minus/1"
-    ]
+    ],
+    "anzugsmoment": "offen (R16)"
    },
    "hinweis": "2 Muttern deckungsgleich am selben Bolzen: Modellfehler B-BAT-061 (doppelt erzeugt)"
   },
@@ -4563,7 +4803,8 @@
     "verbindet": [
      "440.2/Schiene_Hauptschuetz_minus.b__HV250.minus/1",
      "700.6/HV250/1"
-    ]
+    ],
+    "anzugsmoment": "offen (R16)"
    }
   },
   {
@@ -4584,7 +4825,8 @@
     "verbindet": [
      "440.2/Schiene_Hauptschuetz_minus.b__HV40.minus/1",
      "700.6/HV40/1"
-    ]
+    ],
+    "anzugsmoment": "offen (R16)"
    }
   },
   {
@@ -4605,7 +4847,8 @@
     "verbindet": [
      "700.1/Schaltbox_Wanne/1",
      "700.2/Hauptschuetz_plus/1"
-    ]
+    ],
+    "anzugsmoment": "offen (R16)"
    }
   },
   {
@@ -4626,7 +4869,8 @@
     "verbindet": [
      "700.1/Schaltbox_Wanne/1",
      "700.2/Hauptschuetz_plus/1"
-    ]
+    ],
+    "anzugsmoment": "offen (R16)"
    }
   },
   {
@@ -4647,7 +4891,8 @@
     "verbindet": [
      "700.1/Schaltbox_Wanne/1",
      "700.2/Hauptschuetz_minus/1"
-    ]
+    ],
+    "anzugsmoment": "offen (R16)"
    }
   },
   {
@@ -4668,7 +4913,8 @@
     "verbindet": [
      "700.1/Schaltbox_Wanne/1",
      "700.2/Hauptschuetz_minus/1"
-    ]
+    ],
+    "anzugsmoment": "offen (R16)"
    }
   },
   {
@@ -4873,6 +5119,176 @@
      "440.2/Schiene_Hauptschuetz_minus.b__HV40.minus/1"
     ]
    }
+  },
+  {
+   "id": "PF01",
+   "name": "Versorgung 12 V (Verpolschutz, TVS, Filter, Systembasis-IC)",
+   "art": "baugruppe",
+   "eltern": "300.1/BMS_Platine/1",
+   "menge": 1,
+   "einheit": "Stk",
+   "werkstoff": null,
+   "norm": null,
+   "groesse": null,
+   "masse_kg": null,
+   "beleg": "gliederung:D4 (Schaltplanblatt versorgung, bms_schaltplan.py SPEC)",
+   "verbindung": null
+  },
+  {
+   "id": "PF02",
+   "name": "Mikrocontroller mit Takt, Debug, LED, Temperatur",
+   "art": "baugruppe",
+   "eltern": "300.1/BMS_Platine/1",
+   "menge": 1,
+   "einheit": "Stk",
+   "werkstoff": null,
+   "norm": null,
+   "groesse": null,
+   "masse_kg": null,
+   "beleg": "gliederung:D4 (Schaltplanblatt rechner, bms_schaltplan.py SPEC)",
+   "verbindung": null
+  },
+  {
+   "id": "PF03",
+   "name": "Abblockung Mikrocontroller (+3V3/GND)",
+   "art": "baugruppe",
+   "eltern": "300.1/BMS_Platine/1",
+   "menge": 1,
+   "einheit": "Stk",
+   "werkstoff": null,
+   "norm": null,
+   "groesse": null,
+   "masse_kg": null,
+   "beleg": "gliederung:D4 (Schaltplanblatt rechner, bms_schaltplan.py SPEC)",
+   "verbindung": null
+  },
+  {
+   "id": "PF04",
+   "name": "CAN-FD Kanal 1 (Fahrzeug)",
+   "art": "baugruppe",
+   "eltern": "300.1/BMS_Platine/1",
+   "menge": 1,
+   "einheit": "Stk",
+   "werkstoff": null,
+   "norm": null,
+   "groesse": null,
+   "masse_kg": null,
+   "beleg": "gliederung:D4 (Schaltplanblatt can, bms_schaltplan.py SPEC)",
+   "verbindung": null
+  },
+  {
+   "id": "PF05",
+   "name": "CAN-FD Kanal 2 (Laden)",
+   "art": "baugruppe",
+   "eltern": "300.1/BMS_Platine/1",
+   "menge": 1,
+   "einheit": "Stk",
+   "werkstoff": null,
+   "norm": null,
+   "groesse": null,
+   "masse_kg": null,
+   "beleg": "gliederung:D4 (Schaltplanblatt can, bms_schaltplan.py SPEC)",
+   "verbindung": null
+  },
+  {
+   "id": "PF06",
+   "name": "Schützansteuerung Kanal P (Plus-Hauptschütz, mit Hardware-UND 1)",
+   "art": "baugruppe",
+   "eltern": "300.1/BMS_Platine/1",
+   "menge": 1,
+   "einheit": "Stk",
+   "werkstoff": null,
+   "norm": null,
+   "groesse": null,
+   "masse_kg": null,
+   "beleg": "gliederung:D4 (Schaltplanblatt schuetz, bms_schaltplan.py SPEC)",
+   "verbindung": null
+  },
+  {
+   "id": "PF07",
+   "name": "Schützansteuerung Kanal M (Minus-Hauptschütz)",
+   "art": "baugruppe",
+   "eltern": "300.1/BMS_Platine/1",
+   "menge": 1,
+   "einheit": "Stk",
+   "werkstoff": null,
+   "norm": null,
+   "groesse": null,
+   "masse_kg": null,
+   "beleg": "gliederung:D4 (Schaltplanblatt schuetz, bms_schaltplan.py SPEC)",
+   "verbindung": null
+  },
+  {
+   "id": "PF08",
+   "name": "Schützansteuerung Kanal V (Vorladeschütz, mit Hardware-UND 2)",
+   "art": "baugruppe",
+   "eltern": "300.1/BMS_Platine/1",
+   "menge": 1,
+   "einheit": "Stk",
+   "werkstoff": null,
+   "norm": null,
+   "groesse": null,
+   "masse_kg": null,
+   "beleg": "gliederung:D4 (Schaltplanblatt schuetz, bms_schaltplan.py SPEC)",
+   "verbindung": null
+  },
+  {
+   "id": "PF09",
+   "name": "Isoliertes Daisy-Chain-Interface (Master, 2 Übertrager, TVS)",
+   "art": "baugruppe",
+   "eltern": "300.1/BMS_Platine/1",
+   "menge": 1,
+   "einheit": "Stk",
+   "werkstoff": null,
+   "norm": null,
+   "groesse": null,
+   "masse_kg": null,
+   "beleg": "gliederung:D4 (Schaltplanblatt daisy, bms_schaltplan.py SPEC)",
+   "verbindung": null
+  },
+  {
+   "id": "PF10",
+   "name": "Sekundärpfad der CMUs (verstärkt isolierter Digitalisolator)",
+   "art": "baugruppe",
+   "eltern": "300.1/BMS_Platine/1",
+   "menge": 1,
+   "einheit": "Stk",
+   "werkstoff": null,
+   "norm": null,
+   "groesse": null,
+   "masse_kg": null,
+   "beleg": "gliederung:D4 (Schaltplanblatt daisy, bms_schaltplan.py SPEC)",
+   "verbindung": null
+  },
+  {
+   "id": "PF11",
+   "name": "Strommessung HV-Seite (Shunt-Filter, Shunt-ADC, Digitalisolator)",
+   "art": "baugruppe",
+   "eltern": "300.1/BMS_Platine/1",
+   "menge": 1,
+   "einheit": "Stk",
+   "werkstoff": null,
+   "norm": null,
+   "groesse": null,
+   "masse_kg": null,
+   "beleg": "gliederung:D4 (Schaltplanblatt strom, bms_schaltplan.py SPEC)",
+   "verbindung": null
+  },
+  {
+   "id": "300.1/Rohplatine",
+   "name": "Leiterplatte (Rohplatine) 4 Lagen",
+   "art": "einzelteil",
+   "eltern": "300.1/BMS_Platine/1",
+   "menge": 1,
+   "einheit": "Stk",
+   "werkstoff": "FR-4",
+   "fertigung": "Annahme: Leiterplattenfertigung 4 Lagen (ENT-190), Kupfer 70 µm (Annahme E3)",
+   "norm": null,
+   "groesse": "160 x 100 mm (ENT-188/189, ERGEBNIS.md e3c_bms_platine)",
+   "masse_kg": null,
+   "beleg": "ENT-190; sim/elektrik/e3c_bms_platine/ERGEBNIS.md",
+   "hinweis": "Masse steckt in der Platinenbaugruppe (CAD 0,4 kg, R14); KiCad: FR4 43,5 g",
+   "verbindung": null
   }
  ],
  "begruendungen_anlage": [
@@ -5677,5 +6093,5 @@
    "typ": "anlage"
   }
  ],
- "knoten_zahl": 311
+ "knoten_zahl": 323
 }

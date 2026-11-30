@@ -82,5 +82,52 @@
   "knoten": "pruefe.py",
   "auslegungsfolge": false,
   "status": "geprüft Opus: Änderung pruefe.py angenommen (Verbindungsknoten ohne CAD-Körper; Verbindungselemente decken ihre Paare)"
+ },
+ {
+  "id": "R11",
+  "durchlauf": 3,
+  "thema": "Festigkeitsklasse der 62 Schrauben/Muttern steht in keiner Akte; eingetragen 'Annahme 8.8' (Mutter: Klasse offen)",
+  "knoten": "590.1/*",
+  "auslegungsfolge": false,
+  "status": "offen, Annahme gekennzeichnet; Bestätigung/Akte durch Autor"
+ },
+ {
+  "id": "R12",
+  "durchlauf": 3,
+  "thema": "Schraubenlängen aus CAD nicht ganzzahlig, keine Normlängen: Linsenkopf_130_M5_BT-730 9.8, Linsenkopf_131_M5_BT-730 9.8, Linsenkopf_132_M5_BT-730 9.8, Linsenkopf_133_M5_BT-730 9.8, Linsenkopf_134_M4_BT-730 7.8, Linsenkopf_135_M4_BT-730 7.8 … (10 Stück); außerdem Sechskantschrauben 590.1/Sechskant_126..129 M5 mit Schaftlänge 4 mm (kurz, Normlängenreihe nicht geprüft)",
+  "knoten": "590.1/Linsenkopf_*",
+  "auslegungsfolge": false,
+  "status": "offen, Länge aus CAD-Hüllquader minus Kopfhöhe übernommen"
+ },
+ {
+  "id": "R13",
+  "durchlauf": 3,
+  "thema": "Kabelschuh Box: CAD 20 x 44 x 20 mm, Loch 8 mm; Datenblatt Pfisterer DIN 46235 M8 50 mm² L 51, B 22, Hülse Ø10, Loch 8.4. Loch 8,4 trägt M8-Bolzen, CAD-Loch 8 = Nennmaß",
+  "knoten": "590.2/Kabelschuh_*_Box",
+  "auslegungsfolge": false,
+  "status": "offen, nur Beobachtung (CAD-Maßabweichung zum Datenblatt)"
+ },
+ {
+  "id": "R14",
+  "durchlauf": 3,
+  "thema": "Masse BMS-Platine: CAD 0,4 kg (Hüllquader 200 x 150 x 21,6 mm) gegen KiCad 66,6 g (FR4 43,5 g, Kupfer 18,6 g, Bauteile 4,4 g); Zerlegung führt 0,4 kg",
+  "knoten": "300.1/BMS_Platine/1",
+  "auslegungsfolge": false,
+  "status": "offen, nur Beobachtung (Massenbilanz P3 bleibt CAD)"
+ },
+ {
+  "id": "R15",
+  "durchlauf": 3,
+  "thema": "82 von 134 Bauelementen mit 'Wert offen' in der BOM (bms_bom.csv); Wert unverändert übernommen",
+  "knoten": "300.1/*",
+  "auslegungsfolge": false,
+  "status": "offen, gezählt, keine Annahme eingesetzt"
+ },
+ {
+  "id": "R16",
+  "frage": "Anzugsmomente für alle 58 Schraubverbindungen fehlen im Projekt (keine Akte, keine Annahme).",
+  "auslegungsfolge": true,
+  "quelle": "Opus-Prüfung D3: in ERWARTUNG §3 erwartet, von der Schleife nicht gemeldet (Prüffehler der Schleife)",
+  "status": "an Autor gemeldet; Zerlegeplan führt Moment als „offen“"
  }
 ]

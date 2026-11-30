@@ -1,10 +1,7 @@
 {
- "durchlauf": 2,
- "offen": [
-  "D3",
-  "D4"
- ],
- "blaetter": 238,
+ "durchlauf": 3,
+ "offen": [],
+ "blaetter": 239,
  "pruefung": {
   "P1": {
    "ok": true,
@@ -15,7 +12,7 @@
   },
   "P2": {
    "ok": true,
-   "blaetter": 238,
+   "blaetter": 239,
    "ohne_beleg": 0
   },
   "P3": {
@@ -32,19 +29,29 @@
   },
   "P5": {
    "ok": true,
-   "blaetter": 238,
+   "blaetter": 239,
    "ungueltig": 0,
    "beispiel": []
   }
  },
- "abbruch": null,
+ "abbruch": "fertig (Opus 2026-11-30): offen leer, P1–P5 PASS; Rückfragen mit Auslegungsfolge R5–R8, R16 an Autor (B-BAT-062)",
  "ohne_beruehrung": [
   "700.8/Entgasungsventil/1",
   "700.11/Typschild/1"
  ],
  "offen_detail": {
-  "D3": "64 Normteile: Größe/Länge/Norm aus CAD-Maßen prüfen",
-  "D4": "BMS-Platine 300.1 (134 Bauelemente)"
+  "D3": [],
+  "unklar": []
  },
- "hinweis_opus_d2": "R5–R8 mit Auslegungsfolge gemeldet; kein Abbruch, weil kein Schritt eine neue Annahme braucht (ERWARTUNG §5): Baum bildet CAD-Stand mit markierten Lücken ab"
+ "hinweis_opus_d2": "R5–R8 mit Auslegungsfolge gemeldet; kein Abbruch, weil kein Schritt eine neue Annahme braucht (ERWARTUNG §5): Baum bildet CAD-Stand mit markierten Lücken ab",
+ "normteil_summenliste": {
+  "ISO 7380 M5×12 (Linsenkopf) [Festigkeit: Annahme]": 26,
+  "ISO 4032 M8 (Sechskantmutter) [Festigkeit: Annahme]": 22,
+  "ISO 4017 M5×4 (Sechskant) [Festigkeit: Annahme]": 4,
+  "ISO 7380 M5×9,8 (Linsenkopf) [Festigkeit: Annahme]": 4,
+  "ISO 7380 M4×7,8 (Linsenkopf) [Festigkeit: Annahme]": 4,
+  "ISO 7380 M4×6,8 (Linsenkopf) [Festigkeit: Annahme]": 2,
+  "DIN 46235 Rohrkabelschuh M8 50 mm² (Cu)": 2
+ },
+ "funktionsgruppen_platine": 11
 }

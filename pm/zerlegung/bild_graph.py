@@ -70,7 +70,7 @@ fig.legend(handles=[Patch(facecolor=FARBE.get(a, "#444"), label=f"{NAME.get(a, a
            loc="lower center", ncol=min(len(arten), 4), frameon=False, fontsize=10, bbox_to_anchor=(0.5, 0.045))
 blaetter = {i for i in kn} - {k.get("eltern") for k in kn.values()}
 unb = sum(k["art"] == "unbestimmt" for k in kn.values())
-fig.text(0.5, 0.955, f"Zerlegung {B['wurzel']}, Durchlauf {N}: {len(kn)} Knoten, {len(blaetter)} Blätter, {unb} noch unbestimmt, {len(verb)} Verbindungen", ha="center", fontsize=14, weight="bold")
+fig.text(0.5, 0.955, f"Zerlegung {B['wurzel']}, Durchlauf {N}: {len(kn)} Knoten, {len(blaetter)} Blätter, {unb} noch unbestimmt, {sum(k['art'] == 'verbindung' for k in kn.values())} Verbindungen", ha="center", fontsize=14, weight="bold")
 fig.text(0.5, 0.925, "Wissensgraph der Zerlegung (Position stabil über Durchläufe)", ha="center", fontsize=11)
 fig.text(0.5, 0.895, "Lesehilfe: Jeder Punkt ist ein Teil, die Mitte ist die Schaltbox; hängen viele graue Punkte an ihr, ist noch nichts zusammengefasst.", ha="center", fontsize=10, style="italic")
 fig.text(0.5, 0.012, "KI-generiert (Claude Sonnet 5.5, 2026-11-30), Entwurf. Quelle: baum.json", ha="center", fontsize=8, color="#555")
