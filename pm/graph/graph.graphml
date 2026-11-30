@@ -17189,6 +17189,12 @@
   <data key="d3">praesentation/bausteine/X3.md</data>
   <data key="d4">bausteine</data>
 </node>
+<node id="praesentation/bausteine/zerlegung_schaltbox.md">
+  <data key="d0">Dokument</data>
+  <data key="d1">zerlegung_schaltbox</data>
+  <data key="d3">praesentation/bausteine/zerlegung_schaltbox.md</data>
+  <data key="d4">bausteine</data>
+</node>
 <edge source="BT-000" target="BT-000.energie_brutto_kWh" id="hat_merkmal">
   <data key="d23">hat_merkmal</data>
   <data key="d24">struktur.json merkmale</data>
@@ -28714,19 +28720,19 @@
   <data key="d23">erwaehnt</data>
   <data key="d24">Textvorkommen</data>
 </edge>
-<edge source="sim/chemie/varianten_lfp_nmc" target="REQ-P06" id="gehoert_zu">
-  <data key="d23">gehoert_zu</data>
-  <data key="d24">ERWARTUNG ## Anforderung</data>
-</edge>
-<edge source="sim/chemie/varianten_lfp_nmc" target="REQ-P06" id="erwaehnt">
-  <data key="d23">erwaehnt</data>
-  <data key="d24">Textvorkommen</data>
-</edge>
 <edge source="sim/chemie/varianten_lfp_nmc" target="REQ-P02" id="gehoert_zu">
   <data key="d23">gehoert_zu</data>
   <data key="d24">ERWARTUNG ## Anforderung</data>
 </edge>
 <edge source="sim/chemie/varianten_lfp_nmc" target="REQ-P02" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen</data>
+</edge>
+<edge source="sim/chemie/varianten_lfp_nmc" target="REQ-P06" id="gehoert_zu">
+  <data key="d23">gehoert_zu</data>
+  <data key="d24">ERWARTUNG ## Anforderung</data>
+</edge>
+<edge source="sim/chemie/varianten_lfp_nmc" target="REQ-P06" id="erwaehnt">
   <data key="d23">erwaehnt</data>
   <data key="d24">Textvorkommen</data>
 </edge>
@@ -28798,19 +28804,19 @@
   <data key="d23">erwaehnt</data>
   <data key="d24">Textvorkommen</data>
 </edge>
-<edge source="sim/chemie/vergleich_lfp_nmc" target="REQ-P06" id="gehoert_zu">
-  <data key="d23">gehoert_zu</data>
-  <data key="d24">ERWARTUNG ## Anforderung</data>
-</edge>
-<edge source="sim/chemie/vergleich_lfp_nmc" target="REQ-P06" id="erwaehnt">
-  <data key="d23">erwaehnt</data>
-  <data key="d24">Textvorkommen</data>
-</edge>
 <edge source="sim/chemie/vergleich_lfp_nmc" target="REQ-P02" id="gehoert_zu">
   <data key="d23">gehoert_zu</data>
   <data key="d24">ERWARTUNG ## Anforderung</data>
 </edge>
 <edge source="sim/chemie/vergleich_lfp_nmc" target="REQ-P02" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen</data>
+</edge>
+<edge source="sim/chemie/vergleich_lfp_nmc" target="REQ-P06" id="gehoert_zu">
+  <data key="d23">gehoert_zu</data>
+  <data key="d24">ERWARTUNG ## Anforderung</data>
+</edge>
+<edge source="sim/chemie/vergleich_lfp_nmc" target="REQ-P06" id="erwaehnt">
   <data key="d23">erwaehnt</data>
   <data key="d24">Textvorkommen</data>
 </edge>
@@ -29286,14 +29292,6 @@
   <data key="d23">erwaehnt</data>
   <data key="d24">Textvorkommen</data>
 </edge>
-<edge source="sim/elektrik/e3_platine" target="REQ-P20" id="gehoert_zu">
-  <data key="d23">gehoert_zu</data>
-  <data key="d24">ERWARTUNG ## Anforderung</data>
-</edge>
-<edge source="sim/elektrik/e3_platine" target="REQ-P20" id="erwaehnt">
-  <data key="d23">erwaehnt</data>
-  <data key="d24">Textvorkommen</data>
-</edge>
 <edge source="sim/elektrik/e3_platine" target="REQ-P19" id="gehoert_zu">
   <data key="d23">gehoert_zu</data>
   <data key="d24">ERWARTUNG ## Anforderung</data>
@@ -29307,6 +29305,14 @@
   <data key="d24">ERWARTUNG ## Anforderung</data>
 </edge>
 <edge source="sim/elektrik/e3_platine" target="REQ-P18" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen</data>
+</edge>
+<edge source="sim/elektrik/e3_platine" target="REQ-P20" id="gehoert_zu">
+  <data key="d23">gehoert_zu</data>
+  <data key="d24">ERWARTUNG ## Anforderung</data>
+</edge>
+<edge source="sim/elektrik/e3_platine" target="REQ-P20" id="erwaehnt">
   <data key="d23">erwaehnt</data>
   <data key="d24">Textvorkommen</data>
 </edge>
@@ -29554,6 +29560,14 @@
   <data key="d23">erwaehnt</data>
   <data key="d24">Textvorkommen</data>
 </edge>
+<edge source="sim/elektrik/e3b_platine_waerme" target="REQ-P20" id="gehoert_zu">
+  <data key="d23">gehoert_zu</data>
+  <data key="d24">ERWARTUNG ## Anforderung</data>
+</edge>
+<edge source="sim/elektrik/e3b_platine_waerme" target="REQ-P20" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen</data>
+</edge>
 <edge source="sim/elektrik/e3b_platine_waerme" target="REQ-P15" id="gehoert_zu">
   <data key="d23">gehoert_zu</data>
   <data key="d24">ERWARTUNG ## Anforderung</data>
@@ -29567,14 +29581,6 @@
   <data key="d24">ERWARTUNG ## Anforderung</data>
 </edge>
 <edge source="sim/elektrik/e3b_platine_waerme" target="REQ-P09" id="erwaehnt">
-  <data key="d23">erwaehnt</data>
-  <data key="d24">Textvorkommen</data>
-</edge>
-<edge source="sim/elektrik/e3b_platine_waerme" target="REQ-P20" id="gehoert_zu">
-  <data key="d23">gehoert_zu</data>
-  <data key="d24">ERWARTUNG ## Anforderung</data>
-</edge>
-<edge source="sim/elektrik/e3b_platine_waerme" target="REQ-P20" id="erwaehnt">
   <data key="d23">erwaehnt</data>
   <data key="d24">Textvorkommen</data>
 </edge>
@@ -29602,14 +29608,6 @@
   <data key="d23">erwaehnt</data>
   <data key="d24">Textvorkommen</data>
 </edge>
-<edge source="sim/elektrik/e3c_bms_platine" target="REQ-P15" id="gehoert_zu">
-  <data key="d23">gehoert_zu</data>
-  <data key="d24">ERWARTUNG ## Anforderung</data>
-</edge>
-<edge source="sim/elektrik/e3c_bms_platine" target="REQ-P15" id="erwaehnt">
-  <data key="d23">erwaehnt</data>
-  <data key="d24">Textvorkommen</data>
-</edge>
 <edge source="sim/elektrik/e3c_bms_platine" target="REQ-P13" id="gehoert_zu">
   <data key="d23">gehoert_zu</data>
   <data key="d24">ERWARTUNG ## Anforderung</data>
@@ -29618,11 +29616,11 @@
   <data key="d23">erwaehnt</data>
   <data key="d24">Textvorkommen</data>
 </edge>
-<edge source="sim/elektrik/e3c_bms_platine" target="REQ-P20" id="gehoert_zu">
+<edge source="sim/elektrik/e3c_bms_platine" target="REQ-P15" id="gehoert_zu">
   <data key="d23">gehoert_zu</data>
   <data key="d24">ERWARTUNG ## Anforderung</data>
 </edge>
-<edge source="sim/elektrik/e3c_bms_platine" target="REQ-P20" id="erwaehnt">
+<edge source="sim/elektrik/e3c_bms_platine" target="REQ-P15" id="erwaehnt">
   <data key="d23">erwaehnt</data>
   <data key="d24">Textvorkommen</data>
 </edge>
@@ -29639,6 +29637,14 @@
   <data key="d24">ERWARTUNG ## Anforderung</data>
 </edge>
 <edge source="sim/elektrik/e3c_bms_platine" target="REQ-P18" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen</data>
+</edge>
+<edge source="sim/elektrik/e3c_bms_platine" target="REQ-P20" id="gehoert_zu">
+  <data key="d23">gehoert_zu</data>
+  <data key="d24">ERWARTUNG ## Anforderung</data>
+</edge>
+<edge source="sim/elektrik/e3c_bms_platine" target="REQ-P20" id="erwaehnt">
   <data key="d23">erwaehnt</data>
   <data key="d24">Textvorkommen</data>
 </edge>
@@ -29830,6 +29836,14 @@
   <data key="d23">erwaehnt</data>
   <data key="d24">Textvorkommen</data>
 </edge>
+<edge source="sim/elektrik/w1_kolibri_waechter" target="REQ-P20" id="gehoert_zu">
+  <data key="d23">gehoert_zu</data>
+  <data key="d24">ERWARTUNG ## Anforderung</data>
+</edge>
+<edge source="sim/elektrik/w1_kolibri_waechter" target="REQ-P20" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen</data>
+</edge>
 <edge source="sim/elektrik/w1_kolibri_waechter" target="REQ-P15" id="gehoert_zu">
   <data key="d23">gehoert_zu</data>
   <data key="d24">ERWARTUNG ## Anforderung</data>
@@ -29843,14 +29857,6 @@
   <data key="d24">ERWARTUNG ## Anforderung</data>
 </edge>
 <edge source="sim/elektrik/w1_kolibri_waechter" target="REQ-D15" id="erwaehnt">
-  <data key="d23">erwaehnt</data>
-  <data key="d24">Textvorkommen</data>
-</edge>
-<edge source="sim/elektrik/w1_kolibri_waechter" target="REQ-P20" id="gehoert_zu">
-  <data key="d23">gehoert_zu</data>
-  <data key="d24">ERWARTUNG ## Anforderung</data>
-</edge>
-<edge source="sim/elektrik/w1_kolibri_waechter" target="REQ-P20" id="erwaehnt">
   <data key="d23">erwaehnt</data>
   <data key="d24">Textvorkommen</data>
 </edge>
@@ -29938,19 +29944,19 @@
   <data key="d23">erwaehnt</data>
   <data key="d24">Textvorkommen</data>
 </edge>
-<edge source="sim/kuehlung/k0_zelle" target="REQ-P09" id="gehoert_zu">
-  <data key="d23">gehoert_zu</data>
-  <data key="d24">ERWARTUNG ## Anforderung</data>
-</edge>
-<edge source="sim/kuehlung/k0_zelle" target="REQ-P09" id="erwaehnt">
-  <data key="d23">erwaehnt</data>
-  <data key="d24">Textvorkommen</data>
-</edge>
 <edge source="sim/kuehlung/k0_zelle" target="REQ-P12" id="gehoert_zu">
   <data key="d23">gehoert_zu</data>
   <data key="d24">ERWARTUNG ## Anforderung</data>
 </edge>
 <edge source="sim/kuehlung/k0_zelle" target="REQ-P12" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen</data>
+</edge>
+<edge source="sim/kuehlung/k0_zelle" target="REQ-P09" id="gehoert_zu">
+  <data key="d23">gehoert_zu</data>
+  <data key="d24">ERWARTUNG ## Anforderung</data>
+</edge>
+<edge source="sim/kuehlung/k0_zelle" target="REQ-P09" id="erwaehnt">
   <data key="d23">erwaehnt</data>
   <data key="d24">Textvorkommen</data>
 </edge>
@@ -35546,19 +35552,19 @@
   <data key="d23">erwaehnt</data>
   <data key="d24">Textvorkommen</data>
 </edge>
-<edge source="sim/mechanik/l1_leichtbau" target="REQ-P09" id="gehoert_zu">
-  <data key="d23">gehoert_zu</data>
-  <data key="d24">ERWARTUNG ## Anforderung</data>
-</edge>
-<edge source="sim/mechanik/l1_leichtbau" target="REQ-P09" id="erwaehnt">
-  <data key="d23">erwaehnt</data>
-  <data key="d24">Textvorkommen</data>
-</edge>
 <edge source="sim/mechanik/l1_leichtbau" target="REQ-P13" id="gehoert_zu">
   <data key="d23">gehoert_zu</data>
   <data key="d24">ERWARTUNG ## Anforderung</data>
 </edge>
 <edge source="sim/mechanik/l1_leichtbau" target="REQ-P13" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen</data>
+</edge>
+<edge source="sim/mechanik/l1_leichtbau" target="REQ-P09" id="gehoert_zu">
+  <data key="d23">gehoert_zu</data>
+  <data key="d24">ERWARTUNG ## Anforderung</data>
+</edge>
+<edge source="sim/mechanik/l1_leichtbau" target="REQ-P09" id="erwaehnt">
   <data key="d23">erwaehnt</data>
   <data key="d24">Textvorkommen</data>
 </edge>
@@ -35606,19 +35612,19 @@
   <data key="d23">erwaehnt</data>
   <data key="d24">Textvorkommen</data>
 </edge>
-<edge source="sim/mechanik/m0_gehaeuse" target="REQ-P07" id="gehoert_zu">
-  <data key="d23">gehoert_zu</data>
-  <data key="d24">ERWARTUNG ## Anforderung</data>
-</edge>
-<edge source="sim/mechanik/m0_gehaeuse" target="REQ-P07" id="erwaehnt">
-  <data key="d23">erwaehnt</data>
-  <data key="d24">Textvorkommen</data>
-</edge>
 <edge source="sim/mechanik/m0_gehaeuse" target="REQ-P14" id="gehoert_zu">
   <data key="d23">gehoert_zu</data>
   <data key="d24">ERWARTUNG ## Anforderung</data>
 </edge>
 <edge source="sim/mechanik/m0_gehaeuse" target="REQ-P14" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen</data>
+</edge>
+<edge source="sim/mechanik/m0_gehaeuse" target="REQ-P07" id="gehoert_zu">
+  <data key="d23">gehoert_zu</data>
+  <data key="d24">ERWARTUNG ## Anforderung</data>
+</edge>
+<edge source="sim/mechanik/m0_gehaeuse" target="REQ-P07" id="erwaehnt">
   <data key="d23">erwaehnt</data>
   <data key="d24">Textvorkommen</data>
 </edge>
@@ -35658,11 +35664,11 @@
   <data key="d23">erwaehnt</data>
   <data key="d24">Textvorkommen</data>
 </edge>
-<edge source="sim/mechanik/sv1_stecker_verschraubung" target="REQ-P07" id="gehoert_zu">
+<edge source="sim/mechanik/sv1_stecker_verschraubung" target="REQ-P20" id="gehoert_zu">
   <data key="d23">gehoert_zu</data>
   <data key="d24">ERWARTUNG ## Anforderung</data>
 </edge>
-<edge source="sim/mechanik/sv1_stecker_verschraubung" target="REQ-P07" id="erwaehnt">
+<edge source="sim/mechanik/sv1_stecker_verschraubung" target="REQ-P20" id="erwaehnt">
   <data key="d23">erwaehnt</data>
   <data key="d24">Textvorkommen</data>
 </edge>
@@ -35682,11 +35688,11 @@
   <data key="d23">erwaehnt</data>
   <data key="d24">Textvorkommen</data>
 </edge>
-<edge source="sim/mechanik/sv1_stecker_verschraubung" target="REQ-P20" id="gehoert_zu">
+<edge source="sim/mechanik/sv1_stecker_verschraubung" target="REQ-P07" id="gehoert_zu">
   <data key="d23">gehoert_zu</data>
   <data key="d24">ERWARTUNG ## Anforderung</data>
 </edge>
-<edge source="sim/mechanik/sv1_stecker_verschraubung" target="REQ-P20" id="erwaehnt">
+<edge source="sim/mechanik/sv1_stecker_verschraubung" target="REQ-P07" id="erwaehnt">
   <data key="d23">erwaehnt</data>
   <data key="d24">Textvorkommen</data>
 </edge>
@@ -35814,19 +35820,19 @@
   <data key="d23">erwaehnt</data>
   <data key="d24">Textvorkommen</data>
 </edge>
-<edge source="sim/mechanik/x1_seitencrash" target="REQ-P11" id="gehoert_zu">
-  <data key="d23">gehoert_zu</data>
-  <data key="d24">ERWARTUNG ## Anforderung</data>
-</edge>
-<edge source="sim/mechanik/x1_seitencrash" target="REQ-P11" id="erwaehnt">
-  <data key="d23">erwaehnt</data>
-  <data key="d24">Textvorkommen</data>
-</edge>
 <edge source="sim/mechanik/x1_seitencrash" target="REQ-P14" id="gehoert_zu">
   <data key="d23">gehoert_zu</data>
   <data key="d24">ERWARTUNG ## Anforderung</data>
 </edge>
 <edge source="sim/mechanik/x1_seitencrash" target="REQ-P14" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen</data>
+</edge>
+<edge source="sim/mechanik/x1_seitencrash" target="REQ-P11" id="gehoert_zu">
+  <data key="d23">gehoert_zu</data>
+  <data key="d24">ERWARTUNG ## Anforderung</data>
+</edge>
+<edge source="sim/mechanik/x1_seitencrash" target="REQ-P11" id="erwaehnt">
   <data key="d23">erwaehnt</data>
   <data key="d24">Textvorkommen</data>
 </edge>
@@ -37578,19 +37584,19 @@
   <data key="d23">erwaehnt</data>
   <data key="d24">Textvorkommen</data>
 </edge>
-<edge source="sim/vergleich_produkte" target="REQ-P07" id="gehoert_zu">
-  <data key="d23">gehoert_zu</data>
-  <data key="d24">ERWARTUNG ## Anforderung</data>
-</edge>
-<edge source="sim/vergleich_produkte" target="REQ-P07" id="erwaehnt">
-  <data key="d23">erwaehnt</data>
-  <data key="d24">Textvorkommen</data>
-</edge>
 <edge source="sim/vergleich_produkte" target="REQ-P02" id="gehoert_zu">
   <data key="d23">gehoert_zu</data>
   <data key="d24">ERWARTUNG ## Anforderung</data>
 </edge>
 <edge source="sim/vergleich_produkte" target="REQ-P02" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen</data>
+</edge>
+<edge source="sim/vergleich_produkte" target="REQ-P07" id="gehoert_zu">
+  <data key="d23">gehoert_zu</data>
+  <data key="d24">ERWARTUNG ## Anforderung</data>
+</edge>
+<edge source="sim/vergleich_produkte" target="REQ-P07" id="erwaehnt">
   <data key="d23">erwaehnt</data>
   <data key="d24">Textvorkommen</data>
 </edge>
@@ -37622,19 +37628,19 @@
   <data key="d23">erwaehnt</data>
   <data key="d24">Textvorkommen</data>
 </edge>
-<edge source="sim/verifikation_werkzeuge" target="REQ-D01" id="gehoert_zu">
-  <data key="d23">gehoert_zu</data>
-  <data key="d24">ERWARTUNG ## Anforderung</data>
-</edge>
-<edge source="sim/verifikation_werkzeuge" target="REQ-D01" id="erwaehnt">
-  <data key="d23">erwaehnt</data>
-  <data key="d24">Textvorkommen</data>
-</edge>
 <edge source="sim/verifikation_werkzeuge" target="REQ-D09" id="gehoert_zu">
   <data key="d23">gehoert_zu</data>
   <data key="d24">ERWARTUNG ## Anforderung</data>
 </edge>
 <edge source="sim/verifikation_werkzeuge" target="REQ-D09" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen</data>
+</edge>
+<edge source="sim/verifikation_werkzeuge" target="REQ-D01" id="gehoert_zu">
+  <data key="d23">gehoert_zu</data>
+  <data key="d24">ERWARTUNG ## Anforderung</data>
+</edge>
+<edge source="sim/verifikation_werkzeuge" target="REQ-D01" id="erwaehnt">
   <data key="d23">erwaehnt</data>
   <data key="d24">Textvorkommen</data>
 </edge>
@@ -45357,5 +45363,17 @@
 <edge source="praesentation/bausteine/X3.md" target="sim/mechanik/x3_crash_g5/verformung_LFP_a.png" id="erwaehnt">
   <data key="d23">erwaehnt</data>
   <data key="d24">Textvorkommen Pfad</data>
+</edge>
+<edge source="praesentation/bausteine/zerlegung_schaltbox.md" target="B-BAT-061" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen</data>
+</edge>
+<edge source="praesentation/bausteine/zerlegung_schaltbox.md" target="B-BAT-062" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen</data>
+</edge>
+<edge source="praesentation/bausteine/zerlegung_schaltbox.md" target="BT-710" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen</data>
 </edge>
 </graph></graphml>

@@ -1,0 +1,12 @@
+{
+ "blaetter": 239,
+ "normteile": 64,
+ "bauelemente": 134,
+ "koerper": 105,
+ "anteil_normteile_stueck_prozent": 26.78,
+ "anteil_normteile_stueck_koerper_prozent": 60.95,
+ "masse_gesamt_kg": 8.4804,
+ "masse_normteile_kg": 0.3822,
+ "anteil_normteile_masse_prozent": 4.51,
+ "quelle": "pm/zerlegung/BT-710/baum.json"
+}

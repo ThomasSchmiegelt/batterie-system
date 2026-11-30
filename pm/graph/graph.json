@@ -20353,6 +20353,13 @@
    "pfad": "praesentation/bausteine/X3.md",
    "art": "bausteine",
    "id": "praesentation/bausteine/X3.md"
+  },
+  {
+   "typ": "Dokument",
+   "name": "zerlegung_schaltbox",
+   "pfad": "praesentation/bausteine/zerlegung_schaltbox.md",
+   "art": "bausteine",
+   "id": "praesentation/bausteine/zerlegung_schaltbox.md"
   }
  ],
  "edges": [
@@ -40294,28 +40301,28 @@
    "typ": "gehoert_zu",
    "quelle": "ERWARTUNG ## Anforderung",
    "source": "sim/chemie/varianten_lfp_nmc",
-   "target": "REQ-P06",
+   "target": "REQ-P02",
    "key": "gehoert_zu"
   },
   {
    "typ": "erwaehnt",
    "quelle": "Textvorkommen",
    "source": "sim/chemie/varianten_lfp_nmc",
-   "target": "REQ-P06",
+   "target": "REQ-P02",
    "key": "erwaehnt"
   },
   {
    "typ": "gehoert_zu",
    "quelle": "ERWARTUNG ## Anforderung",
    "source": "sim/chemie/varianten_lfp_nmc",
-   "target": "REQ-P02",
+   "target": "REQ-P06",
    "key": "gehoert_zu"
   },
   {
    "typ": "erwaehnt",
    "quelle": "Textvorkommen",
    "source": "sim/chemie/varianten_lfp_nmc",
-   "target": "REQ-P02",
+   "target": "REQ-P06",
    "key": "erwaehnt"
   },
   {
@@ -40441,28 +40448,28 @@
    "typ": "gehoert_zu",
    "quelle": "ERWARTUNG ## Anforderung",
    "source": "sim/chemie/vergleich_lfp_nmc",
-   "target": "REQ-P06",
+   "target": "REQ-P02",
    "key": "gehoert_zu"
   },
   {
    "typ": "erwaehnt",
    "quelle": "Textvorkommen",
    "source": "sim/chemie/vergleich_lfp_nmc",
-   "target": "REQ-P06",
+   "target": "REQ-P02",
    "key": "erwaehnt"
   },
   {
    "typ": "gehoert_zu",
    "quelle": "ERWARTUNG ## Anforderung",
    "source": "sim/chemie/vergleich_lfp_nmc",
-   "target": "REQ-P02",
+   "target": "REQ-P06",
    "key": "gehoert_zu"
   },
   {
    "typ": "erwaehnt",
    "quelle": "Textvorkommen",
    "source": "sim/chemie/vergleich_lfp_nmc",
-   "target": "REQ-P02",
+   "target": "REQ-P06",
    "key": "erwaehnt"
   },
   {
@@ -41295,20 +41302,6 @@
    "typ": "gehoert_zu",
    "quelle": "ERWARTUNG ## Anforderung",
    "source": "sim/elektrik/e3_platine",
-   "target": "REQ-P20",
-   "key": "gehoert_zu"
-  },
-  {
-   "typ": "erwaehnt",
-   "quelle": "Textvorkommen",
-   "source": "sim/elektrik/e3_platine",
-   "target": "REQ-P20",
-   "key": "erwaehnt"
-  },
-  {
-   "typ": "gehoert_zu",
-   "quelle": "ERWARTUNG ## Anforderung",
-   "source": "sim/elektrik/e3_platine",
    "target": "REQ-P19",
    "key": "gehoert_zu"
   },
@@ -41331,6 +41324,20 @@
    "quelle": "Textvorkommen",
    "source": "sim/elektrik/e3_platine",
    "target": "REQ-P18",
+   "key": "erwaehnt"
+  },
+  {
+   "typ": "gehoert_zu",
+   "quelle": "ERWARTUNG ## Anforderung",
+   "source": "sim/elektrik/e3_platine",
+   "target": "REQ-P20",
+   "key": "gehoert_zu"
+  },
+  {
+   "typ": "erwaehnt",
+   "quelle": "Textvorkommen",
+   "source": "sim/elektrik/e3_platine",
+   "target": "REQ-P20",
    "key": "erwaehnt"
   },
   {
@@ -41764,6 +41771,20 @@
    "typ": "gehoert_zu",
    "quelle": "ERWARTUNG ## Anforderung",
    "source": "sim/elektrik/e3b_platine_waerme",
+   "target": "REQ-P20",
+   "key": "gehoert_zu"
+  },
+  {
+   "typ": "erwaehnt",
+   "quelle": "Textvorkommen",
+   "source": "sim/elektrik/e3b_platine_waerme",
+   "target": "REQ-P20",
+   "key": "erwaehnt"
+  },
+  {
+   "typ": "gehoert_zu",
+   "quelle": "ERWARTUNG ## Anforderung",
+   "source": "sim/elektrik/e3b_platine_waerme",
    "target": "REQ-P15",
    "key": "gehoert_zu"
   },
@@ -41786,20 +41807,6 @@
    "quelle": "Textvorkommen",
    "source": "sim/elektrik/e3b_platine_waerme",
    "target": "REQ-P09",
-   "key": "erwaehnt"
-  },
-  {
-   "typ": "gehoert_zu",
-   "quelle": "ERWARTUNG ## Anforderung",
-   "source": "sim/elektrik/e3b_platine_waerme",
-   "target": "REQ-P20",
-   "key": "gehoert_zu"
-  },
-  {
-   "typ": "erwaehnt",
-   "quelle": "Textvorkommen",
-   "source": "sim/elektrik/e3b_platine_waerme",
-   "target": "REQ-P20",
    "key": "erwaehnt"
   },
   {
@@ -41848,20 +41855,6 @@
    "typ": "gehoert_zu",
    "quelle": "ERWARTUNG ## Anforderung",
    "source": "sim/elektrik/e3c_bms_platine",
-   "target": "REQ-P15",
-   "key": "gehoert_zu"
-  },
-  {
-   "typ": "erwaehnt",
-   "quelle": "Textvorkommen",
-   "source": "sim/elektrik/e3c_bms_platine",
-   "target": "REQ-P15",
-   "key": "erwaehnt"
-  },
-  {
-   "typ": "gehoert_zu",
-   "quelle": "ERWARTUNG ## Anforderung",
-   "source": "sim/elektrik/e3c_bms_platine",
    "target": "REQ-P13",
    "key": "gehoert_zu"
   },
@@ -41876,14 +41869,14 @@
    "typ": "gehoert_zu",
    "quelle": "ERWARTUNG ## Anforderung",
    "source": "sim/elektrik/e3c_bms_platine",
-   "target": "REQ-P20",
+   "target": "REQ-P15",
    "key": "gehoert_zu"
   },
   {
    "typ": "erwaehnt",
    "quelle": "Textvorkommen",
    "source": "sim/elektrik/e3c_bms_platine",
-   "target": "REQ-P20",
+   "target": "REQ-P15",
    "key": "erwaehnt"
   },
   {
@@ -41912,6 +41905,20 @@
    "quelle": "Textvorkommen",
    "source": "sim/elektrik/e3c_bms_platine",
    "target": "REQ-P18",
+   "key": "erwaehnt"
+  },
+  {
+   "typ": "gehoert_zu",
+   "quelle": "ERWARTUNG ## Anforderung",
+   "source": "sim/elektrik/e3c_bms_platine",
+   "target": "REQ-P20",
+   "key": "gehoert_zu"
+  },
+  {
+   "typ": "erwaehnt",
+   "quelle": "Textvorkommen",
+   "source": "sim/elektrik/e3c_bms_platine",
+   "target": "REQ-P20",
    "key": "erwaehnt"
   },
   {
@@ -42247,6 +42254,20 @@
    "typ": "gehoert_zu",
    "quelle": "ERWARTUNG ## Anforderung",
    "source": "sim/elektrik/w1_kolibri_waechter",
+   "target": "REQ-P20",
+   "key": "gehoert_zu"
+  },
+  {
+   "typ": "erwaehnt",
+   "quelle": "Textvorkommen",
+   "source": "sim/elektrik/w1_kolibri_waechter",
+   "target": "REQ-P20",
+   "key": "erwaehnt"
+  },
+  {
+   "typ": "gehoert_zu",
+   "quelle": "ERWARTUNG ## Anforderung",
+   "source": "sim/elektrik/w1_kolibri_waechter",
    "target": "REQ-P15",
    "key": "gehoert_zu"
   },
@@ -42269,20 +42290,6 @@
    "quelle": "Textvorkommen",
    "source": "sim/elektrik/w1_kolibri_waechter",
    "target": "REQ-D15",
-   "key": "erwaehnt"
-  },
-  {
-   "typ": "gehoert_zu",
-   "quelle": "ERWARTUNG ## Anforderung",
-   "source": "sim/elektrik/w1_kolibri_waechter",
-   "target": "REQ-P20",
-   "key": "gehoert_zu"
-  },
-  {
-   "typ": "erwaehnt",
-   "quelle": "Textvorkommen",
-   "source": "sim/elektrik/w1_kolibri_waechter",
-   "target": "REQ-P20",
    "key": "erwaehnt"
   },
   {
@@ -42436,28 +42443,28 @@
    "typ": "gehoert_zu",
    "quelle": "ERWARTUNG ## Anforderung",
    "source": "sim/kuehlung/k0_zelle",
-   "target": "REQ-P09",
+   "target": "REQ-P12",
    "key": "gehoert_zu"
   },
   {
    "typ": "erwaehnt",
    "quelle": "Textvorkommen",
    "source": "sim/kuehlung/k0_zelle",
-   "target": "REQ-P09",
+   "target": "REQ-P12",
    "key": "erwaehnt"
   },
   {
    "typ": "gehoert_zu",
    "quelle": "ERWARTUNG ## Anforderung",
    "source": "sim/kuehlung/k0_zelle",
-   "target": "REQ-P12",
+   "target": "REQ-P09",
    "key": "gehoert_zu"
   },
   {
    "typ": "erwaehnt",
    "quelle": "Textvorkommen",
    "source": "sim/kuehlung/k0_zelle",
-   "target": "REQ-P12",
+   "target": "REQ-P09",
    "key": "erwaehnt"
   },
   {
@@ -52250,28 +52257,28 @@
    "typ": "gehoert_zu",
    "quelle": "ERWARTUNG ## Anforderung",
    "source": "sim/mechanik/l1_leichtbau",
-   "target": "REQ-P09",
+   "target": "REQ-P13",
    "key": "gehoert_zu"
   },
   {
    "typ": "erwaehnt",
    "quelle": "Textvorkommen",
    "source": "sim/mechanik/l1_leichtbau",
-   "target": "REQ-P09",
+   "target": "REQ-P13",
    "key": "erwaehnt"
   },
   {
    "typ": "gehoert_zu",
    "quelle": "ERWARTUNG ## Anforderung",
    "source": "sim/mechanik/l1_leichtbau",
-   "target": "REQ-P13",
+   "target": "REQ-P09",
    "key": "gehoert_zu"
   },
   {
    "typ": "erwaehnt",
    "quelle": "Textvorkommen",
    "source": "sim/mechanik/l1_leichtbau",
-   "target": "REQ-P13",
+   "target": "REQ-P09",
    "key": "erwaehnt"
   },
   {
@@ -52355,28 +52362,28 @@
    "typ": "gehoert_zu",
    "quelle": "ERWARTUNG ## Anforderung",
    "source": "sim/mechanik/m0_gehaeuse",
-   "target": "REQ-P07",
+   "target": "REQ-P14",
    "key": "gehoert_zu"
   },
   {
    "typ": "erwaehnt",
    "quelle": "Textvorkommen",
    "source": "sim/mechanik/m0_gehaeuse",
-   "target": "REQ-P07",
+   "target": "REQ-P14",
    "key": "erwaehnt"
   },
   {
    "typ": "gehoert_zu",
    "quelle": "ERWARTUNG ## Anforderung",
    "source": "sim/mechanik/m0_gehaeuse",
-   "target": "REQ-P14",
+   "target": "REQ-P07",
    "key": "gehoert_zu"
   },
   {
    "typ": "erwaehnt",
    "quelle": "Textvorkommen",
    "source": "sim/mechanik/m0_gehaeuse",
-   "target": "REQ-P14",
+   "target": "REQ-P07",
    "key": "erwaehnt"
   },
   {
@@ -52446,14 +52453,14 @@
    "typ": "gehoert_zu",
    "quelle": "ERWARTUNG ## Anforderung",
    "source": "sim/mechanik/sv1_stecker_verschraubung",
-   "target": "REQ-P07",
+   "target": "REQ-P20",
    "key": "gehoert_zu"
   },
   {
    "typ": "erwaehnt",
    "quelle": "Textvorkommen",
    "source": "sim/mechanik/sv1_stecker_verschraubung",
-   "target": "REQ-P07",
+   "target": "REQ-P20",
    "key": "erwaehnt"
   },
   {
@@ -52488,14 +52495,14 @@
    "typ": "gehoert_zu",
    "quelle": "ERWARTUNG ## Anforderung",
    "source": "sim/mechanik/sv1_stecker_verschraubung",
-   "target": "REQ-P20",
+   "target": "REQ-P07",
    "key": "gehoert_zu"
   },
   {
    "typ": "erwaehnt",
    "quelle": "Textvorkommen",
    "source": "sim/mechanik/sv1_stecker_verschraubung",
-   "target": "REQ-P20",
+   "target": "REQ-P07",
    "key": "erwaehnt"
   },
   {
@@ -52719,28 +52726,28 @@
    "typ": "gehoert_zu",
    "quelle": "ERWARTUNG ## Anforderung",
    "source": "sim/mechanik/x1_seitencrash",
-   "target": "REQ-P11",
+   "target": "REQ-P14",
    "key": "gehoert_zu"
   },
   {
    "typ": "erwaehnt",
    "quelle": "Textvorkommen",
    "source": "sim/mechanik/x1_seitencrash",
-   "target": "REQ-P11",
+   "target": "REQ-P14",
    "key": "erwaehnt"
   },
   {
    "typ": "gehoert_zu",
    "quelle": "ERWARTUNG ## Anforderung",
    "source": "sim/mechanik/x1_seitencrash",
-   "target": "REQ-P14",
+   "target": "REQ-P11",
    "key": "gehoert_zu"
   },
   {
    "typ": "erwaehnt",
    "quelle": "Textvorkommen",
    "source": "sim/mechanik/x1_seitencrash",
-   "target": "REQ-P14",
+   "target": "REQ-P11",
    "key": "erwaehnt"
   },
   {
@@ -55806,28 +55813,28 @@
    "typ": "gehoert_zu",
    "quelle": "ERWARTUNG ## Anforderung",
    "source": "sim/vergleich_produkte",
-   "target": "REQ-P07",
+   "target": "REQ-P02",
    "key": "gehoert_zu"
   },
   {
    "typ": "erwaehnt",
    "quelle": "Textvorkommen",
    "source": "sim/vergleich_produkte",
-   "target": "REQ-P07",
+   "target": "REQ-P02",
    "key": "erwaehnt"
   },
   {
    "typ": "gehoert_zu",
    "quelle": "ERWARTUNG ## Anforderung",
    "source": "sim/vergleich_produkte",
-   "target": "REQ-P02",
+   "target": "REQ-P07",
    "key": "gehoert_zu"
   },
   {
    "typ": "erwaehnt",
    "quelle": "Textvorkommen",
    "source": "sim/vergleich_produkte",
-   "target": "REQ-P02",
+   "target": "REQ-P07",
    "key": "erwaehnt"
   },
   {
@@ -55883,28 +55890,28 @@
    "typ": "gehoert_zu",
    "quelle": "ERWARTUNG ## Anforderung",
    "source": "sim/verifikation_werkzeuge",
-   "target": "REQ-D01",
+   "target": "REQ-D09",
    "key": "gehoert_zu"
   },
   {
    "typ": "erwaehnt",
    "quelle": "Textvorkommen",
    "source": "sim/verifikation_werkzeuge",
-   "target": "REQ-D01",
+   "target": "REQ-D09",
    "key": "erwaehnt"
   },
   {
    "typ": "gehoert_zu",
    "quelle": "ERWARTUNG ## Anforderung",
    "source": "sim/verifikation_werkzeuge",
-   "target": "REQ-D09",
+   "target": "REQ-D01",
    "key": "gehoert_zu"
   },
   {
    "typ": "erwaehnt",
    "quelle": "Textvorkommen",
    "source": "sim/verifikation_werkzeuge",
-   "target": "REQ-D09",
+   "target": "REQ-D01",
    "key": "erwaehnt"
   },
   {
@@ -69415,6 +69422,27 @@
    "quelle": "Textvorkommen Pfad",
    "source": "praesentation/bausteine/X3.md",
    "target": "sim/mechanik/x3_crash_g5/verformung_LFP_a.png",
+   "key": "erwaehnt"
+  },
+  {
+   "typ": "erwaehnt",
+   "quelle": "Textvorkommen",
+   "source": "praesentation/bausteine/zerlegung_schaltbox.md",
+   "target": "B-BAT-061",
+   "key": "erwaehnt"
+  },
+  {
+   "typ": "erwaehnt",
+   "quelle": "Textvorkommen",
+   "source": "praesentation/bausteine/zerlegung_schaltbox.md",
+   "target": "B-BAT-062",
+   "key": "erwaehnt"
+  },
+  {
+   "typ": "erwaehnt",
+   "quelle": "Textvorkommen",
+   "source": "praesentation/bausteine/zerlegung_schaltbox.md",
+   "target": "BT-710",
    "key": "erwaehnt"
   }
  ],

@@ -1,0 +1,1931 @@
+{
+ "hinweis": "KI-generiert (Claude Sonnet 5.5, 2026-11-30), Entwurf. Darstellungsabstände (Explosion), keine Rechengrößen. Erzeugt von pm/zerlegung/explosion_plan.py.",
+ "ebenen_mm": {
+  "wanne": 0,
+  "g3": 45,
+  "g2geraet": 115,
+  "schiene": 215,
+  "schlauch": 300,
+  "kabelschuh": 350,
+  "dichtung": 440,
+  "deckel": 490
+ },
+ "stecker_dx_mm": -150,
+ "mutter_auszug_mm": 30.0,
+ "staffel_mm": 15.0,
+ "teile_zahl": 104,
+ "teile": [
+  {
+   "id": "700.1/Schaltbox_Wanne/1",
+   "name": "Schaltbox_Wanne",
+   "gruppe": "G1",
+   "art": "einzelteil",
+   "werkstoff": "Al",
+   "vektor_mm": [
+    0.0,
+    0.0,
+    0
+   ],
+   "regel": "Wanne bleibt (Ebene 0)"
+  },
+  {
+   "id": "700.1b/Schaltbox_Deckel/1",
+   "name": "Schaltbox_Deckel",
+   "gruppe": "G1",
+   "art": "einzelteil",
+   "werkstoff": "Al_eloxiert",
+   "vektor_mm": [
+    0.0,
+    0.0,
+    490
+   ],
+   "regel": "Deckel nach +z"
+  },
+  {
+   "id": "700.1b/Schaltbox_Druckausgleich_Kappe/1",
+   "name": "Schaltbox_Druckausgleich_Kappe",
+   "gruppe": "G1",
+   "art": "kaufteil",
+   "werkstoff": "PA66GF30",
+   "vektor_mm": [
+    0.0,
+    0.0,
+    490
+   ],
+   "regel": "Kappe sitzt im Deckel, mit Deckel"
+  },
+  {
+   "id": "440.2/Schiene_HV_ein_plus__Pyrosicherung.a/1",
+   "name": "Schiene_HV_ein_plus__Pyrosicherung.a",
+   "gruppe": "G2",
+   "art": "einzelteil",
+   "werkstoff": "Cu",
+   "vektor_mm": [
+    0.0,
+    0.0,
+    215
+   ],
+   "regel": "Stromschiene Ebene 3"
+  },
+  {
+   "id": "440.2/Schiene_Pyrosicherung.b__Hauptschuetz_plus.a/1",
+   "name": "Schiene_Pyrosicherung.b__Hauptschuetz_plus.a",
+   "gruppe": "G2",
+   "art": "einzelteil",
+   "werkstoff": "Cu",
+   "vektor_mm": [
+    0.0,
+    0.0,
+    215
+   ],
+   "regel": "Stromschiene Ebene 3"
+  },
+  {
+   "id": "440.2/Schiene_Pyrosicherung.b__Vorladeschuetz.a/1",
+   "name": "Schiene_Pyrosicherung.b__Vorladeschuetz.a",
+   "gruppe": "G2",
+   "art": "einzelteil",
+   "werkstoff": "Cu",
+   "vektor_mm": [
+    0.0,
+    0.0,
+    215
+   ],
+   "regel": "Stromschiene Ebene 3"
+  },
+  {
+   "id": "440.2/Schiene_Vorladeschuetz.b__Vorladewiderstand.a/1",
+   "name": "Schiene_Vorladeschuetz.b__Vorladewiderstand.a",
+   "gruppe": "G2",
+   "art": "einzelteil",
+   "werkstoff": "Cu",
+   "vektor_mm": [
+    0.0,
+    0.0,
+    215
+   ],
+   "regel": "Stromschiene Ebene 3"
+  },
+  {
+   "id": "440.2/Schiene_Vorladewiderstand.b__Hauptschuetz_plus.b/1",
+   "name": "Schiene_Vorladewiderstand.b__Hauptschuetz_plus.b",
+   "gruppe": "G2",
+   "art": "einzelteil",
+   "werkstoff": "Cu",
+   "vektor_mm": [
+    0.0,
+    0.0,
+    215
+   ],
+   "regel": "Stromschiene Ebene 3"
+  },
+  {
+   "id": "440.2/Schiene_Hauptschuetz_plus.b__Schmelzsicherung.a/1",
+   "name": "Schiene_Hauptschuetz_plus.b__Schmelzsicherung.a",
+   "gruppe": "G2",
+   "art": "einzelteil",
+   "werkstoff": "Cu",
+   "vektor_mm": [
+    0.0,
+    0.0,
+    215
+   ],
+   "regel": "Stromschiene Ebene 3"
+  },
+  {
+   "id": "440.2/Schiene_Hauptschuetz_plus.b__HV250.plus/1",
+   "name": "Schiene_Hauptschuetz_plus.b__HV250.plus",
+   "gruppe": "G2",
+   "art": "einzelteil",
+   "werkstoff": "Cu",
+   "vektor_mm": [
+    0.0,
+    0.0,
+    215
+   ],
+   "regel": "Stromschiene Ebene 3"
+  },
+  {
+   "id": "440.2/Schiene_Schmelzsicherung.b__HV40.plus/1",
+   "name": "Schiene_Schmelzsicherung.b__HV40.plus",
+   "gruppe": "G2",
+   "art": "einzelteil",
+   "werkstoff": "Cu",
+   "vektor_mm": [
+    0.0,
+    0.0,
+    215
+   ],
+   "regel": "Stromschiene Ebene 3"
+  },
+  {
+   "id": "440.2/Schiene_HV_ein_minus__Shunt.a/1",
+   "name": "Schiene_HV_ein_minus__Shunt.a",
+   "gruppe": "G2",
+   "art": "einzelteil",
+   "werkstoff": "Cu",
+   "vektor_mm": [
+    0.0,
+    0.0,
+    215
+   ],
+   "regel": "Stromschiene Ebene 3"
+  },
+  {
+   "id": "440.2/Schiene_Shunt.b__Hauptschuetz_minus.a/1",
+   "name": "Schiene_Shunt.b__Hauptschuetz_minus.a",
+   "gruppe": "G2",
+   "art": "einzelteil",
+   "werkstoff": "Cu",
+   "vektor_mm": [
+    0.0,
+    0.0,
+    215
+   ],
+   "regel": "Stromschiene Ebene 3"
+  },
+  {
+   "id": "440.2/Schiene_Hauptschuetz_minus.b__HV250.minus/1",
+   "name": "Schiene_Hauptschuetz_minus.b__HV250.minus",
+   "gruppe": "G2",
+   "art": "einzelteil",
+   "werkstoff": "Cu",
+   "vektor_mm": [
+    0.0,
+    0.0,
+    215
+   ],
+   "regel": "Stromschiene Ebene 3"
+  },
+  {
+   "id": "440.2/Schiene_Hauptschuetz_minus.b__HV40.minus/1",
+   "name": "Schiene_Hauptschuetz_minus.b__HV40.minus",
+   "gruppe": "G2",
+   "art": "einzelteil",
+   "werkstoff": "Cu",
+   "vektor_mm": [
+    0.0,
+    0.0,
+    215
+   ],
+   "regel": "Stromschiene Ebene 3"
+  },
+  {
+   "id": "300.1/BMS_Platine/1",
+   "name": "BMS_Platine",
+   "gruppe": "G3",
+   "art": "baugruppe",
+   "werkstoff": "Leiterplatte",
+   "vektor_mm": [
+    0.0,
+    0.0,
+    45
+   ],
+   "regel": "Gerät G3 Ebene 1"
+  },
+  {
+   "id": "300.4/Shunt/1",
+   "name": "Shunt",
+   "gruppe": "G2",
+   "art": "kaufteil",
+   "werkstoff": "Cu",
+   "vektor_mm": [
+    0.0,
+    0.0,
+    115
+   ],
+   "regel": "Gerät G2 Ebene 2"
+  },
+  {
+   "id": "300.5/Isolationswaechter/1",
+   "name": "Isolationswaechter",
+   "gruppe": "G3",
+   "art": "kaufteil",
+   "werkstoff": "Leiterplatte",
+   "vektor_mm": [
+    0.0,
+    0.0,
+    170
+   ],
+   "regel": "Gerät G3 Ebene 1b (höher gestellt, sonst von Schienen verdeckt)"
+  },
+  {
+   "id": "700.2/Hauptschuetz_plus/1",
+   "name": "Hauptschuetz_plus",
+   "gruppe": "G2",
+   "art": "kaufteil",
+   "werkstoff": "Stahl",
+   "vektor_mm": [
+    0.0,
+    0.0,
+    115
+   ],
+   "regel": "Gerät G2 Ebene 2"
+  },
+  {
+   "id": "700.2/Hauptschuetz_minus/1",
+   "name": "Hauptschuetz_minus",
+   "gruppe": "G2",
+   "art": "kaufteil",
+   "werkstoff": "Stahl",
+   "vektor_mm": [
+    0.0,
+    0.0,
+    115
+   ],
+   "regel": "Gerät G2 Ebene 2"
+  },
+  {
+   "id": "700.3/Vorladeschuetz/1",
+   "name": "Vorladeschuetz",
+   "gruppe": "G2",
+   "art": "kaufteil",
+   "werkstoff": "Stahl",
+   "vektor_mm": [
+    0.0,
+    0.0,
+    115
+   ],
+   "regel": "Gerät G2 Ebene 2"
+  },
+  {
+   "id": "700.3/Vorladewiderstand/1",
+   "name": "Vorladewiderstand",
+   "gruppe": "G2",
+   "art": "kaufteil",
+   "werkstoff": "Stahl",
+   "vektor_mm": [
+    0.0,
+    0.0,
+    115
+   ],
+   "regel": "Gerät G2 Ebene 2"
+  },
+  {
+   "id": "700.4/Pyrosicherung/1",
+   "name": "Pyrosicherung",
+   "gruppe": "G2",
+   "art": "kaufteil",
+   "werkstoff": "Stahl",
+   "vektor_mm": [
+    0.0,
+    0.0,
+    115
+   ],
+   "regel": "Gerät G2 Ebene 2"
+  },
+  {
+   "id": "700.4/Schmelzsicherung/1",
+   "name": "Schmelzsicherung",
+   "gruppe": "G2",
+   "art": "kaufteil",
+   "werkstoff": "Kunststoff",
+   "vektor_mm": [
+    0.0,
+    0.0,
+    115
+   ],
+   "regel": "Gerät G2 Ebene 2"
+  },
+  {
+   "id": "700.6/HV250/1",
+   "name": "HV250",
+   "gruppe": "G4",
+   "art": "kaufteil",
+   "werkstoff": "PA66GF30",
+   "vektor_mm": [
+    -150,
+    0.0,
+    25
+   ],
+   "regel": "Stecker nach vorn (-x)"
+  },
+  {
+   "id": "700.6/HV40/1",
+   "name": "HV40",
+   "gruppe": "G4",
+   "art": "kaufteil",
+   "werkstoff": "PA66GF30",
+   "vektor_mm": [
+    -150,
+    0.0,
+    25
+   ],
+   "regel": "Stecker nach vorn (-x)"
+  },
+  {
+   "id": "700.7/NV/1",
+   "name": "NV",
+   "gruppe": "G4",
+   "art": "kaufteil",
+   "werkstoff": "PA66GF30",
+   "vektor_mm": [
+    -150,
+    0.0,
+    25
+   ],
+   "regel": "Stecker nach vorn (-x)"
+  },
+  {
+   "id": "700.8/Entgasungsventil/1",
+   "name": "Entgasungsventil",
+   "gruppe": "G1",
+   "art": "kaufteil",
+   "werkstoff": "PA66GF30",
+   "vektor_mm": [
+    80,
+    0.0,
+    0.0
+   ],
+   "regel": "Ventil nach außen (+x)"
+  },
+  {
+   "id": "700.10/Gassensor/1",
+   "name": "Gassensor",
+   "gruppe": "G3",
+   "art": "kaufteil",
+   "werkstoff": "PA66GF30",
+   "vektor_mm": [
+    0.0,
+    0.0,
+    45
+   ],
+   "regel": "Gerät G3 Ebene 1"
+  },
+  {
+   "id": "700.11/Typschild/1",
+   "name": "Typschild",
+   "gruppe": "G1",
+   "art": "einzelteil",
+   "werkstoff": "Al",
+   "vektor_mm": [
+    1486.0,
+    -320.0,
+    32.85
+   ],
+   "regel": "Typschild: Original weit entfernt (Pack), zur Darstellung an die Schaltbox gesetzt",
+   "versetzt": true,
+   "original_schwerpunkt_mm": [
+    300.0,
+    1330.0,
+    117.15
+   ]
+  },
+  {
+   "id": "580.1/Dichtung_Schaltbox/1",
+   "name": "Dichtung_Schaltbox",
+   "gruppe": "G1",
+   "art": "einzelteil",
+   "werkstoff": "EPDM",
+   "vektor_mm": [
+    0.0,
+    0.0,
+    440
+   ],
+   "regel": "Dichtung zwischen Wanne und Deckel"
+  },
+  {
+   "id": "590.1/Linsenkopf_068_M5_BT-710/1",
+   "name": "Linsenkopf_068_M5_BT-710",
+   "gruppe": "G1",
+   "art": "normteil",
+   "werkstoff": "Stahl",
+   "vektor_mm": [
+    0.0,
+    0.0,
+    519.5
+   ],
+   "achse": "z",
+   "richtung": 1,
+   "auszug_mm": 29.5,
+   "zuschlag_mm": 0,
+   "staffel_nr": 0,
+   "regel": "Schraube, Achse z, Richtung zum Kopf (größerer Querschnitt)",
+   "verbindung": "V01",
+   "kopf_breite_unten_oben": [
+    10.0,
+    17.09
+   ]
+  },
+  {
+   "id": "590.1/Linsenkopf_069_M5_BT-710/1",
+   "name": "Linsenkopf_069_M5_BT-710",
+   "gruppe": "G1",
+   "art": "normteil",
+   "werkstoff": "Stahl",
+   "vektor_mm": [
+    0.0,
+    0.0,
+    519.5
+   ],
+   "achse": "z",
+   "richtung": 1,
+   "auszug_mm": 29.5,
+   "zuschlag_mm": 0,
+   "staffel_nr": 0,
+   "regel": "Schraube, Achse z, Richtung zum Kopf (größerer Querschnitt)",
+   "verbindung": "V02",
+   "kopf_breite_unten_oben": [
+    10.0,
+    17.09
+   ]
+  },
+  {
+   "id": "590.1/Linsenkopf_070_M5_BT-710/1",
+   "name": "Linsenkopf_070_M5_BT-710",
+   "gruppe": "G1",
+   "art": "normteil",
+   "werkstoff": "Stahl",
+   "vektor_mm": [
+    0.0,
+    0.0,
+    519.5
+   ],
+   "achse": "z",
+   "richtung": 1,
+   "auszug_mm": 29.5,
+   "zuschlag_mm": 0,
+   "staffel_nr": 0,
+   "regel": "Schraube, Achse z, Richtung zum Kopf (größerer Querschnitt)",
+   "verbindung": "V03",
+   "kopf_breite_unten_oben": [
+    10.0,
+    17.09
+   ]
+  },
+  {
+   "id": "590.1/Linsenkopf_071_M5_BT-710/1",
+   "name": "Linsenkopf_071_M5_BT-710",
+   "gruppe": "G1",
+   "art": "normteil",
+   "werkstoff": "Stahl",
+   "vektor_mm": [
+    0.0,
+    0.0,
+    519.5
+   ],
+   "achse": "z",
+   "richtung": 1,
+   "auszug_mm": 29.5,
+   "zuschlag_mm": 0,
+   "staffel_nr": 0,
+   "regel": "Schraube, Achse z, Richtung zum Kopf (größerer Querschnitt)",
+   "verbindung": "V04",
+   "kopf_breite_unten_oben": [
+    10.0,
+    17.09
+   ]
+  },
+  {
+   "id": "590.1/Linsenkopf_072_M5_BT-710/1",
+   "name": "Linsenkopf_072_M5_BT-710",
+   "gruppe": "G1",
+   "art": "normteil",
+   "werkstoff": "Stahl",
+   "vektor_mm": [
+    0.0,
+    0.0,
+    519.5
+   ],
+   "achse": "z",
+   "richtung": 1,
+   "auszug_mm": 29.5,
+   "zuschlag_mm": 0,
+   "staffel_nr": 0,
+   "regel": "Schraube, Achse z, Richtung zum Kopf (größerer Querschnitt)",
+   "verbindung": "V05",
+   "kopf_breite_unten_oben": [
+    10.0,
+    17.09
+   ]
+  },
+  {
+   "id": "590.1/Linsenkopf_073_M5_BT-710/1",
+   "name": "Linsenkopf_073_M5_BT-710",
+   "gruppe": "G1",
+   "art": "normteil",
+   "werkstoff": "Stahl",
+   "vektor_mm": [
+    0.0,
+    0.0,
+    519.5
+   ],
+   "achse": "z",
+   "richtung": 1,
+   "auszug_mm": 29.5,
+   "zuschlag_mm": 0,
+   "staffel_nr": 0,
+   "regel": "Schraube, Achse z, Richtung zum Kopf (größerer Querschnitt)",
+   "verbindung": "V06",
+   "kopf_breite_unten_oben": [
+    10.0,
+    17.09
+   ]
+  },
+  {
+   "id": "590.1/Linsenkopf_074_M5_BT-710/1",
+   "name": "Linsenkopf_074_M5_BT-710",
+   "gruppe": "G1",
+   "art": "normteil",
+   "werkstoff": "Stahl",
+   "vektor_mm": [
+    0.0,
+    0.0,
+    519.5
+   ],
+   "achse": "z",
+   "richtung": 1,
+   "auszug_mm": 29.5,
+   "zuschlag_mm": 0,
+   "staffel_nr": 0,
+   "regel": "Schraube, Achse z, Richtung zum Kopf (größerer Querschnitt)",
+   "verbindung": "V07",
+   "kopf_breite_unten_oben": [
+    10.0,
+    17.09
+   ]
+  },
+  {
+   "id": "590.1/Linsenkopf_075_M5_BT-710/1",
+   "name": "Linsenkopf_075_M5_BT-710",
+   "gruppe": "G1",
+   "art": "normteil",
+   "werkstoff": "Stahl",
+   "vektor_mm": [
+    0.0,
+    0.0,
+    519.5
+   ],
+   "achse": "z",
+   "richtung": 1,
+   "auszug_mm": 29.5,
+   "zuschlag_mm": 0,
+   "staffel_nr": 0,
+   "regel": "Schraube, Achse z, Richtung zum Kopf (größerer Querschnitt)",
+   "verbindung": "V08",
+   "kopf_breite_unten_oben": [
+    10.0,
+    17.09
+   ]
+  },
+  {
+   "id": "590.1/Linsenkopf_076_M5_BT-710/1",
+   "name": "Linsenkopf_076_M5_BT-710",
+   "gruppe": "G1",
+   "art": "normteil",
+   "werkstoff": "Stahl",
+   "vektor_mm": [
+    0.0,
+    0.0,
+    519.5
+   ],
+   "achse": "z",
+   "richtung": 1,
+   "auszug_mm": 29.5,
+   "zuschlag_mm": 0,
+   "staffel_nr": 0,
+   "regel": "Schraube, Achse z, Richtung zum Kopf (größerer Querschnitt)",
+   "verbindung": "V09",
+   "kopf_breite_unten_oben": [
+    10.0,
+    17.09
+   ]
+  },
+  {
+   "id": "590.1/Linsenkopf_077_M5_BT-710/1",
+   "name": "Linsenkopf_077_M5_BT-710",
+   "gruppe": "G1",
+   "art": "normteil",
+   "werkstoff": "Stahl",
+   "vektor_mm": [
+    0.0,
+    0.0,
+    519.5
+   ],
+   "achse": "z",
+   "richtung": 1,
+   "auszug_mm": 29.5,
+   "zuschlag_mm": 0,
+   "staffel_nr": 0,
+   "regel": "Schraube, Achse z, Richtung zum Kopf (größerer Querschnitt)",
+   "verbindung": "V10",
+   "kopf_breite_unten_oben": [
+    10.0,
+    17.09
+   ]
+  },
+  {
+   "id": "590.1/Linsenkopf_078_M5_BT-710/1",
+   "name": "Linsenkopf_078_M5_BT-710",
+   "gruppe": "G1",
+   "art": "normteil",
+   "werkstoff": "Stahl",
+   "vektor_mm": [
+    0.0,
+    0.0,
+    519.5
+   ],
+   "achse": "z",
+   "richtung": 1,
+   "auszug_mm": 29.5,
+   "zuschlag_mm": 0,
+   "staffel_nr": 0,
+   "regel": "Schraube, Achse z, Richtung zum Kopf (größerer Querschnitt)",
+   "verbindung": "V11",
+   "kopf_breite_unten_oben": [
+    10.0,
+    17.09
+   ]
+  },
+  {
+   "id": "590.1/Linsenkopf_079_M5_BT-710/1",
+   "name": "Linsenkopf_079_M5_BT-710",
+   "gruppe": "G1",
+   "art": "normteil",
+   "werkstoff": "Stahl",
+   "vektor_mm": [
+    0.0,
+    0.0,
+    519.5
+   ],
+   "achse": "z",
+   "richtung": 1,
+   "auszug_mm": 29.5,
+   "zuschlag_mm": 0,
+   "staffel_nr": 0,
+   "regel": "Schraube, Achse z, Richtung zum Kopf (größerer Querschnitt)",
+   "verbindung": "V12",
+   "kopf_breite_unten_oben": [
+    10.0,
+    17.09
+   ]
+  },
+  {
+   "id": "590.1/Linsenkopf_080_M5_BT-710/1",
+   "name": "Linsenkopf_080_M5_BT-710",
+   "gruppe": "G1",
+   "art": "normteil",
+   "werkstoff": "Stahl",
+   "vektor_mm": [
+    0.0,
+    0.0,
+    519.5
+   ],
+   "achse": "z",
+   "richtung": 1,
+   "auszug_mm": 29.5,
+   "zuschlag_mm": 0,
+   "staffel_nr": 0,
+   "regel": "Schraube, Achse z, Richtung zum Kopf (größerer Querschnitt)",
+   "verbindung": "V13",
+   "kopf_breite_unten_oben": [
+    10.0,
+    17.09
+   ]
+  },
+  {
+   "id": "590.1/Linsenkopf_081_M5_BT-710/1",
+   "name": "Linsenkopf_081_M5_BT-710",
+   "gruppe": "G1",
+   "art": "normteil",
+   "werkstoff": "Stahl",
+   "vektor_mm": [
+    0.0,
+    0.0,
+    519.5
+   ],
+   "achse": "z",
+   "richtung": 1,
+   "auszug_mm": 29.5,
+   "zuschlag_mm": 0,
+   "staffel_nr": 0,
+   "regel": "Schraube, Achse z, Richtung zum Kopf (größerer Querschnitt)",
+   "verbindung": "V14",
+   "kopf_breite_unten_oben": [
+    10.0,
+    17.09
+   ]
+  },
+  {
+   "id": "590.1/Linsenkopf_082_M5_BT-710/1",
+   "name": "Linsenkopf_082_M5_BT-710",
+   "gruppe": "G1",
+   "art": "normteil",
+   "werkstoff": "Stahl",
+   "vektor_mm": [
+    0.0,
+    0.0,
+    519.5
+   ],
+   "achse": "z",
+   "richtung": 1,
+   "auszug_mm": 29.5,
+   "zuschlag_mm": 0,
+   "staffel_nr": 0,
+   "regel": "Schraube, Achse z, Richtung zum Kopf (größerer Querschnitt)",
+   "verbindung": "V15",
+   "kopf_breite_unten_oben": [
+    10.0,
+    17.09
+   ]
+  },
+  {
+   "id": "590.1/Linsenkopf_083_M5_BT-710/1",
+   "name": "Linsenkopf_083_M5_BT-710",
+   "gruppe": "G1",
+   "art": "normteil",
+   "werkstoff": "Stahl",
+   "vektor_mm": [
+    0.0,
+    0.0,
+    519.5
+   ],
+   "achse": "z",
+   "richtung": 1,
+   "auszug_mm": 29.5,
+   "zuschlag_mm": 0,
+   "staffel_nr": 0,
+   "regel": "Schraube, Achse z, Richtung zum Kopf (größerer Querschnitt)",
+   "verbindung": "V16",
+   "kopf_breite_unten_oben": [
+    10.0,
+    17.09
+   ]
+  },
+  {
+   "id": "590.1/Linsenkopf_084_M5_BT-710/1",
+   "name": "Linsenkopf_084_M5_BT-710",
+   "gruppe": "G1",
+   "art": "normteil",
+   "werkstoff": "Stahl",
+   "vektor_mm": [
+    0.0,
+    0.0,
+    519.5
+   ],
+   "achse": "z",
+   "richtung": 1,
+   "auszug_mm": 29.5,
+   "zuschlag_mm": 0,
+   "staffel_nr": 0,
+   "regel": "Schraube, Achse z, Richtung zum Kopf (größerer Querschnitt)",
+   "verbindung": "V17",
+   "kopf_breite_unten_oben": [
+    10.0,
+    17.09
+   ]
+  },
+  {
+   "id": "590.1/Linsenkopf_085_M5_BT-710/1",
+   "name": "Linsenkopf_085_M5_BT-710",
+   "gruppe": "G1",
+   "art": "normteil",
+   "werkstoff": "Stahl",
+   "vektor_mm": [
+    0.0,
+    0.0,
+    519.5
+   ],
+   "achse": "z",
+   "richtung": 1,
+   "auszug_mm": 29.5,
+   "zuschlag_mm": 0,
+   "staffel_nr": 0,
+   "regel": "Schraube, Achse z, Richtung zum Kopf (größerer Querschnitt)",
+   "verbindung": "V18",
+   "kopf_breite_unten_oben": [
+    10.0,
+    17.09
+   ]
+  },
+  {
+   "id": "590.1/Linsenkopf_086_M5_BT-710/1",
+   "name": "Linsenkopf_086_M5_BT-710",
+   "gruppe": "G1",
+   "art": "normteil",
+   "werkstoff": "Stahl",
+   "vektor_mm": [
+    0.0,
+    0.0,
+    519.5
+   ],
+   "achse": "z",
+   "richtung": 1,
+   "auszug_mm": 29.5,
+   "zuschlag_mm": 0,
+   "staffel_nr": 0,
+   "regel": "Schraube, Achse z, Richtung zum Kopf (größerer Querschnitt)",
+   "verbindung": "V19",
+   "kopf_breite_unten_oben": [
+    10.0,
+    17.09
+   ]
+  },
+  {
+   "id": "590.1/Linsenkopf_087_M5_BT-710/1",
+   "name": "Linsenkopf_087_M5_BT-710",
+   "gruppe": "G1",
+   "art": "normteil",
+   "werkstoff": "Stahl",
+   "vektor_mm": [
+    0.0,
+    0.0,
+    519.5
+   ],
+   "achse": "z",
+   "richtung": 1,
+   "auszug_mm": 29.5,
+   "zuschlag_mm": 0,
+   "staffel_nr": 0,
+   "regel": "Schraube, Achse z, Richtung zum Kopf (größerer Querschnitt)",
+   "verbindung": "V20",
+   "kopf_breite_unten_oben": [
+    10.0,
+    17.09
+   ]
+  },
+  {
+   "id": "590.1/Linsenkopf_088_M5_BT-710/1",
+   "name": "Linsenkopf_088_M5_BT-710",
+   "gruppe": "G1",
+   "art": "normteil",
+   "werkstoff": "Stahl",
+   "vektor_mm": [
+    0.0,
+    0.0,
+    519.5
+   ],
+   "achse": "z",
+   "richtung": 1,
+   "auszug_mm": 29.5,
+   "zuschlag_mm": 0,
+   "staffel_nr": 0,
+   "regel": "Schraube, Achse z, Richtung zum Kopf (größerer Querschnitt)",
+   "verbindung": "V21",
+   "kopf_breite_unten_oben": [
+    10.0,
+    17.09
+   ]
+  },
+  {
+   "id": "590.1/Linsenkopf_089_M5_BT-710/1",
+   "name": "Linsenkopf_089_M5_BT-710",
+   "gruppe": "G1",
+   "art": "normteil",
+   "werkstoff": "Stahl",
+   "vektor_mm": [
+    0.0,
+    0.0,
+    519.5
+   ],
+   "achse": "z",
+   "richtung": 1,
+   "auszug_mm": 29.5,
+   "zuschlag_mm": 0,
+   "staffel_nr": 0,
+   "regel": "Schraube, Achse z, Richtung zum Kopf (größerer Querschnitt)",
+   "verbindung": "V22",
+   "kopf_breite_unten_oben": [
+    10.0,
+    17.09
+   ]
+  },
+  {
+   "id": "590.1/Linsenkopf_090_M5_BT-710/1",
+   "name": "Linsenkopf_090_M5_BT-710",
+   "gruppe": "G1",
+   "art": "normteil",
+   "werkstoff": "Stahl",
+   "vektor_mm": [
+    0.0,
+    0.0,
+    519.5
+   ],
+   "achse": "z",
+   "richtung": 1,
+   "auszug_mm": 29.5,
+   "zuschlag_mm": 0,
+   "staffel_nr": 0,
+   "regel": "Schraube, Achse z, Richtung zum Kopf (größerer Querschnitt)",
+   "verbindung": "V23",
+   "kopf_breite_unten_oben": [
+    10.0,
+    17.09
+   ]
+  },
+  {
+   "id": "590.1/Linsenkopf_091_M5_BT-710/1",
+   "name": "Linsenkopf_091_M5_BT-710",
+   "gruppe": "G1",
+   "art": "normteil",
+   "werkstoff": "Stahl",
+   "vektor_mm": [
+    0.0,
+    0.0,
+    519.5
+   ],
+   "achse": "z",
+   "richtung": 1,
+   "auszug_mm": 29.5,
+   "zuschlag_mm": 0,
+   "staffel_nr": 0,
+   "regel": "Schraube, Achse z, Richtung zum Kopf (größerer Querschnitt)",
+   "verbindung": "V24",
+   "kopf_breite_unten_oben": [
+    10.0,
+    17.09
+   ]
+  },
+  {
+   "id": "590.1/Linsenkopf_092_M5_BT-710/1",
+   "name": "Linsenkopf_092_M5_BT-710",
+   "gruppe": "G1",
+   "art": "normteil",
+   "werkstoff": "Stahl",
+   "vektor_mm": [
+    0.0,
+    0.0,
+    519.5
+   ],
+   "achse": "z",
+   "richtung": 1,
+   "auszug_mm": 29.5,
+   "zuschlag_mm": 0,
+   "staffel_nr": 0,
+   "regel": "Schraube, Achse z, Richtung zum Kopf (größerer Querschnitt)",
+   "verbindung": "V25",
+   "kopf_breite_unten_oben": [
+    10.0,
+    17.09
+   ]
+  },
+  {
+   "id": "590.1/Linsenkopf_093_M5_BT-710/1",
+   "name": "Linsenkopf_093_M5_BT-710",
+   "gruppe": "G1",
+   "art": "normteil",
+   "werkstoff": "Stahl",
+   "vektor_mm": [
+    0.0,
+    0.0,
+    519.5
+   ],
+   "achse": "z",
+   "richtung": 1,
+   "auszug_mm": 29.5,
+   "zuschlag_mm": 0,
+   "staffel_nr": 0,
+   "regel": "Schraube, Achse z, Richtung zum Kopf (größerer Querschnitt)",
+   "verbindung": "V26",
+   "kopf_breite_unten_oben": [
+    10.0,
+    17.09
+   ]
+  },
+  {
+   "id": "590.1/Mutter_096_M8_BT-440/1",
+   "name": "Mutter_096_M8_BT-440",
+   "gruppe": "G2",
+   "art": "normteil",
+   "werkstoff": "Stahl",
+   "vektor_mm": [
+    30.0,
+    0.0,
+    215.0
+   ],
+   "achse": "x",
+   "richtung": 1,
+   "auszug_mm": 30.0,
+   "zuschlag_mm": 0,
+   "staffel_nr": 0,
+   "regel": "Mutter, Achse kleinstes Maß, Richtung weg vom Mittel der Partner",
+   "verbindung": "V37",
+   "kopf_breite_unten_oben": null
+  },
+  {
+   "id": "590.1/Mutter_097_M8_BT-440/1",
+   "name": "Mutter_097_M8_BT-440",
+   "gruppe": "G2",
+   "art": "normteil",
+   "werkstoff": "Stahl",
+   "vektor_mm": [
+    -30.0,
+    0.0,
+    215.0
+   ],
+   "achse": "x",
+   "richtung": -1,
+   "auszug_mm": 30.0,
+   "zuschlag_mm": 0,
+   "staffel_nr": 0,
+   "regel": "Mutter, Achse kleinstes Maß, Richtung weg vom Mittel der Partner",
+   "verbindung": "V38",
+   "kopf_breite_unten_oben": null
+  },
+  {
+   "id": "590.1/Mutter_098_M8_BT-440/1",
+   "name": "Mutter_098_M8_BT-440",
+   "gruppe": "G2",
+   "art": "normteil",
+   "werkstoff": "Stahl",
+   "vektor_mm": [
+    0.0,
+    -30.0,
+    215.0
+   ],
+   "achse": "y",
+   "richtung": -1,
+   "auszug_mm": 30.0,
+   "zuschlag_mm": 0,
+   "staffel_nr": 0,
+   "regel": "Mutter, Achse kleinstes Maß, Richtung weg vom Mittel der Partner",
+   "verbindung": "V39",
+   "kopf_breite_unten_oben": null
+  },
+  {
+   "id": "590.1/Mutter_099_M8_BT-440/1",
+   "name": "Mutter_099_M8_BT-440",
+   "gruppe": "G2",
+   "art": "normteil",
+   "werkstoff": "Stahl",
+   "vektor_mm": [
+    -45.0,
+    0.0,
+    215.0
+   ],
+   "achse": "x",
+   "richtung": -1,
+   "auszug_mm": 45.0,
+   "zuschlag_mm": 0,
+   "staffel_nr": 1,
+   "regel": "Mutter, Achse kleinstes Maß, Richtung weg vom Mittel der Partner",
+   "verbindung": "V38",
+   "kopf_breite_unten_oben": null
+  },
+  {
+   "id": "590.1/Mutter_100_M8_BT-440/1",
+   "name": "Mutter_100_M8_BT-440",
+   "gruppe": "G2",
+   "art": "normteil",
+   "werkstoff": "Stahl",
+   "vektor_mm": [
+    0.0,
+    -30.0,
+    215.0
+   ],
+   "achse": "y",
+   "richtung": -1,
+   "auszug_mm": 30.0,
+   "zuschlag_mm": 0,
+   "staffel_nr": 0,
+   "regel": "Mutter, Achse kleinstes Maß, Richtung weg vom Mittel der Partner",
+   "verbindung": "V40",
+   "kopf_breite_unten_oben": null
+  },
+  {
+   "id": "590.1/Mutter_101_M8_BT-440/1",
+   "name": "Mutter_101_M8_BT-440",
+   "gruppe": "G2",
+   "art": "normteil",
+   "werkstoff": "Stahl",
+   "vektor_mm": [
+    0.0,
+    -70.0,
+    215.0
+   ],
+   "achse": "y",
+   "richtung": -1,
+   "auszug_mm": 30.0,
+   "zuschlag_mm": 40,
+   "staffel_nr": 0,
+   "regel": "Mutter, Achse kleinstes Maß, Richtung weg vom Mittel der Partner",
+   "verbindung": "V41",
+   "kopf_breite_unten_oben": null
+  },
+  {
+   "id": "590.1/Mutter_102_M8_BT-440/1",
+   "name": "Mutter_102_M8_BT-440",
+   "gruppe": "G2",
+   "art": "normteil",
+   "werkstoff": "Stahl",
+   "vektor_mm": [
+    0.0,
+    -30.0,
+    215.0
+   ],
+   "achse": "y",
+   "richtung": -1,
+   "auszug_mm": 30.0,
+   "zuschlag_mm": 0,
+   "staffel_nr": 0,
+   "regel": "Mutter, Achse kleinstes Maß, Richtung weg vom Mittel der Partner",
+   "verbindung": "V42",
+   "kopf_breite_unten_oben": null
+  },
+  {
+   "id": "590.1/Mutter_103_M8_BT-440/1",
+   "name": "Mutter_103_M8_BT-440",
+   "gruppe": "G2",
+   "art": "normteil",
+   "werkstoff": "Stahl",
+   "vektor_mm": [
+    0.0,
+    -30.0,
+    215.0
+   ],
+   "achse": "y",
+   "richtung": -1,
+   "auszug_mm": 30.0,
+   "zuschlag_mm": 0,
+   "staffel_nr": 0,
+   "regel": "Mutter, Achse kleinstes Maß, Richtung weg vom Mittel der Partner",
+   "verbindung": "V43",
+   "kopf_breite_unten_oben": null
+  },
+  {
+   "id": "590.1/Mutter_104_M8_BT-440/1",
+   "name": "Mutter_104_M8_BT-440",
+   "gruppe": "G2",
+   "art": "normteil",
+   "werkstoff": "Stahl",
+   "vektor_mm": [
+    0.0,
+    -30.0,
+    215.0
+   ],
+   "achse": "y",
+   "richtung": -1,
+   "auszug_mm": 30.0,
+   "zuschlag_mm": 0,
+   "staffel_nr": 0,
+   "regel": "Mutter, Achse kleinstes Maß, Richtung weg vom Mittel der Partner",
+   "verbindung": "V44",
+   "kopf_breite_unten_oben": null
+  },
+  {
+   "id": "590.1/Mutter_105_M8_BT-440/1",
+   "name": "Mutter_105_M8_BT-440",
+   "gruppe": "G2",
+   "art": "normteil",
+   "werkstoff": "Stahl",
+   "vektor_mm": [
+    0.0,
+    -45.0,
+    215.0
+   ],
+   "achse": "y",
+   "richtung": -1,
+   "auszug_mm": 45.0,
+   "zuschlag_mm": 0,
+   "staffel_nr": 1,
+   "regel": "Mutter, Achse kleinstes Maß, Richtung weg vom Mittel der Partner",
+   "verbindung": "V44",
+   "kopf_breite_unten_oben": null
+  },
+  {
+   "id": "590.1/Mutter_106_M8_BT-440/1",
+   "name": "Mutter_106_M8_BT-440",
+   "gruppe": "G2",
+   "art": "normteil",
+   "werkstoff": "Stahl",
+   "vektor_mm": [
+    30.0,
+    0.0,
+    215.0
+   ],
+   "achse": "x",
+   "richtung": 1,
+   "auszug_mm": 30.0,
+   "zuschlag_mm": 0,
+   "staffel_nr": 0,
+   "regel": "Mutter, Achse kleinstes Maß, Richtung weg vom Mittel der Partner",
+   "verbindung": "V45",
+   "kopf_breite_unten_oben": null
+  },
+  {
+   "id": "590.1/Mutter_107_M8_BT-440/1",
+   "name": "Mutter_107_M8_BT-440",
+   "gruppe": "G2",
+   "art": "normteil",
+   "werkstoff": "Stahl",
+   "vektor_mm": [
+    0.0,
+    -60.0,
+    215.0
+   ],
+   "achse": "y",
+   "richtung": -1,
+   "auszug_mm": 60.0,
+   "zuschlag_mm": 0,
+   "staffel_nr": 2,
+   "regel": "Mutter, Achse kleinstes Maß, Richtung weg vom Mittel der Partner",
+   "verbindung": "V44",
+   "kopf_breite_unten_oben": null
+  },
+  {
+   "id": "590.1/Mutter_108_M8_BT-440/1",
+   "name": "Mutter_108_M8_BT-440",
+   "gruppe": "G2",
+   "art": "normteil",
+   "werkstoff": "Stahl",
+   "vektor_mm": [
+    30.0,
+    0.0,
+    215.0
+   ],
+   "achse": "x",
+   "richtung": 1,
+   "auszug_mm": 30.0,
+   "zuschlag_mm": 0,
+   "staffel_nr": 0,
+   "regel": "Mutter, Achse kleinstes Maß, Richtung weg vom Mittel der Partner",
+   "verbindung": "V46",
+   "kopf_breite_unten_oben": null
+  },
+  {
+   "id": "590.1/Mutter_109_M8_BT-440/1",
+   "name": "Mutter_109_M8_BT-440",
+   "gruppe": "G2",
+   "art": "normteil",
+   "werkstoff": "Stahl",
+   "vektor_mm": [
+    30.0,
+    0.0,
+    215.0
+   ],
+   "achse": "x",
+   "richtung": 1,
+   "auszug_mm": 30.0,
+   "zuschlag_mm": 0,
+   "staffel_nr": 0,
+   "regel": "Mutter, Achse kleinstes Maß, Richtung weg vom Mittel der Partner",
+   "verbindung": "V47",
+   "kopf_breite_unten_oben": null
+  },
+  {
+   "id": "590.1/Mutter_110_M8_BT-440/1",
+   "name": "Mutter_110_M8_BT-440",
+   "gruppe": "G2",
+   "art": "normteil",
+   "werkstoff": "Stahl",
+   "vektor_mm": [
+    -30.0,
+    0.0,
+    215.0
+   ],
+   "achse": "x",
+   "richtung": -1,
+   "auszug_mm": 30.0,
+   "zuschlag_mm": 0,
+   "staffel_nr": 0,
+   "regel": "Mutter, Achse kleinstes Maß, Richtung weg vom Mittel der Partner",
+   "verbindung": "V48",
+   "kopf_breite_unten_oben": null
+  },
+  {
+   "id": "590.1/Mutter_111_M8_BT-440/1",
+   "name": "Mutter_111_M8_BT-440",
+   "gruppe": "G2",
+   "art": "normteil",
+   "werkstoff": "Stahl",
+   "vektor_mm": [
+    0.0,
+    0.0,
+    245.0
+   ],
+   "achse": "z",
+   "richtung": 1,
+   "auszug_mm": 30.0,
+   "zuschlag_mm": 0,
+   "staffel_nr": 0,
+   "regel": "Mutter, Achse kleinstes Maß, Richtung weg vom Mittel der Partner",
+   "verbindung": "V49",
+   "kopf_breite_unten_oben": null
+  },
+  {
+   "id": "590.1/Mutter_112_M8_BT-440/1",
+   "name": "Mutter_112_M8_BT-440",
+   "gruppe": "G2",
+   "art": "normteil",
+   "werkstoff": "Stahl",
+   "vektor_mm": [
+    0.0,
+    0.0,
+    245.0
+   ],
+   "achse": "z",
+   "richtung": 1,
+   "auszug_mm": 30.0,
+   "zuschlag_mm": 0,
+   "staffel_nr": 0,
+   "regel": "Mutter, Achse kleinstes Maß, Richtung weg vom Mittel der Partner",
+   "verbindung": "V50",
+   "kopf_breite_unten_oben": null
+  },
+  {
+   "id": "590.1/Mutter_113_M8_BT-440/1",
+   "name": "Mutter_113_M8_BT-440",
+   "gruppe": "G2",
+   "art": "normteil",
+   "werkstoff": "Stahl",
+   "vektor_mm": [
+    0.0,
+    -70.0,
+    215.0
+   ],
+   "achse": "y",
+   "richtung": -1,
+   "auszug_mm": 30.0,
+   "zuschlag_mm": 40,
+   "staffel_nr": 0,
+   "regel": "Mutter, Achse kleinstes Maß, Richtung weg vom Mittel der Partner",
+   "verbindung": "V51",
+   "kopf_breite_unten_oben": null
+  },
+  {
+   "id": "590.1/Mutter_114_M8_BT-440/1",
+   "name": "Mutter_114_M8_BT-440",
+   "gruppe": "G2",
+   "art": "normteil",
+   "werkstoff": "Stahl",
+   "vektor_mm": [
+    0.0,
+    -30.0,
+    215.0
+   ],
+   "achse": "y",
+   "richtung": -1,
+   "auszug_mm": 30.0,
+   "zuschlag_mm": 0,
+   "staffel_nr": 0,
+   "regel": "Mutter, Achse kleinstes Maß, Richtung weg vom Mittel der Partner",
+   "verbindung": "V52",
+   "kopf_breite_unten_oben": null
+  },
+  {
+   "id": "590.1/Mutter_115_M8_BT-440/1",
+   "name": "Mutter_115_M8_BT-440",
+   "gruppe": "G2",
+   "art": "normteil",
+   "werkstoff": "Stahl",
+   "vektor_mm": [
+    -30.0,
+    0.0,
+    215.0
+   ],
+   "achse": "x",
+   "richtung": -1,
+   "auszug_mm": 30.0,
+   "zuschlag_mm": 0,
+   "staffel_nr": 0,
+   "regel": "Mutter, Achse kleinstes Maß, Richtung weg vom Mittel der Partner",
+   "verbindung": "V53",
+   "kopf_breite_unten_oben": null
+  },
+  {
+   "id": "590.1/Mutter_116_M8_BT-440/1",
+   "name": "Mutter_116_M8_BT-440",
+   "gruppe": "G2",
+   "art": "normteil",
+   "werkstoff": "Stahl",
+   "vektor_mm": [
+    0.0,
+    -45.0,
+    215.0
+   ],
+   "achse": "y",
+   "richtung": -1,
+   "auszug_mm": 45.0,
+   "zuschlag_mm": 0,
+   "staffel_nr": 1,
+   "regel": "Mutter, Achse kleinstes Maß, Richtung weg vom Mittel der Partner",
+   "verbindung": "V52",
+   "kopf_breite_unten_oben": null
+  },
+  {
+   "id": "590.1/Mutter_117_M8_BT-440/1",
+   "name": "Mutter_117_M8_BT-440",
+   "gruppe": "G2",
+   "art": "normteil",
+   "werkstoff": "Stahl",
+   "vektor_mm": [
+    -30.0,
+    0.0,
+    215.0
+   ],
+   "achse": "x",
+   "richtung": -1,
+   "auszug_mm": 30.0,
+   "zuschlag_mm": 0,
+   "staffel_nr": 0,
+   "regel": "Mutter, Achse kleinstes Maß, Richtung weg vom Mittel der Partner",
+   "verbindung": "V54",
+   "kopf_breite_unten_oben": null
+  },
+  {
+   "id": "590.1/Sechskant_126_M5_BT-711/1",
+   "name": "Sechskant_126_M5_BT-711",
+   "gruppe": "G1",
+   "art": "normteil",
+   "werkstoff": "Stahl",
+   "vektor_mm": [
+    0.0,
+    0.0,
+    260.0
+   ],
+   "achse": "z",
+   "richtung": 1,
+   "auszug_mm": 15.0,
+   "zuschlag_mm": 130,
+   "staffel_nr": 0,
+   "regel": "Schraube, Achse z, Richtung zum Kopf (größerer Querschnitt)",
+   "verbindung": "V55",
+   "kopf_breite_unten_oben": [
+    10.0,
+    17.24
+   ]
+  },
+  {
+   "id": "590.1/Sechskant_127_M5_BT-711/1",
+   "name": "Sechskant_127_M5_BT-711",
+   "gruppe": "G1",
+   "art": "normteil",
+   "werkstoff": "Stahl",
+   "vektor_mm": [
+    0.0,
+    0.0,
+    200.0
+   ],
+   "achse": "z",
+   "richtung": 1,
+   "auszug_mm": 15.0,
+   "zuschlag_mm": 70,
+   "staffel_nr": 0,
+   "regel": "Schraube, Achse z, Richtung zum Kopf (größerer Querschnitt)",
+   "verbindung": "V56",
+   "kopf_breite_unten_oben": [
+    10.0,
+    17.24
+   ]
+  },
+  {
+   "id": "590.1/Sechskant_128_M5_BT-711/1",
+   "name": "Sechskant_128_M5_BT-711",
+   "gruppe": "G1",
+   "art": "normteil",
+   "werkstoff": "Stahl",
+   "vektor_mm": [
+    0.0,
+    0.0,
+    260.0
+   ],
+   "achse": "z",
+   "richtung": 1,
+   "auszug_mm": 15.0,
+   "zuschlag_mm": 130,
+   "staffel_nr": 0,
+   "regel": "Schraube, Achse z, Richtung zum Kopf (größerer Querschnitt)",
+   "verbindung": "V57",
+   "kopf_breite_unten_oben": [
+    10.0,
+    17.24
+   ]
+  },
+  {
+   "id": "590.1/Sechskant_129_M5_BT-711/1",
+   "name": "Sechskant_129_M5_BT-711",
+   "gruppe": "G1",
+   "art": "normteil",
+   "werkstoff": "Stahl",
+   "vektor_mm": [
+    0.0,
+    0.0,
+    260.0
+   ],
+   "achse": "z",
+   "richtung": 1,
+   "auszug_mm": 15.0,
+   "zuschlag_mm": 130,
+   "staffel_nr": 0,
+   "regel": "Schraube, Achse z, Richtung zum Kopf (größerer Querschnitt)",
+   "verbindung": "V58",
+   "kopf_breite_unten_oben": [
+    10.0,
+    17.24
+   ]
+  },
+  {
+   "id": "590.1/Linsenkopf_130_M5_BT-730/1",
+   "name": "Linsenkopf_130_M5_BT-730",
+   "gruppe": "G4",
+   "art": "normteil",
+   "werkstoff": "Stahl",
+   "vektor_mm": [
+    -150.0,
+    0.0,
+    50.1
+   ],
+   "achse": "z",
+   "richtung": 1,
+   "auszug_mm": 25.1,
+   "zuschlag_mm": 0,
+   "staffel_nr": 0,
+   "regel": "Schraube, Achse z, Richtung zum Kopf (größerer Querschnitt)",
+   "verbindung": "V27",
+   "kopf_breite_unten_oben": [
+    10.0,
+    15.19
+   ]
+  },
+  {
+   "id": "590.1/Linsenkopf_131_M5_BT-730/1",
+   "name": "Linsenkopf_131_M5_BT-730",
+   "gruppe": "G4",
+   "art": "normteil",
+   "werkstoff": "Stahl",
+   "vektor_mm": [
+    -150.0,
+    0.0,
+    50.1
+   ],
+   "achse": "z",
+   "richtung": 1,
+   "auszug_mm": 25.1,
+   "zuschlag_mm": 0,
+   "staffel_nr": 0,
+   "regel": "Schraube, Achse z, Richtung zum Kopf (größerer Querschnitt)",
+   "verbindung": "V28",
+   "kopf_breite_unten_oben": [
+    10.0,
+    15.19
+   ]
+  },
+  {
+   "id": "590.1/Linsenkopf_132_M5_BT-730/1",
+   "name": "Linsenkopf_132_M5_BT-730",
+   "gruppe": "G4",
+   "art": "normteil",
+   "werkstoff": "Stahl",
+   "vektor_mm": [
+    -150.0,
+    0.0,
+    50.1
+   ],
+   "achse": "z",
+   "richtung": 1,
+   "auszug_mm": 25.1,
+   "zuschlag_mm": 0,
+   "staffel_nr": 0,
+   "regel": "Schraube, Achse z, Richtung zum Kopf (größerer Querschnitt)",
+   "verbindung": "V29",
+   "kopf_breite_unten_oben": [
+    10.0,
+    15.19
+   ]
+  },
+  {
+   "id": "590.1/Linsenkopf_133_M5_BT-730/1",
+   "name": "Linsenkopf_133_M5_BT-730",
+   "gruppe": "G4",
+   "art": "normteil",
+   "werkstoff": "Stahl",
+   "vektor_mm": [
+    -150.0,
+    0.0,
+    50.1
+   ],
+   "achse": "z",
+   "richtung": 1,
+   "auszug_mm": 25.1,
+   "zuschlag_mm": 0,
+   "staffel_nr": 0,
+   "regel": "Schraube, Achse z, Richtung zum Kopf (größerer Querschnitt)",
+   "verbindung": "V30",
+   "kopf_breite_unten_oben": [
+    10.0,
+    15.19
+   ]
+  },
+  {
+   "id": "590.1/Linsenkopf_134_M4_BT-730/1",
+   "name": "Linsenkopf_134_M4_BT-730",
+   "gruppe": "G4",
+   "art": "normteil",
+   "werkstoff": "Stahl",
+   "vektor_mm": [
+    -150.0,
+    0.0,
+    90.0
+   ],
+   "achse": "z",
+   "richtung": 1,
+   "auszug_mm": 20.0,
+   "zuschlag_mm": 45,
+   "staffel_nr": 0,
+   "regel": "Schraube, Achse z, Richtung zum Kopf (größerer Querschnitt)",
+   "verbindung": "V31",
+   "kopf_breite_unten_oben": [
+    8.0,
+    12.15
+   ]
+  },
+  {
+   "id": "590.1/Linsenkopf_135_M4_BT-730/1",
+   "name": "Linsenkopf_135_M4_BT-730",
+   "gruppe": "G4",
+   "art": "normteil",
+   "werkstoff": "Stahl",
+   "vektor_mm": [
+    -150.0,
+    0.0,
+    90.0
+   ],
+   "achse": "z",
+   "richtung": 1,
+   "auszug_mm": 20.0,
+   "zuschlag_mm": 45,
+   "staffel_nr": 0,
+   "regel": "Schraube, Achse z, Richtung zum Kopf (größerer Querschnitt)",
+   "verbindung": "V32",
+   "kopf_breite_unten_oben": [
+    8.0,
+    12.15
+   ]
+  },
+  {
+   "id": "590.1/Linsenkopf_136_M4_BT-730/1",
+   "name": "Linsenkopf_136_M4_BT-730",
+   "gruppe": "G4",
+   "art": "normteil",
+   "werkstoff": "Stahl",
+   "vektor_mm": [
+    -150.0,
+    0.0,
+    45.0
+   ],
+   "achse": "z",
+   "richtung": 1,
+   "auszug_mm": 20.0,
+   "zuschlag_mm": 0,
+   "staffel_nr": 0,
+   "regel": "Schraube, Achse z, Richtung zum Kopf (größerer Querschnitt)",
+   "verbindung": "V33",
+   "kopf_breite_unten_oben": [
+    8.0,
+    12.15
+   ]
+  },
+  {
+   "id": "590.1/Linsenkopf_137_M4_BT-730/1",
+   "name": "Linsenkopf_137_M4_BT-730",
+   "gruppe": "G4",
+   "art": "normteil",
+   "werkstoff": "Stahl",
+   "vektor_mm": [
+    -150.0,
+    0.0,
+    45.0
+   ],
+   "achse": "z",
+   "richtung": 1,
+   "auszug_mm": 20.0,
+   "zuschlag_mm": 0,
+   "staffel_nr": 0,
+   "regel": "Schraube, Achse z, Richtung zum Kopf (größerer Querschnitt)",
+   "verbindung": "V34",
+   "kopf_breite_unten_oben": [
+    8.0,
+    12.15
+   ]
+  },
+  {
+   "id": "590.1/Linsenkopf_138_M4_BT-740/1",
+   "name": "Linsenkopf_138_M4_BT-740",
+   "gruppe": "G4",
+   "art": "normteil",
+   "werkstoff": "Stahl",
+   "vektor_mm": [
+    -150.0,
+    0.0,
+    43.0
+   ],
+   "achse": "z",
+   "richtung": 1,
+   "auszug_mm": 18.0,
+   "zuschlag_mm": 0,
+   "staffel_nr": 0,
+   "regel": "Schraube, Achse z, Richtung zum Kopf (größerer Querschnitt)",
+   "verbindung": "V35",
+   "kopf_breite_unten_oben": [
+    8.0,
+    12.15
+   ]
+  },
+  {
+   "id": "590.1/Linsenkopf_139_M4_BT-740/1",
+   "name": "Linsenkopf_139_M4_BT-740",
+   "gruppe": "G4",
+   "art": "normteil",
+   "werkstoff": "Stahl",
+   "vektor_mm": [
+    -150.0,
+    0.0,
+    43.0
+   ],
+   "achse": "z",
+   "richtung": 1,
+   "auszug_mm": 18.0,
+   "zuschlag_mm": 0,
+   "staffel_nr": 0,
+   "regel": "Schraube, Achse z, Richtung zum Kopf (größerer Querschnitt)",
+   "verbindung": "V36",
+   "kopf_breite_unten_oben": [
+    8.0,
+    12.15
+   ]
+  },
+  {
+   "id": "590.2/Kabelschuh_Plus_Box/1",
+   "name": "Kabelschuh_Plus_Box",
+   "gruppe": "G2",
+   "art": "normteil",
+   "werkstoff": "Cu",
+   "vektor_mm": [
+    0.0,
+    0.0,
+    350
+   ],
+   "regel": "Kabelschuh über Schienen"
+  },
+  {
+   "id": "590.2/Kabelschuh_Minus_Box/1",
+   "name": "Kabelschuh_Minus_Box",
+   "gruppe": "G2",
+   "art": "normteil",
+   "werkstoff": "Cu",
+   "vektor_mm": [
+    0.0,
+    0.0,
+    350
+   ],
+   "regel": "Kabelschuh über Schienen"
+  },
+  {
+   "id": "590.4/Schrumpfschlauch_Pyrosicherung.b__Vorladeschuetz.a/1",
+   "name": "Schrumpfschlauch_Pyrosicherung.b__Vorladeschuetz.a",
+   "gruppe": "G2",
+   "art": "werkstoff",
+   "werkstoff": "Kunststoff",
+   "vektor_mm": [
+    0.0,
+    0.0,
+    300
+   ],
+   "regel": "Schrumpfschlauch über Schiene"
+  },
+  {
+   "id": "590.4/Schrumpfschlauch_Vorladewiderstand.b__Hauptschuetz_plus.b/1",
+   "name": "Schrumpfschlauch_Vorladewiderstand.b__Hauptschuetz_plus.b",
+   "gruppe": "G2",
+   "art": "werkstoff",
+   "werkstoff": "Kunststoff",
+   "vektor_mm": [
+    0.0,
+    0.0,
+    300
+   ],
+   "regel": "Schrumpfschlauch über Schiene"
+  },
+  {
+   "id": "590.4/Schrumpfschlauch_Hauptschuetz_plus.b__Schmelzsicherung.a/1",
+   "name": "Schrumpfschlauch_Hauptschuetz_plus.b__Schmelzsicherung.a",
+   "gruppe": "G2",
+   "art": "werkstoff",
+   "werkstoff": "Kunststoff",
+   "vektor_mm": [
+    0.0,
+    0.0,
+    300
+   ],
+   "regel": "Schrumpfschlauch über Schiene"
+  },
+  {
+   "id": "590.4/Schrumpfschlauch_Hauptschuetz_plus.b__HV250.plus/1",
+   "name": "Schrumpfschlauch_Hauptschuetz_plus.b__HV250.plus",
+   "gruppe": "G2",
+   "art": "werkstoff",
+   "werkstoff": "Kunststoff",
+   "vektor_mm": [
+    0.0,
+    0.0,
+    300
+   ],
+   "regel": "Schrumpfschlauch über Schiene"
+  },
+  {
+   "id": "590.4/Schrumpfschlauch_Schmelzsicherung.b__HV40.plus/1",
+   "name": "Schrumpfschlauch_Schmelzsicherung.b__HV40.plus",
+   "gruppe": "G2",
+   "art": "werkstoff",
+   "werkstoff": "Kunststoff",
+   "vektor_mm": [
+    0.0,
+    0.0,
+    300
+   ],
+   "regel": "Schrumpfschlauch über Schiene"
+  },
+  {
+   "id": "590.4/Schrumpfschlauch_HV_ein_minus__Shunt.a/1",
+   "name": "Schrumpfschlauch_HV_ein_minus__Shunt.a",
+   "gruppe": "G2",
+   "art": "werkstoff",
+   "werkstoff": "Kunststoff",
+   "vektor_mm": [
+    0.0,
+    0.0,
+    300
+   ],
+   "regel": "Schrumpfschlauch über Schiene"
+  },
+  {
+   "id": "590.4/Schrumpfschlauch_Shunt.b__Hauptschuetz_minus.a/1",
+   "name": "Schrumpfschlauch_Shunt.b__Hauptschuetz_minus.a",
+   "gruppe": "G2",
+   "art": "werkstoff",
+   "werkstoff": "Kunststoff",
+   "vektor_mm": [
+    0.0,
+    0.0,
+    300
+   ],
+   "regel": "Schrumpfschlauch über Schiene"
+  },
+  {
+   "id": "590.4/Schrumpfschlauch_Hauptschuetz_minus.b__HV250.minus/1",
+   "name": "Schrumpfschlauch_Hauptschuetz_minus.b__HV250.minus",
+   "gruppe": "G2",
+   "art": "werkstoff",
+   "werkstoff": "Kunststoff",
+   "vektor_mm": [
+    0.0,
+    0.0,
+    300
+   ],
+   "regel": "Schrumpfschlauch über Schiene"
+  },
+  {
+   "id": "590.4/Schrumpfschlauch_Hauptschuetz_minus.b__HV40.minus/1",
+   "name": "Schrumpfschlauch_Hauptschuetz_minus.b__HV40.minus",
+   "gruppe": "G2",
+   "art": "werkstoff",
+   "werkstoff": "Kunststoff",
+   "vektor_mm": [
+    0.0,
+    0.0,
+    330
+   ],
+   "regel": "Schrumpfschlauch über Schiene (+30 mm: deckungsgleich mit Schlauch HV250.minus, B-BAT-061)"
+  }
+ ]
+}

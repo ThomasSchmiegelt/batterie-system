@@ -1,0 +1,16 @@
+# Auftrag 2026-11-30 sonnet_zerlegung_BT-710_abschluss
+- Agent + Modell-ID: claude-sonnet-5-5 (sonnet-umsetzer)
+- Prozess (ASPICE): MEE.2/HWE.2 VER-004, Abschluss (Schritt 7 DURCHLAUF.md)
+- Ziel: Bilder und Doku der fertigen Zerlegung, auch für LinkedIn
+- Eingang: pm/zerlegung/BT-710/{ERWARTUNG.md §6, baum.json, teile.json, zustand.json, rueckfragen.json, bilder/}, cad/baukasten/render_g5.py, render_g5_export.py (Tesselierung/Export der Teile), video/szenen_elektronik3d.py (Blender-Stil des Videos), BEFUNDE.md B-BAT-061/062
+- Ausgabe: pm/zerlegung/BT-710/bilder/{explosion.png, explosion_quadrat.png, explosion_rohdaten.json, zeitraffer.mp4, zeitraffer.gif, stueck_gegen_masse.png}, pm/zerlegung/BT-710/ZERLEGEPLAN.md, praesentation/bausteine/zerlegung_schaltbox.md; große Render-Zwischendaten nach /home/cae/cae_projekte/batterie/zerlegung/
+- Abbruch: GPU belegt → `bash rechnen/gpu_warten.sh` wartet (vorher prüfen, mit && verketten, NIE mit ;). Blender-Fehler 2× gleich → melden, nicht weiter probieren.
+- Prüfregel Opus: Bilder ansehen; jede Zahl im Bild aus baum.json; Explosion: jedes Teil genau einmal sichtbar (Teilezahl im JSON = 104)
+
+## Auftragstext
+1. **Explosionsdarstellung** (Blender, EEVEE oder Cycles mit Denoise, wie das Video): Teile aus teile.json bzw. dem Baukasten (Variante LFP) tesselieren. Explosion je Gruppe G1–G4 und Verbindung: Deckel nach oben (+z), Deckelschrauben über dem Deckel in ihrer Achse, Geräte nach oben aus der Wanne in Ebenen gestaffelt, die Schrauben jeder Verbindung entlang ihrer Schraubachse um ~2× Schraubenlänge herausgezogen, Stecker nach vorn (−x). Werkstofffarben aus cad/baukasten/farben.json, Stecker transparent (Projektregel). Etiketten nur für die vier Gruppen und 3–4 Hauptgeräte (Pillow-Nachbearbeitung, gut lesbar), Titel mit Zahlen aus baum.json (Teile, Normteile, Verbindungen), Lesehilfe ein Satz. Formate: explosion.png 1920×1080 und explosion_quadrat.png 1080×1080 (LinkedIn). Hintergrund hell, ruhig. Die Teilepositionen (Explosionsvektor je Teil) in explosion_rohdaten.json.
+2. **stueck_gegen_masse.png** 1080×1080: zwei Sunbursts nebeneinander oder übereinander (Stückzahl | Masse) aus baum.json mit gemeinsamer Legende; Aussage-Titel aus Zahlen: Anteil Normteile an Stückzahl vs. an Masse (rechnen, nicht schreiben).
+3. **Zeitraffer**: graph_0..3.png und ebene_0..3.png als Folge (je Durchlauf erst Graph, dann Sunburst, je ~1,2 s, weiche Überblendung 0,3 s), am Ende explosion_quadrat.png 2,5 s; 1080×1080, H.264, ≤ 15 s; zusätzlich GIF ≤ 8 MB (Breite 720).
+4. **ZERLEGEPLAN.md**: Demontagereihenfolge aus Verbindungen (lösbar zuerst von außen nach innen: Stecker, Deckelschrauben, Deckel, Geräteverbindungen, Schienen …), je Schritt: Verbindung, Elemente mit Norm und Stückzahl, Werkzeug (aus Kopfform: Linsenkopf ISO 7380 → Innensechskant, Mutter M8 → Steckschlüssel SW 13 nach ISO 4032), lösbar ja/nein, Anzugsmoment „offen (R16)“. Unlösbare Verbindungen (aufschrumpfen) als „zerstörend“. Kennzeichne Schritte, die wegen B-BAT-062 im CAD nicht abbildbar sind (Geräte ohne Schrauben). Dokumentkopf, KI-Kennzeichnung.
+5. **Folienbaustein** praesentation/bausteine/zerlegung_schaltbox.md nach Format der anderen Bausteine (Kernaussage 1 Satz, Bild, Zahlen mit Quellpfad).
+Kein Commit. Rückmeldung max. 5 Zeilen.
