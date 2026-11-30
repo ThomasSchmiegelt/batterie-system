@@ -12,3 +12,5 @@
 - 20:19 start8.json (von Hand): 0 Kreuzungen, 1 Ebene, lv 0, stat 0, Schiene 802 mm, Kabel Luftlinie 1468 mm (>1200). Seeds 801-808 (T0 250) versuchen Kabel zu kürzen. BMS gedreht (rot 1) unten rechts, Schmelz horizontal oben
 - 20:23 Energie: lv-Gewicht +5e5, Kabelschwelle 1150; Seeds 901-908
 - 20:26 start8 hält lv 0 (Kabel 1468). Seeds 1001-1008 mit W_KABEL 6, T0 2500, 240 s
+- 20:32 anordnung.json/png erstellt (start9: 0 Kreuz, 1 Ebene, Schiene 802 mm, Kabel 1468 mm, zulässig, Befestigung ok), SL 400.4 eingetragen, ENT-216 angelegt (leer). NÄCHSTES: Montage LFP (systemd-run), Fehler beheben
+- 20:43 ABBRUCH: Montage LFP bricht in verbinder._zweige ab (Zweig 1 Pyrosicherung.b → Vorladeschuetz.a, 1783+ Kandidaten verletzen Boxwand: Vorlade-Pad nur 38 mm von Wand, Kabelschuh zeigt zur Wand; Verschieben des Geräts verletzt Abstände). Kabel Luftlinie 1468 mm > 1200. WIP committed, nicht montiert, ENT-216 leer

@@ -49,7 +49,9 @@ for q in reihe:
     if f is None:
         fehler.append(f"Position {q['pos']}: Generator {gen} fehlt im Code"); continue
     ts = time.time()
-    teile = f(ctx, q)
+    try: teile = f(ctx, q)
+    except BaseException as ex_:
+        import traceback; print('FEHLER in', gen, repr(ex_), flush=True); traceback.print_exc(); raise
     for i, t in enumerate(teile):
         t.pos, t.bt = q["pos"], q["bt"]
         if q.get("geometrie", {}).get("farbe"): t.farbe = q["geometrie"]["farbe"]

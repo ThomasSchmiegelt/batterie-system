@@ -580,33 +580,47 @@ def _zweige(ctx):
         opt_a, opt_b = kand_u(na, ends[0][2]), kand_u(nb, ends[1][2])
         eigene = set()
         kandidaten = []
+        def pfad_ok(pp):
+            ts = [0.0] * len(pp)
+            for i in range(1, len(pp) - 1):
+                d1 = pp[i] - pp[i - 1]; d1.normalize(); d2 = pp[i + 1] - pp[i]; d2.normalize()
+                ts[i] = R * math.tan(math.acos(max(-1.0, min(1.0, d1.dot(d2)))) / 2) if d1.dot(d2) < 1 - 1e-9 else 0.0
+            return all((pp[i + 1] - pp[i]).Length >= ts[i] + ts[i + 1] - 1e-6 for i in range(len(pp) - 1))
+        def kette(P, d, s_, ang, zc, seite, sm):
+            P1 = P + d * s_; dzv = zc - P1.z
+            ch = [P, P1] if abs(dzv) < 0.5 else [P, P1, P1 + d * (abs(dzv) / math.tan(math.radians(ang))) + V(0, 0, dzv)]
+            if seite is not None: ch.append(ch[-1] + seite * sm)
+            return ch
         for ua in opt_a[:3]:
             for ub in opt_b[:3]:
                 La = _lug(ctx, na, ends[0][2], ua, rc); Lb_ = _lug(ctx, nb, ends[1][2], ub, rc)
                 A_, dA = La["ende"], La["dir"]; B_, dB = Lb_["ende"], Lb_["dir"]
-                for dz_c in range(0, 80, 6):
+                def seiten(d):
+                    l_ = V(0, 0, 1).cross(d); l_.normalize(); return [None, l_, l_ * -1.0]
+                for dz_c in range(0, 80, 8):
                     zc = zf + 22.0 + dz_c
                     if zc + r > zw - 1.0: continue
-                    for ang in (30.0, 45.0, 60.0):
-                        for sa in (25.0, 45.0, 70.0):
-                            for sb in (25.0, 45.0, 70.0):
-                                def seite(P, d, s_):
-                                    P1 = P + d * s_; dzv = zc - P1.z
-                                    if abs(dzv) < 0.5: return [P, P1]
-                                    return [P, P1, P1 + d * (abs(dzv) / math.tan(math.radians(ang))) + V(0, 0, dzv)]
-                                pts = seite(A_, dA, sa) + list(reversed(seite(B_, dB, sb))); pp = [pts[0]]
-                                for q_ in pts[1:]:
-                                    if (q_ - pp[-1]).Length > 1e-6: pp.append(q_)
-                                if len(pp) < 2: continue
-                                kandidaten.append((sum((pp[i] - pp[i - 1]).Length for i in range(1, len(pp))), pp, ua, ub, La, Lb_, ang, sa, sb, zc))
-        kandidaten.sort(key=lambda c: c[0])
+                    for ang in (30.0, 45.0):
+                        for sa in (30.0, 60.0):
+                            for sb in (30.0, 60.0):
+                                for seA in seiten(dA):
+                                    for seB in seiten(dB):
+                                        for sm in ((0.0,) if (seA is None and seB is None) else (60.0, 110.0)):
+                                            ca = kette(A_, dA, sa, ang, zc, seA, sm); cb = kette(B_, dB, sb, ang, zc, seB, sm)
+                                            pts = ca + list(reversed(cb)); pp = [pts[0]]
+                                            for q_ in pts[1:]:
+                                                if (q_ - pp[-1]).Length > 1e-6: pp.append(q_)
+                                            if len(pp) < 2 or not pfad_ok(pp): continue
+                                            kandidaten.append((sum((pp[i] - pp[i - 1]).Length for i in range(1, len(pp))), pp, ua, ub, La, Lb_, ang, sa, sb, zc))
+        kandidaten.sort(key=lambda c: c[0]); gr = {}
         fremd = obst + [("zweig", g["shape"]) for g in gelegt] + [("lug", x) for g in gelegt for (_n, pa_, ba_) in g["lugs"] for x in (pa_, ba_)]
         for (L_poly, pp, ua, ub, La, Lb_, ang, sa, sb, zc) in kandidaten:
             versuche += 1
             try: sol, Ln, ger = _rohr_pfad([(q_.x, q_.y, q_.z) for q_ in pp], R, r)
-            except Exception: continue
+            except Exception as ex_: gr[("rohr", str(ex_)[:30])] = gr.get(("rohr", str(ex_)[:30]), 0) + 1; continue
             bb = sol.BoundBox; plug_front = na.startswith("HV40") or nb.startswith("HV40")
-            if (bb.XMin < x0 + wd + 1 and not plug_front) or bb.XMax > x1 - wd - 1 or bb.YMin < y0 + wd + 1 or bb.YMax > y1 - wd - 1 or bb.ZMax > zw - 1.0 or bb.ZMin < zf + 0.5: continue
+            if (bb.XMin < x0 + wd + 1 and not plug_front) or bb.XMax > x1 - wd - 1 or bb.YMin < y0 + wd + 1 or bb.YMax > y1 - wd - 1 or bb.ZMax > zw - 1.0 or bb.ZMin < zf + 0.5:
+                kk_ = ("box", round(bb.XMin - x0), round(x1 - bb.XMax), round(bb.YMin - y0), round(y1 - bb.YMax), round(zw - bb.ZMax), round(bb.ZMin - zf)) if gr.get("box", 0) < 3 else "box"; gr[kk_] = gr.get(kk_, 0) + 1; gr["box"] = gr.get("box", 0) + 1; continue
             bad = False
             for nm, (bx, by) in bolzen_xy.items():          # kein Kabel (Mittellinie, oberhalb der Geräte) über einem fremden Bolzen
                 if nm in (na, nb): continue
@@ -615,16 +629,16 @@ def _zweige(ctx):
                     tt = 0.0 if l2 < 1e-9 else max(0.0, min(1.0, ((bx - P.x) * dxy.x + (by - P.y) * dxy.y) / l2))
                     if math.hypot(P.x + dxy.x * tt - bx, P.y + dxy.y * tt - by) < nuts / 2 + r + 3.0 and min(P.z, Q.z) > zf + 35: bad = True; break
                 if bad: break
-            if bad: continue
+            if bad: gr["bolzen"] = gr.get("bolzen", 0) + 1; continue
             koll = False
             for nm, ob in fremd:
                 if nm in eigene or not bb.intersect(ob.BoundBox): continue
                 try: v = sol.common(ob).Volume
                 except Exception: v = 1.0
-                if v > 1.0: koll = True; break
+                if v > 1.0: koll = True; gr[nm] = gr.get(nm, 0) + 1; break
             if koll: continue
             best = (L_poly, pp, ua, ub, La, Lb_, ang, sa, sb, zc, sol, Ln, ger); break
-        if best is None: raise SystemExit(f"Zweig {k + 1} {na} → {nb}: kein kollisionsfreier Kabelweg gefunden ({versuche} Versuche) → Abbruch (c)/(b), melden")
+        if best is None: raise SystemExit(f"Zweig {k + 1} {na} → {nb}: Gründe {gr} zw={zw - zf:.1f} kein kollisionsfreier Kabelweg gefunden ({versuche} Versuche) → Abbruch (c)/(b), melden")
         L_poly, pp, ua, ub, La, Lb_, ang, sa, sb, zc, sol, Ln, ger = best
         res_k = dict(name=f"HV_Zweig_{k + 1}_{na}__{nb}", art=art, shape=sol, L=Ln, gerade=ger, d=D, q=q, r=r, rc=rc, ende_a=La["ende"], ende_b=Lb_["ende"], dir_a=La["dir"], dir_b=Lb_["dir"],
                      lugs=[(f"A_{na}", La["palme"], La["barrel"]), (f"B_{nb}", Lb_["palme"], Lb_["barrel"])], zc=zc, winkel=ang, sa=sa, sb=sb, versuche=versuche, bogen=R, na=na, nb=nb,
