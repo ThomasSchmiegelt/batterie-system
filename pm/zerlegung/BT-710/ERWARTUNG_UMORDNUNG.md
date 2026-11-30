@@ -1,4 +1,4 @@
-| Dok.-Nr. | – (Arbeitsordner) | Version | 0.1 | Status | Entwurf |
+| Dok.-Nr. | – (Arbeitsordner) | Version | 0.2 | Status | Entwurf |
 |---|---|---|---|---|---|
 | Titel | Schaltbox BT-710: Geräte neu anordnen, damit die HV-Schienen nicht kreuzen (Erwartung, Regeln) | Ersteller | Claude Opus (KI) | Prüfer | – (Mensch offen) |
 
@@ -47,6 +47,32 @@ Ein solches Netz ist **planar**. Es lässt sich ohne Kreuzung in die Ebene legen
 - **Draufsicht der Kandidaten:** Schienen nach Potential gefärbt (plus rot, minus blau, Zwischenpotential orange), Kreuzungen als Kreis markiert.
 - **Drei Stände nebeneinander,** 1920×1080 und quadratisch: Original, nachgebessert und umgeordnet. Je Stand die Zahl der Kreuzungen und die Ampel-Zählung.
 - **Explosion des neuen Stands,** rauschfrei.
+
+## 6 Nachtrag v0.2 (2026-11-30, nach Schritt 1)
+**Ergebnis der Suche:** Es gibt keinen zulässigen Kandidaten. Die Erwartung aus §4 („0 Kreuzungen, 1 Ebene, nur durch Umordnen“) ist **verfehlt**. Es gibt zwei Ursachen, beide liegen im Modell, nicht in der Suche:
+1. Schienenbreite 25 mm gegen Polabstand 20,3 mm (HV40), 21 mm (Vorladewiderstand) und 25,5 mm (Schütz). Mit 10 mm Luftstrecke berühren sich die Anschlüsse in jeder Anordnung.
+2. HV250 und HV40 hängen parallel zwischen Plus und Minus, beide an der Vorderseite. In einer Ebene ist das topologisch nur mit einer Kreuzung möglich, denn die Pole eines Steckers liegen nebeneinander.
+
+Ich hatte §1 nur am Stromlaufplan geprüft, nicht an den Klemmengeometrien. Das war der Fehler.
+
+**Entscheidung Autor (2026-11-30):** „Hauptpfad Schiene, Zweige Kabel“.
+
+**Neue Regeln (ersetzen §2.3 bis §2.5 für die Zweige):**
+- **Schiene 25×3 (ENT-212)** nur im 250-A-Hauptpfad, das sind 6 Verbindungen:
+  - HV_ein_plus → Pyro.a, Pyro.b → HS+.a, HS+.b → HV250.plus
+  - HV_ein_minus → Shunt.a, Shunt.b → HS−.a, HS−.b → HV250.minus
+
+  Diese 6 Schienen liegen in **einer Ebene ohne Kreuzung**, Luftstrecke 10 mm.
+- **Isolierte HV-Leitung** für die anderen 6 Verbindungen (Vorladezweig und 40-A-Zweig). Querschnitt nach Absicherung, Annahme und konservativ: 40-A-Zweig 10 mm², Vorladezweig 4 mm². Kabelschuh je Bolzen, Biegeradius ≥ 5 × Außendurchmesser (Annahme). Liegen schon Annahmen für HV-Leitungen vor, haben diese Vorrang. Die Leitungen dürfen Schienen kreuzen, wenn die Isolierung Kontakt hat, aber nicht über einen Bolzen hinweg.
+- **Anschlusslasche am Schütz:** Die Schiene läuft am Bolzen auf eine Lasche, deren Breite = Polabstand − 10 mm ist (Annahme). Alternative: Die zwei Schienen eines Schützes verlassen die Pole in entgegengesetzte Richtungen, und die Trennwand des Geräts wirkt als Barriere (nur wenn im Datenblatt belegt, sonst Lasche).
+- **ENT-215** (Höhenstaffelung) wird abgelehnt und durch die Akte zur Anordnung ersetzt.
+
+**Neue Erwartung:**
+- **Schienen:** 6 Schienen, 0 Kreuzungen, 1 Ebene. Plus und Minus laufen je als Kette von der Seitenwand zur Vorderseite.
+- **Kabel:** 6 Kabel mit Gesamtlänge ≤ 1,2 m.
+- **Box:** gleich groß oder kleiner, weil die Schienengasse kleiner wird.
+- **Fertigbarkeit:** alle 6 Schienen A oder B.
+- **Zerlegung:** Modellfehler auf 0. Neu dazu kommen 6 Kabel als Kaufteil oder Werkstoff mit 12 Kabelschuhen und Schrumpfschläuchen.
 
 ---
 *KI-generiert (Claude Opus 5.5, 2026-11-30). Status Entwurf. Freigabe nur durch den Autor.*

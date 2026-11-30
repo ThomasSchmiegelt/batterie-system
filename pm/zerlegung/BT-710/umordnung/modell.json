@@ -1,0 +1,594 @@
+{
+ "hinweis": "KI-generiert (Claude Sonnet 5.5, suche.py modell), Entwurf. Abgeleitet aus cad/baukasten/teile/schaltbox.py (_geraete, _layout, SCHIENEN) und annahmen*.json, nur gelesen.",
+ "datum": "2026-11-30 17:02",
+ "variante": "LFP",
+ "koordinaten": "Box-Außenecke vorn-links = (0,0), x nach hinten, y quer, mm; Stecker vor der Box bei x < 0",
+ "geraete": {
+  "Hauptschuetz_plus": {
+   "bt": "BT-711",
+   "lx_ly_lz_mm": [
+    74.5,
+    86.0,
+    42.5
+   ],
+   "fussabdruck_lokal_mm": [
+    74.5,
+    86.0
+   ],
+   "klasse": "hv",
+   "klemmen_lokal": [
+    {
+     "name": "a",
+     "x": 37.25,
+     "y": -12.75,
+     "z": 21.25,
+     "richtung": [
+      1,
+      0,
+      0
+     ]
+    },
+    {
+     "name": "b",
+     "x": 37.25,
+     "y": 12.75,
+     "z": 21.25,
+     "richtung": [
+      1,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  "Hauptschuetz_minus": {
+   "bt": "BT-711",
+   "lx_ly_lz_mm": [
+    74.5,
+    86.0,
+    42.5
+   ],
+   "fussabdruck_lokal_mm": [
+    74.5,
+    86.0
+   ],
+   "klasse": "hv",
+   "klemmen_lokal": [
+    {
+     "name": "a",
+     "x": 37.25,
+     "y": -12.75,
+     "z": 21.25,
+     "richtung": [
+      1,
+      0,
+      0
+     ]
+    },
+    {
+     "name": "b",
+     "x": 37.25,
+     "y": 12.75,
+     "z": 21.25,
+     "richtung": [
+      1,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  "Vorladeschuetz": {
+   "bt": "BT-712",
+   "lx_ly_lz_mm": [
+    72.6,
+    80.5,
+    56.0
+   ],
+   "fussabdruck_lokal_mm": [
+    72.6,
+    80.5
+   ],
+   "klasse": "hv",
+   "klemmen_lokal": [
+    {
+     "name": "a",
+     "x": 36.3,
+     "y": -20.125,
+     "z": 28.0,
+     "richtung": [
+      1,
+      0,
+      0
+     ]
+    },
+    {
+     "name": "b",
+     "x": 36.3,
+     "y": 20.125,
+     "z": 28.0,
+     "richtung": [
+      1,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  "Vorladewiderstand": {
+   "bt": "BT-712",
+   "lx_ly_lz_mm": [
+    28.96,
+    49.99,
+    21.44
+   ],
+   "fussabdruck_lokal_mm": [
+    28.96,
+    49.99
+   ],
+   "klasse": "hv",
+   "klemmen_lokal": [
+    {
+     "name": "a",
+     "x": 14.48,
+     "y": -10.515,
+     "z": 10.72,
+     "richtung": [
+      1,
+      0,
+      0
+     ]
+    },
+    {
+     "name": "b",
+     "x": 14.48,
+     "y": 10.515,
+     "z": 10.72,
+     "richtung": [
+      1,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  "Pyrosicherung": {
+   "bt": "BT-713",
+   "lx_ly_lz_mm": [
+    44.0,
+    75.0,
+    44.0
+   ],
+   "fussabdruck_lokal_mm": [
+    44.0,
+    125.0
+   ],
+   "klasse": "hv",
+   "klemmen_lokal": [
+    {
+     "name": "a",
+     "x": 0,
+     "y": -37.5,
+     "z": 22.0,
+     "richtung": [
+      0,
+      -1,
+      0
+     ]
+    },
+    {
+     "name": "b",
+     "x": 0,
+     "y": 37.5,
+     "z": 22.0,
+     "richtung": [
+      0,
+      1,
+      0
+     ]
+    }
+   ]
+  },
+  "Schmelzsicherung": {
+   "bt": "BT-713",
+   "lx_ly_lz_mm": [
+    40.0,
+    95.0,
+    40.0
+   ],
+   "fussabdruck_lokal_mm": [
+    40.0,
+    145.0
+   ],
+   "klasse": "hv",
+   "klemmen_lokal": [
+    {
+     "name": "a",
+     "x": 0,
+     "y": -47.5,
+     "z": 20.0,
+     "richtung": [
+      0,
+      -1,
+      0
+     ]
+    },
+    {
+     "name": "b",
+     "x": 0,
+     "y": 47.5,
+     "z": 20.0,
+     "richtung": [
+      0,
+      1,
+      0
+     ]
+    }
+   ]
+  },
+  "Shunt": {
+   "bt": "BT-340",
+   "lx_ly_lz_mm": [
+    83.2,
+    84.0,
+    15.2
+   ],
+   "fussabdruck_lokal_mm": [
+    83.2,
+    84.0
+   ],
+   "klasse": "hv",
+   "klemmen_lokal": [
+    {
+     "name": "a",
+     "x": 0,
+     "y": -31.5,
+     "z": 15.2,
+     "richtung": [
+      0,
+      0,
+      1
+     ]
+    },
+    {
+     "name": "b",
+     "x": 0,
+     "y": 31.5,
+     "z": 15.2,
+     "richtung": [
+      0,
+      0,
+      1
+     ]
+    }
+   ]
+  },
+  "BMS_Platine": {
+   "bt": "BT-310",
+   "lx_ly_lz_mm": [
+    150.0,
+    200.0,
+    20.0
+   ],
+   "fussabdruck_lokal_mm": [
+    150.0,
+    200.0
+   ],
+   "klasse": "messung",
+   "klemmen_lokal": []
+  },
+  "Isolationswaechter": {
+   "bt": "BT-350",
+   "lx_ly_lz_mm": [
+    40.0,
+    60.0,
+    15.0
+   ],
+   "fussabdruck_lokal_mm": [
+    40.0,
+    60.0
+   ],
+   "klasse": "messung",
+   "klemmen_lokal": []
+  },
+  "Gassensor": {
+   "bt": "BT-770",
+   "lx_ly_lz_mm": [
+    35.0,
+    39.0,
+    27.0
+   ],
+   "fussabdruck_lokal_mm": [
+    35.0,
+    39.0
+   ],
+   "klasse": "messung",
+   "klemmen_lokal": []
+  }
+ },
+ "verbindungen": [
+  {
+   "nr": 1,
+   "name": "HV_ein_plus>Pyrosicherung.a",
+   "von": "HV_ein_plus",
+   "nach": "Pyrosicherung.a",
+   "potential": "plus",
+   "komponente": 0
+  },
+  {
+   "nr": 2,
+   "name": "Pyrosicherung.b>Hauptschuetz_plus.a",
+   "von": "Pyrosicherung.b",
+   "nach": "Hauptschuetz_plus.a",
+   "potential": "plus",
+   "komponente": 1
+  },
+  {
+   "nr": 3,
+   "name": "Pyrosicherung.b>Vorladeschuetz.a",
+   "von": "Pyrosicherung.b",
+   "nach": "Vorladeschuetz.a",
+   "potential": "plus",
+   "komponente": 1
+  },
+  {
+   "nr": 4,
+   "name": "Vorladeschuetz.b>Vorladewiderstand.a",
+   "von": "Vorladeschuetz.b",
+   "nach": "Vorladewiderstand.a",
+   "potential": "zwischen",
+   "komponente": 3
+  },
+  {
+   "nr": 5,
+   "name": "Vorladewiderstand.b>Hauptschuetz_plus.b",
+   "von": "Vorladewiderstand.b",
+   "nach": "Hauptschuetz_plus.b",
+   "potential": "plus",
+   "komponente": 4
+  },
+  {
+   "nr": 6,
+   "name": "Hauptschuetz_plus.b>Schmelzsicherung.a",
+   "von": "Hauptschuetz_plus.b",
+   "nach": "Schmelzsicherung.a",
+   "potential": "plus",
+   "komponente": 4
+  },
+  {
+   "nr": 7,
+   "name": "Hauptschuetz_plus.b>HV250.plus",
+   "von": "Hauptschuetz_plus.b",
+   "nach": "HV250.plus",
+   "potential": "plus",
+   "komponente": 4
+  },
+  {
+   "nr": 8,
+   "name": "Schmelzsicherung.b>HV40.plus",
+   "von": "Schmelzsicherung.b",
+   "nach": "HV40.plus",
+   "potential": "plus",
+   "komponente": 7
+  },
+  {
+   "nr": 9,
+   "name": "HV_ein_minus>Shunt.a",
+   "von": "HV_ein_minus",
+   "nach": "Shunt.a",
+   "potential": "minus",
+   "komponente": 8
+  },
+  {
+   "nr": 10,
+   "name": "Shunt.b>Hauptschuetz_minus.a",
+   "von": "Shunt.b",
+   "nach": "Hauptschuetz_minus.a",
+   "potential": "minus",
+   "komponente": 9
+  },
+  {
+   "nr": 11,
+   "name": "Hauptschuetz_minus.b>HV250.minus",
+   "von": "Hauptschuetz_minus.b",
+   "nach": "HV250.minus",
+   "potential": "minus",
+   "komponente": 10
+  },
+  {
+   "nr": 12,
+   "name": "Hauptschuetz_minus.b>HV40.minus",
+   "von": "Hauptschuetz_minus.b",
+   "nach": "HV40.minus",
+   "potential": "minus",
+   "komponente": 10
+  }
+ ],
+ "stecker": {
+  "HV250": {
+   "laenge_x": 90.0,
+   "breite_y": 70.0,
+   "hoehe": 60.0,
+   "klemmen": [
+    "plus",
+    "minus"
+   ],
+   "klemme_dy": 17.5,
+   "klemmrichtung": "+x (in die Box)",
+   "pad_x_vor_boxfront": -8.5
+  },
+  "HV40": {
+   "laenge_x": 45.4,
+   "breite_y": 40.6,
+   "hoehe": 49.0,
+   "klemmen": [
+    "plus",
+    "minus"
+   ],
+   "klemme_dy": 10.15,
+   "klemmrichtung": "+x (in die Box)",
+   "pad_x_vor_boxfront": -8.5
+  },
+  "NV": {
+   "laenge_x": 50.0,
+   "breite_y": 30.0,
+   "hoehe": 40.0,
+   "klemmen": [],
+   "klemme_dy": null,
+   "klemmrichtung": "+x (in die Box)",
+   "pad_x_vor_boxfront": -8.5
+  }
+ },
+ "stecker_heute": {
+  "reihenfolge": [
+   "HV250",
+   "HV40",
+   "NV"
+  ],
+  "ys_mm": 0.0,
+  "lage": {
+   "HV250": {
+    "ys": 0.0,
+    "mitte_y": 35.0
+   },
+   "HV40": {
+    "ys": 80.0,
+    "mitte_y": 100.3
+   },
+   "NV": {
+    "ys": 130.6,
+    "mitte_y": 145.6
+   }
+  }
+ },
+ "hv_eingaenge": {
+  "plus": {
+   "wand": "y min",
+   "pad_y": 8.0,
+   "x_heute": 115.0,
+   "richtung": "+y"
+  },
+  "minus": {
+   "wand": "y max",
+   "pad_y_von_oben": 8.0,
+   "x_heute": 88.5,
+   "richtung": "-y"
+  },
+  "quelle": "verbinder._kabel: Pad = Wand + A_e2_box_wand_mm + A_g54_kabelschuh_box_abstand_mm"
+ },
+ "box_heute": {
+  "aussen_L_mm": 443.0,
+  "aussen_B_mm": 348.5,
+  "innen_L_mm": 439.0,
+  "innen_B_mm": 344.5,
+  "flaeche_aussen_mm2": 154385.5,
+  "wand_mm": 2.0,
+  "rand_gerat_zu_aussen_mm": 15.0,
+  "teilabstand_mm": 10.0,
+  "schienengasse_mm": 40.0,
+  "freiraum_oben_mm": 10.0,
+  "flansch_mm": 12.0,
+  "innenhoehe_ohne_HV_eintritt_mm": 66.0,
+  "hinweis_hoehe": "Innenhöhe im CAD kann durch HV-Eintrittshöhe (zin) größer sein; ergebnis_LFP.json"
+ },
+ "schiene": {
+  "breite_mm": 25.0,
+  "dicke_mm": 3.0,
+  "pad_abstand_mm": 13.5,
+  "luftstrecke_mm": 10.0,
+  "radius_innen_mm": 4.5,
+  "radius_klein_mm": 3.0,
+  "lend_R45_mm": 23.0,
+  "lmid_R45_mm": 34.0,
+  "lend_R3_mm": 20.0,
+  "lmid_R3_mm": 31.0
+ },
+ "heute_anordnung": {
+  "Hauptschuetz_plus": {
+   "mitte": [
+    58.0,
+    136.25
+   ],
+   "drehung_grad": 270
+  },
+  "Hauptschuetz_minus": {
+   "mitte": [
+    304.49,
+    136.25
+   ],
+   "drehung_grad": 270
+  },
+  "Vorladeschuetz": {
+   "mitte": [
+    151.25,
+    135.3
+   ],
+   "drehung_grad": 270
+  },
+  "Vorladewiderstand": {
+   "mitte": [
+    226.495,
+    113.48
+   ],
+   "drehung_grad": 270
+  },
+  "Pyrosicherung": {
+   "mitte": [
+    77.5,
+    37.0
+   ],
+   "drehung_grad": 90
+  },
+  "Schmelzsicherung": {
+   "mitte": [
+    222.5,
+    35.0
+   ],
+   "drehung_grad": 90
+  },
+  "Shunt": {
+   "mitte": [
+    57.0,
+    225.1
+   ],
+   "drehung_grad": 90
+  },
+  "BMS_Platine": {
+   "mitte": [
+    209.0,
+    258.5
+   ],
+   "drehung_grad": 90
+  },
+  "Isolationswaechter": {
+   "mitte": [
+    349.0,
+    203.5
+   ],
+   "drehung_grad": 90
+  },
+  "Gassensor": {
+   "mitte": [
+    408.5,
+    201.0
+   ],
+   "drehung_grad": 90
+  }
+ },
+ "heute_schienenlaenge_mm": {
+  "HV_ein_plus>Pyrosicherung.a": 42.5,
+  "Pyrosicherung.b>Hauptschuetz_plus.a": 67.2,
+  "Pyrosicherung.b>Vorladeschuetz.a": 153.1,
+  "Vorladeschuetz.b>Vorladewiderstand.a": 90.6,
+  "Vorladewiderstand.b>Hauptschuetz_plus.b": 212.3,
+  "Hauptschuetz_plus.b>Schmelzsicherung.a": 263.2,
+  "Hauptschuetz_plus.b>HV250.plus": 112.2,
+  "Schmelzsicherung.b>HV40.plus": 245.4,
+  "HV_ein_minus>Shunt.a": 165.4,
+  "Shunt.b>Hauptschuetz_minus.a": 405.8,
+  "Hauptschuetz_minus.b>HV250.minus": 393.7,
+  "Hauptschuetz_minus.b>HV40.minus": 330.4,
+  "summe": 2482.1
+ },
+ "regeln": "ERWARTUNG_UMORDNUNG.md §2, Umsetzung siehe suche.py Kopf"
+}

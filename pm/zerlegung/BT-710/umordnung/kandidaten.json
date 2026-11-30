@@ -1,0 +1,1227 @@
+{
+ "hinweis": "KI-generiert (Claude Sonnet 5.5, suche.py auswahl), Entwurf. Top 3 nach Kreuzungen, Ebenen, Laenge, Flaeche (zulaessige zuerst).",
+ "datum": "2026-11-30 17:06",
+ "laenge_heute_mm": 2482.1,
+ "flaeche_heute_mm2": 154385.5,
+ "laeufe_gesamt": 8,
+ "kandidaten": [
+  {
+   "kreuzungen": 11,
+   "kreuzungspaare": [
+    [
+     "Pyrosicherung.b>Hauptschuetz_plus.a",
+     "Vorladewiderstand.b>Hauptschuetz_plus.b"
+    ],
+    [
+     "Pyrosicherung.b>Hauptschuetz_plus.a",
+     "Hauptschuetz_plus.b>Schmelzsicherung.a"
+    ],
+    [
+     "Pyrosicherung.b>Hauptschuetz_plus.a",
+     "Hauptschuetz_plus.b>HV250.plus"
+    ],
+    [
+     "Pyrosicherung.b>Hauptschuetz_plus.a",
+     "Schmelzsicherung.b>HV40.plus"
+    ],
+    [
+     "Pyrosicherung.b>Vorladeschuetz.a",
+     "Schmelzsicherung.b>HV40.plus"
+    ],
+    [
+     "Vorladeschuetz.b>Vorladewiderstand.a",
+     "Vorladewiderstand.b>Hauptschuetz_plus.b"
+    ],
+    [
+     "Vorladeschuetz.b>Vorladewiderstand.a",
+     "Schmelzsicherung.b>HV40.plus"
+    ],
+    [
+     "Vorladewiderstand.b>Hauptschuetz_plus.b",
+     "Schmelzsicherung.b>HV40.plus"
+    ],
+    [
+     "Hauptschuetz_plus.b>HV250.plus",
+     "Hauptschuetz_minus.b>HV250.minus"
+    ],
+    [
+     "Schmelzsicherung.b>HV40.plus",
+     "Hauptschuetz_minus.b>HV250.minus"
+    ],
+    [
+     "Schmelzsicherung.b>HV40.plus",
+     "Hauptschuetz_minus.b>HV40.minus"
+    ]
+   ],
+   "konfliktpaare_unter_10mm": 17,
+   "ebenen": 4,
+   "ebene_je_verbindung": {
+    "HV_ein_plus>Pyrosicherung.a": 0,
+    "Pyrosicherung.b>Hauptschuetz_plus.a": 2,
+    "Pyrosicherung.b>Vorladeschuetz.a": 1,
+    "Vorladeschuetz.b>Vorladewiderstand.a": 1,
+    "Vorladewiderstand.b>Hauptschuetz_plus.b": 3,
+    "Hauptschuetz_plus.b>Schmelzsicherung.a": 0,
+    "Hauptschuetz_plus.b>HV250.plus": 0,
+    "Schmelzsicherung.b>HV40.plus": 0,
+    "HV_ein_minus>Shunt.a": 0,
+    "Shunt.b>Hauptschuetz_minus.a": 0,
+    "Hauptschuetz_minus.b>HV250.minus": 1,
+    "Hauptschuetz_minus.b>HV40.minus": 1
+   },
+   "laenge_gesamt_mm": 2821.9,
+   "laenge_je_verbindung_mm": {
+    "HV_ein_plus>Pyrosicherung.a": 49.0,
+    "Pyrosicherung.b>Hauptschuetz_plus.a": 346.0,
+    "Pyrosicherung.b>Vorladeschuetz.a": 114.1,
+    "Vorladeschuetz.b>Vorladewiderstand.a": 138.6,
+    "Vorladewiderstand.b>Hauptschuetz_plus.b": 409.5,
+    "Hauptschuetz_plus.b>Schmelzsicherung.a": 147.0,
+    "Hauptschuetz_plus.b>HV250.plus": 108.0,
+    "Schmelzsicherung.b>HV40.plus": 463.0,
+    "HV_ein_minus>Shunt.a": 175.0,
+    "Shunt.b>Hauptschuetz_minus.a": 299.5,
+    "Hauptschuetz_minus.b>HV250.minus": 322.5,
+    "Hauptschuetz_minus.b>HV40.minus": 249.8
+   },
+   "boxinnenmass_mm": [
+    439.0,
+    344.5
+   ],
+   "boxaussen_mm": [
+    443.0,
+    348.5
+   ],
+   "flaeche_aussen_mm2": 154385.5,
+   "min_grundrissabstand_gleiche_ebene_mm": 13.0,
+   "min_grundrissabstand_alle_paare_mm": 0.0,
+   "radius_innen_je_verbindung_mm": {
+    "HV_ein_plus>Pyrosicherung.a": 3.0,
+    "Pyrosicherung.b>Hauptschuetz_plus.a": 4.5,
+    "Pyrosicherung.b>Vorladeschuetz.a": 3.0,
+    "Vorladeschuetz.b>Vorladewiderstand.a": 3.0,
+    "Vorladewiderstand.b>Hauptschuetz_plus.b": 3.0,
+    "Hauptschuetz_plus.b>Schmelzsicherung.a": 3.0,
+    "Hauptschuetz_plus.b>HV250.plus": 4.5,
+    "Schmelzsicherung.b>HV40.plus": 4.5,
+    "HV_ein_minus>Shunt.a": 4.5,
+    "Shunt.b>Hauptschuetz_minus.a": 3.0,
+    "Hauptschuetz_minus.b>HV250.minus": 4.5,
+    "Hauptschuetz_minus.b>HV40.minus": 4.5
+   },
+   "regelverletzungen": [
+    "Geraete-/Randabstand verletzt, Summe Eindringtiefe 167.1 mm",
+    "Verbindung 2 Pyrosicherung.b>Hauptschuetz_plus.a: 1 Verstoesse (Wand/Fremdgeraet/Schraubpad)",
+    "Verbindung 6 Hauptschuetz_plus.b>Schmelzsicherung.a: 2 Verstoesse (Wand/Fremdgeraet/Schraubpad)",
+    "Verbindung 8 Schmelzsicherung.b>HV40.plus: 2 Verstoesse (Wand/Fremdgeraet/Schraubpad)",
+    "Verbindung 10 Shunt.b>Hauptschuetz_minus.a: 2 Verstoesse (Wand/Fremdgeraet/Schraubpad)",
+    "Ebenen 4 > 2"
+   ],
+   "polylinien": {
+    "HV_ein_plus>Pyrosicherung.a": [
+     [
+      418.0,
+      8.0
+     ],
+     [
+      418.0,
+      30.0
+     ],
+     [
+      391.0,
+      30.0
+     ]
+    ],
+    "Pyrosicherung.b>Hauptschuetz_plus.a": [
+     [
+      289.0,
+      30.0
+     ],
+     [
+      30.0,
+      30.0
+     ],
+     [
+      30.0,
+      87.75
+     ],
+     [
+      59.25,
+      87.75
+     ]
+    ],
+    "Pyrosicherung.b>Vorladeschuetz.a": [
+     [
+      289.0,
+      30.0
+     ],
+     [
+      250.0,
+      30.0
+     ],
+     [
+      250.0,
+      84.875
+     ],
+     [
+      229.8,
+      84.875
+     ]
+    ],
+    "Vorladeschuetz.b>Vorladewiderstand.a": [
+     [
+      229.8,
+      125.125
+     ],
+     [
+      250.0,
+      125.125
+     ],
+     [
+      250.0,
+      162.98
+     ],
+     [
+      310.515,
+      162.98
+     ],
+     [
+      310.515,
+      142.98
+     ]
+    ],
+    "Vorladewiderstand.b>Hauptschuetz_plus.b": [
+     [
+      289.485,
+      142.98
+     ],
+     [
+      289.485,
+      162.98
+     ],
+     [
+      30.0,
+      162.98
+     ],
+     [
+      30.0,
+      62.25
+     ],
+     [
+      59.25,
+      62.25
+     ]
+    ],
+    "Hauptschuetz_plus.b>Schmelzsicherung.a": [
+     [
+      59.25,
+      62.25
+     ],
+     [
+      39.25,
+      62.25
+     ],
+     [
+      39.25,
+      -5.0
+     ],
+     [
+      99.0,
+      -5.0
+     ]
+    ],
+    "Hauptschuetz_plus.b>HV250.plus": [
+     [
+      59.25,
+      62.25
+     ],
+     [
+      25.0,
+      62.25
+     ],
+     [
+      25.0,
+      102.5
+     ],
+     [
+      -8.5,
+      102.5
+     ]
+    ],
+    "Schmelzsicherung.b>HV40.plus": [
+     [
+      221.0,
+      -5.0
+     ],
+     [
+      255.0,
+      -5.0
+     ],
+     [
+      255.0,
+      160.45000000000002
+     ],
+     [
+      -8.5,
+      160.45000000000002
+     ]
+    ],
+    "HV_ein_minus>Shunt.a": [
+     [
+      388.0,
+      340.5
+     ],
+     [
+      388.0,
+      228.5
+     ],
+     [
+      350.0,
+      228.5
+     ],
+     [
+      325.0,
+      228.5
+     ]
+    ],
+    "Shunt.b>Hauptschuetz_minus.a": [
+     [
+      325.0,
+      291.5
+     ],
+     [
+      350.0,
+      291.5
+     ],
+     [
+      154.25,
+      291.5
+     ],
+     [
+      154.25,
+      232.75
+     ],
+     [
+      174.25,
+      232.75
+     ]
+    ],
+    "Hauptschuetz_minus.b>HV250.minus": [
+     [
+      174.25,
+      207.25
+     ],
+     [
+      25.0,
+      207.25
+     ],
+     [
+      25.0,
+      67.5
+     ],
+     [
+      -8.5,
+      67.5
+     ]
+    ],
+    "Hauptschuetz_minus.b>HV40.minus": [
+     [
+      174.25,
+      207.25
+     ],
+     [
+      25.0,
+      207.25
+     ],
+     [
+      25.0,
+      140.15
+     ],
+     [
+      -8.5,
+      140.15
+     ]
+    ]
+   },
+   "rang": 1,
+   "herkunft_lauf": "lauf_8.json",
+   "zulaessig_nach_Regeln": false,
+   "verstoss_zaehlwert": 8,
+   "laenge_gegen_heute_prozent": 13.7,
+   "lage_je_geraet": {
+    "Hauptschuetz_plus": {
+     "mitte_x": 110.0,
+     "mitte_y": 75.0,
+     "drehung_grad": 180
+    },
+    "Hauptschuetz_minus": {
+     "mitte_x": 225.0,
+     "mitte_y": 220.0,
+     "drehung_grad": 180
+    },
+    "Vorladeschuetz": {
+     "mitte_x": 180.0,
+     "mitte_y": 105.0,
+     "drehung_grad": 0
+    },
+    "Vorladewiderstand": {
+     "mitte_x": 300.0,
+     "mitte_y": 115.0,
+     "drehung_grad": 90
+    },
+    "Pyrosicherung": {
+     "mitte_x": 340.0,
+     "mitte_y": 30.0,
+     "drehung_grad": 90
+    },
+    "Schmelzsicherung": {
+     "mitte_x": 160.0,
+     "mitte_y": -5.0,
+     "drehung_grad": 270
+    },
+    "Shunt": {
+     "mitte_x": 325.0,
+     "mitte_y": 260.0,
+     "drehung_grad": 0
+    },
+    "BMS_Platine": {
+     "mitte_x": 170.0,
+     "mitte_y": 360.0,
+     "drehung_grad": 90
+    },
+    "Isolationswaechter": {
+     "mitte_x": 100.0,
+     "mitte_y": 260.0,
+     "drehung_grad": 270
+    },
+    "Gassensor": {
+     "mitte_x": 35.0,
+     "mitte_y": 260.0,
+     "drehung_grad": 270
+    }
+   },
+   "stecker_reihenfolge": [
+    "HV250",
+    "HV40",
+    "NV"
+   ],
+   "stecker_start_y_mm": 50.0,
+   "hv_eingang_x_mm": {
+    "plus": 418.0,
+    "minus": 388.0
+   }
+  },
+  {
+   "kreuzungen": 12,
+   "kreuzungspaare": [
+    [
+     "Pyrosicherung.b>Hauptschuetz_plus.a",
+     "Hauptschuetz_plus.b>HV250.plus"
+    ],
+    [
+     "Pyrosicherung.b>Hauptschuetz_plus.a",
+     "Hauptschuetz_minus.b>HV250.minus"
+    ],
+    [
+     "Pyrosicherung.b>Hauptschuetz_plus.a",
+     "Hauptschuetz_minus.b>HV40.minus"
+    ],
+    [
+     "Pyrosicherung.b>Vorladeschuetz.a",
+     "Vorladewiderstand.b>Hauptschuetz_plus.b"
+    ],
+    [
+     "Pyrosicherung.b>Vorladeschuetz.a",
+     "Hauptschuetz_plus.b>Schmelzsicherung.a"
+    ],
+    [
+     "Pyrosicherung.b>Vorladeschuetz.a",
+     "Hauptschuetz_minus.b>HV250.minus"
+    ],
+    [
+     "Pyrosicherung.b>Vorladeschuetz.a",
+     "Hauptschuetz_minus.b>HV40.minus"
+    ],
+    [
+     "Hauptschuetz_plus.b>Schmelzsicherung.a",
+     "Hauptschuetz_minus.b>HV250.minus"
+    ],
+    [
+     "Hauptschuetz_plus.b>Schmelzsicherung.a",
+     "Hauptschuetz_minus.b>HV40.minus"
+    ],
+    [
+     "HV_ein_minus>Shunt.a",
+     "Shunt.b>Hauptschuetz_minus.a"
+    ],
+    [
+     "Shunt.b>Hauptschuetz_minus.a",
+     "Hauptschuetz_minus.b>HV250.minus"
+    ],
+    [
+     "Shunt.b>Hauptschuetz_minus.a",
+     "Hauptschuetz_minus.b>HV40.minus"
+    ]
+   ],
+   "konfliktpaare_unter_10mm": 22,
+   "ebenen": 3,
+   "ebene_je_verbindung": {
+    "HV_ein_plus>Pyrosicherung.a": 0,
+    "Pyrosicherung.b>Hauptschuetz_plus.a": 1,
+    "Pyrosicherung.b>Vorladeschuetz.a": 1,
+    "Vorladeschuetz.b>Vorladewiderstand.a": 1,
+    "Vorladewiderstand.b>Hauptschuetz_plus.b": 2,
+    "Hauptschuetz_plus.b>Schmelzsicherung.a": 2,
+    "Hauptschuetz_plus.b>HV250.plus": 2,
+    "Schmelzsicherung.b>HV40.plus": 0,
+    "HV_ein_minus>Shunt.a": 0,
+    "Shunt.b>Hauptschuetz_minus.a": 1,
+    "Hauptschuetz_minus.b>HV250.minus": 0,
+    "Hauptschuetz_minus.b>HV40.minus": 0
+   },
+   "laenge_gesamt_mm": 2817.1,
+   "laenge_je_verbindung_mm": {
+    "HV_ein_plus>Pyrosicherung.a": 81.0,
+    "Pyrosicherung.b>Hauptschuetz_plus.a": 166.0,
+    "Pyrosicherung.b>Vorladeschuetz.a": 169.1,
+    "Vorladeschuetz.b>Vorladewiderstand.a": 91.2,
+    "Vorladewiderstand.b>Hauptschuetz_plus.b": 204.0,
+    "Hauptschuetz_plus.b>Schmelzsicherung.a": 275.5,
+    "Hauptschuetz_plus.b>HV250.plus": 163.6,
+    "Schmelzsicherung.b>HV40.plus": null,
+    "HV_ein_minus>Shunt.a": 140.5,
+    "Shunt.b>Hauptschuetz_minus.a": 703.5,
+    "Hauptschuetz_minus.b>HV250.minus": 382.4,
+    "Hauptschuetz_minus.b>HV40.minus": 440.4
+   },
+   "boxinnenmass_mm": [
+    434.0,
+    344.5
+   ],
+   "boxaussen_mm": [
+    438.0,
+    348.5
+   ],
+   "flaeche_aussen_mm2": 152643.0,
+   "min_grundrissabstand_gleiche_ebene_mm": 15.25,
+   "min_grundrissabstand_alle_paare_mm": 0.0,
+   "radius_innen_je_verbindung_mm": {
+    "HV_ein_plus>Pyrosicherung.a": 4.5,
+    "Pyrosicherung.b>Hauptschuetz_plus.a": 4.5,
+    "Pyrosicherung.b>Vorladeschuetz.a": 4.5,
+    "Vorladeschuetz.b>Vorladewiderstand.a": 3.0,
+    "Vorladewiderstand.b>Hauptschuetz_plus.b": 4.5,
+    "Hauptschuetz_plus.b>Schmelzsicherung.a": 4.5,
+    "Hauptschuetz_plus.b>HV250.plus": 3.0,
+    "HV_ein_minus>Shunt.a": 3.0,
+    "Shunt.b>Hauptschuetz_minus.a": 4.5,
+    "Hauptschuetz_minus.b>HV250.minus": 3.0,
+    "Hauptschuetz_minus.b>HV40.minus": 4.5
+   },
+   "regelverletzungen": [
+    "Geraete-/Randabstand verletzt, Summe Eindringtiefe 131.6 mm",
+    "Verbindung 8 Schmelzsicherung.b>HV40.plus: keine Route gefunden (Kandidatenfamilie bis 4 Beine reicht nicht)",
+    "Verbindung 10 Shunt.b>Hauptschuetz_minus.a: 2 Verstoesse (Wand/Fremdgeraet/Schraubpad)",
+    "Ebenen 3 > 2"
+   ],
+   "polylinien": {
+    "HV_ein_plus>Pyrosicherung.a": [
+     [
+      265.0,
+      8.0
+     ],
+     [
+      265.0,
+      45.0
+     ],
+     [
+      221.0,
+      45.0
+     ]
+    ],
+    "Pyrosicherung.b>Hauptschuetz_plus.a": [
+     [
+      119.0,
+      45.0
+     ],
+     [
+      57.25,
+      45.0
+     ],
+     [
+      57.25,
+      149.25
+     ]
+    ],
+    "Pyrosicherung.b>Vorladeschuetz.a": [
+     [
+      119.0,
+      45.0
+     ],
+     [
+      90.0,
+      45.0
+     ],
+     [
+      90.0,
+      80.0
+     ],
+     [
+      124.875,
+      80.0
+     ],
+     [
+      124.875,
+      150.2
+     ]
+    ],
+    "Vorladeschuetz.b>Vorladewiderstand.a": [
+     [
+      165.125,
+      150.2
+     ],
+     [
+      165.125,
+      130.2
+     ],
+     [
+      209.485,
+      130.2
+     ],
+     [
+      209.485,
+      157.02
+     ]
+    ],
+    "Vorladewiderstand.b>Hauptschuetz_plus.b": [
+     [
+      230.515,
+      157.02
+     ],
+     [
+      230.515,
+      125.0
+     ],
+     [
+      82.75,
+      125.0
+     ],
+     [
+      82.75,
+      149.25
+     ]
+    ],
+    "Hauptschuetz_plus.b>Schmelzsicherung.a": [
+     [
+      82.75,
+      149.25
+     ],
+     [
+      82.75,
+      80.0
+     ],
+     [
+      289.0,
+      80.0
+     ]
+    ],
+    "Hauptschuetz_plus.b>HV250.plus": [
+     [
+      82.75,
+      149.25
+     ],
+     [
+      82.75,
+      110.0
+     ],
+     [
+      30.0,
+      110.0
+     ],
+     [
+      30.0,
+      143.1
+     ],
+     [
+      -8.5,
+      143.1
+     ]
+    ],
+    "HV_ein_minus>Shunt.a": [
+     [
+      98.5,
+      340.5
+     ],
+     [
+      98.5,
+      258.5
+     ],
+     [
+      65.0,
+      258.5
+     ],
+     [
+      40.0,
+      258.5
+     ]
+    ],
+    "Shunt.b>Hauptschuetz_minus.a": [
+     [
+      40.0,
+      321.5
+     ],
+     [
+      65.0,
+      321.5
+     ],
+     [
+      410.0,
+      321.5
+     ],
+     [
+      410.0,
+      140.0
+     ],
+     [
+      287.25,
+      140.0
+     ],
+     [
+      287.25,
+      169.25
+     ]
+    ],
+    "Hauptschuetz_minus.b>HV250.minus": [
+     [
+      312.75,
+      169.25
+     ],
+     [
+      312.75,
+      140.0
+     ],
+     [
+      260.0,
+      140.0
+     ],
+     [
+      260.0,
+      108.1
+     ],
+     [
+      -8.5,
+      108.1
+     ]
+    ],
+    "Hauptschuetz_minus.b>HV40.minus": [
+     [
+      312.75,
+      169.25
+     ],
+     [
+      312.75,
+      120.0
+     ],
+     [
+      90.0,
+      120.0
+     ],
+     [
+      90.0,
+      50.15
+     ],
+     [
+      -8.5,
+      50.15
+     ]
+    ]
+   },
+   "rang": 2,
+   "herkunft_lauf": "lauf_1.json",
+   "zulaessig_nach_Regeln": false,
+   "verstoss_zaehlwert": 8,
+   "laenge_gegen_heute_prozent": 13.5,
+   "lage_je_geraet": {
+    "Hauptschuetz_plus": {
+     "mitte_x": 70.0,
+     "mitte_y": 200.0,
+     "drehung_grad": 270
+    },
+    "Hauptschuetz_minus": {
+     "mitte_x": 300.0,
+     "mitte_y": 220.0,
+     "drehung_grad": 270
+    },
+    "Vorladeschuetz": {
+     "mitte_x": 145.0,
+     "mitte_y": 200.0,
+     "drehung_grad": 270
+    },
+    "Vorladewiderstand": {
+     "mitte_x": 220.0,
+     "mitte_y": 185.0,
+     "drehung_grad": 270
+    },
+    "Pyrosicherung": {
+     "mitte_x": 170.0,
+     "mitte_y": 45.0,
+     "drehung_grad": 90
+    },
+    "Schmelzsicherung": {
+     "mitte_x": 350.0,
+     "mitte_y": 80.0,
+     "drehung_grad": 270
+    },
+    "Shunt": {
+     "mitte_x": 40.0,
+     "mitte_y": 290.0,
+     "drehung_grad": 0
+    },
+    "BMS_Platine": {
+     "mitte_x": 225.0,
+     "mitte_y": 340.0,
+     "drehung_grad": 90
+    },
+    "Isolationswaechter": {
+     "mitte_x": 365.0,
+     "mitte_y": 200.0,
+     "drehung_grad": 180
+    },
+    "Gassensor": {
+     "mitte_x": 360.0,
+     "mitte_y": 280.0,
+     "drehung_grad": 270
+    }
+   },
+   "stecker_reihenfolge": [
+    "NV",
+    "HV40",
+    "HV250"
+   ],
+   "stecker_start_y_mm": 0.0,
+   "hv_eingang_x_mm": {
+    "plus": 265.0,
+    "minus": 98.5
+   }
+  },
+  {
+   "kreuzungen": 14,
+   "kreuzungspaare": [
+    [
+     "HV_ein_plus>Pyrosicherung.a",
+     "Pyrosicherung.b>Hauptschuetz_plus.a"
+    ],
+    [
+     "HV_ein_plus>Pyrosicherung.a",
+     "Pyrosicherung.b>Vorladeschuetz.a"
+    ],
+    [
+     "HV_ein_plus>Pyrosicherung.a",
+     "Hauptschuetz_plus.b>Schmelzsicherung.a"
+    ],
+    [
+     "HV_ein_plus>Pyrosicherung.a",
+     "Schmelzsicherung.b>HV40.plus"
+    ],
+    [
+     "HV_ein_plus>Pyrosicherung.a",
+     "Hauptschuetz_minus.b>HV250.minus"
+    ],
+    [
+     "Pyrosicherung.b>Hauptschuetz_plus.a",
+     "Hauptschuetz_plus.b>Schmelzsicherung.a"
+    ],
+    [
+     "Pyrosicherung.b>Hauptschuetz_plus.a",
+     "Hauptschuetz_plus.b>HV250.plus"
+    ],
+    [
+     "Pyrosicherung.b>Hauptschuetz_plus.a",
+     "Schmelzsicherung.b>HV40.plus"
+    ],
+    [
+     "Pyrosicherung.b>Vorladeschuetz.a",
+     "Vorladewiderstand.b>Hauptschuetz_plus.b"
+    ],
+    [
+     "Pyrosicherung.b>Vorladeschuetz.a",
+     "Hauptschuetz_plus.b>Schmelzsicherung.a"
+    ],
+    [
+     "Vorladewiderstand.b>Hauptschuetz_plus.b",
+     "Schmelzsicherung.b>HV40.plus"
+    ],
+    [
+     "Hauptschuetz_plus.b>Schmelzsicherung.a",
+     "Schmelzsicherung.b>HV40.plus"
+    ],
+    [
+     "Hauptschuetz_plus.b>Schmelzsicherung.a",
+     "Hauptschuetz_minus.b>HV250.minus"
+    ],
+    [
+     "Schmelzsicherung.b>HV40.plus",
+     "Hauptschuetz_minus.b>HV250.minus"
+    ]
+   ],
+   "konfliktpaare_unter_10mm": 26,
+   "ebenen": 5,
+   "ebene_je_verbindung": {
+    "HV_ein_plus>Pyrosicherung.a": 0,
+    "Pyrosicherung.b>Hauptschuetz_plus.a": 1,
+    "Pyrosicherung.b>Vorladeschuetz.a": 1,
+    "Vorladeschuetz.b>Vorladewiderstand.a": 0,
+    "Vorladewiderstand.b>Hauptschuetz_plus.b": 4,
+    "Hauptschuetz_plus.b>Schmelzsicherung.a": 4,
+    "Hauptschuetz_plus.b>HV250.plus": 3,
+    "Schmelzsicherung.b>HV40.plus": 2,
+    "HV_ein_minus>Shunt.a": 0,
+    "Shunt.b>Hauptschuetz_minus.a": 0,
+    "Hauptschuetz_minus.b>HV250.minus": 3,
+    "Hauptschuetz_minus.b>HV40.minus": 0
+   },
+   "laenge_gesamt_mm": 2881.0,
+   "laenge_je_verbindung_mm": {
+    "HV_ein_plus>Pyrosicherung.a": 461.0,
+    "Pyrosicherung.b>Hauptschuetz_plus.a": 336.0,
+    "Pyrosicherung.b>Vorladeschuetz.a": 244.3,
+    "Vorladeschuetz.b>Vorladewiderstand.a": 101.2,
+    "Vorladewiderstand.b>Hauptschuetz_plus.b": 239.0,
+    "Hauptschuetz_plus.b>Schmelzsicherung.a": 320.5,
+    "Hauptschuetz_plus.b>HV250.plus": 103.0,
+    "Schmelzsicherung.b>HV40.plus": 258.0,
+    "HV_ein_minus>Shunt.a": 165.5,
+    "Shunt.b>Hauptschuetz_minus.a": 225.0,
+    "Hauptschuetz_minus.b>HV250.minus": 427.5,
+    "Hauptschuetz_minus.b>HV40.minus": null
+   },
+   "boxinnenmass_mm": [
+    434.0,
+    344.5
+   ],
+   "boxaussen_mm": [
+    438.0,
+    348.5
+   ],
+   "flaeche_aussen_mm2": 152643.0,
+   "min_grundrissabstand_gleiche_ebene_mm": 10.0,
+   "min_grundrissabstand_alle_paare_mm": 0.0,
+   "radius_innen_je_verbindung_mm": {
+    "HV_ein_plus>Pyrosicherung.a": 4.5,
+    "Pyrosicherung.b>Hauptschuetz_plus.a": 4.5,
+    "Pyrosicherung.b>Vorladeschuetz.a": 4.5,
+    "Vorladeschuetz.b>Vorladewiderstand.a": 3.0,
+    "Vorladewiderstand.b>Hauptschuetz_plus.b": 4.5,
+    "Hauptschuetz_plus.b>Schmelzsicherung.a": 4.5,
+    "Hauptschuetz_plus.b>HV250.plus": 4.5,
+    "Schmelzsicherung.b>HV40.plus": 4.5,
+    "HV_ein_minus>Shunt.a": 4.5,
+    "Shunt.b>Hauptschuetz_minus.a": 4.5,
+    "Hauptschuetz_minus.b>HV250.minus": 3.0
+   },
+   "regelverletzungen": [
+    "Geraete-/Randabstand verletzt, Summe Eindringtiefe 162.5 mm",
+    "Verbindung 8 Schmelzsicherung.b>HV40.plus: 2 Verstoesse (Wand/Fremdgeraet/Schraubpad)",
+    "Verbindung 11 Hauptschuetz_minus.b>HV250.minus: 1 Verstoesse (Wand/Fremdgeraet/Schraubpad)",
+    "Verbindung 12 Hauptschuetz_minus.b>HV40.minus: keine Route gefunden (Kandidatenfamilie bis 4 Beine reicht nicht)",
+    "Ebenen 5 > 2"
+   ],
+   "polylinien": {
+    "HV_ein_plus>Pyrosicherung.a": [
+     [
+      70.0,
+      8.0
+     ],
+     [
+      70.0,
+      60.0
+     ],
+     [
+      410.0,
+      60.0
+     ],
+     [
+      410.0,
+      100.0
+     ],
+     [
+      381.0,
+      100.0
+     ]
+    ],
+    "Pyrosicherung.b>Hauptschuetz_plus.a": [
+     [
+      279.0,
+      100.0
+     ],
+     [
+      250.0,
+      100.0
+     ],
+     [
+      250.0,
+      60.0
+     ],
+     [
+      42.25,
+      60.0
+     ],
+     [
+      42.25,
+      119.25
+     ]
+    ],
+    "Pyrosicherung.b>Vorladeschuetz.a": [
+     [
+      279.0,
+      100.0
+     ],
+     [
+      220.0,
+      100.0
+     ],
+     [
+      220.0,
+      60.0
+     ],
+     [
+      129.875,
+      60.0
+     ],
+     [
+      129.875,
+      115.19999999999999
+     ]
+    ],
+    "Vorladeschuetz.b>Vorladewiderstand.a": [
+     [
+      170.125,
+      115.19999999999999
+     ],
+     [
+      170.125,
+      95.19999999999999
+     ],
+     [
+      219.485,
+      95.19999999999999
+     ],
+     [
+      219.485,
+      127.02000000000001
+     ]
+    ],
+    "Vorladewiderstand.b>Hauptschuetz_plus.b": [
+     [
+      240.515,
+      127.02000000000001
+     ],
+     [
+      240.515,
+      90.0
+     ],
+     [
+      67.75,
+      90.0
+     ],
+     [
+      67.75,
+      119.25
+     ]
+    ],
+    "Hauptschuetz_plus.b>Schmelzsicherung.a": [
+     [
+      67.75,
+      119.25
+     ],
+     [
+      67.75,
+      60.0
+     ],
+     [
+      270.0,
+      60.0
+     ],
+     [
+      270.0,
+      25.0
+     ],
+     [
+      246.0,
+      25.0
+     ]
+    ],
+    "Hauptschuetz_plus.b>HV250.plus": [
+     [
+      67.75,
+      119.25
+     ],
+     [
+      67.75,
+      92.5
+     ],
+     [
+      -8.5,
+      92.5
+     ]
+    ],
+    "Schmelzsicherung.b>HV40.plus": [
+     [
+      124.0,
+      25.0
+     ],
+     [
+      95.0,
+      25.0
+     ],
+     [
+      95.0,
+      150.45000000000002
+     ],
+     [
+      -8.5,
+      150.45000000000002
+     ]
+    ],
+    "HV_ein_minus>Shunt.a": [
+     [
+      83.5,
+      340.5
+     ],
+     [
+      83.5,
+      296.5
+     ],
+     [
+      180.0,
+      296.5
+     ],
+     [
+      155.0,
+      296.5
+     ]
+    ],
+    "Shunt.b>Hauptschuetz_minus.a": [
+     [
+      155.0,
+      233.5
+     ],
+     [
+      180.0,
+      233.5
+     ],
+     [
+      270.0,
+      233.5
+     ],
+     [
+      270.0,
+      177.75
+     ],
+     [
+      324.25,
+      177.75
+     ]
+    ],
+    "Hauptschuetz_minus.b>HV250.minus": [
+     [
+      324.25,
+      152.25
+     ],
+     [
+      304.25,
+      152.25
+     ],
+     [
+      304.25,
+      57.5
+     ],
+     [
+      -8.5,
+      57.5
+     ]
+    ]
+   },
+   "rang": 3,
+   "herkunft_lauf": "lauf_7.json",
+   "zulaessig_nach_Regeln": false,
+   "verstoss_zaehlwert": 9,
+   "laenge_gegen_heute_prozent": 16.1,
+   "lage_je_geraet": {
+    "Hauptschuetz_plus": {
+     "mitte_x": 55.0,
+     "mitte_y": 170.0,
+     "drehung_grad": 270
+    },
+    "Hauptschuetz_minus": {
+     "mitte_x": 375.0,
+     "mitte_y": 165.0,
+     "drehung_grad": 180
+    },
+    "Vorladeschuetz": {
+     "mitte_x": 150.0,
+     "mitte_y": 165.0,
+     "drehung_grad": 270
+    },
+    "Vorladewiderstand": {
+     "mitte_x": 230.0,
+     "mitte_y": 155.0,
+     "drehung_grad": 270
+    },
+    "Pyrosicherung": {
+     "mitte_x": 330.0,
+     "mitte_y": 100.0,
+     "drehung_grad": 90
+    },
+    "Schmelzsicherung": {
+     "mitte_x": 185.0,
+     "mitte_y": 25.0,
+     "drehung_grad": 90
+    },
+    "Shunt": {
+     "mitte_x": 155.0,
+     "mitte_y": 265.0,
+     "drehung_grad": 180
+    },
+    "BMS_Platine": {
+     "mitte_x": 310.0,
+     "mitte_y": 335.0,
+     "drehung_grad": 270
+    },
+    "Isolationswaechter": {
+     "mitte_x": 340.0,
+     "mitte_y": 230.0,
+     "drehung_grad": 90
+    },
+    "Gassensor": {
+     "mitte_x": 190.0,
+     "mitte_y": 0.0,
+     "drehung_grad": 270
+    }
+   },
+   "stecker_reihenfolge": [
+    "NV",
+    "HV250",
+    "HV40"
+   ],
+   "stecker_start_y_mm": 0.0,
+   "hv_eingang_x_mm": {
+    "plus": 70.0,
+    "minus": 83.5
+   }
+  }
+ ],
+ "status": "KEIN zulaessiger Kandidat. Suche unvollstaendig (CPU-Budget 15 min verbraucht, 8 Laeufe, 5 Seeds ohne Auswahl). Die 3 Eintraege sind die am wenigsten verletzenden Staende, alle verletzen Regeln (Geraeteueberlappung/Rand, Schienen ohne Route). Keine Aussage ueber Planaritaet moeglich.",
+ "ursachen_methodik": [
+  "Router: Kandidatenfamilie nur bis 4 Beine, mehrere Verbindungen ohne Route (Zaehlwert 5 je Verbindung)",
+  "Energie: Layoutverletzung wird im Annealing teilweise gegen weniger Kreuzungen getauscht; Startstaende (heute, Fluss) sind nach den harten Regeln selbst nicht zulaessig",
+  "Laufzeit je Auswertung ca. 0,05 s, ca. 30 Auswertungen/s je Prozess (zu wenig fuer 9 Geraete mit 4 Drehungen)"
+ ],
+ "feste_geometrie_aus_modell": {
+  "Hauptschuetz a/b Polabstand mm": 25.5,
+  "Vorladewiderstand a/b Polabstand mm": 21.03,
+  "HV40 plus/minus Polabstand mm": 20.3,
+  "Schienenbreite mm": 25.0,
+  "Folge": "Pads von Widerstand und HV40 ueberlappen unabhaengig von der Anordnung; Schuetz-Pole nur 0,5 mm Grundrissabstand -> mind. 2 Ebenen je Schuetz"
+ }
+}
