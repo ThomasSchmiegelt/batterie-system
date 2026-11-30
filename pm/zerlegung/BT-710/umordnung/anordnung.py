@@ -118,7 +118,7 @@ def zug2(st, rng, Lmax, Bmax):
 
 def lauf2(seed, sekunden, startdatei="hand_start.json", T0=3000.0):
     rng = random.Random(seed); h = s.heute_zustand(); Lmax, Bmax = h["L"], h["B"]
-    st = json.load(open(HIER / startdatei)); st["pos"] = {k: list(v) for k, v in st["pos"].items()}
+    st = json.load(open(HIER / startdatei)); st = st.get("zustand", st); st["pos"] = {k: list(v) for k, v in st["pos"].items()}
     E = energie(st); best = (E, s.kopie(st)); t0 = time.process_time(); n = 0; T1 = 20.0
     while True:
         el = time.process_time() - t0
@@ -136,7 +136,7 @@ def lauf2(seed, sekunden, startdatei="hand_start.json", T0=3000.0):
 
 if __name__ == "__main__":
     if sys.argv[1] == "lauf": lauf(int(sys.argv[2]), float(sys.argv[3]))
-    if sys.argv[1] == "lauf2": lauf2(int(sys.argv[2]), float(sys.argv[3]))
+    if sys.argv[1] == "lauf2": lauf2(int(sys.argv[2]), float(sys.argv[3]), sys.argv[4] if len(sys.argv) > 4 else "hand_start.json", float(sys.argv[5]) if len(sys.argv) > 5 else 3000.0)
 
 def bild(st, datei, titel_zusatz=""):
     E, m = energie(st, True); routen = m["routen"]
@@ -167,6 +167,7 @@ def befestigung(st, routen):
     pads = [t_["pad"] for t_ in s.terminals(st).values()]
     for n in s.NAMEN:
         lx, ly, lz = s.G[n]["l"]; yl = min(20.0, ly / 2 - fw / 2); ok = None
+        if n == "BMS_Platine": out[n] = dict(seite="Abstandsbolzen", hinweis="vier Schrauben an den Abstandsbolzen der Platine, keine Lasche"); continue
         for seite in ("-x", "+x"):
             sg = -1 if seite == "-x" else 1; lug = []; scr = []
             for yy in (-yl, yl):

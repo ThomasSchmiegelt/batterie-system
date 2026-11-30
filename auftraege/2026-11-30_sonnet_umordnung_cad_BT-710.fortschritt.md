@@ -3,3 +3,5 @@
 - 17:56 lauf2 (Annealing ab Handstart, freie Geräte): 0 Kreuzungen, 1 Ebene, Schienen 821-896 mm, aber Geräteüberlappung lv 16-90 mm (noch nicht zulässig). NÄCHSTES: lv=0 erzwingen, dann anordnung.json/png (`anordnung.py ausgabe <lauf>`).
 - Generatoren schon geändert (ungetestet, keine Montage gelaufen): annahmen_g5.json (A_g7_*), schaltbox.py (Layout aus anordnung.json, 6 Schienen + ZWEIGE, Laschenversatz, lasche_form/gerate_schrauben), verbinder.py (Schienenzug aus Polylinie, Versatz, _stapel/_zweige/schaltbox_leitung, Muttern am Stapelende), normteile.py (Kabelschuhe, Schrumpfschlauch Kabelenden).
 - FEHLT: kaufteile.py/elektronik.py Laschen+Schrauben einbinden (lasche_form), Stückliste Pos 400.4 (6 Kabel), struktur.json BT-710 anordnung, ENT-Akte, ENT-215 abgelehnt, Montage LFP/NMC, Regress, fertigbarkeit, stand_umgeordnet.json.
+- 19:58 lauf2 Seeds 301-308 gestartet (Start = beste Läufe, T0 1500, 300 s), Ziel lv=0
+- 19:59 kaufteile/elektronik: Laschen+M5 Linsenkopf generisch eingebunden (BMS: 4 Schrauben an Abstandsbolzen)

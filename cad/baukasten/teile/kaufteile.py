@@ -34,6 +34,9 @@ def _geraet_teile(ctx, namen, kopf):
             print(f"  kaufteile: kein Einbauort für {n}"); continue
         g = S["geraete"][n]; shp, werk, masse, extra = kopf(n, g)
         for k in g["klemmen"]: shp = shp.fuse(_bolzen(k))
+        from teile.schaltbox import lasche_form, gerate_schrauben      # VER-006 Regel 8: zwei Fußlaschen und M5 Linsenkopf je Gerät
+        lf, lpts = lasche_form(ctx, n, g)
+        if lf is not None: shp = shp.fuse(lf); gerate_schrauben(ctx, S["lagen"][n], lpts, g["bt"])
         out.append(Teil(n, setze(shp.removeSplitter(), S["lagen"][n]), werk, masse_kg=masse))
         if extra: extra(ctx, S["lagen"][n], g)
     return out
@@ -46,10 +49,7 @@ def schuetz_haupt(ctx, pos):
     ctx.schrauben). Masse A_e2_schuetz_masse_kg. Stufe F."""
     fl = a("A_g54_schuetz_fusslasche_mm"); gw = int(a("A_e2d_schuetz_fusslaschen_n")); sd = a("A_e2d_schuetz_fusslasche_gewinde_mm")
     def kopf(n, g):
-        lx, ly, lz = g["l"]; s = quader(-lx / 2, -ly / 2, 0, lx / 2, ly / 2, lz); ys = [-20.0, 20.0][:gw]
-        for y in ys: s = s.fuse(quader(-lx / 2 - fl[1], y - fl[0] / 2, 0, -lx / 2, y + fl[0] / 2, fl[2]))
-        s = s.cut(Part.makeCompound([zylinder(sd / 2, fl[2] + 2, -lx / 2 - fl[1] / 2, y, -1) for y in ys]))
-        def extra(ctx_, pl, g_): _fuss_schrauben(ctx_, pl, [(-lx / 2 - fl[1] / 2, y, fl[2]) for y in ys], sd, fl[2] + a("A_e2_box_wand_mm"), "BT-711")
+        lx, ly, lz = g["l"]; s = quader(-lx / 2, -ly / 2, 0, lx / 2, ly / 2, lz); extra = None      # Laschen und Schrauben: generisch in _geraet_teile (VER-006)
         return s, "Stahl", a("A_e2_schuetz_masse_kg"), extra
     return _geraet_teile(ctx, ("Hauptschuetz_plus", "Hauptschuetz_minus"), kopf)
 

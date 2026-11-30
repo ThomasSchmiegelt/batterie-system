@@ -75,11 +75,11 @@ def lasche_form(ctx, n, g):
     return shp, pts
 
 
-def gerate_schrauben(ctx, pl, pts, bt):
+def gerate_schrauben(ctx, pl, pts, bt, laenge=None):
     """Gerätebefestigung M5 Linsenkopf (ISO 7380) durch Lasche und Boxboden (Regel 8); Schaft schneidet den Boden (ctx.schrauben mit "in")."""
     sd = a("A_g7_geraet_schraube_gewinde_mm"); fdi = a("A_g7_geraet_fusslasche_mm")[2]; wd = a("A_e2_box_wand_mm")
     for (x, y, z) in pts:
-        ctx.schrauben.append(dict(typ="Linsenkopf", d=sd, l=fdi + wd, placement=pl.multiply(FreeCAD.Placement(V(x, y, z), FreeCAD.Rotation())), bt=bt, **{"in": ["BT-710"]}))
+        ctx.schrauben.append(dict(typ="Linsenkopf", d=sd, l=(laenge or fdi + wd), placement=pl.multiply(FreeCAD.Placement(V(x, y, z), FreeCAD.Rotation())), bt=bt, **{"in": ["BT-710"]}))
 
 
 def _layout(ctx):

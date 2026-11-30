@@ -219,6 +219,8 @@ def bms_platine(ctx, pos):
     for sx in (-1, 1):
         for sy in (-1, 1): s = s.fuse(zylinder(ao / 2, h, sx * (lx / 2 - ez), sy * (ly / 2 - ez), 0))
     for yy in ys: s = s.fuse(quader(lx / 2 - 10 - sb, -ly / 2 + yy, h + pd, lx / 2 - 10, -ly / 2 + yy + sl, h + pd + sh))
+    from teile.schaltbox import gerate_schrauben      # Regel 8: Platine mit M5 Linsenkopf an den vier Abstandsbolzen (Bolzen-Mitte, Kopf auf der Platine)
+    gerate_schrauben(ctx, pl, [(sx * (lx / 2 - ez), sy * (ly / 2 - ez), h + pd) for sx in (-1, 1) for sy in (-1, 1)], "BT-310", laenge=h + pd + a("A_e2_box_wand_mm"))
     return [Teil("BMS_Platine", setze(s.removeSplitter(), pl), "Leiterplatte", masse_kg=a("A_e2_bms_masse_kg"))]
 
 
@@ -236,6 +238,9 @@ def shunt(ctx, pos):
         ky = next(k[2] for k in g["klemmen"] if (k[2] > 0) == (sg > 0))
         s = s.fuse(cu.cut(zylinder(sb / 2, lz, 0, ky, 0)))
     s = s.fuse(quader(-lx / 2, -stg / 2, spl[2], lx / 2, stg / 2, lz))
+    from teile.schaltbox import lasche_form, gerate_schrauben
+    lf, lpts = lasche_form(ctx, "Shunt", g)
+    if lf is not None: s = s.fuse(lf); gerate_schrauben(ctx, pl, lpts, "BT-340")
     return [Teil("Shunt", setze(s.removeSplitter(), pl), "Cu", masse_kg=a("A_e2_shunt_masse_kg"))]
 
 
@@ -247,4 +252,8 @@ def isolationswaechter(ctx, pos):
     if g is None: return []
     from kern import quader_r
     lx, ly, lz = g["l"]
-    return [Teil("Isolationswaechter", setze(quader_r(-lx / 2, -ly / 2, 0, lx / 2, ly / 2, lz, a("A_g54_isolationsw_eckradius_mm"), "alle"), pl), "Leiterplatte")]
+    from teile.schaltbox import lasche_form, gerate_schrauben
+    sh_ = quader_r(-lx / 2, -ly / 2, 0, lx / 2, ly / 2, lz, a("A_g54_isolationsw_eckradius_mm"), "alle")
+    lf, lpts = lasche_form(ctx, "Isolationswaechter", g)
+    if lf is not None: sh_ = sh_.fuse(lf); gerate_schrauben(ctx, pl, lpts, "BT-350")
+    return [Teil("Isolationswaechter", setze(sh_, pl), "Leiterplatte")]
