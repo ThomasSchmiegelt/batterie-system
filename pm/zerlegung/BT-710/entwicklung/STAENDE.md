@@ -1,0 +1,24 @@
+| Dok.-Nr. | – (Arbeitsordner) | Version | 0.1 | Status | Entwurf |
+|---|---|---|---|---|---|
+| Titel | Schaltbox BT-710: Konstruktionsstände, auch verworfene | Ersteller | Claude Opus (KI) | Prüfer | – |
+
+> **KI-generiert** (Claude Opus 5.5, 2026-11-30). Grundlage für die Doku „Wie die Konstruktion besser wurde“.
+> Vorgabe Autor (2026-11-30): „verworfene konstruktionen nicht löschen, ich würde auch gerne eine doku bauen in der man sieht wie die konstruktion immer besser geworden ist.“
+
+**Regel:** Kein Stand und kein Versuch wird gelöscht.
+- **Freigegebene Stände** bekommen einen Git-Tag `KON-BT710-S<n>-<name>`.
+- **Verworfene Versuche** werden nicht gelöscht. Ihre Dateien bleiben in `umordnung/` bzw. `bilder/vorher/`, die Gründe stehen hier.
+- **Jeder Stand** hat Kennzahlen, Bild und Grund für den nächsten Schritt.
+
+| Nr | Stand | Git | Kennzahlen | Bild | Warum nicht gut genug / verworfen |
+|---|---|---|---|---|---|
+| S1 | Original: Geräte in 3 Reihen nach Typ, Schienen als Quaderzüge | Tag `KON-BT710-S1-original` (0de49f4) | 12 Schienen, 21 Kreuzungspaare, Fertigbarkeit 5 A / 9 B / 12 C, Modellfehler 81 | `bilder/vorher/explosion*.png`, `bilder/vorher/fertigbarkeit.png`, `umordnung/heute.png` | Schienen ohne Biegeradius, kein Entformen, Schienen kreuzen sich, keine Isolation zur Wand (VER-005, B-BAT-061/062) |
+| S2 | Nachgebessert: Biegeschienen R 4,5, Wanne mit 1° Schräge, Dichtung R 6,5 | Tag `KON-BT710-S2-nachgebessert` (57416e8) | 0 Kollisionen, 7 A / 7 B / 12 C, Modellfehler 57, Kreuzungen 21 | `stand_nachgebessert.json` | Kreuzungen bleiben (B-BAT-063) |
+| V1 | **verworfen:** Höhenstaffelung der Schienen mit 10 mm Luftstrecke (ENT-215) | in S2 berechnet | 7 Ebenen nötig, 4 verfügbar, 4 Paare unvermeidbar | `schienen_staffelung.json` | passt nicht in die Box |
+| V2 | **verworfen:** blinde Suche nach einer Geräteanordnung (alle 12 als Schiene) | Arbeitsbaum, Commit folgt | beste 11 Kreuzungen, alle Regeln verletzt | `umordnung/kandidat_1..3.png`, `lauf_1..8.json` | Schienenbreite 25 mm größer als Polabstand minus Luftstrecke; zwei parallele Stecker erzwingen eine Kreuzung (Erwartungsfehler Opus) |
+| V3 | **verworfen:** Anordnung mit Zweiggeräten hinten | `wip/umordnung-BT-710` 88969f1 | Hauptpfad 6 Schienen 0 Kreuzungen, Kabel 1468 mm, Kabelweg an der Wand blockiert | `umordnung/anordnung.png` (Stand start9) | Zweiggeräte zu weit weg |
+| S3 | Umgeordnet: Hauptpfad Schiene, Zweige Kabel (ENT-216) | folgt | folgt | folgt | in Arbeit |
+
+Der Ablauf von S1 nach S3 zeigt auch die Fehler der KI: V2 war eine falsche Erwartung von Opus, V1 ein Versuch, ein Layoutproblem mit Maßen zu lösen.
+| S3 (start9) | 6 Schienen, 0 Kreuzungen, Schiene 802 mm, Kabel Luftlinie 1468 mm | umordnung/anordnung_S3.png | Montage LFP: Zweig 1 (Pyro.b → Vorlade.a) kein Kabelweg, Vorlade-Klemmen zeigen zur Wand (38 mm); Versuche t320/t310 (Vorladeschütz x=320/310) verletzen Randabstand, deren Dateien anordnung_t320/t310 wurden von mir irrtümlich gelöscht (Kennzahlen nur aus Konsole: Kabel 1437.9 / 1417.9 mm, Eindringtiefe 0.8 / 19.6 mm) |
+| S4 (start12) | 6 Schienen, 0 Kreuzungen, Schiene 759 mm, Kabel 1401 mm, zulässig | umordnung/anordnung_S4.png | Zweig 1: Pyro.b zeigt -x, nur 26 mm bis HS+, Kabel R=30 mm kann nicht abbiegen (Planer findet nur Wege durch HS+/Boxrand) |

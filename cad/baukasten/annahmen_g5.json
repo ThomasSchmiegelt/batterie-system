@@ -774,5 +774,32 @@
   "einheit": "mm",
   "herkunft": "Annahme ENT-neu (Geräteanordnung Schaltbox, Opus-Vorgabe VER-006 ERWARTUNG_UMORDNUNG.md §6, umgesetzt Sonnet 2026-11-30): Spiel Kabel/Hülse in der Wanddurchführung (0 = Ausschnitt wie bisher bei den Schienen; Isolierdurchführung nach ERWARTUNG §2.3 nicht modelliert, offen)",
   "status": "vorgeschlagen (Sonnet, Stellgröße VER-006, Freigabe offen)"
+ },
+ "A_g7_bolzen_ueberstand_mm": {
+  "wert": 2.5,
+  "einheit": "mm",
+  "herkunft": "Annahme ENT-216 (Geräteanordnung Schaltbox, Opus-Entscheidung 2026-11-30 zu VER-006, umgesetzt Sonnet): Bolzenüberstand hinter der Mutter = 2 Gewindegänge M8 (Steigung 1,25 mm, Norm); Bolzenlänge je Klemme = Schiene + Kabelschuhe + Scheibe + Mutter + Überstand, nur am Bolzen geändert (Opus-Vorgabe 2026-11-30)",
+  "status": "vorgeschlagen (Sonnet, Stellgröße VER-006, Freigabe offen)"
+ },
+ "A_g7_scheibe_mm": {
+  "wert": [
+   16.0,
+   1.6
+  ],
+  "einheit": "mm",
+  "herkunft": "Annahme ENT-216 (Geräteanordnung Schaltbox, Opus-Entscheidung 2026-11-30 zu VER-006, umgesetzt Sonnet): Scheibe ISO 7089 M8 als Paar Außen-Ø, Dicke (Norm, nicht in den Akten), zwischen Stapel und Mutter",
+  "status": "vorgeschlagen (Sonnet, Stellgröße VER-006, Freigabe offen)"
+ },
+ "A_g7_durchfuehrung_mm": {
+  "wert": [
+   3.0,
+   20.0,
+   0.25,
+   4.0,
+   2.0
+  ],
+  "einheit": "mm",
+  "herkunft": "Annahme ENT-216 (Geräteanordnung Schaltbox, Opus-Entscheidung 2026-11-30 zu VER-006, umgesetzt Sonnet): Isolierdurchführung der Schienen durch die Boxwand (Regel 3), einfaches Kaufteil: Hülse rechteckig, Wanddicke, Überstand innen = Kriechweg 20 mm, Spiel um die Schiene je Seite, Kragenüberstand, Kragendicke; Werkstoff PA_HV; Schätzung",
+  "status": "vorgeschlagen (Sonnet, Stellgröße VER-006, Freigabe offen)"
  }
 }

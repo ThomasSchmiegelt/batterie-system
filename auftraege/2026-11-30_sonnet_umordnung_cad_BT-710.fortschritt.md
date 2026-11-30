@@ -14,3 +14,6 @@
 - 20:26 start8 hält lv 0 (Kabel 1468). Seeds 1001-1008 mit W_KABEL 6, T0 2500, 240 s
 - 20:32 anordnung.json/png erstellt (start9: 0 Kreuz, 1 Ebene, Schiene 802 mm, Kabel 1468 mm, zulässig, Befestigung ok), SL 400.4 eingetragen, ENT-216 angelegt (leer). NÄCHSTES: Montage LFP (systemd-run), Fehler beheben
 - 20:43 ABBRUCH: Montage LFP bricht in verbinder._zweige ab (Zweig 1 Pyrosicherung.b → Vorladeschuetz.a, 1783+ Kandidaten verletzen Boxwand: Vorlade-Pad nur 38 mm von Wand, Kabelschuh zeigt zur Wand; Verschieben des Geräts verletzt Abstände). Kabel Luftlinie 1468 mm > 1200. WIP committed, nicht montiert, ENT-216 leer
+- 20:44 Opus: Kabellimit 1600 zulässig, Vorlade-Klemmen in die Box drehen (rot 2). start11.json, Seeds 1101-1108
+- 20:54 Zweig 1: Pyro.b zeigt -x mit 26 mm Abstand zu HS+; Kabel R=30 braucht >=45 mm. Pyro nach rechts (start13.json), Seeds 1201-1208. Planer A* in verbinder._zweige ergänzt; S4 = start12 (anordnung.json), Stand S3 archiviert
+- 21:03 Zweig 1 jetzt lösbar (Pyro-HS+-Lücke >=50). Zweig 2 Vorlade.b (Pad +x zur Wand) scheitert an box:x1 -> Vorlade rot 2, start15.json, Seeds 1401-1408. Neu: Bolzenverlängerung, Scheibe, Isolierdurchführung in verbinder.stromschiene, A_g7_bolzen_ueberstand/scheibe/durchfuehrung. S4 archiviert (anordnung_S4.*)

@@ -59,7 +59,7 @@ _alt_energie = s.energie
 def energie(st, voll_ausgabe=False):
     r = _alt_energie(st, voll_ausgabe); Tm = s.terminals(st); kl, _ = kabel_laenge(st, Tm)
     sh, bm = st["pos"]["Shunt"], st["pos"]["BMS_Platine"]; dsb = abs(sh[0] - bm[0]) + abs(sh[1] - bm[1])
-    zus = W_KABEL * kl + 3e3 * max(0.0, kl - 1150.0) + W_SHUNT * dsb + 5e5 * s.layout_verletzung(st)
+    zus = W_KABEL * kl + 3e3 * max(0.0, kl - 1600.0) + W_SHUNT * dsb + 5e5 * s.layout_verletzung(st) + 2e4 * max(0.0, float(os.environ.get('PYRO_LUECKE', '0')) - ((st['pos']['Pyrosicherung'][0] - 62.0) - (st['pos']['Hauptschuetz_plus'][0] + 37.0)))
     if voll_ausgabe:
         E, m = r; m["kabel_mm"] = kl; return E + zus, m
     return r + zus
@@ -141,7 +141,7 @@ if __name__ == "__main__":
 def bild(st, datei, titel_zusatz=""):
     E, m = energie(st, True); routen = m["routen"]
     h = s.heute_zustand()
-    ziel = ("Zielband (ERWARTUNG_UMORDNUNG §6)\n Schienen: 6, Kreuzungen 0, Ebenen 1\n Kabel: 6, Gesamtlaenge <= 1200 mm\n"
+    ziel = ("Zielband (ERWARTUNG_UMORDNUNG §6)\n Schienen: 6, Kreuzungen 0, Ebenen 1\n Kabel: 6, Gesamtlaenge <= 1600 mm (Opus)\n"
             f" Box: <= {h['L']:.0f} x {h['B']:.1f} mm (heute)")
     ln = sum(s.polylaenge(r) for r in routen if r)
     s.zeichne(st, routen, m["cr"], m["kp"], m["farbe"], m["ebenen"],

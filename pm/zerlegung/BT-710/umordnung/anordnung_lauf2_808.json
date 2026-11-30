@@ -1,0 +1,84 @@
+{
+ "seed": 808,
+ "stecker_plus_min": true,
+ "start": "start8.json",
+ "schritte": 14383,
+ "cpu_s": 200.0,
+ "energie": 1419816.1627500004,
+ "zustand": {
+  "L": 443.0,
+  "B": 348.5,
+  "pos": {
+   "Pyrosicherung": [
+    260.0,
+    40.5
+   ],
+   "Hauptschuetz_plus": [
+    55.0,
+    58.0
+   ],
+   "Hauptschuetz_minus": [
+    178.0,
+    171.0
+   ],
+   "Shunt": [
+    120.0,
+    266.0
+   ],
+   "BMS_Platine": [
+    325.0,
+    265.0
+   ],
+   "Schmelzsicherung": [
+    215.0,
+    75.0
+   ],
+   "Vorladeschuetz": [
+    260.0,
+    140.0
+   ],
+   "Vorladewiderstand": [
+    175.0,
+    105.0
+   ],
+   "Isolationswaechter": [
+    395.0,
+    40.0
+   ],
+   "Gassensor": [
+    375.0,
+    95.0
+   ]
+  },
+  "rot": {
+   "Pyrosicherung": 1,
+   "Hauptschuetz_plus": 0,
+   "Hauptschuetz_minus": 2,
+   "Shunt": 1,
+   "BMS_Platine": 1,
+   "Schmelzsicherung": 1,
+   "Vorladeschuetz": 2,
+   "Vorladewiderstand": 1,
+   "Isolationswaechter": 3,
+   "Gassensor": 0
+  },
+  "stecker": [
+   "HV40",
+   "HV250",
+   "NV"
+  ],
+  "ys": 50.4,
+  "hv_x": {
+   "plus": 340,
+   "minus": 200
+  }
+ },
+ "kreuzungen": 0,
+ "konflikte": 0,
+ "ebenen": 1,
+ "laenge": 834.0,
+ "flaeche": 154385.5,
+ "stat": 0,
+ "lv": 47.26000000000002,
+ "kabel_mm": 898.9699999999999
+}
