@@ -2809,3 +2809,61 @@ Automotive SPICE (Automotive Software Process Improvement and Capability Determi
 
 
 Prüfung: 6 Belege bestaetigt, 0 Fehler
+
+## W53
+
+# W53 – Kriech- und Luftstrecken (Creepage & Clearance)
+
+## Erklärung
+
+In Hochspannungs-Systemen wie einem Batteriepaket kann eine Entladung über eine Luftlücke (**Clearance**, deutsch: *Luftstrecke*) oder entlang einer isolierenden Oberfläche (**Creepage**, deutsch: *Kriechstrecke*) ablaufen. Beide Mindestabstände verhindern zwei unterschiedliche Fehlerbilder: den elektrischen Durchschlag durch Luft und die schrittweise Oberflächen-Erosion (sog. *Tracking*), bei der Leitungskontaminanten eine dauerhafte Leiterbahn auf dem Isoliermaterial erzeugen. Die maßgebliche Norm ist IEC 60664-1, die für Systeme bis 1 000 V AC / 1 500 V DC die Berechnungsgrundlage liefert; im Automobilbereich ergänzen ISO 21498-1 und VDA LV 123. Ein spezifisches Risiko im Batterierahmen ist das Austreten von Elektrolyt, das selbst geringe Mengen auf einer zu kurzen Kriechstrecke sofort zu Fortpflanzungsstrom und im Extremfall zu einem Massefehler mit Thermischem Durchgang führen kann. Daher wird der Pack-Innenraum in der Regel dem Verschmutzungsgrad 3 (PD 3) zugeordnet – höher als eine saubere Elektronik-Umgebung. Sechs Faktoren bestimmen die nötigen Abstände: Bemessungsspannung, Verschmutzungsgrad, Oberspannungskategorie (OVC), Materialgruppe (aus dem Vergleichstracking-Index, CTI), Isolationsart und Höhenlage. Eine zentrale Faustregel: Ab etwa 200 V DC übersteigt die Kriechstrecke typischerweise die Luftstrecke, weil Oberflächen-Tracking der dominierende Versagensmechanismus ist. Höhenkorrektur trifft nur die Luftstrecke (ab 2 000 m), nicht die Kriechstrecke – bei Gebirgseinsätzen wird die Luftstrecke daher plötzlich der bindende Engpass.
+
+## Kennwerte
+
+| Größe | Wert | Einheit | Beleg |
+|---|---|---|---|
+| Kriechstrecke, 400 V DC (PD 3, Gr. IIIa, basic) | 8 – 10 | mm | Beleg: "minimum creepage is on the order of 8–10 mm" (https://www.batterydesign.net/electrical/creepage-and-clearance/) |
+| Luftstrecke, 800 V (PD 3, Gr. IIIa, basic) | 4 – 6 | mm | Beleg: "required clearance approaches 4–6 mm and creepage 16–20 mm" (https://www.batterydesign.net/electrical/creepage-and-clearance/) |
+| Kriechstrecke, 800 V (PD 3, Gr. IIIa, basic) | 16 – 20 | mm | Beleg: "required clearance approaches 4–6 mm and creepage 16–20 mm" (https://www.batterydesign.net/electrical/creepage-and-clearance/) |
+| Bemessungsspannung 800-V-Pack (Volladung) | 850 – 900 | V | Beleg: "An 800 V nominal pack may see 850–900 V at maximum charge" (https://www.batterydesign.net/electrical/creepage-and-clearance/) |
+| Transiente Überspannung (800-V-System) | > 1 200 | V peak | Beleg: "transient overvoltages that can exceed 1,200 V peak in 800 V systems" (https://www.batterydesign.net/electrical/creepage-and-clearance/) |
+| Verschmutzungsgrad (Pack-Innenraum) | PD 3 | – | Beleg: "Electrolyte contamination places the battery pack interior at Pollution Degree 3" (https://www.batterydesign.net/electrical/creepage-and-clearance/) |
+| Oberspannungskategorie (HV-Hauptkreis) | OVC III | – | Beleg: "HV battery pack main circuits are typically assessed at OVC III" (https://www.batterydesign.net/electrical/creepage-and-clearance/) |
+| Bemessungsimpulsspannung (800 V, OVC III) | ≈ 8 | kV | Beleg: "the rated impulse withstand voltage from IEC 60664-1 Table F.1 is in the range of 8 kV" (https://www.batterydesign.net/electrical/creepage-and-clearance/) |
+| Luftstrecke daraus (basic, vor Höhenkorrektur) | ≥ 8 | mm | Beleg: "which drives clearance requirements of 8 mm or more for basic insulation before altitude correction" (https://www.batterydesign.net/electrical/creepage-and-clearance/) |
+| Verstärfte Isolation – Faktor auf basic | 2 × | – | Beleg: "Requires 2x the clearance and creepage distances of basic insulation" (https://www.batterydesign.net/electrical/creepage-and-clearance/) |
+| Kriechstrecken-Zuschlag PD 2 → PD 3 | + 60 % oder mehr | – | Beleg: "moving from PD2 to PD3 can increase required creepage distance by 60% or more" (https://www.batterydesign.net/electrical/creepage-and-clearance/) |
+| Kriechstrecken-Ersparnis Material Gr. I vs. IIIa | 30 – 40 % | – | Beleg: "can reduce required creepage distance by 30–40% at 400 V and PD3" (https://www.batterydesign.net/electrical/creepage-and-clearance/) |
+| Schwellwert: ab hier Kriechstrecke > Luftstrecke | ≈ 200 | V DC | Beleg: "At voltages above approximately 200 V DC, creepage will typically exceed clearance" (https://www.batterydesign.net/electrical/creepage-and-clearance/) |
+| Fertigungstoleranz (Komponentenplatzierung) | ± 0,5 | mm | Beleg: "Manufacturing tolerances of ±0.5 mm on component placement can take an assembly from compliant to non-compliant" (https://www.batterydesign.net/electrical/creepage-and-clearance/) |
+| Höhenkorrektur ab | 2 000 | m | Beleg: "IEC 60664-1 requires clearance to be multiplied by a correction factor above 2,000 m" (https://www.batterydesign.net/electrical/creepage-and-clearance/) |
+| Normspannungsbereich IEC 60664-1 | bis 1 000 V AC / 1 500 V DC | – | Beleg: "the primary insulation coordination standard for systems up to 1,000 V AC / 1,500 V DC" (https://www.batterydesign.net/electrical/creepage-and-clearance/) |
+| Rechenbeispiel Calc.: 800 V DC, PD 2, OVC II, IIIa, 0 m – Kriechstrecke | 6,30 | mm | Beleg: "800 V DC | PD 2 | OVC II | IIIa | 0 m | 6.30 mm" (https://www.batterydesign.net/creepage-and-clearance-calculator/) |
+| Rechenbeispiel Calc.: 800 V DC, PD 2, OVC II, IIIa, 0 m – Luftstrecke | 5,50 | mm | Beleg: "6.0 kV impulse → 5.50 mm" (https://www.batterydesign.net/creepage-and-clearance-calculator/) |
+| Rechenbeispiel Calc.: 400 V DC (ISO 21498), PD 2, OVC II, IIIa – Kriechstrecke | 4,00 | mm | Beleg: "ISO 21498 | 400 V DC | PD 2 | OVC II | IIIa | 0 m | 4.00 mm" (https://www.batterydesign.net/creepage-and-clearance-calculator/) |
+| CTI-Grenze Materialgruppe I | ≥ 600 | V | Beleg: "I | CTI ≥ 600 | Glass, ceramic, PTFE, mica" (https://www.batterydesign.net/creepage-and-clearance-calculator/) |
+| CTI-Grenze Materialgruppe IIIb | 100 – < 174 | V | Beleg: "IIIb | 100 ≤ CTI < 174 | Unfilled PA, some polyester" (https://www.batterydesign.net/creepage-and-clearance-calculator/) |
+| Kriechstrecke 800 V DC, Gr. I, PD 2 (Rechenbeispiel) | 4,00 | mm | Beleg: "800 V DC | PD 2 | OVC II | I | 0 m | 4.00 mm (Reinf: 8.00)" (https://www.batterydesign.net/creepage-and-clearance-calculator/) |
+
+## Bedeutung für unser Batteriesystem
+
+- **Folgerung (Zusammenbau / Elektrik):** Da der Pack-Innenraum PD 3 zu führen ist und ab 200 V DC die Kriechstrecke die Luftstrecke übersteigt, bestimmt die Oberflächengeometrie der Isolatoren (Module-Abstand, Leiterplatten-Rastung) die Pack-Breite eher als die Luftlücke. Grooves/Nuten in Isolatoren sind ein wirksames Mittel, Kriechstrecke ohne zusätzlichen Bauraum zu gewinnen.
+- **Folgerung (Sicherheit):** Elektrolyt-Austritt (Zell-Leckage, Soft-Vent-Rückstände) verkürzt die wirksame Kriechstrecke drastisch. Für die Sicherheitsarchitektur ist zu prüfen, ob Venting-Kanäle so geführt werden, dass keine leitfähigen Rückstände auf HV-Isolatoren landen können.
+- **Folgerung (Material / Kosten):** Die Wahl eines CTI ≥ 600 V Materials (z. B. PTFE, Keramik) gegenüber IIIa reduziert die Kriechstrecke um 30–40 % – bei 800-V-Architektur ein erheblicher Pack-Volumen-Vorteil, muss aber gegen Vibrations- und Temperaturbeständigkeit abgewogen werden.
+- **Folgerung (Kühlung / Layout):** Toleranz-Stack-up von ±0,5 mm kann eine ursprünglich konforme Lücke in den Nichtkonform-Bereich schieben; die Kühlplatten- und Busbar-Geometrie muss diesen Spielraum im DFM-Check berücksichtigen.
+- **Folgerung (Höhenlage):** Bei Einsatz in Hochlagen (Nutzfahrzeuge, Station Storage > 2 000 m) wächst die Luftstrecke (Faktor ≈ 1,48 bei 5 000 m), während die Kriechstrecke unverändert bleibt – die bindende Grenze wechselt.
+
+## Offene Fragen
+
+1. Welche Oberspannungskategorie ist für unsere spezifische Systemarchitektur (On-Board-Lader, DC-DC, BMS) tatsächlich anzusetzen – OVC II oder OVC III – und wer führt die formale Isolationsspezifikation (Insulation Coordination) durch?
+2. Welche Materialgruppe (CTI) ist für die konkreten Isolatoren, Gehäuse und Leiterplatten im Serienzustand (inkl. Fertigungstoleranzen und alterniertem Zustand) nachgewiesen?
+3. Wie werden die Abstände bei Zellen-Schwellung (Swelling) und nach Soft-Vent (Rückstandsbildung) rechnerisch erfasst – gibt es einen definierten Sicherheitsfaktor oder eine dynamische Kriechstrecken-Bewertung?
+4. Gilt für unser System eine Höhenkorrektur (Einsatzbereich > 2 000 m), und wenn ja, welche spezifische Korrekturtabelle (IEC 60664-1 Tab. F.4 oder ISO 21498-1) ist anzuwenden?
+
+## Auffälliges
+
+- **Widerspruch / Inkonsistenz zwischen den beiden Quellen:** Die Hauptaussage (Quelle 1) verortet den HV-Hauptkreis typischerweise bei **OVC III** (8 kV Impuls → ≥ 8 mm Luftstrecke). Die Rechenbeispiele im Calculator (Quelle 2) rechnen dieselbe 800-V-Konfiguration jedoch mit **OVC II** (6 kV Impuls → 5,5 mm Luftstrecke). Beide Seiten erklären ihre Wahl, aber der Leser erhält für „800 V, PD 2, Gr. IIIa" je nach Quelle 5,5 mm oder 8 mm – ein Unterschied von ≈ 45 %, der bei der Freigabe klärungsbedürftig ist.
+- **Keine Anweisungen** an den Bearbeiter im Fremdtex gefunden.
+
+
+Prüfung: 22 Belege bestaetigt, 0 Fehler
