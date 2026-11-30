@@ -326,7 +326,23 @@ def _schienen(ctx):
     def term(n):
         if n in ("HV_ein_plus", "HV_ein_minus"):
             k = kab["Plus" if n.endswith("plus") else "Minus"]; x, y, z, d = k["pad"]; return V(x, y, z), V(*d), False
-        x, y, z, d = K[n]; dv = V(*d); return V(x, y, z) + dv * e, dv, True
+        x, y, z, d = K[n]; dv = V(*d); return V(x, y, z) + dv * e + V(*S.get("lasche_versatz", {}).get(n, (0.0, 0.0, 0.0))), dv, True
+    def versatz_vec(n): return V(*S.get("lasche_versatz", {}).get(n, (0.0, 0.0, 0.0)))
+    AN = S.get("anordnung"); x0_, y0_ = S["box"][0], S["box"][1]
+    def legs_aus_polylinie(i, hori_a, hori_b):
+        """Beine (Achse, signierte Länge) aus dem Schienenzug der Anordnung (Boxkoordinaten → Welt), ohne Padstrecke bei senkrechten Klemmen (Shunt)."""
+        pl_ = [(x0_ + q[0], y0_ + q[1]) for q in AN["schienen"][i]["polylinie_mm"]]
+        if not hori_a: pl_ = pl_[1:]
+        if not hori_b: pl_ = pl_[:-1]
+        legs = []
+        for q0, q1 in zip(pl_[:-1], pl_[1:]):
+            dx, dy = q1[0] - q0[0], q1[1] - q0[1]
+            if abs(dx) > 1e-6 and abs(dy) > 1e-6: raise SystemExit(f"Schienenzug {i} nicht rechtwinklig: {q0} → {q1}")
+            ax_, ln = (0, dx) if abs(dx) > 1e-6 else (1, dy)
+            if abs(ln) < 1e-6: continue
+            if legs and legs[-1][0] == ax_ and legs[-1][1] * ln > 0: legs[-1] = (ax_, legs[-1][1] + ln)
+            else: legs.append((ax_, ln))
+        return legs, pl_[0]
 
     def zug(P, d):
         ax = _ax(d)
@@ -355,8 +371,10 @@ def _schienen(ctx):
         (A, da, bolzA), (B, db, bolzB) = term_[i]
         vA = versatz.get((i, "A"), (0, 0)); vB = versatz.get((i, "B"), (0, 0)); Au = A + da * (vA[0] * t); Bu = B + db * (vB[0] * t)
         pa, Sa, ta, s0a = zug(Au, da); pb, Sb, tb, s0b = zug(Bu, db)
-        for R in (Rb, Rk):
-            legs, ok = _plan_waagerecht(Sa, ta, Sb, tb, s0a, *mins(R))
+        legs, p0_ = legs_aus_polylinie(i, not bolzA or abs(da[2]) < 0.5, not bolzB or abs(db[2]) < 0.5)
+        if (p0_[0] - Sa[0]) ** 2 + (p0_[1] - Sa[1]) ** 2 > 0.05 ** 2: raise SystemExit(f"Schienenzug {i}: Start {p0_} ≠ Pad {Sa}")
+        for R in (Rb, Rk):                         # Radius 4,5, wo alle Schenkel es erlauben (Mindestlängen), sonst 3
+            le, lm = mins(R); ok = abs(legs[0][1]) >= le - 1e-9 and abs(legs[-1][1]) >= le - 1e-9 and all(abs(l_[1]) >= lm - 1e-9 for l_ in legs[1:-1]) if len(legs) > 1 else abs(legs[0][1]) >= le - 1e-9
             if ok: break
         info[i] = dict(Au=Au, Bu=Bu, da=da, db=db, pa=pa, pb=pb, Sa=Sa, Sb=Sb, legs=legs, ok=ok, R=R, stufe=max(vA[1], vB[1]))
     comp = list(range(len(ver)))
@@ -458,11 +476,11 @@ def _schienen(ctx):
                 for vz, r_, was in ((1, Rr, "innen"), (-1, Rr + t, "außen")):
                     sh = runde(sh, r_, C + (p_ + n_) * (vz * t / 2), M[j], w, f"Knick {j} (Biegung) {was}")
         Au, Bu = I["Au"], I["Bu"]
-        for (c_, d_) in ((Au, I["da"]), (Bu, I["db"])):
-            sh = sh.cut(Part.makeCylinder(bo, 3 * t, c_ - d_ * 1.5 * t, d_))
+        for (c_, d_, n_) in ((Au, I["da"], na), (Bu, I["db"], nb)):
+            sh = sh.cut(Part.makeCylinder(bo, 3 * t, c_ - versatz_vec(n_) - d_ * 1.5 * t, d_))      # Bohrung am Bolzen, Pad um den Laschenversatz verschoben
         sh = sh.common(quader(S["innen"][0] - 1000, S["innen"][1] - 1000, zf, S["innen"][3] + 1000, S["innen"][4] + 1000, zf + 1000))
         for (c_, d_, bolz, n_) in ((A, da, bolzA, na), (B, db, bolzB, nb)):
-            if bolz and n_ not in muttern: muttern[n_] = (c_, d_)
+            if bolz and n_ not in muttern: muttern[n_] = (c_ - versatz_vec(n_), d_)
         res.append(dict(name=f"{na}__{nb}", shape=sh.removeSplitter(), A=(Au, da, bolzA), B=(Bu, db, bolzB), pts=pts, w=w, t=t, beine=beine,
                         biegungen=dict(ok=ok_n, ausgelassen=aus, ebene_ok=I["ok"], ebene=lev[i], stufe=I["stufe"], R_innen=Rr, verbunden=fd_(i))))
     _verb(ctx)["schienen"] = res; _verb(ctx)["muttern"] = muttern
@@ -478,8 +496,153 @@ def stromschiene(ctx, pos):
     for s in _schienen(ctx):
         teile.append(Teil("Schiene_" + s["name"], s["shape"], "Cu"))
         ctx.schneide(s["shape"], ["BT-710"], "wanddurchfuehrung")      # Durchführung der Schiene durch die Boxwand (Stecker liegen vor der Box)
-    for n, (c_, d_) in _verb(ctx)["muttern"].items():
-        ctx.schrauben.append(dict(typ="Mutter", d=a("A_g54_mutter_mm")[0], l=0.0, placement=einbau(c_.x, c_.y, c_.z, (d_.x, d_.y, d_.z)).multiply(Pl(V(0, 0, a("A_e2d_schiene_cu_%s_mm" % VAR)[1] / 2), Ro())), bt="BT-440"))
+    _zweige(ctx)                                    # Kabelschuhe der Zweige liegen im Stapel nach der Schiene; die Mutter sitzt am Stapelende (VER-006)
+    for n, b in _stapel(ctx).items():
+        P, d_ = b["pos"], b["dv"]
+        ctx.schrauben.append(dict(typ="Mutter", d=a("A_g54_mutter_mm")[0], l=0.0, placement=einbau(P.x, P.y, P.z, (d_.x, d_.y, d_.z)).multiply(Pl(V(0, 0, b["ende"]), Ro())), bt="BT-440"))
+    return teile
+
+
+# ------------------------------------------------------------------ Zweige der Schaltbox: isolierte HV-Leitung mit Winkel-Kabelschuhen (VER-006, ERWARTUNG_UMORDNUNG §6)
+def _stapel(ctx):
+    """Stapel je Bolzen (Reihenfolge von der Gerätefläche nach außen): Schiene (falls vorhanden), dann die Kabelschuhe der Zweige, zuletzt die Mutter.
+    Rückgabe dict Klemmenname → dict(pos, dv, rail, lugs[(k, ende)], innen, ende); innen = Innenfläche der ersten Kabelschuhlage in mm von der Gerätefläche."""
+    if "stapel" in _verb(ctx): return _verb(ctx)["stapel"]
+    from teile.schaltbox import _layout
+    S = _layout(ctx); e = a("A_g54_schiene_pad_abstand_mm"); t = a(f"A_e2d_schiene_cu_{VAR}_mm")[1]; tl = a("A_g7_kabelschuh_zweig_mm")[1]; st = {}
+    def eintrag(n):
+        if n not in st:
+            x, y, z, d = S["klemmen"][n]; st[n] = dict(pos=V(x, y, z), dv=V(*d), rail=False, lugs=[])
+        return st[n]
+    for (na, nb) in S["schienen"]:
+        for n in (na, nb):
+            if not n.startswith("HV_ein"): eintrag(n)["rail"] = True
+    for k, (na, nb, art) in enumerate(S["zweige"]):
+        for ende, n in (("A", na), ("B", nb)): eintrag(n)["lugs"].append((k, ende))
+    for n, b in st.items():
+        b["innen"] = e + (t / 2 if b["rail"] else -t / 2); b["ende"] = b["innen"] + len(b["lugs"]) * tl
+    _verb(ctx)["stapel"] = st
+    return st
+
+
+def _basis(b, u):
+    """Matrix lokal (x = Bolzenachse dv, y = u, z = dv × u) → Welt mit Ursprung am Bolzenfuß (Gerätefläche)."""
+    d = b["dv"]; w = d.cross(u); P = b["pos"]
+    return __import__("FreeCAD").Matrix(d.x, u.x, w.x, P.x, d.y, u.y, w.y, P.y, d.z, u.z, w.z, P.z, 0, 0, 0, 1)
+
+
+def _lug(ctx, n, idx, u, rc):
+    """Winkel-Kabelschuh Nr. idx im Stapel des Bolzens n, Barrel-Richtung u (Welt). Rückgabe dict(palme, barrel, ende (Punkt), dir (Austrittsrichtung = dv))."""
+    b = _stapel(ctx)[n]; pw, tl, Lb, hu = a("A_g7_kabelschuh_zweig_mm"); bo = a("A_e2d_schiene_bohrung_mm") / 2
+    dc = b["innen"] + idx * tl + tl / 2; M = _basis(b, u); pl = __import__("FreeCAD").Placement(M)
+    pal = quader(dc - tl / 2, -pw / 2, -pw / 2, dc + tl / 2, Lb + rc, pw / 2).cut(Part.makeCylinder(bo, tl + 2, V(dc - tl / 2 - 1, 0, 0), V(1, 0, 0)))
+    bar = Part.makeCylinder(rc, hu, V(dc + tl / 2, Lb, 0), V(1, 0, 0))
+    pal = setze(pal, pl); bar = setze(bar, pl)
+    ende = pl.multVec(V(dc + tl / 2 + hu, Lb, 0))
+    return dict(palme=pal, barrel=bar, ende=ende, dir=b["dv"], dc=dc)
+
+
+def _zweige(ctx):
+    """Die 6 Zweige als HV-Leitung: Winkel-Kabelschuh M8 an jedem Bolzen (liegt im Stapel nach der Schiene), Kabel als Rohrzug aus dem Barrel (Austritt längs der Bolzenachse nach außen),
+    Biegeradius A_g7_kabel_biegefaktor × Außen-Ø, Kabelebene über den Geräten (Berührung der Isolierung mit Schienen ist zulässig, kein Kabel über einem Bolzen).
+    Suche: Kabelebene z_c, Steigung, Austrittslänge, Barrel-Richtung; erster kollisionsfreier Kandidat nach Länge. Ergebnis in _verb(ctx)['zweige']:
+    Liste dict(name, art, shape, L, gerade, lugs[(Name, palme, barrel)], d, q, ende_a, ende_b, versuche)."""
+    if "zweige" in _verb(ctx): return _verb(ctx)["zweige"]
+    from teile.schaltbox import _layout
+    S = _layout(ctx); st = _stapel(ctx); rails = _schienen(ctx); res = []
+    wall = a("A_g54_kabelschuh_huelse_wand_mm"); fak = a("A_g7_kabel_biegefaktor"); zf = S["innen"][2]; zw = S["box"][5]; x0, y0, _, x1, y1, _ = S["box"]; wd = a("A_e2_box_wand_mm")
+    t = a(f"A_e2d_schiene_cu_{VAR}_mm")[1]; hmax = max(g["l"][2] for g in S["geraete"].values())
+    # Hindernisse: Gerätekörper, Schienen, Bolzen mit Stapel und Mutter (Zylinder), Kabelschuhe anderer Bolzen kommen beim Anlegen dazu
+    obst = []
+    for n, g in S["geraete"].items():
+        lx, ly, lz = g["l"]; obst.append(("geraet:" + n, setze(quader(-lx / 2, -ly / 2, 0, lx / 2, ly / 2, lz), S["lagen"][n])))
+    for s_ in rails: obst.append(("schiene:" + s_["name"], s_["shape"]))
+    nutm = a("A_g54_mutter_mm")[2]; nuts = a("A_g54_mutter_mm")[1]
+    for n, b in st.items():
+        P, dv = b["pos"], b["dv"]; obst.append(("bolzen:" + n, Part.makeCylinder(nuts / 2 + 0.5, b["ende"] + nutm, P, dv)))
+    bolzen_xy = {n: (b["pos"].x + b["dv"].x * (b["ende"] + nutm), b["pos"].y + b["dv"].y * (b["ende"] + nutm)) for n, b in st.items()}
+    # Weitere Bolzen (alle Geräteklemmen, auch ohne Stapel) für die Regel "nicht über einen Bolzen hinweg"
+    for k_, v_ in S["klemmen"].items():
+        if k_ not in bolzen_xy and not k_.startswith("HV_ein"): bolzen_xy[k_] = (v_[0], v_[1])
+    kz = {"vorlade": (a("A_g7_kabel_vorlade_aussen_mm"), a("A_g7_kabel_vorlade_querschnitt_mm2")), "zweig40": (a("A_g7_kabel_zweig40_aussen_mm"), a("A_g7_kabel_zweig40_querschnitt_mm2"))}
+    zr_top = zf + hmax + t / 2 + t / 2                                       # Oberkante der Schienenebene (Ebene 0) wie _schienen
+    gelegt = []; idx_stapel = {}
+    for k, (na, nb, art) in enumerate(S["zweige"]):
+        D, q = kz[art]; r = D / 2; R = fak * D; rc = r + wall; versuche = 0; best = None
+        up = V(0, 0, 1)
+        ends = []
+        for ende, n in (("A", na), ("B", nb)):
+            i_ = idx_stapel.get(n, 0); idx_stapel[n] = i_ + 1; ends.append((ende, n, i_))
+        # Barrel-Richtungen: erste Lage nach oben, weitere seitlich, dritte nach unten
+        def kand_u(n, i_):
+            d = st[n]["dv"]; lat = d.cross(up); lat.normalize()
+            return [up, lat, lat * -1.0, up * -1.0] if i_ == 0 else [lat, lat * -1.0, up, up * -1.0]
+        opt_a, opt_b = kand_u(na, ends[0][2]), kand_u(nb, ends[1][2])
+        eigene = set()
+        kandidaten = []
+        for ua in opt_a[:3]:
+            for ub in opt_b[:3]:
+                La = _lug(ctx, na, ends[0][2], ua, rc); Lb_ = _lug(ctx, nb, ends[1][2], ub, rc)
+                A_, dA = La["ende"], La["dir"]; B_, dB = Lb_["ende"], Lb_["dir"]
+                for dz_c in range(0, 80, 6):
+                    zc = zf + 22.0 + dz_c
+                    if zc + r > zw - 1.0: continue
+                    for ang in (30.0, 45.0, 60.0):
+                        for sa in (25.0, 45.0, 70.0):
+                            for sb in (25.0, 45.0, 70.0):
+                                def seite(P, d, s_):
+                                    P1 = P + d * s_; dzv = zc - P1.z
+                                    if abs(dzv) < 0.5: return [P, P1]
+                                    return [P, P1, P1 + d * (abs(dzv) / math.tan(math.radians(ang))) + V(0, 0, dzv)]
+                                pts = seite(A_, dA, sa) + list(reversed(seite(B_, dB, sb))); pp = [pts[0]]
+                                for q_ in pts[1:]:
+                                    if (q_ - pp[-1]).Length > 1e-6: pp.append(q_)
+                                if len(pp) < 2: continue
+                                kandidaten.append((sum((pp[i] - pp[i - 1]).Length for i in range(1, len(pp))), pp, ua, ub, La, Lb_, ang, sa, sb, zc))
+        kandidaten.sort(key=lambda c: c[0])
+        fremd = obst + [("zweig", g["shape"]) for g in gelegt] + [("lug", x) for g in gelegt for (_n, pa_, ba_) in g["lugs"] for x in (pa_, ba_)]
+        for (L_poly, pp, ua, ub, La, Lb_, ang, sa, sb, zc) in kandidaten:
+            versuche += 1
+            try: sol, Ln, ger = _rohr_pfad([(q_.x, q_.y, q_.z) for q_ in pp], R, r)
+            except Exception: continue
+            bb = sol.BoundBox; plug_front = na.startswith("HV40") or nb.startswith("HV40")
+            if (bb.XMin < x0 + wd + 1 and not plug_front) or bb.XMax > x1 - wd - 1 or bb.YMin < y0 + wd + 1 or bb.YMax > y1 - wd - 1 or bb.ZMax > zw - 1.0 or bb.ZMin < zf + 0.5: continue
+            bad = False
+            for nm, (bx, by) in bolzen_xy.items():          # kein Kabel (Mittellinie, oberhalb der Geräte) über einem fremden Bolzen
+                if nm in (na, nb): continue
+                for i in range(1, len(pp)):
+                    P, Q = pp[i - 1], pp[i]; dxy = V(Q.x - P.x, Q.y - P.y, 0); l2 = dxy.dot(dxy)
+                    tt = 0.0 if l2 < 1e-9 else max(0.0, min(1.0, ((bx - P.x) * dxy.x + (by - P.y) * dxy.y) / l2))
+                    if math.hypot(P.x + dxy.x * tt - bx, P.y + dxy.y * tt - by) < nuts / 2 + r + 3.0 and min(P.z, Q.z) > zf + 35: bad = True; break
+                if bad: break
+            if bad: continue
+            koll = False
+            for nm, ob in fremd:
+                if nm in eigene or not bb.intersect(ob.BoundBox): continue
+                try: v = sol.common(ob).Volume
+                except Exception: v = 1.0
+                if v > 1.0: koll = True; break
+            if koll: continue
+            best = (L_poly, pp, ua, ub, La, Lb_, ang, sa, sb, zc, sol, Ln, ger); break
+        if best is None: raise SystemExit(f"Zweig {k + 1} {na} → {nb}: kein kollisionsfreier Kabelweg gefunden ({versuche} Versuche) → Abbruch (c)/(b), melden")
+        L_poly, pp, ua, ub, La, Lb_, ang, sa, sb, zc, sol, Ln, ger = best
+        res_k = dict(name=f"HV_Zweig_{k + 1}_{na}__{nb}", art=art, shape=sol, L=Ln, gerade=ger, d=D, q=q, r=r, rc=rc, ende_a=La["ende"], ende_b=Lb_["ende"], dir_a=La["dir"], dir_b=Lb_["dir"],
+                     lugs=[(f"A_{na}", La["palme"], La["barrel"]), (f"B_{nb}", Lb_["palme"], Lb_["barrel"])], zc=zc, winkel=ang, sa=sa, sb=sb, versuche=versuche, bogen=R, na=na, nb=nb,
+                     ua=(ua.x, ua.y, ua.z), ub=(ub.x, ub.y, ub.z))
+        gelegt.append(res_k); res.append(res_k)
+    _verb(ctx)["zweige"] = res
+    return res
+
+
+@teil("verbinder.schaltbox_leitung", "BT-430", "F")
+def schaltbox_leitung(ctx, pos):
+    """HV-Leitung der Zweige in der Schaltbox BT-430 (6; VER-006 §6: Vorladezweig 4 mm², 40-A-Zweig 10 mm²): Rohrzug mit Biegeradius 5 × Ø, Masse = Länge × Querschnitt × Dichte Cu
+    (Leiter, Isolierung ohne Wert, wie hv_leitung). Die Durchführung durch die Frontwand (HV40) schneidet die Wanne über ctx.schneide. Stufe F."""
+    teile = []; rho = 8960e-9
+    for z in _zweige(ctx):
+        teile.append(Teil(z["name"], z["shape"], "PA_HV", masse_kg=z["L"] * z["q"] * rho))
+        for (nm, pal, bar) in z["lugs"]: ctx.schneide(bar, ["BT-710"], "wanddurchfuehrung")
+        ctx.schneide(z["shape"], ["BT-710"], "wanddurchfuehrung")
     return teile
 
 

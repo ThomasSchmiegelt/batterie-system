@@ -699,5 +699,80 @@
   "einheit": "mm",
   "herkunft": "ENT-215, Opus 2026-11-30, B-BAT-063: lichter Abstand zwischen Schienenebenen; Annahme Luftstrecke HV 800 V, nicht recherchiert",
   "status": "vorgeschlagen (Opus, Stellgröße VER-005)"
+ },
+ "A_g7_anordnung_datei": {
+  "wert": "pm/zerlegung/BT-710/umordnung/anordnung.json",
+  "einheit": "-",
+  "herkunft": "Annahme ENT-neu (Geräteanordnung Schaltbox, Opus-Vorgabe VER-006 ERWARTUNG_UMORDNUNG.md §6, umgesetzt Sonnet 2026-11-30): Quelle der Gerätelagen, Drehungen, Steckerreihenfolge, Schienenzüge (Ergebnis anordnung.py); ersetzt die Reihenlogik REIHEN in schaltbox.py",
+  "status": "vorgeschlagen (Sonnet, Stellgröße VER-006, Freigabe offen)"
+ },
+ "A_g7_kabel_zweig40_querschnitt_mm2": {
+  "wert": 10,
+  "einheit": "mm2",
+  "herkunft": "Annahme ENT-neu (Geräteanordnung Schaltbox, Opus-Vorgabe VER-006 ERWARTUNG_UMORDNUNG.md §6, umgesetzt Sonnet 2026-11-30): Querschnitt Zweig Schmelzsicherung/HV40 (40 A), Vorgabe Opus §6, konservativ",
+  "status": "vorgeschlagen (Sonnet, Stellgröße VER-006, Freigabe offen)"
+ },
+ "A_g7_kabel_vorlade_querschnitt_mm2": {
+  "wert": 4,
+  "einheit": "mm2",
+  "herkunft": "Annahme ENT-neu (Geräteanordnung Schaltbox, Opus-Vorgabe VER-006 ERWARTUNG_UMORDNUNG.md §6, umgesetzt Sonnet 2026-11-30): Querschnitt Vorladezweig, Vorgabe Opus §6, konservativ",
+  "status": "vorgeschlagen (Sonnet, Stellgröße VER-006, Freigabe offen)"
+ },
+ "A_g7_kabel_zweig40_aussen_mm": {
+  "wert": 8.0,
+  "einheit": "mm",
+  "herkunft": "Annahme ENT-neu (Geräteanordnung Schaltbox, Opus-Vorgabe VER-006 ERWARTUNG_UMORDNUNG.md §6, umgesetzt Sonnet 2026-11-30): Außendurchmesser HV-Leitung 10 mm2 mit Isolierung (Schätzung, kein Datenblatt)",
+  "status": "vorgeschlagen (Sonnet, Stellgröße VER-006, Freigabe offen)"
+ },
+ "A_g7_kabel_vorlade_aussen_mm": {
+  "wert": 6.0,
+  "einheit": "mm",
+  "herkunft": "Annahme ENT-neu (Geräteanordnung Schaltbox, Opus-Vorgabe VER-006 ERWARTUNG_UMORDNUNG.md §6, umgesetzt Sonnet 2026-11-30): Außendurchmesser HV-Leitung 4 mm2 mit Isolierung (Schätzung, kein Datenblatt)",
+  "status": "vorgeschlagen (Sonnet, Stellgröße VER-006, Freigabe offen)"
+ },
+ "A_g7_kabel_biegefaktor": {
+  "wert": 5.0,
+  "einheit": "-",
+  "herkunft": "Annahme ENT-neu (Geräteanordnung Schaltbox, Opus-Vorgabe VER-006 ERWARTUNG_UMORDNUNG.md §6, umgesetzt Sonnet 2026-11-30): Biegeradius = 5 x Außendurchmesser, Vorgabe Opus §6",
+  "status": "vorgeschlagen (Sonnet, Stellgröße VER-006, Freigabe offen)"
+ },
+ "A_g7_kabelschuh_zweig_mm": {
+  "wert": [
+   16.0,
+   2.0,
+   18.0,
+   20.0
+  ],
+  "einheit": "mm",
+  "herkunft": "Annahme ENT-neu (Geräteanordnung Schaltbox, Opus-Vorgabe VER-006 ERWARTUNG_UMORDNUNG.md §6, umgesetzt Sonnet 2026-11-30): Winkel-Kabelschuh M8 für 10 und 4 mm2: Palmenbreite, Palmendicke, Abstand Loch bis Hülsenachse, Hülsenlänge (Schätzung; Hülsen-Außen-Ø = Kabel-Ø + 2 x A_g54_kabelschuh_huelse_wand_mm)",
+  "status": "vorgeschlagen (Sonnet, Stellgröße VER-006, Freigabe offen)"
+ },
+ "A_g7_schrumpf_kabelende_mm": {
+  "wert": 30.0,
+  "einheit": "mm",
+  "herkunft": "Annahme ENT-neu (Geräteanordnung Schaltbox, Opus-Vorgabe VER-006 ERWARTUNG_UMORDNUNG.md §6, umgesetzt Sonnet 2026-11-30): Länge Schrumpfschlauch je Kabelende über Hülse und Kabel, Wand A_e2d_schrumpfschlauch_mm",
+  "status": "vorgeschlagen (Sonnet, Stellgröße VER-006, Freigabe offen)"
+ },
+ "A_g7_geraet_fusslasche_mm": {
+  "wert": [
+   20.0,
+   9.0,
+   2.0
+  ],
+  "einheit": "mm",
+  "herkunft": "Annahme ENT-neu (Geräteanordnung Schaltbox, Opus-Vorgabe VER-006 ERWARTUNG_UMORDNUNG.md §6, umgesetzt Sonnet 2026-11-30): Fußlasche je Gerät (Breite, Tiefe, Dicke), zwei je Gerät, gleiche Maße wie A_g54_schuetz_fusslasche_mm; Befestigung M5 Linsenkopf wie Deckel (ERWARTUNG §2 Regel 8)",
+  "status": "vorgeschlagen (Sonnet, Stellgröße VER-006, Freigabe offen)"
+ },
+ "A_g7_geraet_schraube_gewinde_mm": {
+  "wert": 5.0,
+  "einheit": "mm",
+  "herkunft": "Annahme ENT-neu (Geräteanordnung Schaltbox, Opus-Vorgabe VER-006 ERWARTUNG_UMORDNUNG.md §6, umgesetzt Sonnet 2026-11-30): Gerätebefestigung M5 Linsenkopf (ISO 7380) in den Boxboden, Regel 8",
+  "status": "vorgeschlagen (Sonnet, Stellgröße VER-006, Freigabe offen)"
+ },
+ "A_g7_kabel_wand_spiel_mm": {
+  "wert": 0.0,
+  "einheit": "mm",
+  "herkunft": "Annahme ENT-neu (Geräteanordnung Schaltbox, Opus-Vorgabe VER-006 ERWARTUNG_UMORDNUNG.md §6, umgesetzt Sonnet 2026-11-30): Spiel Kabel/Hülse in der Wanddurchführung (0 = Ausschnitt wie bisher bei den Schienen; Isolierdurchführung nach ERWARTUNG §2.3 nicht modelliert, offen)",
+  "status": "vorgeschlagen (Sonnet, Stellgröße VER-006, Freigabe offen)"
  }
 }

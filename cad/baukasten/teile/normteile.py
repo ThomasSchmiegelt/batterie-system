@@ -6,7 +6,7 @@ Schraubenlage: Placement mit Ursprung in der Kopfauflage, +z vom Material weg, S
 import math
 import FreeCAD
 from kern import teil, p, a, Teil, quader, quader_r, zylinder, sechskant, flachkopf, setze, einbau, VAR, Part, V
-from teile.verbinder import _verb, _kabel, _schienen, _service
+from teile.verbinder import _verb, _kabel, _schienen, _service, _zweige
 
 
 def _tripel(name, d):
@@ -62,6 +62,8 @@ def kabelschuh(ctx, pos):
         ya, yb = sorted((yc - sg * tb / 2, yc - sg * (tb / 2 + pt)))
         pal2 = quader(xi - pw / 2, ya, zin - pl / 2, xi + pw / 2, yb, zin + pl / 2).cut(Part.makeCylinder(bo, pt + 2, V(xi, yc - sg * (tb / 2 - 1), zin), V(0, -sg, 0)))
         teile.append(Teil(f"Kabelschuh_{nm}_Box", pal2.fuse(Part.makeCylinder(rh, hu, V(xi, yc - sg * (tb / 2 + pt), zin), V(0, -sg, 0))), "Cu"))
+    for z in _zweige(ctx):      # VER-006: Winkel-Kabelschuhe der Zweige (Palme im Bolzenstapel, Barrel längs der Bolzenachse), 2 je Zweig
+        for (nm, pal, bar) in z["lugs"]: teile.append(Teil(f"Kabelschuh_{z['name']}_{nm.split('.')[0]}", pal.fuse(bar), "Cu"))
     return teile
 
 
@@ -100,6 +102,12 @@ def schrumpfschlauch(ctx, pos):
         inn = quader(*lo, *hi)      # unten offen (Auflage auf den Geräten)
         lo2 = [lo[k] - (dd if k not in (u, 2) else 0) for k in range(3)]; hi2 = [hi[k] + (dd if k != u else 0) for k in range(3)]
         sl = quader(*lo2, *hi2).cut(alle); teile.append(Teil(f"Schrumpfschlauch_{s['name']}", sl, "Kunststoff")); ctx.schneide(sl, ["BT-710"], "wanddurchfuehrung")
+    # VER-006: Schrumpfschlauch an jedem Kabelende (A_g7_schrumpf_kabelende_mm lang: 10 mm über den Barrel, Rest über das Kabel), Wand A_e2d_schrumpfschlauch_mm
+    Ls = a("A_g7_schrumpf_kabelende_mm"); ub = 10.0
+    for z in _zweige(ctx):
+        for (nm, pal, bar), E_, d_ in ((z["lugs"][0], z["ende_a"], z["dir_a"]), (z["lugs"][1], z["ende_b"], z["dir_b"])):
+            t1 = Part.makeCylinder(z["rc"] + dd, ub, E_ - d_ * ub, d_).fuse(Part.makeCylinder(z["r"] + dd, Ls - ub, E_, d_))
+            teile.append(Teil(f"Schrumpfschlauch_{z['name']}_{nm.split('.')[0]}", t1.cut(Part.makeCompound([bar, z["shape"]])).removeSplitter(), "Kunststoff"))
     return teile
 
 

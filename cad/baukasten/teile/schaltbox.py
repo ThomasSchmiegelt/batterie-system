@@ -15,8 +15,8 @@ stehen vor der Box auf dem Deckel und zeigen nach vorn (−x, Kabelbaum des Fahr
 Gerätetabelle GERAETE: lokale Maße (lx in Klemmenrichtung, ly, lz Höhe über der Befestigungsfläche) und Klemmen lokal.
 kaufteile.py MUSS genau diese Maße und Klemmlagen bauen (eine Quelle: ctx.schaltbox["geraete"]).
 """
-import math
-from kern import teil, p, a, Teil, quader, quader_r, zylinder, bohrungen, einbau, VAR, FreeCAD, Part, V
+import math, json
+from kern import teil, p, a, Teil, quader, quader_r, zylinder, bohrungen, einbau, VAR, FreeCAD, Part, V, ROOT
 
 
 def _geraete():
@@ -45,32 +45,51 @@ def _geraete():
     return g
 
 
-REIHEN = [["Pyrosicherung", "Schmelzsicherung"],
-          ["Hauptschuetz_plus", "Vorladeschuetz", "Vorladewiderstand", "Hauptschuetz_minus"],
-          ["Shunt", "BMS_Platine", "Isolationswaechter", "Gassensor"]]
 # Verbindungen (Stromlaufplan E2, ERGEBNIS v1.0): Plus → Pyro → HS+ → HV250+ ; Vorladung parallel zu HS+ ; HS+ Ausgang → Schmelz → HV40+
 #                                                 Minus → Shunt → HS− → HV250− ; HV40− an HS− Ausgang
-SCHIENEN = [("HV_ein_plus", "Pyrosicherung.a"), ("Pyrosicherung.b", "Hauptschuetz_plus.a"), ("Pyrosicherung.b", "Vorladeschuetz.a"),
-            ("Vorladeschuetz.b", "Vorladewiderstand.a"), ("Vorladewiderstand.b", "Hauptschuetz_plus.b"), ("Hauptschuetz_plus.b", "Schmelzsicherung.a"),
-            ("Hauptschuetz_plus.b", "HV250.plus"), ("Schmelzsicherung.b", "HV40.plus"),
-            ("HV_ein_minus", "Shunt.a"), ("Shunt.b", "Hauptschuetz_minus.a"), ("Hauptschuetz_minus.b", "HV250.minus"), ("Hauptschuetz_minus.b", "HV40.minus")]
+# VER-006 (Autor 2026-11-30 „Hauptpfad Schiene, Zweige Kabel“): SCHIENEN = 250-A-Hauptpfad (6 Stromschienen 25 × 3, eine Ebene, ohne Kreuzung),
+# ZWEIGE = Vorladezweig (4 mm²) und 40-A-Zweig (10 mm²) als isolierte HV-Leitung mit Kabelschuhen. Lage der Geräte: A_g7_anordnung_datei (anordnung.py), nicht mehr Reihen nach Typ.
+SCHIENEN = [("HV_ein_plus", "Pyrosicherung.a"), ("Pyrosicherung.b", "Hauptschuetz_plus.a"), ("Hauptschuetz_plus.b", "HV250.plus"),
+            ("HV_ein_minus", "Shunt.a"), ("Shunt.b", "Hauptschuetz_minus.a"), ("Hauptschuetz_minus.b", "HV250.minus")]
+ZWEIGE = [("Pyrosicherung.b", "Vorladeschuetz.a", "vorlade"), ("Vorladeschuetz.b", "Vorladewiderstand.a", "vorlade"), ("Vorladewiderstand.b", "Hauptschuetz_plus.b", "vorlade"),
+          ("Hauptschuetz_plus.b", "Schmelzsicherung.a", "zweig40"), ("Schmelzsicherung.b", "HV40.plus", "zweig40"), ("Hauptschuetz_minus.b", "HV40.minus", "zweig40")]
+SCHUETZE = ("Hauptschuetz_plus", "Hauptschuetz_minus")
+
+
+def _anordnung():
+    """Lagen, Drehungen, Steckerreihenfolge und Schienenzüge aus A_g7_anordnung_datei (Ergebnis von pm/zerlegung/BT-710/umordnung/anordnung.py)."""
+    return json.load(open(ROOT / a("A_g7_anordnung_datei"), encoding="utf-8"))
+
+
+def lasche_form(ctx, n, g):
+    """Fußlaschen (Regel 8): zwei Laschen A_g7_geraet_fusslasche_mm an der Seite aus der Anordnung (lokal −x oder +x), Bohrung M5. Rückgabe (Körper lokal, [Schraubpunkte lokal (x, y, z Oberseite)]).
+    BMS-Platine: keine Lasche, Schrauben an den vier Abstandsbolzen (elektronik.py). Lokales System wie in _geraete."""
+    b = _anordnung()["geraete"][n]["befestigung"]
+    if b.get("seite") not in ("-x", "+x"): return None, []
+    fw, fd, fdi = a("A_g7_geraet_fusslasche_mm"); sd = a("A_g7_geraet_schraube_gewinde_mm"); lx = g["l"][0]; sg = -1 if b["seite"] == "-x" else 1
+    shp = None; pts = []
+    for y in b["y_lokal_mm"]:
+        xa, xb = sorted((sg * lx / 2, sg * (lx / 2 + fd)))
+        l_ = quader(xa, y - fw / 2, 0, xb, y + fw / 2, fdi).cut(zylinder(sd / 2, fdi + 2, (xa + xb) / 2, y, -1))
+        shp = l_ if shp is None else shp.fuse(l_); pts.append(((xa + xb) / 2, y, fdi))
+    return shp, pts
+
+
+def gerate_schrauben(ctx, pl, pts, bt):
+    """Gerätebefestigung M5 Linsenkopf (ISO 7380) durch Lasche und Boxboden (Regel 8); Schaft schneidet den Boden (ctx.schrauben mit "in")."""
+    sd = a("A_g7_geraet_schraube_gewinde_mm"); fdi = a("A_g7_geraet_fusslasche_mm")[2]; wd = a("A_e2_box_wand_mm")
+    for (x, y, z) in pts:
+        ctx.schrauben.append(dict(typ="Linsenkopf", d=sd, l=fdi + wd, placement=pl.multiply(FreeCAD.Placement(V(x, y, z), FreeCAD.Rotation())), bt=bt, **{"in": ["BT-710"]}))
 
 
 def _layout(ctx):
     """Box-Maße und Gerätelagen. Ergebnis in ctx.schaltbox (einmal je Lauf)."""
     if ctx.schaltbox.get("fertig"): return ctx.schaltbox
-    g = _geraete(); gap, wd, rm = a("A_e2_box_teilabstand_mm"), a("A_e2_box_wand_mm"), a("A_e2_box_rand_mm")
+    g = _geraete(); gap, wd, rm = a("A_e2_box_teilabstand_mm"), a("A_e2_box_wand_mm"), a("A_e2_box_rand_mm"); AN = _anordnung()
     fl, fd, dk = a("A_e2d_box_flansch_mm"), a("A_e2d_box_flansch_dicke_mm"), a("A_e2d_box_deckel_mm")
     dg_w, dg_h = a("A_e2d_box_dichtung_mm"); frei = a("A_g5_box_freiraum_oben_mm")
-    ext = a("A_e2d_lasche_pyro_schmelz_mm")[2]     # Laschen der Sicherungen kragen an beiden Stirnseiten aus
-    def fuss(n):
-        """Fußabdruck in Welt-x, Welt-y. Alle Geräte: lokale y-Achse liegt in Welt-x. Sicherungen: + 2 Laschen."""
-        lx, ly, lz = g[n]["l"]; return ly + (2 * ext if g[n]["bt"] == "BT-713" else 0), lx
-    rb = [sum(fuss(n)[0] for n in r) + gap * (len(r) - 1) for r in REIHEN]
-    tiefe = [max(fuss(n)[1] for n in r) for r in REIHEN]
-    iL = max(rb); iB = sum(tiefe) + a("A_g5_schienengasse_mm") + gap * (len(REIHEN) - 2)
-    iH = max(g[n]["l"][2] for r in REIHEN for n in r) + frei
-    bL, bB = iL + 2 * rm, iB + 2 * rm
+    bL, bB = AN["box_aussen_mm"]                           # Außenmaß aus der Anordnung (Suche, anordnung.py), nicht größer als vorher
+    iH = max(g[n]["l"][2] for n in g) + frei
     x1 = ctx.L - ctx.rand - fl; x0 = x1 - bL
     y0 = ctx.B / 2 - bB / 2
     z0 = ctx.z_deckel_o; zf = z0 + wd
@@ -91,35 +110,33 @@ def _layout(ctx):
             assert y0 + bB + fl <= ctx.B - ctx.rand, ("Schaltbox passt neben dem Trennstecker nicht in die Breite", y0, bB)
         ctx.einbau["BT-720"] = [einbau(px, py, ctx.z_deckel_o)]
     lagen = {}; klemmen = {}
-    gasse = a("A_g5_schienengasse_mm")            # Gasse zwischen Reihe A und B für Bolzen und Schienen
-    yy = y0 + rm
-    for ri, r in enumerate(REIHEN):
-        xx = x0 + rm
-        for n in r:
-            fx, fy = fuss(n); lx, ly, lz = g[n]["l"]
-            # Reihe B (Schütze): lokal +x → Welt −y (Klemmen zur Gasse), lokal y → Welt +x  (Drehung −90°)
-            # Reihen A, C:       lokal +x → Welt +y, lokal y → Welt −x                     (Drehung +90°)
-            dreh = -90.0 if ri == 1 else 90.0
-            pl = einbau(xx + fx / 2, yy + fy / 2, zf, (0, 0, 1), dreh)
-            lagen[n] = pl
-            for (kn, kx, ky, kz, kr) in g[n]["klemmen"]:
-                w = pl.multVec(V(kx, ky, kz)); rv = pl.Rotation.multVec(V(*kr))
-                klemmen[f"{n}.{kn}"] = (w.x, w.y, w.z, (round(rv.x, 6), round(rv.y, 6), round(rv.z, 6)))
-            xx += fx + gap
-        yy += tiefe[ri] + (gasse if ri == 0 else gap)
-    xin_p = klemmen["Pyrosicherung.a"][0]; xin_m = klemmen["Shunt.a"][0]
-    klemmen["HV_ein_plus"] = (xin_p, y0, zin, (0, -1, 0)); klemmen["HV_ein_minus"] = (xin_m, y0 + bB, zin, (0, 1, 0))
-    # Stecker vor der Box auf dem Deckel, zeigen nach vorn
+    # VER-006: Lage und Drehung je Gerät aus der Anordnung (Mitte relativ zur Boxaußenecke vorn-links, Drehung k × 90° um z; lokal +x → Welt je nach k)
+    for n in g:
+        mx, my = AN["geraete"][n]["mitte_mm"]; dreh = 90.0 * AN["geraete"][n]["drehung_k"]
+        pl = einbau(x0 + mx, y0 + my, zf, (0, 0, 1), dreh)
+        lagen[n] = pl
+        for (kn, kx, ky, kz, kr) in g[n]["klemmen"]:
+            w = pl.multVec(V(kx, ky, kz)); rv = pl.Rotation.multVec(V(*kr))
+            klemmen[f"{n}.{kn}"] = (w.x, w.y, w.z, (round(rv.x, 6), round(rv.y, 6), round(rv.z, 6)))
+    klemmen["HV_ein_plus"] = (x0 + AN["hv_eingang_x_mm"]["plus"], y0, zin, (0, -1, 0)); klemmen["HV_ein_minus"] = (x0 + AN["hv_eingang_x_mm"]["minus"], y0 + bB, zin, (0, 1, 0))
+    # Anschlusslaschen am Schütz (ERWARTUNG §6): die beiden Schienen eines Schützes sitzen je um o nach außen versetzt, o = (Luftstrecke + Schienenbreite − Polabstand) / 2 (je Variante)
+    wS = a(f"A_e2d_schiene_cu_{VAR}_mm")[0]; luft = a("A_g6_schienen_luftstrecke_mm"); versatz = {}
+    for n in SCHUETZE:
+        ka, kb = klemmen[f"{n}.a"], klemmen[f"{n}.b"]; pitch = math.dist(ka[:2], kb[:2]); o = max(0.0, (luft + wS - pitch) / 2)
+        lat = lagen[n].Rotation.multVec(V(0, 1, 0))             # b liegt in +lat, a in −lat (lokal ±y)
+        versatz[f"{n}.a"] = (-o * lat.x, -o * lat.y, 0.0); versatz[f"{n}.b"] = (o * lat.x, o * lat.y, 0.0)
+    # Stecker vor der Box auf dem Deckel, zeigen nach vorn; Reihenfolge, Anfang und Polung aus der Anordnung
     st = {"HV250": a("A_e2_hv250_mm"), "HV40": a("A_e2_hv40_mm"), "NV": a("A_e2_nv_mm")}
-    ys = y0; stecker = {}
-    for n, (sl, sb, sh) in st.items():
+    ys = y0 + AN["stecker"]["start_y_mm"]; stecker = {}; sgp = 1.0 if AN["stecker_plus_y"] == "min" else -1.0      # Stecker um 180° gedreht: lokal +dy = Welt −y
+    for n in AN["stecker"]["reihenfolge"]:
+        sl, sb, sh = st[n]
         pl = einbau(x0 - fl - gap - sl / 2, ys + sb / 2, z0, (0, 0, 1), 180.0)
         stecker[n] = pl
         if n != "NV":
-            for pol, dy in (("plus", -sb / 4), ("minus", sb / 4)):
+            for pol, dy in (("plus", sgp * sb / 4), ("minus", -sgp * sb / 4)):
                 w = pl.multVec(V(-sl / 2, dy, sh / 2)); klemmen[f"{n}.{pol}"] = (w.x, w.y, w.z, (1, 0, 0))
         ys += sb + gap
-    ctx.schaltbox.update(dict(fertig=True, geraete=g, lagen=lagen, klemmen=klemmen, schienen=SCHIENEN, stecker=stecker,
+    ctx.schaltbox.update(dict(fertig=True, geraete=g, lagen=lagen, klemmen=klemmen, schienen=SCHIENEN, zweige=ZWEIGE, lasche_versatz=versatz, anordnung=AN, stecker=stecker,
                               box=(x0, y0, z0, x0 + bL, y0 + bB, zw), innen=(x0 + wd, y0 + wd, zf, x0 + bL - wd, y0 + bB - wd, zw),
                               innenhoehe_mm=iH, flansch=(fl, fd), deckel=dk, dichtung=(dg_w, dg_h), z_deckel_o=zw + dg_h + dk,
                               hv_eingang={"Plus": klemmen["HV_ein_plus"][:3], "Minus": klemmen["HV_ein_minus"][:3]}))
