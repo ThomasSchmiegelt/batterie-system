@@ -1,0 +1,342 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-01T11:09:02",
+    "ignored_checks": [
+        {
+            "description": "Footprint has no courtyard defined",
+            "key": "missing_courtyard"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "key": "track_not_centered_on_via"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        },
+        {
+            "description": "Footprint doesn't match symbol's footprint filters",
+            "key": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads",
+            "key": "footprint_type_mismatch"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.8",
+    "schematic_parity": [],
+    "source": "schaltbox_E_verlegt.kicad_pcb",
+    "unconnected_items": [
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad a_H2 [H2] von Hauptschuetz_plus auf F.Cu",
+                    "pos": {
+                        "x": 105.75,
+                        "y": 40.5
+                    },
+                    "uuid": "9e0f1ea1-b4b2-4e7a-8405-6f24f3e26162"
+                },
+                {
+                    "description": "Pad b_H2 [H2] von Pyrosicherung auf F.Cu",
+                    "pos": {
+                        "x": 159.0,
+                        "y": 40.5
+                    },
+                    "uuid": "0b9b2eb0-fd24-4a5f-a821-234731bec9e9"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad b_H5 [H5] von Shunt auf F.Cu",
+                    "pos": {
+                        "x": 73.5,
+                        "y": 266.0
+                    },
+                    "uuid": "5fb2a40a-bbd4-47e6-8787-0124a55b4404"
+                },
+                {
+                    "description": "Pad a_H5 [H5] von Hauptschuetz_minus auf F.Cu",
+                    "pos": {
+                        "x": 127.25,
+                        "y": 188.5
+                    },
+                    "uuid": "bc3a02ac-a269-4037-ac45-a86a21ed8793"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        }
+    ],
+    "violations": [
+        {
+            "description": "Freiraum-Verstoß (Netzklasse \"ZWEIG40\" Freiraum 10,0000 mm; tatsächlich 5,0300 mm)",
+            "items": [
+                {
+                    "description": "Pad b_K3 [K3] von Vorladewiderstand auf B.Cu",
+                    "pos": {
+                        "x": 159.485,
+                        "y": 117.98
+                    },
+                    "uuid": "d64a2d47-486b-41a1-a16a-0917c2f7863a"
+                },
+                {
+                    "description": "Pad a_K2 [K2] von Vorladewiderstand auf B.Cu",
+                    "pos": {
+                        "x": 180.515,
+                        "y": 117.98
+                    },
+                    "uuid": "dccdf0b6-18d7-4442-b025-2b0700a9fb7d"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Freiraum-Verstoß (Netzklasse \"ZWEIG40\" Freiraum 10,0000 mm; tatsächlich 4,3000 mm)",
+            "items": [
+                {
+                    "description": "Pad plus_K4 [K4] von HV40 auf B.Cu",
+                    "pos": {
+                        "x": -8.5,
+                        "y": 60.55
+                    },
+                    "uuid": "32848e0d-e75e-4e54-9aff-a168080aae2a"
+                },
+                {
+                    "description": "Pad minus_K5 [K5] von HV40 auf B.Cu",
+                    "pos": {
+                        "x": -8.5,
+                        "y": 80.85
+                    },
+                    "uuid": "914389e1-845f-4033-9d34-a1b846c65bee"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Board edge clearance violation",
+            "items": [
+                {
+                    "description": "Abschnitt auf Edge.Cuts",
+                    "pos": {
+                        "x": 2.0,
+                        "y": 346.5
+                    },
+                    "uuid": "eb25229f-6801-438e-9c3d-d0b39c73078f"
+                },
+                {
+                    "description": "Pad HV_ein_minus_frei [<no net>] von HV_ein_minus auf F.Cu",
+                    "pos": {
+                        "x": 185.0,
+                        "y": 340.5
+                    },
+                    "uuid": "d9b1b9b4-69b5-4e2f-b724-b9a680b11b75"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation",
+            "items": [
+                {
+                    "description": "Abschnitt auf Edge.Cuts",
+                    "pos": {
+                        "x": 441.0,
+                        "y": 2.0
+                    },
+                    "uuid": "930b24d2-bcdb-4f52-87f0-729c64874108"
+                },
+                {
+                    "description": "Pad HV_ein_plus_frei [<no net>] von HV_ein_plus auf F.Cu",
+                    "pos": {
+                        "x": 285.0,
+                        "y": 8.0
+                    },
+                    "uuid": "aa487991-c706-4b28-8468-44a9bf6c7ac1"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Die aktuelle Konfiguration enthält die Footprint-Bibliothek \"verlegung\" nicht",
+            "items": [
+                {
+                    "description": "Footprint Hauptschuetz_plus",
+                    "pos": {
+                        "x": 55.0,
+                        "y": 58.0
+                    },
+                    "uuid": "16a03afa-31e5-46ba-9cac-a9b92f2c387e"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Die aktuelle Konfiguration enthält die Footprint-Bibliothek \"verlegung\" nicht",
+            "items": [
+                {
+                    "description": "Footprint Shunt",
+                    "pos": {
+                        "x": 105.0,
+                        "y": 266.0
+                    },
+                    "uuid": "2041fe81-6608-400a-8ecb-17d2a31197c4"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Die aktuelle Konfiguration enthält die Footprint-Bibliothek \"verlegung\" nicht",
+            "items": [
+                {
+                    "description": "Footprint HV_ein_minus",
+                    "pos": {
+                        "x": 185.0,
+                        "y": 340.5
+                    },
+                    "uuid": "320faaa7-0159-4ebd-8ec7-017dfe675cfc"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Die aktuelle Konfiguration enthält die Footprint-Bibliothek \"verlegung\" nicht",
+            "items": [
+                {
+                    "description": "Footprint Schmelzsicherung",
+                    "pos": {
+                        "x": 300.0,
+                        "y": 140.0
+                    },
+                    "uuid": "32f9aaba-4cd2-48af-ab4d-3b7a7357e9ea"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Die aktuelle Konfiguration enthält die Footprint-Bibliothek \"verlegung\" nicht",
+            "items": [
+                {
+                    "description": "Footprint HV_ein_plus",
+                    "pos": {
+                        "x": 285.0,
+                        "y": 8.0
+                    },
+                    "uuid": "330accb0-20f1-4bf0-b446-0d86afe33b7f"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Die aktuelle Konfiguration enthält die Footprint-Bibliothek \"verlegung\" nicht",
+            "items": [
+                {
+                    "description": "Footprint Vorladeschuetz",
+                    "pos": {
+                        "x": 340.0,
+                        "y": 55.0
+                    },
+                    "uuid": "35ff63d8-b558-4be6-936e-fa07ac995000"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Die aktuelle Konfiguration enthält die Footprint-Bibliothek \"verlegung\" nicht",
+            "items": [
+                {
+                    "description": "Footprint HV250",
+                    "pos": {
+                        "x": -8.5,
+                        "y": 118.5
+                    },
+                    "uuid": "3ccd2765-cedc-4ede-bf3b-9396bb394f65"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Die aktuelle Konfiguration enthält die Footprint-Bibliothek \"verlegung\" nicht",
+            "items": [
+                {
+                    "description": "Footprint Hauptschuetz_minus",
+                    "pos": {
+                        "x": 178.0,
+                        "y": 171.0
+                    },
+                    "uuid": "6fd2a30b-edd4-4add-b24d-eee1c9f3e18f"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Die aktuelle Konfiguration enthält die Footprint-Bibliothek \"verlegung\" nicht",
+            "items": [
+                {
+                    "description": "Footprint Pyrosicherung",
+                    "pos": {
+                        "x": 210.0,
+                        "y": 40.5
+                    },
+                    "uuid": "9e0cc6d3-9268-424f-b8be-8bf8f9c5c7f0"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Die aktuelle Konfiguration enthält die Footprint-Bibliothek \"verlegung\" nicht",
+            "items": [
+                {
+                    "description": "Footprint HV40",
+                    "pos": {
+                        "x": -8.5,
+                        "y": 60.55
+                    },
+                    "uuid": "ad6b61a9-3280-457b-ad03-5df88b6df560"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Die aktuelle Konfiguration enthält die Footprint-Bibliothek \"verlegung\" nicht",
+            "items": [
+                {
+                    "description": "Footprint Vorladewiderstand",
+                    "pos": {
+                        "x": 170.0,
+                        "y": 90.0
+                    },
+                    "uuid": "f23dcdd6-b878-4efb-a803-f16148448195"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        }
+    ]
+}

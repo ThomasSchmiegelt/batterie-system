@@ -1,0 +1,137 @@
+{
+ "lauf": "C",
+ "klemmen": {
+  "Hauptschuetz_plus.a": [
+   105.75,
+   40.5
+  ],
+  "Hauptschuetz_plus.b": [
+   105.75,
+   75.5
+  ],
+  "Hauptschuetz_minus.a": [
+   127.25,
+   188.5
+  ],
+  "Hauptschuetz_minus.b": [
+   127.25,
+   153.5
+  ],
+  "Vorladeschuetz.a": [
+   360.125,
+   104.8
+  ],
+  "Vorladeschuetz.b": [
+   319.875,
+   104.8
+  ],
+  "Vorladewiderstand.a": [
+   180.515,
+   117.98
+  ],
+  "Vorladewiderstand.b": [
+   159.485,
+   117.98
+  ],
+  "Pyrosicherung.a": [
+   261.0,
+   40.5
+  ],
+  "Pyrosicherung.b": [
+   159.0,
+   40.5
+  ],
+  "Schmelzsicherung.a": [
+   239.0,
+   140.0
+  ],
+  "Schmelzsicherung.b": [
+   361.0,
+   140.0
+  ],
+  "Shunt.a": [
+   136.5,
+   266.0
+  ],
+  "Shunt.b": [
+   73.5,
+   266.0
+  ],
+  "HV_ein_plus": [
+   285,
+   8.0
+  ],
+  "HV_ein_minus": [
+   185,
+   340.5
+  ],
+  "HV40.plus": [
+   -8.5,
+   60.550000000000004
+  ],
+  "HV40.minus": [
+   -8.5,
+   80.85000000000001
+  ],
+  "HV250.plus": [
+   -8.5,
+   118.5
+  ],
+  "HV250.minus": [
+   -8.5,
+   153.5
+  ]
+ },
+ "b_haupt_mm": 25.0,
+ "polabstand_min_mm": 35.0,
+ "pad_d_mm": 16.0,
+ "netze_haupt": {
+  "H1": [
+   "HV_ein_plus",
+   "Pyrosicherung.a"
+  ],
+  "H2": [
+   "Pyrosicherung.b",
+   "Hauptschuetz_plus.a"
+  ],
+  "H3": [
+   "Hauptschuetz_plus.b",
+   "HV250.plus"
+  ],
+  "H4": [
+   "HV_ein_minus",
+   "Shunt.a"
+  ],
+  "H5": [
+   "Shunt.b",
+   "Hauptschuetz_minus.a"
+  ],
+  "H6": [
+   "Hauptschuetz_minus.b",
+   "HV250.minus"
+  ]
+ },
+ "netze_zweig": {
+  "K1": [
+   "Pyrosicherung.b",
+   "Vorladeschuetz.a"
+  ],
+  "K2": [
+   "Vorladeschuetz.b",
+   "Vorladewiderstand.a"
+  ],
+  "K3": [
+   "Vorladewiderstand.b",
+   "Hauptschuetz_plus.b",
+   "Schmelzsicherung.a"
+  ],
+  "K4": [
+   "Schmelzsicherung.b",
+   "HV40.plus"
+  ],
+  "K5": [
+   "Hauptschuetz_minus.b",
+   "HV40.minus"
+  ]
+ }
+}

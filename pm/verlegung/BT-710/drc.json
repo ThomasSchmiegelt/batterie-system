@@ -1,0 +1,100 @@
+{
+ "hinweis": "KI-generiert (Claude Sonnet 5.5), Entwurf. DRC (kicad-cli pcb drc, Dateien drc_<L>_verlegt.json), ohne lib_footprint_issues (Bibliotheksverweise, keine Geometrie).",
+ "laeufe": {
+  "A": {
+   "lauf": "A",
+   "b_haupt_mm": 25.0,
+   "verlegt_haupt": 0,
+   "verlegt_zweig": 5,
+   "vias": 0,
+   "haupt_laenge_mm": 0,
+   "zweig_laenge_mm": 1239.7,
+   "kreuzungen_gleiche_lage": [],
+   "drc_arten": {
+    "clearance": 4,
+    "copper_edge_clearance": 2
+   },
+   "drc_summe": 6,
+   "drc_unverbunden": 6,
+   "rechenzeit_s": 90,
+   "gesamtzeit_s": 90,
+   "versuche": "ok"
+  },
+  "B": {
+   "lauf": "B",
+   "b_haupt_mm": 15.5,
+   "verlegt_haupt": 1,
+   "verlegt_zweig": 5,
+   "vias": 0,
+   "haupt_laenge_mm": 94.6,
+   "zweig_laenge_mm": 1135.9,
+   "kreuzungen_gleiche_lage": [],
+   "drc_arten": {
+    "clearance": 4,
+    "copper_edge_clearance": 2
+   },
+   "drc_summe": 6,
+   "drc_unverbunden": 5,
+   "rechenzeit_s": 4,
+   "gesamtzeit_s": 154,
+   "versuche": "haengt,ok"
+  },
+  "C": {
+   "lauf": "C",
+   "b_haupt_mm": 25.0,
+   "verlegt_haupt": 0,
+   "verlegt_zweig": 5,
+   "vias": 0,
+   "haupt_laenge_mm": 0,
+   "zweig_laenge_mm": 1205.0,
+   "kreuzungen_gleiche_lage": [],
+   "drc_arten": {
+    "clearance": 2,
+    "copper_edge_clearance": 2
+   },
+   "drc_summe": 4,
+   "drc_unverbunden": 6,
+   "rechenzeit_s": 6,
+   "gesamtzeit_s": 456,
+   "versuche": "haengt,haengt,haengt,ok"
+  },
+  "E": {
+   "lauf": "E",
+   "b_haupt_mm": 25.0,
+   "verlegt_haupt": 0,
+   "verlegt_zweig": 5,
+   "vias": 0,
+   "haupt_laenge_mm": 0,
+   "zweig_laenge_mm": 1207.8,
+   "kreuzungen_gleiche_lage": [],
+   "drc_arten": {
+    "clearance": 2,
+    "copper_edge_clearance": 2
+   },
+   "drc_summe": 4,
+   "drc_unverbunden": 2,
+   "rechenzeit_s": 23,
+   "gesamtzeit_s": 173,
+   "versuche": "haengt,ok"
+  },
+  "F": {
+   "lauf": "F",
+   "b_haupt_mm": 25.0,
+   "verlegt_haupt": 4,
+   "verlegt_zweig": 5,
+   "vias": 0,
+   "haupt_laenge_mm": 444.7,
+   "zweig_laenge_mm": 1210.5,
+   "kreuzungen_gleiche_lage": [],
+   "drc_arten": {
+    "clearance": 2,
+    "copper_edge_clearance": 2
+   },
+   "drc_summe": 4,
+   "drc_unverbunden": 2,
+   "rechenzeit_s": 9,
+   "gesamtzeit_s": 9,
+   "versuche": "ok"
+  }
+ }
+}

@@ -1,3 +1,13 @@
 - 2026-12-01 09:33 Auftrag gelesen; ERWARTUNG.md fehlt -> Abbruch, Ergebnisdatei pm/verlegung/BT-710/VER-007_ERGEBNIS.md mit offener Frage. Nächster Schritt: nach ERWARTUNG.md erzeuge_board.py schreiben.
 - 2026-12-01 09:35 Erwartung liegt vor, Start ab Schritt 1. Geometrie geprüft (Klemmenlage aus mitte/drehung/klemmen_lokal+13.5 stimmt mit S5-Polylinien). Nächster Schritt: erzeuge_board.py
 - 2026-12-01 09:45 erzeuge_board.py+lauf.sh fertig (Fixes: FPID je Gerät, Via-Keepout). Lauf A läuft (Dauer erwartet <5 min, Limit 20 min), dann B, C
+- 2026-12-01 10:04 Lauf A losgelöst gestartet (Scope hermes-batterie-ver007-A, Limit 20 min). Fixes bisher: FPID je Gerät, Fanout aus, use_layer je Klasse, Via-Keepout. Router hängt im ersten Durchlauf >2 min (zuvor 8 s mit Vias)
+- 2026-12-01 10:15 Lauf A neu gestartet 10:10:58 (Via-Keepout verworfen, hing). Passes 40-70 s. auswerte.py geschrieben. Nächster Schritt: A fertig -> auswerte.py A, dann B, C (lauf.sh)
+- 2026-12-01 10:18 Läufe B und C parallel gestartet (Scopes hermes-batterie-ver007-B/-C)
+- 2026-12-01 10:26 B und C nach 8 min ohne ersten Durchlauf abgebrochen (konkurrierten mit A); werden nacheinander mit -mp 5 wiederholt
+- 2026-12-01 10:31 A mit -mp 20 nach Timeout (20 min) ohne SES; Score seit Durchlauf 1 unverändert 255.05 (6 unrouted). Neu: alle.sh (A,B,C nacheinander, -mp 3), Scope hermes-batterie-ver007-seq. Log _lauf1_abgebrochen/
+- 2026-12-01 10:44 Befund: Freerouting hängt je nach Keepout-Reihenfolge der DSN (v1.dsn 25 s, andere Reihenfolge >5 min). router.py: Versuche mit gemischter Reihenfolge, Abbruch nach 150 s. alle.sh (A,B,C, -mp 3) läuft, Scope hermes-batterie-ver007-seq3
+- 2026-12-01 10:53 A fertig (90 s, 6 unrouted), B fertig (4 s nach 1 gehängtem Versuch, 5 unrouted); pcbnew.ImportSpecctraSES liefert False -> eigener SES-Leser in erzeuge_board.py. C läuft. Nächster Schritt: auswerte.py A B C, router.png ansehen, vergleich.md, ERGEBNIS
+- 2026-12-01 11:06 C mit -mp 5 fertig (Versuch 4, 6 s, 3 gehängte Versuche vorher). Diagnose-Lauf E (nur H2,H5 als Netze) gestartet
+- 2026-12-01 11:09 A,B,C,E ausgewertet: HAUPT 0/6 (A,C), 1/6 (B), E 0/2. Vermutung: Freerouting wendet 10 mm Clearance auch auf Keepouts (Gerätekörper) an, S5 hat 1 mm Bahnkante-Körper. Diagnose-Lauf F = C mit um 10 mm geschrumpften Körper-Keepouts
+- 2026-12-01 11:14 vergleich.md, VER-007_ERGEBNIS.md geschrieben; nächster Schritt: lager.py, git status prüfen

@@ -31,3 +31,15 @@ Die Box wird nicht erhöht.
 - **(b)** Den Ringkabelschuh automatisch um den Bolzen drehen. Hülse und Schrumpfschlauch liegen dann außerhalb der Schienenfläche + 2 mm.
 - **(c)** Die BMS-Schrauben kommen von oben in die Platinenlöcher. Lage aus KiCad, sonst 4 Ecken mit 4 mm Rand (A_g7_bms_loch_rand_mm).
 - **(d)** Die Bolzenverlängerung am Vorladewiderstand richtet sich nur nach dem Stapel. Reicht das nicht, Vorladewiderstand um das nötige Maß + 10 mm verschieben.
+
+## Nachtrag Opus 2026-12-01, 3: Kabelwege vom Router (VER-007)
+VER-007 ist **bedingt geeignet**. Opus hat geprüft: H2 nachgerechnet aus der SES (53,25 mm), Bild router_F.png angesehen. Freerouting verlegt alle Zweigkabel mit 0 Kreuzungen, die Hauptschienen aber nicht zuverlässig. Daraus folgt:
+1. **Hauptpfad:** bleibt die Handlösung S8 (`anordnung_S8.json`), unverändert.
+2. **Zweigkabel:** Der eigene Kabelplaner in `verbinder._zweige` wird durch die Router-Wege ersetzt. Der Router läuft auf der Gerätelage S8 (`pm/verlegung/BT-710/erzeuge_board.py` + `router.py`, Einstellung wie Lauf F, nur Lage B für die Zweige). Die Polylinien kommen aus `wege_*.json`. Der alte Planer bleibt als Rückfall im Code und wird nicht gelöscht.
+3. **Umsetzung im CAD:**
+   - Die Polylinie liegt auf Höhe der Kabelebene über den Geräten.
+   - An jeder Ecke ein Bogen mit Radius 5×D.
+   - Am Bolzen der Winkelkabelschuh, senkrecht nach unten, Drehlage nach Nachtrag 2 (b).
+   - Doppelte Punkte in der Polylinie vorher entfernen. Das behebt den Fehler „Line through identical points“.
+4. **Danach** die Punkte (c) und (d) aus Nachtrag 2. Dann die Tore aus BAT-DOC-30 §5: Montage LFP und NMC mit 0 Kollisionen, luftstrecke3d, Regression, Fertigbarkeit. Am Ende stand_umgeordnet.json, ENT-216 ausfüllen und das Lager.
+5. **Bilder** erst, wenn alle Tore bestanden sind. Opus beauftragt sie gesondert: Vergleich S1/S2/S3, Explosion, luftstrecke3d neu gezeichnet.
