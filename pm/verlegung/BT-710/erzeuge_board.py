@@ -4,6 +4,7 @@ Läuft unter KiCad-Python:  flatpak run --command=python org.kicad.KiCad erzeuge
 Stufen: build (Board+Projekt), dsn (Export), ses (SES importieren, speichern, Bahnen als JSON)
 Läufe:  A = Pads Ø Scheibe, Bahn 25, Original-Polabstand (ohne Lasche)
         B = wie A, HAUPT-Bahnbreite = Polabstand - 10 mm (Näherung der Verjüngung an den Pads)
+        J = wie G auf anordnung_S10.json (Env VER_ANORDNUNG): Zweige 3, 4, 6 enden an Abgriffbolzen auf den Hauptschienen, ohne Zonen (Opus 2026-12-01)
         I = wie G auf anordnung_S9.json plus Steigzonen-Keepout (Hauptschienen auf B.Cu nur im Kreis Kabelschuhlänge Lb+hu + Biegeradius 5xD um jedes Zweig-Pad, ohne die am Pad endenden eigenen Schienen)
         G = wie F auf anordnung_S8.json (Env VER_ANORDNUNG), Zweigwege für CAD (Opus 2026-12-01 Nachtrag 3)
         F = wie C, Körper-Keepouts um 10 mm je Seite geschrumpft (Router wendet 10 mm Clearance auch auf Keepouts an; ergibt 0 mm Bahnkante-Körper)
@@ -48,6 +49,7 @@ def klemmen_welt(mit_lasche):
             if mit_lasche and f"{n}.{kl['name']}" in S5["lasche"]["versatz_mm_LFP"]:
                 v = S5["lasche"]["versatz_mm_LFP"][f"{n}.{kl['name']}"]; p[0] += v[0]; p[1] += v[1]
             out[f"{n}.{kl['name']}"] = p
+    for _ab, _d in S5.get("abgriffe", {}).items(): out[_ab] = list(_d["mitte_mm"])      # Abgriffbolzen auf der Schiene
     # HV-Eingänge (Box-Wand) und Stecker (vor der Front, x = -8.5)
     out["HV_ein_plus"] = [S5["hv_eingang_x_mm"]["plus"], M["hv_eingaenge"]["plus"]["pad_y"]]
     out["HV_ein_minus"] = [S5["hv_eingang_x_mm"]["minus"], M["box_heute"]["aussen_B_mm"] - M["hv_eingaenge"]["minus"]["pad_y_von_oben"]]
@@ -67,6 +69,9 @@ HAUPT = {"H1": ("HV_ein_plus", "Pyrosicherung.a"), "H2": ("Pyrosicherung.b", "Ha
 ZWEIG = {"K1": ["Pyrosicherung.b", "Vorladeschuetz.a"], "K2": ["Vorladeschuetz.b", "Vorladewiderstand.a"],
          "K3": ["Vorladewiderstand.b", "Hauptschuetz_plus.b", "Schmelzsicherung.a"],
          "K4": ["Schmelzsicherung.b", "HV40.plus"], "K5": ["Hauptschuetz_minus.b", "HV40.minus"]}
+if S5.get("abgriffe"):                           # Stand S10: Zweigpads am Schützbolzen werden auf den Abgriffbolzen der Hauptschiene umgesetzt
+    for _ab, _d in S5["abgriffe"].items():
+        for _k, _l in list(ZWEIG.items()): ZWEIG[_k] = [_ab if p_ == _d["ersetzt"] else p_ for p_ in _l]
 KLASSE = {"K1": "VORLADE", "K2": "VORLADE", "K3": "ZWEIG40", "K4": "ZWEIG40", "K5": "ZWEIG40"}
 
 def pro_json(lauf, b_haupt):
@@ -87,7 +92,7 @@ def pro_json(lauf, b_haupt):
                                                    {"netclass": "VORLADE", "pattern": "K1"}, {"netclass": "VORLADE", "pattern": "K2"}]}}
 
 def build(lauf):
-    mit_lasche = lauf in ("C", "E", "F", "G", "H", "I")
+    mit_lasche = lauf in ("C", "E", "F", "G", "H", "I", "J")
     K = klemmen_welt(mit_lasche)
     # kleinster Polabstand der HAUPT-Pole (Hauptschütze) für Lauf B
     pol = min(math.dist(K["Hauptschuetz_plus.a"], K["Hauptschuetz_plus.b"]), math.dist(K["Hauptschuetz_minus.a"], K["Hauptschuetz_minus.b"]))
@@ -144,7 +149,7 @@ def build(lauf):
         if geraet != "Shunt":
             lx, ly, _ = M["geraete"][geraet]["lx_ly_lz_mm"]; k_ = S5["geraete"][geraet]["drehung_k"]
             wx, wy = (lx, ly) if k_ % 2 == 0 else (ly, lx)
-            if lauf in ("F", "G", "H", "I"): wx, wy = wx - 2 * CLEAR, wy - 2 * CLEAR      # F: Keepout schrumpft um die 10 mm Clearance, die der Router auf Keepouts anwendet
+            if lauf in ("F", "G", "H", "I", "J"): wx, wy = wx - 2 * CLEAR, wy - 2 * CLEAR      # F: Keepout schrumpft um die 10 mm Clearance, die der Router auf Keepouts anwendet
             z = pcbnew.ZONE(b); z.SetIsRuleArea(True); z.SetDoNotAllowTracks(True); z.SetDoNotAllowVias(True)
             z.SetDoNotAllowPads(False); z.SetDoNotAllowFootprints(False); z.SetDoNotAllowZoneFills(True)
             z.SetLayerSet(LS(pcbnew.F_Cu)); z.SetZoneName("Koerper_" + geraet)

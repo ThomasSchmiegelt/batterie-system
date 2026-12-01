@@ -801,5 +801,19 @@
   "einheit": "mm",
   "herkunft": "Annahme ENT-216 (Geräteanordnung Schaltbox, Opus-Entscheidung 2026-11-30 zu VER-006, umgesetzt Sonnet): Isolierdurchführung der Schienen durch die Boxwand (Regel 3), einfaches Kaufteil: Hülse rechteckig, Wanddicke, Überstand innen = Kriechweg 20 mm, Spiel um die Schiene je Seite, Kragenüberstand, Kragendicke; Werkstoff PA_HV; Schätzung",
   "status": "vorgeschlagen (Sonnet, Stellgröße VER-006, Freigabe offen)"
+ },
+ "A_g7_abgriffbolzen_mm": {
+  "wert": [
+   8.0
+  ],
+  "einheit": "mm",
+  "herkunft": "Annahme ENT-216 (Opus-Entscheidung 2026-12-01, Stand S10): Einpressbolzen auf der Hauptschiene als Abgriff für die Zweigkabel (statt am Schützbolzen, dort Kabelabgang geometrisch blockiert, Stände S8/S9). Kaufteil, Gewinde M8 wie Kabelschuh, Scheibe und Mutter (Opus nannte M6; Kabelschuhbohrung ist M8, daher M8, Abweichung gemeldet). Länge aus dem Stapel: Kabelschuhe + Scheibe + Mutter + A_g7_bolzen_ueberstand_mm; Lage automatisch (pm/zerlegung/BT-710/umordnung/abgriff.py): gerades Schienenstück, >= 25 mm von Biegung, Schienenende, Gerätebolzen",
+  "status": "vorgeschlagen (Sonnet, Stellgröße nach Opus-Vorgabe)"
+ },
+ "A_g7_abgriff_abstand_mm": {
+  "wert": 25.0,
+  "einheit": "mm",
+  "herkunft": "Opus-Vorgabe 2026-12-01 (Abgriffbolzen >= 25 mm von Biegungen und Gerätebolzen)",
+  "status": "vorgeschlagen (Sonnet, Stellgröße nach Opus-Vorgabe)"
  }
 }

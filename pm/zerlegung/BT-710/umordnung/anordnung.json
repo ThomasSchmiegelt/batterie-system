@@ -1,7 +1,7 @@
 {
- "hinweis": "KI-generiert (Claude Sonnet 5.5), Entwurf. Stand S9 = S8 mit Vorladewiderstand um 10 mm in +x (weg von Hauptschuetz_plus.b, Opus-Entscheidung 2026-12-01, Zweig 3 Biegeradius 5xD).",
- "datum": "2026-12-01 (S9)",
- "quelle_lauf": "anordnung_S8.json, Vorladewiderstand +10 mm in x (Opus 2026-12-01)",
+ "hinweis": "KI-generiert (Claude Sonnet 5.5), Entwurf. Stand S10 = S9 mit Abgriffbolzen auf den Hauptschienen (Opus 2026-12-01): Zweige 3, 4, 6 enden am Abgriff statt am Sch\u00fctzbolzen.",
+ "datum": "2026-12-01 (S10)",
+ "quelle_lauf": "anordnung_S9.json + abgriff.py",
  "stecker_plus_y": "min",
  "box_aussen_mm": [
   443.0,
@@ -549,6 +549,131 @@
   "hv_x": {
    "plus": 285,
    "minus": 185
+  }
+ },
+ "abgriffe": {
+  "Abgriff_plus": {
+   "schiene": 3,
+   "mitte_mm": [
+    100.75,
+    118.5
+   ],
+   "ersetzt": "Hauptschuetz_plus.b",
+   "partner": [
+    "Vorladewiderstand.b",
+    "Schmelzsicherung.a"
+   ],
+   "kandidaten": [
+    [
+     100.75,
+     118.5
+    ],
+    [
+     95.75,
+     118.5
+    ],
+    [
+     90.75,
+     118.5
+    ],
+    [
+     85.75,
+     118.5
+    ],
+    [
+     80.75,
+     118.5
+    ],
+    [
+     75.75,
+     118.5
+    ],
+    [
+     70.75,
+     118.5
+    ],
+    [
+     65.75,
+     118.5
+    ],
+    [
+     60.75,
+     118.5
+    ],
+    [
+     55.75,
+     118.5
+    ],
+    [
+     50.75,
+     118.5
+    ],
+    [
+     45.75,
+     118.5
+    ]
+   ]
+  },
+  "Abgriff_minus": {
+   "schiene": 6,
+   "mitte_mm": [
+    17.25,
+    153.5
+   ],
+   "ersetzt": "Hauptschuetz_minus.b",
+   "partner": [
+    "HV40.minus"
+   ],
+   "kandidaten": [
+    [
+     17.25,
+     153.5
+    ],
+    [
+     22.25,
+     153.5
+    ],
+    [
+     27.25,
+     153.5
+    ],
+    [
+     32.25,
+     153.5
+    ],
+    [
+     37.25,
+     153.5
+    ],
+    [
+     42.25,
+     153.5
+    ],
+    [
+     47.25,
+     153.5
+    ],
+    [
+     52.25,
+     153.5
+    ],
+    [
+     57.25,
+     153.5
+    ],
+    [
+     62.25,
+     153.5
+    ],
+    [
+     67.25,
+     153.5
+    ],
+    [
+     72.25,
+     153.5
+    ]
+   ]
   }
  }
 }

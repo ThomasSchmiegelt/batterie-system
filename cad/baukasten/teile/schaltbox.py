@@ -125,6 +125,13 @@ def _layout(ctx):
         ka, kb = klemmen[f"{n}.a"], klemmen[f"{n}.b"]; pitch = math.dist(ka[:2], kb[:2]); o = max(0.0, (luft + wS - pitch) / 2)
         lat = lagen[n].Rotation.multVec(V(0, 1, 0))             # b liegt in +lat, a in −lat (lokal ±y)
         versatz[f"{n}.a"] = (-o * lat.x, -o * lat.y, 0.0); versatz[f"{n}.b"] = (o * lat.x, o * lat.y, 0.0)
+    # Abgriffbolzen auf den Hauptschienen (Opus 2026-12-01, ENT-216, Stand S10): Zweigkabel enden dort statt am Schützbolzen; Bolzen steht senkrecht auf der Schienenoberseite
+    zweige_ = list(ZWEIGE)
+    if AN.get("abgriffe"):
+        t_r = a(f"A_e2d_schiene_cu_{VAR}_mm")[1]; zr_top = zf + max(g[n]["l"][2] for n in g if g[n]["klemmen"]) + t_r
+        for nm_, ab_ in AN["abgriffe"].items():
+            klemmen[nm_] = (x0 + ab_["mitte_mm"][0], y0 + ab_["mitte_mm"][1], zr_top, (0, 0, 1))
+            zweige_ = [(nm_ if na_ == ab_["ersetzt"] else na_, nm_ if nb_ == ab_["ersetzt"] else nb_, art_) for (na_, nb_, art_) in zweige_]
     # Stecker vor der Box auf dem Deckel, zeigen nach vorn; Reihenfolge, Anfang und Polung aus der Anordnung
     st = {"HV250": a("A_e2_hv250_mm"), "HV40": a("A_e2_hv40_mm"), "NV": a("A_e2_nv_mm")}
     ys = y0 + AN["stecker"]["start_y_mm"]; stecker = {}; sgp = 1.0 if AN["stecker_plus_y"] == "min" else -1.0      # Stecker um 180° gedreht: lokal +dy = Welt −y
@@ -136,7 +143,7 @@ def _layout(ctx):
             for pol, dy in (("plus", sgp * sb / 4), ("minus", -sgp * sb / 4)):
                 w = pl.multVec(V(-sl / 2, dy, sh / 2)); klemmen[f"{n}.{pol}"] = (w.x, w.y, w.z, (1, 0, 0))
         ys += sb + gap
-    ctx.schaltbox.update(dict(fertig=True, geraete=g, lagen=lagen, klemmen=klemmen, schienen=SCHIENEN, zweige=ZWEIGE, lasche_versatz=versatz, anordnung=AN, stecker=stecker,
+    ctx.schaltbox.update(dict(fertig=True, geraete=g, lagen=lagen, klemmen=klemmen, schienen=SCHIENEN, zweige=zweige_, lasche_versatz=versatz, anordnung=AN, stecker=stecker,
                               box=(x0, y0, z0, x0 + bL, y0 + bB, zw), innen=(x0 + wd, y0 + wd, zf, x0 + bL - wd, y0 + bB - wd, zw),
                               innenhoehe_mm=iH, flansch=(fl, fd), deckel=dk, dichtung=(dg_w, dg_h), z_deckel_o=zw + dg_h + dk,
                               hv_eingang={"Plus": klemmen["HV_ein_plus"][:3], "Minus": klemmen["HV_ein_minus"][:3]}))

@@ -1,0 +1,232 @@
+(session "_dsn_versuch"
+  (base_design "_dsn_versuch")
+  (placement
+    (resolution um 10)
+    (component 
+      (place Gassensor 2650000 -900000 front 0)
+      (place "BMS_Platine" 3260000 -2550000 front 0)
+      (place Isolationswaechter 4050000 -1400000 front 0)
+    )
+    (component verlegung:Vorladeschuetz
+      (place Vorladeschuetz 3400000 -550000 front 0)
+    )
+    (component verlegung:Vorladewiderstand
+      (place Vorladewiderstand 1800000 -870000 front 0)
+    )
+    (component "verlegung:HV_ein_plus"
+      (place "HV_ein_plus" 2850000 -80000 front 0)
+    )
+    (component verlegung:Schmelzsicherung
+      (place Schmelzsicherung 3000000 -1400000 front 0)
+    )
+    (component verlegung:HV40
+      (place HV40 -85000 -605500 front 0)
+    )
+    (component verlegung:Pyrosicherung
+      (place Pyrosicherung 2100000 -405000 front 0)
+    )
+    (component "verlegung:Abgriff_plus"
+      (place "Abgriff_plus" 1007500 -1185000 front 0)
+    )
+    (component verlegung:HV250
+      (place HV250 -85000 -1185000 front 0)
+    )
+    (component "verlegung:Hauptschuetz_plus"
+      (place "Hauptschuetz_plus" 550000 -580000 front 0)
+    )
+    (component verlegung:Shunt
+      (place Shunt 1050000 -2660000 front 0)
+    )
+    (component "verlegung:Hauptschuetz_minus"
+      (place "Hauptschuetz_minus" 1780000 -1710000 front 0)
+    )
+    (component "verlegung:Abgriff_minus"
+      (place "Abgriff_minus" 172500 -1535000 front 0)
+    )
+    (component "verlegung:HV_ein_minus"
+      (place "HV_ein_minus" 1850000 -3405000 front 0)
+    )
+  )
+  (was_is
+  )
+  (routes 
+    (resolution um 10)
+    (parser
+      (host_cad "KiCad's Pcbnew")
+      (host_version "10.0.8")
+    )
+    (library_out 
+      (padstack "Via[0-1]_40000:20000_um"
+        (shape
+          (circle F.Cu 400000 0 0)
+        )
+        (shape
+          (circle B.Cu 400000 0 0)
+        )
+        (attach off)
+      )
+    )
+    (network_out 
+      (net K1
+        (wire
+          (path B.Cu 60000
+            1590000 -405000
+            2958250 -405000
+            3601250 -1048000
+          )
+        )
+      )
+      (net K2
+        (wire
+          (path B.Cu 60000
+            1905150 -1149800
+            3096950 -1149800
+            3198750 -1048000
+          )
+        )
+      )
+      (net K3
+        (wire
+          (path B.Cu 60000
+            1685148 -1400000
+            1685148 -1185000
+          )
+        )
+        (wire
+          (path B.Cu 80000
+            2390000 -1400000
+            1685148 -1400000
+          )
+        )
+        (wire
+          (path B.Cu 60000
+            1685148 -1185000
+            1685148 -1159502
+            1694850 -1149800
+          )
+        )
+        (wire
+          (path B.Cu 60000
+            1659650 -1185000
+            1685148 -1185000
+          )
+        )
+        (wire
+          (path B.Cu 80000
+            1007500 -1185000
+            1659650 -1185000
+          )
+        )
+      )
+      (net K4
+        (wire
+          (path B.Cu 40000
+            -67998 -588498
+            -85000 -605500
+          )
+        )
+        (wire
+          (path B.Cu 60000
+            566372 -588498
+            -67998 -588498
+          )
+        )
+        (wire
+          (path B.Cu 80000
+            3610000 -1400000
+            3389725 -1620275
+            1131415 -1620275
+            566372 -1055232
+            566372 -588498
+          )
+        )
+      )
+      (net K5
+        (wire
+          (path B.Cu 40000
+            -85000 -1277500
+            -85000 -808500
+          )
+        )
+        (wire
+          (path B.Cu 80000
+            172500 -1535000
+            -85000 -1277500
+          )
+        )
+      )
+      (net H2
+        (wire
+          (path F.Cu 159998
+            1057500 -405000
+            1057500 -404434
+          )
+        )
+        (wire
+          (path F.Cu 250000
+            1057500 -404434
+            1589434 -404434
+            1590000 -405000
+          )
+        )
+      )
+      (net H6
+        (wire
+          (path F.Cu 159998
+            -85000 -1535000
+            1191162 -1535000
+          )
+        )
+        (wire
+          (path F.Cu 250000
+            1272500 -1535000
+            1191162 -1535000
+          )
+        )
+      )
+      (net H3
+        (wire
+          (path F.Cu 159998
+            1057500 -1135002
+            526788 -1135002
+            479290 -1182500
+          )
+        )
+        (wire
+          (path F.Cu 250000
+            1057500 -755000
+            1057500 -1135002
+          )
+        )
+        (wire
+          (path F.Cu 159998
+            -74881 -1185000
+            -85000 -1185000
+          )
+        )
+        (wire
+          (path F.Cu 250000
+            479290 -1182500
+            476790 -1185000
+            -74881 -1185000
+          )
+        )
+      )
+      (net H5
+        (wire
+          (path F.Cu 250000
+            1272500 -2022504
+            735000 -2560004
+            735000 -2660000
+          )
+        )
+        (wire
+          (path F.Cu 159998
+            1272500 -1885000
+            1272500 -2022504
+          )
+        )
+      )
+    )
+  )
+)
