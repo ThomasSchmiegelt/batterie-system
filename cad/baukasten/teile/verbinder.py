@@ -671,7 +671,7 @@ def _zweige(ctx):
                     for i in range(1, len(pp) - 1):
                         d1 = pp[i] - pp[i - 1]; d1.normalize(); d2 = pp[i + 1] - pp[i]; d2.normalize()
                         ts[i] = R * math.tan(math.acos(max(-1.0, min(1.0, d1.dot(d2)))) / 2) if d1.dot(d2) < 1 - 1e-9 else 0.0
-                    return all((pp[i + 1] - pp[i]).Length >= ts[i] + ts[i + 1] - 1e-6 for i in range(len(pp) - 1))
+                    return all((pp[i + 1] - pp[i]).Length >= ts[i] + ts[i + 1] - 0.5 for i in range(len(pp) - 1))
                 def kette(P, d, s_, ang, zc, seite, sm):
                     P1 = P + d * s_; dzv = zc - P1.z
                     ch = [P, P1] if abs(dzv) < 0.5 else [P, P1, P1 + d * (abs(dzv) / math.tan(math.radians(ang))) + V(0, 0, dzv)]
@@ -753,6 +753,17 @@ def _zweige(ctx):
                                 bp_ = part_.BoundBox
                                 for nm_, ob_ in obst + [('lug', x_) for g_ in gelegt for (_n, pa_, ba_) in g_['lugs'] for x_ in (pa_, ba_)]:
                                     if nm_ == 'bolzen:' + n_: continue
+                                    def _gleich_pot(n__, nm__):
+                                        r__ = nm__[8:]; e__ = r__.split('__')
+                                        if n__ in e__: return True
+                                        pm__ = 'minus' if 'minus' in n__ else ('plus' if 'plus' in n__ else None)
+                                        return pm__ is not None and pm__ in r__ and ('minus' in r__) == (pm__ == 'minus')
+                                    if nm_.startswith('schiene:') and _gleich_pot(n_, nm_):     # gleiches Potential (Opus 2026-12-01): nur keine Durchdringung, Anliegen erlaubt
+                                        if not bp_.intersect(ob_.BoundBox): continue
+                                        try: bad_ = part_.common(ob_).Volume > 0.5
+                                        except Exception: bad_ = True
+                                        if bad_: ok_ = False; _dbg.setdefault((n_, so_), (nm_, 'palme' if part_ is L_['palme'] else 'barrel')); break
+                                        continue
                                     rail_ = nm_.startswith('schiene:') and part_ is L_['barrel']      # Palme liegt im Stapel direkt auf der Schiene, nur die Hülse (+ Schrumpfschlauch) hält 2 mm Abstand
                                     if rail_:
                                         bo_ = ob_.BoundBox
