@@ -44,3 +44,7 @@ wissen/.obsidian/workspace*.json
 bericht/bericht_*.pdf
 .history/
 forschung/modelltest/*/*.jsonl
+
+# Bauteil-Cache und Teilmontage-Ausgaben (erzeugt)
+cad/cache/
+cad/teilmontage/ausgabe*/
