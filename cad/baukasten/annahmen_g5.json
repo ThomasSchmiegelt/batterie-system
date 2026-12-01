@@ -838,5 +838,17 @@
   "einheit": "x D (Kabelaußendurchmesser)",
   "herkunft": "Annahme Opus Nachtrag 6 (Vorgabe V-004 des Autors 2026-12-01 'die kabel haben einen knick'): hinter jeder Kabelschuhhülse ein gerades Kabelstück von mindestens 1 x D, erst danach der erste Bogen mit R >= 5 x D; umgesetzt Sonnet",
   "status": "vorgeschlagen (Opus, Freigabe offen)"
+ },
+ "A_g7_anschlusszone_mm": {
+  "wert": 40.0,
+  "einheit": "mm",
+  "herkunft": "Annahme Opus 2026-12-01 (S12, Auftrag sonnet_S12 Entscheidung 2): Anschlusszone um jede Bolzenachse, Radius = Kabelschuh 18 + Hülse 20 + 2 = 40 mm; innerhalb gilt für Teile desselben Geräts/Potentials nur Kontaktfreiheit; Aufnahme in ENT-216",
+  "status": "vorgeschlagen (Opus, Freigabe offen)"
+ },
+ "A_g7_kragen_aussen_mm": {
+  "wert": 1.0,
+  "einheit": "mm",
+  "herkunft": "Annahme Opus 2026-12-01 (S12 Entscheidung 4, VORLÄUFIG, Entscheidung Autor offen): Wanddurchführung innen so weit gekürzt, dass 1 mm Luft zum Hauptschütz bleibt; fehlender Kriechweg bis 20 mm wird über einen Kragen außen ergänzt",
+  "status": "vorgeschlagen (Opus vorläufig, Entscheidung Autor offen)"
  }
 }

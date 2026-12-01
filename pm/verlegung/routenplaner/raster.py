@@ -14,7 +14,7 @@ ZUS = os.environ.get("RP_ZUSATZ", "")
 ROOT = "/home/cae/hermes/batterie"
 san = lambda s: re.sub(r"[^0-9A-Za-z_]", "_", s)
 mod = json.load(open(f"{ROOT}/pm/zerlegung/BT-710/umordnung/modell.json", encoding="utf-8"))
-anord = json.load(open(f"{ROOT}/pm/zerlegung/BT-710/umordnung/anordnung_S10.json", encoding="utf-8"))
+anord = json.load(open(f"{ROOT}/pm/zerlegung/BT-710/umordnung/" + os.environ.get("RP_ANORD", "anordnung_S10.json"), encoding="utf-8"))
 AG = json.load(open(f"{ROOT}/cad/baukasten/annahmen_g5.json"))
 D_ZW, D_VL = AG["A_g7_kabel_zweig40_aussen_mm"]["wert"], AG["A_g7_kabel_vorlade_aussen_mm"]["wert"]
 pot_schiene = {san("Schiene_" + v["name"].replace(">", "__")): v["potential"] for v in mod["verbindungen"]}
@@ -123,7 +123,7 @@ for o in obj:
     term[kn] = dict(label=o.Label, D=D, potential=pot_kab[kn], von=ends[0], nach=ends[1], laenge_alt_mm=o.Shape.Edges and sum(e.Length for e in o.Shape.Edges if "Circle" not in str(type(e.Curve)) and False) or None)
 # VER-009b: Anschlusszone je Anschluss (Annahme Opus 2026-12-01): Zylinder um den Bolzen, Radius = Kabelschuhlänge (Lb + Hülse) + 2 mm, Höhe = Bolzenstapel (Kabelschuh-Hüllquader entlang der Achse +-2 mm).
 # Für Teile desselben Geräts/Steckers (bzw. beim Abgriff: Abgriffbolzen und Schienen gleichen Potentials) gilt dort keine Sperrzone, nur Kontaktfreiheit (D/2).
-PW_, TL_, LB_, HU_ = AG["A_g7_kabelschuh_zweig_mm"]["wert"]; RZ = LB_ + HU_ + 2.0
+PW_, TL_, LB_, HU_ = AG["A_g7_kabelschuh_zweig_mm"]["wert"]; RZ = AG["A_g7_anschlusszone_mm"]["wert"] if "A_g7_anschlusszone_mm" in AG else LB_ + HU_ + 2.0     # S12: Annahme A_g7_anschlusszone_mm (40 mm)
 own_masks = {}
 def geraet_obj(name):
     return [o for o in obj if (o.Label == name or o.Label.startswith(name + "_") or (o.Label.startswith(name) and len(o.Label) <= len(name) + 3)) and not gruppe(o.Label)]
