@@ -1,0 +1,33 @@
+G5 Montage LFP: 1416 Teile, 628.45 kg, L×B×H 2373×1430×245 mm, Stufen {'F': 29, 'K': 18, 'H': 4}
+31 Fehler
+700.1 schaltbox.gehaeuse: Masse CAD 1.925 kg gegen Stückliste 1.369 kg (+40.6 %)
+700.1b schaltbox.deckel: Masse CAD 0.937 kg gegen Stückliste 0.598 kg (+56.7 %)
+400.2 verbinder.zellverbinder_lfp: Masse CAD 1.180 kg gegen Stückliste 1.921 kg (-38.6 %)
+400.3 verbinder.hv_leitung: Masse CAD 0.578 kg gegen Stückliste 0.475 kg (+21.8 %)
+400.4 verbinder.schaltbox_leitung: Masse CAD 0.087 kg gegen Stückliste 0.100 kg (-13.3 %)
+440.1 verbinder.pol_lasche: Masse CAD 0.016 kg gegen Stückliste 0.057 kg (-72.4 %)
+440.2 verbinder.stromschiene: Masse CAD 0.989 kg gegen Stückliste 0.613 kg (+61.4 %)
+720.2 verbinder.trennbruecke: Masse CAD 0.052 kg gegen Stückliste 0.078 kg (-32.8 %)
+300.3 elektronik.ntc: Masse CAD 0.000 kg gegen Stückliste 0.000 kg (+44.9 %)
+360.3 elektronik.fpc_detail: Masse CAD 0.035 kg gegen Stückliste 0.022 kg (+54.3 %)
+580.1 normteile.dichtung: Masse CAD 0.021 kg gegen Stückliste 0.018 kg (+14.6 %)
+590.1 normteile.schraube: Masse CAD 0.545 kg gegen Stückliste 0.125 kg (+335.4 %)
+590.2 normteile.kabelschuh: Masse CAD 0.635 kg gegen Stückliste 0.283 kg (+124.5 %)
+590.3 normteile.clip: Masse CAD 0.004 kg gegen Stückliste 0.007 kg (-50.1 %)
+590.4 normteile.schrumpfschlauch: Masse CAD 0.011 kg gegen Stückliste 0.022 kg (-47.0 %)
+Kollision Schaltbox_Wanne ↔ Kabelschuh_HV_Zweig_5_Schmelzsicherung.b__HV40.plus_B_HV40: 40.8 mm³
+Kollision Schaltbox_Wanne ↔ Kabelschuh_HV_Zweig_6_Abgriff_minus__HV40.minus_OFFEN_B_HV40: 40.8 mm³
+Kollision Schaltbox_Wanne ↔ Schrumpfschlauch_HV_Zweig_5_Schmelzsicherung.b__HV40.plus_B_HV40: 69.3 mm³
+Kollision Schaltbox_Wanne ↔ Schrumpfschlauch_HV_Zweig_6_Abgriff_minus__HV40.minus_OFFEN_B_HV40: 236.4 mm³
+Kollision HV_Zweig_4_Abgriff_plus__Schmelzsicherung.a_OFFEN ↔ BMS_Platine: 231.4 mm³
+Kollision HV_Zweig_4_Abgriff_plus__Schmelzsicherung.a_OFFEN ↔ Linsenkopf_125_M5_BT-310: 197.3 mm³
+Kollision HV_Zweig_6_Abgriff_minus__HV40.minus_OFFEN ↔ Schiene_Hauptschuetz_plus.b__HV250.plus: 11.5 mm³
+Kollision HV_Zweig_6_Abgriff_minus__HV40.minus_OFFEN ↔ Kabelschuh_HV_Zweig_6_Abgriff_minus__HV40.minus_OFFEN_A_Abgriff_minus: 13.6 mm³
+Kollision HV_Zweig_6_Abgriff_minus__HV40.minus_OFFEN ↔ Kabelschuh_HV_Zweig_6_Abgriff_minus__HV40.minus_OFFEN_B_HV40: 107.3 mm³
+Kollision Schiene_Hauptschuetz_plus.b__HV250.plus ↔ Schrumpfschlauch_HV_Zweig_4_Abgriff_plus__Schmelzsicherung.a_OFFEN_A_Abgriff_plus: 2.9 mm³
+Kollision Abgriffbolzen_Abgriff_plus ↔ Schrumpfschlauch_Hauptschuetz_plus.b__HV250.plus: 25.1 mm³
+Kollision Abgriffbolzen_Abgriff_minus ↔ Schrumpfschlauch_Hauptschuetz_minus.b__HV250.minus: 25.1 mm³
+Kollision BMS_Platine ↔ Schrumpfschlauch_HV_Zweig_4_Abgriff_plus__Schmelzsicherung.a_OFFEN_B_Schmelzsicherung: 66.2 mm³
+Kollision Linsenkopf_125_M5_BT-310 ↔ Schrumpfschlauch_HV_Zweig_4_Abgriff_plus__Schmelzsicherung.a_OFFEN_B_Schmelzsicherung: 25.1 mm³
+Kollision Kabelschuh_HV_Zweig_4_Abgriff_plus__Schmelzsicherung.a_OFFEN_A_Abgriff_plus ↔ Schrumpfschlauch_Hauptschuetz_plus.b__HV250.plus: 283.2 mm³
+Kollision Kabelschuh_HV_Zweig_6_Abgriff_minus__HV40.minus_OFFEN_A_Abgriff_minus ↔ Schrumpfschlauch_Hauptschuetz_minus.b__HV250.minus: 275.8 mm³

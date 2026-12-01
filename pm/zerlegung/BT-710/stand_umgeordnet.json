@@ -1,0 +1,104 @@
+{
+ "hinweis": "KI-generiert (Claude Sonnet 5.5, 2026-12-01), Entwurf. Stand S10 (Abgriffbolzen auf den Hauptschienen). Quellen siehe 'quellen'.",
+ "stand": "S10",
+ "variante_gerechnet": "LFP",
+ "nmc": "Montage läuft technisch nicht (verbinder.hv_leitung, Rohrzug Ecke 2 zu kurz für R=60, Teilstück 75,5 mm), keine NMC-Zahlen",
+ "kreuzungen_schienen": 0,
+ "ebenen_modell": 1,
+ "schienenlaenge_mm": 794.0,
+ "kabel_luftlinie_mm": 1404.5,
+ "box_aussen_mm": {
+  "L": 443.0,
+  "B": 348.5,
+  "H": 125.0,
+  "H_hinweis": "Hüllquader Schaltbox z 117..242 aus stufe0 (tore2.log), innen 118 mm"
+ },
+ "abgriffe": {
+  "Abgriff_plus": [
+   55.75,
+   118.5
+  ],
+  "Abgriff_minus": [
+   62.25,
+   153.5
+  ]
+ },
+ "zweige_offen": [
+  "Zweig 4 Abgriff_plus->Schmelzsicherung.a (box:zf, 16 Versuche)",
+  "Zweig 6 Abgriff_minus->HV40.minus (Direktlinie, 0 Kandidaten)"
+ ],
+ "modellfehler_zerlegung": 4,
+ "fertigbarkeit_teile": {
+  "A": 7,
+  "B": 7,
+  "C": 12,
+  "–": 0
+ },
+ "fertigbarkeit_kriterien": {
+  "A": 64,
+  "B": 9,
+  "C": 16,
+  "–": 13
+ },
+ "kollisionen_montage_LFP": {
+  "anzahl": 16,
+  "liste": [
+   "Kollision Schaltbox_Wanne ↔ Kabelschuh_HV_Zweig_5_Schmelzsicherung.b__HV40.plus_B_HV40",
+   "Kollision Schaltbox_Wanne ↔ Kabelschuh_HV_Zweig_6_Abgriff_minus__HV40.minus_OFFEN_B_HV40",
+   "Kollision Schaltbox_Wanne ↔ Schrumpfschlauch_HV_Zweig_5_Schmelzsicherung.b__HV40.plus_B_HV40",
+   "Kollision Schaltbox_Wanne ↔ Schrumpfschlauch_HV_Zweig_6_Abgriff_minus__HV40.minus_OFFEN_B_HV40",
+   "Kollision HV_Zweig_4_Abgriff_plus__Schmelzsicherung.a_OFFEN ↔ BMS_Platine",
+   "Kollision HV_Zweig_4_Abgriff_plus__Schmelzsicherung.a_OFFEN ↔ Linsenkopf_125_M5_BT-310",
+   "Kollision HV_Zweig_6_Abgriff_minus__HV40.minus_OFFEN ↔ Schiene_Hauptschuetz_plus.b__HV250.plus",
+   "Kollision HV_Zweig_6_Abgriff_minus__HV40.minus_OFFEN ↔ Kabelschuh_HV_Zweig_6_Abgriff_minus__HV40.minus_OFFEN_A_Abgriff_minus",
+   "Kollision HV_Zweig_6_Abgriff_minus__HV40.minus_OFFEN ↔ Kabelschuh_HV_Zweig_6_Abgriff_minus__HV40.minus_OFFEN_B_HV40",
+   "Kollision Schiene_Hauptschuetz_plus.b__HV250.plus ↔ Schrumpfschlauch_HV_Zweig_4_Abgriff_plus__Schmelzsicherung.a_OFFEN_A_Abgriff_plus",
+   "Kollision Abgriffbolzen_Abgriff_plus ↔ Schrumpfschlauch_Hauptschuetz_plus.b__HV250.plus",
+   "Kollision Abgriffbolzen_Abgriff_minus ↔ Schrumpfschlauch_Hauptschuetz_minus.b__HV250.minus",
+   "Kollision BMS_Platine ↔ Schrumpfschlauch_HV_Zweig_4_Abgriff_plus__Schmelzsicherung.a_OFFEN_B_Schmelzsicherung",
+   "Kollision Linsenkopf_125_M5_BT-310 ↔ Schrumpfschlauch_HV_Zweig_4_Abgriff_plus__Schmelzsicherung.a_OFFEN_B_Schmelzsicherung",
+   "Kollision Kabelschuh_HV_Zweig_4_Abgriff_plus__Schmelzsicherung.a_OFFEN_A_Abgriff_plus ↔ Schrumpfschlauch_Hauptschuetz_plus.b__HV250.plus",
+   "Kollision Kabelschuh_HV_Zweig_6_Abgriff_minus__HV40.minus_OFFEN_A_Abgriff_minus ↔ Schrumpfschlauch_Hauptschuetz_minus.b__HV250.minus"
+  ]
+ },
+ "luftstrecke3d": {
+  "stellen_unter_10mm": 66,
+  "kleinster_abstand_mm": 0.0,
+  "potentialkonflikte": 1,
+  "gruppen": {
+   "Stecker (HV250, HV40)": {
+    "anzahl": 19,
+    "kleinster_abstand_mm": 0.0
+   },
+   "Geräteklemmen / Schützpole / Sicherungen / Shunt": {
+    "anzahl": 35,
+    "kleinster_abstand_mm": 2.72
+   },
+   "Sonstige": {
+    "anzahl": 8,
+    "kleinster_abstand_mm": 1.6
+   },
+   "HV-Eingang / Durchführung": {
+    "anzahl": 4,
+    "kleinster_abstand_mm": 2.5
+   }
+  }
+ },
+ "masse_montage_kg": 628.454,
+ "masse_schaltbox_zerlegung_kg": 7.502,
+ "massenabweichungen_stueckliste": 15,
+ "zerlegung_pruefe": [
+  "P1 PASS  Vollständigkeit CAD→Baum: soll 307, fehlend 0, doppelt 0, unbekannt 0",
+  "P2 PASS  Vollständigkeit Baum→Beleg: 308 Blätter, ohne Beleg 0",
+  "P3 PASS  Massenbilanz: Soll 7.5019 kg, Ist 7.5019 kg, Abweichung 0.0 %",
+  "P4 FAIL  Verbindungen: 259 Berührungspaare, ohne Verbindung/Begründung 84, Verbindungsknoten 41",
+  "P5 FAIL  Blatt-Regel: 308 Blätter, ungültig 106"
+ ],
+ "quellen": [
+  "cad/baukasten/ausgabe_mess/s10/pruefung_LFP.txt",
+  "cad/baukasten/ausgabe_mess/s10/tore2.log",
+  "pm/zerlegung/BT-710/entwicklung/luftstrecke3d_S10.json",
+  "pm/zerlegung/BT-710/fertigbarkeit.json",
+  "pm/zerlegung/BT-710/umordnung/anordnung_S10.json"
+ ]
+}

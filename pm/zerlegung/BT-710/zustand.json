@@ -1,37 +1,41 @@
 {
  "durchlauf": 3,
  "offen": [],
- "blaetter": 235,
+ "blaetter": 308,
  "pruefung": {
   "P1": {
    "ok": true,
-   "soll": 234,
+   "soll": 307,
    "fehlend": 0,
    "doppelt": 0,
    "unbekannt": 0
   },
   "P2": {
    "ok": true,
-   "blaetter": 235,
+   "blaetter": 308,
    "ohne_beleg": 0
   },
   "P3": {
    "ok": true,
-   "soll_kg": 8.5242,
-   "ist_kg": 8.5242,
+   "soll_kg": 7.5019,
+   "ist_kg": 7.5019,
    "abweichung_prozent": 0.0
   },
   "P4": {
-   "ok": true,
-   "paare": 201,
-   "ohne_verbindung": 0,
-   "verbindungsknoten": 68
+   "ok": false,
+   "paare": 259,
+   "ohne_verbindung": 84,
+   "verbindungsknoten": 41
   },
   "P5": {
-   "ok": true,
-   "blaetter": 235,
-   "ungueltig": 0,
-   "beispiel": []
+   "ok": false,
+   "blaetter": 308,
+   "ungueltig": 106,
+   "beispiel": [
+    "400.4/HV_Zweig_5_Schmelzsicherung.b__HV40.plus/1 art=unbestimmt",
+    "400.4/HV_Zweig_1_Pyrosicherung.b__Vorladeschuetz.a/1 art=unbestimmt",
+    "400.4/HV_Zweig_4_Abgriff_plus__Schmelzsicherung.a_OFFEN/1 art=unbestimmt"
+   ]
   }
  },
  "abbruch": "Regression nach Nachbesserung (Sonnet 2026-11-30): Baum aus Stand D3 auf neues CAD übertragen; Freigabe Opus offen",

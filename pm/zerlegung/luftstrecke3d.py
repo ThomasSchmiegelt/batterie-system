@@ -30,7 +30,7 @@ obj = [o for o in doc.Objects if o.TypeId == "Part::Feature" and o.Shape and not
 
 def gruppe(lab):
     if lab.startswith("Schiene_"): return "schiene"
-    if lab.startswith("Bolzenverlaengerung_"): return "bolzenv"
+    if lab.startswith("Bolzenverlaengerung_") or lab.startswith("Abgriffbolzen_"): return "bolzenv"
     if lab.startswith("Scheibe_"): return "scheibe"
     if lab.startswith("Mutter_") and "BT_440" in lab: return "mutter"
     if lab.startswith("Kabelschuh_HV_Zweig"): return "lug"

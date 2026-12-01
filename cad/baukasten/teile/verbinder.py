@@ -586,6 +586,19 @@ def _lug(ctx, n, idx, u, rc, s_over=None):
     return dict(palme=pal, barrel=bar, ende=ende, dir=u, dc=dc)
 
 
+def _rdp(pts, tol):
+    """Ramer-Douglas-Peucker für eine 2D-Punktliste (Endpunkte bleiben), Ergebnis als Liste von Tupeln."""
+    pts = [tuple(p_) for p_ in pts]
+    if len(pts) < 3: return pts
+    (ax, ay), (bx, by) = pts[0], pts[-1]; L = math.hypot(bx - ax, by - ay); dmax, im = -1.0, 0
+    for i in range(1, len(pts) - 1):
+        px, py = pts[i]
+        d = math.hypot(px - ax, py - ay) if L < 1e-9 else abs((bx - ax) * (ay - py) - (ax - px) * (by - ay)) / L
+        if d > dmax: dmax, im = d, i
+    if dmax <= tol: return [pts[0], pts[-1]]
+    return _rdp(pts[:im + 1], tol)[:-1] + _rdp(pts[im:], tol)
+
+
 def _router_wege(S):
     """Zweigwege vom Router (VER-007, Opus 2026-12-01 Nachtrag 3): Datei G5_WEGE (Standard pm/verlegung/BT-710/wege_G.json, Lauf G = Freerouting auf Gerätelage S8) und board_G.json (Padlagen).
     Je Zweig k (Klemmenpaar na, nb) der kürzeste Linienzug im Netzgraphen von Pad na nach Pad nb als Liste (x, y); fehlt Datei oder Weg: Eintrag fehlt (Rückfall alter Planer).
@@ -682,7 +695,7 @@ def _zweige(ctx):
                     for i in range(1, len(pp) - 1):
                         d1 = pp[i] - pp[i - 1]; d1.normalize(); d2 = pp[i + 1] - pp[i]; d2.normalize()
                         ts[i] = R * math.tan(math.acos(max(-1.0, min(1.0, d1.dot(d2)))) / 2) if d1.dot(d2) < 1 - 1e-9 else 0.0
-                    return all((pp[i + 1] - pp[i]).Length >= ts[i] + ts[i + 1] - 0.5 for i in range(len(pp) - 1))
+                    return all((pp[i + 1] - pp[i]).Length >= ts[i] + ts[i + 1] + 0.01 for i in range(len(pp) - 1))
                 def kette(P, d, s_, ang, zc, seite, sm):
                     P1 = P + d * s_; dzv = zc - P1.z
                     ch = [P, P1] if abs(dzv) < 0.5 else [P, P1, P1 + d * (abs(dzv) / math.tan(math.radians(ang))) + V(0, 0, dzv)]
@@ -755,7 +768,7 @@ def _zweige(ctx):
                     if abg_: dirs_ = [V(math.cos(math.radians(a_)), math.sin(math.radians(a_)), 0.0) for a_ in range(0, 360, 45)]      # Abgriff: Hülse waagerecht, 8 Richtungen
                     cand_ = []; out_ = []
                     for u_ in dirs_:
-                        for so_ in (0.0, dd_, -dd_, 2 * dd_, -2 * dd_):
+                        for so_ in ((0.0, dd_, -dd_) if abg_ else (0.0, dd_, -dd_, 2 * dd_, -2 * dd_)):
                             L0_ = _lug(ctx, n_, idx_, u_, rc, so_)
                             if not abg_ and L0_['ende'].z - r < zf + 0.5: _dbg.setdefault((n_, so_), ('boden', 'huelse')); continue          # Kabel (Radius r) am Hülsenende nicht unter Boden + 0,5 mm
                             cand_.append((L0_["ende"].z + (R if abs(u_.z) > 0.99 else 2 * R), abs(so_), len(cand_), u_, so_, L0_))
@@ -797,32 +810,40 @@ def _zweige(ctx):
                                 if not ok_: break
                             if ok_:
                                 L_["u"] = u_; L_["flach"] = abg_; out_.append(L_)
-                                if len(out_) >= (16 if abg_ else 6): break
+                                if len(out_) >= (24 if abg_ else 6): break
                         if os.environ.get('G5_DBG'): print(f'DBG lug {n_} idx {idx_}: {len(out_)} Drehlagen ok; abgelehnt {[(k_[1], v_) for k_, v_ in _dbg.items() if k_[0] == n_][:8]}; ok u={[tuple(round(c_, 2) for c_ in l_["u"]) for l_ in out_]}', flush=True)
                         if out_: return out_
-                    raise SystemExit(f'Kabelschuh an {n_} (Lage {idx_}): keine kollisionsfreie Drehlage {[v for k_, v in _dbg.items() if k_[0] == n_][:7]}')
+                    (_zs0, _a0, _i0, u0_, so0_, L0_) = cand_[0]                    # keine kollisionsfreie Drehlage: erste Drehlage trotzdem verwenden (Autor 2026-12-01), Kollision erscheint in der Montage
+                    L0_["u"] = u0_; L0_["flach"] = abg_; L0_["offen"] = f"keine kollisionsfreie Drehlage {[v for k_, v in _dbg.items() if k_[0] == n_][:7]}"
+                    print(f"OFFEN Kabelschuh an {n_} (Lage {idx_}): {L0_['offen'][:200]}", flush=True)
+                    return [L0_]
                 LAs_ = lug_waehlen(na, ends[0][2], st[nb]["pos"]); LBs_ = lug_waehlen(nb, ends[1][2], st[na]["pos"])      # Ringkabelschuh gedreht (Opus 2026-12-01); bis 6 Drehlagen je Ende, alle Paarungen als Kandidaten (Biegeradius-Prüfung pfad_ok entscheidet)
+                LAs_ = [dict(L_, dp=dp_) for L_ in LAs_ for dp_ in ((5.0, R + 1.0, 2 * R) if L_.get('flach') else (None,))]; LBs_ = [dict(L_, dp=dp_) for L_ in LBs_ for dp_ in ((5.0, R + 1.0, 2 * R) if L_.get('flach') else (None,))]
                 for La in LAs_:
                   for Lb_ in LBs_:
                     A_, B_ = La["ende"], Lb_["ende"]; ua, ub = La["u"], Lb_["u"]
                     def zstart(E_, u_, fl_=False): return E_.z if fl_ else E_.z + (R if abs(u_.z) > 0.99 else 2 * R)       # Kabelebene: senkrecht ab Hülse + Bogen oben, waagerecht ab Hülse: Bogen unten + Bogen oben
-                    zmin_ = max(zstart(A_, ua, La.get('flach')), zstart(B_, ub, Lb_.get('flach'))); defizit = zmin_ + r + 1.0 - zw      # > 0: Höhe unter dem Deckel reicht nicht
+                    zmin_ = max(zstart(A_, ua, bool(La.get('dp'))), zstart(B_, ub, bool(Lb_.get('dp')))); defizit = zmin_ + r + 1.0 - zw      # > 0: Höhe unter dem Deckel reicht nicht
                     def kette_(E_, u_, zc_, fl_=False):
                         if fl_:                                                     # Abgriff: Hülse waagerecht, Kabel bleibt flach auf Höhe des Hülsenendes oder steigt erst nach Bogen um >= 2R
-                            P1_ = E_ + u_ * (R + 1.0)
+                            P1_ = E_ + u_ * float(fl_)                              # gerades Stück 5 mm oder R+1 (zwei Varianten je Drehlage); die Bogenprüfung pfad_ok verlangt, dass es für den ersten Bogen reicht
                             if zc_ - E_.z < 2 * R: return [E_, P1_]            # bis 2R Höhenunterschied: flach ab P1, der Anstieg erfolgt auf dem schrägen Teilstück zum nächsten Wegpunkt (Bogenprüfung pfad_ok entscheidet)
                             return [E_, P1_, V(P1_.x, P1_.y, zc_)]
                         if abs(u_.z) > 0.99: return [E_, V(E_.x, E_.y, zc_)]
                         P1_ = E_ + u_ * (R + 1.0); return [E_, P1_, V(P1_.x, P1_.y, zc_)]
-                    for dz_c in sorted(set(list(range(0, 200, 5)) + ([1, 2, 3, 4] if (La.get('flach') or Lb_.get('flach')) else []))):
+                    for dz_c in sorted(set(list(range(0, 200, 5)) + ([1, 2, 3, 4] if (La.get('dp') or Lb_.get('dp')) else []))):
                         zc = zmin_ + dz_c
                         if zc + r > zw_p - 1.0: break
-                        ca_, cb_ = kette_(A_, ua, zc, La.get('flach')), kette_(B_, ub, zc, Lb_.get('flach'))
+                        ca_, cb_ = kette_(A_, ua, zc, La.get('dp')), kette_(B_, ub, zc, Lb_.get('dp'))
                         if ca_ is None or cb_ is None: continue
                         quellen_ = []
-                        if k in RW: quellen_.append((0.0, RW[k]))                      # Router-Weg (Nachtrag 3) zuerst, Planer nur als Rückfall
+                        if k in RW:                                                    # Router-Weg = Korridor (Opus 2026-12-01): Ramer-Douglas-Peucker, Toleranz 2..12 mm in 2-mm-Stufen, je Stufe ein Kandidat
+                            gesehen_ = []
+                            for tol_ in range(2, 13, 2):
+                                wr_ = _rdp(RW[k], float(tol_))
+                                if wr_ not in gesehen_: gesehen_.append(wr_); quellen_.append((tol_ * 1e4, wr_))
                         w_ = plane(ca_[-1], cb_[-1], zc)
-                        if w_ is not None: quellen_.append((1e6, w_))
+                        if w_ is not None: quellen_.append((1e6, w_))                    # alter Planer nur als Rückfall
                         for (rang_, wq_) in quellen_:
                             inner_ = [(x_, y_) for (x_, y_) in wq_[1:-1]]
                             def voll_(inner):
@@ -836,14 +857,31 @@ def _zweige(ctx):
                                     else: i_ += 1
                                 return pp_
                             pp = voll_(inner_)
-                            for _ in range(30):                                           # Router-Weg: zu kurzes Teilstück (Bogen passt nicht) durch Weglassen eines Wegpunkts auflösen (nur Wegpunkte des Routers, nie Kabelschuh-Steigung)
-                                if rang_ > 0 or not inner_ or pfad_ok(pp): break
-                                cand_i = [j_ for j_ in range(len(inner_)) if len(inner_) > 0]
-                                def seglen_(j_):
-                                    q = V(inner_[j_][0], inner_[j_][1], zc); prev = V(*inner_[j_ - 1], zc) if j_ > 0 else ca_[-1]; nxt = V(*inner_[j_ + 1], zc) if j_ + 1 < len(inner_) else cb_[-1]
-                                    return min((q - prev).Length, (nxt - q).Length)
-                                j_ = min(cand_i, key=seglen_); del inner_[j_]; pp = voll_(inner_)
-                            if os.environ.get('G5_DBG') and (len(pp) < 2 or not pfad_ok(pp)) and dz_c == 0: print(f'DBG Zweig {k + 1} pfad_ok falsch rang={rang_} zc={zc - zf:.1f} ua={tuple(round(c_, 2) for c_ in ua)} ub={tuple(round(c_, 2) for c_ in ub)} R={R:.0f} seg=' + str([round((pp[i_ + 1] - pp[i_]).Length) for i_ in range(len(pp) - 1)]), flush=True)
+                            if rang_ < 1e6:                                               # Router-Korridor: Ecken benachbarter zu kurzer Teilstücke zu einer zusammenfassen (Schnittpunkt der Nachbarsegmente)
+                                H_ = [(ca_[-1].x, ca_[-1].y)] + inner_ + [(cb_[-1].x, cb_[-1].y)]
+                                for _ in range(40):
+                                    if len(pp) < 2 or pfad_ok(pp): break
+                                    ts_ = [0.0] * len(pp)
+                                    for i_ in range(1, len(pp) - 1):
+                                        d1_ = pp[i_] - pp[i_ - 1]; d1_.normalize(); d2_ = pp[i_ + 1] - pp[i_]; d2_.normalize()
+                                        ts_[i_] = R * math.tan(math.acos(max(-1.0, min(1.0, d1_.dot(d2_)))) / 2) if d1_.dot(d2_) < 1 - 1e-9 else 0.0
+                                    bad_ = next((i_ for i_ in range(len(pp) - 1) if (pp[i_ + 1] - pp[i_]).Length < ts_[i_] + ts_[i_ + 1] + 0.01), None)
+                                    if bad_ is None: break
+                                    def jin(Pt):
+                                        return next((j_ for j_ in range(1, len(H_) - 1) if math.hypot(H_[j_][0] - Pt.x, H_[j_][1] - Pt.y) < 0.6 and abs(Pt.z - zc) < 0.6), None)
+                                    ja_, jb_ = jin(pp[bad_]), jin(pp[bad_ + 1])
+                                    if ja_ is not None and jb_ is not None and jb_ == ja_ + 1:      # beide Ecken Router-Wegpunkte: zusammenfassen
+                                        P0_, P1_, P2_, P3_ = H_[ja_ - 1], H_[ja_], H_[jb_], H_[jb_ + 1]
+                                        d1x, d1y = P1_[0] - P0_[0], P1_[1] - P0_[1]; d2x, d2y = P3_[0] - P2_[0], P3_[1] - P2_[1]; den_ = d1x * d2y - d1y * d2x
+                                        if abs(den_) > 1e-6:
+                                            tt_ = ((P2_[0] - P0_[0]) * d2y - (P2_[1] - P0_[1]) * d2x) / den_
+                                            X_ = (P0_[0] + tt_ * d1x, P0_[1] + tt_ * d1y)
+                                            if math.dist(X_, P1_) < 4 * math.dist(P1_, P2_) + 60: H_[ja_:jb_ + 1] = [X_]; inner_ = H_[1:-1]; pp = voll_(inner_); continue
+                                        del H_[ja_]; inner_ = H_[1:-1]; pp = voll_(inner_); continue
+                                    jj_ = ja_ if ja_ is not None else jb_
+                                    if jj_ is None: break                                  # Teilstück zwischen festen Kabelschuh-Punkten: nicht lösbar
+                                    del H_[jj_]; inner_ = H_[1:-1]; pp = voll_(inner_)
+                            if os.environ.get('G5_DBG') and (len(pp) < 2 or not pfad_ok(pp)) and (dz_c in (0, 10, 20, 30) and abs(ub.y + 1) < 0.01): print(f'DBG Zweig {k + 1} pfad_ok falsch rang={rang_} zc={zc - zf:.1f} ua={tuple(round(c_, 2) for c_ in ua)} ub={tuple(round(c_, 2) for c_ in ub)} R={R:.0f} seg=' + str([round((pp[i_ + 1] - pp[i_]).Length) for i_ in range(len(pp) - 1)]) + ' ts=' + str([round(R * math.tan(math.acos(max(-1.0, min(1.0, (lambda a__, b__: (a__.normalize(), b__.normalize(), a__.dot(b__))[2])(pp[i_] - pp[i_ - 1], pp[i_ + 1] - pp[i_])))) / 2)) for i_ in range(1, len(pp) - 1)]), flush=True)
                             if len(pp) < 2 or not pfad_ok(pp): continue
                             kandidaten.append((rang_ + sum((pp[i] - pp[i - 1]).Length for i in range(1, len(pp))), pp, ua, ub, La, Lb_, 90.0, 0.0, 0.0, zc))
                 kandidaten.sort(key=lambda c: c[0]); gr = {}
@@ -859,6 +897,12 @@ def _zweige(ctx):
                         continue
                     koll = False
                     for nm, ob in fremd:
+                        if nm.startswith("schiene:") and (("minus" in nm) != ("minus" in na + nb)):       # blanke Schiene anderen Potentials: >= 10 mm (Opus 2026-12-01)
+                            bo_ = ob.BoundBox
+                            if not (bb.XMin > bo_.XMax + 10 or bo_.XMin > bb.XMax + 10 or bb.YMin > bo_.YMax + 10 or bo_.YMin > bb.YMax + 10 or bb.ZMin > bo_.ZMax + 10 or bo_.ZMin > bb.ZMax + 10):
+                                try: dmin_ = sol.distToShape(ob)[0]
+                                except Exception: dmin_ = 0.0
+                                if dmin_ < 10.0: koll = True; gr[nm + "<10"] = gr.get(nm + "<10", 0) + 1; break
                         if nm in eigene or not bb.intersect(ob.BoundBox): continue
                         try: v = sol.common(ob).Volume
                         except Exception: v = 1.0
@@ -869,10 +913,23 @@ def _zweige(ctx):
                             break
                     if koll: continue
                     best = (L_poly, pp, ua, ub, La, Lb_, ang, sa, sb, zc, sol, Ln, ger); break
-                if best is None: raise SystemExit(f"Zweig {k + 1} {na} → {nb}: Höhendefizit {max(defizit, 0.0):.1f} mm (Kabelebene {zmin_ - zf:.1f} mm über Boden + Bogen, innen {zw - zf:.1f} mm); Gründe {gr} zw={zw - zf:.1f} kein kollisionsfreier Kabelweg gefunden ({versuche} Versuche) → Abbruch (c)/(b), melden")
+                if best is None:                                              # Autor 2026-12-01: "ziehe es einmal durch": beste Variante (kürzester Kandidat mit gültigem Rohrzug, Durchdringung wird gezählt), sonst Direktlinie; Körper heißt ..._OFFEN
+                    grund_ = f"Höhendefizit {max(defizit, 0.0):.1f} mm, Gründe {gr}, {versuche} Versuche"
+                    fb_ = None
+                    for (L_poly, pp, ua, ub, La, Lb_, ang, sa, sb, zc) in kandidaten:
+                        try: sol, Ln, ger = _rohr_pfad([(q_.x, q_.y, q_.z) for q_ in pp], R, r)
+                        except Exception: continue
+                        fb_ = (L_poly, pp, ua, ub, La, Lb_, ang, sa, sb, zc, sol, Ln, ger); break
+                    if fb_ is None:
+                        La = LAs_[0]; Lb_ = LBs_[0]; ua, ub = La["u"], Lb_["u"]; zc = max(La["ende"].z, Lb_["ende"].z); pp = [La["ende"], Lb_["ende"]]
+                        dvec = pp[1] - pp[0]; Ln = dvec.Length; dn = V(dvec.x, dvec.y, dvec.z); dn.normalize()
+                        sol = Part.makeCylinder(r, Ln, pp[0], dn); ger = [(pp[0], pp[1])]; fb_ = (Ln, pp, ua, ub, La, Lb_, 90.0, 0.0, 0.0, zc, sol, Ln, ger); grund_ += " (Direktlinie)"
+                    best = fb_; offen_grund = grund_
+                    print(f"OFFEN Zweig {k + 1} {na} -> {nb}: {grund_[:300]}", flush=True)
+                else: offen_grund = None
                 L_poly, pp, ua, ub, La, Lb_, ang, sa, sb, zc, sol, Ln, ger = best
                 print(f'ZWEIG {k + 1} {na}>{nb} quelle={"router" if L_poly < 1e6 else "planer"} zc={zc - zf:.1f} mm ueber Boden, Oberkante Kabel={zc + r - zf:.1f}, innen={zw - zf:.1f}, Defizit={max(0.0, zc + r + 1.0 - zw):.1f} mm, Laenge={Ln:.0f}', flush=True)
-                res_k = dict(pp=pp, name=f"HV_Zweig_{k + 1}_{na}__{nb}", art=art, shape=sol, L=Ln, gerade=ger, d=D, q=q, r=r, rc=rc, ende_a=La["ende"], ende_b=Lb_["ende"], dir_a=La["dir"], dir_b=Lb_["dir"],
+                res_k = dict(pp=pp, name=f"HV_Zweig_{k + 1}_{na}__{nb}" + ("_OFFEN" if offen_grund else ""), offen=offen_grund, art=art, shape=sol, L=Ln, gerade=ger, d=D, q=q, r=r, rc=rc, ende_a=La["ende"], ende_b=Lb_["ende"], dir_a=La["dir"], dir_b=Lb_["dir"],
                              lugs=[(f"A_{na}", La["palme"], La["barrel"]), (f"B_{nb}", Lb_["palme"], Lb_["barrel"])], zc=zc, winkel=ang, sa=sa, sb=sb, versuche=versuche, bogen=R, na=na, nb=nb,
                              ua=(ua.x, ua.y, ua.z), ub=(ub.x, ub.y, ub.z))
                 gelegt.append(res_k); res.append(res_k)

@@ -4,7 +4,7 @@ Wählt die Lage je Abgriff automatisch: auf einem geraden Schienenstück, Abstan
 Raster 5 mm, nächstgelegene freie Stelle zum Schwerpunkt der Zweig-Partner. Aufruf: python3 abgriff.py [S9.json] -> anordnung_S10.json"""
 import json, math, sys, copy
 H = __import__("pathlib").Path(__file__).resolve().parent
-ABST = 25.0; RASTER = 5.0
+ABST = 25.0; RASTER = 5.0; PARTNER = 100.0      # PARTNER: Mindestabstand zum nächsten Zweig-Partner (Hülse 38 mm + Bogen R + Bogen R + Reserve; Ergebnis der Montagemessungen m24-m31)
 S = json.load(open(H / (sys.argv[1] if len(sys.argv) > 1 else "anordnung_S9.json")))
 B = json.load(open(H.parents[2] / "verlegung/BT-710/board_G.json"))["klemmen"]      # Padlagen (Welt, Boxecke = 0,0) aus dem Router-Lauf; Partner und Gerätebolzen
 ABG = {"Abgriff_plus": dict(schiene=3, partner=["Vorladewiderstand.b", "Schmelzsicherung.a"], ersetzt="Hauptschuetz_plus.b"),
@@ -22,6 +22,7 @@ for n, c in ABG.items():
             if s < ABST - 1e-9 or s > L - ABST + 1e-9: continue
             x = P[0] + (Q[0] - P[0]) * s / L; y = P[1] + (Q[1] - P[1]) * s / L
             if any(math.dist((x, y), pb) < ABST for kn, pb in B.items() if not kn.startswith("HV_ein") and kn != "HV40.plus" and kn != "HV40.minus" and kn != "HV250.plus" and kn != "HV250.minus"): continue
+            if min(math.dist((x, y), B[q]) for q in c["partner"]) < PARTNER: continue
             cand.append((math.dist((x, y), (cx, cy)), round(x, 2), round(y, 2), i + 1))
     cand.sort(); print(n, "Kandidaten", len(cand), "gewählt", cand[0])
     out["abgriffe"][n] = dict(schiene=c["schiene"], mitte_mm=[cand[0][1], cand[0][2]], ersetzt=c["ersetzt"], partner=c["partner"], kandidaten=[[x, y] for _, x, y, _ in cand[:12]])

@@ -1,7 +1,7 @@
 {
     "$schema": "https://schemas.kicad.org/drc.v1.json",
     "coordinate_units": "mm",
-    "date": "2026-12-01T12:51:25",
+    "date": "2026-12-01T13:22:59",
     "ignored_checks": [
         {
             "description": "Footprint has no courtyard defined",
@@ -82,29 +82,6 @@
     ],
     "violations": [
         {
-            "description": "Freiraum-Verstoß (Netzklasse \"ZWEIG40\" Freiraum 10,0000 mm; tatsächlich 5,0300 mm)",
-            "items": [
-                {
-                    "description": "Pad a_K2 [K2] von Vorladewiderstand auf B.Cu",
-                    "pos": {
-                        "x": 190.515,
-                        "y": 114.98
-                    },
-                    "uuid": "014b2f4b-1fcc-46eb-b2b1-7bc95cf94acb"
-                },
-                {
-                    "description": "Pad b_K3 [K3] von Vorladewiderstand auf B.Cu",
-                    "pos": {
-                        "x": 169.485,
-                        "y": 114.98
-                    },
-                    "uuid": "332f66ab-7c17-4163-8427-bad64033a5ea"
-                }
-            ],
-            "severity": "error",
-            "type": "clearance"
-        },
-        {
             "description": "Freiraum-Verstoß (Netzklasse \"ZWEIG40\" Freiraum 10,0000 mm; tatsächlich 4,3000 mm)",
             "items": [
                 {
@@ -122,6 +99,29 @@
                         "y": 60.55
                     },
                     "uuid": "7da64aed-e205-4af4-a308-3cdffba5e424"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Freiraum-Verstoß (Netzklasse \"ZWEIG40\" Freiraum 10,0000 mm; tatsächlich 5,0300 mm)",
+            "items": [
+                {
+                    "description": "Pad a_K2 [K2] von Vorladewiderstand auf B.Cu",
+                    "pos": {
+                        "x": 190.515,
+                        "y": 114.98
+                    },
+                    "uuid": "014b2f4b-1fcc-46eb-b2b1-7bc95cf94acb"
+                },
+                {
+                    "description": "Pad b_K3 [K3] von Vorladewiderstand auf B.Cu",
+                    "pos": {
+                        "x": 169.485,
+                        "y": 114.98
+                    },
+                    "uuid": "332f66ab-7c17-4163-8427-bad64033a5ea"
                 }
             ],
             "severity": "error",

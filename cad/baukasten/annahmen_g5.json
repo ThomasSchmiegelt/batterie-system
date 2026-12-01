@@ -815,5 +815,11 @@
   "einheit": "mm",
   "herkunft": "Opus-Vorgabe 2026-12-01 (Abgriffbolzen >= 25 mm von Biegungen und Gerätebolzen)",
   "status": "vorgeschlagen (Sonnet, Stellgröße nach Opus-Vorgabe)"
+ },
+ "A_g7_abgriff_partnerabstand_mm": {
+  "wert": 100.0,
+  "einheit": "mm",
+  "herkunft": "Annahme ENT-216 (Sonnet 2026-12-01 aus Montagemessungen m24-m31, Opus prüft): Abgriffbolzen mindestens 100 mm vom nächsten Zweig-Partner, damit Hülse (38 mm) und zwei Bögen R=5xD (30 mm) davor und dahinter Platz haben",
+  "status": "vorgeschlagen (Sonnet, Stellgröße, Opus-Prüfung offen)"
  }
 }

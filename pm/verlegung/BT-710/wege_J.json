@@ -4,7 +4,7 @@
   "lauf": "J",
   "b_haupt_mm": 25.0,
   "verlegt_haupt": 4,
-  "verlegt_zweig": 5,
+  "verlegt_zweig": 3,
   "vias": 0,
   "haupt_laenge_mm": 443.2,
   "zweig_laenge_mm": 1057.8,
@@ -15,7 +15,7 @@
   },
   "drc_summe": 4,
   "drc_unverbunden": 2,
-  "rechenzeit_s": 4
+  "rechenzeit_s": null
  },
  "verbindungen": {
   "H1": {
@@ -316,7 +316,7 @@
     "Abgriff_plus",
     "Schmelzsicherung.a"
    ],
-   "verlegt": true,
+   "verlegt": false,
    "breite_mm": 6.0,
    "laenge_mm": 163.7,
    "knicke": 2,
@@ -464,7 +464,7 @@
     "Abgriff_minus",
     "HV40.minus"
    ],
-   "verlegt": true,
+   "verlegt": false,
    "breite_mm": 4.0,
    "laenge_mm": 83.3,
    "knicke": 1,
