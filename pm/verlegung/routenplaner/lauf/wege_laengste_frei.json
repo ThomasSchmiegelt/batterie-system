@@ -1,0 +1,1291 @@
+{
+ "reihenfolge": [
+  5,
+  1,
+  4,
+  2,
+  3,
+  6
+ ],
+ "variante": "laengste",
+ "voxel_mm": 2.0,
+ "felder_s": 0.69,
+ "kabel": {
+  "5": {
+   "ok": false,
+   "versuche": [
+    {
+     "it": 0,
+     "rand": 0,
+     "ecken": 3,
+     "fehler": [
+      "Segment 0 8.0 < 38.3",
+      "Segment 3 8.0 < 30.8"
+     ],
+     "s": 1.72,
+     "expandiert": 172130
+    },
+    {
+     "it": 0,
+     "rand": 2,
+     "ecken": 3,
+     "fehler": [
+      "Segment 0 8.0 < 14.4",
+      "Segment 1 14.9 < 34.8"
+     ],
+     "s": 1.57,
+     "expandiert": 166254
+    },
+    {
+     "it": 0,
+     "rand": 4,
+     "grund": "kein Weg",
+     "expandiert": 106960,
+     "s": 0.56
+    },
+    {
+     "it": 0,
+     "rand": 6,
+     "grund": "kein Weg",
+     "expandiert": 688,
+     "s": 0.1
+    },
+    {
+     "it": 0,
+     "rand": 9,
+     "grund": "kein Weg",
+     "expandiert": 688,
+     "s": 0.1
+    },
+    {
+     "it": 0,
+     "rand": 12,
+     "grund": "kein Weg",
+     "expandiert": 688,
+     "s": 0.1
+    },
+    {
+     "it": 1,
+     "rand": 0,
+     "ecken": 3,
+     "fehler": [
+      "Segment 0 22.4 < 37.5"
+     ],
+     "s": 2.88,
+     "expandiert": 290351
+    },
+    {
+     "it": 1,
+     "rand": 2,
+     "ecken": 4,
+     "fehler": [
+      "Segment 0 22.4 < 38.9"
+     ],
+     "s": 2.68,
+     "expandiert": 276824
+    },
+    {
+     "it": 1,
+     "rand": 4,
+     "grund": "kein Weg",
+     "expandiert": 105632,
+     "s": 0.54
+    },
+    {
+     "it": 1,
+     "rand": 6,
+     "grund": "kein Weg",
+     "expandiert": 841,
+     "s": 0.09
+    },
+    {
+     "it": 1,
+     "rand": 9,
+     "grund": "kein Weg",
+     "expandiert": 841,
+     "s": 0.09
+    },
+    {
+     "it": 1,
+     "rand": 12,
+     "grund": "kein Weg",
+     "expandiert": 841,
+     "s": 0.08
+    },
+    {
+     "it": 2,
+     "rand": 0,
+     "ecken": 2,
+     "fehler": [],
+     "s": 3.09,
+     "expandiert": 306158,
+     "S_min_verrundet": -2.89
+    },
+    {
+     "it": 2,
+     "rand": 2,
+     "grund": "kein Weg",
+     "expandiert": 1152,
+     "s": 0.09
+    },
+    {
+     "it": 2,
+     "rand": 4,
+     "grund": "kein Weg",
+     "expandiert": 316,
+     "s": 0.09
+    },
+    {
+     "it": 2,
+     "rand": 6,
+     "grund": "kein Weg",
+     "expandiert": 274,
+     "s": 0.09
+    },
+    {
+     "it": 2,
+     "rand": 9,
+     "grund": "kein Weg",
+     "expandiert": 274,
+     "s": 0.09
+    },
+    {
+     "it": 2,
+     "rand": 12,
+     "grund": "kein Weg",
+     "expandiert": 274,
+     "s": 0.09
+    },
+    {
+     "it": 3,
+     "rand": 0,
+     "ecken": 2,
+     "fehler": [],
+     "s": 2.35,
+     "expandiert": 238440,
+     "S_min_verrundet": -3.38
+    },
+    {
+     "it": 3,
+     "rand": 2,
+     "grund": "kein Weg",
+     "expandiert": 1084,
+     "s": 0.09
+    },
+    {
+     "it": 3,
+     "rand": 4,
+     "grund": "kein Weg",
+     "expandiert": 272,
+     "s": 0.08
+    },
+    {
+     "it": 3,
+     "rand": 6,
+     "grund": "kein Weg",
+     "expandiert": 272,
+     "s": 0.08
+    },
+    {
+     "it": 3,
+     "rand": 9,
+     "grund": "kein Weg",
+     "expandiert": 272,
+     "s": 0.08
+    },
+    {
+     "it": 3,
+     "rand": 12,
+     "grund": "kein Weg",
+     "expandiert": 272,
+     "s": 0.08
+    }
+   ],
+   "grund": "keine g\u00fcltige verrundete Bahn",
+   "sekunden": 18.07,
+   "huelsenrichtung_geaendert": [],
+   "potential": "plus",
+   "luftlinie_mm": 375.6
+  },
+  "1": {
+   "ok": true,
+   "rand": 0,
+   "poly": [
+    [
+     1905.125,
+     651.5499999999998,
+     185.0
+    ],
+    [
+     1905.125,
+     651.5499999999998,
+     221.31602938803707
+    ],
+    [
+     1845.0,
+     650.75,
+     221.0
+    ],
+    [
+     1718.0,
+     601.25,
+     210.0930488571258
+    ],
+    [
+     1718.0,
+     601.25,
+     178.99999999999997
+    ]
+   ],
+   "D": 6.0,
+   "R": 30.0,
+   "versuche": [
+    {
+     "it": 0,
+     "rand": 0,
+     "ecken": 2,
+     "fehler": [
+      "Segment 0 6.0 < 30.9",
+      "Segment 2 6.0 < 29.1"
+     ],
+     "s": 0.34,
+     "expandiert": 34389
+    },
+    {
+     "it": 0,
+     "rand": 2,
+     "ecken": 2,
+     "fehler": [
+      "Segment 0 6.0 < 30.9",
+      "Segment 2 6.0 < 29.1"
+     ],
+     "s": 0.35,
+     "expandiert": 34389
+    },
+    {
+     "it": 0,
+     "rand": 4,
+     "ecken": 2,
+     "fehler": [
+      "Segment 0 6.0 < 30.9",
+      "Segment 2 6.0 < 29.1"
+     ],
+     "s": 0.34,
+     "expandiert": 34385
+    },
+    {
+     "it": 0,
+     "rand": 6,
+     "ecken": 2,
+     "fehler": [
+      "Segment 0 6.0 < 30.9",
+      "Segment 2 6.0 < 29.1"
+     ],
+     "s": 0.34,
+     "expandiert": 34354
+    },
+    {
+     "it": 0,
+     "rand": 9,
+     "ecken": 2,
+     "fehler": [
+      "Segment 0 6.0 < 30.9",
+      "Segment 2 6.0 < 29.1"
+     ],
+     "s": 0.34,
+     "expandiert": 34122
+    },
+    {
+     "it": 0,
+     "rand": 12,
+     "ecken": 3,
+     "fehler": [
+      "Segment 0 6.0 < 30.6",
+      "Segment 2 2.7 < 28.5"
+     ],
+     "s": 0.33,
+     "expandiert": 33455
+    },
+    {
+     "it": 1,
+     "rand": 0,
+     "ecken": 3,
+     "fehler": [
+      "Segment 3 17.5 < 25.1"
+     ],
+     "s": 0.32,
+     "expandiert": 31019
+    },
+    {
+     "it": 1,
+     "rand": 2,
+     "ecken": 3,
+     "fehler": [
+      "Segment 3 17.5 < 25.1"
+     ],
+     "s": 0.31,
+     "expandiert": 30876
+    },
+    {
+     "it": 1,
+     "rand": 4,
+     "ecken": 3,
+     "fehler": [
+      "Segment 3 17.5 < 25.1"
+     ],
+     "s": 0.31,
+     "expandiert": 30460
+    },
+    {
+     "it": 1,
+     "rand": 6,
+     "ecken": 3,
+     "fehler": [
+      "Segment 3 17.5 < 25.1"
+     ],
+     "s": 0.3,
+     "expandiert": 29728
+    },
+    {
+     "it": 1,
+     "rand": 9,
+     "ecken": 3,
+     "fehler": [
+      "Segment 3 17.5 < 25.1"
+     ],
+     "s": 0.26,
+     "expandiert": 27266
+    },
+    {
+     "it": 1,
+     "rand": 12,
+     "ecken": 3,
+     "fehler": [
+      "Segment 3 17.5 < 25.1"
+     ],
+     "s": 0.29,
+     "expandiert": 25492
+    },
+    {
+     "it": 2,
+     "rand": 0,
+     "ecken": 3,
+     "fehler": [],
+     "s": 0.26,
+     "expandiert": 20703,
+     "S_min_verrundet": -1.0
+    }
+   ],
+   "stub": [
+    36.31602938803705,
+    31.093048857125847
+   ],
+   "pfad_zellen": 95,
+   "d0": [
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "d1": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "sekunden": 5.0,
+   "huelsenrichtung_geaendert": [],
+   "laenge_mm": 264.3,
+   "laenge_verrundet_mm": 240.5,
+   "S_min_mm_roh": null,
+   "potential": "plus",
+   "luftlinie_mm": 193.9
+  },
+  "4": {
+   "ok": false,
+   "versuche": [
+    {
+     "it": 0,
+     "rand": 0,
+     "ecken": 5,
+     "fehler": [
+      "Segment 0 8.0 < 40.0",
+      "Segment 4 34.6 < 36.7"
+     ],
+     "s": 0.52,
+     "expandiert": 55475
+    },
+    {
+     "it": 0,
+     "rand": 2,
+     "ecken": 5,
+     "fehler": [
+      "Segment 0 8.0 < 30.7",
+      "Segment 1 31.1 < 48.6"
+     ],
+     "s": 0.51,
+     "expandiert": 55432
+    },
+    {
+     "it": 0,
+     "rand": 4,
+     "ecken": 6,
+     "fehler": [
+      "Segment 0 8.0 < 21.4",
+      "Segment 1 14.4 < 36.1"
+     ],
+     "s": 0.5,
+     "expandiert": 53244
+    },
+    {
+     "it": 0,
+     "rand": 6,
+     "grund": "kein Weg",
+     "expandiert": 648,
+     "s": 0.08
+    },
+    {
+     "it": 0,
+     "rand": 9,
+     "grund": "kein Weg",
+     "expandiert": 648,
+     "s": 0.08
+    },
+    {
+     "it": 0,
+     "rand": 12,
+     "grund": "kein Weg",
+     "expandiert": 648,
+     "s": 0.08
+    },
+    {
+     "it": 1,
+     "rand": 0,
+     "ecken": 5,
+     "fehler": [
+      "Segment 0 29.4 < 40.7",
+      "Segment 2 8.2 < 28.0"
+     ],
+     "s": 0.5,
+     "expandiert": 52738
+    },
+    {
+     "it": 1,
+     "rand": 2,
+     "ecken": 6,
+     "fehler": [
+      "Segment 0 29.4 < 40.8",
+      "Segment 2 14.3 < 30.9"
+     ],
+     "s": 0.49,
+     "expandiert": 51199
+    },
+    {
+     "it": 1,
+     "rand": 4,
+     "grund": "kein Weg",
+     "expandiert": 911,
+     "s": 0.08
+    },
+    {
+     "it": 1,
+     "rand": 6,
+     "grund": "kein Weg",
+     "expandiert": 911,
+     "s": 0.08
+    },
+    {
+     "it": 1,
+     "rand": 9,
+     "grund": "kein Weg",
+     "expandiert": 911,
+     "s": 0.08
+    },
+    {
+     "it": 1,
+     "rand": 12,
+     "grund": "kein Weg",
+     "expandiert": 911,
+     "s": 0.08
+    },
+    {
+     "it": 2,
+     "rand": 0,
+     "ecken": 4,
+     "fehler": [],
+     "s": 0.44,
+     "expandiert": 47427,
+     "S_min_verrundet": -3.41
+    },
+    {
+     "it": 2,
+     "rand": 2,
+     "ecken": 5,
+     "fehler": [
+      "Segment 2 21.4 < 30.9"
+     ],
+     "s": 0.43,
+     "expandiert": 45866
+    },
+    {
+     "it": 2,
+     "rand": 4,
+     "grund": "kein Weg",
+     "expandiert": 268,
+     "s": 0.08
+    },
+    {
+     "it": 2,
+     "rand": 6,
+     "grund": "kein Weg",
+     "expandiert": 268,
+     "s": 0.08
+    },
+    {
+     "it": 2,
+     "rand": 9,
+     "grund": "kein Weg",
+     "expandiert": 268,
+     "s": 0.08
+    },
+    {
+     "it": 2,
+     "rand": 12,
+     "grund": "kein Weg",
+     "expandiert": 268,
+     "s": 0.08
+    },
+    {
+     "it": 3,
+     "rand": 0,
+     "ecken": 4,
+     "fehler": [],
+     "s": 0.46,
+     "expandiert": 49265,
+     "S_min_verrundet": -3.4
+    },
+    {
+     "it": 3,
+     "rand": 2,
+     "ecken": 5,
+     "fehler": [
+      "Segment 2 21.4 < 31.0"
+     ],
+     "s": 0.48,
+     "expandiert": 47668
+    },
+    {
+     "it": 3,
+     "rand": 4,
+     "grund": "kein Weg",
+     "expandiert": 260,
+     "s": 0.08
+    },
+    {
+     "it": 3,
+     "rand": 6,
+     "grund": "kein Weg",
+     "expandiert": 260,
+     "s": 0.08
+    },
+    {
+     "it": 3,
+     "rand": 9,
+     "grund": "kein Weg",
+     "expandiert": 260,
+     "s": 0.08
+    },
+    {
+     "it": 3,
+     "rand": 12,
+     "grund": "kein Weg",
+     "expandiert": 260,
+     "s": 0.08
+    },
+    {
+     "it": 4,
+     "rand": 0,
+     "ecken": 4,
+     "fehler": [],
+     "s": 0.46,
+     "expandiert": 50952,
+     "S_min_verrundet": -2.34
+    },
+    {
+     "it": 4,
+     "rand": 2,
+     "ecken": 6,
+     "fehler": [
+      "Segment 2 21.4 < 31.0",
+      "Segment 5 4.3 < 38.8"
+     ],
+     "s": 0.46,
+     "expandiert": 49295
+    },
+    {
+     "it": 4,
+     "rand": 4,
+     "grund": "kein Weg",
+     "expandiert": 252,
+     "s": 0.08
+    },
+    {
+     "it": 4,
+     "rand": 6,
+     "grund": "kein Weg",
+     "expandiert": 252,
+     "s": 0.08
+    },
+    {
+     "it": 4,
+     "rand": 9,
+     "grund": "kein Weg",
+     "expandiert": 252,
+     "s": 0.08
+    },
+    {
+     "it": 4,
+     "rand": 12,
+     "grund": "kein Weg",
+     "expandiert": 252,
+     "s": 0.08
+    },
+    {
+     "it": 5,
+     "rand": 0,
+     "ecken": 4,
+     "fehler": [],
+     "s": 0.45,
+     "expandiert": 49255,
+     "S_min_verrundet": -2.97
+    },
+    {
+     "it": 5,
+     "rand": 2,
+     "ecken": 5,
+     "fehler": [
+      "Segment 2 21.4 < 31.1"
+     ],
+     "s": 0.46,
+     "expandiert": 47665
+    },
+    {
+     "it": 5,
+     "rand": 4,
+     "grund": "kein Weg",
+     "expandiert": 252,
+     "s": 0.09
+    },
+    {
+     "it": 5,
+     "rand": 6,
+     "grund": "kein Weg",
+     "expandiert": 252,
+     "s": 0.08
+    },
+    {
+     "it": 5,
+     "rand": 9,
+     "grund": "kein Weg",
+     "expandiert": 252,
+     "s": 0.08
+    },
+    {
+     "it": 5,
+     "rand": 12,
+     "grund": "kein Weg",
+     "expandiert": 252,
+     "s": 0.08
+    },
+    {
+     "it": 6,
+     "rand": 0,
+     "ecken": 4,
+     "fehler": [],
+     "s": 0.47,
+     "expandiert": 48988,
+     "S_min_verrundet": -2.88
+    },
+    {
+     "it": 6,
+     "rand": 2,
+     "ecken": 6,
+     "fehler": [
+      "Segment 2 21.4 < 31.1",
+      "Segment 5 2.3 < 44.2"
+     ],
+     "s": 0.45,
+     "expandiert": 47393
+    },
+    {
+     "it": 6,
+     "rand": 4,
+     "grund": "kein Weg",
+     "expandiert": 252,
+     "s": 0.09
+    },
+    {
+     "it": 6,
+     "rand": 6,
+     "grund": "kein Weg",
+     "expandiert": 252,
+     "s": 0.09
+    },
+    {
+     "it": 6,
+     "rand": 9,
+     "grund": "kein Weg",
+     "expandiert": 252,
+     "s": 0.09
+    },
+    {
+     "it": 6,
+     "rand": 12,
+     "grund": "kein Weg",
+     "expandiert": 252,
+     "s": 0.09
+    },
+    {
+     "it": 7,
+     "rand": 0,
+     "ecken": 5,
+     "fehler": [
+      "Segment 4 4.4 < 37.9"
+     ],
+     "s": 0.59,
+     "expandiert": 65282
+    },
+    {
+     "it": 7,
+     "rand": 2,
+     "ecken": 5,
+     "fehler": [
+      "Segment 2 21.4 < 32.3",
+      "Segment 4 31.8 < 40.1"
+     ],
+     "s": 0.61,
+     "expandiert": 63284
+    },
+    {
+     "it": 7,
+     "rand": 4,
+     "grund": "kein Weg",
+     "expandiert": 252,
+     "s": 0.09
+    },
+    {
+     "it": 7,
+     "rand": 6,
+     "grund": "kein Weg",
+     "expandiert": 252,
+     "s": 0.09
+    },
+    {
+     "it": 7,
+     "rand": 9,
+     "grund": "kein Weg",
+     "expandiert": 252,
+     "s": 0.09
+    },
+    {
+     "it": 7,
+     "rand": 12,
+     "grund": "kein Weg",
+     "expandiert": 252,
+     "s": 0.09
+    }
+   ],
+   "grund": "keine g\u00fcltige verrundete Bahn",
+   "sekunden": 155.02,
+   "huelsenrichtung_geaendert": [],
+   "potential": "plus",
+   "luftlinie_mm": 154.0
+  },
+  "2": {
+   "ok": true,
+   "rand": 0,
+   "poly": [
+    [
+     1843.86280669118,
+     651.55,
+     159.72792206135804
+    ],
+    [
+     1837.0522229438661,
+     651.55,
+     166.53850580867302
+    ],
+    [
+     1817.0,
+     660.75,
+     203.0
+    ],
+    [
+     1755.515,
+     661.73,
+     204.67672710294218
+    ],
+    [
+     1755.515,
+     661.73,
+     167.72
+    ]
+   ],
+   "D": 6.0,
+   "R": 30.0,
+   "versuche": [
+    {
+     "it": 0,
+     "rand": 0,
+     "ecken": 3,
+     "fehler": [
+      "Segment 0 6.0 < 7.0",
+      "Segment 3 6.0 < 28.0"
+     ],
+     "s": 0.15,
+     "expandiert": 2983
+    },
+    {
+     "it": 0,
+     "rand": 2,
+     "ecken": 3,
+     "fehler": [
+      "Segment 0 6.0 < 6.8",
+      "Segment 3 6.0 < 28.0"
+     ],
+     "s": 0.14,
+     "expandiert": 2959
+    },
+    {
+     "it": 0,
+     "rand": 4,
+     "ecken": 3,
+     "fehler": [
+      "Segment 0 6.0 < 6.5",
+      "Segment 3 6.0 < 28.1"
+     ],
+     "s": 0.14,
+     "expandiert": 2919
+    },
+    {
+     "it": 0,
+     "rand": 6,
+     "ecken": 3,
+     "fehler": [
+      "Segment 0 6.0 < 6.5",
+      "Segment 3 6.0 < 28.1"
+     ],
+     "s": 0.14,
+     "expandiert": 2868
+    },
+    {
+     "it": 0,
+     "rand": 9,
+     "ecken": 3,
+     "fehler": [
+      "Segment 0 6.0 < 6.2",
+      "Segment 3 6.0 < 28.2"
+     ],
+     "s": 0.14,
+     "expandiert": 2677
+    },
+    {
+     "it": 0,
+     "rand": 12,
+     "ecken": 4,
+     "fehler": [
+      "Segment 3 3.8 < 26.2",
+      "Segment 4 6.0 < 21.2"
+     ],
+     "s": 0.14,
+     "expandiert": 2498
+    },
+    {
+     "it": 1,
+     "rand": 0,
+     "ecken": 3,
+     "fehler": [
+      "Segment 3 27.2 < 31.0"
+     ],
+     "s": 0.14,
+     "expandiert": 2565
+    },
+    {
+     "it": 1,
+     "rand": 2,
+     "ecken": 3,
+     "fehler": [
+      "Segment 3 27.2 < 31.0"
+     ],
+     "s": 0.15,
+     "expandiert": 2550
+    },
+    {
+     "it": 1,
+     "rand": 4,
+     "ecken": 3,
+     "fehler": [
+      "Segment 3 27.2 < 31.0"
+     ],
+     "s": 0.15,
+     "expandiert": 2517
+    },
+    {
+     "it": 1,
+     "rand": 6,
+     "ecken": 3,
+     "fehler": [
+      "Segment 3 27.2 < 31.0"
+     ],
+     "s": 0.15,
+     "expandiert": 2468
+    },
+    {
+     "it": 1,
+     "rand": 9,
+     "ecken": 3,
+     "fehler": [
+      "Segment 3 27.2 < 31.0"
+     ],
+     "s": 0.15,
+     "expandiert": 2295
+    },
+    {
+     "it": 1,
+     "rand": 12,
+     "ecken": 3,
+     "fehler": [
+      "Segment 3 27.2 < 31.0"
+     ],
+     "s": 0.14,
+     "expandiert": 2126
+    },
+    {
+     "it": 2,
+     "rand": 0,
+     "ecken": 3,
+     "fehler": [],
+     "s": 0.15,
+     "expandiert": 3845,
+     "S_min_verrundet": -1.0
+    }
+   ],
+   "stub": [
+    9.63161990312975,
+    36.956727102942175
+   ],
+   "pfad_zellen": 50,
+   "d0": [
+    -0.7071067811864844,
+    0.0,
+    0.7071067811866106
+   ],
+   "d1": [
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "sekunden": 2.77,
+   "huelsenrichtung_geaendert": [],
+   "laenge_mm": 150.7,
+   "laenge_verrundet_mm": 133.6,
+   "S_min_mm_roh": null,
+   "potential": "zwischen",
+   "luftlinie_mm": 89.3
+  },
+  "3": {
+   "ok": true,
+   "rand": 0,
+   "poly": [
+    [
+     1654.6911254969548,
+     639.4510101267766,
+     184.3
+    ],
+    [
+     1654.6911254969548,
+     602.8166536300666,
+     184.3
+    ],
+    [
+     1715.0,
+     604.75,
+     219.0
+    ],
+    [
+     1734.485,
+     661.73,
+     188.6054328373562
+    ],
+    [
+     1734.485,
+     661.73,
+     167.72
+    ]
+   ],
+   "D": 6.0,
+   "R": 30.0,
+   "versuche": [
+    {
+     "it": 0,
+     "rand": 0,
+     "ecken": 3,
+     "fehler": [
+      "Segment 0 6.0 < 31.6",
+      "Segment 3 6.0 < 14.8"
+     ],
+     "s": 0.16,
+     "expandiert": 4617
+    },
+    {
+     "it": 0,
+     "rand": 4,
+     "ecken": 3,
+     "fehler": [
+      "Segment 0 6.0 < 30.6",
+      "Segment 3 6.0 < 14.9"
+     ],
+     "s": 0.16,
+     "expandiert": 4351
+    },
+    {
+     "it": 1,
+     "rand": 0,
+     "ecken": 3,
+     "fehler": [],
+     "s": 0.28,
+     "expandiert": 17591,
+     "S_min_verrundet": -1.0
+    }
+   ],
+   "stub": [
+    36.63435649671001,
+    20.885432837356213
+   ],
+   "pfad_zellen": 60,
+   "d0": [
+    -1.8369701987210297e-16,
+    -1.0,
+    0.0
+   ],
+   "d1": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "sekunden": 16.15,
+   "huelsenrichtung_geaendert": [
+    "von"
+   ],
+   "laenge_mm": 194.6,
+   "laenge_verrundet_mm": 165.6,
+   "S_min_mm_roh": null,
+   "potential": "plus",
+   "luftlinie_mm": 84.5
+  },
+  "6": {
+   "ok": false,
+   "versuche": [
+    {
+     "it": 0,
+     "rand": 0,
+     "ecken": 5,
+     "fehler": [
+      "Segment 0 8.0 < 12.1",
+      "Segment 1 22.5 < 32.0"
+     ],
+     "s": 0.16,
+     "expandiert": 4480
+    },
+    {
+     "it": 0,
+     "rand": 2,
+     "grund": "kein Weg",
+     "expandiert": 1226753,
+     "s": 9.5
+    },
+    {
+     "it": 0,
+     "rand": 4,
+     "grund": "kein Weg",
+     "expandiert": 1095784,
+     "s": 7.9
+    },
+    {
+     "it": 0,
+     "rand": 6,
+     "grund": "kein Weg",
+     "expandiert": 675,
+     "s": 0.1
+    },
+    {
+     "it": 0,
+     "rand": 9,
+     "grund": "kein Weg",
+     "expandiert": 675,
+     "s": 0.1
+    },
+    {
+     "it": 0,
+     "rand": 12,
+     "grund": "kein Weg",
+     "expandiert": 675,
+     "s": 0.1
+    },
+    {
+     "it": 1,
+     "rand": 0,
+     "ecken": 6,
+     "fehler": [
+      "Segment 0 20.1 < 30.3",
+      "Segment 1 10.3 < 52.8"
+     ],
+     "s": 0.1,
+     "expandiert": 1466
+    },
+    {
+     "it": 1,
+     "rand": 2,
+     "grund": "kein Weg",
+     "expandiert": 1237502,
+     "s": 9.75
+    },
+    {
+     "it": 1,
+     "rand": 4,
+     "grund": "kein Weg",
+     "expandiert": 779,
+     "s": 0.1
+    },
+    {
+     "it": 1,
+     "rand": 6,
+     "grund": "kein Weg",
+     "expandiert": 779,
+     "s": 0.1
+    },
+    {
+     "it": 1,
+     "rand": 9,
+     "grund": "kein Weg",
+     "expandiert": 779,
+     "s": 0.1
+    },
+    {
+     "it": 1,
+     "rand": 12,
+     "grund": "kein Weg",
+     "expandiert": 779,
+     "s": 0.1
+    },
+    {
+     "it": 2,
+     "rand": 0,
+     "ecken": 2,
+     "fehler": [
+      "Segment 0 38.3 < 653249574127814784.0",
+      "Segment 1 12.3 < 653249579496523904.0"
+     ],
+     "s": 0.09,
+     "expandiert": 7
+    },
+    {
+     "it": 2,
+     "rand": 2,
+     "ecken": 2,
+     "fehler": [
+      "Segment 0 38.3 < 653249574127814784.0",
+      "Segment 1 12.3 < 653249579496523904.0"
+     ],
+     "s": 0.09,
+     "expandiert": 7
+    },
+    {
+     "it": 2,
+     "rand": 4,
+     "ecken": 2,
+     "fehler": [
+      "Segment 0 38.3 < 653249574127814784.0",
+      "Segment 1 12.3 < 653249579496523904.0"
+     ],
+     "s": 0.09,
+     "expandiert": 7
+    },
+    {
+     "it": 2,
+     "rand": 6,
+     "ecken": 2,
+     "fehler": [
+      "Segment 0 38.3 < 653249574127814784.0",
+      "Segment 1 12.3 < 653249579496523904.0"
+     ],
+     "s": 0.09,
+     "expandiert": 7
+    },
+    {
+     "it": 2,
+     "rand": 9,
+     "ecken": 2,
+     "fehler": [
+      "Segment 0 38.3 < 653249574127814784.0",
+      "Segment 1 12.3 < 653249579496523904.0"
+     ],
+     "s": 0.09,
+     "expandiert": 7
+    },
+    {
+     "it": 2,
+     "rand": 12,
+     "ecken": 2,
+     "fehler": [
+      "Segment 0 38.3 < 653249574127814784.0",
+      "Segment 1 12.3 < 653249579496523904.0"
+     ],
+     "s": 0.09,
+     "expandiert": 7
+    },
+    {
+     "it": 3,
+     "rand": 0,
+     "grund": "Start/Ziel ausserhalb Raster",
+     "s": 0.1
+    },
+    {
+     "it": 3,
+     "rand": 2,
+     "grund": "Start/Ziel ausserhalb Raster",
+     "s": 0.1
+    },
+    {
+     "it": 3,
+     "rand": 4,
+     "grund": "Start/Ziel ausserhalb Raster",
+     "s": 0.1
+    },
+    {
+     "it": 3,
+     "rand": 6,
+     "grund": "Start/Ziel ausserhalb Raster",
+     "s": 0.1
+    },
+    {
+     "it": 3,
+     "rand": 9,
+     "grund": "Start/Ziel ausserhalb Raster",
+     "s": 0.1
+    },
+    {
+     "it": 3,
+     "rand": 12,
+     "grund": "Start/Ziel ausserhalb Raster",
+     "s": 0.1
+    }
+   ],
+   "grund": "keine g\u00fcltige verrundete Bahn",
+   "sekunden": 73.11,
+   "huelsenrichtung_geaendert": [],
+   "potential": "minus",
+   "luftlinie_mm": 61.4
+  }
+ },
+ "gesamt_s": 271.3,
+ "verlegt": 3
+}

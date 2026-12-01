@@ -1,0 +1,13 @@
+# Fortschritt 2026-12-01_sonnet_pilot_routenplaner (KI-generiert, Claude Sonnet 5.5, Entwurf)
+- 15:25 Auftrag + ERWARTUNG gelesen. Plan: raster.py (FreeCAD, Voxel 2 mm aus S10-FCStd, Endrahmen aus alten Kabel-Endflächen), planer.py (venv: numpy/scipy, eigenes A*), lauf.py, bau (FreeCAD, kabel.py). networkx/skimage/ompl nicht in venv (Fremdpakete, ompl nicht probiert). NÄCHSTES: raster.py
+- 15:27 raster.py fertig, lauf/raster.npz + terminals.json (55 s, FreeCAD). pip install numba/networkx per Berechtigung verweigert -> eigener heapq-A*. NÄCHSTES: planer.py
+- 15:40 planer.py geschrieben (noch ungetestet). NÄCHSTES: lauf.py + Test
+- 16:39 Sitzung war beendet (Exit 137 im Testlauf). lauf.py lief vorher: 3/6 (27 s), Fehlschläge Stummel/Segment zu kurz; Fix: forcierte Zone S=NAEHE, 8 Iterationen. NÄCHSTES: Testlauf wiederholen
+- 17:10 planer: Halbraumregel (<=90 Grad am Stummelende), Stummelnachführung; Lauf längste zuerst 4/6 (Kabel 3 und 6 scheitern an Verrundung), 41 s. NÄCHSTES: Ursache 3/6 klären
+- 17:35 Läufe: a: 4/6 (40 s); frei(8 Hülsenrichtungen am Abgriff) längste: 5/6 57 s, kürzeste 4/6 87 s; Kabel 6 scheitert nach den anderen (allein geht 225 Grad). Dateien lauf/wege_*.json. NÄCHSTES: bau.py (FCStd, P6, Kollision), luftstrecke3d, Test nicht erfüllbar (RP_DECKEL_TIEFER=30), Bild, ERGEBNIS
+- 17:50 Stummelrohr nur 2D forciert, Rest geprüft (Kollisionsbefund Kabel 4/5 mit BMS/Wanne in forcierter Zone). lauf_alle.sh läuft (ca. 5 min), Ausgabe lauf/ALLE_FERTIG
+- BUG gefunden: Raster endete bei z=240, Deckel (z 240-242) lag ausserhalb, Test Deckel tiefer wirkungslos. Fix nz bis ZMax+8. Alle Läufe davor ungültig; neu rastern (raster_alle.sh) und rechnen.
+- BUG 2: Deckel wurde von BLEIB-Filter (z <= 237) aussortiert; Fix +8. Raster neu.
+- 17:15 Raster mit Deckel korrigiert (3 Raster), test_nicht_erfuellbar eng30/eng60 laufen (eng30: 1 3 4 5 6 nicht, eng60 2-6), anschluss.py: K4 von/nach, K5 von, K6 beide Anschlüsse in S10-Rahmen verletzt. lauf_alle.sh läuft. NÄCHSTES: bau.py für beste Variante, luftstrecke3d, bild, ERGEBNIS
+- 17:18 bau.py laengste_frei: K1-3 verlegt, P6 ok (R 30), 0 Kollisionen; luftstrecke3d (luft/luftstrecke3d_RP.json) 0 Verletzungen mit neuem Kabel (66 gesamt = Bestand, gleich S10 alt). NÄCHSTES: kürzeste-Läufe abwarten, bild.py, Lager, ERGEBNIS
+- 17:27 bild.png im Lager, VER-009_ERGEBNIS.md geschrieben. Fertig.

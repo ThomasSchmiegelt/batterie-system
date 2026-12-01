@@ -1,0 +1,211 @@
+{
+ "origin": [
+  1553.0,
+  528.75,
+  117.0
+ ],
+ "vox": 2.0,
+ "dim": [
+  235,
+  188,
+  66
+ ],
+ "box": [
+  1553.0,
+  2020.0,
+  528.75,
+  901.25,
+  117.0,
+  237.00000000000014
+ ],
+ "deckel_tiefer_mm": 30.0,
+ "kabel": {
+  "5": {
+   "label": "HV_Zweig_5_Schmelzsicherung_b__HV40_plus",
+   "D": 8.0,
+   "potential": "plus",
+   "von": {
+    "punkt": [
+     1563.5,
+     601.3,
+     179.49999999999997
+    ],
+    "richtung_innen": [
+     -0.0,
+     -0.0,
+     1.0
+    ]
+   },
+   "nach": {
+    "punkt": [
+     1933.0,
+     668.75,
+     177.00000000000003
+    ],
+    "richtung_innen": [
+     0.0,
+     0.0,
+     1.0
+    ]
+   },
+   "laenge_alt_mm": null
+  },
+  "1": {
+   "label": "HV_Zweig_1_Pyrosicherung_b__Vorladeschuetz_a",
+   "D": 6.0,
+   "potential": "plus",
+   "von": {
+    "punkt": [
+     1905.125,
+     651.5499999999998,
+     185.0
+    ],
+    "richtung_innen": [
+     -0.0,
+     -0.0,
+     1.0
+    ]
+   },
+   "nach": {
+    "punkt": [
+     1718.0,
+     601.25,
+     178.99999999999997
+    ],
+    "richtung_innen": [
+     0.0,
+     0.0,
+     1.0
+    ]
+   },
+   "laenge_alt_mm": null
+  },
+  "4": {
+   "label": "HV_Zweig_4_Abgriff_plus__Schmelzsicherung_a_OFFEN",
+   "D": 8.0,
+   "potential": "plus",
+   "von": {
+    "punkt": [
+     1797.0,
+     718.7499999999999,
+     127.0
+    ],
+    "richtung_innen": [
+     -0.0,
+     1.0,
+     -0.0
+    ]
+   },
+   "nach": {
+    "punkt": [
+     1661.75,
+     671.25,
+     183.3
+    ],
+    "richtung_innen": [
+     1.0,
+     0.0,
+     -0.0
+    ]
+   },
+   "laenge_alt_mm": null
+  },
+  "6": {
+   "label": "HV_Zweig_6_Abgriff_minus__HV40_minus_OFFEN",
+   "D": 8.0,
+   "potential": "minus",
+   "von": {
+    "punkt": [
+     1563.5,
+     621.5999999999999,
+     179.5
+    ],
+    "richtung_innen": [
+     0.4627330058415171,
+     0.8843320976012974,
+     0.061926621552964405
+    ]
+   },
+   "nach": {
+    "punkt": [
+     1591.8946609406726,
+     675.8652236891498,
+     183.3
+    ],
+    "richtung_innen": [
+     -0.4627330058415171,
+     -0.8843320976012974,
+     -0.061926621552964405
+    ]
+   },
+   "laenge_alt_mm": null
+  },
+  "2": {
+   "label": "HV_Zweig_2_Vorladeschuetz_b__Vorladewiderstand_a",
+   "D": 6.0,
+   "potential": "zwischen",
+   "von": {
+    "punkt": [
+     1843.86280669118,
+     651.55,
+     159.72792206135804
+    ],
+    "richtung_innen": [
+     -0.7071067811864844,
+     0.0,
+     0.7071067811866106
+    ]
+   },
+   "nach": {
+    "punkt": [
+     1755.515,
+     661.73,
+     167.72
+    ],
+    "richtung_innen": [
+     -0.0,
+     -0.0,
+     1.0
+    ]
+   },
+   "laenge_alt_mm": null
+  },
+  "3": {
+   "label": "HV_Zweig_3_Vorladewiderstand_b__Abgriff_plus",
+   "D": 6.0,
+   "potential": "plus",
+   "von": {
+    "punkt": [
+     1654.6911254969548,
+     639.4510101267766,
+     184.3
+    ],
+    "richtung_innen": [
+     0.7071067811864925,
+     -0.7071067811866025,
+     -3.59e-15
+    ]
+   },
+   "nach": {
+    "punkt": [
+     1734.485,
+     661.73,
+     167.72
+    ],
+    "richtung_innen": [
+     0.0,
+     0.0,
+     1.0
+    ]
+   },
+   "laenge_alt_mm": null
+  }
+ },
+ "belegt": 339501,
+ "bare": {
+  "plus": 15488,
+  "minus": 13406,
+  "zwischen": 1803
+ },
+ "teile_leit": 86
+}
