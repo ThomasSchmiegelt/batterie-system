@@ -1,0 +1,1345 @@
+{
+ "hinweis": "KI-generiert (Claude Sonnet 5.5, luftstrecke3d.py), Entwurf",
+ "kennung": "S5messlauf",
+ "fcstd": "/home/cae/hermes/batterie/cad/baukasten/ausgabe/pack_LFP.FCStd",
+ "grenze_mm": 10.0,
+ "kriechstrecke_mm": 20.0,
+ "leitfaehige_teile": 88,
+ "kabel": 6,
+ "umgebungsteile": 28,
+ "isolierteile": 18,
+ "netze": 14,
+ "potential_konflikte": [],
+ "potential_unbekannt": [],
+ "verletzungen": [
+  {
+   "paar": [
+    "Schiene_Hauptschuetz_plus_b__HV250_plus",
+    "Schaltbox_Wanne"
+   ],
+   "potentiale": [
+    "plus",
+    "Gehäuse"
+   ],
+   "abstand_mm": 0.0,
+   "punkt_mm": [
+    1566.0,
+    671.8,
+    178.0
+   ],
+   "art": "HV-Gehäuse/Schraube"
+  },
+  {
+   "paar": [
+    "Schiene_Hauptschuetz_minus_b__HV250_minus",
+    "Schaltbox_Wanne"
+   ],
+   "potentiale": [
+    "minus",
+    "Gehäuse"
+   ],
+   "abstand_mm": 0.0,
+   "punkt_mm": [
+    1566.0,
+    681.8,
+    178.0
+   ],
+   "art": "HV-Gehäuse/Schraube"
+  },
+  {
+   "paar": [
+    "Bolzenverlaengerung_HV250_plus",
+    "Schaltbox_Wanne"
+   ],
+   "potentiale": [
+    "plus",
+    "Gehäuse"
+   ],
+   "abstand_mm": 0.0,
+   "punkt_mm": [
+    1566.5,
+    659.2,
+    151.0
+   ],
+   "art": "HV-Gehäuse/Schraube"
+  },
+  {
+   "paar": [
+    "Bolzenverlaengerung_HV250_minus",
+    "Schaltbox_Wanne"
+   ],
+   "potentiale": [
+    "minus",
+    "Gehäuse"
+   ],
+   "abstand_mm": 0.0,
+   "punkt_mm": [
+    1566.5,
+    694.2,
+    151.0
+   ],
+   "art": "HV-Gehäuse/Schraube"
+  },
+  {
+   "paar": [
+    "Bolzenverlaengerung_HV40_plus",
+    "Schaltbox_Wanne"
+   ],
+   "potentiale": [
+    "plus",
+    "Gehäuse"
+   ],
+   "abstand_mm": 0.0,
+   "punkt_mm": [
+    1566.6,
+    601.3,
+    145.5
+   ],
+   "art": "HV-Gehäuse/Schraube"
+  },
+  {
+   "paar": [
+    "Bolzenverlaengerung_HV40_minus",
+    "Schaltbox_Wanne"
+   ],
+   "potentiale": [
+    "minus",
+    "Gehäuse"
+   ],
+   "abstand_mm": 0.0,
+   "punkt_mm": [
+    1566.6,
+    621.6,
+    145.5
+   ],
+   "art": "HV-Gehäuse/Schraube"
+  },
+  {
+   "paar": [
+    "Mutter_100_M8_BT_440",
+    "Schaltbox_Wanne"
+   ],
+   "potentiale": [
+    "plus",
+    "Gehäuse"
+   ],
+   "abstand_mm": 0.01,
+   "punkt_mm": [
+    1566.4,
+    659.2,
+    154.5
+   ],
+   "art": "HV-Gehäuse/Schraube"
+  },
+  {
+   "paar": [
+    "Mutter_105_M8_BT_440",
+    "Schaltbox_Wanne"
+   ],
+   "potentiale": [
+    "minus",
+    "Gehäuse"
+   ],
+   "abstand_mm": 0.01,
+   "punkt_mm": [
+    1566.4,
+    694.2,
+    154.5
+   ],
+   "art": "HV-Gehäuse/Schraube"
+  },
+  {
+   "paar": [
+    "Mutter_112_M8_BT_440",
+    "Schaltbox_Wanne"
+   ],
+   "potentiale": [
+    "plus",
+    "Gehäuse"
+   ],
+   "abstand_mm": 1.1,
+   "punkt_mm": [
+    1565.4,
+    601.3,
+    149.0
+   ],
+   "art": "HV-Gehäuse/Schraube"
+  },
+  {
+   "paar": [
+    "Mutter_113_M8_BT_440",
+    "Schaltbox_Wanne"
+   ],
+   "potentiale": [
+    "minus",
+    "Gehäuse"
+   ],
+   "abstand_mm": 1.1,
+   "punkt_mm": [
+    1565.4,
+    621.6,
+    149.0
+   ],
+   "art": "HV-Gehäuse/Schraube"
+  },
+  {
+   "paar": [
+    "Schiene_HV_ein_plus__Pyrosicherung_a",
+    "Schaltbox_Deckel"
+   ],
+   "potentiale": [
+    "plus",
+    "Gehäuse"
+   ],
+   "abstand_mm": 2.5,
+   "punkt_mm": [
+    1862.5,
+    547.2,
+    237.5
+   ],
+   "art": "HV-Gehäuse/Schraube"
+  },
+  {
+   "paar": [
+    "Schiene_HV_ein_minus__Shunt_a",
+    "Schaltbox_Deckel"
+   ],
+   "potentiale": [
+    "minus",
+    "Gehäuse"
+   ],
+   "abstand_mm": 2.5,
+   "punkt_mm": [
+    1762.5,
+    882.8,
+    237.5
+   ],
+   "art": "HV-Gehäuse/Schraube"
+  },
+  {
+   "paar": [
+    "Scheibe_Vorladewiderstand_a",
+    "Schaltbox_Wanne"
+   ],
+   "potentiale": [
+    "zwischen",
+    "Gehäuse"
+   ],
+   "abstand_mm": 2.72,
+   "punkt_mm": [
+    1745.5,
+    660.8,
+    121.7
+   ],
+   "art": "HV-Gehäuse/Schraube"
+  },
+  {
+   "paar": [
+    "Scheibe_Vorladewiderstand_b",
+    "Schaltbox_Wanne"
+   ],
+   "potentiale": [
+    "plus",
+    "Gehäuse"
+   ],
+   "abstand_mm": 2.72,
+   "punkt_mm": [
+    1724.5,
+    660.8,
+    121.7
+   ],
+   "art": "HV-Gehäuse/Schraube"
+  },
+  {
+   "paar": [
+    "Kabelschuh_HV_Zweig_2_Vorladeschuetz_b__Vorladewiderstand_a_B_Vorladewiderstand",
+    "Schaltbox_Wanne"
+   ],
+   "potentiale": [
+    "zwischen",
+    "Gehäuse"
+   ],
+   "abstand_mm": 2.72,
+   "punkt_mm": [
+    1753.5,
+    657.2,
+    121.7
+   ],
+   "art": "HV-Gehäuse/Schraube"
+  },
+  {
+   "paar": [
+    "Kabelschuh_HV_Zweig_3_Vorladewiderstand_b__Hauptschuetz_plus_b_A_Vorladewiderstand",
+    "Schaltbox_Wanne"
+   ],
+   "potentiale": [
+    "plus",
+    "Gehäuse"
+   ],
+   "abstand_mm": 2.72,
+   "punkt_mm": [
+    1732.5,
+    657.2,
+    121.7
+   ],
+   "art": "HV-Gehäuse/Schraube"
+  },
+  {
+   "paar": [
+    "Schiene_HV_ein_plus__Pyrosicherung_a",
+    "Schaltbox_Wanne"
+   ],
+   "potentiale": [
+    "plus",
+    "Gehäuse"
+   ],
+   "abstand_mm": 3.54,
+   "punkt_mm": [
+    1862.5,
+    547.3,
+    182.4
+   ],
+   "art": "HV-Gehäuse/Schraube"
+  },
+  {
+   "paar": [
+    "Schiene_HV_ein_minus__Shunt_a",
+    "Schaltbox_Wanne"
+   ],
+   "potentiale": [
+    "minus",
+    "Gehäuse"
+   ],
+   "abstand_mm": 3.54,
+   "punkt_mm": [
+    1762.5,
+    882.7,
+    182.4
+   ],
+   "art": "HV-Gehäuse/Schraube"
+  },
+  {
+   "paar": [
+    "Mutter_108_M8_BT_440",
+    "Schaltbox_Wanne"
+   ],
+   "potentiale": [
+    "zwischen",
+    "Gehäuse"
+   ],
+   "abstand_mm": 4.22,
+   "punkt_mm": [
+    1749.3,
+    660.8,
+    123.2
+   ],
+   "art": "HV-Gehäuse/Schraube"
+  },
+  {
+   "paar": [
+    "Mutter_109_M8_BT_440",
+    "Schaltbox_Wanne"
+   ],
+   "potentiale": [
+    "plus",
+    "Gehäuse"
+   ],
+   "abstand_mm": 4.22,
+   "punkt_mm": [
+    1728.2,
+    660.8,
+    123.2
+   ],
+   "art": "HV-Gehäuse/Schraube"
+  },
+  {
+   "paar": [
+    "Scheibe_HV40_plus",
+    "Scheibe_HV40_minus"
+   ],
+   "potentiale": [
+    "plus",
+    "minus"
+   ],
+   "abstand_mm": 4.3,
+   "punkt_mm": [
+    1558.6,
+    609.3,
+    141.5
+   ],
+   "art": "blank-blank"
+  },
+  {
+   "paar": [
+    "Scheibe_HV40_plus",
+    "Kabelschuh_HV_Zweig_6_Hauptschuetz_minus_b__HV40_minus_B_HV40"
+   ],
+   "potentiale": [
+    "plus",
+    "minus"
+   ],
+   "abstand_mm": 4.3,
+   "punkt_mm": [
+    1557.0,
+    609.3,
+    141.5
+   ],
+   "art": "blank-blank"
+  },
+  {
+   "paar": [
+    "Scheibe_HV40_minus",
+    "Kabelschuh_HV_Zweig_5_Schmelzsicherung_b__HV40_plus_B_HV40"
+   ],
+   "potentiale": [
+    "minus",
+    "plus"
+   ],
+   "abstand_mm": 4.3,
+   "punkt_mm": [
+    1557.0,
+    613.6,
+    141.5
+   ],
+   "art": "blank-blank"
+  },
+  {
+   "paar": [
+    "Kabelschuh_HV_Zweig_5_Schmelzsicherung_b__HV40_plus_B_HV40",
+    "Kabelschuh_HV_Zweig_6_Hauptschuetz_minus_b__HV40_minus_B_HV40"
+   ],
+   "potentiale": [
+    "plus",
+    "minus"
+   ],
+   "abstand_mm": 4.3,
+   "punkt_mm": [
+    1555.0,
+    609.3,
+    159.5
+   ],
+   "art": "blank-blank"
+  },
+  {
+   "paar": [
+    "Kabelschuh_HV_Zweig_5_Schmelzsicherung_b__HV40_plus_B_HV40",
+    "Schaltbox_Wanne"
+   ],
+   "potentiale": [
+    "plus",
+    "Gehäuse"
+   ],
+   "abstand_mm": 4.97,
+   "punkt_mm": [
+    1561.0,
+    601.3,
+    179.5
+   ],
+   "art": "HV-Gehäuse/Schraube"
+  },
+  {
+   "paar": [
+    "Kabelschuh_HV_Zweig_6_Hauptschuetz_minus_b__HV40_minus_B_HV40",
+    "Schaltbox_Wanne"
+   ],
+   "potentiale": [
+    "minus",
+    "Gehäuse"
+   ],
+   "abstand_mm": 4.97,
+   "punkt_mm": [
+    1561.0,
+    621.6,
+    179.5
+   ],
+   "art": "HV-Gehäuse/Schraube"
+  },
+  {
+   "paar": [
+    "Scheibe_Vorladewiderstand_a",
+    "Scheibe_Vorladewiderstand_b"
+   ],
+   "potentiale": [
+    "zwischen",
+    "plus"
+   ],
+   "abstand_mm": 5.03,
+   "punkt_mm": [
+    1737.5,
+    660.8,
+    129.7
+   ],
+   "art": "blank-blank"
+  },
+  {
+   "paar": [
+    "Scheibe_Vorladewiderstand_a",
+    "Kabelschuh_HV_Zweig_3_Vorladewiderstand_b__Hauptschuetz_plus_b_A_Vorladewiderstand"
+   ],
+   "potentiale": [
+    "zwischen",
+    "plus"
+   ],
+   "abstand_mm": 5.03,
+   "punkt_mm": [
+    1737.5,
+    659.2,
+    129.7
+   ],
+   "art": "blank-blank"
+  },
+  {
+   "paar": [
+    "Scheibe_Vorladewiderstand_b",
+    "Kabelschuh_HV_Zweig_2_Vorladeschuetz_b__Vorladewiderstand_a_B_Vorladewiderstand"
+   ],
+   "potentiale": [
+    "plus",
+    "zwischen"
+   ],
+   "abstand_mm": 5.03,
+   "punkt_mm": [
+    1732.5,
+    659.2,
+    129.7
+   ],
+   "art": "blank-blank"
+  },
+  {
+   "paar": [
+    "Kabelschuh_HV_Zweig_2_Vorladeschuetz_b__Vorladewiderstand_a_B_Vorladewiderstand",
+    "Kabelschuh_HV_Zweig_3_Vorladewiderstand_b__Hauptschuetz_plus_b_A_Vorladewiderstand"
+   ],
+   "potentiale": [
+    "zwischen",
+    "plus"
+   ],
+   "abstand_mm": 5.03,
+   "punkt_mm": [
+    1737.5,
+    657.2,
+    147.7
+   ],
+   "art": "blank-blank"
+  },
+  {
+   "paar": [
+    "Scheibe_Vorladewiderstand_a",
+    "Mutter_109_M8_BT_440"
+   ],
+   "potentiale": [
+    "zwischen",
+    "plus"
+   ],
+   "abstand_mm": 5.52,
+   "punkt_mm": [
+    1737.5,
+    660.8,
+    129.7
+   ],
+   "art": "blank-blank"
+  },
+  {
+   "paar": [
+    "Scheibe_Vorladewiderstand_b",
+    "Mutter_108_M8_BT_440"
+   ],
+   "potentiale": [
+    "plus",
+    "zwischen"
+   ],
+   "abstand_mm": 5.52,
+   "punkt_mm": [
+    1732.5,
+    660.8,
+    129.7
+   ],
+   "art": "blank-blank"
+  },
+  {
+   "paar": [
+    "Mutter_108_M8_BT_440",
+    "Kabelschuh_HV_Zweig_3_Vorladewiderstand_b__Hauptschuetz_plus_b_A_Vorladewiderstand"
+   ],
+   "potentiale": [
+    "zwischen",
+    "plus"
+   ],
+   "abstand_mm": 5.75,
+   "punkt_mm": [
+    1738.0,
+    660.8,
+    129.7
+   ],
+   "art": "blank-blank"
+  },
+  {
+   "paar": [
+    "Mutter_109_M8_BT_440",
+    "Kabelschuh_HV_Zweig_2_Vorladeschuetz_b__Vorladewiderstand_a_B_Vorladewiderstand"
+   ],
+   "potentiale": [
+    "plus",
+    "zwischen"
+   ],
+   "abstand_mm": 5.75,
+   "punkt_mm": [
+    1732.0,
+    660.8,
+    129.7
+   ],
+   "art": "blank-blank"
+  },
+  {
+   "paar": [
+    "Scheibe_HV40_plus",
+    "Mutter_113_M8_BT_440"
+   ],
+   "potentiale": [
+    "plus",
+    "minus"
+   ],
+   "abstand_mm": 5.8,
+   "punkt_mm": [
+    1558.6,
+    609.3,
+    141.5
+   ],
+   "art": "blank-blank"
+  },
+  {
+   "paar": [
+    "Scheibe_HV40_minus",
+    "Mutter_112_M8_BT_440"
+   ],
+   "potentiale": [
+    "minus",
+    "plus"
+   ],
+   "abstand_mm": 5.8,
+   "punkt_mm": [
+    1558.6,
+    613.6,
+    141.5
+   ],
+   "art": "blank-blank"
+  },
+  {
+   "paar": [
+    "Mutter_108_M8_BT_440",
+    "Mutter_109_M8_BT_440"
+   ],
+   "potentiale": [
+    "zwischen",
+    "plus"
+   ],
+   "abstand_mm": 6.02,
+   "punkt_mm": [
+    1738.0,
+    660.8,
+    129.7
+   ],
+   "art": "blank-blank"
+  },
+  {
+   "paar": [
+    "Mutter_112_M8_BT_440",
+    "Kabelschuh_HV_Zweig_6_Hauptschuetz_minus_b__HV40_minus_B_HV40"
+   ],
+   "potentiale": [
+    "plus",
+    "minus"
+   ],
+   "abstand_mm": 6.02,
+   "punkt_mm": [
+    1558.6,
+    607.8,
+    137.7
+   ],
+   "art": "blank-blank"
+  },
+  {
+   "paar": [
+    "Mutter_113_M8_BT_440",
+    "Kabelschuh_HV_Zweig_5_Schmelzsicherung_b__HV40_plus_B_HV40"
+   ],
+   "potentiale": [
+    "minus",
+    "plus"
+   ],
+   "abstand_mm": 6.02,
+   "punkt_mm": [
+    1558.6,
+    615.1,
+    137.7
+   ],
+   "art": "blank-blank"
+  },
+  {
+   "paar": [
+    "Bolzenverlaengerung_Vorladewiderstand_a",
+    "Schaltbox_Wanne"
+   ],
+   "potentiale": [
+    "zwischen",
+    "Gehäuse"
+   ],
+   "abstand_mm": 6.72,
+   "punkt_mm": [
+    1745.5,
+    670.1,
+    125.7
+   ],
+   "art": "HV-Gehäuse/Schraube"
+  },
+  {
+   "paar": [
+    "Bolzenverlaengerung_Vorladewiderstand_b",
+    "Schaltbox_Wanne"
+   ],
+   "potentiale": [
+    "plus",
+    "Gehäuse"
+   ],
+   "abstand_mm": 6.72,
+   "punkt_mm": [
+    1724.5,
+    670.1,
+    125.7
+   ],
+   "art": "HV-Gehäuse/Schraube"
+  },
+  {
+   "paar": [
+    "Bolzen_Vorladewiderstand_11",
+    "Schaltbox_Wanne"
+   ],
+   "potentiale": [
+    "plus",
+    "Gehäuse"
+   ],
+   "abstand_mm": 6.72,
+   "punkt_mm": [
+    1724.5,
+    660.2,
+    125.7
+   ],
+   "art": "HV-Gehäuse/Schraube"
+  },
+  {
+   "paar": [
+    "Bolzen_Vorladewiderstand_12",
+    "Schaltbox_Wanne"
+   ],
+   "potentiale": [
+    "zwischen",
+    "Gehäuse"
+   ],
+   "abstand_mm": 6.72,
+   "punkt_mm": [
+    1745.5,
+    660.2,
+    125.7
+   ],
+   "art": "HV-Gehäuse/Schraube"
+  },
+  {
+   "paar": [
+    "Scheibe_HV250_plus",
+    "Schaltbox_Wanne"
+   ],
+   "potentiale": [
+    "plus",
+    "Gehäuse"
+   ],
+   "abstand_mm": 6.8,
+   "punkt_mm": [
+    1559.6,
+    659.2,
+    155.0
+   ],
+   "art": "HV-Gehäuse/Schraube"
+  },
+  {
+   "paar": [
+    "Scheibe_HV250_minus",
+    "Schaltbox_Wanne"
+   ],
+   "potentiale": [
+    "minus",
+    "Gehäuse"
+   ],
+   "abstand_mm": 6.8,
+   "punkt_mm": [
+    1559.6,
+    694.2,
+    155.0
+   ],
+   "art": "HV-Gehäuse/Schraube"
+  },
+  {
+   "paar": [
+    "Mutter_112_M8_BT_440",
+    "Mutter_113_M8_BT_440"
+   ],
+   "potentiale": [
+    "plus",
+    "minus"
+   ],
+   "abstand_mm": 7.3,
+   "punkt_mm": [
+    1558.6,
+    607.8,
+    137.7
+   ],
+   "art": "blank-blank"
+  },
+  {
+   "paar": [
+    "Scheibe_HV40_plus",
+    "Schaltbox_Wanne"
+   ],
+   "potentiale": [
+    "plus",
+    "Gehäuse"
+   ],
+   "abstand_mm": 7.89,
+   "punkt_mm": [
+    1558.6,
+    601.3,
+    149.5
+   ],
+   "art": "HV-Gehäuse/Schraube"
+  },
+  {
+   "paar": [
+    "Scheibe_HV40_minus",
+    "Schaltbox_Wanne"
+   ],
+   "potentiale": [
+    "minus",
+    "Gehäuse"
+   ],
+   "abstand_mm": 7.89,
+   "punkt_mm": [
+    1558.6,
+    621.6,
+    149.5
+   ],
+   "art": "HV-Gehäuse/Schraube"
+  },
+  {
+   "paar": [
+    "Bolzenverlaengerung_HV40_plus",
+    "Scheibe_HV40_minus"
+   ],
+   "potentiale": [
+    "plus",
+    "minus"
+   ],
+   "abstand_mm": 8.3,
+   "punkt_mm": [
+    1558.0,
+    605.3,
+    141.5
+   ],
+   "art": "blank-blank"
+  },
+  {
+   "paar": [
+    "Scheibe_HV40_plus",
+    "Bolzenverlaengerung_HV40_minus"
+   ],
+   "potentiale": [
+    "plus",
+    "minus"
+   ],
+   "abstand_mm": 8.3,
+   "punkt_mm": [
+    1558.6,
+    609.3,
+    141.5
+   ],
+   "art": "blank-blank"
+  },
+  {
+   "paar": [
+    "Scheibe_HV40_plus",
+    "Bolzen_HV40_20"
+   ],
+   "potentiale": [
+    "plus",
+    "minus"
+   ],
+   "abstand_mm": 8.3,
+   "punkt_mm": [
+    1557.0,
+    609.3,
+    141.5
+   ],
+   "art": "blank-blank"
+  },
+  {
+   "paar": [
+    "Scheibe_HV40_minus",
+    "Bolzen_HV40_21"
+   ],
+   "potentiale": [
+    "minus",
+    "plus"
+   ],
+   "abstand_mm": 8.3,
+   "punkt_mm": [
+    1557.0,
+    613.6,
+    141.5
+   ],
+   "art": "blank-blank"
+  },
+  {
+   "paar": [
+    "Kabelschuh_HV_Zweig_5_Schmelzsicherung_b__HV40_plus_B_HV40",
+    "Bolzen_HV40_20"
+   ],
+   "potentiale": [
+    "plus",
+    "minus"
+   ],
+   "abstand_mm": 8.3,
+   "punkt_mm": [
+    1555.0,
+    609.3,
+    141.5
+   ],
+   "art": "blank-blank"
+  },
+  {
+   "paar": [
+    "Kabelschuh_HV_Zweig_6_Hauptschuetz_minus_b__HV40_minus_B_HV40",
+    "Bolzen_HV40_21"
+   ],
+   "potentiale": [
+    "minus",
+    "plus"
+   ],
+   "abstand_mm": 8.3,
+   "punkt_mm": [
+    1555.0,
+    613.6,
+    141.5
+   ],
+   "art": "blank-blank"
+  },
+  {
+   "paar": [
+    "Bolzenverlaengerung_HV40_plus",
+    "Kabelschuh_HV_Zweig_6_Hauptschuetz_minus_b__HV40_minus_B_HV40"
+   ],
+   "potentiale": [
+    "plus",
+    "minus"
+   ],
+   "abstand_mm": 8.36,
+   "punkt_mm": [
+    1558.0,
+    605.3,
+    141.5
+   ],
+   "art": "blank-blank"
+  },
+  {
+   "paar": [
+    "Bolzenverlaengerung_HV40_minus",
+    "Kabelschuh_HV_Zweig_5_Schmelzsicherung_b__HV40_plus_B_HV40"
+   ],
+   "potentiale": [
+    "minus",
+    "plus"
+   ],
+   "abstand_mm": 8.36,
+   "punkt_mm": [
+    1558.0,
+    617.6,
+    141.5
+   ],
+   "art": "blank-blank"
+  },
+  {
+   "paar": [
+    "Bolzen_HV250_24",
+    "Schaltbox_Wanne"
+   ],
+   "potentiale": [
+    "plus",
+    "Gehäuse"
+   ],
+   "abstand_mm": 8.46,
+   "punkt_mm": [
+    1558.0,
+    659.2,
+    151.0
+   ],
+   "art": "HV-Gehäuse/Schraube"
+  },
+  {
+   "paar": [
+    "Bolzen_HV250_26",
+    "Schaltbox_Wanne"
+   ],
+   "potentiale": [
+    "minus",
+    "Gehäuse"
+   ],
+   "abstand_mm": 8.46,
+   "punkt_mm": [
+    1558.0,
+    694.2,
+    151.0
+   ],
+   "art": "HV-Gehäuse/Schraube"
+  },
+  {
+   "paar": [
+    "Bolzen_HV40_20",
+    "Schaltbox_Wanne"
+   ],
+   "potentiale": [
+    "minus",
+    "Gehäuse"
+   ],
+   "abstand_mm": 8.56,
+   "punkt_mm": [
+    1558.0,
+    621.6,
+    145.5
+   ],
+   "art": "HV-Gehäuse/Schraube"
+  },
+  {
+   "paar": [
+    "Bolzen_HV40_21",
+    "Schaltbox_Wanne"
+   ],
+   "potentiale": [
+    "plus",
+    "Gehäuse"
+   ],
+   "abstand_mm": 8.56,
+   "punkt_mm": [
+    1558.0,
+    601.3,
+    145.5
+   ],
+   "art": "HV-Gehäuse/Schraube"
+  },
+  {
+   "paar": [
+    "Schiene_Pyrosicherung_b__Hauptschuetz_plus_a",
+    "Schaltbox_Wanne"
+   ],
+   "potentiale": [
+    "plus",
+    "Gehäuse"
+   ],
+   "abstand_mm": 8.75,
+   "punkt_mm": [
+    1669.2,
+    568.8,
+    127.8
+   ],
+   "art": "HV-Gehäuse/Schraube"
+  },
+  {
+   "paar": [
+    "Schiene_Shunt_b__Hauptschuetz_minus_a",
+    "Schaltbox_Wanne"
+   ],
+   "potentiale": [
+    "minus",
+    "Gehäuse"
+   ],
+   "abstand_mm": 8.75,
+   "punkt_mm": [
+    1693.8,
+    716.8,
+    127.8
+   ],
+   "art": "HV-Gehäuse/Schraube"
+  },
+  {
+   "paar": [
+    "Bolzenverlaengerung_Vorladewiderstand_a",
+    "Scheibe_Vorladewiderstand_b"
+   ],
+   "potentiale": [
+    "zwischen",
+    "plus"
+   ],
+   "abstand_mm": 9.03,
+   "punkt_mm": [
+    1741.5,
+    660.2,
+    129.7
+   ],
+   "art": "blank-blank"
+  },
+  {
+   "paar": [
+    "Scheibe_Vorladewiderstand_a",
+    "Bolzenverlaengerung_Vorladewiderstand_b"
+   ],
+   "potentiale": [
+    "zwischen",
+    "plus"
+   ],
+   "abstand_mm": 9.03,
+   "punkt_mm": [
+    1737.5,
+    660.8,
+    129.7
+   ],
+   "art": "blank-blank"
+  },
+  {
+   "paar": [
+    "Scheibe_Vorladewiderstand_a",
+    "Bolzen_Vorladewiderstand_11"
+   ],
+   "potentiale": [
+    "zwischen",
+    "plus"
+   ],
+   "abstand_mm": 9.03,
+   "punkt_mm": [
+    1737.5,
+    659.2,
+    129.7
+   ],
+   "art": "blank-blank"
+  },
+  {
+   "paar": [
+    "Scheibe_Vorladewiderstand_b",
+    "Bolzen_Vorladewiderstand_12"
+   ],
+   "potentiale": [
+    "plus",
+    "zwischen"
+   ],
+   "abstand_mm": 9.03,
+   "punkt_mm": [
+    1732.5,
+    659.2,
+    129.7
+   ],
+   "art": "blank-blank"
+  },
+  {
+   "paar": [
+    "Kabelschuh_HV_Zweig_2_Vorladeschuetz_b__Vorladewiderstand_a_B_Vorladewiderstand",
+    "Bolzen_Vorladewiderstand_11"
+   ],
+   "potentiale": [
+    "zwischen",
+    "plus"
+   ],
+   "abstand_mm": 9.03,
+   "punkt_mm": [
+    1737.5,
+    657.2,
+    129.7
+   ],
+   "art": "blank-blank"
+  },
+  {
+   "paar": [
+    "Kabelschuh_HV_Zweig_3_Vorladewiderstand_b__Hauptschuetz_plus_b_A_Vorladewiderstand",
+    "Bolzen_Vorladewiderstand_12"
+   ],
+   "potentiale": [
+    "plus",
+    "zwischen"
+   ],
+   "abstand_mm": 9.03,
+   "punkt_mm": [
+    1732.5,
+    657.2,
+    129.7
+   ],
+   "art": "blank-blank"
+  },
+  {
+   "paar": [
+    "Bolzenverlaengerung_Vorladewiderstand_a",
+    "Kabelschuh_HV_Zweig_3_Vorladewiderstand_b__Hauptschuetz_plus_b_A_Vorladewiderstand"
+   ],
+   "potentiale": [
+    "zwischen",
+    "plus"
+   ],
+   "abstand_mm": 9.09,
+   "punkt_mm": [
+    1741.5,
+    660.2,
+    129.7
+   ],
+   "art": "blank-blank"
+  },
+  {
+   "paar": [
+    "Bolzenverlaengerung_Vorladewiderstand_b",
+    "Kabelschuh_HV_Zweig_2_Vorladeschuetz_b__Vorladewiderstand_a_B_Vorladewiderstand"
+   ],
+   "potentiale": [
+    "plus",
+    "zwischen"
+   ],
+   "abstand_mm": 9.09,
+   "punkt_mm": [
+    1728.5,
+    660.2,
+    129.7
+   ],
+   "art": "blank-blank"
+  },
+  {
+   "paar": [
+    "Bolzenverlaengerung_Vorladewiderstand_a",
+    "Mutter_109_M8_BT_440"
+   ],
+   "potentiale": [
+    "zwischen",
+    "plus"
+   ],
+   "abstand_mm": 9.52,
+   "punkt_mm": [
+    1741.5,
+    660.8,
+    129.7
+   ],
+   "art": "blank-blank"
+  },
+  {
+   "paar": [
+    "Bolzenverlaengerung_Vorladewiderstand_b",
+    "Mutter_108_M8_BT_440"
+   ],
+   "potentiale": [
+    "plus",
+    "zwischen"
+   ],
+   "abstand_mm": 9.52,
+   "punkt_mm": [
+    1728.5,
+    660.8,
+    129.7
+   ],
+   "art": "blank-blank"
+  },
+  {
+   "paar": [
+    "Mutter_108_M8_BT_440",
+    "Bolzen_Vorladewiderstand_11"
+   ],
+   "potentiale": [
+    "zwischen",
+    "plus"
+   ],
+   "abstand_mm": 9.54,
+   "punkt_mm": [
+    1738.0,
+    660.8,
+    129.7
+   ],
+   "art": "blank-blank"
+  },
+  {
+   "paar": [
+    "Mutter_109_M8_BT_440",
+    "Bolzen_Vorladewiderstand_12"
+   ],
+   "potentiale": [
+    "plus",
+    "zwischen"
+   ],
+   "abstand_mm": 9.54,
+   "punkt_mm": [
+    1732.0,
+    660.8,
+    129.7
+   ],
+   "art": "blank-blank"
+  },
+  {
+   "paar": [
+    "Bolzenverlaengerung_HV40_plus",
+    "Mutter_113_M8_BT_440"
+   ],
+   "potentiale": [
+    "plus",
+    "minus"
+   ],
+   "abstand_mm": 9.8,
+   "punkt_mm": [
+    1558.6,
+    605.3,
+    141.5
+   ],
+   "art": "blank-blank"
+  },
+  {
+   "paar": [
+    "Bolzenverlaengerung_HV40_minus",
+    "Mutter_112_M8_BT_440"
+   ],
+   "potentiale": [
+    "minus",
+    "plus"
+   ],
+   "abstand_mm": 9.8,
+   "punkt_mm": [
+    1558.6,
+    617.6,
+    141.5
+   ],
+   "art": "blank-blank"
+  },
+  {
+   "paar": [
+    "Mutter_112_M8_BT_440",
+    "Bolzen_HV40_20"
+   ],
+   "potentiale": [
+    "plus",
+    "minus"
+   ],
+   "abstand_mm": 9.82,
+   "punkt_mm": [
+    1558.6,
+    607.8,
+    141.5
+   ],
+   "art": "blank-blank"
+  },
+  {
+   "paar": [
+    "Mutter_113_M8_BT_440",
+    "Bolzen_HV40_21"
+   ],
+   "potentiale": [
+    "minus",
+    "plus"
+   ],
+   "abstand_mm": 9.82,
+   "punkt_mm": [
+    1558.6,
+    615.1,
+    141.5
+   ],
+   "art": "blank-blank"
+  }
+ ],
+ "vermerke": [],
+ "kleinster_abstand_mm": 0.0,
+ "bestanden": false
+}
