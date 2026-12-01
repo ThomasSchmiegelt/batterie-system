@@ -1,0 +1,63 @@
+#!/usr/bin/env python3
+"""KI-generiert (Claude Sonnet 5.5, 2026-12-01), Entwurf. S12: Hülsenrichtung der Kabelschuhe nach Achsenfreiheit im Raster wählen, dann Routenplaner (planer.py).
+Eingang: Raster+terminals.json (raster.py auf einem Pack), lugdump.jsonl (verbinder, G5_LUGDUMP: alle kollisionsfreien Drehlagen je Zweigende).
+Je Kabel: Drehlagen je Ende nach Luft entlang der Hülsenachse (2 x D bis 1 x D + R, wie planer.plane_kabel) bewerten, Paarungen der besten durchprobieren (planer.plane_kabel), erste gültige nehmen.
+Aufruf: .venv/bin/python lugwahl.py <rasterordner> <lugdump.jsonl> <aus_wege.json> <aus_lugdir.json> [laengste|kuerzeste]
+Methodenparameter (keine Auslegungswerte): höchstens MAXTRY Paarungen je Kabel, rand_liste [0,4], max_it 4. Auslegungswerte aus planer.py/Dateien."""
+import sys, json, os, math, time
+import numpy as np
+from scipy import ndimage as ndi
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import planer as P
+ordner, dumpf, aus_w, aus_l = sys.argv[1:5]; reih = sys.argv[5] if len(sys.argv) > 5 else "laengste"
+MAXTRY = int(os.environ.get("RP_MAXTRY", "10"))
+term = json.load(open(f"{ordner}/terminals.json")); R = P.Raum(f"{ordner}/raster.npz", term)
+dump = {}
+for z in open(dumpf, encoding="utf-8"):
+    r = json.loads(z)
+    if not r["cands"]: continue
+    key = (r["k"], r["n"])
+    if key in dump and dump[key]["flach"] and not r["flach"]: continue      # seitlicher/flacher Durchlauf hat Vorrang (V-002)
+    dump[key] = r
+L = {k: float(np.linalg.norm(np.array(v["von"]["punkt"]) - np.array(v["nach"]["punkt"]))) for k, v in R.term.items()}
+folge = sorted(R.term, key=lambda k: -L[k] if reih == "laengste" else L[k])
+res = dict(reihenfolge=folge, variante=reih, voxel_mm=R.vox, kabel={}); ldir = {}; T0 = time.time()
+for k in folge:
+    t0 = time.time(); t = R.term[k]; D = t["D"]; Rr = P.FAK * D; S0 = P.luftfeld(R, k, D, []); xs = np.arange(2 * D, D + Rr + 0.1, 1.0)
+    recs = [(r["n"], r) for (kk, n), r in dump.items() if kk == k]
+    if len(recs) != 2: res["kabel"][str(k)] = dict(ok=False, grund=f"Dump unvollständig ({len(recs)} Enden)", potential=t["potential"]); print(k, "Dump unvollständig", flush=True); continue
+    ends = {}
+    for n, r in recs:                                                   # Dump-Ende ↔ Terminal (nächste Bolzenachse)
+        e = min(("von", "nach"), key=lambda e_: np.linalg.norm(np.array(t[e_]["zone"]["achse_punkt"]) - np.array(r["pos"]))); ends[e] = (n, r)
+    if len(ends) != 2: res["kabel"][str(k)] = dict(ok=False, grund="Zuordnung Ende/Terminal mehrdeutig", potential=t["potential"]); continue
+    rank = {}
+    for e, (n, r) in ends.items():
+        partner = np.array(t["nach" if e == "von" else "von"]["punkt"]); lst = []
+        for c in r["cands"]:
+            p = np.array(c["ende"]); d = np.array(c["u"])
+            v = ndi.map_coordinates(S0, np.array([R.idx(p + d * x) for x in xs]).T, order=1, mode="nearest").min()
+            ang = math.degrees(math.acos(max(-1, min(1, float((partner - p) @ d / (np.linalg.norm(partner - p) or 1)))))) if True else 0
+            lst.append((v >= -0.5 * R.vox, round(ang / 15.0), -float(v), abs(c["so"]), c, float(v)))
+        lst.sort(key=lambda x: (not x[0], x[1], x[2], x[3])); rank[e] = lst
+    ok = None; tries = 0; combos = sorted([(i + j, i, j) for i in range(len(rank["von"])) for j in range(len(rank["nach"]))])
+    for _, i, j in combos:
+        a, b = rank["von"][i], rank["nach"][j]
+        if not (a[0] and b[0]): continue
+        if tries >= MAXTRY: break
+        tries += 1
+        t["von"]["punkt"], t["nach"]["punkt"] = a[4]["ende"], b[4]["ende"]
+        d0, d1 = np.array(a[4]["u"]), np.array(b[4]["u"])
+        r_, S = P.plane_kabel(R, k, None, rand_liste=[0, 4], max_it=4, d0=d0, d1=d1)
+        if r_["ok"]: ok = (r_, a, b); break
+    if ok:
+        r_, a, b = ok; poly = r_["poly"]
+        r_["laenge_mm"] = round(sum(math.dist(p_, q_) for p_, q_ in zip(poly, poly[1:])), 1); P.melde_centerline(R, k, poly, r_["D"], r_["R"])
+        for e, c in (("von", a[4]), ("nach", b[4])): ldir[f"{ends[e][0]}:{k}"] = list(c["u"]) + [c["so"]]
+        res["kabel"][str(k)] = dict(r_, potential=t["potential"], versuche_paarungen=tries, sekunden=round(time.time() - t0, 1))
+    else:
+        best = {e: (rank[e][0]) for e in rank}                           # kein Weg: beste Achsenfreiheit trotzdem als Lage, Kabel bleibt OFFEN
+        for e in rank: ldir[f"{ends[e][0]}:{k}"] = list(best[e][4]["u"]) + [best[e][4]["so"]]
+        res["kabel"][str(k)] = dict(ok=False, grund=f"kein Weg in {tries} Paarungen (frei: von {sum(1 for x in rank['von'] if x[0])}, nach {sum(1 for x in rank['nach'] if x[0])})", potential=t["potential"], sekunden=round(time.time() - t0, 1))
+    print(k, "OK" if ok else "KEIN WEG", res["kabel"][str(k)].get("sekunden"), "s", tries, "Paarungen", res["kabel"][str(k)].get("laenge_mm"), flush=True)
+res["gesamt_s"] = round(time.time() - T0, 1); res["verlegt"] = sum(1 for v in res["kabel"].values() if v["ok"])
+json.dump(res, open(aus_w, "w"), indent=1); json.dump(ldir, open(aus_l, "w"), indent=1); print("GESAMT", res["gesamt_s"], "s", res["verlegt"], "/", len(folge))

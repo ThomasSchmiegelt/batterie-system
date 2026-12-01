@@ -1,0 +1,462 @@
+{
+ "origin": [
+  1553.0,
+  528.75,
+  116.99999999999999
+ ],
+ "vox": 2.0,
+ "dim": [
+  235,
+  188,
+  66
+ ],
+ "box": [
+  1553.0,
+  2020.0,
+  528.75,
+  901.25,
+  116.99999999999999,
+  237.00000000000014
+ ],
+ "deckel_tiefer_mm": 0.0,
+ "kabel": {
+  "1": {
+   "label": "HV_Zweig_1_Pyrosicherung_b__Vorladeschuetz_a_OFFEN",
+   "D": 6.0,
+   "potential": "plus",
+   "von": {
+    "punkt": [
+     1718.0,
+     619.2499999999999,
+     150.99999999999997
+    ],
+    "richtung_innen": [
+     0.0,
+     1.0,
+     0.0
+    ],
+    "zone": {
+     "geraet": "Pyrosicherung",
+     "eigene_teile": [
+      "Pyrosicherung",
+      "Bolzenverlaengerung_Pyrosicherung_a",
+      "Bolzenverlaengerung_Pyrosicherung_b"
+     ],
+     "achse_punkt": [
+      1737.5,
+      581.25,
+      141.0
+     ],
+     "achse_richtung": [
+      -1.0,
+      0.0,
+      0.0
+     ],
+     "radius_mm": 40.0,
+     "t_min": 13.0,
+     "t_max": 25.5
+    }
+   },
+   "nach": {
+    "punkt": [
+     1963.125,
+     651.55,
+     147.0
+    ],
+    "richtung_innen": [
+     1.0,
+     0.0,
+     0.0
+    ],
+    "zone": {
+     "geraet": "Vorladeschuetz",
+     "eigene_teile": [
+      "Vorladeschuetz",
+      "Bolzenverlaengerung_Vorladeschuetz_a",
+      "Bolzenverlaengerung_Vorladeschuetz_b"
+     ],
+     "achse_punkt": [
+      1925.125,
+      632.05,
+      147.0
+     ],
+     "achse_richtung": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "radius_mm": 40.0,
+     "t_min": 10.0,
+     "t_max": 25.5
+    }
+   },
+   "laenge_alt_mm": null
+  },
+  "2": {
+   "label": "HV_Zweig_2_Vorladeschuetz_b__Vorladewiderstand_a_OFFEN",
+   "D": 6.0,
+   "potential": "zwischen",
+   "von": {
+    "punkt": [
+     1846.875,
+     651.55,
+     157.0
+    ],
+    "richtung_innen": [
+     -1.0,
+     -0.0,
+     -0.0
+    ],
+    "zone": {
+     "geraet": "Vorladeschuetz",
+     "eigene_teile": [
+      "Vorladeschuetz",
+      "Bolzenverlaengerung_Vorladeschuetz_a",
+      "Bolzenverlaengerung_Vorladeschuetz_b"
+     ],
+     "achse_punkt": [
+      1884.875,
+      632.05,
+      147.0
+     ],
+     "achse_richtung": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "radius_mm": 40.0,
+     "t_min": 10.0,
+     "t_max": 25.5
+    }
+   },
+   "nach": {
+    "punkt": [
+     1793.5149999999999,
+     661.73,
+     139.72
+    ],
+    "richtung_innen": [
+     1.0,
+     0.0,
+     0.0
+    ],
+    "zone": {
+     "geraet": "Vorladewiderstand",
+     "eigene_teile": [
+      "Vorladewiderstand",
+      "Bolzenverlaengerung_Vorladewiderstand_a",
+      "Bolzenverlaengerung_Vorladewiderstand_b"
+     ],
+     "achse_punkt": [
+      1755.515,
+      642.23,
+      129.72
+     ],
+     "achse_richtung": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "radius_mm": 40.0,
+     "t_min": 10.0,
+     "t_max": 25.5
+    }
+   },
+   "laenge_alt_mm": null
+  },
+  "3": {
+   "label": "HV_Zweig_3_Vorladewiderstand_b__Abgriff_plus_OFFEN",
+   "D": 6.0,
+   "potential": "plus",
+   "von": {
+    "punkt": [
+     1661.75,
+     659.25,
+     182.3
+    ],
+    "richtung_innen": [
+     0.5507717451393501,
+     0.03932384994805246,
+     -0.8337290444631384
+    ],
+    "zone": {
+     "geraet": "Abgriff_plus",
+     "eigene_teile": [
+      "Abgriffbolzen_Abgriff_plus",
+      "Schiene_HV_ein_plus__Pyrosicherung_a",
+      "Schiene_Pyrosicherung_b__Hauptschuetz_plus_a",
+      "Schiene_Hauptschuetz_plus_b__HV250_plus"
+     ],
+     "achse_punkt": [
+      1620.75,
+      659.25,
+      185.45
+     ],
+     "achse_richtung": [
+      0.0,
+      0.0,
+      1.0
+     ],
+     "radius_mm": 40.0,
+     "t_min": -9.449999999999989,
+     "t_max": 2.8500000000000227
+    }
+   },
+   "nach": {
+    "punkt": [
+     1696.485,
+     661.73,
+     129.72
+    ],
+    "richtung_innen": [
+     -0.5507717451393501,
+     -0.03932384994805246,
+     0.8337290444631384
+    ],
+    "zone": {
+     "geraet": "Vorladewiderstand",
+     "eigene_teile": [
+      "Vorladewiderstand",
+      "Bolzenverlaengerung_Vorladewiderstand_a",
+      "Bolzenverlaengerung_Vorladewiderstand_b"
+     ],
+     "achse_punkt": [
+      1734.485,
+      642.23,
+      129.72
+     ],
+     "achse_richtung": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "radius_mm": 40.0,
+     "t_min": 10.0,
+     "t_max": 25.5
+    }
+   },
+   "laenge_alt_mm": null
+  },
+  "4": {
+   "label": "HV_Zweig_4_Abgriff_plus__Schmelzsicherung_a_OFFEN",
+   "D": 8.0,
+   "potential": "plus",
+   "von": {
+    "punkt": [
+     1632.75,
+     621.25,
+     185.29999999999998
+    ],
+    "richtung_innen": [
+     0.0,
+     -1.0,
+     0.0
+    ],
+    "zone": {
+     "geraet": "Abgriff_plus",
+     "eigene_teile": [
+      "Abgriffbolzen_Abgriff_plus",
+      "Schiene_HV_ein_plus__Pyrosicherung_a",
+      "Schiene_Pyrosicherung_b__Hauptschuetz_plus_a",
+      "Schiene_Hauptschuetz_plus_b__HV250_plus"
+     ],
+     "achse_punkt": [
+      1620.75,
+      659.25,
+      185.45
+     ],
+     "achse_richtung": [
+      0.0,
+      0.0,
+      1.0
+     ],
+     "radius_mm": 40.0,
+     "t_min": -7.449999999999989,
+     "t_max": 6.850000000000023
+    }
+   },
+   "nach": {
+    "punkt": [
+     1797.0,
+     642.75,
+     151.0
+    ],
+    "richtung_innen": [
+     -0.0,
+     -1.0,
+     -0.0
+    ],
+    "zone": {
+     "geraet": "Schmelzsicherung",
+     "eigene_teile": [
+      "Schmelzsicherung",
+      "Bolzenverlaengerung_Schmelzsicherung_a",
+      "Bolzenverlaengerung_Schmelzsicherung_b"
+     ],
+     "achse_punkt": [
+      1817.5,
+      680.75,
+      139.0
+     ],
+     "achse_richtung": [
+      -1.0,
+      -0.0,
+      0.0
+     ],
+     "radius_mm": 40.0,
+     "t_min": 10.0,
+     "t_max": 27.5
+    }
+   },
+   "laenge_alt_mm": null
+  },
+  "5": {
+   "label": "HV_Zweig_5_Schmelzsicherung_b__HV40_plus_OFFEN",
+   "D": 8.0,
+   "potential": "plus",
+   "von": {
+    "punkt": [
+     1563.5,
+     563.3000000000001,
+     129.5
+    ],
+    "richtung_innen": [
+     -0.0,
+     -1.0,
+     -0.0
+    ],
+    "zone": {
+     "geraet": "HV40",
+     "eigene_teile": [
+      "HV40"
+     ],
+     "achse_punkt": [
+      1543.0,
+      601.3,
+      141.5
+     ],
+     "achse_richtung": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "radius_mm": 40.0,
+     "t_min": 10.0,
+     "t_max": 27.5
+    }
+   },
+   "nach": {
+    "punkt": [
+     1933.0,
+     718.75,
+     151.0
+    ],
+    "richtung_innen": [
+     0.0,
+     1.0,
+     0.0
+    ],
+    "zone": {
+     "geraet": "Schmelzsicherung",
+     "eigene_teile": [
+      "Schmelzsicherung",
+      "Bolzenverlaengerung_Schmelzsicherung_a",
+      "Bolzenverlaengerung_Schmelzsicherung_b"
+     ],
+     "achse_punkt": [
+      1912.5,
+      680.75,
+      139.0
+     ],
+     "achse_richtung": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "radius_mm": 40.0,
+     "t_min": 10.0,
+     "t_max": 27.5
+    }
+   },
+   "laenge_alt_mm": null
+  },
+  "6": {
+   "label": "HV_Zweig_6_Abgriff_minus__HV40_minus_OFFEN",
+   "D": 8.0,
+   "potential": "minus",
+   "von": {
+    "punkt": [
+     1563.5,
+     621.5999999999999,
+     179.5
+    ],
+    "richtung_innen": [
+     0.4989930538547725,
+     0.8660953946514607,
+     0.029743899680755154
+    ],
+    "zone": {
+     "geraet": "HV40",
+     "eigene_teile": [
+      "HV40"
+     ],
+     "achse_punkt": [
+      1543.0,
+      621.5999999999999,
+      141.5
+     ],
+     "achse_richtung": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "radius_mm": 40.0,
+     "t_min": 10.0,
+     "t_max": 27.5
+    }
+   },
+   "nach": {
+    "punkt": [
+     1627.25,
+     732.25,
+     183.3
+    ],
+    "richtung_innen": [
+     -0.4989930538547725,
+     -0.8660953946514607,
+     -0.029743899680755154
+    ],
+    "zone": {
+     "geraet": "Abgriff_minus",
+     "eigene_teile": [
+      "Abgriffbolzen_Abgriff_minus",
+      "Schiene_HV_ein_minus__Shunt_a",
+      "Schiene_Shunt_b__Hauptschuetz_minus_a",
+      "Schiene_Hauptschuetz_minus_b__HV250_minus"
+     ],
+     "achse_punkt": [
+      1627.25,
+      694.25,
+      184.45
+     ],
+     "achse_richtung": [
+      0.0,
+      0.0,
+      1.0
+     ],
+     "radius_mm": 40.0,
+     "t_min": -8.449999999999989,
+     "t_max": 5.850000000000023
+    }
+   },
+   "laenge_alt_mm": null
+  }
+ },
+ "belegt": 346423,
+ "bare": {
+  "plus": 15148,
+  "minus": 13301,
+  "zwischen": 1713
+ },
+ "teile_leit": 86
+}

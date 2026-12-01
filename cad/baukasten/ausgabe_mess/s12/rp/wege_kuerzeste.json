@@ -1,0 +1,250 @@
+{
+ "reihenfolge": [
+  2,
+  3,
+  6,
+  4,
+  1,
+  5
+ ],
+ "variante": "kuerzeste",
+ "voxel_mm": 2.0,
+ "felder_s": 0.79,
+ "kabel": {
+  "2": {
+   "ok": false,
+   "grund": "Anschluss blockiert",
+   "anschluss": "von",
+   "ort_mm": [
+    1810.9,
+    651.5,
+    157.0
+   ],
+   "ueberschuss_mm": -2.3,
+   "versuche": [],
+   "sekunden": 0.72,
+   "huelsenrichtung_geaendert": [],
+   "potential": "zwischen",
+   "luftlinie_mm": 57.0
+  },
+  "3": {
+   "ok": true,
+   "rand": 0,
+   "poly": [
+    [
+     1661.75,
+     659.25,
+     182.3
+    ],
+    [
+     1696.485,
+     661.73,
+     129.72
+    ]
+   ],
+   "D": 6.0,
+   "R": 30.0,
+   "versuche": [
+    {
+     "art": "Direktverbindung"
+    }
+   ],
+   "stub": [
+    0,
+    0
+   ],
+   "pfad_zellen": 0,
+   "d0": [
+    0.5507717451393501,
+    0.03932384994805246,
+    -0.8337290444631384
+   ],
+   "d1": [
+    -0.5507717451393501,
+    -0.03932384994805246,
+    0.8337290444631384
+   ],
+   "sekunden": 0.69,
+   "huelsenrichtung_geaendert": [],
+   "laenge_mm": 63.1,
+   "laenge_verrundet_mm": 63.1,
+   "S_min_mm_roh": null,
+   "potential": "plus",
+   "luftlinie_mm": 63.1
+  },
+  "6": {
+   "ok": false,
+   "grund": "Anschluss blockiert",
+   "anschluss": "von",
+   "ort_mm": [
+    1578.0,
+    646.7,
+    180.4
+   ],
+   "ueberschuss_mm": -10.6,
+   "versuche": [],
+   "sekunden": 1.37,
+   "huelsenrichtung_geaendert": [],
+   "potential": "minus",
+   "luftlinie_mm": 127.8
+  },
+  "4": {
+   "ok": false,
+   "grund": "Anschluss blockiert",
+   "anschluss": "nach",
+   "ort_mm": [
+    1797.0,
+    600.8,
+    151.0
+   ],
+   "ueberschuss_mm": -5.0,
+   "versuche": [],
+   "sekunden": 0.67,
+   "huelsenrichtung_geaendert": [],
+   "potential": "plus",
+   "luftlinie_mm": 169.2
+  },
+  "1": {
+   "ok": false,
+   "versuche": [
+    {
+     "it": 0,
+     "rand": 0,
+     "ecken": 5,
+     "fehler": [
+      "Segment 0 6.0 < 30.1",
+      "Segment 4 24.6 < 38.4"
+     ],
+     "s": 3.24,
+     "expandiert": 318578
+    },
+    {
+     "it": 0,
+     "rand": 2,
+     "ecken": 5,
+     "fehler": [
+      "Segment 0 6.0 < 30.1",
+      "Segment 3 12.2 < 33.1"
+     ],
+     "s": 2.86,
+     "expandiert": 301425
+    },
+    {
+     "it": 0,
+     "rand": 4,
+     "ecken": 5,
+     "fehler": [
+      "Segment 0 6.0 < 30.1",
+      "Segment 3 8.2 < 31.2"
+     ],
+     "s": 2.58,
+     "expandiert": 283307
+    },
+    {
+     "it": 0,
+     "rand": 6,
+     "ecken": 5,
+     "fehler": [
+      "Segment 0 6.0 < 30.1",
+      "Segment 3 6.3 < 29.8"
+     ],
+     "s": 2.35,
+     "expandiert": 264519
+    },
+    {
+     "it": 0,
+     "rand": 9,
+     "ecken": 5,
+     "fehler": [
+      "Segment 0 6.0 < 30.1",
+      "Segment 3 4.5 < 28.0"
+     ],
+     "s": 1.82,
+     "expandiert": 225354
+    },
+    {
+     "it": 0,
+     "rand": 12,
+     "ecken": 6,
+     "fehler": [
+      "Segment 0 6.0 < 30.6",
+      "Segment 1 24.2 < 34.4"
+     ],
+     "s": 1.59,
+     "expandiert": 202165
+    },
+    {
+     "it": 1,
+     "rand": 0,
+     "ecken": 5,
+     "fehler": [
+      "Segment 3 6.3 < 26.4"
+     ],
+     "s": 9.89,
+     "expandiert": 877774
+    },
+    {
+     "it": 1,
+     "rand": 2,
+     "ecken": 5,
+     "fehler": [
+      "Segment 3 2.8 < 24.8"
+     ],
+     "s": 8.84,
+     "expandiert": 802461
+    },
+    {
+     "it": 1,
+     "rand": 4,
+     "grund": "kein Weg",
+     "expandiert": 1222917,
+     "s": 12.03
+    },
+    {
+     "it": 1,
+     "rand": 6,
+     "grund": "kein Weg",
+     "expandiert": 1089191,
+     "s": 10.16
+    },
+    {
+     "it": 1,
+     "rand": 9,
+     "grund": "kein Weg",
+     "expandiert": 868431,
+     "s": 7.36
+    },
+    {
+     "it": 1,
+     "rand": 12,
+     "grund": "kein Weg",
+     "expandiert": 427,
+     "s": 0.08
+    }
+   ],
+   "grund": "keine g\u00fcltige verrundete Bahn",
+   "sekunden": 64.87,
+   "huelsenrichtung_geaendert": [],
+   "potential": "plus",
+   "luftlinie_mm": 247.3
+  },
+  "5": {
+   "ok": false,
+   "grund": "Anschluss blockiert",
+   "anschluss": "von",
+   "ort_mm": [
+    1563.5,
+    530.3,
+    129.5
+   ],
+   "ueberschuss_mm": -5.0,
+   "versuche": [],
+   "sekunden": 0.67,
+   "huelsenrichtung_geaendert": [],
+   "potential": "plus",
+   "luftlinie_mm": 401.4
+  }
+ },
+ "gesamt_s": 70.0,
+ "verlegt": 1
+}

@@ -1,0 +1,52 @@
+{
+ "reihenfolge": [
+  5,
+  1,
+  4,
+  6,
+  3,
+  2
+ ],
+ "variante": "laengste",
+ "voxel_mm": 2.0,
+ "kabel": {
+  "5": {
+   "ok": false,
+   "grund": "kein Weg in 3 Paarungen (frei: von 1, nach 3)",
+   "potential": "plus",
+   "sekunden": 6.1
+  },
+  "1": {
+   "ok": false,
+   "grund": "kein Weg in 8 Paarungen (frei: von 4, nach 2)",
+   "potential": "plus",
+   "sekunden": 122.7
+  },
+  "4": {
+   "ok": false,
+   "grund": "kein Weg in 0 Paarungen (frei: von 4, nach 0)",
+   "potential": "plus",
+   "sekunden": 0.7
+  },
+  "6": {
+   "ok": false,
+   "grund": "kein Weg in 0 Paarungen (frei: von 0, nach 3)",
+   "potential": "minus",
+   "sekunden": 0.7
+  },
+  "3": {
+   "ok": false,
+   "grund": "kein Weg in 8 Paarungen (frei: von 4, nach 2)",
+   "potential": "plus",
+   "sekunden": 117.5
+  },
+  "2": {
+   "ok": false,
+   "grund": "kein Weg in 0 Paarungen (frei: von 0, nach 0)",
+   "potential": "zwischen",
+   "sekunden": 0.7
+  }
+ },
+ "gesamt_s": 248.3,
+ "verlegt": 0
+}

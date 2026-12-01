@@ -11,3 +11,6 @@
 - 17:15 Raster mit Deckel korrigiert (3 Raster), test_nicht_erfuellbar eng30/eng60 laufen (eng30: 1 3 4 5 6 nicht, eng60 2-6), anschluss.py: K4 von/nach, K5 von, K6 beide Anschlüsse in S10-Rahmen verletzt. lauf_alle.sh läuft. NÄCHSTES: bau.py für beste Variante, luftstrecke3d, bild, ERGEBNIS
 - 17:18 bau.py laengste_frei: K1-3 verlegt, P6 ok (R 30), 0 Kollisionen; luftstrecke3d (luft/luftstrecke3d_RP.json) 0 Verletzungen mit neuem Kabel (66 gesamt = Bestand, gleich S10 alt). NÄCHSTES: kürzeste-Läufe abwarten, bild.py, Lager, ERGEBNIS
 - 17:27 bild.png im Lager, VER-009_ERGEBNIS.md geschrieben. Fertig.
+- 17:28 VER-009b gestartet (Opus: Anschlusszone eigenes Gerät, a', Widerspruch Luft, K4-BMS melden)
+- 17:32 VER-009b: raster.py mit Anschlusszone (own_k_e Masken, zone in terminals.json) in lauf_b/. NÄCHSTES: planer Zone einbauen, Vorprüfung Anschluss, Läufe, Bild, Abschnitt
+- 17:37 VER-009b: laengste_frei 3/6 45 s, kuerzeste_frei 3/6 51 s, extra alle (Geräteanschlüsse drehbar) 4/6 84 s (K5 Kollision Wanne 30 mm3); bau+luftstrecke 0 Verletzungen mit Kabel; Bild bild_b.png. NÄCHSTES: Abschnitt VER-009b, Lager, Rückmeldung

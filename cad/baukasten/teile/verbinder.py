@@ -842,6 +842,7 @@ def _zweige(ctx):
                     cand_ = []; out_ = []
                     for u_ in dirs_:
                         for so_ in ((0.0, dd_, -dd_) if abg_ else (0.0, dd_, -dd_, 2 * dd_, -2 * dd_)):
+                            if fd_ is not None and len(fd_) > 3 and abs(so_ - fd_[3]) > 0.01: continue
                             L0_ = _lug(ctx, n_, idx_, u_, rc, so_)
                             if not abg0_ and L0_['ende'].z - r < zf + 0.5: _dbg.setdefault((n_, so_), ('boden', 'huelse')); continue          # Kabel (Radius r) am Hülsenende nicht unter Boden + 0,5 mm
                             cand_.append((L0_["ende"].z + (R if abs(u_.z) > 0.99 else 2 * R), abs(so_), len(cand_), u_, so_, L0_))
@@ -883,9 +884,11 @@ def _zweige(ctx):
                                     if bad_: ok_ = False; _dbg.setdefault((n_, so_), (nm_, 'palme' if part_ is L_['palme'] else 'barrel')); break
                                 if not ok_: break
                             if ok_:
-                                L_["u"] = u_; L_["flach"] = abg_; out_.append(L_)
-                                if len(out_) >= (24 if abg_ else 6): break
+                                L_["u"] = u_; L_["flach"] = abg_; L_["so"] = so_; out_.append(L_)
+                                if len(out_) >= (40 if os.environ.get('G5_LUGDUMP') else (24 if abg_ else 6)): break
                         if os.environ.get('G5_DBG'): print(f'DBG lug {n_} idx {idx_}: {len(out_)} Drehlagen ok; abgelehnt {[(k_[1], v_) for k_, v_ in _dbg.items() if k_[0] == n_][:8]}; ok u={[tuple(round(c_, 2) for c_ in l_["u"]) for l_ in out_]}', flush=True)
+                        if out_ and os.environ.get('G5_LUGDUMP'):
+                            with open(ROOT / os.environ['G5_LUGDUMP'], 'a', encoding='utf-8') as f_: f_.write(json.dumps(dict(n=n_, k=k + 1, idx=idx_, flach=bool(abg_), pos=[st[n_]['pos'].x, st[n_]['pos'].y, st[n_]['pos'].z], D=D, cands=[dict(u=[l_['u'].x, l_['u'].y, l_['u'].z], so=round(l_['so'], 3), ende=[l_['ende'].x, l_['ende'].y, l_['ende'].z]) for l_ in out_])) + '\n')
                         if out_: return out_
                     if flach_ and not abg0_: return []                                  # seitlich nicht möglich: Rückfall Winkelkabelschuh
                     (_zs0, _a0, _i0, u0_, so0_, L0_) = cand_[0]                    # keine kollisionsfreie Drehlage: erste Drehlage trotzdem verwenden (Autor 2026-12-01), Kollision erscheint in der Montage
