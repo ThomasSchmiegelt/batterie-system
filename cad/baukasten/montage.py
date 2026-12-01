@@ -20,7 +20,7 @@ import importlib
 MODULFOLGE = ["zelle", "schaltbox", "verbinder", "elektronik", "kaufteile", "normteile", "gehaeuse", "kuehlung"]   # Gehäuse/Kühlung zuletzt: lesen Lagen, die andere Module in ctx ablegen
 KOLL_MM3 = 1.0          # Schnittvolumen unter 1 mm³ = Kontakt, kein Fehler
 MASSE_TOL = 0.03        # ERW-G5
-OUT = ROOT / "cad/baukasten/ausgabe"; (OUT / "step").mkdir(parents=True, exist_ok=True)
+OUT = ROOT / os.environ.get("G5_AUSGABE", "cad/baukasten/ausgabe"); (OUT / "step").mkdir(parents=True, exist_ok=True)
 t0 = time.time()
 NUR = [m for m in os.environ.get("G5_NUR", "").split(",") if m]
 
