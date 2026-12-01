@@ -7,7 +7,7 @@ Aufruf (FreeCAD, nur lesend am montierten Modell):
 Leitfähige blanke HV-Teile: Schienen, Geräte-Bolzen (Zylinderflächen R4 aus den Gerätekörpern), Bolzenverlängerungen, Scheiben, Muttern, Kabelschuhe.
 Potential (plus/minus/zwischen) aus modell.json (Verbindungen = Stromlaufplan); Bolzen, Muttern usw. übernehmen das Potential der berührten Schiene bzw. des Kabelschuhs
 (Kontakt = Abstand < 0,6 mm). Pass: Teile verschiedener Potentiale >= 10 mm, jedes HV-Teil zu Wanne, Deckel und Befestigungsschrauben (M5 BT-710) >= 10 mm.
-Isoliermaterial dazwischen (Durchführung, Schrumpfschlauch) -> dort gilt Kriechstrecke 20 mm, mit Vermerk. Kabelmantel darf an Isolierung anliegen, aber nicht
+
 < 10 mm über blanken Bolzen/Mutter/Scheibe anderen Potentials. Ausgabe luftstrecke3d_<Kennung>.json und .png (Draufsicht, Seitenansicht)."""
 import json, os, re, itertools
 import FreeCAD, Part
@@ -96,6 +96,7 @@ for k, (_d, i, j) in enumerate(kanten):          # gleiche Netznummer für berü
             if t_["netz"] == nb_: t_["netz"] = na_
 netz = {t_["netz"] for t_ in leit}
 unbekannt = sorted({t["name"] for t in leit if t["pot"] is None})
+leit = [t for t in leit if t["pot"]]      # nur Teile auf HV-Potential zählen; Teile ohne Potential (nicht an Schiene/Kabelschuh) sind Masse oder nicht HV
 kabel = [t for t in teile if t["g"] == "kabel"]
 isol = [t for t in teile if t["g"] == "isol"]
 umgebung = [t for t in teile if t["g"] in ("box", "befschr")]
@@ -133,14 +134,28 @@ for kb in kabel:
         r = dist(kb, a, GRENZE)
         if r and r[0] < GRENZE:
             verletzt.append(dict(paar=[kb["name"], a["name"]], potentiale=[kb["pot"], a["pot"]], abstand_mm=round(r[0], 2), punkt_mm=[round(r[1].x, 1), round(r[1].y, 1), round(r[1].z, 1)], art="Kabel über blankem Bolzen anderen Potentials"))
+def ursache(e):
+    n = " ".join(e["paar"])
+    if e["art"].startswith("Kabel"): return "Kabel über blankem Bolzen anderen Potentials"
+    if "HV_ein" in n: return "HV-Eingang / Durchführung"
+    if "HV250" in n or "HV40" in n or "Bolzen_NV" in n: return "Stecker (HV250, HV40)"
+    if any(s in n for s in ("Hauptschuetz", "Vorladeschuetz", "Vorladewiderstand", "Pyrosicherung", "Schmelzsicherung", "Shunt")): return "Geräteklemmen / Schützpole / Sicherungen / Shunt"
+    if "Schiene_" in n and e["art"] == "blank-blank": return "Schiene gegen Schiene"
+    return "Sonstige"
+gruppen = {}
+for e in verletzt:
+    e["ursache"] = ursache(e); g_ = gruppen.setdefault(e["ursache"], dict(anzahl=0, kleinster_abstand_mm=1e9, kleinstes_paar=None, art=set()))
+    g_["anzahl"] += 1; g_["art"].add(e["art"])
+    if e["abstand_mm"] < g_["kleinster_abstand_mm"]: g_["kleinster_abstand_mm"] = e["abstand_mm"]; g_["kleinstes_paar"] = e["paar"]
+for g_ in gruppen.values(): g_["art"] = sorted(g_["art"])
 allem = [v["abstand_mm"] for v in verletzt]
 erg = dict(hinweis="KI-generiert (Claude Sonnet 5.5, luftstrecke3d.py), Entwurf", kennung=KENN, fcstd=FCSTD, grenze_mm=GRENZE, kriechstrecke_mm=KRIECH,
            leitfaehige_teile=len(leit), kabel=len(kabel), umgebungsteile=len(umgebung), isolierteile=len(isol), netze=len(netz), potential_konflikte=konflikt,
-           potential_unbekannt=unbekannt, verletzungen=sorted(verletzt, key=lambda e: e["abstand_mm"]), vermerke=notizen, kleinster_abstand_mm=min(allem) if allem else None,
+           potential_unbekannt=unbekannt, gruppen=gruppen, verletzungen=sorted(verletzt, key=lambda e: e["abstand_mm"]), vermerke=notizen, kleinster_abstand_mm=min(allem) if allem else None,
            bestanden=(not verletzt and not konflikt))
 os.makedirs(AUS, exist_ok=True)
 json.dump(erg, open(os.path.join(AUS, f"luftstrecke3d_{KENN}.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-print("LUFT", KENN, "bestanden" if erg["bestanden"] else "DURCHGEFALLEN", len(verletzt), "Verletzungen,", len(konflikt), "Potentialkonflikte,", len(notizen), "Vermerke, Teile", len(leit))
+print("GRUPPEN", {k: (v["anzahl"], v["kleinster_abstand_mm"]) for k, v in gruppen.items()}); print("LUFT", KENN, "bestanden" if erg["bestanden"] else "DURCHGEFALLEN", len(verletzt), "Verletzungen,", len(konflikt), "Potentialkonflikte,", len(notizen), "Vermerke, Teile", len(leit))
 
 # Bild (Draufsicht und Seitenansicht)
 import matplotlib; matplotlib.use("Agg"); import matplotlib.pyplot as plt

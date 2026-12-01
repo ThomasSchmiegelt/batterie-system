@@ -1,7 +1,7 @@
 {
  "hinweis": "KI-generiert (Claude Sonnet 5.5, anordnung.py), Entwurf. VER-006 Schritt 2, Auftrag auftraege/2026-11-30_sonnet_umordnung_cad_BT-710.md. Koordinaten: Box-Außenecke vorn-links = (0,0), x nach hinten, y quer, mm.",
- "datum": "2026-11-30 21:06",
- "quelle_lauf": "start16.json",
+ "datum": "2026-12-01 09:24",
+ "quelle_lauf": "start18.json",
  "stecker_plus_y": "min",
  "box_aussen_mm": [
   443.0,
@@ -90,7 +90,7 @@
   "Vorladewiderstand": {
    "mitte_mm": [
     170.0,
-    90.0
+    87.0
    ],
    "drehung_k": 1,
    "drehung_grad": 90,
@@ -103,11 +103,11 @@
     "schrauben_welt_mm": [
      [
       185.0,
-      71.02
+      68.02
      ],
      [
       155.0,
-      71.02
+      68.02
      ]
     ]
    }
@@ -438,14 +438,14 @@
    "von": "Vorladeschuetz.b",
    "nach": "Vorladewiderstand.a",
    "potential": "zwischen",
-   "luftlinie_manhattan_mm": 152.5
+   "luftlinie_manhattan_mm": 149.5
   },
   {
    "nr": 3,
    "von": "Vorladewiderstand.b",
    "nach": "Hauptschuetz_plus.b",
    "potential": "plus",
-   "luftlinie_manhattan_mm": 101.0
+   "luftlinie_manhattan_mm": 98.0
   },
   {
    "nr": 4,
@@ -476,7 +476,7 @@
   "ebenen_modell": 1,
   "schienenlaenge_mm": 794.0,
   "schienenlaenge_heute_hauptpfad_mm": 1186.8,
-  "kabel_luftlinie_mm": 1410.5,
+  "kabel_luftlinie_mm": 1404.5,
   "min_grundrissabstand_mm": 10.0,
   "flaeche_aussen_mm2": 154385.5,
   "flaeche_heute_mm2": 154385.5,
@@ -517,7 +517,7 @@
    ],
    "Vorladewiderstand": [
     170.0,
-    90.0
+    87.0
    ],
    "Isolationswaechter": [
     405.0,

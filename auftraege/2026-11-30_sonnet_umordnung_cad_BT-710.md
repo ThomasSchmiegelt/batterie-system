@@ -12,3 +12,16 @@
 2. Kabel: vorhandene HV-Leitungs-/Kabelschuh-Annahmen nutzen (grep A_e2_hv, A_e2d_kabelschuh, A_g54); fehlende als A_g7_* mit Kommentar „Annahme ENT-neu“ (10 mm² / 4 mm², Biegeradius 5×D). Kabel als Rohrbogen-Körper mit Kabelschuh und Schrumpfschlauch an jedem Ende, Werkstoff Cu + Isolierung, Masse aus Querschnitt.
 3. Gerätebefestigung M5 Linsenkopf (Regel 8) und Lage als A_g7_* mit Verweis auf die Akte. Montage LFP und NMC bis 0 Kollisionen, Regress Zerlegung (P1–P5), fertigbarkeit.py (aktueller Stand) neu, stand_umgeordnet.json (Kreuzungen, Ebenen, Schienen-/Kabellänge, Box L×B×H, Modellfehler, A/B/C, Kollisionen, Masse).
 4. Keine Explosion/Vergleichsbilder (kommen danach). Kein Commit. Rückmeldung max. 6 Zeilen per SendMessage, mit Vorschlagszeile docs/08.
+
+## Nachtrag Opus 2026-12-01 (nach Abbruch Höhe, gilt vor allem anderen)
+Die Box wird nicht erhöht.
+1. **Zweig 5:** Die Schmelzsicherung kommt vorn neben HV40. Zweig 5 wird damit ≤ 150 mm lang und läuft nicht über das höchste Gerät. Abstand ≥ 10 mm zu den Hauptschienen. Wenn das nicht passt, führt Zweig 5 um das Gerät herum. Abstand 1 mm zum Deckel.
+2. **Bolzenverlängerung:** nur an den Gerätebolzen mit Kabelschuhstapel. Die Steckerbolzen behalten die Länge aus dem Datenblatt, außer der Stapel verlangt mehr; die Länge kommt aus dem Stapel, mit assert ≤ 40 mm. Ziel: 0 Montagefehler.
+3. **Stapelreihenfolge:** Gerät → Schiene → Kabelschuh → Scheibe → Mutter. Damit gibt es keine Kollision Schiene/Kabelschuh.
+4. **luftstrecke3d:**
+   - Nur HV-Potentialteile zählen. Deckel- und Geräteschrauben und die Wanne gelten als Masse bzw. Gehäuse.
+   - Ergebnis nach Ursache gruppieren (Anzahl und kleinster Abstand je Gruppe).
+   - Am HV-Eingang gilt der Kriechweg der Durchführung von 20 mm.
+   - Abbruch nur, wenn nach dieser Einstufung echte HV-Paare unter 10 mm übrig bleiben. Dann gruppiert melden.
+5. **Messläufe** schreiben nach `cad/baukasten/ausgabe_mess/`, die Hauptausgabe bleibt unberührt.
+6. **Danach der volle S3-Lauf:** Montage LFP und NMC, luftstrecke3d, Regression, Fertigbarkeit, stand_umgeordnet.json, ENT-216 ausfüllen, Lager.

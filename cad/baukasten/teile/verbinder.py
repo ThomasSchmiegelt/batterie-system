@@ -557,18 +557,19 @@ def _basis(b, u):
     return __import__("FreeCAD").Matrix(d.x, u.x, w.x, P.x, d.y, u.y, w.y, P.y, d.z, u.z, w.z, P.z, 0, 0, 0, 1)
 
 
-def _lug(ctx, n, idx, u, rc):
+def _lug(ctx, n, idx, u, rc, s_over=None):
     """90°-Winkelkabelschuh Nr. idx im Stapel des Bolzens n (VER-006, Opus 2026-12-01): Palme (Dicke tl, Breite pw) liegt im Stapel senkrecht zur Bolzenachse, reicht Lb in Richtung u (immer +z) und trägt
     die Hülse (Länge hu, Radius rc) mit der Achse in u, damit verlässt das Kabel den Bolzen senkrecht nach oben. Hülsen mehrerer Schuhe am selben Bolzen sitzen seitlich versetzt (0, +d, -d, d = 2 rc + 2),
     die Palme wird dann entsprechend breiter. Rückgabe dict(palme, barrel, ende (Hülsenende), dir = u)."""
     b = _stapel(ctx)[n]; pw, tl, Lb, hu = a("A_g7_kabelschuh_zweig_mm"); bo = a("A_e2d_schiene_bohrung_mm") / 2
     dc = b["innen"] + idx * tl + tl / 2; M = _basis(b, u); pl = __import__("FreeCAD").Placement(M)
-    dd_ = 2 * rc + 2.0; s_ = (0.0, dd_, -dd_)[idx % 3]
+    dd_ = 2 * rc + 2.0; s_ = (0.0, dd_, -dd_)[idx % 3] if s_over is None else s_over
     z0_, z1_ = min(-pw / 2, s_ - rc), max(pw / 2, s_ + rc)
     pal = quader(dc - tl / 2, 0.0, z0_, dc + tl / 2, Lb, z1_).fuse(quader(dc - tl / 2, -pw / 2, -pw / 2, dc + tl / 2, 0.0, pw / 2)).cut(Part.makeCylinder(bo, tl + 2, V(dc - tl / 2 - 1, 0, 0), V(1, 0, 0)))
-    bar = Part.makeCylinder(rc, hu, V(dc, Lb, s_), V(0, 1, 0))
+    xb = dc + rc - tl / 2                       # Hülse sitzt außen auf der Palme (Palme innen), sonst ragt sie in die Schiene (Opus 2026-12-01, Stapel Gerät → Schiene → Kabelschuh)
+    bar = Part.makeCylinder(rc, hu, V(xb, Lb, s_), V(0, 1, 0))
     pal = setze(pal, pl); bar = setze(bar, pl)
-    ende = pl.multVec(V(dc, Lb + hu, s_))
+    ende = pl.multVec(V(xb, Lb + hu, s_))
     return dict(palme=pal, barrel=bar, ende=ende, dir=u, dc=dc)
 
 
@@ -690,7 +691,21 @@ def _zweige(ctx):
                             sm_.append(pth[j]); i = j
                         res_ = sm_
                     _pl_cache[key] = res_; return res_
-                La = _lug(ctx, na, ends[0][2], up, rc); Lb_ = _lug(ctx, nb, ends[1][2], up, rc)      # 90°-Winkelkabelschuhe: Abgang +z (Opus 2026-12-01)
+                def lug_waehlen(n_, idx_):
+                    dd_ = 2 * rc + 2.0
+                    for so_ in (0.0, dd_, -dd_, 2 * dd_, -2 * dd_, 3 * dd_, -3 * dd_):
+                        L_ = _lug(ctx, n_, idx_, up, rc, so_); ok_ = True
+                        for part_ in (L_['palme'], L_['barrel']):
+                            bp_ = part_.BoundBox
+                            for nm_, ob_ in obst + [('lug', x_) for g_ in gelegt for (_n, pa_, ba_) in g_['lugs'] for x_ in (pa_, ba_)]:
+                                if nm_ == 'bolzen:' + n_ or not bp_.intersect(ob_.BoundBox): continue
+                                try: v_ = part_.common(ob_).Volume
+                                except Exception: v_ = 1.0
+                                if v_ > 0.5: ok_ = False; break
+                            if not ok_: break
+                        if ok_: return L_
+                    raise SystemExit(f'Kabelschuh an {n_}: keine kollisionsfreie seitliche Lage')
+                La = lug_waehlen(na, ends[0][2]); Lb_ = lug_waehlen(nb, ends[1][2])      # 90°-Winkelkabelschuhe: Abgang +z, seitlich versetzt wo die Schiene im Weg ist (Opus 2026-12-01)
                 A_, B_ = La["ende"], Lb_["ende"]; ua = ub = up
                 zmin_ = max(A_.z, B_.z) + R; defizit = zmin_ + r + 1.0 - zw      # Kabelebene: Abgang + Bogen R; > 0: Höhe unter dem Deckel reicht nicht
                 for dz_c in range(0, 200, 5):
