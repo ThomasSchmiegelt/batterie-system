@@ -1,4 +1,4 @@
-| Dok.-Nr. | BAT-DOC-30 | Version | 0.2 | Status | Entwurf |
+| Dok.-Nr. | BAT-DOC-30 | Version | 0.3 | Status | Entwurf |
 |---|---|---|---|---|---|
 | Titel | Konstruktionsverfahren: Regeln vor dem CAD, Prüftore bei jeder Montage, Vorentwurf durch den Konstrukteur | Ersteller | Claude Opus 5.5 (KI) | Prüfer | – (Autor) |
 
@@ -87,6 +87,18 @@ Ziel ist ein Aufruf `bash cad/baukasten/tore.sh <BT>`, der P1 bis P5 nacheinande
 2. **Abbruch nur bei** technischem Defekt (Skript läuft nicht) oder einer neuen Auslegungsfrage, die der Autor entscheiden muss. Kollisionen, Luftstrecke und Biegeradius sind **kein** Abbruchgrund.
 3. **Fehlerschleife (/loop):** Je Durchlauf wird der schwerste offene Fehler bearbeitet. Danach laufen die Tore neu, der Stand wird archiviert (STAENDE.md) und die Fehlerliste aktualisiert. Die Schleife endet, wenn die Liste leer ist, wenn zwei Durchläufe keinen Fortschritt bringen oder wenn eine Auslegungsfrage an den Autor geht.
 4. **Freigabe** ist nur mit leerer oder vom Autor akzeptierter Fehlerliste möglich.
+
+## 7 Grundsatz: nur neu bauen, was sich geändert hat (Autor 2026-12-01)
+> „meiner meinung nach muss nicht immer alles neu gebaut werden sondern nur die entsprechende komponente.“
+
+Anlass: Ein Schaltbox-Stand brauchte etwa 90 min, weil jede Änderung das ganze Pack zweimal neu aufbaute.
+1. **Bauteil-Cache:** Jeder Generator bekommt einen Schlüssel, nämlich die Prüfsumme seiner Eingänge. Dazu gehören die Parameter aus parameter.json, die betroffenen Annahmen, das Layout und der Quelltext des Generators samt importierter Bausteine. Das Ergebnis liegt als BREP im Cache (`cad/cache/<BT>/<schlüssel>.brep`). Ist der Schlüssel unverändert, wird geladen statt gebaut.
+2. **Prüfungen inkrementell:**
+   - P1/P2 rechnen nur Paare, an denen ein geändertes Teil beteiligt ist. Die übrigen Paare kommen aus dem letzten Lauf.
+   - P4 rechnet nur geänderte Teile.
+   - Die Zerlegung baut nur geänderte Äste neu.
+3. **Teilmontage** (VER-010) ist die erste Stufe: nur die geänderte Baugruppe mit Umgebung.
+4. **Vollständiger Neubau ohne Cache** bei jeder Freigabe, jeder Abgabe (REL) und am Ende jeder Schleife. So zeigt sich, ob der Cache etwas verschluckt hat (Abweichung = Befund).
 
 ---
 *KI-generiert (Claude Opus 5.5, 2026-12-01). Status Entwurf. Freigabe nur durch den Autor.*
