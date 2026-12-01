@@ -93,16 +93,32 @@ for z in bericht:
 # ---------------------------------------------------------------- Kollisionen (nur zwischen verschiedenen Positionen)
 koll = []
 if os.environ.get("G5_KOLLISION", "1") == "1":
+    # VER-010b: G5_KOLL_ALT=<Datei>: Ergebnisse je Paar (Name + Formsignatur beider Teile) aus dem letzten Lauf wiederverwenden; gerechnet werden nur Paare mit geaendertem Teil.
+    # Die Datei wird mit den in diesem Lauf gesehenen Paaren neu geschrieben. Ohne die Variable rechnet P1 alle Paare wie bisher.
+    KALT = os.environ.get("G5_KOLL_ALT"); alt = {}; neu = {}; n_neu = n_alt = 0
+    if KALT:
+        import zcache as ZC
+        if (ROOT / KALT).exists(): alt = json.load(open(ROOT / KALT, encoding="utf-8"))
+        sigs = [f"{t.name}§{ZC.shape_sig(t.shape)}" for t in alle]
     bbs = [t.shape.BoundBox for t in alle]
     for i in range(len(alle)):
         for j in range(i + 1, len(alle)):
             if alle[i].pos == alle[j].pos or not bbs[i].intersect(bbs[j]): continue
-            try:
-                v = alle[i].shape.common(alle[j].shape).Volume
-            except Exception as e:
-                v = -1
+            ks = f"{sigs[i]}§§{sigs[j]}" if KALT else None
+            if ks is not None and ks in alt:
+                v = alt[ks]; n_alt += 1
+            else:
+                n_neu += 1
+                try:
+                    v = alle[i].shape.common(alle[j].shape).Volume
+                except Exception as e:
+                    v = -1
+            if ks is not None and v >= 0: neu[ks] = v
             if v > KOLL_MM3 or v < 0:
                 koll.append((alle[i].name, alle[j].name, round(v, 1)))
+    if KALT:
+        (ROOT / KALT).parent.mkdir(parents=True, exist_ok=True); json.dump(neu, open(ROOT / KALT, "w", encoding="utf-8"))
+        print(f"P1: {n_neu} Paare gerechnet, {n_alt} aus {KALT} uebernommen", flush=True)
     for k in koll[:50]: fehler.append(f"Kollision {k[0]} ↔ {k[1]}: {k[2]} mm³")
 
 # ---------------------------------------------------------------- Tor P6 Biegeradius (V-004) und Tor P7 Wandspalt (V-003, Prüflücke P1)

@@ -47,6 +47,7 @@ for quelle in (_PJ.get("A", {}), HIER / "annahmen.json", HIER / "annahmen_g5.jso
         if isinstance(w, dict) and VAR in w: w = w[VAR]      # Wert je Variante
         if isinstance(v, dict) and v.get("varianten") and VAR not in v["varianten"]: continue
         _A[k] = w
+LESE = None   # VER-010b: wenn ein dict, tragen p()/a()/hat_a() jeden gelesenen Wert ein (Cache-Schluessel aus gelesenen Werten, cad/teilmontage/cache.py)
 GENUTZT = {"p": set(), "a": set()}   # für den Prüfbericht: welche Akten/Annahmen hat ein Lauf gelesen
 
 def p(bt, merkmal, roh=False):
@@ -56,6 +57,7 @@ def p(bt, merkmal, roh=False):
         raise SystemExit(f"FEHLT Akte: {bt}/{merkmal} (Variante {VAR})")
     GENUTZT["p"].add(f"{bt}/{merkmal} ← {e.get('entscheidung')}")
     w = e["wert"]
+    if LESE is not None: LESE[f"p|{bt}|{merkmal}"] = w
     return w if roh or not isinstance(w, (int, float)) else float(w)
 
 def a(name):
@@ -64,9 +66,12 @@ def a(name):
         raise SystemExit(f"FEHLT Annahme: {name} (Variante {VAR}) → in annahmen_g5.json mit Herkunft eintragen")
     GENUTZT["a"].add(name)
     w = _A[name]
+    if LESE is not None: LESE[f"a|{name}"] = w
     return [float(x) for x in w] if isinstance(w, list) else (float(w) if isinstance(w, (int, float)) else w)
 
-def hat_a(name): return name in _A
+def hat_a(name):
+    if LESE is not None: LESE[f"h|{name}"] = name in _A
+    return name in _A
 
 # ---------------------------------------------------------------- Werkstoffe und Farben
 FARBEN = json.load(open(HIER / "farben.json", encoding="utf-8"))
@@ -273,3 +278,17 @@ class Ctx:
         d = {k: v for k, v in self.__dict__.items() if einfach(v)}
         d["zellen_anzahl"] = len(self.zellen)
         return d
+
+
+def lese_gleich(reads):
+    """True, wenn jeder in reads (aus LESE) eingetragene Wert noch dem heutigen Wert aus Akten/Annahmen entspricht (Cache-Pruefung)."""
+    for k, v in reads.items():
+        t, _, r = k.partition("|")
+        if t == "p":
+            bt, _, m = r.partition("|"); e = _P.get(bt, {}).get(m)
+            if e is None or e.get("wert") != v: return False
+        elif t == "a":
+            if r not in _A or _A[r] != v: return False
+        elif t == "h":
+            if (r in _A) != v: return False
+    return True

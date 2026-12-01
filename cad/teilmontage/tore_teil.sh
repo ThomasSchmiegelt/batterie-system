@@ -1,11 +1,16 @@
 #!/bin/bash
 # KI-generiert (Claude Sonnet 5.5), Entwurf. VER-010: Teilmontage Schaltbox + P1 P2 P6 P7 (P1/P6/P7 laufen in montage.py mit, P2 per luftstrecke3d).
+# Profil TEIL_PROFIL=S12b (Standard) oder S12; G5_ALTPLANER=1 schaltet den alten Planer ein.
 # Aufruf: tore_teil.sh [--ohne-cache] [--voll] ; Ausgabeordner: TEIL_AUS (Default cad/teilmontage/ausgabe). --voll (P3-P5) ist nicht umgesetzt (siehe VER-010_ERGEBNIS.md).
 cd /home/cae/hermes/batterie; source umgebung.sh >/dev/null 2>&1
 A=${TEIL_AUS:-cad/teilmontage/ausgabe}; mkdir -p $A; L=$A/lauf.log; rm -f $A/fertig
 for x in "$@"; do case $x in --ohne-cache) export TEIL_OHNE_CACHE=1;; --voll) echo "--voll nicht umgesetzt";; esac; done
+[ "$TEIL_OHNE_CACHE" = "1" ] || export G5_KOLL_ALT=cad/cache/p1_${TEIL_PROFIL:-S12b}.json     # P1 nur fuer geaenderte Paare
 S=$(date +%s)
-export G5_AUSGABE=$A G5_ROUTER=0 G5_STEP=0 G5_ZWEIG_ORDER=1,2,3,4,5,6 G5_RP_LUFT=1 G5_LUGDIR=cad/baukasten/lugrichtung_S12.json G5_RP_WEGE=cad/baukasten/ausgabe_mess/s12/rp/wege_laengste.json PACK_VARIANTE=LFP
+case ${TEIL_PROFIL:-S12b} in
+  S12b) export G5_AUSGABE=$A G5_ROUTER=0 G5_RP=0 G5_STEP=0 G5_ZWEIG_ORDER=1,2,3,4,5,6 G5_RP_LUFT=1 G5_LUGDIR=${G5_LUGDIR:-cad/baukasten/lugrichtung_S12.json} G5_LASCHEN=1,3 PACK_VARIANTE=LFP ;;   # wie cad/baukasten/ausgabe_mess/s12b/lauf.sh
+  S12)  export G5_AUSGABE=$A G5_ROUTER=0 G5_STEP=0 G5_ZWEIG_ORDER=1,2,3,4,5,6 G5_RP_LUFT=1 G5_LUGDIR=${G5_LUGDIR:-cad/baukasten/lugrichtung_S12.json} G5_RP_WEGE=cad/baukasten/ausgabe_mess/s12/rp/wege_laengste.json PACK_VARIANTE=LFP ;;
+esac
 echo "== montage $(date +%T)" > $L
 $FREECAD_APPIMAGE freecadcmd cad/teilmontage/teilmontage.py >> $L 2>&1
 echo "montage_s $(( $(date +%s)-S ))" >> $L; M=$(date +%s)

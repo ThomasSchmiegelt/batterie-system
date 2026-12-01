@@ -3,6 +3,7 @@
 Trennbrücke BT-720/721, Servicedeckel BT-520 (Pos 520.2, LFP). Verschaltung aus teile/_verdrahtung.py (LFP Schleife ENT-148, NMC Mäander ENT-145).
 Logik der Lage aus cad/pack/pack_e2d.py; Maße nur über p() und a(). Stufe K, HV-Leitung F."""
 import math, os, json
+import kern as _kern
 from kern import teil, p, a, Teil, quader, zylinder, bohrungen, rohr, setze, einbau, VAR, Part, V
 from pathlib import Path
 ROOT = Path(__file__).resolve().parents[3]
@@ -805,6 +806,29 @@ def _laschen(ctx):
     return res
 
 
+# ------------------------------------------------------------------ VER-010b: Cache je Zweig (cad/cache/zweig/<Schluessel>.json)
+def _zc_basis(S, obst, ctx):
+    """Grundschluessel fuer den Zweig-Cache: Quelltexte, Parameter/Annahmen, G5_*-Umgebung (samt Inhalt genannter Dateien), Layout S, Hindernisse (Formsignatur), Zustand von ctx.
+    None = Cache aus (TEIL_OHNE_CACHE=1, G5_ZCACHE=0 oder nicht serialisierbarer Typ, dann laut gemeldet)."""
+    import hashlib, zcache as ZC
+    if os.environ.get("TEIL_OHNE_CACHE") == "1" or os.environ.get("G5_ZCACHE") == "0": return None
+    import FreeCAD
+    h = hashlib.sha256(); bk = ROOT / "cad/baukasten"
+    fil = [bk / "kern.py", bk / "zcache.py", bk / "teile/verbinder.py", bk / "teile/schaltbox.py", bk / "teile/_verdrahtung.py", ROOT / "pm/verlegung/kabel/kabel.py", bk / "farben.json"]      # parameter.json/annahmen*.json nicht im Schluessel: je Zweig-Eintrag stehen die gelesenen Werte (kern.LESE), geprueft beim Laden
+    for k_, v_ in sorted(os.environ.items()):
+        if k_.startswith(("G5_", "PACK_")) and k_ not in ("G5_AUSGABE", "G5_NUR", "G5_KOLLISION", "G5_STEP", "G5_KOLL_ALT", "G5_LUGDIR", "G5_RP_WEGE"):      # LUGDIR und RP_WEGE gehen je Zweig in den Zweig-Schluessel (nur der betroffene Zweig und die folgenden werden neu gebaut)
+            h.update(f"{k_}={v_}\n".encode())
+            if v_ and (ROOT / v_).is_file(): fil.append(ROOT / v_)
+    for f in fil: h.update(f.name.encode()); h.update(f.read_bytes())
+    try:
+        vc = {k_: v_ for k_, v_ in vars(ctx).items() if k_ != "verb"}
+        vc["verb"] = {k_: v_ for k_, v_ in _verb(ctx).items() if k_ not in ("zweige", "laschen")}
+        h.update(json.dumps(ZC.rund([ZC.ser(S, None, FreeCAD, Part), [(n_, ZC.shape_sig(o_)) for n_, o_ in obst], ZC.ser(vc, None, FreeCAD, Part)]), sort_keys=True, default=str).encode())
+    except ZC.Unser as e_:
+        print(f"ZCACHE aus: Typ {e_} nicht serialisierbar", flush=True); return None
+    return h.hexdigest()
+
+
 def _zweige(ctx):
     """Die 6 Zweige als HV-Leitung: Winkel-Kabelschuh M8 an jedem Bolzen (liegt im Stapel nach der Schiene), Kabel als Rohrzug aus dem Barrel (Austritt längs der Bolzenachse nach außen),
     Biegeradius A_g7_kabel_biegefaktor × Außen-Ø, Kabelebene über den Geräten (Berührung der Isolierung mit Schienen ist zulässig, kein Kabel über einem Bolzen).
@@ -840,6 +864,10 @@ def _zweige(ctx):
     if not os.environ.get('G5_ZWEIG_ORDER'):
         orders += [sorted(range(len(S['zweige'])), key=lambda i_: _manh(S['zweige'][i_])), list(range(len(S['zweige'])))] + [_rng.sample(range(len(S['zweige'])), len(S['zweige'])) for _ in range(300)]
     letzter = None
+    ZOUT = _kern.LESE                                                # Lesemitschrift des aufrufenden Generator-Caches (None oder dict): Werte des Zweig-Caches werden dort eingetragen
+    ZCB = _zc_basis(S, obst, ctx); ZCP = ["-"]; ZCD = ROOT / "cad/cache/zweig"
+    ZCV = [wall, fak, wd, t, hmax, kz, nutm, nuts, zw_p, zr_top, x0, y0, x1, y1, zf, zw]       # vor der Schleife gelesene Werte (nicht von LESE erfasst)
+    import zcache as ZC, FreeCAD
     for reihenfolge in orders:
         gelegt = []; idx_stapel = {}; res = []; _verb(ctx).pop('zweige', None)
         try:
@@ -853,6 +881,18 @@ def _zweige(ctx):
                 ends = []
                 for ende, n in (("A", na), ("B", nb)):
                     i_ = idx_stapel.get(n, 0); idx_stapel[n] = i_ + 1; ends.append((ende, n, i_))
+                key_ = None; _kern.LESE = ZOUT
+                if ZCB is not None:                                             # VER-010b: Zweig-Cache; Kette ueber den Schluessel des vorigen Zweigs (Hindernisse aus gelegt)
+                    key_ = ZC._sha(json.dumps([ZCB, ZCV, ZCP[0], k, na, nb, art, [e_[2] for e_ in ends], ZC.rund(RPW.get(k + 1)), [LDIR.get(f"{n_}:{k + 1}") for n_ in (na, nb)]], sort_keys=True, default=str))[:24]
+                    hit_ = ZC.laden(ZCD, key_, FreeCAD, Part)
+                    if hit_ is not None and not _kern.lese_gleich(hit_.get("reads", {"p|?|?": None})):
+                        print(f"ZWEIG {k + 1}: Zweig-Cache {key_} veraltet (Parameter/Annahme geaendert), neu bauen", flush=True); hit_ = None
+                    if hit_ is not None:
+                        if ZOUT is not None: ZOUT.update(hit_["reads"])
+                        hit_.pop("reads", None)
+                        gelegt.append(hit_); res.append(hit_); ZCP[0] = key_
+                        print(f"ZWEIG {k + 1} {na}>{nb}: aus Zweig-Cache {key_}" + (f" (OFFEN: {hit_['offen'][:120]})" if hit_.get("offen") else ""), flush=True); continue
+                    _kern.LESE = {}                                         # ab hier: gelesene Parameter/Annahmen des Zweigs mitschreiben
                 # Barrel-Richtungen: erste Lage nach oben, weitere seitlich, dritte nach unten
                 def kand_u(n, i_):
                     d = st[n]["dv"]; lat = d.cross(up)
@@ -1024,7 +1064,9 @@ def _zweige(ctx):
                             else: rp_grund = f"Routenplaner-Weg, kabel.py: {inf_.get('fehler') or inf_.get('sweep_fehler')}"
                         else: rp_grund = "Routenplaner-Weg: Kabelschuh-Lage (Hülsenende/Richtung) passt nicht zum Anschluss des Planers"
                     else: rp_grund = f"Routenplaner: kein Weg ({w_.get('grund')})"
-                for La in (LAs_ if best is None else []):
+                ALT_ = os.environ.get('G5_ALTPLANER') == '1'                    # VER-010b: alter Planer nur mit Schalter; sonst Platzhalterlinie fuer jeden Zweig ohne gueltigen Routenplaner-Weg (Name ..._OFFEN, Grund beginnt mit PLATZHALTER)
+                if best is None and not ALT_: rp_grund = 'PLATZHALTER: ' + (rp_grund or 'kein Routenplaner-Weg') + ', alter Planer aus (G5_ALTPLANER=1 schaltet ihn ein)'
+                for La in (LAs_ if (best is None and ALT_) else []):
                   for Lb_ in LBs_:
                     A_, B_ = La["ende"], Lb_["ende"]; ua, ub = La["u"], Lb_["u"]
                     def zstart(E_, u_, fl_=False): return E_.z if fl_ else E_.z + Gh + (R if abs(u_.z) > 0.99 else 2 * R)       # Kabelebene: senkrecht ab Hülse + Bogen oben, waagerecht ab Hülse: Bogen unten + Bogen oben
@@ -1145,11 +1187,17 @@ def _zweige(ctx):
                              lugs=[(f"A_{na}", La["palme"], La["barrel"]), (f"B_{nb}", Lb_["palme"], Lb_["barrel"])], zc=zc, winkel=ang, sa=sa, sb=sb, versuche=versuche, bogen=R, na=na, nb=nb,
                              ua=(ua.x, ua.y, ua.z), ub=(ub.x, ub.y, ub.z))
                 gelegt.append(res_k); res.append(res_k)
+                if key_ is not None:
+                    if ZOUT is not None: ZOUT.update(_kern.LESE)
+                    try: ZC.speichern(ZCD, key_, dict(res_k, reads=_kern.LESE), FreeCAD, Part); ZCP[0] = key_
+                    except ZC.Unser as e_: print(f"ZCACHE Zweig {k + 1}: nicht gespeichert, Typ {e_}", flush=True); ZCP[0] = "-"; ZCB = None
+                    _kern.LESE = ZOUT
             break
         except SystemExit as ex_:
             letzter = ex_
             if reihenfolge is orders[-1]: raise
             print('REIHENFOLGE verworfen', [x + 1 for x in reihenfolge], str(ex_)[:80], flush=True)
+    _kern.LESE = ZOUT
     print('REIHENFOLGE gewaehlt', [x + 1 for x in reihenfolge], flush=True)
     _verb(ctx)["zweige"] = res
     return res

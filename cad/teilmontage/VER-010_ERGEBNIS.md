@@ -79,5 +79,55 @@ Eine Abweichung trat bei einem Vorlauf mit eingeschränkter Modulliste (ohne Ele
 
 **Vorschlag Zeile für `docs/08_ki_einsatz_protokoll.md`:** 2026-12-01 | Sonnet (`claude-sonnet-5-5`) | MEE.4/SUP.1, VER-010: Teilmontage Schaltbox und Bauteil-Cache (`cad/teilmontage/`) | `cad/teilmontage/VER-010_ERGEBNIS.md` | Prüfung: Opus an `lauf.log` und `ergebnis_LFP.json` der Ordner `ausgabe_ohne4`, `ausgabe_warm4` | Ergebnis offen: warm 80 s, kalt 759 s, Gleichheit PASS.
 
+## 10 VER-010b: Umbau nach dem Befund (Ergebnis, Stand 2026-12-01 21:00)
+Erwartung: `ERWARTUNG.md`, Nachtrag VER-010b (Opus). Profil: **S12b** (Zweige 1 und 3 als Lasche, `G5_RP=0`, wie `cad/baukasten/ausgabe_mess/s12b/lauf.sh`), Variante LFP. Die Läufe der Abschnitte 1 bis 9 (Profil S12, 13 min) gelten nur noch als Vorstufe.
+
+### Was umgebaut wurde (alles in `cad/baukasten/`, seit Opus-Auftrag meine Dateien)
+1. **Zweig-Cache** (`teile/verbinder.py`, `_zweige`, Hilfsfunktion `_zc_basis`; Ablage `cad/cache/zweig/`). Schlüssel je Zweig: Grundschlüssel (Quelltexte, G5_*-Umgebung, Layout S, Hindernisse als Formsignatur, Zustand von ctx), vor der Schleife gelesene Maße, Schlüssel des vorigen Zweigs (Kette, weil Zweig n die Zweige 1 bis n−1 als Hindernis sieht), Zweignummer, Anschlüsse, Querschnittsart, Stapellage, Routenplaner-Weg und Hülsenvorgabe dieses Zweigs. **G5_LUGDIR und G5_RP_WEGE gehen nur je Zweig ein**, darum baut eine Änderung an Zweig k nur k und die folgenden neu. Aus: `TEIL_OHNE_CACHE=1` oder `G5_ZCACHE=0`.
+2. **OFFEN ohne Planersuche** (`verbinder.py`): Der alte Planer läuft nur mit `G5_ALTPLANER=1`. Ohne den Schalter bekommt jeder Zweig ohne gültigen Routenplaner-Weg eine Platzhalterlinie (Rohrzug aus geraden Stücken mit Bogen, sonst Direktlinie), Name `..._OFFEN`, Grund beginnt mit `PLATZHALTER:` (Log-Zeile `OFFEN Zweig …`). **Folge für alle Aufrufer:** Wer ohne `G5_RP_WEGE` und ohne den Schalter baut, bekommt für alle Zweige außer Laschen Platzhalter. Der S12-Lauf 1422 Teile (Profil S12) braucht darum `G5_ALTPLANER=1`.
+3. **Fehltreffer geklärt:** Ursache war nicht der BREP-Text allein. Nach dem Laden stimmten Gleitkommawerte in `ctx` (Placement über Quaternion, Vektoren) nur auf etwa 1e-16 mit denen nach dem Bauen überein, die Schlüssel der Folgegeneratoren wichen ab. Schlüsselform jetzt auf 5 Dezimalen gerundet (`zcache.rund`). Nachweis: warmer Lauf **51 von 51 Treffer, 0 neu gebaut** (vorher 8 von 51).
+4. **Patches aus §5:** (1) Zweig-Cache wie oben. (2) **P1 nur für geänderte Paare** (`montage.py`, Schalter `G5_KOLL_ALT=<Datei>`): Ergebnis je Paar mit Schlüssel aus Teilname und Formsignatur beider Teile, wiederverwendet aus der Datei des letzten Laufs, die danach neu geschrieben wird (Standard in `tore_teil.sh`: `cad/cache/p1_<Profil>.json`). (3) **Schlüssel aus gelesenen Werten** (`kern.py`: `LESE`, `lese_gleich`): `parameter.json` und `annahmen*.json` stehen nicht mehr im Schlüssel, jeder Eintrag trägt die von `p()`/`a()`/`hat_a()` gelesenen Werte und prüft sie beim Laden (Meldung „veraltet“ bei Abweichung; Funktionstest der Prüfung: gleicher Wert wahr, geänderter Wert falsch, Aufruf in dieser Sitzung). Eine echte Änderung einer Annahme habe ich nicht gemessen, weil sie die Projektdatei ändern würde. (4) `--voll` (P3 bis P5) bleibt offen.
+5. Gemeinsame Bausteine in neuer Datei `cad/baukasten/zcache.py`. `cad/teilmontage/cache.py` nutzt sie, Schlüssel dort zusätzlich je Modul ohne Kabeldaten (G5_LUGDIR, G5_RP_WEGE nur für `verbinder`).
+
+### Laufzeiten (Rohdaten `cad/teilmontage/ausgabe_<Name>/lauf.log`, Zeile `gesamt_s`)
+Bau, P1, P2, P6, P7. Je ein Lauf, Messung einzeln nacheinander, Streuung nicht bestimmt (die Einzelwerte aus zwei Zwischenläufen liegen bei 56 bis 61 s).
+
+| Lauf | Ordner | gesamt | Erwartung | Befund |
+|---|---|---|---|---|
+| ohne Cache (`--ohne-cache`) | `ausgabe_ohne` | **66 s** | ≤ 3 min | PASS |
+| kalt (Cache leer) | `ausgabe_kalt` | 96 s | – | Cache-Mehraufwand 30 s |
+| warm (keine Änderung) | `ausgabe_warm` | **26 s** | ≤ 60 s | PASS (51 Treffer, P1: 0 Paare gerechnet, 5796 übernommen) |
+| Änderung Zweig 6 (`lugrichtung_aend.json`) | `ausgabe_aend` | **57 s** | ≤ 60 s | PASS knapp (3 Zweig-Treffer, 5 Generator-Treffer, P1: 194 Paare gerechnet) |
+| Änderung Zweig 4 (`lugrichtung_aend2.json`) | `ausgabe_aend2` | 56 s | ≤ 60 s | PASS knapp (1 Zweig-Treffer, P1: 229 Paare) |
+Die Änderung am Kabel kostet knapp 60 s und nicht weniger, weil nach `schaltbox_leitung` alle 46 folgenden Generatoren neu bauen (ihr ctx hat sich geändert, 14 s) und P2 11 bis 14 s braucht. Vergleich: Vollmontage S12b 559 s (`cad/baukasten/ausgabe_mess/s12b/ergebnis_LFP.json`, `sekunden`).
+
+### Ergebnisgleichheit
+1. **Mit gegen ohne Cache** (`gleich_cache.py`, je Ordner `gleich_ohne_cache.json`): kalt, warm, Änderung Zweig 6 und Änderung Zweig 4 jeweils gleich in Teilezahl 1413, Kollisionspaaren (35, 35, 46, 34 mit Volumen), Fehlerliste (56, 56, 67, 55), Positionen, P6, P7 und P2. Jede Änderungsrechnung gegen die Rechnung ohne Cache mit derselben Änderung.
+2. **Teilmontage gegen Vollmontage S12b** (`ausgabe_warm/vergleich_s12b.json`, `vergleich_p2_s12b.json`; Regel der Erwartung, OFFEN-Platzhalter getrennt; Wanddurchführungen zählen mit, weil sie am Kabelweg der OFFEN-Zweige 5 und 6 sitzen; Schraubennummern normalisiert):
+
+| Größe | Ergebnis |
+|---|---|
+| Kollisionspaare ohne OFFEN | 4 gegen 4, alle gleich, keine Volumenabweichung über 0,15 mm³ |
+| Kollisionspaare mit OFFEN-Platzhaltern oder Wanddurchführung | 26 gegen 30, getrennt gelistet (`offen_paare_ref`, `offen_paare_teil`), nicht als Fehler gewertet |
+| P6 | 12 gegen 12 gleich |
+| P7 ohne OFFEN | leer gegen leer; mit OFFEN: Platzhalter Zweig 5 liegt mit 0,0 mm an der Wanne (nur Teilmontage) |
+| P2 (heutiges Skript auf beide Packs) | Verletzungen ohne OFFEN **46 gegen 46, alle gleich, Abstände gleich**; mit OFFEN 18 gegen 16; kleinster Abstand 0,0 gegen 0,0 |
+Bild `ausgabe_warm/luftstrecke3d_TEIL.png`: 62 Stellen unter 10 mm, Zielband beschriftet, Draufsicht und Seitenansicht plausibel (Häufung am Bolzen- und Schienenbereich, wie im S12-Lauf).
+
+### Pass/Fail nach Nachtrag
+| Kriterium | Ergebnis |
+|---|---|
+| ohne Cache ≤ 3 min | PASS 66 s |
+| Kabeländerung ≤ 60 s | PASS knapp, 57 s und 56 s |
+| warm ≤ 60 s | PASS 26 s |
+| Gleichheit nach Regel (ohne OFFEN) | PASS |
+| 43 Fehltreffer erklärt oder behoben | PASS (0 Fehltreffer warm) |
+**Gesamt VER-010b: PASS** mit diesen Einschränkungen: Profil S12b und LFP (NMC nicht gelaufen), die Platzhalter zählen nicht als Geometriefehler (Autor-Regel), P3 bis P5 fehlen weiter, die Messwerte sind je ein Lauf. **Risiko:** Der Cache-Schlüssel nimmt eine Formsignatur statt des BREP-Textes (Verwechslung zweier verschiedener Formen mit gleicher Signatur sehr unwahrscheinlich, nicht ausgeschlossen); Vollbau ohne Cache bei Freigabe, REL und Schleifenende bleibt Pflicht.
+
+### Dateien
+`cad/baukasten/zcache.py` (neu), `cad/baukasten/kern.py` (LESE), `cad/baukasten/montage.py` (G5_KOLL_ALT), `cad/baukasten/teile/verbinder.py` (Zweig-Cache, Platzhalter), `cad/teilmontage/{cache.py,tore_teil.sh,vergleich.py,vergleich_p2.py,gleich_cache.py,lugrichtung_aend.json,lugrichtung_aend2.json}`, Ordner `ausgabe_*` (Ausgaben dieses Abschnitts; Ordner der Abschnitte 1 bis 9 sind gelöscht, `logs_vorlaeufe/` bleibt).
+
+**Vorschlag Zeile für `docs/08_ki_einsatz_protokoll.md`:** 2026-12-01 | Sonnet (`claude-sonnet-5-5`) | MEE.4/SUP.1, VER-010b: Zweig-Cache, Platzhalter statt Altplaner, P1 inkrementell, Lese-Schlüssel (`cad/baukasten/`, `cad/teilmontage/`) | `cad/teilmontage/VER-010_ERGEBNIS.md` §10 | Prüfung: Opus an `lauf.log` und `gleich_ohne_cache.json` der Ordner `ausgabe_ohne`, `ausgabe_warm`, `ausgabe_aend` | Ergebnis: ohne Cache 66 s, warm 26 s, Kabeländerung 57 s, Gleichheit PASS.
+
 ---
 *KI-generiert (Claude Sonnet 5.5, 2026-12-01). Status Entwurf. Freigabe nur durch den Autor.*
