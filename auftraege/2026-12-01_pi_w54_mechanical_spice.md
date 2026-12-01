@@ -1,0 +1,14 @@
+# Auftrag 2026-12-01 pi_w54_mechanical_spice
+- Agent + Modell-ID: PI lokal qwen3.8:27b-mtp-q4_K_M-ctx100k (forschung/lauf.sh, --no-tools)
+- Prozess (ASPICE): SUP.1/MAN.3, Grundlage docs/27_prozess_aspice.md. Dort ist der MEE-Zuschnitt bisher eine Annahme.
+- Ziel:
+  - Mechanical SPICE (intacs, domänenspezifische Erweiterung zu Automotive SPICE 4.0): welche MEE-Prozesse es gibt, mit Zweck und Ergebnissen
+  - Versionsstand (v2.1?) und Bezug zu ASPICE 4.0/4.1 und Hardware SPICE
+  - jeweils mit wörtlichem Beleg
+- Eingang: Thema W54 (themen_wissen.tsv), AUFTRAG_WISSEN.md; Quellen intacs.info/spice-center, UL-Seite zu MEE, Wikipedia Automotive SPICE
+- Ausgabe: forschung/ergebnis/W54.md, W54.pruefung.txt
+- Abbruch: pruefe.py Fehler > 0 → Opus prüft einzeln
+- Prüfregel Opus:
+  - Zitate 0 Fehler, Folgerungen selbst gegen die Zitate lesen.
+  - Die UL-Seite ist eine Sekundärquelle. Das Modell selbst (PAM-PDF bei intacs) ist ggf. nur nach Registrierung erhältlich und wird nicht ins Repo gelegt.
+- Auftrag Autor 2026-12-01: „kannst du bitte pi anweisen dazu ‚Mechanical SPICE (unter anderem von der Fachorganisation iNTACS auf Basis von ASPICE 4.0 bereitgestellt)‘ eine recherche durchzuführen“
