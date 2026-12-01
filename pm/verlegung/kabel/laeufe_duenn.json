@@ -1,0 +1,57 @@
+[
+ {
+  "lauf": 1,
+  "sekunden": 180.1,
+  "versuche": [
+   "haengt",
+   "haengt",
+   "haengt"
+  ],
+  "haenger": 3,
+  "ses": false
+ },
+ {
+  "lauf": 2,
+  "sekunden": 180.2,
+  "versuche": [
+   "haengt",
+   "haengt",
+   "haengt"
+  ],
+  "haenger": 3,
+  "ses": false
+ },
+ {
+  "lauf": 3,
+  "sekunden": 180.1,
+  "versuche": [
+   "haengt",
+   "haengt",
+   "haengt"
+  ],
+  "haenger": 3,
+  "ses": false
+ },
+ {
+  "lauf": 4,
+  "sekunden": 180.2,
+  "versuche": [
+   "haengt",
+   "haengt",
+   "haengt"
+  ],
+  "haenger": 3,
+  "ses": false
+ },
+ {
+  "lauf": 5,
+  "sekunden": 180.1,
+  "versuche": [
+   "haengt",
+   "haengt",
+   "haengt"
+  ],
+  "haenger": 3,
+  "ses": false
+ }
+]

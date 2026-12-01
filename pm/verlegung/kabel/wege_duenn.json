@@ -1,0 +1,166 @@
+{
+ "hinweis": "KI-generiert (Claude Sonnet 5.5), Entwurf, VER-008. Quelle: einzel/schaltbox_<k>.ses (Freerouting, 1 mm Bahn, Einzell\u00e4ufe), Padlagen board_D8.json (S10).",
+ "kabel": {
+  "K1": {
+   "kabel_nr_S10": 1,
+   "potential": "plus",
+   "D_mm": 6.0,
+   "von": "Pyrosicherung.b",
+   "nach": "Vorladeschuetz.a",
+   "ende_auf_pad": true,
+   "vias": 0,
+   "punkte_mm": [
+    [
+     159.0,
+     40.5
+    ],
+    [
+     295.825,
+     40.5
+    ],
+    [
+     360.125,
+     104.8
+    ]
+   ],
+   "laenge_2d_mm": 227.76,
+   "knicke_2d": 1
+  },
+  "K2": {
+   "kabel_nr_S10": 2,
+   "potential": "zwischen",
+   "D_mm": 6.0,
+   "von": "Vorladeschuetz.b",
+   "nach": "Vorladewiderstand.a",
+   "ende_auf_pad": true,
+   "vias": 0,
+   "punkte_mm": [
+    [
+     319.875,
+     104.8
+    ],
+    [
+     200.695,
+     104.8
+    ],
+    [
+     190.515,
+     114.98
+    ]
+   ],
+   "laenge_2d_mm": 133.58,
+   "knicke_2d": 1
+  },
+  "K3a": {
+   "kabel_nr_S10": 3,
+   "potential": "plus",
+   "D_mm": 8.0,
+   "von": "Vorladewiderstand.b",
+   "nach": "Abgriff_plus",
+   "ende_auf_pad": true,
+   "vias": 0,
+   "punkte_mm": [
+    [
+     169.485,
+     114.98
+    ],
+    [
+     165.965,
+     118.5
+    ],
+    [
+     55.75,
+     118.5
+    ]
+   ],
+   "laenge_2d_mm": 115.19,
+   "knicke_2d": 1
+  },
+  "K3b": {
+   "kabel_nr_S10": 4,
+   "potential": "plus",
+   "D_mm": 8.0,
+   "von": "Abgriff_plus",
+   "nach": "Schmelzsicherung.a",
+   "ende_auf_pad": true,
+   "vias": 0,
+   "punkte_mm": [
+    [
+     55.75,
+     118.5
+    ],
+    [
+     77.25,
+     140.0
+    ],
+    [
+     239.0,
+     140.0
+    ]
+   ],
+   "laenge_2d_mm": 192.16,
+   "knicke_2d": 1
+  },
+  "K4": {
+   "kabel_nr_S10": 5,
+   "potential": "plus",
+   "D_mm": 8.0,
+   "von": "Schmelzsicherung.b",
+   "nach": "HV40.plus",
+   "ende_auf_pad": true,
+   "vias": 0,
+   "punkte_mm": [
+    [
+     361.0,
+     140.0
+    ],
+    [
+     306.2132,
+     140.0
+    ],
+    [
+     229.063,
+     62.8498
+    ],
+    [
+     -6.2002,
+     62.8498
+    ],
+    [
+     -8.5,
+     60.55
+    ]
+   ],
+   "laenge_2d_mm": 402.41,
+   "knicke_2d": 3
+  },
+  "K5": {
+   "kabel_nr_S10": 6,
+   "potential": "minus",
+   "D_mm": 8.0,
+   "von": "Abgriff_minus",
+   "nach": "HV40.minus",
+   "ende_auf_pad": true,
+   "vias": 0,
+   "punkte_mm": [
+    [
+     62.25,
+     153.5
+    ],
+    [
+     -8.5,
+     82.75
+    ],
+    [
+     -8.5,
+     80.85
+    ]
+   ],
+   "laenge_2d_mm": 101.96,
+   "knicke_2d": 1
+  }
+ },
+ "kreuzungen_2d_zwischen_kabeln": {
+  "K2xK4": 1
+ }
+}

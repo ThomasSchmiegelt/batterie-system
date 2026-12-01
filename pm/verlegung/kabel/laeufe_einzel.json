@@ -1,0 +1,32 @@
+{
+ "K1": {
+  "sekunden": 6.0,
+  "versuche": "ok",
+  "ses": true
+ },
+ "K2": {
+  "sekunden": 3.8,
+  "versuche": "ok",
+  "ses": true
+ },
+ "K3a": {
+  "sekunden": 3.9,
+  "versuche": "ok",
+  "ses": true
+ },
+ "K3b": {
+  "sekunden": 6.0,
+  "versuche": "ok",
+  "ses": true
+ },
+ "K4": {
+  "sekunden": 6.0,
+  "versuche": "ok",
+  "ses": true
+ },
+ "K5": {
+  "sekunden": 6.0,
+  "versuche": "ok",
+  "ses": true
+ }
+}

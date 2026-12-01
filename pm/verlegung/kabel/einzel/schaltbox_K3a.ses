@@ -1,0 +1,81 @@
+(session "_dsn_versuch"
+  (base_design "_dsn_versuch")
+  (placement
+    (resolution um 10)
+    (component "verlegung:HV_ein_plus"
+      (place "HV_ein_plus" 2850000 -80000 front 0)
+    )
+    (component verlegung:HV40
+      (place HV40 -85000 -605500 front 0)
+    )
+    (component "verlegung:HV_ein_minus"
+      (place "HV_ein_minus" 1850000 -3405000 front 0)
+    )
+    (component "verlegung:Abgriff_minus"
+      (place "Abgriff_minus" 622500 -1535000 front 0)
+    )
+    (component verlegung:Shunt
+      (place Shunt 1050000 -2660000 front 0)
+    )
+    (component verlegung:Vorladewiderstand
+      (place Vorladewiderstand 1800000 -870000 front 0)
+    )
+    (component "verlegung:Hauptschuetz_plus"
+      (place "Hauptschuetz_plus" 550000 -580000 front 0)
+    )
+    (component 
+      (place "BMS_Platine" 3260000 -2550000 front 0)
+      (place Isolationswaechter 4050000 -1400000 front 0)
+      (place Gassensor 2650000 -900000 front 0)
+    )
+    (component verlegung:Vorladeschuetz
+      (place Vorladeschuetz 3400000 -550000 front 0)
+    )
+    (component verlegung:Pyrosicherung
+      (place Pyrosicherung 2100000 -405000 front 0)
+    )
+    (component verlegung:Schmelzsicherung
+      (place Schmelzsicherung 3000000 -1400000 front 0)
+    )
+    (component verlegung:HV250
+      (place HV250 -85000 -1185000 front 0)
+    )
+    (component "verlegung:Abgriff_plus"
+      (place "Abgriff_plus" 557500 -1185000 front 0)
+    )
+    (component "verlegung:Hauptschuetz_minus"
+      (place "Hauptschuetz_minus" 1780000 -1710000 front 0)
+    )
+  )
+  (was_is
+  )
+  (routes 
+    (resolution um 10)
+    (parser
+      (host_cad "KiCad's Pcbnew")
+      (host_version "10.0.8")
+    )
+    (library_out 
+      (padstack "Via[0-1]_40000:20000_um"
+        (shape
+          (circle F.Cu 400000 0 0)
+        )
+        (shape
+          (circle B.Cu 400000 0 0)
+        )
+        (attach off)
+      )
+    )
+    (network_out 
+      (net K3a
+        (wire
+          (path B.Cu 10000
+            557500 -1185000
+            1659650 -1185000
+            1694850 -1149800
+          )
+        )
+      )
+    )
+  )
+)
