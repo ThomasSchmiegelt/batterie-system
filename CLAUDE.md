@@ -66,6 +66,16 @@ Vorgabe des Autors: „ich möchte, das der ablauf an automotive spice ausgerich
 - Ziel: Am Ende kann jedes Bauteil seine Form begründen (`pm/gespraech.sh`), und das Abschlussvideo zeigt die Entstehung (`video/STORYBOARD.md`).
 - Ziel: Am Ende steht eine Unternehmenspräsentation (REQ-D14, `praesentation/STORYBOARD.md`). Wer einen Vorgang abschließt, der dort eine Folie speist, legt im selben Schritt den Folienbaustein `praesentation/bausteine/<Vorgang>.md` ab (Kernaussage 1 Satz, Bild mit Zielband, Zahlen mit Quellpfad). Gilt auch für Aufträge an Sonnet.
 
+## Konstruktionsverfahren (Autor 2026-12-01, BAT-DOC-30)
+Für jede Baugruppe gilt der Ablauf in `docs/30_konstruktionsverfahren.md`:
+1. Regelkatalog `pm/regeln/<BT>.md` vor dem CAD
+2. Vorentwurf durch den Autor, mit sketch-to-prompt oder mit dem Router KiCad/Freerouting
+3. Machbarkeit: „nicht erfüllbar wegen Regel X“ geht als Rückfrage an den Autor, es wird nicht blind weitergesucht
+4. CAD
+5. Prüftore P1–P5 bei jeder Montage
+
+Gilt auch für Aufträge an Sonnet.
+
 ## Gewerblicher Maßstab (Testprojekt)
 - **Erst konservativ** (Autor 2026-11-24): bewährte Lösung mit Reserve auslegen. Optimierungen nicht umsetzen, sondern als OPT-NNN in `pm/optimierungen.md` mit Bewertung Kosten / Sicherheit / Effizienz eintragen. Gilt auch für Aufträge an Sonnet.
 - **Stecker und Verschraubung** (Autor 2026-11-24): Stecker immer mit Gegenstück, Stecker transparent, Steckfreigang als Körper sichtbar und in der Kollisionsprüfung. Platinen und Stecker werden verschraubt (Akte). Gilt auch für Aufträge an Sonnet.
