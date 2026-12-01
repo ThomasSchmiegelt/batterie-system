@@ -35,3 +35,11 @@ Mindestens 3 Akten ENT (davon mindestens 1 delegiert freigegeben), 2 Rechnungen,
 
 ---
 *KI-generiert (Claude Sonnet 5.5, 2026-11-30). Status Entwurf. Freigabe nur durch den Autor.*
+
+## Nachtrag 2026-12-01: Rechenfehler-Regeln
+In jeder Stichprobe einer Rechnung wird zusätzlich geprüft (AGENTS.md, Abschnitt „Rechenfehler vermeiden“):
+- ERWARTUNG mit „Was ich weglasse“
+- laut scheitern (kein stilles except)
+- Gültigkeit der Quellwerte
+- bekannte Lösung und Netzstudie
+- Einheiten an den Schnittstellen
