@@ -41,3 +41,41 @@ Fundstellen: `pm/bauteile/struktur.json`, `stueckliste.json`, `parameter.json`, 
 6. **Lücken bei Grenzwerten.** W04 (thermisches Durchgehen) liefert keine Batteriewerte, nur Digitallogik und Chemie. W05 hat 0 Belege. Für REQ-P09 (max. Zelltemperatur, Spreizung) und REQ-P11 gibt es nur W16 (Fenster +20…+30 °C). Die übrigen Grenzen bleiben Annahmen. Patente: nur P01, P02–P10 sind wegen der 503-Sperre leer (B-BAT-003).
 7. **Prüfung offen.** R4 (Opus liest alle Ergebnisse) ist nicht abgeschlossen. Zitatfehler über 0: W01 2, W02 5, W06 1, W07 2, W09 3, W10 4, W11 2, W13 1, W14 1, T04 1, T07 1.
 Folge: Vor dem CAD (G1/G4) stehen drei Schritte: (a) Bauteilbaum bis zur Stücklistenebene erweitern, mit Merkmalen; (b) Chemie LFP/NMC vom Autor entscheiden lassen, mit der Wh/L-Frage als offener Annahme; (c) Startsatz und Lastenheft freigeben (V2). Vorgang: [R4] [V1] [G1] [SL1]
+
+## Verweise aus dem Befundtext
+
+**Entscheidung**
+- [[Entscheidung/ENT-001|ENT-001]]
+- [[Entscheidung/ENT-002|ENT-002]]
+
+**Befund**
+- [[Befund/B-BAT-003|B-BAT-003]]
+
+**Anforderung**
+- [[Anforderung/REQ-P09|REQ-P09]]
+- [[Anforderung/REQ-P11|REQ-P11]]
+
+**Bauteil**
+- [[Bauteil/BT-100|BT-100]]
+- [[Bauteil/BT-200|BT-200]]
+- [[Bauteil/BT-300|BT-300]]
+- [[Bauteil/BT-700|BT-700]]
+
+**Recherche**
+- [[Recherche/P01|P01]]
+- [[Recherche/P02|P02]]
+- [[Recherche/T04|T04]]
+- [[Recherche/T07|T07]]
+- [[Recherche/W01|W01]]
+- [[Recherche/W02|W02]]
+- [[Recherche/W03|W03]]
+- [[Recherche/W04|W04]]
+- [[Recherche/W05|W05]]
+- [[Recherche/W06|W06]]
+- [[Recherche/W07|W07]]
+- [[Recherche/W09|W09]]
+- [[Recherche/W10|W10]]
+- [[Recherche/W11|W11]]
+- [[Recherche/W13|W13]]
+- [[Recherche/W14|W14]]
+- [[Recherche/W16|W16]]

@@ -9,6 +9,20 @@ tags: ["dokument", "kopie"]
 
 - Kopie von `praesentation/bausteine/KI_Integration.md` (Quelle im Repo, hier nur Lesekopie)
 
+## Folienbaustein
+
+- Baustein-Notiz: [[Baustein/KI_Integration]]
+- Folienplan: [[Dokument/praesentation__STORYBOARD]]
+
+
+## Verweise aus dem Text
+
+**Befund**
+- [[Befund/B-BAT-033|B-BAT-033]]
+- [[Befund/B-BAT-035|B-BAT-035]]
+- [[Befund/B-BAT-037|B-BAT-037]]
+
+
 ## Inhalt
 
 > **KI-generiert** (Claude Sonnet, 2026-11-21), Entwurf. Folienbaustein Vorgang KI_Integration (Bericht Kapitel „Geometrische Integration durch KI“).

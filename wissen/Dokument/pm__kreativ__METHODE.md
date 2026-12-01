@@ -9,6 +9,19 @@ tags: ["dokument", "kopie"]
 
 - Kopie von `pm/kreativ/METHODE.md` (Quelle im Repo, hier nur Lesekopie)
 
+## Verweise aus dem Text
+
+**Anforderung**
+- [[Anforderung/REQ-D15|REQ-D15]]
+- [[Anforderung/REQ-P07|REQ-P07]]
+- [[Anforderung/REQ-P14|REQ-P14]]
+
+**Dokument**
+- [[Dokument/05_risiken_fmea]]
+- [[Dokument/10_lizenzen_und_quellen]]
+- [[Dokument/25_loesungen_aus_kreativmethoden]]
+
+
 ## Inhalt
 
 | Dok.-Nr. | BAT-KR-00 | Version | 0.1 | Status | Entwurf |

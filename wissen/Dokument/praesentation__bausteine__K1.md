@@ -9,6 +9,19 @@ tags: ["dokument", "kopie"]
 
 - Kopie von `praesentation/bausteine/K1.md` (Quelle im Repo, hier nur Lesekopie)
 
+## Folienbaustein
+
+- Baustein-Notiz: [[Baustein/K1]]
+- Vorgang: [[Vorgang/K1|K1]]
+- Folienplan: [[Dokument/praesentation__STORYBOARD]]
+
+
+## Verweise aus dem Text
+
+**Anforderung**
+- [[Anforderung/REQ-P09|REQ-P09]]
+
+
 ## Inhalt
 
 > **KI-generiert** (Claude Sonnet, 2026-11-17), Entwurf. Folienbaustein Vorgang K1 (Schnellladen: Ladeprofile, Kühlung, Begrenzung), mit Nachtrag.

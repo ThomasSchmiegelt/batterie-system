@@ -9,6 +9,13 @@ tags: ["dokument", "kopie"]
 
 - Kopie von `praesentation/bausteine/C2.md` (Quelle im Repo, hier nur Lesekopie)
 
+## Folienbaustein
+
+- Baustein-Notiz: [[Baustein/C2]]
+- Vorgang: [[Vorgang/C2|C2]]
+- Folienplan: [[Dokument/praesentation__STORYBOARD]]
+
+
 ## Inhalt
 
 > **KI-generiert** (Claude Sonnet, 2026-11-17), Entwurf. Folienbaustein Vorgang C2 (Kalibrierung Parametersätze).

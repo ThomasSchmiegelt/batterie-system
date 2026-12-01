@@ -30,6 +30,25 @@ tags: ["dokument"]
 ## Vorgänge, die dieses Dokument nennen
 - –
 
+## Verweise aus dem Text
+
+**Anforderung**
+- [[Anforderung/REQ-D15|REQ-D15]]
+- [[Anforderung/REQ-P17|REQ-P17]]
+- [[Anforderung/REQ-P18|REQ-P18]]
+- [[Anforderung/REQ-P19|REQ-P19]]
+- [[Anforderung/REQ-P20|REQ-P20]]
+- [[Anforderung/REQ-P21|REQ-P21]]
+
+**Dokument**
+- [[Dokument/01_lastenheft]]
+- [[Dokument/06_verifikationsplan]]
+- [[Dokument/08_ki_einsatz_protokoll]]
+- [[Dokument/09_aenderungen]]
+- [[Dokument/27_prozess_aspice]]
+- [[Nachweis/docs_08_ki_einsatz_protokoll.md]]
+
+
 ## Inhalt (Kopie aus `docs/27a_aspice_nachweise.md`)
 
 | Dok.-Nr. | BAT-DOC-27a | Version | 0.1 | Status | Entwurf |

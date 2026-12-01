@@ -23,6 +23,33 @@ tags: ["dokument"]
 ## Vorgänge, die dieses Dokument nennen
 - –
 
+## Verweise aus dem Text
+
+**Befund**
+- [[Befund/B-BAT-001|B-BAT-001]]
+
+**Recherche**
+- [[Recherche/W52|W52]]
+
+**Dokument**
+- [[Dokument/00_dokumentenlenkung]]
+- [[Dokument/01_lastenheft]]
+- [[Dokument/02_pflichtenheft]]
+- [[Dokument/05_risiken_fmea]]
+- [[Dokument/06_verifikationsplan]]
+- [[Dokument/07_normen_und_vorschriften]]
+- [[Dokument/08_ki_einsatz_protokoll]]
+- [[Dokument/09_aenderungen]]
+- [[Dokument/12_projektmanagement]]
+- [[Dokument/13_stueckliste_NMC]]
+- [[Dokument/17_workflow_schleife]]
+- [[Dokument/22a_prozesskennzahlen]]
+- [[Dokument/24_gefahrenanalyse_hara]]
+- [[Dokument/26_modelltest_kolibri]]
+- [[Dokument/28_qs_kriterien]]
+- [[Dokument/29_ki_werkzeuge]]
+
+
 ## Inhalt (Kopie aus `docs/27_prozess_aspice.md`)
 
 | Dok.-Nr. | BAT-DOC-27 | Version | 0.2 | Status | Entwurf |

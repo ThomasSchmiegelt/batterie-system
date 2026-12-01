@@ -9,6 +9,19 @@ tags: ["dokument", "kopie"]
 
 - Kopie von `praesentation/bausteine/G4.md` (Quelle im Repo, hier nur Lesekopie)
 
+## Folienbaustein
+
+- Baustein-Notiz: [[Baustein/G4]]
+- Vorgang: [[Vorgang/G4|G4]]
+- Folienplan: [[Dokument/praesentation__STORYBOARD]]
+
+
+## Verweise aus dem Text
+
+**Entscheidung**
+- [[Entscheidung/ENT-096|ENT-096]]
+
+
 ## Inhalt
 
 > **KI-generiert** (Claude Sonnet, 2026-11-17), Entwurf. Folienbaustein Vorgang G4 (Pack-CAD).

@@ -9,6 +9,22 @@ tags: ["dokument", "kopie"]
 
 - Kopie von `praesentation/bausteine/L1.md` (Quelle im Repo, hier nur Lesekopie)
 
+## Folienbaustein
+
+- Baustein-Notiz: [[Baustein/L1]]
+- Vorgang: [[Vorgang/L1|L1]]
+- Folienplan: [[Dokument/praesentation__STORYBOARD]]
+
+
+## Verweise aus dem Text
+
+**Anforderung**
+- [[Anforderung/REQ-P07|REQ-P07]]
+
+**Recherche**
+- [[Recherche/W51|W51]]
+
+
 ## Inhalt
 
 > **KI-generiert** (Claude Sonnet, 2026-11-24), Entwurf. Folienbaustein Vorgang L1.

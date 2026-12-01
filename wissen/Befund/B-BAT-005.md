@@ -26,3 +26,16 @@ Status: Altbestand vor ASPICE (2026-11-30), nicht rückwirkend bewertet
 - W01 Z16 „LFP 227–396 Wh/L“: Rechenkommentar im Rohtext `3.96/((1.85/2)^2*3.14159*6.495/1000)` = 18650-Rundzelle. Für das Blade-Format gibt es keinen Wh/L-Wert. Die Chemiewahl LFP/NMC (B-BAT-004 Punkt 4) bleibt unbelegt.
 - Ergebnis: forschung/R4_ergebnis.md (verwendbare Werte mit Bauteil/Merkmal, gesperrte Werte, Lücken mit Weg). Neue Quelle: Zerlegungsstudie Blade/4680 (doi:10.1016/j.xcrp.2025.102453, CC-BY), automatisch nicht abrufbar. Thema W18 (314-Ah-LFP-Zelle, thermisch) gestartet.
 - Folge für PI-Aufträge: Tabellen ohne Spaltengrenzen sind fehleranfällig. pruefe.py findet das nicht, weil der Wert im Text steht. Vorgang: [R4]
+
+## Verweise aus dem Befundtext
+
+**Befund**
+- [[Befund/B-BAT-001|B-BAT-001]]
+- [[Befund/B-BAT-004|B-BAT-004]]
+
+**Recherche**
+- [[Recherche/T07|T07]]
+- [[Recherche/W01|W01]]
+- [[Recherche/W02|W02]]
+- [[Recherche/W06|W06]]
+- [[Recherche/W18|W18]]

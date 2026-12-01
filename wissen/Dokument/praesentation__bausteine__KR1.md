@@ -9,6 +9,13 @@ tags: ["dokument", "kopie"]
 
 - Kopie von `praesentation/bausteine/KR1.md` (Quelle im Repo, hier nur Lesekopie)
 
+## Folienbaustein
+
+- Baustein-Notiz: [[Baustein/KR1]]
+- Vorgang: [[Vorgang/KR1|KR1]]
+- Folienplan: [[Dokument/praesentation__STORYBOARD]]
+
+
 ## Inhalt
 
 > **KI-generiert** (Claude Sonnet, 2026-11-24), Entwurf, nachgeführt nach Lauf 3. Folienbaustein Vorgang KR1 (Kreativmethoden mit Paarvergleich, Pilot Zellausgleich NMC).

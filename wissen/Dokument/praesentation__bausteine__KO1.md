@@ -9,6 +9,24 @@ tags: ["dokument", "kopie"]
 
 - Kopie von `praesentation/bausteine/KO1.md` (Quelle im Repo, hier nur Lesekopie)
 
+## Folienbaustein
+
+- Baustein-Notiz: [[Baustein/KO1]]
+- Folienplan: [[Dokument/praesentation__STORYBOARD]]
+
+
+## Verweise aus dem Text
+
+**Anforderung**
+- [[Anforderung/REQ-P16|REQ-P16]]
+
+**Recherche**
+- [[Recherche/W29|W29]]
+
+**Dokument**
+- [[Nachweis/pm_kosten_ergebnis_LFP.json]]
+
+
 ## Inhalt
 
 > **KI-generiert** (Claude Sonnet, 2026-11-18), Entwurf. Folienbaustein Vorgang KO1.

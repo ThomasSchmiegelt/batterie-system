@@ -9,6 +9,19 @@ tags: ["dokument", "kopie"]
 
 - Kopie von `praesentation/bausteine/X1.md` (Quelle im Repo, hier nur Lesekopie)
 
+## Folienbaustein
+
+- Baustein-Notiz: [[Baustein/X1]]
+- Vorgang: [[Vorgang/X1|X1]]
+- Folienplan: [[Dokument/praesentation__STORYBOARD]]
+
+
+## Verweise aus dem Text
+
+**Recherche**
+- [[Recherche/W30|W30]]
+
+
 ## Inhalt
 
 > **KI-generiert** (Claude Sonnet, 2026-11-18), Entwurf. Folienbaustein Vorgang X1 (Seitenpfahl quasistatisch, CalculiX).

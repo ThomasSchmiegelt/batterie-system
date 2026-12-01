@@ -28,3 +28,11 @@ Status: Altbestand vor ASPICE (2026-11-30), nicht rückwirkend bewertet
 - Opus-Fehler in Lauf 1: Fertigungszuschlag auf die Zellen gerechnet, Kühlplatte als Vollmaterial. Korrigiert in Nachtrag 1.
 - REQ-P16 ohne Zielwert (Autor).
 - Vorgang: [KO1]
+
+## Verweise aus dem Befundtext
+
+**Anforderung**
+- [[Anforderung/REQ-P16|REQ-P16]]
+
+**Recherche**
+- [[Recherche/W29|W29]]

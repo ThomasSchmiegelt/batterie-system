@@ -9,6 +9,39 @@ tags: ["dokument", "kopie"]
 
 - Kopie von `sim/elektrik/e3_platine/ERWARTUNG.md` (Quelle im Repo, hier nur Lesekopie)
 
+## Verweise aus dem Text
+
+**Entscheidung**
+- [[Entscheidung/ENT-115|ENT-115]]
+- [[Entscheidung/ENT-146|ENT-146]]
+- [[Entscheidung/ENT-168|ENT-168]]
+- [[Entscheidung/ENT-172|ENT-172]]
+- [[Entscheidung/ENT-187|ENT-187]]
+
+**Befund**
+- [[Befund/B-BAT-051|B-BAT-051]]
+- [[Befund/B-BAT-055|B-BAT-055]]
+
+**Anforderung**
+- [[Anforderung/REQ-P15|REQ-P15]]
+- [[Anforderung/REQ-P17|REQ-P17]]
+- [[Anforderung/REQ-P18|REQ-P18]]
+- [[Anforderung/REQ-P19|REQ-P19]]
+- [[Anforderung/REQ-P20|REQ-P20]]
+
+**Bauteil**
+- [[Bauteil/BT-311|BT-311]]
+- [[Bauteil/BT-321|BT-321]]
+- [[Bauteil/BT-322|BT-322]]
+- [[Bauteil/BT-323|BT-323]]
+- [[Bauteil/BT-324|BT-324]]
+- [[Bauteil/BT-325|BT-325]]
+- [[Bauteil/BT-712|BT-712]]
+
+**Dokument**
+- [[Dokument/24_gefahrenanalyse_hara]]
+
+
 ## Inhalt
 
 | Dok.-Nr. | ERW-E3 | Version | 1.0 | Status | Entwurf |

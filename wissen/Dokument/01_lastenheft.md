@@ -64,6 +64,70 @@ tags: ["dokument"]
 - [[Vorgang/V1|V1]] – Lastenheft-Werte REQ-P01..P08 vorschlagen (Fahrzeug, kWh, Spannung, Leistung, Laden, Chemie, Bauraum, Temperatur)
 - [[Vorgang/V2|V2]] – Freigabe Lastenheft durch Autor
 
+## Verweise aus dem Text
+
+**Entscheidung**
+- [[Entscheidung/ENT-005|ENT-005]]
+- [[Entscheidung/ENT-006|ENT-006]]
+- [[Entscheidung/ENT-007|ENT-007]]
+- [[Entscheidung/ENT-012|ENT-012]]
+- [[Entscheidung/ENT-030|ENT-030]]
+
+**Anforderung**
+- [[Anforderung/REQ-D01|REQ-D01]]
+- [[Anforderung/REQ-D02|REQ-D02]]
+- [[Anforderung/REQ-D03|REQ-D03]]
+- [[Anforderung/REQ-D04|REQ-D04]]
+- [[Anforderung/REQ-D05|REQ-D05]]
+- [[Anforderung/REQ-D06|REQ-D06]]
+- [[Anforderung/REQ-D07|REQ-D07]]
+- [[Anforderung/REQ-D08|REQ-D08]]
+- [[Anforderung/REQ-D09|REQ-D09]]
+- [[Anforderung/REQ-D10|REQ-D10]]
+- [[Anforderung/REQ-D11|REQ-D11]]
+- [[Anforderung/REQ-D12|REQ-D12]]
+- [[Anforderung/REQ-D13|REQ-D13]]
+- [[Anforderung/REQ-D14|REQ-D14]]
+- [[Anforderung/REQ-D15|REQ-D15]]
+- [[Anforderung/REQ-P01|REQ-P01]]
+- [[Anforderung/REQ-P02|REQ-P02]]
+- [[Anforderung/REQ-P03|REQ-P03]]
+- [[Anforderung/REQ-P04|REQ-P04]]
+- [[Anforderung/REQ-P05|REQ-P05]]
+- [[Anforderung/REQ-P06|REQ-P06]]
+- [[Anforderung/REQ-P07|REQ-P07]]
+- [[Anforderung/REQ-P08|REQ-P08]]
+- [[Anforderung/REQ-P09|REQ-P09]]
+- [[Anforderung/REQ-P10|REQ-P10]]
+- [[Anforderung/REQ-P11|REQ-P11]]
+- [[Anforderung/REQ-P12|REQ-P12]]
+- [[Anforderung/REQ-P13|REQ-P13]]
+- [[Anforderung/REQ-P14|REQ-P14]]
+- [[Anforderung/REQ-P15|REQ-P15]]
+- [[Anforderung/REQ-P16|REQ-P16]]
+- [[Anforderung/REQ-P17|REQ-P17]]
+- [[Anforderung/REQ-P18|REQ-P18]]
+- [[Anforderung/REQ-P19|REQ-P19]]
+- [[Anforderung/REQ-P20|REQ-P20]]
+- [[Anforderung/REQ-P21|REQ-P21]]
+
+**Bauteil**
+- [[Bauteil/BT-100|BT-100]]
+
+**Recherche**
+- [[Recherche/W51|W51]]
+
+**Dokument**
+- [[Dokument/00_dokumentenlenkung]]
+- [[Dokument/03_anforderungsverfolgung]]
+- [[Dokument/07_normen_und_vorschriften]]
+- [[Dokument/08_ki_einsatz_protokoll]]
+- [[Dokument/10_lizenzen_und_quellen]]
+- [[Dokument/24_gefahrenanalyse_hara]]
+- [[Nachweis/SOFTWARE.md]]
+- [[Nachweis/pm_kreativ_METHODE.md]]
+
+
 ## Inhalt (Kopie aus `docs/01_lastenheft.md`)
 
 | Dok.-Nr. | BAT-DOC-01 | Version   | 0.1              | Status | Entwurf          |

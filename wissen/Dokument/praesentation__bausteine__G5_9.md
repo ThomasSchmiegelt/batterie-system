@@ -9,6 +9,27 @@ tags: ["dokument", "kopie"]
 
 - Kopie von `praesentation/bausteine/G5_9.md` (Quelle im Repo, hier nur Lesekopie)
 
+## Folienbaustein
+
+- Baustein-Notiz: [[Baustein/G5_9]]
+- Vorgang: [[Vorgang/G5|G5]]
+- Folienplan: [[Dokument/praesentation__STORYBOARD]]
+
+
+## Verweise aus dem Text
+
+**Entscheidung**
+- [[Entscheidung/ENT-158|ENT-158]]
+- [[Entscheidung/ENT-159|ENT-159]]
+
+**Dokument**
+- [[Nachweis/cad_baukasten_ausgabe_ergebnis_LFP.json]]
+- [[Nachweis/cad_baukasten_ausgabe_ergebnis_NMC.json]]
+- [[Nachweis/pm_kosten_ergebnis_LFP.json]]
+- [[Nachweis/pm_kosten_ergebnis_NMC.json]]
+- [[Nachweis/sim_kuehlung_k5_parallel_ergebnis_verteiler.json]]
+
+
 ## Inhalt
 
 # Folienbaustein G5.9 – Kühlplatte mit zwei parallelen Mäandern im CAD (KI-generiert, Entwurf)

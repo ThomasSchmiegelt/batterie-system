@@ -9,6 +9,21 @@ tags: ["dokument", "kopie"]
 
 - Kopie von `sim/elektrik/e3b_platine_waerme/ERWARTUNG.md` (Quelle im Repo, hier nur Lesekopie)
 
+## Verweise aus dem Text
+
+**Entscheidung**
+- [[Entscheidung/ENT-184|ENT-184]]
+- [[Entscheidung/ENT-185|ENT-185]]
+
+**Befund**
+- [[Befund/B-BAT-051|B-BAT-051]]
+
+**Anforderung**
+- [[Anforderung/REQ-P09|REQ-P09]]
+- [[Anforderung/REQ-P15|REQ-P15]]
+- [[Anforderung/REQ-P20|REQ-P20]]
+
+
 ## Inhalt
 
 | Dok.-Nr. | ERW-E3b | Version | 1.0 | Status | Entwurf |

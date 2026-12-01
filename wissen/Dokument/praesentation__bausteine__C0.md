@@ -9,6 +9,12 @@ tags: ["dokument", "kopie"]
 
 - Kopie von `praesentation/bausteine/C0.md` (Quelle im Repo, hier nur Lesekopie)
 
+## Folienbaustein
+
+- Baustein-Notiz: [[Baustein/C0]]
+- Folienplan: [[Dokument/praesentation__STORYBOARD]]
+
+
 ## Inhalt
 
 > **KI-generiert** (Claude Sonnet, 2026-11-16), Entwurf. Folienbaustein Vorgang C0.

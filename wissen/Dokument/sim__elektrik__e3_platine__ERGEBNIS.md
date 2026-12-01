@@ -9,6 +9,26 @@ tags: ["dokument", "kopie"]
 
 - Kopie von `sim/elektrik/e3_platine/ERGEBNIS.md` (Quelle im Repo, hier nur Lesekopie)
 
+## Verweise aus dem Text
+
+**Entscheidung**
+- [[Entscheidung/ENT-163|ENT-163]]
+- [[Entscheidung/ENT-168|ENT-168]]
+- [[Entscheidung/ENT-173|ENT-173]]
+- [[Entscheidung/ENT-183|ENT-183]]
+- [[Entscheidung/ENT-185|ENT-185]]
+- [[Entscheidung/ENT-187|ENT-187]]
+- [[Entscheidung/ENT-192|ENT-192]]
+- [[Entscheidung/ENT-193|ENT-193]]
+
+**Bauteil**
+- [[Bauteil/BT-321|BT-321]]
+- [[Bauteil/BT-722|BT-722]]
+
+**Dokument**
+- [[Dokument/08_ki_einsatz_protokoll]]
+
+
 ## Inhalt
 
 | Dok.-Nr. | ERG-E3 | Version | 0.6 | Status | Entwurf |

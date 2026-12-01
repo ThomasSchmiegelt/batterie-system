@@ -38,6 +38,33 @@ tags: ["dokument"]
 ## Vorgänge, die dieses Dokument nennen
 - –
 
+## Verweise aus dem Text
+
+**Entscheidung**
+- [[Entscheidung/ENT-001|ENT-001]]
+- [[Entscheidung/ENT-002|ENT-002]]
+- [[Entscheidung/ENT-003|ENT-003]]
+
+**Anforderung**
+- [[Anforderung/REQ-D02|REQ-D02]]
+- [[Anforderung/REQ-D06|REQ-D06]]
+- [[Anforderung/REQ-P01|REQ-P01]]
+- [[Anforderung/REQ-P04|REQ-P04]]
+- [[Anforderung/REQ-P07|REQ-P07]]
+- [[Anforderung/REQ-P08|REQ-P08]]
+- [[Anforderung/REQ-P10|REQ-P10]]
+- [[Anforderung/REQ-P11|REQ-P11]]
+- [[Anforderung/REQ-P13|REQ-P13]]
+- [[Anforderung/REQ-P14|REQ-P14]]
+
+**Bauteil**
+- [[Bauteil/BT-210|BT-210]]
+- [[Bauteil/BT-250|BT-250]]
+
+**Dokument**
+- [[Dokument/00_dokumentenlenkung]]
+
+
 ## Inhalt (Kopie aus `docs/21_graph_luecken.md`)
 
 | Dok.-Nr. | BAT-DOC-21 | Version | 0.1 | Status | Entwurf |

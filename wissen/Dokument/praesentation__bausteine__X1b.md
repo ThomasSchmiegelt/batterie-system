@@ -9,6 +9,12 @@ tags: ["dokument", "kopie"]
 
 - Kopie von `praesentation/bausteine/X1b.md` (Quelle im Repo, hier nur Lesekopie)
 
+## Folienbaustein
+
+- Baustein-Notiz: [[Baustein/X1b]]
+- Folienplan: [[Dokument/praesentation__STORYBOARD]]
+
+
 ## Inhalt
 
 | Dok.-Nr. | FOLIE-X1b | Version | 0.1 | Status | Entwurf |

@@ -9,6 +9,19 @@ tags: ["dokument", "kopie"]
 
 - Kopie von `praesentation/bausteine/G2.md` (Quelle im Repo, hier nur Lesekopie)
 
+## Folienbaustein
+
+- Baustein-Notiz: [[Baustein/G2]]
+- Vorgang: [[Vorgang/G2|G2]]
+- Folienplan: [[Dokument/praesentation__STORYBOARD]]
+
+
+## Verweise aus dem Text
+
+**Entscheidung**
+- [[Entscheidung/ENT-014|ENT-014]]
+
+
 ## Inhalt
 
 > **KI-generiert** (Claude Sonnet, 2026-11-17), Entwurf. Folienbaustein Vorgang G2 (parametrische Zelle).

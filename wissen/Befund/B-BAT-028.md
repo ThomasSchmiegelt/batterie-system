@@ -24,3 +24,23 @@ Status: Altbestand vor ASPICE (2026-11-30), nicht rückwirkend bewertet
   - NMC-Gruppenverbinder: 217 gegen 216. Möglicherweise ist die Endlasche mitgezählt.
   - HV-Leitung: CAD 0,5/0,4 kg, nur Cu, gegen E1 1,8/1,2 kg. Die E1-Werte sind eine Schätzung mit Isolierung. Es gilt CAD plus Isolierung.
 - Vorgang: [SL2]
+
+## Verweise aus dem Befundtext
+
+**Entscheidung**
+- [[Entscheidung/ENT-150|ENT-150]]
+
+**Bauteil**
+- [[Bauteil/BT-260|BT-260]]
+- [[Bauteil/BT-320|BT-320]]
+- [[Bauteil/BT-360|BT-360]]
+- [[Bauteil/BT-361|BT-361]]
+- [[Bauteil/BT-440|BT-440]]
+- [[Bauteil/BT-520|BT-520]]
+- [[Bauteil/BT-710|BT-710]]
+- [[Bauteil/BT-720|BT-720]]
+- [[Bauteil/BT-721|BT-721]]
+- [[Bauteil/BT-722|BT-722]]
+
+**Dokument**
+- [[Dokument/13_stueckliste]]

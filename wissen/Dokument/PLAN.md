@@ -9,6 +9,34 @@ tags: ["dokument", "kopie"]
 
 - Kopie von `PLAN.md` (Quelle im Repo, hier nur Lesekopie)
 
+## Verweise aus dem Text
+
+**Anforderung**
+- [[Anforderung/REQ-D14|REQ-D14]]
+
+**Bauteil**
+- [[Bauteil/BT-300|BT-300]]
+- [[Bauteil/BT-610|BT-610]]
+- [[Bauteil/BT-710|BT-710]]
+- [[Bauteil/BT-760|BT-760]]
+- [[Bauteil/BT-770|BT-770]]
+
+**Recherche**
+- [[Recherche/P01|P01]]
+- [[Recherche/T01|T01]]
+- [[Recherche/T07|T07]]
+- [[Recherche/W01|W01]]
+- [[Recherche/W03|W03]]
+- [[Recherche/W08|W08]]
+- [[Recherche/W20|W20]]
+- [[Recherche/W27|W27]]
+- [[Recherche/W28|W28]]
+
+**Dokument**
+- [[Dokument/12_projektmanagement]]
+- [[Nachweis/SOFTWARE.md]]
+
+
 ## Inhalt
 
 # Plan Batteriesystem

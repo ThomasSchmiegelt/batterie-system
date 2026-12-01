@@ -23,3 +23,18 @@ Status: Altbestand vor ASPICE (2026-11-30), nicht rückwirkend bewertet
 - Folge für den Bauraum: Bei 60 % Volumennutzung braucht die Zelle 357 Wh/L (Fall A) bzw. 427 Wh/L (Fall B). Das ist jetzt die Prüfgröße für die Blade-Zelle (Volumen Long Blade 1,166 L aus W03-Maßen). Die Blade-Kapazität (Ah) und damit die Wh/L der Zelle ist weiter **nicht belegt**.
 - Sonnet-Umstellung (pm/AUFTRAG_LFP_UMSTELLUNG_ergebnis.txt): startwerte.json chemie = LFP (ENT-005 vor Bauraumregel), Warnung Bauraum offen; Obsidian 49 Bauteilnotizen (struktur.json hat 49 Einträge inkl. BT-000 und Baugruppen; die Zahl „46“ in früheren Notizen ist falsch). Opus geprüft: startwerte.json, docs/13, wissen/Bauteil, pm.py pruefe 0 Fehler.
 - **Widerspruch:** Stückliste 250s × 1p × 3,2 V × 140 Ah = 112,0 kWh gegen Bedarf 73,9 kWh (+51 %). Die 140 Ah sind eine Annahme aus stueckliste.py. Bei 800 V und 1p bräuchte die Zelle 92 Ah, bei 400 V (125s) 185 Ah. Das ist eine Auslegungsfrage (Systemspannung und Zellgröße, G1/G3), dem Autor vorzulegen. Vorgang: [G1] [G3] [V1]
+
+## Verweise aus dem Befundtext
+
+**Entscheidung**
+- [[Entscheidung/ENT-005|ENT-005]]
+
+**Bauteil**
+- [[Bauteil/BT-000|BT-000]]
+
+**Recherche**
+- [[Recherche/W03|W03]]
+- [[Recherche/W19|W19]]
+
+**Dokument**
+- [[Dokument/13_stueckliste]]

@@ -29,6 +29,36 @@ tags: ["dokument"]
 ## Vorgänge, die dieses Dokument nennen
 - –
 
+## Verweise aus dem Text
+
+**Befund**
+- [[Befund/B-BAT-042|B-BAT-042]]
+- [[Befund/B-BAT-047|B-BAT-047]]
+- [[Befund/B-BAT-049|B-BAT-049]]
+
+**Anforderung**
+- [[Anforderung/REQ-P02|REQ-P02]]
+- [[Anforderung/REQ-P07|REQ-P07]]
+- [[Anforderung/REQ-P09|REQ-P09]]
+- [[Anforderung/REQ-P12|REQ-P12]]
+- [[Anforderung/REQ-P14|REQ-P14]]
+
+**Recherche**
+- [[Recherche/P02|P02]]
+- [[Recherche/P05|P05]]
+- [[Recherche/P07|P07]]
+- [[Recherche/P09|P09]]
+- [[Recherche/P12|P12]]
+- [[Recherche/P13|P13]]
+- [[Recherche/P14|P14]]
+- [[Recherche/W43|W43]]
+- [[Recherche/W44|W44]]
+
+**Dokument**
+- [[Dokument/08_ki_einsatz_protokoll]]
+- [[Dokument/22a_prozesskennzahlen]]
+
+
 ## Inhalt (Kopie aus `docs/22_qualitaetsnachweis.md`)
 
 | Dok.-Nr. | BAT-DOC-22 | Version | 0.1 | Status | Entwurf |

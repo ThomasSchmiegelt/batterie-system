@@ -9,6 +9,18 @@ tags: ["dokument", "kopie"]
 
 - Kopie von `praesentation/bausteine/E3c.md` (Quelle im Repo, hier nur Lesekopie)
 
+## Folienbaustein
+
+- Baustein-Notiz: [[Baustein/E3c]]
+- Folienplan: [[Dokument/praesentation__STORYBOARD]]
+
+
+## Verweise aus dem Text
+
+**Bauteil**
+- [[Bauteil/BT-310|BT-310]]
+
+
 ## Inhalt
 
 > **KI-generiert** (Claude Sonnet, 2026-11-24), Entwurf. Folienbaustein Vorgang E3c.

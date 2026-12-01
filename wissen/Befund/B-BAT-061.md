@@ -26,3 +26,8 @@ Gefunden bei der Zerlegung BT-710 Stufe 0 (`pm/zerlegung/BT-710/beruehrungen.jso
 **BMS-Platine:** CAD 0,40 kg gegen 66,6 g in `sim/elektrik/e3c_bms_platine/ERGEBNIS.md`.
 
 Folge für die Zerlegung: In P4 sind diese Paare mit dem Grund „Modellfehler B-BAT-061“ zulässig. Die Reparatur im Generator wird nur angekündigt (AGENTS.md Regel 4), sie kommt nicht in dieser Schleife.
+
+## Verweise aus dem Befundtext
+
+**Bauteil**
+- [[Bauteil/BT-710|BT-710]]

@@ -9,6 +9,25 @@ tags: ["dokument", "kopie"]
 
 - Kopie von `README.md` (Quelle im Repo, hier nur Lesekopie)
 
+## Verweise aus dem Text
+
+**Befund**
+- [[Befund/B-BAT-035|B-BAT-035]]
+- [[Befund/B-BAT-036|B-BAT-036]]
+- [[Befund/B-BAT-038|B-BAT-038]]
+- [[Befund/B-BAT-039|B-BAT-039]]
+
+**Dokument**
+- [[Dokument/01_lastenheft]]
+- [[Dokument/03_anforderungsverfolgung]]
+- [[Dokument/08_ki_einsatz_protokoll]]
+- [[Dokument/10_lizenzen_und_quellen]]
+- [[Nachweis/SOFTWARE.md]]
+- [[Nachweis/docs_03_anforderungsverfolgung.md]]
+- [[Nachweis/docs_08_ki_einsatz_protokoll.md]]
+- [[Nachweis/docs_10_lizenzen_und_quellen.md]]
+
+
 ## Inhalt
 
 # Batteriesystem mit KI-Agenten: ein Agentic Workflow für nachweispflichtige Entwicklung

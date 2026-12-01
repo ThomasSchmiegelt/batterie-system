@@ -23,6 +23,18 @@ tags: ["dokument"]
 ## Vorgänge, die dieses Dokument nennen
 - –
 
+## Verweise aus dem Text
+
+**Dokument**
+- [[Dokument/00_dokumentenlenkung]]
+- [[Dokument/08_ki_einsatz_protokoll]]
+- [[Dokument/09_aenderungen]]
+- [[Dokument/16_ergebnisbilder]]
+- [[Dokument/27_prozess_aspice]]
+- [[Nachweis/docs_00_dokumentenlenkung.md]]
+- [[Nachweis/docs_08_ki_einsatz_protokoll.md]]
+
+
 ## Inhalt (Kopie aus `docs/28_qs_kriterien.md`)
 
 | Dok.-Nr. | BAT-DOC-28 | Version | 0.1 | Status | Entwurf |
@@ -62,4 +74,12 @@ Mindestens 3 Akten ENT (davon mindestens 1 delegiert freigegeben), 2 Rechnungen,
 
 ---
 *KI-generiert (Claude Sonnet 5.5, 2026-11-30). Status Entwurf. Freigabe nur durch den Autor.*
+
+## Nachtrag 2026-12-01: Rechenfehler-Regeln
+In jeder Stichprobe einer Rechnung wird zusätzlich geprüft (AGENTS.md, Abschnitt „Rechenfehler vermeiden“):
+- ERWARTUNG mit „Was ich weglasse“
+- laut scheitern (kein stilles except)
+- Gültigkeit der Quellwerte
+- bekannte Lösung und Netzstudie
+- Einheiten an den Schnittstellen
 

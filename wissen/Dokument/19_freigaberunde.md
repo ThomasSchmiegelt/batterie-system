@@ -42,6 +42,45 @@ tags: ["dokument"]
 ## Vorgänge, die dieses Dokument nennen
 - –
 
+## Verweise aus dem Text
+
+**Entscheidung**
+- [[Entscheidung/ENT-006|ENT-006]]
+- [[Entscheidung/ENT-013|ENT-013]]
+- [[Entscheidung/ENT-151|ENT-151]]
+- [[Entscheidung/ENT-159|ENT-159]]
+
+**Anforderung**
+- [[Anforderung/REQ-P02|REQ-P02]]
+- [[Anforderung/REQ-P03|REQ-P03]]
+- [[Anforderung/REQ-P04|REQ-P04]]
+- [[Anforderung/REQ-P07|REQ-P07]]
+- [[Anforderung/REQ-P08|REQ-P08]]
+- [[Anforderung/REQ-P09|REQ-P09]]
+- [[Anforderung/REQ-P10|REQ-P10]]
+- [[Anforderung/REQ-P11|REQ-P11]]
+- [[Anforderung/REQ-P12|REQ-P12]]
+- [[Anforderung/REQ-P13|REQ-P13]]
+- [[Anforderung/REQ-P14|REQ-P14]]
+- [[Anforderung/REQ-P15|REQ-P15]]
+
+**Bauteil**
+- [[Bauteil/BT-320|BT-320]]
+- [[Bauteil/BT-330|BT-330]]
+- [[Bauteil/BT-350|BT-350]]
+
+**Recherche**
+- [[Recherche/W22|W22]]
+- [[Recherche/W35|W35]]
+- [[Recherche/W35d|W35d]]
+- [[Recherche/W37|W37]]
+- [[Recherche/W37c|W37c]]
+- [[Recherche/W40b|W40b]]
+
+**Dokument**
+- [[Dokument/17_workflow_schleife]]
+
+
 ## Inhalt (Kopie aus `docs/19_freigaberunde.md`)
 
 | Dok.-Nr. | BAT-DOC-19 | Version | 0.1 | Status | Entwurf |

@@ -57,6 +57,79 @@ tags: ["dokument"]
 ## Vorgänge, die dieses Dokument nennen
 - [[Vorgang/F1|F1]] – FMEA und Verifikationsplan nachziehen
 
+## Verweise aus dem Text
+
+**Anforderung**
+- [[Anforderung/REQ-D01|REQ-D01]]
+- [[Anforderung/REQ-D02|REQ-D02]]
+- [[Anforderung/REQ-D03|REQ-D03]]
+- [[Anforderung/REQ-D04|REQ-D04]]
+- [[Anforderung/REQ-D05|REQ-D05]]
+- [[Anforderung/REQ-D06|REQ-D06]]
+- [[Anforderung/REQ-D07|REQ-D07]]
+- [[Anforderung/REQ-D08|REQ-D08]]
+- [[Anforderung/REQ-D09|REQ-D09]]
+- [[Anforderung/REQ-D10|REQ-D10]]
+- [[Anforderung/REQ-D11|REQ-D11]]
+- [[Anforderung/REQ-D12|REQ-D12]]
+- [[Anforderung/REQ-D13|REQ-D13]]
+- [[Anforderung/REQ-D14|REQ-D14]]
+- [[Anforderung/REQ-P01|REQ-P01]]
+- [[Anforderung/REQ-P02|REQ-P02]]
+- [[Anforderung/REQ-P03|REQ-P03]]
+- [[Anforderung/REQ-P04|REQ-P04]]
+- [[Anforderung/REQ-P05|REQ-P05]]
+- [[Anforderung/REQ-P06|REQ-P06]]
+- [[Anforderung/REQ-P07|REQ-P07]]
+- [[Anforderung/REQ-P08|REQ-P08]]
+- [[Anforderung/REQ-P09|REQ-P09]]
+- [[Anforderung/REQ-P10|REQ-P10]]
+- [[Anforderung/REQ-P11|REQ-P11]]
+- [[Anforderung/REQ-P12|REQ-P12]]
+- [[Anforderung/REQ-P13|REQ-P13]]
+- [[Anforderung/REQ-P14|REQ-P14]]
+- [[Anforderung/REQ-P15|REQ-P15]]
+- [[Anforderung/REQ-P16|REQ-P16]]
+
+**Bauteil**
+- [[Bauteil/BT-320|BT-320]]
+- [[Bauteil/BT-330|BT-330]]
+- [[Bauteil/BT-350|BT-350]]
+- [[Bauteil/BT-650|BT-650]]
+
+**Recherche**
+- [[Recherche/W35d|W35d]]
+- [[Recherche/W37|W37]]
+- [[Recherche/W37c|W37c]]
+
+**Dokument**
+- [[Dokument/00_dokumentenlenkung]]
+- [[Dokument/03_anforderungsverfolgung]]
+- [[Dokument/08_ki_einsatz_protokoll]]
+- [[Dokument/10_lizenzen_und_quellen]]
+- [[Dokument/17_workflow_schleife]]
+- [[Dokument/19_freigaberunde]]
+- [[Nachweis/SOFTWARE.md]]
+- [[Nachweis/cad_baukasten_ausgabe_ergebnis_LFP.json]]
+- [[Nachweis/cad_baukasten_ausgabe_ergebnis_NMC.json]]
+- [[Nachweis/docs_00_dokumentenlenkung.md]]
+- [[Nachweis/docs_03_anforderungsverfolgung.md]]
+- [[Nachweis/docs_08_ki_einsatz_protokoll.md]]
+- [[Nachweis/docs_10_lizenzen_und_quellen.md]]
+- [[Nachweis/forschung_AUFTRAG_PATENTE.md]]
+- [[Nachweis/forschung_ergebnis_W37c.nachtrag.md]]
+- [[Nachweis/pm_bauteile_stueckliste_LFP.json]]
+- [[Nachweis/pm_bauteile_stueckliste_NMC.json]]
+- [[Nachweis/pm_kosten_ergebnis_LFP.json]]
+- [[Nachweis/pm_kosten_ergebnis_NMC.json]]
+- [[Nachweis/sim_chemie_c2_kalibrierung_ergebnis_schnellladen_n4680.json]]
+- [[Nachweis/sim_chemie_varianten_lfp_nmc_ergebnis.json]]
+- [[Nachweis/sim_kuehlung_k3_gesamt_elmer_LFP_P0_V4p_ergebnis.json]]
+- [[Nachweis/sim_kuehlung_k3_gesamt_elmer_NMC_P4_V4p_ergebnis.json]]
+- [[Nachweis/sim_kuehlung_k5_parallel_ergebnis_verteiler.json]]
+- [[Nachweis/sim_mechanik_x3_crash_g5_ergebnis.json]]
+
+
 ## Inhalt (Kopie aus `docs/06_verifikationsplan.md`)
 
 | Dok.-Nr. | BAT-DOC-06 | Version | 0.3 | Status | Entwurf |

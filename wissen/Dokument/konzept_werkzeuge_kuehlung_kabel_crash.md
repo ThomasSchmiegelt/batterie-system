@@ -26,6 +26,21 @@ tags: ["dokument"]
 - [[Vorgang/K0|K0]] – Kühlart Luft gegen Wasser (1D-Wärmebilanz Schnellladen, W16), Entscheidung ENT
 - [[Vorgang/L1|L1]] – Kabelverlegung: Weg skizzieren (Sketch-to-Prompt), Prüfskript Biegeradius/Abstand HV-NV/Kühlleitung, FreeCAD-Sweep
 
+## Verweise aus dem Text
+
+**Anforderung**
+- [[Anforderung/REQ-P08|REQ-P08]]
+
+**Recherche**
+- [[Recherche/T08|T08]]
+- [[Recherche/T09|T09]]
+- [[Recherche/W16|W16]]
+- [[Recherche/W17|W17]]
+
+**Dokument**
+- [[Dokument/10_lizenzen_und_quellen]]
+
+
 ## Inhalt (Kopie aus `docs/konzept_werkzeuge_kuehlung_kabel_crash.md`)
 
 | Dok.-Nr. | – (Register klären) | Version | 0.1 | Status | Entwurf |

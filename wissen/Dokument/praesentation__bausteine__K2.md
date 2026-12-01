@@ -9,6 +9,13 @@ tags: ["dokument", "kopie"]
 
 - Kopie von `praesentation/bausteine/K2.md` (Quelle im Repo, hier nur Lesekopie)
 
+## Folienbaustein
+
+- Baustein-Notiz: [[Baustein/K2]]
+- Vorgang: [[Vorgang/K2|K2]]
+- Folienplan: [[Dokument/praesentation__STORYBOARD]]
+
+
 ## Inhalt
 
 > **KI-generiert** (Claude Sonnet, 2026-11-17), Entwurf. Folienbaustein Vorgang K2 (Kühlplatten: Hydraulik und Wärmeübergang).

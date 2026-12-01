@@ -81,6 +81,82 @@ tags: ["dokument"]
 ## Vorgänge, die dieses Dokument nennen
 - –
 
+## Verweise aus dem Text
+
+**Entscheidung**
+- [[Entscheidung/ENT-152|ENT-152]]
+
+**Anforderung**
+- [[Anforderung/REQ-P16|REQ-P16]]
+
+**Bauteil**
+- [[Bauteil/BT-100|BT-100]]
+- [[Bauteil/BT-200|BT-200]]
+- [[Bauteil/BT-210|BT-210]]
+- [[Bauteil/BT-220|BT-220]]
+- [[Bauteil/BT-230|BT-230]]
+- [[Bauteil/BT-240|BT-240]]
+- [[Bauteil/BT-250|BT-250]]
+- [[Bauteil/BT-260|BT-260]]
+- [[Bauteil/BT-300|BT-300]]
+- [[Bauteil/BT-310|BT-310]]
+- [[Bauteil/BT-320|BT-320]]
+- [[Bauteil/BT-330|BT-330]]
+- [[Bauteil/BT-340|BT-340]]
+- [[Bauteil/BT-350|BT-350]]
+- [[Bauteil/BT-360|BT-360]]
+- [[Bauteil/BT-361|BT-361]]
+- [[Bauteil/BT-400|BT-400]]
+- [[Bauteil/BT-410|BT-410]]
+- [[Bauteil/BT-420|BT-420]]
+- [[Bauteil/BT-430|BT-430]]
+- [[Bauteil/BT-440|BT-440]]
+- [[Bauteil/BT-450|BT-450]]
+- [[Bauteil/BT-500|BT-500]]
+- [[Bauteil/BT-510|BT-510]]
+- [[Bauteil/BT-520|BT-520]]
+- [[Bauteil/BT-530|BT-530]]
+- [[Bauteil/BT-540|BT-540]]
+- [[Bauteil/BT-550|BT-550]]
+- [[Bauteil/BT-560|BT-560]]
+- [[Bauteil/BT-570|BT-570]]
+- [[Bauteil/BT-580|BT-580]]
+- [[Bauteil/BT-590|BT-590]]
+- [[Bauteil/BT-600|BT-600]]
+- [[Bauteil/BT-610|BT-610]]
+- [[Bauteil/BT-620|BT-620]]
+- [[Bauteil/BT-630|BT-630]]
+- [[Bauteil/BT-640|BT-640]]
+- [[Bauteil/BT-650|BT-650]]
+- [[Bauteil/BT-660|BT-660]]
+- [[Bauteil/BT-661|BT-661]]
+- [[Bauteil/BT-662|BT-662]]
+- [[Bauteil/BT-663|BT-663]]
+- [[Bauteil/BT-664|BT-664]]
+- [[Bauteil/BT-665|BT-665]]
+- [[Bauteil/BT-700|BT-700]]
+- [[Bauteil/BT-710|BT-710]]
+- [[Bauteil/BT-711|BT-711]]
+- [[Bauteil/BT-712|BT-712]]
+- [[Bauteil/BT-713|BT-713]]
+- [[Bauteil/BT-720|BT-720]]
+- [[Bauteil/BT-721|BT-721]]
+- [[Bauteil/BT-722|BT-722]]
+- [[Bauteil/BT-730|BT-730]]
+- [[Bauteil/BT-740|BT-740]]
+- [[Bauteil/BT-750|BT-750]]
+- [[Bauteil/BT-760|BT-760]]
+- [[Bauteil/BT-770|BT-770]]
+- [[Bauteil/BT-780|BT-780]]
+
+**Recherche**
+- [[Recherche/W29|W29]]
+
+**Dokument**
+- [[Nachweis/pm_kosten_ergebnis_LFP.json]]
+- [[Nachweis/pm_kosten_ergebnis_NMC.json]]
+
+
 ## Inhalt (Kopie aus `docs/18_kosten.md`)
 
 | Dok.-Nr. | BAT-DOC-18 | Version | 0.3 | Status | Entwurf |

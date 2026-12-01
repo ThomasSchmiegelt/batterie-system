@@ -25,6 +25,27 @@ tags: ["dokument"]
 ## Vorgänge, die dieses Dokument nennen
 - [[Vorgang/F1|F1]] – FMEA und Verifikationsplan nachziehen
 
+## Verweise aus dem Text
+
+**Entscheidung**
+- [[Entscheidung/ENT-001|ENT-001]]
+
+**Befund**
+- [[Befund/B-BAT-023|B-BAT-023]]
+
+**Anforderung**
+- [[Anforderung/REQ-D01|REQ-D01]]
+- [[Anforderung/REQ-P09|REQ-P09]]
+
+**Recherche**
+- [[Recherche/P04|P04]]
+- [[Recherche/P05|P05]]
+- [[Recherche/P07|P07]]
+
+**Dokument**
+- [[Dokument/10_lizenzen_und_quellen]]
+
+
 ## Inhalt (Kopie aus `docs/05_risiken_fmea.md`)
 
 | Dok.-Nr. | BAT-DOC-05 | Version | 0.1 | Status | Entwurf |

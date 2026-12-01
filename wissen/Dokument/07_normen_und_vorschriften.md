@@ -26,6 +26,26 @@ tags: ["dokument"]
 ## Vorgänge, die dieses Dokument nennen
 - –
 
+## Verweise aus dem Text
+
+**Anforderung**
+- [[Anforderung/REQ-P15|REQ-P15]]
+- [[Anforderung/REQ-P17|REQ-P17]]
+- [[Anforderung/REQ-P19|REQ-P19]]
+- [[Anforderung/REQ-P20|REQ-P20]]
+
+**Recherche**
+- [[Recherche/W35|W35]]
+- [[Recherche/W36|W36]]
+- [[Recherche/W37|W37]]
+- [[Recherche/W38|W38]]
+- [[Recherche/W39|W39]]
+
+**Dokument**
+- [[Dokument/05_risiken_fmea]]
+- [[Dokument/17_workflow_schleife]]
+
+
 ## Inhalt (Kopie aus `docs/07_normen_und_vorschriften.md`)
 
 | Dok.-Nr. | BAT-DOC-07 | Version | 0.2 | Status | Entwurf |

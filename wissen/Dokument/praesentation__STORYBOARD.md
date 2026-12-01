@@ -9,6 +9,27 @@ tags: ["dokument", "kopie"]
 
 - Kopie von `praesentation/STORYBOARD.md` (Quelle im Repo, hier nur Lesekopie)
 
+## Verweise aus dem Text
+
+**Anforderung**
+- [[Anforderung/REQ-D01|REQ-D01]]
+- [[Anforderung/REQ-D05|REQ-D05]]
+- [[Anforderung/REQ-D08|REQ-D08]]
+- [[Anforderung/REQ-D14|REQ-D14]]
+
+**Dokument**
+- [[Dokument/01_lastenheft]]
+- [[Dokument/03_anforderungsverfolgung]]
+- [[Dokument/05_risiken_fmea]]
+- [[Dokument/06_verifikationsplan]]
+- [[Dokument/08_ki_einsatz_protokoll]]
+- [[Dokument/10_lizenzen_und_quellen]]
+- [[Dokument/13_stueckliste]]
+- [[Nachweis/SOFTWARE.md]]
+- [[Nachweis/docs_03_anforderungsverfolgung.md]]
+- [[Nachweis/docs_08_ki_einsatz_protokoll.md]]
+
+
 ## Inhalt
 
 | Dok.-Nr. | BAT-DOC-14 | Version | 0.1 | Status | Entwurf |

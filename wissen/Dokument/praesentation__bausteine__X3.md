@@ -9,6 +9,18 @@ tags: ["dokument", "kopie"]
 
 - Kopie von `praesentation/bausteine/X3.md` (Quelle im Repo, hier nur Lesekopie)
 
+## Folienbaustein
+
+- Baustein-Notiz: [[Baustein/X3]]
+- Folienplan: [[Dokument/praesentation__STORYBOARD]]
+
+
+## Verweise aus dem Text
+
+**Dokument**
+- [[Nachweis/sim_mechanik_x3_crash_g5_ergebnis.json]]
+
+
 ## Inhalt
 
 # Folienbaustein X3 – Crash des Batteriepacks (KI-generiert, Entwurf)

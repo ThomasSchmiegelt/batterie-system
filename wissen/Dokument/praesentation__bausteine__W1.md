@@ -9,6 +9,13 @@ tags: ["dokument", "kopie"]
 
 - Kopie von `praesentation/bausteine/W1.md` (Quelle im Repo, hier nur Lesekopie)
 
+## Folienbaustein
+
+- Baustein-Notiz: [[Baustein/W1]]
+- Vorgang: [[Vorgang/W1|W1]]
+- Folienplan: [[Dokument/praesentation__STORYBOARD]]
+
+
 ## Inhalt
 
 # Folienbaustein W1 – KI-Wächter über eine Rechnung (KI-generiert, Entwurf)

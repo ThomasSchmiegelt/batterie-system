@@ -9,6 +9,12 @@ tags: ["dokument", "kopie"]
 
 - Kopie von `praesentation/bausteine/K2b.md` (Quelle im Repo, hier nur Lesekopie)
 
+## Folienbaustein
+
+- Baustein-Notiz: [[Baustein/K2b]]
+- Folienplan: [[Dokument/praesentation__STORYBOARD]]
+
+
 ## Inhalt
 
 > **KI-generiert** (Claude Sonnet, 2026-11-19), Entwurf. Folienbaustein Vorgang K2b (Blech-Kühlplatte 1/4/1 mm mit Mäander).

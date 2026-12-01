@@ -28,6 +28,31 @@ tags: ["dokument"]
 ## Vorgänge, die dieses Dokument nennen
 - –
 
+## Verweise aus dem Text
+
+**Entscheidung**
+- [[Entscheidung/ENT-023|ENT-023]]
+- [[Entscheidung/ENT-028|ENT-028]]
+- [[Entscheidung/ENT-185|ENT-185]]
+- [[Entscheidung/ENT-187|ENT-187]]
+
+**Anforderung**
+- [[Anforderung/REQ-P07|REQ-P07]]
+- [[Anforderung/REQ-P09|REQ-P09]]
+
+**Bauteil**
+- [[Bauteil/BT-310|BT-310]]
+
+**Recherche**
+- [[Recherche/W51|W51]]
+
+**Dokument**
+- [[Nachweis/cad_baukasten_ausgabe_ergebnis_LFP.json]]
+- [[Nachweis/cad_baukasten_ausgabe_ergebnis_NMC.json]]
+- [[Nachweis/sim_chemie_varianten_lfp_nmc_ergebnis.json]]
+- [[Nachweis/sim_mechanik_x3_crash_g5_ergebnis.json]]
+
+
 ## Inhalt (Kopie aus `docs/16_ergebnisbilder.md`)
 
 | Dok.-Nr. | BAT-DOC-16 | Version | 0.1 | Status | Entwurf |

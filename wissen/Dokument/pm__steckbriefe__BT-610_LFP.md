@@ -9,6 +9,36 @@ tags: ["dokument", "kopie"]
 
 - Kopie von `pm/steckbriefe/BT-610_LFP.md` (Quelle im Repo, hier nur Lesekopie)
 
+## Verweise aus dem Text
+
+**Entscheidung**
+- [[Entscheidung/ENT-089|ENT-089]]
+- [[Entscheidung/ENT-090|ENT-090]]
+- [[Entscheidung/ENT-104|ENT-104]]
+- [[Entscheidung/ENT-105|ENT-105]]
+- [[Entscheidung/ENT-106|ENT-106]]
+- [[Entscheidung/ENT-152|ENT-152]]
+- [[Entscheidung/ENT-153|ENT-153]]
+- [[Entscheidung/ENT-154|ENT-154]]
+- [[Entscheidung/ENT-155|ENT-155]]
+- [[Entscheidung/ENT-156|ENT-156]]
+- [[Entscheidung/ENT-158|ENT-158]]
+- [[Entscheidung/ENT-159|ENT-159]]
+
+**Anforderung**
+- [[Anforderung/REQ-P09|REQ-P09]]
+- [[Anforderung/REQ-P12|REQ-P12]]
+
+**Bauteil**
+- [[Bauteil/BT-600|BT-600]]
+- [[Bauteil/BT-610|BT-610]]
+
+**Dokument**
+- [[Dokument/17_workflow_schleife]]
+- [[Nachweis/cad_baukasten_ausgabe_ergebnis_LFP.json]]
+- [[Nachweis/pm_bauteile_stueckliste_LFP.json]]
+
+
 ## Inhalt
 
 | Dok.-Nr. | STB-BT-610-LFP | Version | 0.1 | Status | Entwurf |

@@ -28,3 +28,24 @@ Status: Altbestand vor ASPICE (2026-11-30), nicht rückwirkend bewertet
 - Bericht 0.2 (43 S.) nutzt ergebnis.json; Rundung K1b P3 dort 36,8/5,4 (abgeschnitten) statt 36,9/5,5.
 - Autor: „Wie setzten a und b auf ok. Bei B weiß ich auch nichts besseres.“ → alle 67 vorgeschlagenen Akten entschieden (Mensch); 103/103 entschieden. Abgeleitete Werte (ENT-015/018/020/032/038/044/074) und unsichere Lesarten (ENT-028/029/037/043/062/068) bleiben im Text als solche benannt.
 Vorgang: [G4] [K1]
+
+## Verweise aus dem Befundtext
+
+**Entscheidung**
+- [[Entscheidung/ENT-015|ENT-015]]
+- [[Entscheidung/ENT-028|ENT-028]]
+- [[Entscheidung/ENT-029|ENT-029]]
+- [[Entscheidung/ENT-092|ENT-092]]
+- [[Entscheidung/ENT-096|ENT-096]]
+- [[Entscheidung/ENT-102|ENT-102]]
+- [[Entscheidung/ENT-103|ENT-103]]
+
+**Anforderung**
+- [[Anforderung/REQ-P05|REQ-P05]]
+
+**Recherche**
+- [[Recherche/P14|P14]]
+- [[Recherche/W20|W20]]
+- [[Recherche/W24|W24]]
+- [[Recherche/W25|W25]]
+- [[Recherche/W26|W26]]

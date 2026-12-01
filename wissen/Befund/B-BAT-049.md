@@ -20,3 +20,8 @@ Status: Altbestand vor ASPICE (2026-11-30), nicht rückwirkend bewertet
 - **Verfehlt: PyBaMM LFP.** Die entnommene Ladung beträgt 48,6 Ah statt 92,4 Ah (−47 %). Das deckt sich mit C1. Deutung Opus: Der LFP-Parametersatz bildet die Projektzelle nicht ab, vermutlich wegen Stöchiometriefenster bzw. Elektrodenfläche. Das ist kein Fehler des Löseres. Folge: Alle LFP-Ergebnisse aus PyBaMM (Ladezeit, Wärmequelle) haben Glaubwürdigkeit W = 0. REQ-P05 LFP bleibt zu Recht blockiert. Die Wärmequellen der LFP-Thermik (K1/K4) müssen in Schleife 2 auf ihre Herkunft geprüft werden.
 - **QN8 (Δp K3 +232 %):** FluidX3D unterschätzt die Rohrströmung bei grober Auflösung, bei 4–5 Zellen um −4 bis −6 %. Es überschätzt sie nicht. Deutung Opus: Die +232 % kommen nicht vom Löser, sondern aus dem Vergleich. Vermutlich fehlen in der 1D-Korrelation (K2) die Umlenk- sowie Ein- und Auslaufverluste der Mäander, oder K3 wertet den Druck an anderer Stelle aus. Prüfung in Schleife 2: K3-Geometrie ohne Umlenkungen gegen K2.
 - V1 mit ungerader Elementzahl ausgewertet: gültig. Bei gerader Zahl liegt ein Knoten im Maximum und das Ergebnis wäre trivial exakt.
+
+## Verweise aus dem Befundtext
+
+**Anforderung**
+- [[Anforderung/REQ-P05|REQ-P05]]

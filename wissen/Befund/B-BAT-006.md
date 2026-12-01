@@ -22,3 +22,8 @@ Status: Altbestand vor ASPICE (2026-11-30), nicht rückwirkend bewertet
 - Zyklenbedarf 1000: LFP erfüllt, NMC unsicher. Zellen in Reihe bei 800 V: 250 / 220. Bauraum (214 Wh/L nötig): für LFP offen.
 - Stärkste Annahme: LFP Zellanteil am Pack (Hub 196 kg), NMC Zellband (Hub 434 kg).
 - Folge: Vorschlag ENT-005 LFP-Blade als Hauptvariante. Die NMC-Wahl in startwerte.py beruhte auf einer unbelegten Annahme. Rückfrage an den Autor: 1500 kg mit oder ohne Batterie? Vorgang: [C0] [V1]
+
+## Verweise aus dem Befundtext
+
+**Entscheidung**
+- [[Entscheidung/ENT-005|ENT-005]]

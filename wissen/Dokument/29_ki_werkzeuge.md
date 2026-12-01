@@ -23,6 +23,18 @@ tags: ["dokument"]
 ## Vorgänge, die dieses Dokument nennen
 - –
 
+## Verweise aus dem Text
+
+**Befund**
+- [[Befund/B-BAT-060|B-BAT-060]]
+
+**Dokument**
+- [[Dokument/08_ki_einsatz_protokoll]]
+- [[Dokument/26_modelltest_kolibri]]
+- [[Dokument/27_prozess_aspice]]
+- [[Dokument/28_qs_kriterien]]
+
+
 ## Inhalt (Kopie aus `docs/29_ki_werkzeuge.md`)
 
 | Dok.-Nr. | BAT-DOC-29 | Version | 0.1 | Status | Entwurf |

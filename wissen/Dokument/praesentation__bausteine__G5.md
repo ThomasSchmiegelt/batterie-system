@@ -9,6 +9,22 @@ tags: ["dokument", "kopie"]
 
 - Kopie von `praesentation/bausteine/G5.md` (Quelle im Repo, hier nur Lesekopie)
 
+## Folienbaustein
+
+- Baustein-Notiz: [[Baustein/G5]]
+- Vorgang: [[Vorgang/G5|G5]]
+- Folienplan: [[Dokument/praesentation__STORYBOARD]]
+
+
+## Verweise aus dem Text
+
+**Dokument**
+- [[Nachweis/cad_baukasten_ausgabe_ergebnis_LFP.json]]
+- [[Nachweis/cad_baukasten_ausgabe_ergebnis_NMC.json]]
+- [[Nachweis/pm_kosten_ergebnis_LFP.json]]
+- [[Nachweis/pm_kosten_ergebnis_NMC.json]]
+
+
 ## Inhalt
 
 > **KI-generiert** (Claude Sonnet, 2026-11-23, Skript), Entwurf. Folienbaustein Vorgang G5 (Baukasten-Renders).

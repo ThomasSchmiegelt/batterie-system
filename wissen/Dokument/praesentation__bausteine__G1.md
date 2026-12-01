@@ -9,6 +9,13 @@ tags: ["dokument", "kopie"]
 
 - Kopie von `praesentation/bausteine/G1.md` (Quelle im Repo, hier nur Lesekopie)
 
+## Folienbaustein
+
+- Baustein-Notiz: [[Baustein/G1]]
+- Vorgang: [[Vorgang/G1|G1]]
+- Folienplan: [[Dokument/praesentation__STORYBOARD]]
+
+
 ## Inhalt
 
 > **KI-generiert** (Claude Sonnet, 2026-11-17), Entwurf. Folienbaustein Vorgang G1 (Vorprüfung Zellanordnung).

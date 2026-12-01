@@ -23,6 +23,12 @@ tags: ["dokument"]
 ## Vorgänge, die dieses Dokument nennen
 - [[Vorgang/B1|B1]] – Bericht DE/EN je Kapitel, Prozessdoku, Lessons Learned
 
+## Verweise aus dem Text
+
+**Dokument**
+- [[Dokument/00_dokumentenlenkung]]
+
+
 ## Inhalt (Kopie aus `docs/prozess.md`)
 
 | Dok.-Nr. | BAT-DOC-11 | Version | 0.1 | Status | Entwurf |

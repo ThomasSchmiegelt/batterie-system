@@ -9,6 +9,12 @@ tags: ["dokument", "kopie"]
 
 - Kopie von `forschung/ergebnis/W37c.nachtrag.md` (Quelle im Repo, hier nur Lesekopie)
 
+## Verweise aus dem Text
+
+**Recherche**
+- [[Recherche/W37c|W37c]]
+
+
 ## Inhalt
 
 # W37c Nachtrag (Sonnet, Zitat gewählt, maschinell geprüft; Deutung Opus)

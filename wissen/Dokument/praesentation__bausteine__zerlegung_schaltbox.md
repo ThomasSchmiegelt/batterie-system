@@ -9,6 +9,22 @@ tags: ["dokument", "kopie"]
 
 - Kopie von `praesentation/bausteine/zerlegung_schaltbox.md` (Quelle im Repo, hier nur Lesekopie)
 
+## Folienbaustein
+
+- Baustein-Notiz: [[Baustein/zerlegung_schaltbox]]
+- Folienplan: [[Dokument/praesentation__STORYBOARD]]
+
+
+## Verweise aus dem Text
+
+**Befund**
+- [[Befund/B-BAT-061|B-BAT-061]]
+- [[Befund/B-BAT-062|B-BAT-062]]
+
+**Bauteil**
+- [[Bauteil/BT-710|BT-710]]
+
+
 ## Inhalt
 
 > **KI-generiert** (Claude Sonnet 5.5, 2026-11-30), Entwurf. Folienbaustein Vorgang Zerlegung Schaltbox BT-710 (VER-004, ASPICE MEE.2/HWE.2). Speist die Folie „Bauteilzerlegung“ (praesentation/STORYBOARD.md), noch nicht vom Autor gesichtet.

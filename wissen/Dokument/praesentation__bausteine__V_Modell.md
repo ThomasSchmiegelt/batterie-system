@@ -9,6 +9,18 @@ tags: ["dokument", "kopie"]
 
 - Kopie von `praesentation/bausteine/V_Modell.md` (Quelle im Repo, hier nur Lesekopie)
 
+## Folienbaustein
+
+- Baustein-Notiz: [[Baustein/V_Modell]]
+- Folienplan: [[Dokument/praesentation__STORYBOARD]]
+
+
+## Verweise aus dem Text
+
+**Dokument**
+- [[Dokument/06_verifikationsplan]]
+
+
 ## Inhalt
 
 # Folienbaustein V_Modell – Nachweisstand (KI-generiert, Entwurf)

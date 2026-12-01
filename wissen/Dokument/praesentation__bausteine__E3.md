@@ -9,6 +9,22 @@ tags: ["dokument", "kopie"]
 
 - Kopie von `praesentation/bausteine/E3.md` (Quelle im Repo, hier nur Lesekopie)
 
+## Folienbaustein
+
+- Baustein-Notiz: [[Baustein/E3]]
+- Vorgang: [[Vorgang/E3|E3]]
+- Folienplan: [[Dokument/praesentation__STORYBOARD]]
+
+
+## Verweise aus dem Text
+
+**Entscheidung**
+- [[Entscheidung/ENT-168|ENT-168]]
+
+**Bauteil**
+- [[Bauteil/BT-321|BT-321]]
+
+
 ## Inhalt
 
 > **KI-generiert** (Claude Sonnet, 2026-11-24), Entwurf. Folienbaustein Vorgang E3.

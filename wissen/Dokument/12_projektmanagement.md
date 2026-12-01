@@ -34,6 +34,35 @@ tags: ["dokument"]
 ## Vorgänge, die dieses Dokument nennen
 - –
 
+## Verweise aus dem Text
+
+**Entscheidung**
+- [[Entscheidung/ENT-004|ENT-004]]
+
+**Bauteil**
+- [[Bauteil/BT-000|BT-000]]
+- [[Bauteil/BT-100|BT-100]]
+- [[Bauteil/BT-200|BT-200]]
+- [[Bauteil/BT-300|BT-300]]
+- [[Bauteil/BT-400|BT-400]]
+- [[Bauteil/BT-500|BT-500]]
+- [[Bauteil/BT-530|BT-530]]
+- [[Bauteil/BT-600|BT-600]]
+- [[Bauteil/BT-610|BT-610]]
+- [[Bauteil/BT-700|BT-700]]
+- [[Bauteil/BT-711|BT-711]]
+
+**Recherche**
+- [[Recherche/P01|P01]]
+- [[Recherche/W01|W01]]
+
+**Dokument**
+- [[Dokument/04_entscheidungen]]
+- [[Dokument/08_ki_einsatz_protokoll]]
+- [[Dokument/13_stueckliste_NMC]]
+- [[Nachweis/docs_08_ki_einsatz_protokoll.md]]
+
+
 ## Inhalt (Kopie aus `docs/12_projektmanagement.md`)
 
 | Dok.-Nr. | BAT-DOC-12 | Version | 0.1 | Status | Entwurf |

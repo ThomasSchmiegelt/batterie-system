@@ -26,6 +26,12 @@ tags: ["dokument"]
 - [[Vorgang/G4|G4]] – Pack: Zellanordnung, Querträger, Kühlplatte, Deckel
 - [[Vorgang/SL2|SL2]] – Stückliste fortschreiben nach Auslegung (Mengen, Kauf/Eigen, Werkstoffe, Bezugsquellen)
 
+## Verweise aus dem Text
+
+**Dokument**
+- [[Dokument/13_stueckliste_NMC]]
+
+
 ## Inhalt (Kopie aus `docs/13_stueckliste.md`)
 
 | Dok.-Nr. | BAT-DOC-13 | Version | 0.3 | Status | Entwurf |

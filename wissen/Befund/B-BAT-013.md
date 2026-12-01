@@ -26,3 +26,22 @@ Status: Altbestand vor ASPICE (2026-11-30), nicht rückwirkend bewertet
 - Nachgeführt: Lastenheft REQ-P03 (800 V), REQ-P06 (zwei Varianten), REQ-P07 (L 1950 mm); docs/09 AEN-006…011; docs/04 (13 Akten, 0 Fehler).
 - Neulauf (Sonnet, Opus nachgerechnet): nötig Fall A 208 Wh/L (vorher 214), LFP B 262; LFP A jetzt **erfüllt** (+2,3 %) und passt geometrisch mit 16 mm Reserve bei 1 mm Zellabstand. LFP B passt weiter nicht (Breite). NMC 1232 Plätze, Belegung 70/88 %. Massen unverändert. Erwartung (Nachtrag) erfüllt.
 - Werkzeughinweis: erzeuge_bericht.py setzt die Kernaussage im Folienbaustein auf „(Opus)“ zurück → Skript muss vorhandene Kernaussage erhalten (offen für Sonnet). Vorgang: [G1] [V1] [C0]
+
+## Verweise aus dem Befundtext
+
+**Entscheidung**
+- [[Entscheidung/ENT-012|ENT-012]]
+- [[Entscheidung/ENT-013|ENT-013]]
+
+**Anforderung**
+- [[Anforderung/REQ-P03|REQ-P03]]
+- [[Anforderung/REQ-P06|REQ-P06]]
+- [[Anforderung/REQ-P07|REQ-P07]]
+
+**Bauteil**
+- [[Bauteil/BT-000|BT-000]]
+- [[Bauteil/BT-250|BT-250]]
+
+**Dokument**
+- [[Dokument/04_entscheidungen]]
+- [[Dokument/09_aenderungen]]

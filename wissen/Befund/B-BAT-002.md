@@ -28,3 +28,12 @@ Status: Altbestand vor ASPICE (2026-11-30), nicht rückwirkend bewertet
 - Neu geprüft: T05 6/0, T06 4/0, T08 9/0 (vorher 0/0). W05: 0/0 bleibt, PI meldet ehrlich „nicht gefunden“ (die Wikipedia-Seite zum BMS enthält kaum Kennwerte). T02: 0/1, Zitate kursiv mit angehängter Wortzählung, ein Satz ins Deutsche übersetzt → T02 bei R4 neu rechnen.
 - Anweisungsartiger Text „ignore previous instructions“ in T02 stammt von PI selbst (Feststellung „kein solches Muster gefunden“), nicht aus den Quellen.
 - Folge: Zählung „Belege bestätigt“ ist nur mit Blick auf „0“ aussagekräftig; 0 heißt jetzt: keine Zitate gefunden → Opus liest. Vorgang: [R2] [R4]
+
+## Verweise aus dem Befundtext
+
+**Recherche**
+- [[Recherche/T02|T02]]
+- [[Recherche/T05|T05]]
+- [[Recherche/T06|T06]]
+- [[Recherche/T08|T08]]
+- [[Recherche/W05|W05]]

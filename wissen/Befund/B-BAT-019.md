@@ -26,3 +26,25 @@ Status: Altbestand vor ASPICE (2026-11-30), nicht rückwirkend bewertet
 - **M0:** LFP 121 mm hoch, 2024 mm lang (3 Querträger); NMC 111 mm, 1120 Plätze für 868. Akten ENT-082…091 vorgeschlagen (u. a. ENT-088 ersetzt ENT-081, ENT-091 2030 mm ersetzt ENT-013). Offen: Seitencrash über Schweller (Autor), NMC-Zellen gleichmäßig auf Felder verteilen (G4).
 - Autor: „ja gehen wir ersteinmal so ins rennen. du musst aber auch fixierung sowie kontaktierung der rundzellen vorsehen“ → ENT-082…091 entschieden (Mensch), Seitencrash über Schweller akzeptiert. **Konflikt (Opus):** 4680 hat Plus- und Minuspol oben (Minus am Becherrand) → Zellverbinder liegen oben, wo K1/ENT-088 die obere Kühlplatte annimmt. Kühlung oben nur über isolierte Verbinderebene oder Kühlung unten + Seite. Recherche P14/W24 läuft.
 Vorgang: [K1] [M1]
+
+## Verweise aus dem Befundtext
+
+**Entscheidung**
+- [[Entscheidung/ENT-013|ENT-013]]
+- [[Entscheidung/ENT-081|ENT-081]]
+- [[Entscheidung/ENT-082|ENT-082]]
+- [[Entscheidung/ENT-088|ENT-088]]
+- [[Entscheidung/ENT-091|ENT-091]]
+
+**Anforderung**
+- [[Anforderung/REQ-P09|REQ-P09]]
+
+**Bauteil**
+- [[Bauteil/BT-530|BT-530]]
+- [[Bauteil/BT-540|BT-540]]
+- [[Bauteil/BT-550|BT-550]]
+
+**Recherche**
+- [[Recherche/P14|P14]]
+- [[Recherche/W21|W21]]
+- [[Recherche/W22|W22]]

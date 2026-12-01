@@ -9,6 +9,23 @@ tags: ["dokument", "kopie"]
 
 - Kopie von `video/STORYBOARD.md` (Quelle im Repo, hier nur Lesekopie)
 
+## Verweise aus dem Text
+
+**Bauteil**
+- [[Bauteil/BT-000|BT-000]]
+- [[Bauteil/BT-100|BT-100]]
+- [[Bauteil/BT-200|BT-200]]
+- [[Bauteil/BT-300|BT-300]]
+- [[Bauteil/BT-400|BT-400]]
+- [[Bauteil/BT-500|BT-500]]
+- [[Bauteil/BT-600|BT-600]]
+- [[Bauteil/BT-700|BT-700]]
+
+**Dokument**
+- [[Dokument/03_anforderungsverfolgung]]
+- [[Dokument/13_stueckliste_NMC]]
+
+
 ## Inhalt
 
 | Dok.-Nr. | BAT-DOC-13 | Version | 0.1 | Status | freigegeben (Autor 2026-11-23) |

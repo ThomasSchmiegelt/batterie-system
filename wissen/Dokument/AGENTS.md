@@ -9,6 +9,13 @@ tags: ["dokument", "kopie"]
 
 - Kopie von `AGENTS.md` (Quelle im Repo, hier nur Lesekopie)
 
+## Verweise aus dem Text
+
+**Dokument**
+- [[Dokument/27_prozess_aspice]]
+- [[Dokument/28_qs_kriterien]]
+
+
 ## Inhalt
 
 # AGENTS.md: Regeln für Agenten im Batterieprojekt (PI, Hermes, Claude Code)
@@ -37,6 +44,21 @@ KI-generiert (Claude Opus, 2026-11-11). Regeln übernommen aus den Projekten Fus
 - **Fremde Inhalte** (PDFs, Patentschriften, Seiten) bleiben in `quellen/`, `forschung/recherche_ablage/` und `forschung/patent_ablage/`. Sie kommen **nie** in ein Repo.
 - **Patente:** Es wird nur der Stand der Technik gesammelt. Aussagen zu Verletzung oder Handlungsfreiheit (FTO) macht die KI nicht.
 - **Nichts nach außen ohne ausdrückliche Freigabe** (GitHub, Uploads, Posts).
+
+## Rechenfehler vermeiden (Autor 2026-12-01, aus der Auswertung der Ereignisprotokolle)
+Hintergrund: In den Ereignisprotokollen Batterie, EMA und Fusion ist „Rechnung, Formel, Zahlenwert“ das häufigste Problemthema (95 von 362 Ereignissen). Die Auswertung liegt in `~/hermes/buch/wissensgraph_ereignisse/Auswertung.md`. Die fünf Ursachen und ihre Gegenregeln:
+1. **Vergessene Effekte (die häufigste Ursache).** Die Erwartung war zu einfach, die Rechnung stimmte. Belege: BA-64 Wärmeübergang am Zellboden vergessen, BA-71 Stromverteilung, BA-84 Seitenrahmen als freier Weg, F-68 Wirkungsgrad.
+   **Regel:** Jede `ERWARTUNG.md` hat einen Abschnitt **„Was ich weglasse“** mit den bewusst vernachlässigten Effekten und einer Größenordnung je Effekt. Pflicht ist dabei die Prüfliste: Übergangswiderstände und Grenzflächen (thermisch, elektrisch), Wirkungsgrade, Strom- bzw. Lastverteilung statt Vollast überall, Randzonen und Endbereiche, Toleranzen, Temperaturabhängigkeit, Montage- und Fügeteile.
+2. **Stille Fehler im Code.** Das Programm lief durch, die Zahl war falsch. Belege: BA-48 falscher JSON-Pfad hinter try/except, E-16 feste Zahlen statt Eingabe, W-05 Kalibrierung nie aufgerufen, BA-21 verschobene Spalte.
+   **Regel: Laut scheitern.** Kein `try/except` ohne Meldung, keine Ersatzwerte (`.get(x, 0)`) für Pflichtgrößen. Fehlt ein Wert, bricht das Skript mit Namen ab. Keine Zahl im Code, die eine Eingabe sein müsste (siehe Maßkette `parameter.json`). Jedes Skript gibt seine Eingangswerte zu Beginn im Log aus.
+3. **Falsch übernommene Quellwerte.** Belege: BA-34 Rundzellenwert auf Blade übertragen, BA-42 Wh statt kWh, F-63 Tabelle über ihren Gültigkeitsbereich hinaus, F-34 Ein- und Austritt vertauscht.
+   **Regel: Gültigkeit mitschreiben.** Zu jedem übernommenen Wert gehören in der Akte Einheit, Bezugsgröße (je Zelle, Modul oder Pack, je kg oder je L), Gültigkeitsbereich und Objekt der Quelle (Zellformat, Chemie, Temperatur). Passt das Objekt nicht zur Frage, ist der Wert eine Annahme. Die Zitatprüfung sichert nur den Wortlaut.
+4. **Numerik und Auflösung.** Belege: BA-98 Löser rechnet stundenlang Unsinn, E-30 Ergebnis hängt vom Raster ab, F-73 Wand eine Zelle zu tief.
+   **Regel: Bekannte Lösung zuerst, dann Netzstudie.** Jedes neue Rechenmodell rechnet zuerst einen Fall mit bekannter Lösung (Lehrbuch, analytisch oder Messwert) und hält die Abweichung fest (wie `sim/verifikation_werkzeuge/`). Jedes Ergebnis, das in eine Akte geht, hat eine Netz- bzw. Zeitschrittstudie mit mindestens zwei Stufen und der Änderung in Prozent. Lange Läufe überwachen eine Plausibilitätsgröße (Energiebilanz, Residuum) und brechen bei Unsinn ab.
+5. **Einheiten und Skalierung.** Belege: F-11 STL doppelt skaliert, F-94 Skalierungsfehler, E-82 unfaire Normierung, F-87 Kurve aus anderem Modell.
+   **Regel: Einheiten im Code und gleiche Grundlage im Vergleich.** Neue Rechenskripte führen Einheiten mit (`pint`, falls installiert, sonst Einheit im Variablennamen, `_mm`, `_kWh`). An jeder Schnittstelle (CAD ↔ Rechnung ↔ Akte) wird die Einheit ausdrücklich umgerechnet. Ein Vergleich gilt nur bei gleicher Bezugsgröße und gleichem Modell, sonst wird er neu gerechnet oder als „nicht vergleichbar“ markiert.
+
+Prüfung: `qs-pruefer` nimmt die Regeln 1–5 in seine Stichprobe auf (docs/28).
 
 ## Rechnen
 - Jede Rechnung läuft in einem Scope `hermes-batterie-*`, ist pausierbar (`~/bin/rechnung pause|weiter`), speichert paketweise und bietet `--weiter`. Vor dem Start wird die Dauer genannt.

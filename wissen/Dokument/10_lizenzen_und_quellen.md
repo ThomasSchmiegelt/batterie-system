@@ -23,6 +23,13 @@ tags: ["dokument"]
 ## Vorgänge, die dieses Dokument nennen
 - –
 
+## Verweise aus dem Text
+
+**Recherche**
+- [[Recherche/W18|W18]]
+- [[Recherche/W19|W19]]
+
+
 ## Inhalt (Kopie aus `docs/10_lizenzen_und_quellen.md`)
 
 | Dok.-Nr. | BAT-DOC-10 | Version | 0.1 | Status | Entwurf |

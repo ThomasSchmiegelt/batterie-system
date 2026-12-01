@@ -30,6 +30,36 @@ tags: ["dokument"]
 ## Vorgänge, die dieses Dokument nennen
 - –
 
+## Verweise aus dem Text
+
+**Anforderung**
+- [[Anforderung/REQ-P03|REQ-P03]]
+- [[Anforderung/REQ-P08|REQ-P08]]
+- [[Anforderung/REQ-P10|REQ-P10]]
+- [[Anforderung/REQ-P11|REQ-P11]]
+- [[Anforderung/REQ-P13|REQ-P13]]
+- [[Anforderung/REQ-P14|REQ-P14]]
+
+**Recherche**
+- [[Recherche/W35|W35]]
+- [[Recherche/W35b|W35b]]
+- [[Recherche/W35c|W35c]]
+- [[Recherche/W35d|W35d]]
+- [[Recherche/W35e|W35e]]
+- [[Recherche/W36|W36]]
+- [[Recherche/W37|W37]]
+- [[Recherche/W37b|W37b]]
+- [[Recherche/W37c|W37c]]
+- [[Recherche/W38|W38]]
+- [[Recherche/W40|W40]]
+- [[Recherche/W40b|W40b]]
+- [[Recherche/W41|W41]]
+- [[Recherche/W42|W42]]
+
+**Dokument**
+- [[Nachweis/forschung_ergebnis_W37c.nachtrag.md]]
+
+
 ## Inhalt (Kopie aus `docs/20_regelwerke_vergleich.md`)
 
 | Dok.-Nr. | BAT-DOC-20 | Version | 0.1 | Status | Entwurf |

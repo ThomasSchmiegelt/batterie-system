@@ -9,6 +9,13 @@ tags: ["dokument", "kopie"]
 
 - Kopie von `praesentation/bausteine/K3.md` (Quelle im Repo, hier nur Lesekopie)
 
+## Folienbaustein
+
+- Baustein-Notiz: [[Baustein/K3]]
+- Vorgang: [[Vorgang/K3|K3]]
+- Folienplan: [[Dokument/praesentation__STORYBOARD]]
+
+
 ## Inhalt
 
 # Folienbaustein K3/K4 Thermik Gesamtsystem (KI-generiert, Claude Sonnet, 2026-11-21, Entwurf)

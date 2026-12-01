@@ -9,6 +9,22 @@ tags: ["dokument", "kopie"]
 
 - Kopie von `praesentation/bausteine/SL2.md` (Quelle im Repo, hier nur Lesekopie)
 
+## Folienbaustein
+
+- Baustein-Notiz: [[Baustein/SL2]]
+- Vorgang: [[Vorgang/SL2|SL2]]
+- Folienplan: [[Dokument/praesentation__STORYBOARD]]
+
+
+## Verweise aus dem Text
+
+**Befund**
+- [[Befund/B-BAT-028|B-BAT-028]]
+
+**Dokument**
+- [[Nachweis/pm_bauteile_stueckliste_LFP.json]]
+
+
 ## Inhalt
 
 > **KI-generiert** (Claude Sonnet, 2026-11-18), Entwurf. Folienbaustein Vorgang SL2 (Stückliste auf Konstruktionsstand), neu erzeugt aus dem Detailstand E2D.

@@ -23,6 +23,14 @@ tags: ["dokument"]
 ## Vorgänge, die dieses Dokument nennen
 - [[Vorgang/U1|U1]] – ERWARTUNG Ersatzmodell: Zielgröße, Gültigkeitsbereich, Mindestgüte (z. B. Rangkorrelation)
 
+## Verweise aus dem Text
+
+**Recherche**
+- [[Recherche/T01|T01]]
+- [[Recherche/T03|T03]]
+- [[Recherche/T07|T07]]
+
+
 ## Inhalt (Kopie aus `docs/ersatzmodell_einsatz.md`)
 
 | Dok.-Nr. | – (Register klären) | Version | 0.1 | Status | Entwurf |

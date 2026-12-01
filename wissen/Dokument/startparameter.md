@@ -33,6 +33,30 @@ tags: ["dokument"]
 ## Vorgänge, die dieses Dokument nennen
 - [[Vorgang/V1|V1]] – Lastenheft-Werte REQ-P01..P08 vorschlagen (Fahrzeug, kWh, Spannung, Leistung, Laden, Chemie, Bauraum, Temperatur)
 
+## Verweise aus dem Text
+
+**Entscheidung**
+- [[Entscheidung/ENT-013|ENT-013]]
+- [[Entscheidung/ENT-030|ENT-030]]
+
+**Anforderung**
+- [[Anforderung/REQ-P01|REQ-P01]]
+- [[Anforderung/REQ-P02|REQ-P02]]
+- [[Anforderung/REQ-P03|REQ-P03]]
+- [[Anforderung/REQ-P04|REQ-P04]]
+- [[Anforderung/REQ-P05|REQ-P05]]
+- [[Anforderung/REQ-P06|REQ-P06]]
+- [[Anforderung/REQ-P07|REQ-P07]]
+- [[Anforderung/REQ-P08|REQ-P08]]
+- [[Anforderung/REQ-P09|REQ-P09]]
+- [[Anforderung/REQ-P10|REQ-P10]]
+
+**Recherche**
+- [[Recherche/P11|P11]]
+- [[Recherche/P12|P12]]
+- [[Recherche/W01|W01]]
+
+
 ## Inhalt (Kopie aus `docs/startparameter.md`)
 
 # Startparameter Batteriesystem

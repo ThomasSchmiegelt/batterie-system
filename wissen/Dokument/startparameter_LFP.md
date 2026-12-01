@@ -35,6 +35,34 @@ tags: ["dokument"]
 ## Vorgänge, die dieses Dokument nennen
 - –
 
+## Verweise aus dem Text
+
+**Entscheidung**
+- [[Entscheidung/ENT-005|ENT-005]]
+- [[Entscheidung/ENT-013|ENT-013]]
+- [[Entscheidung/ENT-030|ENT-030]]
+
+**Befund**
+- [[Befund/B-BAT-004|B-BAT-004]]
+
+**Anforderung**
+- [[Anforderung/REQ-P01|REQ-P01]]
+- [[Anforderung/REQ-P02|REQ-P02]]
+- [[Anforderung/REQ-P03|REQ-P03]]
+- [[Anforderung/REQ-P04|REQ-P04]]
+- [[Anforderung/REQ-P05|REQ-P05]]
+- [[Anforderung/REQ-P06|REQ-P06]]
+- [[Anforderung/REQ-P07|REQ-P07]]
+- [[Anforderung/REQ-P08|REQ-P08]]
+- [[Anforderung/REQ-P09|REQ-P09]]
+- [[Anforderung/REQ-P10|REQ-P10]]
+
+**Recherche**
+- [[Recherche/P11|P11]]
+- [[Recherche/P12|P12]]
+- [[Recherche/W01|W01]]
+
+
 ## Inhalt (Kopie aus `docs/startparameter_LFP.md`)
 
 # Startparameter Batteriesystem – Variante LFP

@@ -99,6 +99,20 @@
       }
     },
     {
+      "query": "path:Normteil",
+      "color": {
+        "a": 1,
+        "rgb": 48340
+      }
+    },
+    {
+      "query": "path:Sammelknoten",
+      "color": {
+        "a": 1,
+        "rgb": 16733986
+      }
+    },
+    {
       "query": "tag:#baugruppe",
       "color": {
         "a": 1,

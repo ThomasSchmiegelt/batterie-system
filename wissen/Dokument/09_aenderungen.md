@@ -30,6 +30,8 @@ tags: ["dokument"]
 ## Genannte Entscheidungen, Befunde, Bauteile (Textvorkommen)
 - [[Befund/B-BAT-004|B-BAT-004]]
 - [[Befund/B-BAT-060|B-BAT-060]]
+- [[Befund/B-BAT-061|B-BAT-061]]
+- [[Befund/B-BAT-063|B-BAT-063]]
 - [[Bauteil/BT-100|BT-100]]
 - [[Bauteil/BT-111|BT-111]]
 - [[Bauteil/BT-220|BT-220]]
@@ -61,9 +63,88 @@ tags: ["dokument"]
 - [[Entscheidung/ENT-168|ENT-168]]
 - [[Entscheidung/ENT-172|ENT-172]]
 - [[Entscheidung/ENT-184|ENT-184]]
+- [[Entscheidung/ENT-212|ENT-212]]
+- [[Entscheidung/ENT-215|ENT-215]]
 
 ## Vorgänge, die dieses Dokument nennen
 - –
+
+## Verweise aus dem Text
+
+**Entscheidung**
+- [[Entscheidung/ENT-002|ENT-002]]
+- [[Entscheidung/ENT-004|ENT-004]]
+- [[Entscheidung/ENT-005|ENT-005]]
+- [[Entscheidung/ENT-006|ENT-006]]
+- [[Entscheidung/ENT-007|ENT-007]]
+- [[Entscheidung/ENT-012|ENT-012]]
+- [[Entscheidung/ENT-013|ENT-013]]
+- [[Entscheidung/ENT-014|ENT-014]]
+- [[Entscheidung/ENT-015|ENT-015]]
+- [[Entscheidung/ENT-030|ENT-030]]
+- [[Entscheidung/ENT-031|ENT-031]]
+- [[Entscheidung/ENT-032|ENT-032]]
+- [[Entscheidung/ENT-074|ENT-074]]
+- [[Entscheidung/ENT-081|ENT-081]]
+- [[Entscheidung/ENT-082|ENT-082]]
+- [[Entscheidung/ENT-091|ENT-091]]
+- [[Entscheidung/ENT-092|ENT-092]]
+- [[Entscheidung/ENT-102|ENT-102]]
+- [[Entscheidung/ENT-103|ENT-103]]
+- [[Entscheidung/ENT-151|ENT-151]]
+- [[Entscheidung/ENT-168|ENT-168]]
+- [[Entscheidung/ENT-172|ENT-172]]
+- [[Entscheidung/ENT-184|ENT-184]]
+- [[Entscheidung/ENT-212|ENT-212]]
+- [[Entscheidung/ENT-215|ENT-215]]
+
+**Befund**
+- [[Befund/B-BAT-004|B-BAT-004]]
+- [[Befund/B-BAT-060|B-BAT-060]]
+- [[Befund/B-BAT-061|B-BAT-061]]
+- [[Befund/B-BAT-063|B-BAT-063]]
+
+**Anforderung**
+- [[Anforderung/REQ-D14|REQ-D14]]
+- [[Anforderung/REQ-D15|REQ-D15]]
+- [[Anforderung/REQ-P01|REQ-P01]]
+- [[Anforderung/REQ-P03|REQ-P03]]
+- [[Anforderung/REQ-P05|REQ-P05]]
+- [[Anforderung/REQ-P06|REQ-P06]]
+- [[Anforderung/REQ-P07|REQ-P07]]
+- [[Anforderung/REQ-P09|REQ-P09]]
+- [[Anforderung/REQ-P16|REQ-P16]]
+- [[Anforderung/REQ-P19|REQ-P19]]
+
+**Bauteil**
+- [[Bauteil/BT-100|BT-100]]
+- [[Bauteil/BT-111|BT-111]]
+- [[Bauteil/BT-220|BT-220]]
+- [[Bauteil/BT-250|BT-250]]
+- [[Bauteil/BT-311|BT-311]]
+- [[Bauteil/BT-440|BT-440]]
+- [[Bauteil/BT-540|BT-540]]
+- [[Bauteil/BT-710|BT-710]]
+
+**Recherche**
+- [[Recherche/W20|W20]]
+- [[Recherche/W48|W48]]
+- [[Recherche/W51|W51]]
+- [[Recherche/W52|W52]]
+
+**Dokument**
+- [[Dokument/00_dokumentenlenkung]]
+- [[Dokument/01_lastenheft]]
+- [[Dokument/04_entscheidungen]]
+- [[Dokument/08_ki_einsatz_protokoll]]
+- [[Dokument/12_projektmanagement]]
+- [[Dokument/13_stueckliste]]
+- [[Dokument/16_ergebnisbilder]]
+- [[Dokument/17_workflow_schleife]]
+- [[Dokument/24_gefahrenanalyse_hara]]
+- [[Dokument/27_prozess_aspice]]
+- [[Dokument/29_ki_werkzeuge]]
+
 
 ## Inhalt (Kopie aus `docs/09_aenderungen.md`)
 
@@ -101,6 +182,7 @@ Ab 2026-11-30 (ASPICE SUP.10, docs/27 M8): Änderung wird vor Umsetzung genehmig
 | AEN-022 | 2026-11-24 | REQ-P07 Masse: LFP 528 → 600 kg, NMC 370 → 450 kg | Die alten Startwerte verlangten einen Zellanteil von 88/83 %, Serienbestwert nur mit Cell-to-Pack. Recherche W51: Richtwert LFP 70 %, NMC 65 %, Schnitt 63 %. Leichtbau-Studie L1: realistisch −20 … −40 kg | Autor (Freigaberunde 2026-11-24, Runde 6), Vorschlag Opus | L2 Leichtbau im CAD (Schleife 2), OPT-012 bleibt Fernziel | Altbestand | Altbestand | Altbestand |
 | AEN-023 | 2026-11-30 | Ablauf an Automotive SPICE 4.1 ausgerichtet (BAT-DOC-27) | CLAUDE.md, AGENTS.md, BEFUNDE.md, docs/08, docs/09, docs/27–29, .claude/agents/qs-pruefer.md, auftraege/ | Auftrag Autor | Autor 2026-11-30 | Autor (Auftrag) | offen |
 | AEN-024 | 2026-11-30 | PI-Vorgabemodell in forschung/lauf.sh: qwen-gross (Qwen 3.5 27B) → qwen3.8:27b-mtp-q4_K_M-ctx100k | forschung/lauf.sh, docs/29 | Modell versehentlich gelöscht, Vorgabe Autor qwen3.8 | B-BAT-060 | Opus (delegiert 2026-11-23) | ja, Lauf W52 6/6 Belege (Opus) |
+| AEN-025 | 2026-11-30 | Nachbesserung Schaltbox BT-710 nach VER-005: Schienen gestanzt gebogen (R 3 bis 4,5 mm, ein Bolzen mit einer Mutter), Wanne mit 1° Entformungsschräge und Innenradius 1 mm, Flachdichtung mit Eckradius 6,5 mm; Staffelung der Schienen (ENT-215) nicht umgesetzt | cad/baukasten/teile/{verbinder,schaltbox,normteile}.py, annahmen_g5.json, ENT-212 bis ENT-215, pm/zerlegung/BT-710/stand_nachgebessert.json | VER-005, B-BAT-061, B-BAT-063 | offen (Opus) | offen |
 
 ---
 *KI-generiert (Claude Opus, 2026-11-11). Status Entwurf. Freigabe nur durch den Autor.*

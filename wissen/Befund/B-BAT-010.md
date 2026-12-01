@@ -23,3 +23,21 @@ Status: Altbestand vor ASPICE (2026-11-30), nicht rückwirkend bewertet
 - Akten: ENT-005 nur [LFP]; ENT-007…011 [NMC] (NMC811, Rundzelle 4680, 23,125 Ah, 3,7 V, 355 g; W20), entschieden (Mensch, Formatwahl des Autors, Werte gemessen). ENT-012 (vorgeschlagen): Baum mit Feld `varianten`, BT-250 Zellhalter (NMC), BT-100 durchmesser/hoehe, BT-220/240 nur LFP; 50 Einträge.
 - Fehler von Sonnet gemeldet und von Opus behoben: stueckliste.py las `_par["BT-000"]` statt `_par["parameter"]["BT-000"]` (Spannung kam still aus startwerte, Wert zufällig gleich).
 - Variantenvergleich mit Messwerten (C0b) läuft, Erwartung vorher. Vorgang: [C0] [G1] [G3] [V1]
+
+## Verweise aus dem Befundtext
+
+**Entscheidung**
+- [[Entscheidung/ENT-004|ENT-004]]
+- [[Entscheidung/ENT-005|ENT-005]]
+- [[Entscheidung/ENT-006|ENT-006]]
+- [[Entscheidung/ENT-007|ENT-007]]
+- [[Entscheidung/ENT-012|ENT-012]]
+
+**Bauteil**
+- [[Bauteil/BT-000|BT-000]]
+- [[Bauteil/BT-100|BT-100]]
+- [[Bauteil/BT-220|BT-220]]
+- [[Bauteil/BT-250|BT-250]]
+
+**Recherche**
+- [[Recherche/W20|W20]]

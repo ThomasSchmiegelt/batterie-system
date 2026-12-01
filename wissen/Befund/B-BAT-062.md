@@ -26,3 +26,8 @@ Gefunden, weil die Zerlegung jede Berührung als Verbindung oder Anlage begründ
 **Deutung (Opus):** Die Schaltbox-Generatoren bauen die Geräte und Schienen für Bauraum und Masse, nicht für die Montage. Die SV1-Regel „Platinen und Stecker werden verschraubt“ (Autor 2026-11-24) ist für die Platine des CMU umgesetzt, für die Schaltbox nicht.
 
 **Folge:** Die Zerlegung zeigt den Stand ehrlich mit diesen Lücken. Die Reparatur gehört in den Generator, mit Akte für Isolierträger und Geräteverschraubung. Sie ist angekündigt, nicht in dieser Schleife.
+
+## Verweise aus dem Befundtext
+
+**Bauteil**
+- [[Bauteil/BT-710|BT-710]]

@@ -9,6 +9,18 @@ tags: ["dokument", "kopie"]
 
 - Kopie von `praesentation/bausteine/C0b.md` (Quelle im Repo, hier nur Lesekopie)
 
+## Folienbaustein
+
+- Baustein-Notiz: [[Baustein/C0b]]
+- Folienplan: [[Dokument/praesentation__STORYBOARD]]
+
+
+## Verweise aus dem Text
+
+**Dokument**
+- [[Nachweis/sim_chemie_varianten_lfp_nmc_ergebnis.json]]
+
+
 ## Inhalt
 
 > **KI-generiert** (Claude Sonnet, 2026-11-16), Entwurf. Folienbaustein Vorgang C0b.

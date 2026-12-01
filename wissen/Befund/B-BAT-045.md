@@ -24,3 +24,19 @@ Werkzeuge nach BAT-DOC-23 (Sonnet), Vorschläge für Methode, Ebene und Lastfall
 - `masse_abgleich.py`: K5 (verteiler.py) rechnet mit packlaenge 2030 mm, aktuell sind es 2373 mm (+16,9 %). Die Rohrlänge und damit Δp im Verteiler sind damit veraltet. Neu rechnen, bevor die Pumpe ausgelegt wird.
 - `tor.py` auf k5_parallel: 8 Lücken, die ERWARTUNG der ersten Schleife hatte die neuen Pflichtabschnitte noch nicht. Für alte Ordner ist das erwartet. Das Tor gilt für neue Rechnungen.
 - Recherche W35–W37: unece.org antwortet mit 403, eur-lex mit einer WAF-Abfrage. Diese Texte sind automatisch nicht abrufbar. W38/W39 sind eingetragen. forschung/STOP vom 22.11. steht noch.
+
+## Verweise aus dem Befundtext
+
+**Entscheidung**
+- [[Entscheidung/ENT-013|ENT-013]]
+- [[Entscheidung/ENT-102|ENT-102]]
+
+**Recherche**
+- [[Recherche/P07|P07]]
+- [[Recherche/P09|P09]]
+- [[Recherche/W35|W35]]
+- [[Recherche/W38|W38]]
+
+**Dokument**
+- [[Dokument/01_lastenheft]]
+- [[Dokument/17_workflow_schleife]]

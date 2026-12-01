@@ -20,3 +20,8 @@ Status: Altbestand vor ASPICE (2026-11-30), nicht rückwirkend bewertet
 - Lauf 2: Reifegrad nicht definiert (PI las den Projektstand), Temperatur doppelt gezählt (3 Zirkel), Festforderung fehlte (K1 bewertet, obwohl es 105 °C verfehlt). Die Erwartung Opus zu K3 war physikalisch falsch: Takt verdoppelt die mittlere Wärme.
 - Lauf 3: 0 Zirkel, ζ 1,0, keine Positionsneigung. K6 0,563 / K2 0,544 (Gewichte Autor), innerhalb der Empfindlichkeit. Autor wählt K2 (Wärmeleitpad) → ENT-184. Unbelegt: Serienreife des aktiven Ausgleichs (PI widersprüchlich).
 - Lehre für die Methode (METHODE.md): Festforderungen zuerst, Kriterien schriftlich definieren, Konzepte nach Leitidee.
+
+## Verweise aus dem Befundtext
+
+**Entscheidung**
+- [[Entscheidung/ENT-184|ENT-184]]

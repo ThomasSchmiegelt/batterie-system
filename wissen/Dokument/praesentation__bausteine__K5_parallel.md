@@ -9,6 +9,20 @@ tags: ["dokument", "kopie"]
 
 - Kopie von `praesentation/bausteine/K5_parallel.md` (Quelle im Repo, hier nur Lesekopie)
 
+## Folienbaustein
+
+- Baustein-Notiz: [[Baustein/K5_parallel]]
+- Vorgang: [[Vorgang/K5|K5]]
+- Folienplan: [[Dokument/praesentation__STORYBOARD]]
+
+
+## Verweise aus dem Text
+
+**Dokument**
+- [[Nachweis/sim_kuehlung_k3_gesamt_elmer_LFP_P0_V4p_ergebnis.json]]
+- [[Nachweis/sim_kuehlung_k5_parallel_ergebnis_verteiler.json]]
+
+
 ## Inhalt
 
 # Folienbaustein K5 – gruppierte Parallelführung (KI-generiert, Entwurf)

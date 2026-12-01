@@ -9,6 +9,47 @@ tags: ["dokument", "kopie"]
 
 - Kopie von `CLAUDE.md` (Quelle im Repo, hier nur Lesekopie)
 
+## Verweise aus dem Text
+
+**Entscheidung**
+- [[Entscheidung/ENT-152|ENT-152]]
+
+**Befund**
+- [[Befund/B-BAT-004|B-BAT-004]]
+
+**Anforderung**
+- [[Anforderung/REQ-D14|REQ-D14]]
+
+**Bauteil**
+- [[Bauteil/BT-000|BT-000]]
+- [[Bauteil/BT-100|BT-100]]
+
+**Recherche**
+- [[Recherche/W03|W03]]
+- [[Recherche/W05|W05]]
+
+**Dokument**
+- [[Dokument/00_dokumentenlenkung]]
+- [[Dokument/01_lastenheft]]
+- [[Dokument/03_anforderungsverfolgung]]
+- [[Dokument/04_entscheidungen]]
+- [[Dokument/05_risiken_fmea]]
+- [[Dokument/08_ki_einsatz_protokoll]]
+- [[Dokument/09_aenderungen]]
+- [[Dokument/10_lizenzen_und_quellen]]
+- [[Dokument/12_projektmanagement]]
+- [[Dokument/13_stueckliste]]
+- [[Dokument/26_modelltest_kolibri]]
+- [[Dokument/27_prozess_aspice]]
+- [[Dokument/27a_aspice_nachweise]]
+- [[Dokument/28_qs_kriterien]]
+- [[Dokument/29_ki_werkzeuge]]
+- [[Nachweis/docs_00_dokumentenlenkung.md]]
+- [[Nachweis/docs_03_anforderungsverfolgung.md]]
+- [[Nachweis/docs_08_ki_einsatz_protokoll.md]]
+- [[Nachweis/docs_10_lizenzen_und_quellen.md]]
+
+
 ## Inhalt
 
 # CLAUDE.md
@@ -78,6 +119,16 @@ Vorgabe des Autors: „ich möchte, das der ablauf an automotive spice ausgerich
 - CAD-Skripte lesen Maße **nur** aus `pm/bauteile/parameter.json`. Kein Maß im Code ohne Akte.
 - Ziel: Am Ende kann jedes Bauteil seine Form begründen (`pm/gespraech.sh`), und das Abschlussvideo zeigt die Entstehung (`video/STORYBOARD.md`).
 - Ziel: Am Ende steht eine Unternehmenspräsentation (REQ-D14, `praesentation/STORYBOARD.md`). Wer einen Vorgang abschließt, der dort eine Folie speist, legt im selben Schritt den Folienbaustein `praesentation/bausteine/<Vorgang>.md` ab (Kernaussage 1 Satz, Bild mit Zielband, Zahlen mit Quellpfad). Gilt auch für Aufträge an Sonnet.
+
+## Konstruktionsverfahren (Autor 2026-12-01, BAT-DOC-30)
+Für jede Baugruppe gilt der Ablauf in `docs/30_konstruktionsverfahren.md`:
+1. Regelkatalog `pm/regeln/<BT>.md` vor dem CAD
+2. Vorentwurf durch den Autor, mit sketch-to-prompt oder mit dem Router KiCad/Freerouting
+3. Machbarkeit: „nicht erfüllbar wegen Regel X“ geht als Rückfrage an den Autor, es wird nicht blind weitergesucht
+4. CAD
+5. Prüftore P1–P5 bei jeder Montage
+
+Gilt auch für Aufträge an Sonnet.
 
 ## Gewerblicher Maßstab (Testprojekt)
 - **Erst konservativ** (Autor 2026-11-24): bewährte Lösung mit Reserve auslegen. Optimierungen nicht umsetzen, sondern als OPT-NNN in `pm/optimierungen.md` mit Bewertung Kosten / Sicherheit / Effizienz eintragen. Gilt auch für Aufträge an Sonnet.

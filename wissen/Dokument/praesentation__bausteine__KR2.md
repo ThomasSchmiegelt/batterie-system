@@ -9,6 +9,19 @@ tags: ["dokument", "kopie"]
 
 - Kopie von `praesentation/bausteine/KR2.md` (Quelle im Repo, hier nur Lesekopie)
 
+## Folienbaustein
+
+- Baustein-Notiz: [[Baustein/KR2]]
+- Folienplan: [[Dokument/praesentation__STORYBOARD]]
+
+
+## Verweise aus dem Text
+
+**Dokument**
+- [[Dokument/24_gefahrenanalyse_hara]]
+- [[Nachweis/docs_24_gefahrenanalyse_hara.md]]
+
+
 ## Inhalt
 
 > **KI-generiert** (Claude Sonnet, 2026-11-24), Entwurf. Folienbaustein Vorgang KR2 (Kreativmethoden mit Paarvergleich, Zielkonflikt Trennen gegen Verfügbarkeit).

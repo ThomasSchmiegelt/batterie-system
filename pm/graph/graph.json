@@ -1437,6 +1437,10 @@
   },
   {
    "typ": "Merkmal",
+   "wert": "\"Stanz-Biegeteil Cu, Innenbiegeradius 1,5 x Dicke (3 mm -> 4,5 mm), abwickelbar; am gemeinsamen Bolzen gestapelt (Versatz = Dicke), eine Mutter je Bolzen\"",
+   "wert_LFP": "\"Stanz-Biegeteil Cu, Innenbiegeradius 1,5 x Dicke (3 mm -> 4,5 mm), abwickelbar; am gemeinsamen Bolzen gestapelt (Versatz = Dicke), eine Mutter je Bolzen\"",
+   "wert_NMC": "\"Stanz-Biegeteil Cu, Innenbiegeradius 1,5 x Dicke (3 mm -> 4,5 mm), abwickelbar; am gemeinsamen Bolzen gestapelt (Versatz = Dicke), eine Mutter je Bolzen\"",
+   "entscheidung": "ENT-212",
    "id": "BT-440.bauform"
   },
   {
@@ -1591,6 +1595,10 @@
   },
   {
    "typ": "Merkmal",
+   "wert": "\"Schaltbox: Flachdichtung EPDM 3 x 3 mm geschnitten, Eckradius 6,5 mm (>= 6 mm = 2 x Querschnitt), ohne Nut, verpresst zwischen Flansch und Deckel\"",
+   "wert_LFP": "\"Schaltbox: Flachdichtung EPDM 3 x 3 mm geschnitten, Eckradius 6,5 mm (>= 6 mm = 2 x Querschnitt), ohne Nut, verpresst zwischen Flansch und Deckel\"",
+   "wert_NMC": "\"Schaltbox: Flachdichtung EPDM 3 x 3 mm geschnitten, Eckradius 6,5 mm (>= 6 mm = 2 x Querschnitt), ohne Nut, verpresst zwischen Flansch und Deckel\"",
+   "entscheidung": "ENT-214",
    "id": "BT-580.bauform"
   },
   {
@@ -1792,6 +1800,18 @@
    "wert_LFP": "deckel_hinten",
    "wert_NMC": "deckel_hinten",
    "id": "BT-710.einbauort"
+  },
+  {
+   "typ": "Merkmal",
+   "wert": "\"Druckguss AlSi, Entformungsschräge 1° an Seitenwänden innen und außen, Innenkantenradius 1 mm, Wanddurchführungen nach dem Guss gefräst (keine Schieber)\"",
+   "wert_LFP": "\"Druckguss AlSi, Entformungsschräge 1° an Seitenwänden innen und außen, Innenkantenradius 1 mm, Wanddurchführungen nach dem Guss gefräst (keine Schieber)\"",
+   "wert_NMC": "\"Druckguss AlSi, Entformungsschräge 1° an Seitenwänden innen und außen, Innenkantenradius 1 mm, Wanddurchführungen nach dem Guss gefräst (keine Schieber)\"",
+   "entscheidung": "ENT-213",
+   "id": "BT-710.fertigung"
+  },
+  {
+   "typ": "Merkmal",
+   "id": "BT-710.anordnung"
   },
   {
    "typ": "Merkmal",
@@ -3995,6 +4015,168 @@
   },
   {
    "typ": "Annahme",
+   "wert": 4.5,
+   "pfad": "cad/baukasten/annahmen_g5.json",
+   "id": "A_g6_schiene_biegeradius_mm"
+  },
+  {
+   "typ": "Annahme",
+   "wert": 1.0,
+   "pfad": "cad/baukasten/annahmen_g5.json",
+   "id": "A_g6_wanne_schraege_grad"
+  },
+  {
+   "typ": "Annahme",
+   "wert": 1.0,
+   "pfad": "cad/baukasten/annahmen_g5.json",
+   "id": "A_g6_wanne_innenradius_mm"
+  },
+  {
+   "typ": "Annahme",
+   "wert": 6.5,
+   "pfad": "cad/baukasten/annahmen_g5.json",
+   "id": "A_g6_dichtung_eckradius_mm"
+  },
+  {
+   "typ": "Annahme",
+   "wert": 3.0,
+   "pfad": "cad/baukasten/annahmen_g5.json",
+   "id": "A_g6_schiene_biegeradius_klein_mm"
+  },
+  {
+   "typ": "Annahme",
+   "wert": 10.0,
+   "pfad": "cad/baukasten/annahmen_g5.json",
+   "id": "A_g6_schienen_luftstrecke_mm"
+  },
+  {
+   "typ": "Annahme",
+   "wert": "pm/zerlegung/BT-710/umordnung/anordnung.json",
+   "pfad": "cad/baukasten/annahmen_g5.json",
+   "id": "A_g7_anordnung_datei"
+  },
+  {
+   "typ": "Annahme",
+   "wert": 10,
+   "pfad": "cad/baukasten/annahmen_g5.json",
+   "id": "A_g7_kabel_zweig40_querschnitt_mm2"
+  },
+  {
+   "typ": "Annahme",
+   "wert": 4,
+   "pfad": "cad/baukasten/annahmen_g5.json",
+   "id": "A_g7_kabel_vorlade_querschnitt_mm2"
+  },
+  {
+   "typ": "Annahme",
+   "wert": 8.0,
+   "pfad": "cad/baukasten/annahmen_g5.json",
+   "id": "A_g7_kabel_zweig40_aussen_mm"
+  },
+  {
+   "typ": "Annahme",
+   "wert": 6.0,
+   "pfad": "cad/baukasten/annahmen_g5.json",
+   "id": "A_g7_kabel_vorlade_aussen_mm"
+  },
+  {
+   "typ": "Annahme",
+   "wert": 5.0,
+   "pfad": "cad/baukasten/annahmen_g5.json",
+   "id": "A_g7_kabel_biegefaktor"
+  },
+  {
+   "typ": "Annahme",
+   "wert": "[16.0, 2.0, 18.0, 20.0]",
+   "pfad": "cad/baukasten/annahmen_g5.json",
+   "id": "A_g7_kabelschuh_zweig_mm"
+  },
+  {
+   "typ": "Annahme",
+   "wert": 30.0,
+   "pfad": "cad/baukasten/annahmen_g5.json",
+   "id": "A_g7_schrumpf_kabelende_mm"
+  },
+  {
+   "typ": "Annahme",
+   "wert": "[20.0, 9.0, 2.0]",
+   "pfad": "cad/baukasten/annahmen_g5.json",
+   "id": "A_g7_geraet_fusslasche_mm"
+  },
+  {
+   "typ": "Annahme",
+   "wert": 5.0,
+   "pfad": "cad/baukasten/annahmen_g5.json",
+   "id": "A_g7_geraet_schraube_gewinde_mm"
+  },
+  {
+   "typ": "Annahme",
+   "wert": 0.0,
+   "pfad": "cad/baukasten/annahmen_g5.json",
+   "id": "A_g7_kabel_wand_spiel_mm"
+  },
+  {
+   "typ": "Annahme",
+   "wert": 2.5,
+   "pfad": "cad/baukasten/annahmen_g5.json",
+   "id": "A_g7_bolzen_ueberstand_mm"
+  },
+  {
+   "typ": "Annahme",
+   "wert": "[16.0, 1.6]",
+   "pfad": "cad/baukasten/annahmen_g5.json",
+   "id": "A_g7_scheibe_mm"
+  },
+  {
+   "typ": "Annahme",
+   "wert": "[3.0, 20.0, 0.25, 4.0, 2.0]",
+   "pfad": "cad/baukasten/annahmen_g5.json",
+   "id": "A_g7_durchfuehrung_mm"
+  },
+  {
+   "typ": "Annahme",
+   "wert": "[8.0]",
+   "pfad": "cad/baukasten/annahmen_g5.json",
+   "id": "A_g7_abgriffbolzen_mm"
+  },
+  {
+   "typ": "Annahme",
+   "wert": 25.0,
+   "pfad": "cad/baukasten/annahmen_g5.json",
+   "id": "A_g7_abgriff_abstand_mm"
+  },
+  {
+   "typ": "Annahme",
+   "wert": 100.0,
+   "pfad": "cad/baukasten/annahmen_g5.json",
+   "id": "A_g7_abgriff_partnerabstand_mm"
+  },
+  {
+   "typ": "Annahme",
+   "wert": "[3.25, 20.0]",
+   "pfad": "cad/baukasten/annahmen_g5.json",
+   "id": "A_g7_wanddurchbruch_mm"
+  },
+  {
+   "typ": "Annahme",
+   "wert": "[1.0]",
+   "pfad": "cad/baukasten/annahmen_g5.json",
+   "id": "A_g7_kabel_gerade_nach_huelse"
+  },
+  {
+   "typ": "Annahme",
+   "wert": 40.0,
+   "pfad": "cad/baukasten/annahmen_g5.json",
+   "id": "A_g7_anschlusszone_mm"
+  },
+  {
+   "typ": "Annahme",
+   "wert": 1.0,
+   "pfad": "cad/baukasten/annahmen_g5.json",
+   "id": "A_g7_kragen_aussen_mm"
+  },
+  {
+   "typ": "Annahme",
    "pfad": "pm/startwerte_NMC.json",
    "id": "startwert:annahmen.reserve"
   },
@@ -5948,6 +6130,51 @@
    "id": "ENT-211"
   },
   {
+   "typ": "Entscheidung",
+   "name": "Stromschiene Schaltbox Stanz-Biegeteil Biegeradius 1,5 x Dicke",
+   "status": "entschieden (Opus, delegiert durch Autor 2026-11-23)",
+   "datum": "2026-11-30",
+   "variante": "alle",
+   "pfad": "pm/entscheidungen/ENT-212.md",
+   "id": "ENT-212"
+  },
+  {
+   "typ": "Entscheidung",
+   "name": "Schaltbox-Wanne Druckguss Entformung Innenradius",
+   "status": "entschieden (Opus, delegiert durch Autor 2026-11-23)",
+   "datum": "2026-11-30",
+   "variante": "alle",
+   "pfad": "pm/entscheidungen/ENT-213.md",
+   "id": "ENT-213"
+  },
+  {
+   "typ": "Entscheidung",
+   "name": "Dichtung Schaltbox Flachdichtung Eckradius",
+   "status": "entschieden (Opus, delegiert durch Autor 2026-11-23)",
+   "datum": "2026-11-30",
+   "variante": "alle",
+   "pfad": "pm/entscheidungen/ENT-214.md",
+   "id": "ENT-214"
+  },
+  {
+   "typ": "Entscheidung",
+   "name": "Schienenebenen Schaltbox Luftstrecke 10 mm",
+   "status": "abgelehnt",
+   "datum": "2026-11-30",
+   "variante": "alle",
+   "pfad": "pm/entscheidungen/ENT-215.md",
+   "id": "ENT-215"
+  },
+  {
+   "typ": "Entscheidung",
+   "name": "Geräteanordnung Schaltbox Hauptpfad Schiene Zweige Kabel",
+   "status": "vorgeschlagen",
+   "datum": "2026-11-30",
+   "variante": "alle",
+   "pfad": "pm/entscheidungen/ENT-216.md",
+   "id": "ENT-216"
+  },
+  {
    "typ": "Befund",
    "name": "(2026-11-12) PI-Recherche W01 (LFP): Stufe B funktioniert, Zitatprüfung 12/14",
    "datum": "2026-11-12",
@@ -6380,6 +6607,13 @@
    "datum": "2026-11-30",
    "pfad": "BEFUNDE.md",
    "id": "B-BAT-062"
+  },
+  {
+   "typ": "Befund",
+   "name": "HV-Stromschienen kreuzen sich auf gleicher Höhe (2026-11-30)",
+   "datum": "2026-11-30",
+   "pfad": "BEFUNDE.md",
+   "id": "B-BAT-063"
   },
   {
    "typ": "Quelle",
@@ -6818,6 +7052,12 @@
    "status": "6 Belege bestaetigt, 0 Fehler",
    "pfad": "forschung/ergebnis/W52.md",
    "id": "W52"
+  },
+  {
+   "typ": "Quelle",
+   "status": "22 Belege bestaetigt, 0 Fehler",
+   "pfad": "forschung/ergebnis/W53.md",
+   "id": "W53"
   },
   {
    "typ": "Norm",
@@ -7381,6 +7621,14 @@
   },
   {
    "typ": "Stuecklistenposition",
+   "name": "HV-Leitung Zweige in der Schaltbox (Vorlade 4 mm², 40 A 10 mm²)",
+   "variante": "LFP",
+   "bt": "BT-430",
+   "pfad": "pm/bauteile/stueckliste_LFP.json",
+   "id": "LFP:400.4"
+  },
+  {
+   "typ": "Stuecklistenposition",
    "name": "Plus-/Minus-Anschlusslasche (Pol)",
    "variante": "LFP",
    "bt": "BT-440",
@@ -7826,6 +8074,14 @@
    "bt": "BT-430",
    "pfad": "pm/bauteile/stueckliste_NMC.json",
    "id": "NMC:400.3"
+  },
+  {
+   "typ": "Stuecklistenposition",
+   "name": "HV-Leitung Zweige in der Schaltbox (Vorlade 4 mm², 40 A 10 mm²)",
+   "variante": "NMC",
+   "bt": "BT-430",
+   "pfad": "pm/bauteile/stueckliste_NMC.json",
+   "id": "NMC:400.4"
   },
   {
    "typ": "Stuecklistenposition",
@@ -20013,6 +20269,13 @@
   },
   {
    "typ": "Dokument",
+   "name": "30_konstruktionsverfahren",
+   "pfad": "docs/30_konstruktionsverfahren.md",
+   "art": "docs",
+   "id": "docs/30_konstruktionsverfahren.md"
+  },
+  {
+   "typ": "Dokument",
    "name": "AUFTRAG_FOERDERUNG",
    "pfad": "docs/AUFTRAG_FOERDERUNG.md",
    "art": "docs",
@@ -22363,6 +22626,20 @@
    "quelle": "struktur.json merkmale",
    "source": "BT-710",
    "target": "BT-710.einbauort",
+   "key": "hat_merkmal"
+  },
+  {
+   "typ": "hat_merkmal",
+   "quelle": "struktur.json merkmale",
+   "source": "BT-710",
+   "target": "BT-710.fertigung",
+   "key": "hat_merkmal"
+  },
+  {
+   "typ": "hat_merkmal",
+   "quelle": "struktur.json merkmale",
+   "source": "BT-710",
+   "target": "BT-710.anordnung",
    "key": "hat_merkmal"
   },
   {
@@ -25756,6 +26033,34 @@
   {
    "typ": "eingang_cad",
    "quelle": "Schema Nachtrag 1: CAD liest alle Merkmale",
+   "source": "BT-710.fertigung",
+   "target": "cad:LFP",
+   "key": "eingang_cad"
+  },
+  {
+   "typ": "eingang_cad",
+   "quelle": "Schema Nachtrag 1: CAD liest alle Merkmale",
+   "source": "BT-710.fertigung",
+   "target": "cad:NMC",
+   "key": "eingang_cad"
+  },
+  {
+   "typ": "eingang_cad",
+   "quelle": "Schema Nachtrag 1: CAD liest alle Merkmale",
+   "source": "BT-710.anordnung",
+   "target": "cad:LFP",
+   "key": "eingang_cad"
+  },
+  {
+   "typ": "eingang_cad",
+   "quelle": "Schema Nachtrag 1: CAD liest alle Merkmale",
+   "source": "BT-710.anordnung",
+   "target": "cad:NMC",
+   "key": "eingang_cad"
+  },
+  {
+   "typ": "eingang_cad",
+   "quelle": "Schema Nachtrag 1: CAD liest alle Merkmale",
    "source": "BT-711.nennstrom_A",
    "target": "cad:LFP",
    "key": "eingang_cad"
@@ -27566,6 +27871,34 @@
    "typ": "erwaehnt",
    "quelle": "Textvorkommen",
    "source": "docs/08_ki_einsatz_protokoll.md",
+   "target": "ENT-212",
+   "key": "erwaehnt"
+  },
+  {
+   "typ": "erwaehnt",
+   "quelle": "Textvorkommen",
+   "source": "docs/08_ki_einsatz_protokoll.md",
+   "target": "ENT-213",
+   "key": "erwaehnt"
+  },
+  {
+   "typ": "erwaehnt",
+   "quelle": "Textvorkommen",
+   "source": "docs/08_ki_einsatz_protokoll.md",
+   "target": "ENT-214",
+   "key": "erwaehnt"
+  },
+  {
+   "typ": "erwaehnt",
+   "quelle": "Textvorkommen",
+   "source": "docs/08_ki_einsatz_protokoll.md",
+   "target": "ENT-215",
+   "key": "erwaehnt"
+  },
+  {
+   "typ": "erwaehnt",
+   "quelle": "Textvorkommen",
+   "source": "docs/08_ki_einsatz_protokoll.md",
    "target": "P01",
    "key": "erwaehnt"
   },
@@ -27959,6 +28292,13 @@
    "quelle": "Textvorkommen",
    "source": "docs/08_ki_einsatz_protokoll.md",
    "target": "W52",
+   "key": "erwaehnt"
+  },
+  {
+   "typ": "erwaehnt",
+   "quelle": "Textvorkommen",
+   "source": "docs/08_ki_einsatz_protokoll.md",
+   "target": "W53",
    "key": "erwaehnt"
   },
   {
@@ -37568,6 +37908,193 @@
    "key": "erwaehnt"
   },
   {
+   "typ": "legt_fest",
+   "quelle": "ENT bauteile+merkmal",
+   "wert": "\"Stanz-Biegeteil Cu, Innenbiegeradius 1,5 x Dicke (3 mm -> 4,5 mm), abwickelbar; am gemeinsamen Bolzen gestapelt (Versatz = Dicke), eine Mutter je Bolzen\"",
+   "source": "ENT-212",
+   "target": "BT-440.bauform",
+   "key": "legt_fest"
+  },
+  {
+   "typ": "erfuellt_beitrag",
+   "quelle": "ENT anforderungen",
+   "source": "ENT-212",
+   "target": "REQ-P13",
+   "key": "erfuellt_beitrag"
+  },
+  {
+   "typ": "belegt_durch",
+   "quelle": "ENT belege",
+   "source": "ENT-212",
+   "target": "B-BAT-061",
+   "key": "belegt_durch"
+  },
+  {
+   "typ": "erwaehnt",
+   "quelle": "Textvorkommen",
+   "source": "ENT-212",
+   "target": "B-BAT-061",
+   "key": "erwaehnt"
+  },
+  {
+   "typ": "erwaehnt",
+   "quelle": "Textvorkommen",
+   "source": "ENT-212",
+   "target": "BT-440",
+   "key": "erwaehnt"
+  },
+  {
+   "typ": "legt_fest",
+   "quelle": "ENT bauteile+merkmal",
+   "wert": "\"Druckguss AlSi, Entformungsschräge 1° an Seitenwänden innen und außen, Innenkantenradius 1 mm, Wanddurchführungen nach dem Guss gefräst (keine Schieber)\"",
+   "source": "ENT-213",
+   "target": "BT-710.fertigung",
+   "key": "legt_fest"
+  },
+  {
+   "typ": "erfuellt_beitrag",
+   "quelle": "ENT anforderungen",
+   "source": "ENT-213",
+   "target": "REQ-P13",
+   "key": "erfuellt_beitrag"
+  },
+  {
+   "typ": "belegt_durch",
+   "quelle": "ENT belege",
+   "source": "ENT-213",
+   "target": "B-BAT-061",
+   "key": "belegt_durch"
+  },
+  {
+   "typ": "erwaehnt",
+   "quelle": "Textvorkommen",
+   "source": "ENT-213",
+   "target": "BT-710",
+   "key": "erwaehnt"
+  },
+  {
+   "typ": "erwaehnt",
+   "quelle": "Textvorkommen",
+   "source": "ENT-213",
+   "target": "ENT-212",
+   "key": "erwaehnt"
+  },
+  {
+   "typ": "legt_fest",
+   "quelle": "ENT bauteile+merkmal",
+   "wert": "\"Schaltbox: Flachdichtung EPDM 3 x 3 mm geschnitten, Eckradius 6,5 mm (>= 6 mm = 2 x Querschnitt), ohne Nut, verpresst zwischen Flansch und Deckel\"",
+   "source": "ENT-214",
+   "target": "BT-580.bauform",
+   "key": "legt_fest"
+  },
+  {
+   "typ": "erfuellt_beitrag",
+   "quelle": "ENT anforderungen",
+   "source": "ENT-214",
+   "target": "REQ-P13",
+   "key": "erfuellt_beitrag"
+  },
+  {
+   "typ": "belegt_durch",
+   "quelle": "ENT belege",
+   "source": "ENT-214",
+   "target": "B-BAT-061",
+   "key": "belegt_durch"
+  },
+  {
+   "typ": "erwaehnt",
+   "quelle": "Textvorkommen",
+   "source": "ENT-214",
+   "target": "BT-580",
+   "key": "erwaehnt"
+  },
+  {
+   "typ": "legt_fest",
+   "quelle": "ENT bauteile+merkmal",
+   "wert": "\"10\"",
+   "source": "ENT-215",
+   "target": "BT-440.ueberlappung_mm",
+   "key": "legt_fest"
+  },
+  {
+   "typ": "erfuellt_beitrag",
+   "quelle": "ENT anforderungen",
+   "source": "ENT-215",
+   "target": "REQ-P13",
+   "key": "erfuellt_beitrag"
+  },
+  {
+   "typ": "belegt_durch",
+   "quelle": "ENT belege",
+   "source": "ENT-215",
+   "target": "B-BAT-063",
+   "key": "belegt_durch"
+  },
+  {
+   "typ": "erwaehnt",
+   "quelle": "Textvorkommen",
+   "source": "ENT-215",
+   "target": "B-BAT-063",
+   "key": "erwaehnt"
+  },
+  {
+   "typ": "belegt_durch",
+   "quelle": "ENT belege",
+   "source": "ENT-215",
+   "target": "B-BAT-061",
+   "key": "belegt_durch"
+  },
+  {
+   "typ": "erwaehnt",
+   "quelle": "Textvorkommen",
+   "source": "ENT-215",
+   "target": "BT-440",
+   "key": "erwaehnt"
+  },
+  {
+   "typ": "erwaehnt",
+   "quelle": "Textvorkommen",
+   "source": "ENT-215",
+   "target": "ENT-212",
+   "key": "erwaehnt"
+  },
+  {
+   "typ": "erwaehnt",
+   "quelle": "Textvorkommen",
+   "source": "ENT-215",
+   "target": "ENT-216",
+   "key": "erwaehnt"
+  },
+  {
+   "typ": "legt_fest",
+   "quelle": "ENT bauteile+merkmal",
+   "wert": "null",
+   "source": "ENT-216",
+   "target": "BT-710.anordnung",
+   "key": "legt_fest"
+  },
+  {
+   "typ": "erfuellt_beitrag",
+   "quelle": "ENT anforderungen",
+   "source": "ENT-216",
+   "target": "REQ-P02",
+   "key": "erfuellt_beitrag"
+  },
+  {
+   "typ": "belegt_durch",
+   "quelle": "ENT belege",
+   "source": "ENT-216",
+   "target": "B-BAT-001",
+   "key": "belegt_durch"
+  },
+  {
+   "typ": "erwaehnt",
+   "quelle": "Textvorkommen",
+   "source": "ENT-216",
+   "target": "BT-710",
+   "key": "erwaehnt"
+  },
+  {
    "typ": "erwaehnt",
    "quelle": "Textvorkommen",
    "source": "B-BAT-001",
@@ -38989,6 +39516,34 @@
    "key": "erwaehnt"
   },
   {
+   "typ": "erwaehnt",
+   "quelle": "Textvorkommen",
+   "source": "B-BAT-063",
+   "target": "B-BAT-061",
+   "key": "erwaehnt"
+  },
+  {
+   "typ": "erwaehnt",
+   "quelle": "Textvorkommen",
+   "source": "B-BAT-063",
+   "target": "ENT-215",
+   "key": "erwaehnt"
+  },
+  {
+   "typ": "erwaehnt",
+   "quelle": "Textvorkommen",
+   "source": "B-BAT-063",
+   "target": "REQ-P19",
+   "key": "erwaehnt"
+  },
+  {
+   "typ": "erwaehnt",
+   "quelle": "Textvorkommen",
+   "source": "B-BAT-063",
+   "target": "W53",
+   "key": "erwaehnt"
+  },
+  {
    "typ": "realisiert",
    "quelle": "stueckliste.json bt",
    "source": "alle:100.1",
@@ -39383,6 +39938,13 @@
   {
    "typ": "realisiert",
    "quelle": "stueckliste_LFP.json bt",
+   "source": "LFP:400.4",
+   "target": "BT-430",
+   "key": "realisiert"
+  },
+  {
+   "typ": "realisiert",
+   "quelle": "stueckliste_LFP.json bt",
    "source": "LFP:440.1",
    "target": "BT-440",
    "key": "realisiert"
@@ -39769,6 +40331,13 @@
    "typ": "realisiert",
    "quelle": "stueckliste_NMC.json bt",
    "source": "NMC:400.3",
+   "target": "BT-430",
+   "key": "realisiert"
+  },
+  {
+   "typ": "realisiert",
+   "quelle": "stueckliste_NMC.json bt",
+   "source": "NMC:400.4",
    "target": "BT-430",
    "key": "realisiert"
   },
@@ -40301,28 +40870,28 @@
    "typ": "gehoert_zu",
    "quelle": "ERWARTUNG ## Anforderung",
    "source": "sim/chemie/varianten_lfp_nmc",
-   "target": "REQ-P02",
+   "target": "REQ-P06",
    "key": "gehoert_zu"
   },
   {
    "typ": "erwaehnt",
    "quelle": "Textvorkommen",
    "source": "sim/chemie/varianten_lfp_nmc",
-   "target": "REQ-P02",
+   "target": "REQ-P06",
    "key": "erwaehnt"
   },
   {
    "typ": "gehoert_zu",
    "quelle": "ERWARTUNG ## Anforderung",
    "source": "sim/chemie/varianten_lfp_nmc",
-   "target": "REQ-P06",
+   "target": "REQ-P02",
    "key": "gehoert_zu"
   },
   {
    "typ": "erwaehnt",
    "quelle": "Textvorkommen",
    "source": "sim/chemie/varianten_lfp_nmc",
-   "target": "REQ-P06",
+   "target": "REQ-P02",
    "key": "erwaehnt"
   },
   {
@@ -40448,28 +41017,28 @@
    "typ": "gehoert_zu",
    "quelle": "ERWARTUNG ## Anforderung",
    "source": "sim/chemie/vergleich_lfp_nmc",
-   "target": "REQ-P02",
+   "target": "REQ-P06",
    "key": "gehoert_zu"
   },
   {
    "typ": "erwaehnt",
    "quelle": "Textvorkommen",
    "source": "sim/chemie/vergleich_lfp_nmc",
-   "target": "REQ-P02",
+   "target": "REQ-P06",
    "key": "erwaehnt"
   },
   {
    "typ": "gehoert_zu",
    "quelle": "ERWARTUNG ## Anforderung",
    "source": "sim/chemie/vergleich_lfp_nmc",
-   "target": "REQ-P06",
+   "target": "REQ-P02",
    "key": "gehoert_zu"
   },
   {
    "typ": "erwaehnt",
    "quelle": "Textvorkommen",
    "source": "sim/chemie/vergleich_lfp_nmc",
-   "target": "REQ-P06",
+   "target": "REQ-P02",
    "key": "erwaehnt"
   },
   {
@@ -40686,28 +41255,28 @@
    "typ": "gehoert_zu",
    "quelle": "ERWARTUNG ## Anforderung",
    "source": "sim/elektrik/e2_elektronik",
-   "target": "REQ-P13",
+   "target": "REQ-P11",
    "key": "gehoert_zu"
   },
   {
    "typ": "erwaehnt",
    "quelle": "Textvorkommen",
    "source": "sim/elektrik/e2_elektronik",
-   "target": "REQ-P13",
+   "target": "REQ-P11",
    "key": "erwaehnt"
   },
   {
    "typ": "gehoert_zu",
    "quelle": "ERWARTUNG ## Anforderung",
    "source": "sim/elektrik/e2_elektronik",
-   "target": "REQ-P11",
+   "target": "REQ-P13",
    "key": "gehoert_zu"
   },
   {
    "typ": "erwaehnt",
    "quelle": "Textvorkommen",
    "source": "sim/elektrik/e2_elektronik",
-   "target": "REQ-P11",
+   "target": "REQ-P13",
    "key": "erwaehnt"
   },
   {
@@ -41288,14 +41857,14 @@
    "typ": "gehoert_zu",
    "quelle": "ERWARTUNG ## Anforderung",
    "source": "sim/elektrik/e3_platine",
-   "target": "REQ-P15",
+   "target": "REQ-P17",
    "key": "gehoert_zu"
   },
   {
    "typ": "erwaehnt",
    "quelle": "Textvorkommen",
    "source": "sim/elektrik/e3_platine",
-   "target": "REQ-P15",
+   "target": "REQ-P17",
    "key": "erwaehnt"
   },
   {
@@ -41316,20 +41885,6 @@
    "typ": "gehoert_zu",
    "quelle": "ERWARTUNG ## Anforderung",
    "source": "sim/elektrik/e3_platine",
-   "target": "REQ-P18",
-   "key": "gehoert_zu"
-  },
-  {
-   "typ": "erwaehnt",
-   "quelle": "Textvorkommen",
-   "source": "sim/elektrik/e3_platine",
-   "target": "REQ-P18",
-   "key": "erwaehnt"
-  },
-  {
-   "typ": "gehoert_zu",
-   "quelle": "ERWARTUNG ## Anforderung",
-   "source": "sim/elektrik/e3_platine",
    "target": "REQ-P20",
    "key": "gehoert_zu"
   },
@@ -41344,14 +41899,28 @@
    "typ": "gehoert_zu",
    "quelle": "ERWARTUNG ## Anforderung",
    "source": "sim/elektrik/e3_platine",
-   "target": "REQ-P17",
+   "target": "REQ-P15",
    "key": "gehoert_zu"
   },
   {
    "typ": "erwaehnt",
    "quelle": "Textvorkommen",
    "source": "sim/elektrik/e3_platine",
-   "target": "REQ-P17",
+   "target": "REQ-P15",
+   "key": "erwaehnt"
+  },
+  {
+   "typ": "gehoert_zu",
+   "quelle": "ERWARTUNG ## Anforderung",
+   "source": "sim/elektrik/e3_platine",
+   "target": "REQ-P18",
+   "key": "gehoert_zu"
+  },
+  {
+   "typ": "erwaehnt",
+   "quelle": "Textvorkommen",
+   "source": "sim/elektrik/e3_platine",
+   "target": "REQ-P18",
    "key": "erwaehnt"
   },
   {
@@ -41771,6 +42340,20 @@
    "typ": "gehoert_zu",
    "quelle": "ERWARTUNG ## Anforderung",
    "source": "sim/elektrik/e3b_platine_waerme",
+   "target": "REQ-P09",
+   "key": "gehoert_zu"
+  },
+  {
+   "typ": "erwaehnt",
+   "quelle": "Textvorkommen",
+   "source": "sim/elektrik/e3b_platine_waerme",
+   "target": "REQ-P09",
+   "key": "erwaehnt"
+  },
+  {
+   "typ": "gehoert_zu",
+   "quelle": "ERWARTUNG ## Anforderung",
+   "source": "sim/elektrik/e3b_platine_waerme",
    "target": "REQ-P20",
    "key": "gehoert_zu"
   },
@@ -41793,20 +42376,6 @@
    "quelle": "Textvorkommen",
    "source": "sim/elektrik/e3b_platine_waerme",
    "target": "REQ-P15",
-   "key": "erwaehnt"
-  },
-  {
-   "typ": "gehoert_zu",
-   "quelle": "ERWARTUNG ## Anforderung",
-   "source": "sim/elektrik/e3b_platine_waerme",
-   "target": "REQ-P09",
-   "key": "gehoert_zu"
-  },
-  {
-   "typ": "erwaehnt",
-   "quelle": "Textvorkommen",
-   "source": "sim/elektrik/e3b_platine_waerme",
-   "target": "REQ-P09",
    "key": "erwaehnt"
   },
   {
@@ -41855,6 +42424,48 @@
    "typ": "gehoert_zu",
    "quelle": "ERWARTUNG ## Anforderung",
    "source": "sim/elektrik/e3c_bms_platine",
+   "target": "REQ-P17",
+   "key": "gehoert_zu"
+  },
+  {
+   "typ": "erwaehnt",
+   "quelle": "Textvorkommen",
+   "source": "sim/elektrik/e3c_bms_platine",
+   "target": "REQ-P17",
+   "key": "erwaehnt"
+  },
+  {
+   "typ": "gehoert_zu",
+   "quelle": "ERWARTUNG ## Anforderung",
+   "source": "sim/elektrik/e3c_bms_platine",
+   "target": "REQ-P19",
+   "key": "gehoert_zu"
+  },
+  {
+   "typ": "erwaehnt",
+   "quelle": "Textvorkommen",
+   "source": "sim/elektrik/e3c_bms_platine",
+   "target": "REQ-P19",
+   "key": "erwaehnt"
+  },
+  {
+   "typ": "gehoert_zu",
+   "quelle": "ERWARTUNG ## Anforderung",
+   "source": "sim/elektrik/e3c_bms_platine",
+   "target": "REQ-P20",
+   "key": "gehoert_zu"
+  },
+  {
+   "typ": "erwaehnt",
+   "quelle": "Textvorkommen",
+   "source": "sim/elektrik/e3c_bms_platine",
+   "target": "REQ-P20",
+   "key": "erwaehnt"
+  },
+  {
+   "typ": "gehoert_zu",
+   "quelle": "ERWARTUNG ## Anforderung",
+   "source": "sim/elektrik/e3c_bms_platine",
    "target": "REQ-P13",
    "key": "gehoert_zu"
   },
@@ -41883,20 +42494,6 @@
    "typ": "gehoert_zu",
    "quelle": "ERWARTUNG ## Anforderung",
    "source": "sim/elektrik/e3c_bms_platine",
-   "target": "REQ-P19",
-   "key": "gehoert_zu"
-  },
-  {
-   "typ": "erwaehnt",
-   "quelle": "Textvorkommen",
-   "source": "sim/elektrik/e3c_bms_platine",
-   "target": "REQ-P19",
-   "key": "erwaehnt"
-  },
-  {
-   "typ": "gehoert_zu",
-   "quelle": "ERWARTUNG ## Anforderung",
-   "source": "sim/elektrik/e3c_bms_platine",
    "target": "REQ-P18",
    "key": "gehoert_zu"
   },
@@ -41905,34 +42502,6 @@
    "quelle": "Textvorkommen",
    "source": "sim/elektrik/e3c_bms_platine",
    "target": "REQ-P18",
-   "key": "erwaehnt"
-  },
-  {
-   "typ": "gehoert_zu",
-   "quelle": "ERWARTUNG ## Anforderung",
-   "source": "sim/elektrik/e3c_bms_platine",
-   "target": "REQ-P20",
-   "key": "gehoert_zu"
-  },
-  {
-   "typ": "erwaehnt",
-   "quelle": "Textvorkommen",
-   "source": "sim/elektrik/e3c_bms_platine",
-   "target": "REQ-P20",
-   "key": "erwaehnt"
-  },
-  {
-   "typ": "gehoert_zu",
-   "quelle": "ERWARTUNG ## Anforderung",
-   "source": "sim/elektrik/e3c_bms_platine",
-   "target": "REQ-P17",
-   "key": "gehoert_zu"
-  },
-  {
-   "typ": "erwaehnt",
-   "quelle": "Textvorkommen",
-   "source": "sim/elektrik/e3c_bms_platine",
-   "target": "REQ-P17",
    "key": "erwaehnt"
   },
   {
@@ -42443,28 +43012,28 @@
    "typ": "gehoert_zu",
    "quelle": "ERWARTUNG ## Anforderung",
    "source": "sim/kuehlung/k0_zelle",
-   "target": "REQ-P12",
+   "target": "REQ-P09",
    "key": "gehoert_zu"
   },
   {
    "typ": "erwaehnt",
    "quelle": "Textvorkommen",
    "source": "sim/kuehlung/k0_zelle",
-   "target": "REQ-P12",
+   "target": "REQ-P09",
    "key": "erwaehnt"
   },
   {
    "typ": "gehoert_zu",
    "quelle": "ERWARTUNG ## Anforderung",
    "source": "sim/kuehlung/k0_zelle",
-   "target": "REQ-P09",
+   "target": "REQ-P12",
    "key": "gehoert_zu"
   },
   {
    "typ": "erwaehnt",
    "quelle": "Textvorkommen",
    "source": "sim/kuehlung/k0_zelle",
-   "target": "REQ-P09",
+   "target": "REQ-P12",
    "key": "erwaehnt"
   },
   {
@@ -52257,14 +52826,14 @@
    "typ": "gehoert_zu",
    "quelle": "ERWARTUNG ## Anforderung",
    "source": "sim/mechanik/l1_leichtbau",
-   "target": "REQ-P13",
+   "target": "REQ-P07",
    "key": "gehoert_zu"
   },
   {
    "typ": "erwaehnt",
    "quelle": "Textvorkommen",
    "source": "sim/mechanik/l1_leichtbau",
-   "target": "REQ-P13",
+   "target": "REQ-P07",
    "key": "erwaehnt"
   },
   {
@@ -52285,14 +52854,14 @@
    "typ": "gehoert_zu",
    "quelle": "ERWARTUNG ## Anforderung",
    "source": "sim/mechanik/l1_leichtbau",
-   "target": "REQ-P07",
+   "target": "REQ-P13",
    "key": "gehoert_zu"
   },
   {
    "typ": "erwaehnt",
    "quelle": "Textvorkommen",
    "source": "sim/mechanik/l1_leichtbau",
-   "target": "REQ-P07",
+   "target": "REQ-P13",
    "key": "erwaehnt"
   },
   {
@@ -52362,28 +52931,28 @@
    "typ": "gehoert_zu",
    "quelle": "ERWARTUNG ## Anforderung",
    "source": "sim/mechanik/m0_gehaeuse",
-   "target": "REQ-P14",
+   "target": "REQ-P07",
    "key": "gehoert_zu"
   },
   {
    "typ": "erwaehnt",
    "quelle": "Textvorkommen",
    "source": "sim/mechanik/m0_gehaeuse",
-   "target": "REQ-P14",
+   "target": "REQ-P07",
    "key": "erwaehnt"
   },
   {
    "typ": "gehoert_zu",
    "quelle": "ERWARTUNG ## Anforderung",
    "source": "sim/mechanik/m0_gehaeuse",
-   "target": "REQ-P07",
+   "target": "REQ-P14",
    "key": "gehoert_zu"
   },
   {
    "typ": "erwaehnt",
    "quelle": "Textvorkommen",
    "source": "sim/mechanik/m0_gehaeuse",
-   "target": "REQ-P07",
+   "target": "REQ-P14",
    "key": "erwaehnt"
   },
   {
@@ -52453,6 +53022,34 @@
    "typ": "gehoert_zu",
    "quelle": "ERWARTUNG ## Anforderung",
    "source": "sim/mechanik/sv1_stecker_verschraubung",
+   "target": "REQ-P07",
+   "key": "gehoert_zu"
+  },
+  {
+   "typ": "erwaehnt",
+   "quelle": "Textvorkommen",
+   "source": "sim/mechanik/sv1_stecker_verschraubung",
+   "target": "REQ-P07",
+   "key": "erwaehnt"
+  },
+  {
+   "typ": "gehoert_zu",
+   "quelle": "ERWARTUNG ## Anforderung",
+   "source": "sim/mechanik/sv1_stecker_verschraubung",
+   "target": "REQ-P14",
+   "key": "gehoert_zu"
+  },
+  {
+   "typ": "erwaehnt",
+   "quelle": "Textvorkommen",
+   "source": "sim/mechanik/sv1_stecker_verschraubung",
+   "target": "REQ-P14",
+   "key": "erwaehnt"
+  },
+  {
+   "typ": "gehoert_zu",
+   "quelle": "ERWARTUNG ## Anforderung",
+   "source": "sim/mechanik/sv1_stecker_verschraubung",
    "target": "REQ-P20",
    "key": "gehoert_zu"
   },
@@ -52475,34 +53072,6 @@
    "quelle": "Textvorkommen",
    "source": "sim/mechanik/sv1_stecker_verschraubung",
    "target": "REQ-P13",
-   "key": "erwaehnt"
-  },
-  {
-   "typ": "gehoert_zu",
-   "quelle": "ERWARTUNG ## Anforderung",
-   "source": "sim/mechanik/sv1_stecker_verschraubung",
-   "target": "REQ-P14",
-   "key": "gehoert_zu"
-  },
-  {
-   "typ": "erwaehnt",
-   "quelle": "Textvorkommen",
-   "source": "sim/mechanik/sv1_stecker_verschraubung",
-   "target": "REQ-P14",
-   "key": "erwaehnt"
-  },
-  {
-   "typ": "gehoert_zu",
-   "quelle": "ERWARTUNG ## Anforderung",
-   "source": "sim/mechanik/sv1_stecker_verschraubung",
-   "target": "REQ-P07",
-   "key": "gehoert_zu"
-  },
-  {
-   "typ": "erwaehnt",
-   "quelle": "Textvorkommen",
-   "source": "sim/mechanik/sv1_stecker_verschraubung",
-   "target": "REQ-P07",
    "key": "erwaehnt"
   },
   {
@@ -55813,28 +56382,28 @@
    "typ": "gehoert_zu",
    "quelle": "ERWARTUNG ## Anforderung",
    "source": "sim/vergleich_produkte",
-   "target": "REQ-P02",
+   "target": "REQ-P07",
    "key": "gehoert_zu"
   },
   {
    "typ": "erwaehnt",
    "quelle": "Textvorkommen",
    "source": "sim/vergleich_produkte",
-   "target": "REQ-P02",
+   "target": "REQ-P07",
    "key": "erwaehnt"
   },
   {
    "typ": "gehoert_zu",
    "quelle": "ERWARTUNG ## Anforderung",
    "source": "sim/vergleich_produkte",
-   "target": "REQ-P07",
+   "target": "REQ-P02",
    "key": "gehoert_zu"
   },
   {
    "typ": "erwaehnt",
    "quelle": "Textvorkommen",
    "source": "sim/vergleich_produkte",
-   "target": "REQ-P07",
+   "target": "REQ-P02",
    "key": "erwaehnt"
   },
   {
@@ -55890,28 +56459,28 @@
    "typ": "gehoert_zu",
    "quelle": "ERWARTUNG ## Anforderung",
    "source": "sim/verifikation_werkzeuge",
-   "target": "REQ-D09",
+   "target": "REQ-D01",
    "key": "gehoert_zu"
   },
   {
    "typ": "erwaehnt",
    "quelle": "Textvorkommen",
    "source": "sim/verifikation_werkzeuge",
-   "target": "REQ-D09",
+   "target": "REQ-D01",
    "key": "erwaehnt"
   },
   {
    "typ": "gehoert_zu",
    "quelle": "ERWARTUNG ## Anforderung",
    "source": "sim/verifikation_werkzeuge",
-   "target": "REQ-D01",
+   "target": "REQ-D09",
    "key": "gehoert_zu"
   },
   {
    "typ": "erwaehnt",
    "quelle": "Textvorkommen",
    "source": "sim/verifikation_werkzeuge",
-   "target": "REQ-D01",
+   "target": "REQ-D09",
    "key": "erwaehnt"
   },
   {
@@ -56828,6 +57397,20 @@
    "typ": "erwaehnt",
    "quelle": "Textvorkommen",
    "source": "docs/04_entscheidungen.md",
+   "target": "B-BAT-061",
+   "key": "erwaehnt"
+  },
+  {
+   "typ": "erwaehnt",
+   "quelle": "Textvorkommen",
+   "source": "docs/04_entscheidungen.md",
+   "target": "B-BAT-063",
+   "key": "erwaehnt"
+  },
+  {
+   "typ": "erwaehnt",
+   "quelle": "Textvorkommen",
+   "source": "docs/04_entscheidungen.md",
    "target": "BT-000",
    "key": "erwaehnt"
   },
@@ -57094,6 +57677,13 @@
    "typ": "erwaehnt",
    "quelle": "Textvorkommen",
    "source": "docs/04_entscheidungen.md",
+   "target": "BT-440",
+   "key": "erwaehnt"
+  },
+  {
+   "typ": "erwaehnt",
+   "quelle": "Textvorkommen",
+   "source": "docs/04_entscheidungen.md",
    "target": "BT-500",
    "key": "erwaehnt"
   },
@@ -57109,6 +57699,13 @@
    "quelle": "Textvorkommen",
    "source": "docs/04_entscheidungen.md",
    "target": "BT-540",
+   "key": "erwaehnt"
+  },
+  {
+   "typ": "erwaehnt",
+   "quelle": "Textvorkommen",
+   "source": "docs/04_entscheidungen.md",
+   "target": "BT-580",
    "key": "erwaehnt"
   },
   {
@@ -58697,6 +59294,34 @@
    "typ": "erwaehnt",
    "quelle": "Textvorkommen",
    "source": "docs/04_entscheidungen.md",
+   "target": "ENT-212",
+   "key": "erwaehnt"
+  },
+  {
+   "typ": "erwaehnt",
+   "quelle": "Textvorkommen",
+   "source": "docs/04_entscheidungen.md",
+   "target": "ENT-213",
+   "key": "erwaehnt"
+  },
+  {
+   "typ": "erwaehnt",
+   "quelle": "Textvorkommen",
+   "source": "docs/04_entscheidungen.md",
+   "target": "ENT-214",
+   "key": "erwaehnt"
+  },
+  {
+   "typ": "erwaehnt",
+   "quelle": "Textvorkommen",
+   "source": "docs/04_entscheidungen.md",
+   "target": "ENT-215",
+   "key": "erwaehnt"
+  },
+  {
+   "typ": "erwaehnt",
+   "quelle": "Textvorkommen",
+   "source": "docs/04_entscheidungen.md",
    "target": "REQ-D01",
    "key": "erwaehnt"
   },
@@ -59425,6 +60050,20 @@
    "typ": "erwaehnt",
    "quelle": "Textvorkommen",
    "source": "docs/09_aenderungen.md",
+   "target": "B-BAT-061",
+   "key": "erwaehnt"
+  },
+  {
+   "typ": "erwaehnt",
+   "quelle": "Textvorkommen",
+   "source": "docs/09_aenderungen.md",
+   "target": "B-BAT-063",
+   "key": "erwaehnt"
+  },
+  {
+   "typ": "erwaehnt",
+   "quelle": "Textvorkommen",
+   "source": "docs/09_aenderungen.md",
    "target": "BT-100",
    "key": "erwaehnt"
   },
@@ -59636,6 +60275,20 @@
    "quelle": "Textvorkommen",
    "source": "docs/09_aenderungen.md",
    "target": "ENT-184",
+   "key": "erwaehnt"
+  },
+  {
+   "typ": "erwaehnt",
+   "quelle": "Textvorkommen",
+   "source": "docs/09_aenderungen.md",
+   "target": "ENT-212",
+   "key": "erwaehnt"
+  },
+  {
+   "typ": "erwaehnt",
+   "quelle": "Textvorkommen",
+   "source": "docs/09_aenderungen.md",
+   "target": "ENT-215",
    "key": "erwaehnt"
   },
   {
@@ -65192,6 +65845,27 @@
   {
    "typ": "erwaehnt",
    "quelle": "Textvorkommen",
+   "source": "docs/30_konstruktionsverfahren.md",
+   "target": "BT-710",
+   "key": "erwaehnt"
+  },
+  {
+   "typ": "erwaehnt",
+   "quelle": "Textvorkommen",
+   "source": "docs/30_konstruktionsverfahren.md",
+   "target": "ENT-212",
+   "key": "erwaehnt"
+  },
+  {
+   "typ": "erwaehnt",
+   "quelle": "Textvorkommen",
+   "source": "docs/30_konstruktionsverfahren.md",
+   "target": "W53",
+   "key": "erwaehnt"
+  },
+  {
+   "typ": "erwaehnt",
+   "quelle": "Textvorkommen",
    "source": "docs/ersatzmodell_einsatz.md",
    "target": "T01",
    "key": "erwaehnt"
@@ -70005,6 +70679,26 @@
   {
    "von": "ENT-211",
    "nach": "sim/mechanik/sv1_stecker_verschraubung/frei_pruefung.txt",
+   "kante": "belegt_durch"
+  },
+  {
+   "von": "ENT-212",
+   "nach": "VER-005",
+   "kante": "belegt_durch"
+  },
+  {
+   "von": "ENT-213",
+   "nach": "VER-005",
+   "kante": "belegt_durch"
+  },
+  {
+   "von": "ENT-214",
+   "nach": "VER-005",
+   "kante": "belegt_durch"
+  },
+  {
+   "von": "ENT-215",
+   "nach": "VER-005",
    "kante": "belegt_durch"
   },
   {

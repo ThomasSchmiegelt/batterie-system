@@ -9,6 +9,24 @@ tags: ["dokument", "kopie"]
 
 - Kopie von `praesentation/bausteine/E2.md` (Quelle im Repo, hier nur Lesekopie)
 
+## Folienbaustein
+
+- Baustein-Notiz: [[Baustein/E2]]
+- Vorgang: [[Vorgang/E2|E2]]
+- Folienplan: [[Dokument/praesentation__STORYBOARD]]
+
+
+## Verweise aus dem Text
+
+**Entscheidung**
+- [[Entscheidung/ENT-146|ENT-146]]
+- [[Entscheidung/ENT-147|ENT-147]]
+- [[Entscheidung/ENT-150|ENT-150]]
+
+**Bauteil**
+- [[Bauteil/BT-720|BT-720]]
+
+
 ## Inhalt
 
 > **KI-generiert** (Claude Sonnet, 2026-11-18), Entwurf. Folienbaustein Vorgang E2 (Elektronik und Kabel), Stand v1.1 (Konstruktionsstand E2D), v1.0-Zahlen unten bleiben als Basis.

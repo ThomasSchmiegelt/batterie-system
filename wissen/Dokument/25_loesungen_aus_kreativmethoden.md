@@ -34,6 +34,33 @@ tags: ["dokument"]
 ## Vorgänge, die dieses Dokument nennen
 - [[Vorgang/KR1|KR1]] – Kreativmethode + Paarvergleich, Pilot Zellausgleich (pm/kreativ)
 
+## Verweise aus dem Text
+
+**Entscheidung**
+- [[Entscheidung/ENT-168|ENT-168]]
+- [[Entscheidung/ENT-171|ENT-171]]
+- [[Entscheidung/ENT-172|ENT-172]]
+- [[Entscheidung/ENT-184|ENT-184]]
+- [[Entscheidung/ENT-185|ENT-185]]
+- [[Entscheidung/ENT-187|ENT-187]]
+
+**Befund**
+- [[Befund/B-BAT-051|B-BAT-051]]
+- [[Befund/B-BAT-053|B-BAT-053]]
+- [[Befund/B-BAT-055|B-BAT-055]]
+- [[Befund/B-BAT-056|B-BAT-056]]
+
+**Anforderung**
+- [[Anforderung/REQ-D15|REQ-D15]]
+
+**Bauteil**
+- [[Bauteil/BT-311|BT-311]]
+- [[Bauteil/BT-324|BT-324]]
+
+**Dokument**
+- [[Dokument/24_gefahrenanalyse_hara]]
+
+
 ## Inhalt (Kopie aus `docs/25_loesungen_aus_kreativmethoden.md`)
 
 | Dok.-Nr. | BAT-DOC-25 | Version | 0.1 | Status | Entwurf |

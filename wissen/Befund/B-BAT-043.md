@@ -23,3 +23,8 @@ Status: Altbestand vor ASPICE (2026-11-30), nicht rückwirkend bewertet
 - G5.9 im CAD (Sonnet, 23.11.): 0 Kollisionen, Breite 1430 mm, Länge +38 mm (LFP 2373, NMC 2273 mm), Platte −0,22 kg, je 2 Verteiler- und Sammelrohre Ø 25 zusammen 0,49 kg, Kosten +0,16 % (LFP) bzw. +0,11 % (NMC). Alles im Erwartungsband G5.9. Abweichung von der Rechnung: Die Platten sind im CAD nicht gegenläufig geschaltet, sondern parallel. Deshalb wird V4p ohne Gegenlauf nachgerechnet (K5 Nachtrag 2). Opus hat angenommen: Rohre übereinander, Deckelschrauben weichen seitlich aus (benannte Annahme).
 - V4p wie gebaut (ohne Gegenlauf): LFP ΔT 9,6 K, T_max 35,6 °C, im Band. NMC ΔT 2,6 K, Erwartung < 2 K verfehlt; Ziel NMC ≤ 5 K aber erfüllt. Der Gegenlauf bringt bei LFP 2,0 K, bei NMC 1,3 K. Bei NMC wirkt er stärker als erwartet, vermutlich weil das Gefälle in der Zelle dort klein ist und die Kühlmittelaufwärmung den größeren Anteil hat (Deutung Opus). Der Gegenlauf im CAD wird zum Verbesserungsvorschlag (Grenze von Nachtrag 2: 2 K). Sonnet fand dabei einen Skriptfehler: V_GEGEN wurde im Parallelzweig nie abgefragt. Der erste V4p-Lauf wurde verworfen.
 - Masse (23.11., Opus beim Prüfen der Stücklisten-Tabellen): Auf Stand G5.9 wiegt LFP 626,8 kg und überschreitet das Zielband 560–620 kg knapp. Die Zusammenfassung des Berichts nannte noch 619,8 kg (Stand E2D). NMC 486,4 kg (Band 390–430 kg). Korrigiert im Bericht, Masse kommt in die Verbesserungen.
+
+## Verweise aus dem Befundtext
+
+**Entscheidung**
+- [[Entscheidung/ENT-158|ENT-158]]

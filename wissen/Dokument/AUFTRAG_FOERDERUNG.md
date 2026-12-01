@@ -23,6 +23,12 @@ tags: ["dokument", "auftrag"]
 ## Vorgänge, die dieses Dokument nennen
 - –
 
+## Verweise aus dem Text
+
+**Dokument**
+- [[Dokument/15_foerdermoeglichkeiten]]
+
+
 ## Inhalt (Kopie aus `docs/AUFTRAG_FOERDERUNG.md`)
 
 | Dok.-Nr. | – (Register klären) | Version | 0.1 | Status | Entwurf |

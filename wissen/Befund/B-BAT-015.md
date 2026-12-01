@@ -25,3 +25,18 @@ Status: Altbestand vor ASPICE (2026-11-30), nicht rückwirkend bewertet
 - Baum: BT-111 Kathode, 112 Anode, 113 Separator, 114 Isolierrand, 115 Wickelkern [NMC], 116 Fixierung/Isolationsbeutel, 121 Gehäusefolie [LFP], 122 Füllöffnung, 131 Stromschiene/Tab-Scheibe, 132 Polisolation; BT-140 lage. 60 Einträge (ENT-031). Akten ENT-032…080 vorgeschlagen.
 - Unsicher: Bedeutung der Fahnenmaße in Abb. 5A (27,1/9 bzw. 20,5/7 mm). Vorgang: [G1] [G2] [C1]
 - **Nachtrag Detailmodell (Sonnet, 2026-11-17, `cad/zelle/entwurf/detail/ERGEBNIS_detail.md`):** 4680-Wickel aus den Akten (Kern Ø 14 mm, 0,45 mm je Windung, Bandlängen 3215/3305/3550 mm) ragt 1,15 mm über den Becher (Außenradius 23,75 mm gegen 22,60 mm innen; Kathode 34,5 Windungen, endet bei 22,68 mm). Erwartung „Außenradius ≤ 22,6 mm“ verfehlt, offen an Opus (Verdichtung oder Kern?). LFP-Stapel 12,476 mm in 13,4 mm: erfüllt.
+
+## Verweise aus dem Befundtext
+
+**Entscheidung**
+- [[Entscheidung/ENT-015|ENT-015]]
+- [[Entscheidung/ENT-030|ENT-030]]
+- [[Entscheidung/ENT-031|ENT-031]]
+- [[Entscheidung/ENT-032|ENT-032]]
+
+**Bauteil**
+- [[Bauteil/BT-111|BT-111]]
+- [[Bauteil/BT-140|BT-140]]
+
+**Recherche**
+- [[Recherche/W20|W20]]

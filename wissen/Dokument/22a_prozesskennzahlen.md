@@ -75,6 +75,77 @@ tags: ["dokument"]
 ## Vorgänge, die dieses Dokument nennen
 - –
 
+## Verweise aus dem Text
+
+**Entscheidung**
+- [[Entscheidung/ENT-013|ENT-013]]
+- [[Entscheidung/ENT-014|ENT-014]]
+- [[Entscheidung/ENT-081|ENT-081]]
+- [[Entscheidung/ENT-151|ENT-151]]
+- [[Entscheidung/ENT-152|ENT-152]]
+
+**Befund**
+- [[Befund/B-BAT-001|B-BAT-001]]
+- [[Befund/B-BAT-002|B-BAT-002]]
+- [[Befund/B-BAT-003|B-BAT-003]]
+- [[Befund/B-BAT-004|B-BAT-004]]
+- [[Befund/B-BAT-005|B-BAT-005]]
+- [[Befund/B-BAT-006|B-BAT-006]]
+- [[Befund/B-BAT-007|B-BAT-007]]
+- [[Befund/B-BAT-008|B-BAT-008]]
+- [[Befund/B-BAT-009|B-BAT-009]]
+- [[Befund/B-BAT-010|B-BAT-010]]
+- [[Befund/B-BAT-011|B-BAT-011]]
+- [[Befund/B-BAT-012|B-BAT-012]]
+- [[Befund/B-BAT-013|B-BAT-013]]
+- [[Befund/B-BAT-014|B-BAT-014]]
+- [[Befund/B-BAT-015|B-BAT-015]]
+- [[Befund/B-BAT-016|B-BAT-016]]
+- [[Befund/B-BAT-017|B-BAT-017]]
+- [[Befund/B-BAT-018|B-BAT-018]]
+- [[Befund/B-BAT-019|B-BAT-019]]
+- [[Befund/B-BAT-020|B-BAT-020]]
+- [[Befund/B-BAT-021|B-BAT-021]]
+- [[Befund/B-BAT-022|B-BAT-022]]
+- [[Befund/B-BAT-023|B-BAT-023]]
+- [[Befund/B-BAT-024|B-BAT-024]]
+- [[Befund/B-BAT-025|B-BAT-025]]
+- [[Befund/B-BAT-026|B-BAT-026]]
+- [[Befund/B-BAT-027|B-BAT-027]]
+- [[Befund/B-BAT-028|B-BAT-028]]
+- [[Befund/B-BAT-029|B-BAT-029]]
+- [[Befund/B-BAT-030|B-BAT-030]]
+- [[Befund/B-BAT-031|B-BAT-031]]
+- [[Befund/B-BAT-032|B-BAT-032]]
+- [[Befund/B-BAT-033|B-BAT-033]]
+- [[Befund/B-BAT-034|B-BAT-034]]
+- [[Befund/B-BAT-035|B-BAT-035]]
+- [[Befund/B-BAT-036|B-BAT-036]]
+- [[Befund/B-BAT-037|B-BAT-037]]
+- [[Befund/B-BAT-038|B-BAT-038]]
+- [[Befund/B-BAT-039|B-BAT-039]]
+- [[Befund/B-BAT-040|B-BAT-040]]
+- [[Befund/B-BAT-041|B-BAT-041]]
+- [[Befund/B-BAT-042|B-BAT-042]]
+- [[Befund/B-BAT-043|B-BAT-043]]
+- [[Befund/B-BAT-044|B-BAT-044]]
+- [[Befund/B-BAT-045|B-BAT-045]]
+- [[Befund/B-BAT-046|B-BAT-046]]
+- [[Befund/B-BAT-047|B-BAT-047]]
+- [[Befund/B-BAT-048|B-BAT-048]]
+
+**Anforderung**
+- [[Anforderung/REQ-P09|REQ-P09]]
+
+**Recherche**
+- [[Recherche/W20|W20]]
+
+**Dokument**
+- [[Dokument/08_ki_einsatz_protokoll]]
+- [[Dokument/22_qualitaetsnachweis]]
+- [[Nachweis/docs_08_ki_einsatz_protokoll.md]]
+
+
 ## Inhalt (Kopie aus `docs/22a_prozesskennzahlen.md`)
 
 | Dok.-Nr. | – (Register klären) | Version | 0.1 | Status | Entwurf |

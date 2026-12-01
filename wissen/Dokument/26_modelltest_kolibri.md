@@ -23,6 +23,18 @@ tags: ["dokument"]
 ## Vorgänge, die dieses Dokument nennen
 - –
 
+## Verweise aus dem Text
+
+**Recherche**
+- [[Recherche/W35|W35]]
+- [[Recherche/W48|W48]]
+- [[Recherche/W51|W51]]
+
+**Dokument**
+- [[Dokument/08_ki_einsatz_protokoll]]
+- [[Dokument/27_prozess_aspice]]
+
+
 ## Inhalt (Kopie aus `docs/26_modelltest_kolibri.md`)
 
 | Dok.-Nr. | BAT-DOC-26 | Version | 0.1 | Status | Entwurf |

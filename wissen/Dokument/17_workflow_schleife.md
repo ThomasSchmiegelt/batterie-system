@@ -23,6 +23,19 @@ tags: ["dokument"]
 ## Vorgänge, die dieses Dokument nennen
 - –
 
+## Verweise aus dem Text
+
+**Recherche**
+- [[Recherche/W35|W35]]
+
+**Dokument**
+- [[Dokument/06_verifikationsplan]]
+- [[Dokument/07_normen_und_vorschriften]]
+- [[Dokument/08_ki_einsatz_protokoll]]
+- [[Dokument/19_freigaberunde]]
+- [[Dokument/21_graph_luecken]]
+
+
 ## Inhalt (Kopie aus `docs/17_workflow_schleife.md`)
 
 | Dok.-Nr. | BAT-DOC-23 | Version | 0.1 | Status | Entwurf |

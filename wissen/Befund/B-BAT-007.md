@@ -24,3 +24,19 @@ Status: Altbestand vor ASPICE (2026-11-30), nicht rückwirkend bewertet
 - W18 (314-Ah-LFP-Prismenzelle, ESS-Format, nicht Blade): 17 Belege bestätigt, 1 Fehler. Gesperrt: Unsicherheiten 26/10/9,5 % (nicht im Rohtext). Verwendbar für das Elmer-Zellmodell (Bezug: andere Zelle, Analogie): λ Dicke 4,11, Breite 21,04, Höhe 19,82 W/(m·K) (Verhältnis ≈ 5:1); c_p 1112 J/(kg·K); Wärme 0,5C ≈ 22/23 W bei 5,638 kg; isotropes Modell 23–59 % Fehler bei der Spitzenerhöhung. Folge: Zellmodell orthotrop.
 - Zerlegungsstudie doi:10.1016/j.xcrp.2025.102453 (CC-BY, OpenAlex „gold OA“): ScienceDirect/Cell 403, RWTH-Repositorium Bot-Sperre (JS-Challenge), Fraunhofer-Publica Anubis-Sperre, Elsevier-API nur mit Schlüssel. Automatisch nicht zu holen. Ersatz: W19 (drpress HSET „Feasibility of BYD blade batteries“, PDF abrufbar), läuft.
 - Fund für C2/C3: Datensatz „Battery State-of-power Measurement“ (Borealis, doi:10.5683/SP3/RPCWBY, CC-BY 4.0) mit Pulsmessungen an BYD Blade 135 Ah, 2,6–3,6 V, −10 bis 40 °C, 10-s-Pulse, ganzes Leben bis 80 % SOH. Readme in quellen/blade_datensatz/. Kann Innenwiderstand des Zellmodells eichen (Messung statt Annahme). Vorgang: [R4] [C2] [V1]
+
+## Verweise aus dem Befundtext
+
+**Entscheidung**
+- [[Entscheidung/ENT-004|ENT-004]]
+- [[Entscheidung/ENT-005|ENT-005]]
+
+**Anforderung**
+- [[Anforderung/REQ-P01|REQ-P01]]
+
+**Bauteil**
+- [[Bauteil/BT-100|BT-100]]
+
+**Recherche**
+- [[Recherche/W18|W18]]
+- [[Recherche/W19|W19]]

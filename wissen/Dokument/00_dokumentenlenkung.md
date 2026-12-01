@@ -23,6 +23,45 @@ tags: ["dokument"]
 ## Vorgänge, die dieses Dokument nennen
 - –
 
+## Verweise aus dem Text
+
+**Anforderung**
+- [[Anforderung/REQ-D13|REQ-D13]]
+
+**Bauteil**
+- [[Bauteil/BT-000|BT-000]]
+
+**Dokument**
+- [[Dokument/01_lastenheft]]
+- [[Dokument/02_pflichtenheft]]
+- [[Dokument/03_anforderungsverfolgung]]
+- [[Dokument/04_entscheidungen]]
+- [[Dokument/05_risiken_fmea]]
+- [[Dokument/06_verifikationsplan]]
+- [[Dokument/07_normen_und_vorschriften]]
+- [[Dokument/08_ki_einsatz_protokoll]]
+- [[Dokument/09_aenderungen]]
+- [[Dokument/10_lizenzen_und_quellen]]
+- [[Dokument/12_projektmanagement]]
+- [[Dokument/13_stueckliste_NMC]]
+- [[Dokument/15_foerdermoeglichkeiten]]
+- [[Dokument/16_ergebnisbilder]]
+- [[Dokument/17_workflow_schleife]]
+- [[Dokument/18_kosten]]
+- [[Dokument/19_freigaberunde]]
+- [[Dokument/20_regelwerke_vergleich]]
+- [[Dokument/21_graph_luecken]]
+- [[Dokument/22_qualitaetsnachweis]]
+- [[Dokument/24_gefahrenanalyse_hara]]
+- [[Dokument/25_loesungen_aus_kreativmethoden]]
+- [[Dokument/26_modelltest_kolibri]]
+- [[Dokument/27_prozess_aspice]]
+- [[Dokument/27a_aspice_nachweise]]
+- [[Dokument/28_qs_kriterien]]
+- [[Dokument/29_ki_werkzeuge]]
+- [[Dokument/prozess]]
+
+
 ## Inhalt (Kopie aus `docs/00_dokumentenlenkung.md`)
 
 | Dok.-Nr. | BAT-DOC-00        | Version   | 0.1              | Status | Entwurf          |

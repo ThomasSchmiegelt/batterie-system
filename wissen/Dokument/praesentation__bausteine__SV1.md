@@ -9,6 +9,12 @@ tags: ["dokument", "kopie"]
 
 - Kopie von `praesentation/bausteine/SV1.md` (Quelle im Repo, hier nur Lesekopie)
 
+## Folienbaustein
+
+- Baustein-Notiz: [[Baustein/SV1]]
+- Folienplan: [[Dokument/praesentation__STORYBOARD]]
+
+
 ## Inhalt
 
 # Folienbaustein SV1: Stecker, Steckfreigang, Verschraubung (KI-generiert, Entwurf, v0.2 2026-11-25)

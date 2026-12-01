@@ -41,6 +41,39 @@ tags: ["dokument"]
 ## Vorgänge, die dieses Dokument nennen
 - [[Vorgang/S1|S1]] – Gefahrenanalyse HARA ISO 26262-3, Sicherheitsziele, FSR (BAT-DOC-24)
 
+## Verweise aus dem Text
+
+**Befund**
+- [[Befund/B-BAT-055|B-BAT-055]]
+
+**Anforderung**
+- [[Anforderung/REQ-P01|REQ-P01]]
+- [[Anforderung/REQ-P03|REQ-P03]]
+- [[Anforderung/REQ-P11|REQ-P11]]
+- [[Anforderung/REQ-P13|REQ-P13]]
+
+**Bauteil**
+- [[Bauteil/BT-000|BT-000]]
+- [[Bauteil/BT-300|BT-300]]
+- [[Bauteil/BT-310|BT-310]]
+- [[Bauteil/BT-322|BT-322]]
+- [[Bauteil/BT-325|BT-325]]
+- [[Bauteil/BT-330|BT-330]]
+- [[Bauteil/BT-340|BT-340]]
+- [[Bauteil/BT-350|BT-350]]
+- [[Bauteil/BT-360|BT-360]]
+- [[Bauteil/BT-710|BT-710]]
+- [[Bauteil/BT-711|BT-711]]
+- [[Bauteil/BT-713|BT-713]]
+- [[Bauteil/BT-715|BT-715]]
+- [[Bauteil/BT-720|BT-720]]
+- [[Bauteil/BT-770|BT-770]]
+
+**Recherche**
+- [[Recherche/W35d|W35d]]
+- [[Recherche/W48|W48]]
+
+
 ## Inhalt (Kopie aus `docs/24_gefahrenanalyse_hara.md`)
 
 | Dok.-Nr. | BAT-DOC-24 | Version | 0.3 | Status | Entwurf |
