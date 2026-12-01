@@ -837,7 +837,7 @@ def _zweige(ctx):
                     elif abg_: dirs_ = [V(math.cos(math.radians(a_)), math.sin(math.radians(a_)), 0.0) for a_ in range(0, 360, 45)]      # Abgriff/senkrechter Bolzen: Hülse waagerecht, 8 Richtungen
                     fd_ = LDIR.get(f"{n_}:{k + 1}")
                     if fd_ is not None and (not abg_ or abs(fd_[2]) < 0.01):
-                        dirs_ = [V(*fd_)]; abg_ = abg_ or abs(fd_[2]) < 0.01
+                        dirs_ = [V(*fd_[:3])]; abg_ = abg_ or abs(fd_[2]) < 0.01
                     elif fd_ is not None: return []                                # senkrechte Vorgabe nur im Winkelkabelschuh-Durchlauf
                     cand_ = []; out_ = []
                     for u_ in dirs_:

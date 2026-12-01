@@ -1,0 +1,51 @@
+{
+ "hinweis": "KI-generiert (Claude Sonnet 5.5, 2026-12-01), Entwurf. Stand S12 (LFP).",
+ "stand": "S12",
+ "variante_gerechnet": "LFP",
+ "nmc": "Montage technisch FAIL (Rohrzug Ecke 2 zu kurz R=60)",
+ "masse_kg": 628.52,
+ "kollisionen_montage": 31,
+ "luftstrecke_stellen": 60,
+ "luftstrecke_stellen_mit_zone": 45,
+ "luftstrecke_kleinster_mm": 1.6,
+ "potentialkonflikte": 0,
+ "p3_pruefe": {
+  "vollstaendigkeit": "PASS 313/313",
+  "massenbilanz_kg": 7.565,
+  "verbindungen_ohne_begruendung": 273,
+  "blaetter_ungueltig": 178,
+  "blaetter": 312
+ },
+ "fertigbarkeit_teile": {
+  "A": 7,
+  "B": 7,
+  "C": 12
+ },
+ "fertigbarkeit_kriterien": {
+  "A": 64,
+  "B": 9,
+  "C": 16
+ },
+ "stueckliste_positionen_ausser_toleranz": 15,
+ "p6": "FAIL Zweig 3, 6, HV_Plus, HV_Minus",
+ "p7": "PASS 0 Treffer",
+ "routenplaner_verlegt": "0 von 6",
+ "zweige_offen": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6
+ ],
+ "fehlerliste": "pm/regeln/BT-710_fehler.json",
+ "tore": "pm/zerlegung/BT-710/TORE_S12.md",
+ "pack": "cad/baukasten/ausgabe_mess/s12/pack_LFP.FCStd",
+ "quellen": [
+  "cad/baukasten/ausgabe_mess/s12/pruefung_LFP.txt",
+  "cad/baukasten/ausgabe_mess/s12/p6_p7_LFP.json",
+  "pm/zerlegung/BT-710/entwicklung/luftstrecke3d_S12.json",
+  "cad/baukasten/ausgabe_mess/s12/tore.log",
+  "pm/zerlegung/BT-710/fertigbarkeit.json"
+ ]
+}

@@ -1,7 +1,7 @@
 {
  "meta": {
   "hinweis": "KI-generiert (Claude Sonnet 5.5, stufe0.py), Entwurf",
-  "datum": "2026-12-01 13:41",
+  "datum": "2026-12-01 18:49",
   "variante": "LFP",
   "quelle_cad": "cad/baukasten/ausgabe/ergebnis_LFP.json + Generatoren (wie montage.py)",
   "stueckliste_version": "0.3",
@@ -13,13 +13,13 @@
    901.25,
    242.0
   ],
-  "zahl_koerper": 173,
+  "zahl_koerper": 179,
   "zahl_bauelemente": 134,
-  "masse_summe_kg": 7.501934,
-  "masse_in_schaltbox_kg": 7.300906,
+  "masse_summe_kg": 7.564974,
+  "masse_in_schaltbox_kg": 7.363946,
   "masse_ohne_wert": [],
   "auswahlregel": "siehe Kopf von stufe0.py",
-  "dauer_s": 401.5
+  "dauer_s": 673.4
  },
  "teile": [
   {
@@ -30,8 +30,8 @@
    "generator": "schaltbox.gehaeuse",
    "werkstoff": "Al",
    "art_quelle": "cad",
-   "volumen_mm3": 712785.77,
-   "masse_kg": 1.924522,
+   "volumen_mm3": 698567.844,
+   "masse_kg": 1.886133,
    "masse_quelle": "CAD-Volumen",
    "huellquader": {
     "min": [
@@ -46,9 +46,9 @@
     ]
    },
    "schwerpunkt": [
-    1787.253,
-    715.189,
-    155.71
+    1789.674,
+    717.903,
+    155.578
    ],
    "in_schaltbox": true,
    "auswahl": "position_700_oder_300.1"
@@ -116,63 +116,94 @@
    "auswahl": "position_700_oder_300.1"
   },
   {
-   "id": "400.4/HV_Zweig_5_Schmelzsicherung.b__HV40.plus/1",
-   "name": "HV_Zweig_5_Schmelzsicherung.b__HV40.plus",
+   "id": "400.4/HV_Zweig_1_Pyrosicherung.b__Vorladeschuetz.a_OFFEN/1",
+   "name": "HV_Zweig_1_Pyrosicherung.b__Vorladeschuetz.a_OFFEN",
    "bt": "BT-430",
    "pos": "400.4",
    "generator": "verbinder.schaltbox_leitung",
    "werkstoff": "PA_HV",
    "art_quelle": "cad",
-   "volumen_mm3": 21803.636,
-   "masse_kg": 0.038866,
+   "volumen_mm3": 13704.699,
+   "masse_kg": 0.017372,
    "masse_quelle": "Akte/Stückliste",
    "huellquader": {
     "min": [
-     1555.999,
-     596.773,
-     177.0
+     1712.281,
+     619.25,
+     141.281
     ],
     "max": [
-     1940.501,
-     673.277,
-     232.125
+     2028.844,
+     661.969,
+     221.719
     ]
    },
    "schwerpunkt": [
-    1749.315,
-    635.219,
-    219.061
+    1875.241,
+    652.769,
+    196.787
    ],
    "in_schaltbox": true,
    "auswahl": "huellquader_schneidet_schaltbox"
   },
   {
-   "id": "400.4/HV_Zweig_1_Pyrosicherung.b__Vorladeschuetz.a/1",
-   "name": "HV_Zweig_1_Pyrosicherung.b__Vorladeschuetz.a",
+   "id": "400.4/HV_Zweig_2_Vorladeschuetz.b__Vorladewiderstand.a_OFFEN/1",
+   "name": "HV_Zweig_2_Vorladeschuetz.b__Vorladewiderstand.a_OFFEN",
    "bt": "BT-430",
    "pos": "400.4",
    "generator": "verbinder.schaltbox_leitung",
    "werkstoff": "PA_HV",
    "art_quelle": "cad",
-   "volumen_mm3": 6899.37,
-   "masse_kg": 0.008746,
+   "volumen_mm3": 8289.713,
+   "masse_kg": 0.010508,
    "masse_quelle": "Akte/Stückliste",
    "huellquader": {
     "min": [
-     1712.477,
-     597.711,
-     179.0
+     1781.156,
+     648.211,
+     134.001
     ],
     "max": [
-     1910.648,
-     655.089,
-     225.719
+     1859.234,
+     665.069,
+     232.719
     ]
    },
    "schwerpunkt": [
-    1809.262,
-    625.782,
-    213.542
+    1822.159,
+    656.94,
+    180.373
+   ],
+   "in_schaltbox": true,
+   "auswahl": "huellquader_schneidet_schaltbox"
+  },
+  {
+   "id": "400.4/HV_Zweig_3_Vorladewiderstand.b__Abgriff_plus_OFFEN/1",
+   "name": "HV_Zweig_3_Vorladewiderstand.b__Abgriff_plus_OFFEN",
+   "bt": "BT-430",
+   "pos": "400.4",
+   "generator": "verbinder.schaltbox_leitung",
+   "werkstoff": "PA_HV",
+   "art_quelle": "cad",
+   "volumen_mm3": 1783.151,
+   "masse_kg": 0.00226,
+   "masse_quelle": "Akte/Stückliste",
+   "huellquader": {
+    "min": [
+     1659.246,
+     656.252,
+     128.063
+    ],
+    "max": [
+     1698.989,
+     664.728,
+     183.957
+    ]
+   },
+   "schwerpunkt": [
+    1679.118,
+    660.49,
+    156.01
    ],
    "in_schaltbox": true,
    "auswahl": "huellquader_schneidet_schaltbox"
@@ -185,25 +216,56 @@
    "generator": "verbinder.schaltbox_leitung",
    "werkstoff": "PA_HV",
    "art_quelle": "cad",
-   "volumen_mm3": 13068.648,
-   "masse_kg": 0.023295,
+   "volumen_mm3": 13193.15,
+   "masse_kg": 0.023517,
    "masse_quelle": "Akte/Stückliste",
    "huellquader": {
     "min": [
-     1661.75,
-     664.264,
-     119.375
+     1625.286,
+     557.53,
+     146.411
     ],
     "max": [
-     1803.587,
-     767.375,
-     213.898
+     1804.464,
+     642.75,
+     189.889
     ]
    },
    "schwerpunkt": [
-    1754.889,
-    719.724,
-    180.212
+    1723.157,
+    584.611,
+    166.421
+   ],
+   "in_schaltbox": true,
+   "auswahl": "huellquader_schneidet_schaltbox"
+  },
+  {
+   "id": "400.4/HV_Zweig_5_Schmelzsicherung.b__HV40.plus_OFFEN/1",
+   "name": "HV_Zweig_5_Schmelzsicherung.b__HV40.plus_OFFEN",
+   "bt": "BT-430",
+   "pos": "400.4",
+   "generator": "verbinder.schaltbox_leitung",
+   "werkstoff": "PA_HV",
+   "art_quelle": "cad",
+   "volumen_mm3": 30129.696,
+   "masse_kg": 0.053707,
+   "masse_quelle": "Akte/Stückliste",
+   "huellquader": {
+    "min": [
+     1558.34,
+     506.675,
+     121.875
+    ],
+    "max": [
+     1940.461,
+     775.761,
+     218.625
+    ]
+   },
+   "schwerpunkt": [
+    1715.496,
+    648.037,
+    181.823
    ],
    "in_schaltbox": true,
    "auswahl": "huellquader_schneidet_schaltbox"
@@ -216,87 +278,25 @@
    "generator": "verbinder.schaltbox_leitung",
    "werkstoff": "PA_HV",
    "art_quelle": "cad",
-   "volumen_mm3": 3084.438,
-   "masse_kg": 0.005498,
+   "volumen_mm3": 6421.782,
+   "masse_kg": 0.011447,
    "masse_quelle": "Akte/Stückliste",
    "huellquader": {
     "min": [
-     1559.954,
-     619.733,
-     175.508
+     1560.034,
+     619.6,
+     175.502
     ],
     "max": [
-     1595.441,
-     677.733,
-     187.292
+     1630.716,
+     734.25,
+     187.298
     ]
    },
    "schwerpunkt": [
-    1577.697,
-    648.733,
+    1595.375,
+    676.925,
     181.4
-   ],
-   "in_schaltbox": true,
-   "auswahl": "huellquader_schneidet_schaltbox"
-  },
-  {
-   "id": "400.4/HV_Zweig_2_Vorladeschuetz.b__Vorladewiderstand.a/1",
-   "name": "HV_Zweig_2_Vorladeschuetz.b__Vorladewiderstand.a",
-   "bt": "BT-430",
-   "pos": "400.4",
-   "generator": "verbinder.schaltbox_leitung",
-   "werkstoff": "PA_HV",
-   "art_quelle": "cad",
-   "volumen_mm3": 4841.913,
-   "masse_kg": 0.006138,
-   "masse_quelle": "Akte/Stückliste",
-   "huellquader": {
-    "min": [
-     1749.862,
-     648.55,
-     157.607
-    ],
-    "max": [
-     1845.984,
-     664.73,
-     230.447
-    ]
-   },
-   "schwerpunkt": [
-    1793.857,
-    656.171,
-    199.679
-   ],
-   "in_schaltbox": true,
-   "auswahl": "huellquader_schneidet_schaltbox"
-  },
-  {
-   "id": "400.4/HV_Zweig_3_Vorladewiderstand.b__Abgriff_plus/1",
-   "name": "HV_Zweig_3_Vorladewiderstand.b__Abgriff_plus",
-   "bt": "BT-430",
-   "pos": "400.4",
-   "generator": "verbinder.schaltbox_leitung",
-   "werkstoff": "PA_HV",
-   "art_quelle": "cad",
-   "volumen_mm3": 3253.009,
-   "masse_kg": 0.004123,
-   "masse_quelle": "Akte/Stückliste",
-   "huellquader": {
-    "min": [
-     1652.57,
-     621.943,
-     167.72
-    ],
-    "max": [
-     1739.574,
-     666.322,
-     204.527
-    ]
-   },
-   "schwerpunkt": [
-    1701.046,
-    642.04,
-    189.034
    ],
    "in_schaltbox": true,
    "auswahl": "huellquader_schneidet_schaltbox"
@@ -1537,6 +1537,192 @@
     1750.0,
     874.75,
     225.0
+   ],
+   "in_schaltbox": true,
+   "auswahl": "huellquader_schneidet_schaltbox"
+  },
+  {
+   "id": "440.2/Wanddurchfuehrung_0_0/1",
+   "name": "Wanddurchfuehrung_0_0",
+   "bt": "BT-440",
+   "pos": "440.2",
+   "generator": "verbinder.stromschiene",
+   "werkstoff": "PA_HV",
+   "art_quelle": "cad",
+   "volumen_mm3": 6486.0,
+   "masse_kg": 0.008756,
+   "masse_quelle": "CAD-Volumen",
+   "huellquader": {
+    "min": [
+     1564.0,
+     640.5,
+     168.75
+    ],
+    "max": [
+     1587.0,
+     678.0,
+     184.25
+    ]
+   },
+   "schwerpunkt": [
+    1575.5,
+    659.25,
+    176.5
+   ],
+   "in_schaltbox": true,
+   "auswahl": "huellquader_schneidet_schaltbox"
+  },
+  {
+   "id": "440.2/Wanddurchfuehrung_0_1/1",
+   "name": "Wanddurchfuehrung_0_1",
+   "bt": "BT-440",
+   "pos": "440.2",
+   "generator": "verbinder.stromschiene",
+   "werkstoff": "PA_HV",
+   "art_quelle": "cad",
+   "volumen_mm3": 6486.0,
+   "masse_kg": 0.008756,
+   "masse_quelle": "CAD-Volumen",
+   "huellquader": {
+    "min": [
+     1564.0,
+     675.5,
+     168.75
+    ],
+    "max": [
+     1587.0,
+     713.0,
+     184.25
+    ]
+   },
+   "schwerpunkt": [
+    1575.5,
+    694.25,
+    176.5
+   ],
+   "in_schaltbox": true,
+   "auswahl": "huellquader_schneidet_schaltbox"
+  },
+  {
+   "id": "440.2/Wanddurchfuehrung_0_2/1",
+   "name": "Wanddurchfuehrung_0_2",
+   "bt": "BT-440",
+   "pos": "440.2",
+   "generator": "verbinder.stromschiene",
+   "werkstoff": "PA_HV",
+   "art_quelle": "cad",
+   "volumen_mm3": 11279.961,
+   "masse_kg": 0.015228,
+   "masse_quelle": "CAD-Volumen",
+   "huellquader": {
+    "min": [
+     1558.0,
+     528.956,
+     115.625
+    ],
+    "max": [
+     1581.0,
+     589.55,
+     142.77
+    ]
+   },
+   "schwerpunkt": [
+    1569.5,
+    559.253,
+    129.197
+   ],
+   "in_schaltbox": true,
+   "auswahl": "huellquader_schneidet_schaltbox"
+  },
+  {
+   "id": "440.2/Wanddurchfuehrung_0_3/1",
+   "name": "Wanddurchfuehrung_0_3",
+   "bt": "BT-440",
+   "pos": "440.2",
+   "generator": "verbinder.stromschiene",
+   "werkstoff": "PA_HV",
+   "art_quelle": "cad",
+   "volumen_mm3": 8596.606,
+   "masse_kg": 0.011605,
+   "masse_quelle": "CAD-Volumen",
+   "huellquader": {
+    "min": [
+     1558.0,
+     610.58,
+     153.25
+    ],
+    "max": [
+     1581.0,
+     641.96,
+     190.164
+    ]
+   },
+   "schwerpunkt": [
+    1569.5,
+    626.27,
+    171.707
+   ],
+   "in_schaltbox": true,
+   "auswahl": "huellquader_schneidet_schaltbox"
+  },
+  {
+   "id": "440.2/Wanddurchfuehrung_1_0/1",
+   "name": "Wanddurchfuehrung_1_0",
+   "bt": "BT-440",
+   "pos": "440.2",
+   "generator": "verbinder.stromschiene",
+   "werkstoff": "PA_HV",
+   "art_quelle": "cad",
+   "volumen_mm3": 13284.149,
+   "masse_kg": 0.017934,
+   "masse_quelle": "CAD-Volumen",
+   "huellquader": {
+    "min": [
+     1986.0,
+     642.296,
+     140.238
+    ],
+    "max": [
+     2009.0,
+     662.009,
+     222.786
+    ]
+   },
+   "schwerpunkt": [
+    1997.5,
+    652.152,
+    181.512
+   ],
+   "in_schaltbox": true,
+   "auswahl": "huellquader_schneidet_schaltbox"
+  },
+  {
+   "id": "440.2/Wanddurchfuehrung_2_0/1",
+   "name": "Wanddurchfuehrung_2_0",
+   "bt": "BT-440",
+   "pos": "440.2",
+   "generator": "verbinder.stromschiene",
+   "werkstoff": "PA_HV",
+   "art_quelle": "cad",
+   "volumen_mm3": 17027.928,
+   "masse_kg": 0.022988,
+   "masse_quelle": "CAD-Volumen",
+   "huellquader": {
+    "min": [
+     1557.25,
+     531.75,
+     120.719
+    ],
+    "max": [
+     1586.654,
+     554.75,
+     220.706
+    ]
+   },
+   "schwerpunkt": [
+    1571.952,
+    543.25,
+    170.713
    ],
    "in_schaltbox": true,
    "auswahl": "huellquader_schneidet_schaltbox"
@@ -4518,77 +4704,15 @@
    "auswahl": "huellquader_schneidet_schaltbox"
   },
   {
-   "id": "590.2/Kabelschuh_HV_Zweig_5_Schmelzsicherung.b__HV40.plus_A_Schmelzsicherung/1",
-   "name": "Kabelschuh_HV_Zweig_5_Schmelzsicherung.b__HV40.plus_A_Schmelzsicherung",
+   "id": "590.2/Kabelschuh_HV_Zweig_1_Pyrosicherung.b__Vorladeschuetz.a_OFFEN_A_Pyrosicherung/1",
+   "name": "Kabelschuh_HV_Zweig_1_Pyrosicherung.b__Vorladeschuetz.a_OFFEN_A_Pyrosicherung",
    "bt": "BT-590",
    "pos": "590.2",
    "generator": "normteile.kabelschuh",
    "werkstoff": "Cu",
    "art_quelle": "cad",
-   "volumen_mm3": 2987.306,
-   "masse_kg": 0.026766,
-   "masse_quelle": "CAD-Volumen",
-   "huellquader": {
-    "min": [
-     1924.5,
-     663.75,
-     131.0
-    ],
-    "max": [
-     1938.0,
-     688.75,
-     177.0
-    ]
-   },
-   "schwerpunkt": [
-    1929.963,
-    671.558,
-    157.208
-   ],
-   "in_schaltbox": true,
-   "auswahl": "huellquader_schneidet_schaltbox"
-  },
-  {
-   "id": "590.2/Kabelschuh_HV_Zweig_5_Schmelzsicherung.b__HV40.plus_B_HV40/1",
-   "name": "Kabelschuh_HV_Zweig_5_Schmelzsicherung.b__HV40.plus_B_HV40",
-   "bt": "BT-590",
-   "pos": "590.2",
-   "generator": "normteile.kabelschuh",
-   "werkstoff": "Cu",
-   "art_quelle": "cad",
-   "volumen_mm3": 2519.306,
-   "masse_kg": 0.022573,
-   "masse_quelle": "CAD-Volumen",
-   "huellquader": {
-    "min": [
-     1555.0,
-     593.3,
-     133.5
-    ],
-    "max": [
-     1568.5,
-     609.3,
-     179.5
-    ]
-   },
-   "schwerpunkt": [
-    1561.293,
-    601.3,
-    162.161
-   ],
-   "in_schaltbox": true,
-   "auswahl": "huellquader_schneidet_schaltbox"
-  },
-  {
-   "id": "590.2/Kabelschuh_HV_Zweig_1_Pyrosicherung.b__Vorladeschuetz.a_A_Pyrosicherung/1",
-   "name": "Kabelschuh_HV_Zweig_1_Pyrosicherung.b__Vorladeschuetz.a_A_Pyrosicherung",
-   "bt": "BT-590",
-   "pos": "590.2",
-   "generator": "normteile.kabelschuh",
-   "werkstoff": "Cu",
-   "art_quelle": "cad",
-   "volumen_mm3": 2659.82,
-   "masse_kg": 0.023832,
+   "volumen_mm3": 2139.82,
+   "masse_kg": 0.019173,
    "masse_quelle": "CAD-Volumen",
    "huellquader": {
     "min": [
@@ -4598,45 +4722,169 @@
     ],
     "max": [
      1722.5,
-     605.25,
-     179.0
+     619.25,
+     155.0
     ]
    },
    "schwerpunkt": [
-    1720.011,
-    594.596,
-    155.376
+    1719.649,
+    597.904,
+    147.788
    ],
    "in_schaltbox": true,
    "auswahl": "huellquader_schneidet_schaltbox"
   },
   {
-   "id": "590.2/Kabelschuh_HV_Zweig_1_Pyrosicherung.b__Vorladeschuetz.a_B_Vorladeschuetz/1",
-   "name": "Kabelschuh_HV_Zweig_1_Pyrosicherung.b__Vorladeschuetz.a_B_Vorladeschuetz",
+   "id": "590.2/Kabelschuh_HV_Zweig_1_Pyrosicherung.b__Vorladeschuetz.a_OFFEN_B_Vorladeschuetz/1",
+   "name": "Kabelschuh_HV_Zweig_1_Pyrosicherung.b__Vorladeschuetz.a_OFFEN_B_Vorladeschuetz",
    "bt": "BT-590",
    "pos": "590.2",
    "generator": "normteile.kabelschuh",
    "werkstoff": "Cu",
    "art_quelle": "cad",
-   "volumen_mm3": 2707.82,
-   "masse_kg": 0.024262,
+   "volumen_mm3": 1875.82,
+   "masse_kg": 0.016807,
    "masse_quelle": "CAD-Volumen",
    "huellquader": {
     "min": [
-     1901.125,
+     1917.125,
      644.05,
      139.0
     ],
     "max": [
-     1933.125,
+     1963.125,
      655.55,
-     185.0
+     155.0
     ]
    },
    "schwerpunkt": [
-    1911.661,
-    647.786,
-    161.422
+    1943.726,
+    648.999,
+    147.0
+   ],
+   "in_schaltbox": true,
+   "auswahl": "huellquader_schneidet_schaltbox"
+  },
+  {
+   "id": "590.2/Kabelschuh_HV_Zweig_2_Vorladeschuetz.b__Vorladewiderstand.a_OFFEN_A_Vorladeschuetz/1",
+   "name": "Kabelschuh_HV_Zweig_2_Vorladeschuetz.b__Vorladewiderstand.a_OFFEN_A_Vorladeschuetz",
+   "bt": "BT-590",
+   "pos": "590.2",
+   "generator": "normteile.kabelschuh",
+   "werkstoff": "Cu",
+   "art_quelle": "cad",
+   "volumen_mm3": 2187.82,
+   "masse_kg": 0.019603,
+   "masse_quelle": "CAD-Volumen",
+   "huellquader": {
+    "min": [
+     1846.875,
+     644.05,
+     139.0
+    ],
+    "max": [
+     1892.875,
+     655.55,
+     161.0
+    ]
+   },
+   "schwerpunkt": [
+    1868.213,
+    648.436,
+    153.858
+   ],
+   "in_schaltbox": true,
+   "auswahl": "huellquader_schneidet_schaltbox"
+  },
+  {
+   "id": "590.2/Kabelschuh_HV_Zweig_2_Vorladeschuetz.b__Vorladewiderstand.a_OFFEN_B_Vorladewiderstand/1",
+   "name": "Kabelschuh_HV_Zweig_2_Vorladeschuetz.b__Vorladewiderstand.a_OFFEN_B_Vorladewiderstand",
+   "bt": "BT-590",
+   "pos": "590.2",
+   "generator": "normteile.kabelschuh",
+   "werkstoff": "Cu",
+   "art_quelle": "cad",
+   "volumen_mm3": 2187.82,
+   "masse_kg": 0.019603,
+   "masse_quelle": "CAD-Volumen",
+   "huellquader": {
+    "min": [
+     1747.515,
+     654.23,
+     121.72
+    ],
+    "max": [
+     1793.515,
+     665.73,
+     143.72
+    ]
+   },
+   "schwerpunkt": [
+    1772.177,
+    658.616,
+    136.578
+   ],
+   "in_schaltbox": true,
+   "auswahl": "huellquader_schneidet_schaltbox"
+  },
+  {
+   "id": "590.2/Kabelschuh_HV_Zweig_3_Vorladewiderstand.b__Abgriff_plus_OFFEN_A_Vorladewiderstand/1",
+   "name": "Kabelschuh_HV_Zweig_3_Vorladewiderstand.b__Abgriff_plus_OFFEN_A_Vorladewiderstand",
+   "bt": "BT-590",
+   "pos": "590.2",
+   "generator": "normteile.kabelschuh",
+   "werkstoff": "Cu",
+   "art_quelle": "cad",
+   "volumen_mm3": 1875.82,
+   "masse_kg": 0.016807,
+   "masse_quelle": "CAD-Volumen",
+   "huellquader": {
+    "min": [
+     1696.485,
+     654.23,
+     121.72
+    ],
+    "max": [
+     1742.485,
+     665.73,
+     137.72
+    ]
+   },
+   "schwerpunkt": [
+    1715.884,
+    659.179,
+    129.72
+   ],
+   "in_schaltbox": true,
+   "auswahl": "huellquader_schneidet_schaltbox"
+  },
+  {
+   "id": "590.2/Kabelschuh_HV_Zweig_3_Vorladewiderstand.b__Abgriff_plus_OFFEN_B_Abgriff_plus/1",
+   "name": "Kabelschuh_HV_Zweig_3_Vorladewiderstand.b__Abgriff_plus_OFFEN_B_Abgriff_plus",
+   "bt": "BT-590",
+   "pos": "590.2",
+   "generator": "normteile.kabelschuh",
+   "werkstoff": "Cu",
+   "art_quelle": "cad",
+   "volumen_mm3": 1920.62,
+   "masse_kg": 0.017209,
+   "masse_quelle": "CAD-Volumen",
+   "huellquader": {
+    "min": [
+     1612.75,
+     651.25,
+     178.0
+    ],
+    "max": [
+     1661.75,
+     667.25,
+     186.3
+    ]
+   },
+   "schwerpunkt": [
+    1641.167,
+    659.25,
+    180.945
    ],
    "in_schaltbox": true,
    "auswahl": "huellquader_schneidet_schaltbox"
@@ -4649,25 +4897,25 @@
    "generator": "normteile.kabelschuh",
    "werkstoff": "Cu",
    "art_quelle": "cad",
-   "volumen_mm3": 3073.306,
-   "masse_kg": 0.027537,
+   "volumen_mm3": 2923.306,
+   "masse_kg": 0.026193,
    "masse_quelle": "CAD-Volumen",
    "huellquader": {
     "min": [
      1612.75,
-     651.25,
-     178.0
+     621.25,
+     180.0
     ],
     "max": [
-     1661.75,
-     676.25,
-     188.3
+     1637.75,
+     667.25,
+     190.3
     ]
    },
    "schwerpunkt": [
-    1640.741,
-    668.155,
-    181.476
+    1629.881,
+    641.016,
+    183.603
    ],
    "in_schaltbox": true,
    "auswahl": "huellquader_schneidet_schaltbox"
@@ -4686,19 +4934,81 @@
    "huellquader": {
     "min": [
      1792.0,
-     672.75,
-     122.0
+     642.75,
+     131.0
     ],
     "max": [
      1805.5,
-     718.75,
-     147.0
+     688.75,
+     156.0
     ]
    },
    "schwerpunkt": [
     1800.037,
+    662.542,
+    148.192
+   ],
+   "in_schaltbox": true,
+   "auswahl": "huellquader_schneidet_schaltbox"
+  },
+  {
+   "id": "590.2/Kabelschuh_HV_Zweig_5_Schmelzsicherung.b__HV40.plus_OFFEN_A_Schmelzsicherung/1",
+   "name": "Kabelschuh_HV_Zweig_5_Schmelzsicherung.b__HV40.plus_OFFEN_A_Schmelzsicherung",
+   "bt": "BT-590",
+   "pos": "590.2",
+   "generator": "normteile.kabelschuh",
+   "werkstoff": "Cu",
+   "art_quelle": "cad",
+   "volumen_mm3": 2987.306,
+   "masse_kg": 0.026766,
+   "masse_quelle": "CAD-Volumen",
+   "huellquader": {
+    "min": [
+     1924.5,
+     672.75,
+     131.0
+    ],
+    "max": [
+     1938.0,
+     718.75,
+     156.0
+    ]
+   },
+   "schwerpunkt": [
+    1929.963,
     698.958,
-    129.808
+    148.192
+   ],
+   "in_schaltbox": true,
+   "auswahl": "huellquader_schneidet_schaltbox"
+  },
+  {
+   "id": "590.2/Kabelschuh_HV_Zweig_5_Schmelzsicherung.b__HV40.plus_OFFEN_B_HV40/1",
+   "name": "Kabelschuh_HV_Zweig_5_Schmelzsicherung.b__HV40.plus_OFFEN_B_HV40",
+   "bt": "BT-590",
+   "pos": "590.2",
+   "generator": "normteile.kabelschuh",
+   "werkstoff": "Cu",
+   "art_quelle": "cad",
+   "volumen_mm3": 2987.306,
+   "masse_kg": 0.026766,
+   "masse_quelle": "CAD-Volumen",
+   "huellquader": {
+    "min": [
+     1555.0,
+     563.3,
+     124.5
+    ],
+    "max": [
+     1568.5,
+     609.3,
+     149.5
+    ]
+   },
+   "schwerpunkt": [
+    1560.463,
+    583.092,
+    132.308
    ],
    "in_schaltbox": true,
    "auswahl": "huellquader_schneidet_schaltbox"
@@ -4711,25 +5021,25 @@
    "generator": "normteile.kabelschuh",
    "werkstoff": "Cu",
    "art_quelle": "cad",
-   "volumen_mm3": 2923.306,
-   "masse_kg": 0.026193,
+   "volumen_mm3": 2455.306,
+   "masse_kg": 0.022,
    "masse_quelle": "CAD-Volumen",
    "huellquader": {
     "min": [
-     1588.359,
-     672.33,
+     1619.25,
+     686.25,
      178.0
     ],
     "max": [
-     1638.564,
-     711.928,
+     1635.25,
+     732.25,
      188.3
     ]
    },
    "schwerpunkt": [
-    1607.9,
-    687.813,
-    181.603
+    1627.25,
+    715.007,
+    182.099
    ],
    "in_schaltbox": true,
    "auswahl": "huellquader_schneidet_schaltbox"
@@ -4761,130 +5071,6 @@
     1561.293,
     621.6,
     162.161
-   ],
-   "in_schaltbox": true,
-   "auswahl": "huellquader_schneidet_schaltbox"
-  },
-  {
-   "id": "590.2/Kabelschuh_HV_Zweig_2_Vorladeschuetz.b__Vorladewiderstand.a_A_Vorladeschuetz/1",
-   "name": "Kabelschuh_HV_Zweig_2_Vorladeschuetz.b__Vorladewiderstand.a_A_Vorladeschuetz",
-   "bt": "BT-590",
-   "pos": "590.2",
-   "generator": "normteile.kabelschuh",
-   "werkstoff": "Cu",
-   "art_quelle": "cad",
-   "volumen_mm3": 2707.82,
-   "masse_kg": 0.024262,
-   "masse_quelle": "CAD-Volumen",
-   "huellquader": {
-    "min": [
-     1841.034,
-     644.05,
-     124.373
-    ],
-    "max": [
-     1896.189,
-     655.55,
-     165.385
-    ]
-   },
-   "schwerpunkt": [
-    1865.156,
-    647.786,
-    147.678
-   ],
-   "in_schaltbox": true,
-   "auswahl": "huellquader_schneidet_schaltbox"
-  },
-  {
-   "id": "590.2/Kabelschuh_HV_Zweig_2_Vorladeschuetz.b__Vorladewiderstand.a_B_Vorladewiderstand/1",
-   "name": "Kabelschuh_HV_Zweig_2_Vorladeschuetz.b__Vorladewiderstand.a_B_Vorladewiderstand",
-   "bt": "BT-590",
-   "pos": "590.2",
-   "generator": "normteile.kabelschuh",
-   "werkstoff": "Cu",
-   "art_quelle": "cad",
-   "volumen_mm3": 1875.82,
-   "masse_kg": 0.016807,
-   "masse_quelle": "CAD-Volumen",
-   "huellquader": {
-    "min": [
-     1747.515,
-     654.23,
-     121.72
-    ],
-    "max": [
-     1763.515,
-     665.73,
-     167.72
-    ]
-   },
-   "schwerpunkt": [
-    1755.515,
-    659.179,
-    148.321
-   ],
-   "in_schaltbox": true,
-   "auswahl": "huellquader_schneidet_schaltbox"
-  },
-  {
-   "id": "590.2/Kabelschuh_HV_Zweig_3_Vorladewiderstand.b__Abgriff_plus_A_Vorladewiderstand/1",
-   "name": "Kabelschuh_HV_Zweig_3_Vorladewiderstand.b__Abgriff_plus_A_Vorladewiderstand",
-   "bt": "BT-590",
-   "pos": "590.2",
-   "generator": "normteile.kabelschuh",
-   "werkstoff": "Cu",
-   "art_quelle": "cad",
-   "volumen_mm3": 1875.82,
-   "masse_kg": 0.016807,
-   "masse_quelle": "CAD-Volumen",
-   "huellquader": {
-    "min": [
-     1726.485,
-     654.23,
-     121.72
-    ],
-    "max": [
-     1742.485,
-     665.73,
-     167.72
-    ]
-   },
-   "schwerpunkt": [
-    1734.485,
-    659.179,
-    148.321
-   ],
-   "in_schaltbox": true,
-   "auswahl": "huellquader_schneidet_schaltbox"
-  },
-  {
-   "id": "590.2/Kabelschuh_HV_Zweig_3_Vorladewiderstand.b__Abgriff_plus_B_Abgriff_plus/1",
-   "name": "Kabelschuh_HV_Zweig_3_Vorladewiderstand.b__Abgriff_plus_B_Abgriff_plus",
-   "bt": "BT-590",
-   "pos": "590.2",
-   "generator": "normteile.kabelschuh",
-   "werkstoff": "Cu",
-   "art_quelle": "cad",
-   "volumen_mm3": 2136.62,
-   "masse_kg": 0.019144,
-   "masse_quelle": "CAD-Volumen",
-   "huellquader": {
-    "min": [
-     1609.436,
-     636.623,
-     180.0
-    ],
-    "max": [
-     1657.52,
-     674.806,
-     188.3
-    ]
-   },
-   "schwerpunkt": [
-    1637.322,
-    652.271,
-    182.748
    ],
    "in_schaltbox": true,
    "auswahl": "huellquader_schneidet_schaltbox"
@@ -5014,125 +5200,187 @@
    "auswahl": "huellquader_schneidet_schaltbox"
   },
   {
-   "id": "590.4/Schrumpfschlauch_HV_Zweig_5_Schmelzsicherung.b__HV40.plus_A_Schmelzsicherung/1",
-   "name": "Schrumpfschlauch_HV_Zweig_5_Schmelzsicherung.b__HV40.plus_A_Schmelzsicherung",
+   "id": "590.4/Schrumpfschlauch_HV_Zweig_1_Pyrosicherung.b__Vorladeschuetz.a_OFFEN_A_Pyrosicherung/1",
+   "name": "Schrumpfschlauch_HV_Zweig_1_Pyrosicherung.b__Vorladeschuetz.a_OFFEN_A_Pyrosicherung",
    "bt": "BT-590",
    "pos": "590.4",
    "generator": "normteile.schrumpfschlauch",
    "werkstoff": "Kunststoff",
    "art_quelle": "cad",
-   "volumen_mm3": 452.748,
-   "masse_kg": 0.000543,
-   "masse_quelle": "CAD-Volumen",
-   "huellquader": {
-    "min": [
-     1927.286,
-     663.25,
-     167.0
-    ],
-    "max": [
-     1938.5,
-     674.25,
-     198.446
-    ]
-   },
-   "schwerpunkt": [
-    1933.629,
-    668.865,
-    181.938
-   ],
-   "in_schaltbox": true,
-   "auswahl": "huellquader_schneidet_schaltbox"
-  },
-  {
-   "id": "590.4/Schrumpfschlauch_HV_Zweig_5_Schmelzsicherung.b__HV40.plus_B_HV40/1",
-   "name": "Schrumpfschlauch_HV_Zweig_5_Schmelzsicherung.b__HV40.plus_B_HV40",
-   "bt": "BT-590",
-   "pos": "590.4",
-   "generator": "normteile.schrumpfschlauch",
-   "werkstoff": "Kunststoff",
-   "art_quelle": "cad",
-   "volumen_mm3": 484.676,
-   "masse_kg": 0.000582,
-   "masse_quelle": "CAD-Volumen",
-   "huellquader": {
-    "min": [
-     1558.0,
-     595.8,
-     169.5
-    ],
-    "max": [
-     1569.929,
-     606.8,
-     201.013
-    ]
-   },
-   "schwerpunkt": [
-    1562.645,
-    601.144,
-    185.248
-   ],
-   "in_schaltbox": true,
-   "auswahl": "huellquader_schneidet_schaltbox"
-  },
-  {
-   "id": "590.4/Schrumpfschlauch_HV_Zweig_1_Pyrosicherung.b__Vorladeschuetz.a_A_Pyrosicherung/1",
-   "name": "Schrumpfschlauch_HV_Zweig_1_Pyrosicherung.b__Vorladeschuetz.a_A_Pyrosicherung",
-   "bt": "BT-590",
-   "pos": "590.4",
-   "generator": "normteile.schrumpfschlauch",
-   "werkstoff": "Kunststoff",
-   "art_quelle": "cad",
-   "volumen_mm3": 341.608,
-   "masse_kg": 0.00041,
+   "volumen_mm3": 372.871,
+   "masse_kg": 0.000447,
    "masse_quelle": "CAD-Volumen",
    "huellquader": {
     "min": [
      1713.5,
-     596.75,
-     169.0
+     609.25,
+     145.281
     ],
     "max": [
      1722.5,
-     605.75,
-     200.174
+     641.292,
+     156.511
     ]
    },
    "schwerpunkt": [
-    1717.738,
-    601.179,
-    183.252
+    1718.0,
+    624.644,
+    150.48
    ],
    "in_schaltbox": true,
    "auswahl": "huellquader_schneidet_schaltbox"
   },
   {
-   "id": "590.4/Schrumpfschlauch_HV_Zweig_1_Pyrosicherung.b__Vorladeschuetz.a_B_Vorladeschuetz/1",
-   "name": "Schrumpfschlauch_HV_Zweig_1_Pyrosicherung.b__Vorladeschuetz.a_B_Vorladeschuetz",
+   "id": "590.4/Schrumpfschlauch_HV_Zweig_1_Pyrosicherung.b__Vorladeschuetz.a_OFFEN_B_Vorladeschuetz/1",
+   "name": "Schrumpfschlauch_HV_Zweig_1_Pyrosicherung.b__Vorladeschuetz.a_OFFEN_B_Vorladeschuetz",
    "bt": "BT-590",
    "pos": "590.4",
    "generator": "normteile.schrumpfschlauch",
    "werkstoff": "Kunststoff",
    "art_quelle": "cad",
-   "volumen_mm3": 402.816,
-   "masse_kg": 0.000483,
+   "volumen_mm3": 337.721,
+   "masse_kg": 0.000405,
    "masse_quelle": "CAD-Volumen",
    "huellquader": {
     "min": [
-     1899.076,
+     1953.125,
      647.05,
-     175.0
+     142.5
     ],
     "max": [
-     1910.648,
+     1983.125,
      656.05,
-     207.023
+     151.5
     ]
    },
    "schwerpunkt": [
-    1905.707,
-    651.706,
-    191.235
+    1967.195,
+    651.55,
+    147.0
+   ],
+   "in_schaltbox": true,
+   "auswahl": "huellquader_schneidet_schaltbox"
+  },
+  {
+   "id": "590.4/Schrumpfschlauch_HV_Zweig_2_Vorladeschuetz.b__Vorladewiderstand.a_OFFEN_A_Vorladeschuetz/1",
+   "name": "Schrumpfschlauch_HV_Zweig_2_Vorladeschuetz.b__Vorladewiderstand.a_OFFEN_A_Vorladeschuetz",
+   "bt": "BT-590",
+   "pos": "590.4",
+   "generator": "normteile.schrumpfschlauch",
+   "werkstoff": "Kunststoff",
+   "art_quelle": "cad",
+   "volumen_mm3": 337.721,
+   "masse_kg": 0.000405,
+   "masse_quelle": "CAD-Volumen",
+   "huellquader": {
+    "min": [
+     1826.875,
+     647.05,
+     152.5
+    ],
+    "max": [
+     1856.875,
+     656.05,
+     161.5
+    ]
+   },
+   "schwerpunkt": [
+    1842.805,
+    651.55,
+    157.0
+   ],
+   "in_schaltbox": true,
+   "auswahl": "huellquader_schneidet_schaltbox"
+  },
+  {
+   "id": "590.4/Schrumpfschlauch_HV_Zweig_2_Vorladeschuetz.b__Vorladewiderstand.a_OFFEN_B_Vorladewiderstand/1",
+   "name": "Schrumpfschlauch_HV_Zweig_2_Vorladeschuetz.b__Vorladewiderstand.a_OFFEN_B_Vorladewiderstand",
+   "bt": "BT-590",
+   "pos": "590.4",
+   "generator": "normteile.schrumpfschlauch",
+   "werkstoff": "Kunststoff",
+   "art_quelle": "cad",
+   "volumen_mm3": 337.721,
+   "masse_kg": 0.000405,
+   "masse_quelle": "CAD-Volumen",
+   "huellquader": {
+    "min": [
+     1783.515,
+     657.23,
+     135.22
+    ],
+    "max": [
+     1813.515,
+     666.23,
+     144.22
+    ]
+   },
+   "schwerpunkt": [
+    1797.585,
+    661.73,
+    139.72
+   ],
+   "in_schaltbox": true,
+   "auswahl": "huellquader_schneidet_schaltbox"
+  },
+  {
+   "id": "590.4/Schrumpfschlauch_HV_Zweig_3_Vorladewiderstand.b__Abgriff_plus_OFFEN_A_Vorladewiderstand/1",
+   "name": "Schrumpfschlauch_HV_Zweig_3_Vorladewiderstand.b__Abgriff_plus_OFFEN_A_Vorladewiderstand",
+   "bt": "BT-590",
+   "pos": "590.4",
+   "generator": "normteile.schrumpfschlauch",
+   "werkstoff": "Kunststoff",
+   "art_quelle": "cad",
+   "volumen_mm3": 818.629,
+   "masse_kg": 0.000982,
+   "masse_quelle": "CAD-Volumen",
+   "huellquader": {
+    "min": [
+     1676.485,
+     657.23,
+     125.22
+    ],
+    "max": [
+     1706.485,
+     666.23,
+     135.662
+    ]
+   },
+   "schwerpunkt": [
+    1688.109,
+    661.737,
+    129.571
+   ],
+   "in_schaltbox": true,
+   "auswahl": "huellquader_schneidet_schaltbox"
+  },
+  {
+   "id": "590.4/Schrumpfschlauch_HV_Zweig_3_Vorladewiderstand.b__Abgriff_plus_OFFEN_B_Abgriff_plus/1",
+   "name": "Schrumpfschlauch_HV_Zweig_3_Vorladewiderstand.b__Abgriff_plus_OFFEN_B_Abgriff_plus",
+   "bt": "BT-590",
+   "pos": "590.4",
+   "generator": "normteile.schrumpfschlauch",
+   "werkstoff": "Kunststoff",
+   "art_quelle": "cad",
+   "volumen_mm3": 818.642,
+   "masse_kg": 0.000982,
+   "masse_quelle": "CAD-Volumen",
+   "huellquader": {
+    "min": [
+     1651.75,
+     654.75,
+     176.367
+    ],
+    "max": [
+     1681.75,
+     663.75,
+     186.8
+    ]
+   },
+   "schwerpunkt": [
+    1670.126,
+    659.243,
+    182.449
    ],
    "in_schaltbox": true,
    "auswahl": "huellquader_schneidet_schaltbox"
@@ -5145,25 +5393,25 @@
    "generator": "normteile.schrumpfschlauch",
    "werkstoff": "Kunststoff",
    "art_quelle": "cad",
-   "volumen_mm3": 431.969,
-   "masse_kg": 0.000518,
+   "volumen_mm3": 432.165,
+   "masse_kg": 0.000519,
    "masse_quelle": "CAD-Volumen",
    "huellquader": {
     "min": [
-     1651.75,
-     665.75,
-     177.8
+     1627.25,
+     599.907,
+     179.8
     ],
     "max": [
-     1681.75,
-     676.75,
-     188.8
+     1638.25,
+     631.25,
+     190.8
     ]
    },
    "schwerpunkt": [
-    1666.023,
-    671.25,
-    183.3
+    1632.455,
+    616.959,
+    185.362
    ],
    "in_schaltbox": true,
    "auswahl": "huellquader_schneidet_schaltbox"
@@ -5176,25 +5424,87 @@
    "generator": "normteile.schrumpfschlauch",
    "werkstoff": "Kunststoff",
    "art_quelle": "cad",
-   "volumen_mm3": 574.666,
-   "masse_kg": 0.00069,
+   "volumen_mm3": 431.969,
+   "masse_kg": 0.000518,
    "masse_quelle": "CAD-Volumen",
    "huellquader": {
     "min": [
      1791.5,
-     708.75,
-     119.375
+     622.75,
+     145.5
     ],
     "max": [
      1802.5,
-     741.389,
-     134.93
+     652.75,
+     156.5
     ]
    },
    "schwerpunkt": [
     1797.0,
-    726.08,
-    125.882
+    638.477,
+    151.0
+   ],
+   "in_schaltbox": true,
+   "auswahl": "huellquader_schneidet_schaltbox"
+  },
+  {
+   "id": "590.4/Schrumpfschlauch_HV_Zweig_5_Schmelzsicherung.b__HV40.plus_OFFEN_A_Schmelzsicherung/1",
+   "name": "Schrumpfschlauch_HV_Zweig_5_Schmelzsicherung.b__HV40.plus_OFFEN_A_Schmelzsicherung",
+   "bt": "BT-590",
+   "pos": "590.4",
+   "generator": "normteile.schrumpfschlauch",
+   "werkstoff": "Kunststoff",
+   "art_quelle": "cad",
+   "volumen_mm3": 438.844,
+   "masse_kg": 0.000527,
+   "masse_quelle": "CAD-Volumen",
+   "huellquader": {
+    "min": [
+     1927.5,
+     708.75,
+     145.5
+    ],
+    "max": [
+     1938.5,
+     740.139,
+     156.5
+    ]
+   },
+   "schwerpunkt": [
+    1933.45,
+    723.268,
+    150.905
+   ],
+   "in_schaltbox": true,
+   "auswahl": "huellquader_schneidet_schaltbox"
+  },
+  {
+   "id": "590.4/Schrumpfschlauch_HV_Zweig_5_Schmelzsicherung.b__HV40.plus_OFFEN_B_HV40/1",
+   "name": "Schrumpfschlauch_HV_Zweig_5_Schmelzsicherung.b__HV40.plus_OFFEN_B_HV40",
+   "bt": "BT-590",
+   "pos": "590.4",
+   "generator": "normteile.schrumpfschlauch",
+   "werkstoff": "Kunststoff",
+   "art_quelle": "cad",
+   "volumen_mm3": 441.06,
+   "masse_kg": 0.000529,
+   "masse_quelle": "CAD-Volumen",
+   "huellquader": {
+    "min": [
+     1558.0,
+     541.9,
+     124.0
+    ],
+    "max": [
+     1569.0,
+     573.3,
+     135.0
+    ]
+   },
+   "schwerpunkt": [
+    1563.5,
+    558.712,
+    129.004
    ],
    "in_schaltbox": true,
    "auswahl": "huellquader_schneidet_schaltbox"
@@ -5207,25 +5517,25 @@
    "generator": "normteile.schrumpfschlauch",
    "werkstoff": "Kunststoff",
    "art_quelle": "cad",
-   "volumen_mm3": 818.139,
-   "masse_kg": 0.000982,
+   "volumen_mm3": 1376.836,
+   "masse_kg": 0.001652,
    "masse_quelle": "CAD-Volumen",
    "huellquader": {
     "min": [
-     1574.571,
-     656.217,
+     1618.45,
+     722.035,
      177.8
     ],
     "max": [
-     1602.855,
-     686.825,
+     1632.75,
+     752.25,
      188.8
     ]
    },
    "schwerpunkt": [
-    1584.939,
-    670.452,
-    183.527
+    1627.415,
+    741.034,
+    183.31
    ],
    "in_schaltbox": true,
    "auswahl": "huellquader_schneidet_schaltbox"
@@ -5238,8 +5548,8 @@
    "generator": "normteile.schrumpfschlauch",
    "werkstoff": "Kunststoff",
    "art_quelle": "cad",
-   "volumen_mm3": 1317.855,
-   "masse_kg": 0.001581,
+   "volumen_mm3": 1320.651,
+   "masse_kg": 0.001585,
    "masse_quelle": "CAD-Volumen",
    "huellquader": {
     "min": [
@@ -5248,139 +5558,15 @@
      169.5
     ],
     "max": [
-     1569.486,
-     628.13,
+     1569.658,
+     628.272,
      199.5
     ]
    },
    "schwerpunkt": [
-    1563.403,
-    621.416,
-    188.395
-   ],
-   "in_schaltbox": true,
-   "auswahl": "huellquader_schneidet_schaltbox"
-  },
-  {
-   "id": "590.4/Schrumpfschlauch_HV_Zweig_2_Vorladeschuetz.b__Vorladewiderstand.a_A_Vorladeschuetz/1",
-   "name": "Schrumpfschlauch_HV_Zweig_2_Vorladeschuetz.b__Vorladewiderstand.a_A_Vorladeschuetz",
-   "bt": "BT-590",
-   "pos": "590.4",
-   "generator": "normteile.schrumpfschlauch",
-   "werkstoff": "Kunststoff",
-   "art_quelle": "cad",
-   "volumen_mm3": 337.707,
-   "masse_kg": 0.000405,
-   "masse_quelle": "CAD-Volumen",
-   "huellquader": {
-    "min": [
-     1827.246,
-     647.05,
-     149.475
-    ],
-    "max": [
-     1854.116,
-     656.05,
-     176.345
-    ]
-   },
-   "schwerpunkt": [
-    1840.985,
-    651.55,
-    162.604
-   ],
-   "in_schaltbox": true,
-   "auswahl": "huellquader_schneidet_schaltbox"
-  },
-  {
-   "id": "590.4/Schrumpfschlauch_HV_Zweig_2_Vorladeschuetz.b__Vorladewiderstand.a_B_Vorladewiderstand/1",
-   "name": "Schrumpfschlauch_HV_Zweig_2_Vorladeschuetz.b__Vorladewiderstand.a_B_Vorladewiderstand",
-   "bt": "BT-590",
-   "pos": "590.4",
-   "generator": "normteile.schrumpfschlauch",
-   "werkstoff": "Kunststoff",
-   "art_quelle": "cad",
-   "volumen_mm3": 337.721,
-   "masse_kg": 0.000405,
-   "masse_quelle": "CAD-Volumen",
-   "huellquader": {
-    "min": [
-     1751.015,
-     657.23,
-     157.72
-    ],
-    "max": [
-     1760.015,
-     666.23,
-     187.72
-    ]
-   },
-   "schwerpunkt": [
-    1755.515,
-    661.73,
-    171.79
-   ],
-   "in_schaltbox": true,
-   "auswahl": "huellquader_schneidet_schaltbox"
-  },
-  {
-   "id": "590.4/Schrumpfschlauch_HV_Zweig_3_Vorladewiderstand.b__Abgriff_plus_A_Vorladewiderstand/1",
-   "name": "Schrumpfschlauch_HV_Zweig_3_Vorladewiderstand.b__Abgriff_plus_A_Vorladewiderstand",
-   "bt": "BT-590",
-   "pos": "590.4",
-   "generator": "normteile.schrumpfschlauch",
-   "werkstoff": "Kunststoff",
-   "art_quelle": "cad",
-   "volumen_mm3": 491.947,
-   "masse_kg": 0.00059,
-   "masse_quelle": "CAD-Volumen",
-   "huellquader": {
-    "min": [
-     1727.43,
-     655.636,
-     157.72
-    ],
-    "max": [
-     1739.574,
-     666.322,
-     189.442
-    ]
-   },
-   "schwerpunkt": [
-    1734.963,
-    662.095,
-    175.603
-   ],
-   "in_schaltbox": true,
-   "auswahl": "huellquader_schneidet_schaltbox"
-  },
-  {
-   "id": "590.4/Schrumpfschlauch_HV_Zweig_3_Vorladewiderstand.b__Abgriff_plus_B_Abgriff_plus/1",
-   "name": "Schrumpfschlauch_HV_Zweig_3_Vorladewiderstand.b__Abgriff_plus_B_Abgriff_plus",
-   "bt": "BT-590",
-   "pos": "590.4",
-   "generator": "normteile.schrumpfschlauch",
-   "werkstoff": "Kunststoff",
-   "art_quelle": "cad",
-   "volumen_mm3": 411.837,
-   "masse_kg": 0.000494,
-   "masse_quelle": "CAD-Volumen",
-   "huellquader": {
-    "min": [
-     1644.438,
-     622.834,
-     179.8
-    ],
-    "max": [
-     1671.836,
-     649.704,
-     188.8
-    ]
-   },
-   "schwerpunkt": [
-    1658.849,
-    634.483,
-    184.075
+    1563.397,
+    621.421,
+    188.386
    ],
    "in_schaltbox": true,
    "auswahl": "huellquader_schneidet_schaltbox"

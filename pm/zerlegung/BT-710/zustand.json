@@ -1,61 +1,44 @@
 {
- "durchlauf": 3,
- "offen": [],
- "blaetter": 308,
+ "durchlauf": 0,
+ "offen": [
+  "BT-710"
+ ],
+ "blaetter": 312,
  "pruefung": {
   "P1": {
    "ok": true,
-   "soll": 307,
+   "soll": 313,
    "fehlend": 0,
    "doppelt": 0,
    "unbekannt": 0
   },
   "P2": {
    "ok": true,
-   "blaetter": 308,
+   "blaetter": 312,
    "ohne_beleg": 0
   },
   "P3": {
    "ok": true,
-   "soll_kg": 7.5019,
-   "ist_kg": 7.5019,
+   "soll_kg": 7.565,
+   "ist_kg": 7.565,
    "abweichung_prozent": 0.0
   },
   "P4": {
    "ok": false,
-   "paare": 259,
-   "ohne_verbindung": 84,
-   "verbindungsknoten": 41
+   "paare": 273,
+   "ohne_verbindung": 273,
+   "verbindungsknoten": 0
   },
   "P5": {
    "ok": false,
-   "blaetter": 308,
-   "ungueltig": 106,
+   "blaetter": 312,
+   "ungueltig": 178,
    "beispiel": [
-    "400.4/HV_Zweig_5_Schmelzsicherung.b__HV40.plus/1 art=unbestimmt",
-    "400.4/HV_Zweig_1_Pyrosicherung.b__Vorladeschuetz.a/1 art=unbestimmt",
-    "400.4/HV_Zweig_4_Abgriff_plus__Schmelzsicherung.a_OFFEN/1 art=unbestimmt"
+    "700.1/Schaltbox_Wanne/1 art=unbestimmt",
+    "700.1b/Schaltbox_Deckel/1 art=unbestimmt",
+    "700.1b/Schaltbox_Druckausgleich_Kappe/1 art=unbestimmt"
    ]
   }
  },
- "abbruch": "Regression nach Nachbesserung (Sonnet 2026-11-30): Baum aus Stand D3 auf neues CAD übertragen; Freigabe Opus offen",
- "ohne_beruehrung": [
-  "700.8/Entgasungsventil/1",
-  "700.11/Typschild/1"
- ],
- "offen_detail": {
-  "D3": [],
-  "unklar": []
- },
- "normteil_summenliste": {
-  "ISO 7380 M5×12 (Linsenkopf) [Festigkeit: Annahme]": 26,
-  "ISO 4032 M8 (Sechskantmutter) [Festigkeit: Annahme]": 18,
-  "ISO 4017 M5×4 (Sechskant) [Festigkeit: Annahme]": 4,
-  "ISO 7380 M5×9,8 (Linsenkopf) [Festigkeit: Annahme]": 4,
-  "ISO 7380 M4×7,8 (Linsenkopf) [Festigkeit: Annahme]": 4,
-  "ISO 7380 M4×6,8 (Linsenkopf) [Festigkeit: Annahme]": 2,
-  "DIN 46235 Rohrkabelschuh M8 50 mm² (Cu)": 2
- },
- "funktionsgruppen_platine": 11,
- "hinweis_opus_d2": "R5–R8 mit Auslegungsfolge gemeldet; kein Abbruch, weil kein Schritt eine neue Annahme braucht (ERWARTUNG §5): Baum bildet CAD-Stand mit markierten Lücken ab"
+ "abbruch": null
 }

@@ -4,15 +4,15 @@
   "toleranz_huellquader_mm": 0.1,
   "abstand_max_mm": 0.05,
   "durchdringung_ab_mm3": 1.0,
-  "zahl": 259,
-  "anlage": 239,
-  "durchdringung": 20
+  "zahl": 273,
+  "anlage": 236,
+  "durchdringung": 37
  },
  "paare": [
   {
    "paar": [
     "700.1/Schaltbox_Wanne/1",
-    "400.4/HV_Zweig_5_Schmelzsicherung.b__HV40.plus/1"
+    "440.2/Wanddurchfuehrung_0_0/1"
    ],
    "abstand_mm": 0.0,
    "schnittvolumen_mm3": 0.0,
@@ -21,7 +21,7 @@
   {
    "paar": [
     "700.1/Schaltbox_Wanne/1",
-    "400.4/HV_Zweig_6_Abgriff_minus__HV40.minus_OFFEN/1"
+    "440.2/Wanddurchfuehrung_0_1/1"
    ],
    "abstand_mm": 0.0,
    "schnittvolumen_mm3": 0.0,
@@ -30,7 +30,7 @@
   {
    "paar": [
     "700.1/Schaltbox_Wanne/1",
-    "440.2/Schiene_Hauptschuetz_plus.b__HV250.plus/1"
+    "440.2/Wanddurchfuehrung_0_2/1"
    ],
    "abstand_mm": 0.0,
    "schnittvolumen_mm3": 0.0,
@@ -39,7 +39,25 @@
   {
    "paar": [
     "700.1/Schaltbox_Wanne/1",
-    "440.2/Schiene_Hauptschuetz_minus.b__HV250.minus/1"
+    "440.2/Wanddurchfuehrung_0_3/1"
+   ],
+   "abstand_mm": 0.0,
+   "schnittvolumen_mm3": 0.0,
+   "art": "anlage"
+  },
+  {
+   "paar": [
+    "700.1/Schaltbox_Wanne/1",
+    "440.2/Wanddurchfuehrung_1_0/1"
+   ],
+   "abstand_mm": 0.0,
+   "schnittvolumen_mm3": 0.0,
+   "art": "anlage"
+  },
+  {
+   "paar": [
+    "700.1/Schaltbox_Wanne/1",
+    "440.2/Wanddurchfuehrung_2_0/1"
    ],
    "abstand_mm": 0.0,
    "schnittvolumen_mm3": 0.0,
@@ -453,15 +471,6 @@
   {
    "paar": [
     "700.1/Schaltbox_Wanne/1",
-    "590.1/Linsenkopf_132_M5_BT-711/1"
-   ],
-   "abstand_mm": 0.0,
-   "schnittvolumen_mm3": 0.0,
-   "art": "anlage"
-  },
-  {
-   "paar": [
-    "700.1/Schaltbox_Wanne/1",
     "590.1/Linsenkopf_133_M5_BT-711/1"
    ],
    "abstand_mm": 0.0,
@@ -579,37 +588,10 @@
   {
    "paar": [
     "700.1/Schaltbox_Wanne/1",
-    "590.2/Kabelschuh_HV_Zweig_5_Schmelzsicherung.b__HV40.plus_B_HV40/1"
-   ],
-   "abstand_mm": 0.0,
-   "schnittvolumen_mm3": 40.82,
-   "art": "durchdringung"
-  },
-  {
-   "paar": [
-    "700.1/Schaltbox_Wanne/1",
-    "590.2/Kabelschuh_HV_Zweig_6_Abgriff_minus__HV40.minus_OFFEN_B_HV40/1"
-   ],
-   "abstand_mm": 0.0,
-   "schnittvolumen_mm3": 40.82,
-   "art": "durchdringung"
-  },
-  {
-   "paar": [
-    "700.1/Schaltbox_Wanne/1",
-    "590.4/Schrumpfschlauch_HV_Zweig_5_Schmelzsicherung.b__HV40.plus_B_HV40/1"
-   ],
-   "abstand_mm": 0.0,
-   "schnittvolumen_mm3": 69.31,
-   "art": "durchdringung"
-  },
-  {
-   "paar": [
-    "700.1/Schaltbox_Wanne/1",
     "590.4/Schrumpfschlauch_HV_Zweig_6_Abgriff_minus__HV40.minus_OFFEN_B_HV40/1"
    ],
    "abstand_mm": 0.0,
-   "schnittvolumen_mm3": 236.412,
+   "schnittvolumen_mm3": 114.935,
    "art": "durchdringung"
   },
   {
@@ -866,8 +848,17 @@
   },
   {
    "paar": [
-    "400.4/HV_Zweig_5_Schmelzsicherung.b__HV40.plus/1",
-    "590.2/Kabelschuh_HV_Zweig_5_Schmelzsicherung.b__HV40.plus_A_Schmelzsicherung/1"
+    "400.4/HV_Zweig_1_Pyrosicherung.b__Vorladeschuetz.a_OFFEN/1",
+    "400.4/HV_Zweig_2_Vorladeschuetz.b__Vorladewiderstand.a_OFFEN/1"
+   ],
+   "abstand_mm": 0.0,
+   "schnittvolumen_mm3": 87.58,
+   "art": "durchdringung"
+  },
+  {
+   "paar": [
+    "400.4/HV_Zweig_1_Pyrosicherung.b__Vorladeschuetz.a_OFFEN/1",
+    "590.2/Kabelschuh_HV_Zweig_1_Pyrosicherung.b__Vorladeschuetz.a_OFFEN_A_Pyrosicherung/1"
    ],
    "abstand_mm": 0.0,
    "schnittvolumen_mm3": 0.0,
@@ -875,8 +866,8 @@
   },
   {
    "paar": [
-    "400.4/HV_Zweig_5_Schmelzsicherung.b__HV40.plus/1",
-    "590.2/Kabelschuh_HV_Zweig_5_Schmelzsicherung.b__HV40.plus_B_HV40/1"
+    "400.4/HV_Zweig_1_Pyrosicherung.b__Vorladeschuetz.a_OFFEN/1",
+    "590.2/Kabelschuh_HV_Zweig_1_Pyrosicherung.b__Vorladeschuetz.a_OFFEN_B_Vorladeschuetz/1"
    ],
    "abstand_mm": 0.0,
    "schnittvolumen_mm3": 0.0,
@@ -884,8 +875,8 @@
   },
   {
    "paar": [
-    "400.4/HV_Zweig_5_Schmelzsicherung.b__HV40.plus/1",
-    "590.4/Schrumpfschlauch_HV_Zweig_5_Schmelzsicherung.b__HV40.plus_A_Schmelzsicherung/1"
+    "400.4/HV_Zweig_1_Pyrosicherung.b__Vorladeschuetz.a_OFFEN/1",
+    "590.4/Schrumpfschlauch_HV_Zweig_1_Pyrosicherung.b__Vorladeschuetz.a_OFFEN_A_Pyrosicherung/1"
    ],
    "abstand_mm": 0.0,
    "schnittvolumen_mm3": 0.0,
@@ -893,8 +884,8 @@
   },
   {
    "paar": [
-    "400.4/HV_Zweig_5_Schmelzsicherung.b__HV40.plus/1",
-    "590.4/Schrumpfschlauch_HV_Zweig_5_Schmelzsicherung.b__HV40.plus_B_HV40/1"
+    "400.4/HV_Zweig_1_Pyrosicherung.b__Vorladeschuetz.a_OFFEN/1",
+    "590.4/Schrumpfschlauch_HV_Zweig_1_Pyrosicherung.b__Vorladeschuetz.a_OFFEN_B_Vorladeschuetz/1"
    ],
    "abstand_mm": 0.0,
    "schnittvolumen_mm3": 0.0,
@@ -902,8 +893,17 @@
   },
   {
    "paar": [
-    "400.4/HV_Zweig_1_Pyrosicherung.b__Vorladeschuetz.a/1",
-    "590.2/Kabelschuh_HV_Zweig_1_Pyrosicherung.b__Vorladeschuetz.a_A_Pyrosicherung/1"
+    "400.4/HV_Zweig_2_Vorladeschuetz.b__Vorladewiderstand.a_OFFEN/1",
+    "700.4/Schmelzsicherung/1"
+   ],
+   "abstand_mm": 0.0,
+   "schnittvolumen_mm3": 828.408,
+   "art": "durchdringung"
+  },
+  {
+   "paar": [
+    "400.4/HV_Zweig_2_Vorladeschuetz.b__Vorladewiderstand.a_OFFEN/1",
+    "590.2/Kabelschuh_HV_Zweig_2_Vorladeschuetz.b__Vorladewiderstand.a_OFFEN_A_Vorladeschuetz/1"
    ],
    "abstand_mm": 0.0,
    "schnittvolumen_mm3": 0.0,
@@ -911,8 +911,8 @@
   },
   {
    "paar": [
-    "400.4/HV_Zweig_1_Pyrosicherung.b__Vorladeschuetz.a/1",
-    "590.2/Kabelschuh_HV_Zweig_1_Pyrosicherung.b__Vorladeschuetz.a_B_Vorladeschuetz/1"
+    "400.4/HV_Zweig_2_Vorladeschuetz.b__Vorladewiderstand.a_OFFEN/1",
+    "590.2/Kabelschuh_HV_Zweig_2_Vorladeschuetz.b__Vorladewiderstand.a_OFFEN_B_Vorladewiderstand/1"
    ],
    "abstand_mm": 0.0,
    "schnittvolumen_mm3": 0.0,
@@ -920,8 +920,17 @@
   },
   {
    "paar": [
-    "400.4/HV_Zweig_1_Pyrosicherung.b__Vorladeschuetz.a/1",
-    "590.4/Schrumpfschlauch_HV_Zweig_1_Pyrosicherung.b__Vorladeschuetz.a_A_Pyrosicherung/1"
+    "400.4/HV_Zweig_2_Vorladeschuetz.b__Vorladewiderstand.a_OFFEN/1",
+    "590.2/Kabelschuh_HV_Zweig_4_Abgriff_plus__Schmelzsicherung.a_OFFEN_B_Schmelzsicherung/1"
+   ],
+   "abstand_mm": 0.0,
+   "schnittvolumen_mm3": 16.274,
+   "art": "durchdringung"
+  },
+  {
+   "paar": [
+    "400.4/HV_Zweig_2_Vorladeschuetz.b__Vorladewiderstand.a_OFFEN/1",
+    "590.4/Schrumpfschlauch_HV_Zweig_2_Vorladeschuetz.b__Vorladewiderstand.a_OFFEN_A_Vorladeschuetz/1"
    ],
    "abstand_mm": 0.0,
    "schnittvolumen_mm3": 0.0,
@@ -929,8 +938,62 @@
   },
   {
    "paar": [
-    "400.4/HV_Zweig_1_Pyrosicherung.b__Vorladeschuetz.a/1",
-    "590.4/Schrumpfschlauch_HV_Zweig_1_Pyrosicherung.b__Vorladeschuetz.a_B_Vorladeschuetz/1"
+    "400.4/HV_Zweig_2_Vorladeschuetz.b__Vorladewiderstand.a_OFFEN/1",
+    "590.4/Schrumpfschlauch_HV_Zweig_2_Vorladeschuetz.b__Vorladewiderstand.a_OFFEN_B_Vorladewiderstand/1"
+   ],
+   "abstand_mm": 0.0,
+   "schnittvolumen_mm3": 0.0,
+   "art": "anlage"
+  },
+  {
+   "paar": [
+    "400.4/HV_Zweig_3_Vorladewiderstand.b__Abgriff_plus_OFFEN/1",
+    "440.2/Schiene_Hauptschuetz_plus.b__HV250.plus/1"
+   ],
+   "abstand_mm": 0.0,
+   "schnittvolumen_mm3": 101.739,
+   "art": "durchdringung"
+  },
+  {
+   "paar": [
+    "400.4/HV_Zweig_3_Vorladewiderstand.b__Abgriff_plus_OFFEN/1",
+    "590.2/Kabelschuh_HV_Zweig_3_Vorladewiderstand.b__Abgriff_plus_OFFEN_A_Vorladewiderstand/1"
+   ],
+   "abstand_mm": 0.0,
+   "schnittvolumen_mm3": 25.307,
+   "art": "durchdringung"
+  },
+  {
+   "paar": [
+    "400.4/HV_Zweig_3_Vorladewiderstand.b__Abgriff_plus_OFFEN/1",
+    "590.2/Kabelschuh_HV_Zweig_3_Vorladewiderstand.b__Abgriff_plus_OFFEN_B_Abgriff_plus/1"
+   ],
+   "abstand_mm": 0.0,
+   "schnittvolumen_mm3": 25.307,
+   "art": "durchdringung"
+  },
+  {
+   "paar": [
+    "400.4/HV_Zweig_3_Vorladewiderstand.b__Abgriff_plus_OFFEN/1",
+    "590.4/Schrumpfschlauch_Hauptschuetz_plus.b__HV250.plus/1"
+   ],
+   "abstand_mm": 0.0,
+   "schnittvolumen_mm3": 16.957,
+   "art": "durchdringung"
+  },
+  {
+   "paar": [
+    "400.4/HV_Zweig_3_Vorladewiderstand.b__Abgriff_plus_OFFEN/1",
+    "590.4/Schrumpfschlauch_HV_Zweig_3_Vorladewiderstand.b__Abgriff_plus_OFFEN_A_Vorladewiderstand/1"
+   ],
+   "abstand_mm": 0.0,
+   "schnittvolumen_mm3": 0.0,
+   "art": "anlage"
+  },
+  {
+   "paar": [
+    "400.4/HV_Zweig_3_Vorladewiderstand.b__Abgriff_plus_OFFEN/1",
+    "590.4/Schrumpfschlauch_HV_Zweig_3_Vorladewiderstand.b__Abgriff_plus_OFFEN_B_Abgriff_plus/1"
    ],
    "abstand_mm": 0.0,
    "schnittvolumen_mm3": 0.0,
@@ -939,19 +1002,19 @@
   {
    "paar": [
     "400.4/HV_Zweig_4_Abgriff_plus__Schmelzsicherung.a_OFFEN/1",
-    "300.1/BMS_Platine/1"
+    "440.2/Schiene_Pyrosicherung.b__Hauptschuetz_plus.a/1"
    ],
    "abstand_mm": 0.0,
-   "schnittvolumen_mm3": 231.373,
+   "schnittvolumen_mm3": 311.78,
    "art": "durchdringung"
   },
   {
    "paar": [
     "400.4/HV_Zweig_4_Abgriff_plus__Schmelzsicherung.a_OFFEN/1",
-    "590.1/Linsenkopf_125_M5_BT-310/1"
+    "700.4/Pyrosicherung/1"
    ],
    "abstand_mm": 0.0,
-   "schnittvolumen_mm3": 197.339,
+   "schnittvolumen_mm3": 2484.371,
    "art": "durchdringung"
   },
   {
@@ -992,11 +1055,92 @@
   },
   {
    "paar": [
+    "400.4/HV_Zweig_5_Schmelzsicherung.b__HV40.plus_OFFEN/1",
+    "440.2/Wanddurchfuehrung_0_2/1"
+   ],
+   "abstand_mm": 0.0,
+   "schnittvolumen_mm3": 191.488,
+   "art": "durchdringung"
+  },
+  {
+   "paar": [
+    "400.4/HV_Zweig_5_Schmelzsicherung.b__HV40.plus_OFFEN/1",
+    "440.2/Wanddurchfuehrung_2_0/1"
+   ],
+   "abstand_mm": 0.0,
+   "schnittvolumen_mm3": 77.983,
+   "art": "durchdringung"
+  },
+  {
+   "paar": [
+    "400.4/HV_Zweig_5_Schmelzsicherung.b__HV40.plus_OFFEN/1",
+    "590.2/Kabelschuh_HV_Zweig_5_Schmelzsicherung.b__HV40.plus_OFFEN_A_Schmelzsicherung/1"
+   ],
+   "abstand_mm": 0.0,
+   "schnittvolumen_mm3": 0.0,
+   "art": "anlage"
+  },
+  {
+   "paar": [
+    "400.4/HV_Zweig_5_Schmelzsicherung.b__HV40.plus_OFFEN/1",
+    "590.2/Kabelschuh_HV_Zweig_5_Schmelzsicherung.b__HV40.plus_OFFEN_B_HV40/1"
+   ],
+   "abstand_mm": 0.0,
+   "schnittvolumen_mm3": 0.0,
+   "art": "anlage"
+  },
+  {
+   "paar": [
+    "400.4/HV_Zweig_5_Schmelzsicherung.b__HV40.plus_OFFEN/1",
+    "590.4/Schrumpfschlauch_HV_Zweig_5_Schmelzsicherung.b__HV40.plus_OFFEN_A_Schmelzsicherung/1"
+   ],
+   "abstand_mm": 0.0,
+   "schnittvolumen_mm3": 0.0,
+   "art": "anlage"
+  },
+  {
+   "paar": [
+    "400.4/HV_Zweig_5_Schmelzsicherung.b__HV40.plus_OFFEN/1",
+    "590.4/Schrumpfschlauch_HV_Zweig_5_Schmelzsicherung.b__HV40.plus_OFFEN_B_HV40/1"
+   ],
+   "abstand_mm": 0.0,
+   "schnittvolumen_mm3": 0.0,
+   "art": "anlage"
+  },
+  {
+   "paar": [
     "400.4/HV_Zweig_6_Abgriff_minus__HV40.minus_OFFEN/1",
     "440.2/Schiene_Hauptschuetz_plus.b__HV250.plus/1"
    ],
    "abstand_mm": 0.0,
-   "schnittvolumen_mm3": 11.53,
+   "schnittvolumen_mm3": 139.64,
+   "art": "durchdringung"
+  },
+  {
+   "paar": [
+    "400.4/HV_Zweig_6_Abgriff_minus__HV40.minus_OFFEN/1",
+    "440.2/Schiene_Hauptschuetz_minus.b__HV250.minus/1"
+   ],
+   "abstand_mm": 0.0,
+   "schnittvolumen_mm3": 6.309,
+   "art": "durchdringung"
+  },
+  {
+   "paar": [
+    "400.4/HV_Zweig_6_Abgriff_minus__HV40.minus_OFFEN/1",
+    "440.2/Wanddurchfuehrung_0_0/1"
+   ],
+   "abstand_mm": 0.0,
+   "schnittvolumen_mm3": 589.71,
+   "art": "durchdringung"
+  },
+  {
+   "paar": [
+    "400.4/HV_Zweig_6_Abgriff_minus__HV40.minus_OFFEN/1",
+    "440.2/Wanddurchfuehrung_0_3/1"
+   ],
+   "abstand_mm": 0.0,
+   "schnittvolumen_mm3": 174.111,
    "art": "durchdringung"
   },
   {
@@ -1005,7 +1149,7 @@
     "590.2/Kabelschuh_HV_Zweig_6_Abgriff_minus__HV40.minus_OFFEN_A_Abgriff_minus/1"
    ],
    "abstand_mm": 0.0,
-   "schnittvolumen_mm3": 13.639,
+   "schnittvolumen_mm3": 433.811,
    "art": "durchdringung"
   },
   {
@@ -1014,7 +1158,25 @@
     "590.2/Kabelschuh_HV_Zweig_6_Abgriff_minus__HV40.minus_OFFEN_B_HV40/1"
    ],
    "abstand_mm": 0.0,
-   "schnittvolumen_mm3": 107.268,
+   "schnittvolumen_mm3": 111.016,
+   "art": "durchdringung"
+  },
+  {
+   "paar": [
+    "400.4/HV_Zweig_6_Abgriff_minus__HV40.minus_OFFEN/1",
+    "590.4/Schrumpfschlauch_Hauptschuetz_plus.b__HV250.plus/1"
+   ],
+   "abstand_mm": 0.0,
+   "schnittvolumen_mm3": 16.532,
+   "art": "durchdringung"
+  },
+  {
+   "paar": [
+    "400.4/HV_Zweig_6_Abgriff_minus__HV40.minus_OFFEN/1",
+    "590.4/Schrumpfschlauch_Hauptschuetz_minus.b__HV250.minus/1"
+   ],
+   "abstand_mm": 0.0,
+   "schnittvolumen_mm3": 37.498,
    "art": "durchdringung"
   },
   {
@@ -1030,78 +1192,6 @@
    "paar": [
     "400.4/HV_Zweig_6_Abgriff_minus__HV40.minus_OFFEN/1",
     "590.4/Schrumpfschlauch_HV_Zweig_6_Abgriff_minus__HV40.minus_OFFEN_B_HV40/1"
-   ],
-   "abstand_mm": 0.0,
-   "schnittvolumen_mm3": 0.0,
-   "art": "anlage"
-  },
-  {
-   "paar": [
-    "400.4/HV_Zweig_2_Vorladeschuetz.b__Vorladewiderstand.a/1",
-    "590.2/Kabelschuh_HV_Zweig_2_Vorladeschuetz.b__Vorladewiderstand.a_A_Vorladeschuetz/1"
-   ],
-   "abstand_mm": 0.0,
-   "schnittvolumen_mm3": 0.0,
-   "art": "anlage"
-  },
-  {
-   "paar": [
-    "400.4/HV_Zweig_2_Vorladeschuetz.b__Vorladewiderstand.a/1",
-    "590.2/Kabelschuh_HV_Zweig_2_Vorladeschuetz.b__Vorladewiderstand.a_B_Vorladewiderstand/1"
-   ],
-   "abstand_mm": 0.0,
-   "schnittvolumen_mm3": 0.0,
-   "art": "anlage"
-  },
-  {
-   "paar": [
-    "400.4/HV_Zweig_2_Vorladeschuetz.b__Vorladewiderstand.a/1",
-    "590.4/Schrumpfschlauch_HV_Zweig_2_Vorladeschuetz.b__Vorladewiderstand.a_A_Vorladeschuetz/1"
-   ],
-   "abstand_mm": 0.0,
-   "schnittvolumen_mm3": 0.0,
-   "art": "anlage"
-  },
-  {
-   "paar": [
-    "400.4/HV_Zweig_2_Vorladeschuetz.b__Vorladewiderstand.a/1",
-    "590.4/Schrumpfschlauch_HV_Zweig_2_Vorladeschuetz.b__Vorladewiderstand.a_B_Vorladewiderstand/1"
-   ],
-   "abstand_mm": 0.0,
-   "schnittvolumen_mm3": 0.0,
-   "art": "anlage"
-  },
-  {
-   "paar": [
-    "400.4/HV_Zweig_3_Vorladewiderstand.b__Abgriff_plus/1",
-    "590.2/Kabelschuh_HV_Zweig_3_Vorladewiderstand.b__Abgriff_plus_A_Vorladewiderstand/1"
-   ],
-   "abstand_mm": 0.0,
-   "schnittvolumen_mm3": 0.0,
-   "art": "anlage"
-  },
-  {
-   "paar": [
-    "400.4/HV_Zweig_3_Vorladewiderstand.b__Abgriff_plus/1",
-    "590.2/Kabelschuh_HV_Zweig_3_Vorladewiderstand.b__Abgriff_plus_B_Abgriff_plus/1"
-   ],
-   "abstand_mm": 0.0,
-   "schnittvolumen_mm3": 0.0,
-   "art": "anlage"
-  },
-  {
-   "paar": [
-    "400.4/HV_Zweig_3_Vorladewiderstand.b__Abgriff_plus/1",
-    "590.4/Schrumpfschlauch_HV_Zweig_3_Vorladewiderstand.b__Abgriff_plus_A_Vorladewiderstand/1"
-   ],
-   "abstand_mm": 0.0,
-   "schnittvolumen_mm3": 0.0,
-   "art": "anlage"
-  },
-  {
-   "paar": [
-    "400.4/HV_Zweig_3_Vorladewiderstand.b__Abgriff_plus/1",
-    "590.4/Schrumpfschlauch_HV_Zweig_3_Vorladewiderstand.b__Abgriff_plus_B_Abgriff_plus/1"
    ],
    "abstand_mm": 0.0,
    "schnittvolumen_mm3": 0.0,
@@ -1146,7 +1236,7 @@
   {
    "paar": [
     "440.2/Schiene_Pyrosicherung.b__Hauptschuetz_plus.a/1",
-    "590.2/Kabelschuh_HV_Zweig_1_Pyrosicherung.b__Vorladeschuetz.a_A_Pyrosicherung/1"
+    "590.2/Kabelschuh_HV_Zweig_1_Pyrosicherung.b__Vorladeschuetz.a_OFFEN_A_Pyrosicherung/1"
    ],
    "abstand_mm": 0.0,
    "schnittvolumen_mm3": 0.0,
@@ -1182,7 +1272,7 @@
   {
    "paar": [
     "440.2/Schiene_Hauptschuetz_plus.b__HV250.plus/1",
-    "590.2/Kabelschuh_HV_Zweig_4_Abgriff_plus__Schmelzsicherung.a_OFFEN_A_Abgriff_plus/1"
+    "590.2/Kabelschuh_HV_Zweig_3_Vorladewiderstand.b__Abgriff_plus_OFFEN_B_Abgriff_plus/1"
    ],
    "abstand_mm": 0.0,
    "schnittvolumen_mm3": 0.0,
@@ -1200,10 +1290,10 @@
   {
    "paar": [
     "440.2/Schiene_Hauptschuetz_plus.b__HV250.plus/1",
-    "590.4/Schrumpfschlauch_HV_Zweig_4_Abgriff_plus__Schmelzsicherung.a_OFFEN_A_Abgriff_plus/1"
+    "590.4/Schrumpfschlauch_HV_Zweig_3_Vorladewiderstand.b__Abgriff_plus_OFFEN_B_Abgriff_plus/1"
    ],
    "abstand_mm": 0.0,
-   "schnittvolumen_mm3": 2.929,
+   "schnittvolumen_mm3": 3.331,
    "art": "durchdringung"
   },
   {
@@ -1271,6 +1361,15 @@
   },
   {
    "paar": [
+    "440.2/Schiene_Shunt.b__Hauptschuetz_minus.a/1",
+    "590.4/Schrumpfschlauch_HV_Zweig_6_Abgriff_minus__HV40.minus_OFFEN_A_Abgriff_minus/1"
+   ],
+   "abstand_mm": 0.0,
+   "schnittvolumen_mm3": 3.934,
+   "art": "durchdringung"
+  },
+  {
+   "paar": [
     "440.2/Schiene_Hauptschuetz_minus.b__HV250.minus/1",
     "440.2/Scheibe_Hauptschuetz_minus.b/1"
    ],
@@ -1312,15 +1411,6 @@
    ],
    "abstand_mm": 0.0,
    "schnittvolumen_mm3": 0.0,
-   "art": "anlage"
-  },
-  {
-   "paar": [
-    "440.2/Schiene_Hauptschuetz_minus.b__HV250.minus/1",
-    "590.4/Schrumpfschlauch_HV_Zweig_6_Abgriff_minus__HV40.minus_OFFEN_A_Abgriff_minus/1"
-   ],
-   "abstand_mm": 0.0,
-   "schnittvolumen_mm3": 0.66,
    "art": "anlage"
   },
   {
@@ -1380,7 +1470,7 @@
   {
    "paar": [
     "440.2/Scheibe_Pyrosicherung.b/1",
-    "590.2/Kabelschuh_HV_Zweig_1_Pyrosicherung.b__Vorladeschuetz.a_A_Pyrosicherung/1"
+    "590.2/Kabelschuh_HV_Zweig_1_Pyrosicherung.b__Vorladeschuetz.a_OFFEN_A_Pyrosicherung/1"
    ],
    "abstand_mm": 0.0,
    "schnittvolumen_mm3": 0.0,
@@ -1560,7 +1650,7 @@
   {
    "paar": [
     "440.2/Scheibe_Vorladeschuetz.a/1",
-    "590.2/Kabelschuh_HV_Zweig_1_Pyrosicherung.b__Vorladeschuetz.a_B_Vorladeschuetz/1"
+    "590.2/Kabelschuh_HV_Zweig_1_Pyrosicherung.b__Vorladeschuetz.a_OFFEN_B_Vorladeschuetz/1"
    ],
    "abstand_mm": 0.0,
    "schnittvolumen_mm3": 0.0,
@@ -1596,7 +1686,7 @@
   {
    "paar": [
     "440.2/Scheibe_Vorladeschuetz.b/1",
-    "590.2/Kabelschuh_HV_Zweig_2_Vorladeschuetz.b__Vorladewiderstand.a_A_Vorladeschuetz/1"
+    "590.2/Kabelschuh_HV_Zweig_2_Vorladeschuetz.b__Vorladewiderstand.a_OFFEN_A_Vorladeschuetz/1"
    ],
    "abstand_mm": 0.0,
    "schnittvolumen_mm3": 0.0,
@@ -1632,7 +1722,7 @@
   {
    "paar": [
     "440.2/Scheibe_Vorladewiderstand.a/1",
-    "590.2/Kabelschuh_HV_Zweig_2_Vorladeschuetz.b__Vorladewiderstand.a_B_Vorladewiderstand/1"
+    "590.2/Kabelschuh_HV_Zweig_2_Vorladeschuetz.b__Vorladewiderstand.a_OFFEN_B_Vorladewiderstand/1"
    ],
    "abstand_mm": 0.0,
    "schnittvolumen_mm3": 0.0,
@@ -1668,7 +1758,7 @@
   {
    "paar": [
     "440.2/Scheibe_Vorladewiderstand.b/1",
-    "590.2/Kabelschuh_HV_Zweig_3_Vorladewiderstand.b__Abgriff_plus_A_Vorladewiderstand/1"
+    "590.2/Kabelschuh_HV_Zweig_3_Vorladewiderstand.b__Abgriff_plus_OFFEN_A_Vorladewiderstand/1"
    ],
    "abstand_mm": 0.0,
    "schnittvolumen_mm3": 0.0,
@@ -1704,7 +1794,7 @@
   {
    "paar": [
     "440.2/Scheibe_Abgriff_plus/1",
-    "590.2/Kabelschuh_HV_Zweig_3_Vorladewiderstand.b__Abgriff_plus_B_Abgriff_plus/1"
+    "590.2/Kabelschuh_HV_Zweig_4_Abgriff_plus__Schmelzsicherung.a_OFFEN_A_Abgriff_plus/1"
    ],
    "abstand_mm": 0.0,
    "schnittvolumen_mm3": 0.0,
@@ -1776,7 +1866,7 @@
   {
    "paar": [
     "440.2/Scheibe_Schmelzsicherung.b/1",
-    "590.2/Kabelschuh_HV_Zweig_5_Schmelzsicherung.b__HV40.plus_A_Schmelzsicherung/1"
+    "590.2/Kabelschuh_HV_Zweig_5_Schmelzsicherung.b__HV40.plus_OFFEN_A_Schmelzsicherung/1"
    ],
    "abstand_mm": 0.0,
    "schnittvolumen_mm3": 0.0,
@@ -1820,6 +1910,69 @@
   },
   {
    "paar": [
+    "440.2/Wanddurchfuehrung_0_0/1",
+    "440.2/Wanddurchfuehrung_0_1/1"
+   ],
+   "abstand_mm": 0.0,
+   "schnittvolumen_mm3": 891.25,
+   "art": "durchdringung"
+  },
+  {
+   "paar": [
+    "440.2/Wanddurchfuehrung_0_0/1",
+    "440.2/Wanddurchfuehrung_0_3/1"
+   ],
+   "abstand_mm": 0.0,
+   "schnittvolumen_mm3": 384.815,
+   "art": "durchdringung"
+  },
+  {
+   "paar": [
+    "440.2/Wanddurchfuehrung_0_2/1",
+    "440.2/Wanddurchfuehrung_2_0/1"
+   ],
+   "abstand_mm": 0.0,
+   "schnittvolumen_mm3": 176.933,
+   "art": "durchdringung"
+  },
+  {
+   "paar": [
+    "440.2/Wanddurchfuehrung_0_2/1",
+    "700.2/Hauptschuetz_plus/1"
+   ],
+   "abstand_mm": 0.0,
+   "schnittvolumen_mm3": 31.9,
+   "art": "durchdringung"
+  },
+  {
+   "paar": [
+    "440.2/Wanddurchfuehrung_0_2/1",
+    "590.1/Linsenkopf_132_M5_BT-711/1"
+   ],
+   "abstand_mm": 0.0,
+   "schnittvolumen_mm3": 31.902,
+   "art": "durchdringung"
+  },
+  {
+   "paar": [
+    "440.2/Wanddurchfuehrung_0_3/1",
+    "590.4/Schrumpfschlauch_HV_Zweig_6_Abgriff_minus__HV40.minus_OFFEN_B_HV40/1"
+   ],
+   "abstand_mm": 0.0,
+   "schnittvolumen_mm3": 190.852,
+   "art": "durchdringung"
+  },
+  {
+   "paar": [
+    "440.2/Wanddurchfuehrung_2_0/1",
+    "590.4/Schrumpfschlauch_HV_Zweig_5_Schmelzsicherung.b__HV40.plus_OFFEN_B_HV40/1"
+   ],
+   "abstand_mm": 0.0,
+   "schnittvolumen_mm3": 34.202,
+   "art": "durchdringung"
+  },
+  {
+   "paar": [
     "300.1/BMS_Platine/1",
     "590.1/Linsenkopf_124_M5_BT-310/1"
    ],
@@ -1853,15 +2006,6 @@
    "abstand_mm": 0.0,
    "schnittvolumen_mm3": 0.0,
    "art": "anlage"
-  },
-  {
-   "paar": [
-    "300.1/BMS_Platine/1",
-    "590.4/Schrumpfschlauch_HV_Zweig_4_Abgriff_plus__Schmelzsicherung.a_OFFEN_B_Schmelzsicherung/1"
-   ],
-   "abstand_mm": 0.0,
-   "schnittvolumen_mm3": 66.225,
-   "art": "durchdringung"
   },
   {
    "paar": [
@@ -2154,7 +2298,7 @@
   {
    "paar": [
     "590.1/Mutter_113_M8_BT-440/1",
-    "590.2/Kabelschuh_HV_Zweig_5_Schmelzsicherung.b__HV40.plus_B_HV40/1"
+    "590.2/Kabelschuh_HV_Zweig_5_Schmelzsicherung.b__HV40.plus_OFFEN_B_HV40/1"
    ],
    "abstand_mm": 0.0,
    "schnittvolumen_mm3": 0.0,
@@ -2171,17 +2315,8 @@
   },
   {
    "paar": [
-    "590.1/Linsenkopf_125_M5_BT-310/1",
-    "590.4/Schrumpfschlauch_HV_Zweig_4_Abgriff_plus__Schmelzsicherung.a_OFFEN_B_Schmelzsicherung/1"
-   ],
-   "abstand_mm": 0.0,
-   "schnittvolumen_mm3": 25.101,
-   "art": "durchdringung"
-  },
-  {
-   "paar": [
-    "590.2/Kabelschuh_HV_Zweig_5_Schmelzsicherung.b__HV40.plus_A_Schmelzsicherung/1",
-    "590.4/Schrumpfschlauch_HV_Zweig_5_Schmelzsicherung.b__HV40.plus_A_Schmelzsicherung/1"
+    "590.2/Kabelschuh_HV_Zweig_1_Pyrosicherung.b__Vorladeschuetz.a_OFFEN_A_Pyrosicherung/1",
+    "590.4/Schrumpfschlauch_HV_Zweig_1_Pyrosicherung.b__Vorladeschuetz.a_OFFEN_A_Pyrosicherung/1"
    ],
    "abstand_mm": 0.0,
    "schnittvolumen_mm3": 0.0,
@@ -2189,8 +2324,8 @@
   },
   {
    "paar": [
-    "590.2/Kabelschuh_HV_Zweig_5_Schmelzsicherung.b__HV40.plus_B_HV40/1",
-    "590.4/Schrumpfschlauch_HV_Zweig_5_Schmelzsicherung.b__HV40.plus_B_HV40/1"
+    "590.2/Kabelschuh_HV_Zweig_1_Pyrosicherung.b__Vorladeschuetz.a_OFFEN_B_Vorladeschuetz/1",
+    "590.4/Schrumpfschlauch_HV_Zweig_1_Pyrosicherung.b__Vorladeschuetz.a_OFFEN_B_Vorladeschuetz/1"
    ],
    "abstand_mm": 0.0,
    "schnittvolumen_mm3": 0.0,
@@ -2198,8 +2333,8 @@
   },
   {
    "paar": [
-    "590.2/Kabelschuh_HV_Zweig_1_Pyrosicherung.b__Vorladeschuetz.a_A_Pyrosicherung/1",
-    "590.4/Schrumpfschlauch_HV_Zweig_1_Pyrosicherung.b__Vorladeschuetz.a_A_Pyrosicherung/1"
+    "590.2/Kabelschuh_HV_Zweig_2_Vorladeschuetz.b__Vorladewiderstand.a_OFFEN_A_Vorladeschuetz/1",
+    "590.4/Schrumpfschlauch_HV_Zweig_2_Vorladeschuetz.b__Vorladewiderstand.a_OFFEN_A_Vorladeschuetz/1"
    ],
    "abstand_mm": 0.0,
    "schnittvolumen_mm3": 0.0,
@@ -2207,8 +2342,8 @@
   },
   {
    "paar": [
-    "590.2/Kabelschuh_HV_Zweig_1_Pyrosicherung.b__Vorladeschuetz.a_B_Vorladeschuetz/1",
-    "590.4/Schrumpfschlauch_HV_Zweig_1_Pyrosicherung.b__Vorladeschuetz.a_B_Vorladeschuetz/1"
+    "590.2/Kabelschuh_HV_Zweig_2_Vorladeschuetz.b__Vorladewiderstand.a_OFFEN_B_Vorladewiderstand/1",
+    "590.4/Schrumpfschlauch_HV_Zweig_2_Vorladeschuetz.b__Vorladewiderstand.a_OFFEN_B_Vorladewiderstand/1"
    ],
    "abstand_mm": 0.0,
    "schnittvolumen_mm3": 0.0,
@@ -2216,17 +2351,8 @@
   },
   {
    "paar": [
-    "590.2/Kabelschuh_HV_Zweig_4_Abgriff_plus__Schmelzsicherung.a_OFFEN_A_Abgriff_plus/1",
-    "590.2/Kabelschuh_HV_Zweig_6_Abgriff_minus__HV40.minus_OFFEN_A_Abgriff_minus/1"
-   ],
-   "abstand_mm": 0.0,
-   "schnittvolumen_mm3": 0.296,
-   "art": "anlage"
-  },
-  {
-   "paar": [
-    "590.2/Kabelschuh_HV_Zweig_4_Abgriff_plus__Schmelzsicherung.a_OFFEN_A_Abgriff_plus/1",
-    "590.2/Kabelschuh_HV_Zweig_3_Vorladewiderstand.b__Abgriff_plus_B_Abgriff_plus/1"
+    "590.2/Kabelschuh_HV_Zweig_3_Vorladewiderstand.b__Abgriff_plus_OFFEN_A_Vorladewiderstand/1",
+    "590.4/Schrumpfschlauch_HV_Zweig_3_Vorladewiderstand.b__Abgriff_plus_OFFEN_A_Vorladewiderstand/1"
    ],
    "abstand_mm": 0.0,
    "schnittvolumen_mm3": 0.0,
@@ -2234,12 +2360,30 @@
   },
   {
    "paar": [
-    "590.2/Kabelschuh_HV_Zweig_4_Abgriff_plus__Schmelzsicherung.a_OFFEN_A_Abgriff_plus/1",
+    "590.2/Kabelschuh_HV_Zweig_3_Vorladewiderstand.b__Abgriff_plus_OFFEN_B_Abgriff_plus/1",
+    "590.2/Kabelschuh_HV_Zweig_4_Abgriff_plus__Schmelzsicherung.a_OFFEN_A_Abgriff_plus/1"
+   ],
+   "abstand_mm": 0.0,
+   "schnittvolumen_mm3": 0.0,
+   "art": "anlage"
+  },
+  {
+   "paar": [
+    "590.2/Kabelschuh_HV_Zweig_3_Vorladewiderstand.b__Abgriff_plus_OFFEN_B_Abgriff_plus/1",
     "590.4/Schrumpfschlauch_Hauptschuetz_plus.b__HV250.plus/1"
    ],
    "abstand_mm": 0.0,
-   "schnittvolumen_mm3": 283.205,
+   "schnittvolumen_mm3": 210.323,
    "art": "durchdringung"
+  },
+  {
+   "paar": [
+    "590.2/Kabelschuh_HV_Zweig_3_Vorladewiderstand.b__Abgriff_plus_OFFEN_B_Abgriff_plus/1",
+    "590.4/Schrumpfschlauch_HV_Zweig_3_Vorladewiderstand.b__Abgriff_plus_OFFEN_B_Abgriff_plus/1"
+   ],
+   "abstand_mm": 0.0,
+   "schnittvolumen_mm3": 0.0,
+   "art": "anlage"
   },
   {
    "paar": [
@@ -2253,7 +2397,34 @@
   {
    "paar": [
     "590.2/Kabelschuh_HV_Zweig_4_Abgriff_plus__Schmelzsicherung.a_OFFEN_B_Schmelzsicherung/1",
+    "590.4/Schrumpfschlauch_HV_Zweig_2_Vorladeschuetz.b__Vorladewiderstand.a_OFFEN_B_Vorladewiderstand/1"
+   ],
+   "abstand_mm": 0.0,
+   "schnittvolumen_mm3": 8.135,
+   "art": "durchdringung"
+  },
+  {
+   "paar": [
+    "590.2/Kabelschuh_HV_Zweig_4_Abgriff_plus__Schmelzsicherung.a_OFFEN_B_Schmelzsicherung/1",
     "590.4/Schrumpfschlauch_HV_Zweig_4_Abgriff_plus__Schmelzsicherung.a_OFFEN_B_Schmelzsicherung/1"
+   ],
+   "abstand_mm": 0.0,
+   "schnittvolumen_mm3": 0.0,
+   "art": "anlage"
+  },
+  {
+   "paar": [
+    "590.2/Kabelschuh_HV_Zweig_5_Schmelzsicherung.b__HV40.plus_OFFEN_A_Schmelzsicherung/1",
+    "590.4/Schrumpfschlauch_HV_Zweig_5_Schmelzsicherung.b__HV40.plus_OFFEN_A_Schmelzsicherung/1"
+   ],
+   "abstand_mm": 0.0,
+   "schnittvolumen_mm3": 0.0,
+   "art": "anlage"
+  },
+  {
+   "paar": [
+    "590.2/Kabelschuh_HV_Zweig_5_Schmelzsicherung.b__HV40.plus_OFFEN_B_HV40/1",
+    "590.4/Schrumpfschlauch_HV_Zweig_5_Schmelzsicherung.b__HV40.plus_OFFEN_B_HV40/1"
    ],
    "abstand_mm": 0.0,
    "schnittvolumen_mm3": 0.0,
@@ -2265,7 +2436,7 @@
     "590.4/Schrumpfschlauch_Hauptschuetz_minus.b__HV250.minus/1"
    ],
    "abstand_mm": 0.0,
-   "schnittvolumen_mm3": 275.832,
+   "schnittvolumen_mm3": 139.627,
    "art": "durchdringung"
   },
   {
@@ -2288,56 +2459,11 @@
   },
   {
    "paar": [
-    "590.2/Kabelschuh_HV_Zweig_2_Vorladeschuetz.b__Vorladewiderstand.a_A_Vorladeschuetz/1",
-    "590.4/Schrumpfschlauch_HV_Zweig_2_Vorladeschuetz.b__Vorladewiderstand.a_A_Vorladeschuetz/1"
-   ],
-   "abstand_mm": 0.0,
-   "schnittvolumen_mm3": 0.0,
-   "art": "anlage"
-  },
-  {
-   "paar": [
-    "590.2/Kabelschuh_HV_Zweig_2_Vorladeschuetz.b__Vorladewiderstand.a_B_Vorladewiderstand/1",
-    "590.4/Schrumpfschlauch_HV_Zweig_2_Vorladeschuetz.b__Vorladewiderstand.a_B_Vorladewiderstand/1"
-   ],
-   "abstand_mm": 0.0,
-   "schnittvolumen_mm3": 0.0,
-   "art": "anlage"
-  },
-  {
-   "paar": [
-    "590.2/Kabelschuh_HV_Zweig_3_Vorladewiderstand.b__Abgriff_plus_A_Vorladewiderstand/1",
-    "590.4/Schrumpfschlauch_HV_Zweig_3_Vorladewiderstand.b__Abgriff_plus_A_Vorladewiderstand/1"
-   ],
-   "abstand_mm": 0.0,
-   "schnittvolumen_mm3": 0.0,
-   "art": "anlage"
-  },
-  {
-   "paar": [
-    "590.2/Kabelschuh_HV_Zweig_3_Vorladewiderstand.b__Abgriff_plus_B_Abgriff_plus/1",
-    "590.4/Schrumpfschlauch_HV_Zweig_3_Vorladewiderstand.b__Abgriff_plus_B_Abgriff_plus/1"
-   ],
-   "abstand_mm": 0.0,
-   "schnittvolumen_mm3": 0.0,
-   "art": "anlage"
-  },
-  {
-   "paar": [
     "590.4/Schrumpfschlauch_Hauptschuetz_plus.b__HV250.plus/1",
-    "590.4/Schrumpfschlauch_HV_Zweig_4_Abgriff_plus__Schmelzsicherung.a_OFFEN_A_Abgriff_plus/1"
+    "590.4/Schrumpfschlauch_HV_Zweig_3_Vorladewiderstand.b__Abgriff_plus_OFFEN_B_Abgriff_plus/1"
    ],
    "abstand_mm": 0.0,
-   "schnittvolumen_mm3": 12.927,
-   "art": "durchdringung"
-  },
-  {
-   "paar": [
-    "590.4/Schrumpfschlauch_Hauptschuetz_minus.b__HV250.minus/1",
-    "590.4/Schrumpfschlauch_HV_Zweig_6_Abgriff_minus__HV40.minus_OFFEN_A_Abgriff_minus/1"
-   ],
-   "abstand_mm": 0.0,
-   "schnittvolumen_mm3": 4.506,
+   "schnittvolumen_mm3": 15.047,
    "art": "durchdringung"
   }
  ]

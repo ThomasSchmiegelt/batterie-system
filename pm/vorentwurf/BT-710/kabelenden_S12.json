@@ -1,0 +1,353 @@
+{
+ "hinweis": "KI-generiert (Claude Sonnet 5.5, 2026-12-01), Entwurf. Liste der Kabelenden Stand S12 für die Vorgabe der Abgangsrichtungen durch den Autor (Skizze). Quellen: ausgabe_mess/s12/rp2/terminals.json, p0b/lugdump.jsonl. Koordinaten Welt-mm. abgang_u = Richtung der Hülse im Stand S12 (Generator).",
+ "enden": [
+  {
+   "id": "K1_von",
+   "zweig": 1,
+   "geraet": "Pyrosicherung",
+   "bolzen": "Pyrosicherung.b",
+   "bolzen_pos_mm": [
+    1737.5,
+    581.25,
+    141.0
+   ],
+   "bolzenachse_punkt_mm": [
+    1737.5,
+    581.2,
+    141.0
+   ],
+   "huelsenende_mm": [
+    1718.0,
+    619.2,
+    151.0
+   ],
+   "abgang_u": [
+    0.0,
+    1.0,
+    -0.0
+   ],
+   "D_mm": 6.0,
+   "potential": "plus",
+   "abgang_vom_autor": "offen (Skizze)"
+  },
+  {
+   "id": "K1_nach",
+   "zweig": 1,
+   "geraet": "Vorladeschuetz",
+   "bolzen": "Vorladeschuetz.a",
+   "bolzen_pos_mm": [
+    1925.12,
+    632.05,
+    147.0
+   ],
+   "bolzenachse_punkt_mm": [
+    1925.1,
+    632.0,
+    147.0
+   ],
+   "huelsenende_mm": [
+    1963.1,
+    651.5,
+    147.0
+   ],
+   "abgang_u": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "D_mm": 6.0,
+   "potential": "plus",
+   "abgang_vom_autor": "offen (Skizze)"
+  },
+  {
+   "id": "K2_von",
+   "zweig": 2,
+   "geraet": "Vorladeschuetz",
+   "bolzen": "Vorladeschuetz.b",
+   "bolzen_pos_mm": [
+    1884.88,
+    632.05,
+    147.0
+   ],
+   "bolzenachse_punkt_mm": [
+    1884.9,
+    632.0,
+    147.0
+   ],
+   "huelsenende_mm": [
+    1846.9,
+    651.5,
+    157.0
+   ],
+   "abgang_u": [
+    -1.0,
+    -0.0,
+    -0.0
+   ],
+   "D_mm": 6.0,
+   "potential": "zwischen",
+   "abgang_vom_autor": "offen (Skizze)"
+  },
+  {
+   "id": "K2_nach",
+   "zweig": 2,
+   "geraet": "Vorladewiderstand",
+   "bolzen": "Vorladewiderstand.a",
+   "bolzen_pos_mm": [
+    1755.52,
+    642.23,
+    129.72
+   ],
+   "bolzenachse_punkt_mm": [
+    1755.5,
+    642.2,
+    129.7
+   ],
+   "huelsenende_mm": [
+    1793.5,
+    661.7,
+    139.7
+   ],
+   "abgang_u": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "D_mm": 6.0,
+   "potential": "zwischen",
+   "abgang_vom_autor": "offen (Skizze)"
+  },
+  {
+   "id": "K3_von",
+   "zweig": 3,
+   "geraet": "Abgriff_plus",
+   "bolzen": "Abgriff_plus",
+   "bolzen_pos_mm": [
+    1620.75,
+    659.25,
+    178.0
+   ],
+   "bolzenachse_punkt_mm": [
+    1620.8,
+    659.2,
+    185.4
+   ],
+   "huelsenende_mm": [
+    1661.8,
+    659.2,
+    182.3
+   ],
+   "abgang_u": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "D_mm": 6.0,
+   "potential": "plus",
+   "abgang_vom_autor": "offen (Skizze)"
+  },
+  {
+   "id": "K3_nach",
+   "zweig": 3,
+   "geraet": "Vorladewiderstand",
+   "bolzen": "Vorladewiderstand.b",
+   "bolzen_pos_mm": [
+    1734.48,
+    642.23,
+    129.72
+   ],
+   "bolzenachse_punkt_mm": [
+    1734.5,
+    642.2,
+    129.7
+   ],
+   "huelsenende_mm": [
+    1696.5,
+    661.7,
+    129.7
+   ],
+   "abgang_u": [
+    -1.0,
+    -0.0,
+    -0.0
+   ],
+   "D_mm": 6.0,
+   "potential": "plus",
+   "abgang_vom_autor": "offen (Skizze)"
+  },
+  {
+   "id": "K4_von",
+   "zweig": 4,
+   "geraet": "Abgriff_plus",
+   "bolzen": "Abgriff_plus",
+   "bolzen_pos_mm": [
+    1620.75,
+    659.25,
+    178.0
+   ],
+   "bolzenachse_punkt_mm": [
+    1620.8,
+    659.2,
+    185.4
+   ],
+   "huelsenende_mm": [
+    1632.8,
+    621.2,
+    185.3
+   ],
+   "abgang_u": [
+    -0.0,
+    -1.0,
+    0.0
+   ],
+   "D_mm": 8.0,
+   "potential": "plus",
+   "abgang_vom_autor": "offen (Skizze)"
+  },
+  {
+   "id": "K4_nach",
+   "zweig": 4,
+   "geraet": "Schmelzsicherung",
+   "bolzen": "Schmelzsicherung.a",
+   "bolzen_pos_mm": [
+    1817.5,
+    680.75,
+    139.0
+   ],
+   "bolzenachse_punkt_mm": [
+    1817.5,
+    680.8,
+    139.0
+   ],
+   "huelsenende_mm": [
+    1797.0,
+    642.8,
+    151.0
+   ],
+   "abgang_u": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "D_mm": 8.0,
+   "potential": "plus",
+   "abgang_vom_autor": "offen (Skizze)"
+  },
+  {
+   "id": "K5_von",
+   "zweig": 5,
+   "geraet": "HV40",
+   "bolzen": "HV40.plus",
+   "bolzen_pos_mm": [
+    1543.0,
+    601.3,
+    141.5
+   ],
+   "bolzenachse_punkt_mm": [
+    1543.0,
+    601.3,
+    141.5
+   ],
+   "huelsenende_mm": [
+    1563.5,
+    563.3,
+    129.5
+   ],
+   "abgang_u": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "D_mm": 8.0,
+   "potential": "plus",
+   "abgang_vom_autor": "offen (Skizze)"
+  },
+  {
+   "id": "K5_nach",
+   "zweig": 5,
+   "geraet": "Schmelzsicherung",
+   "bolzen": "Schmelzsicherung.b",
+   "bolzen_pos_mm": [
+    1912.5,
+    680.75,
+    139.0
+   ],
+   "bolzenachse_punkt_mm": [
+    1912.5,
+    680.8,
+    139.0
+   ],
+   "huelsenende_mm": [
+    1933.0,
+    718.8,
+    151.0
+   ],
+   "abgang_u": [
+    0.0,
+    1.0,
+    -0.0
+   ],
+   "D_mm": 8.0,
+   "potential": "plus",
+   "abgang_vom_autor": "offen (Skizze)"
+  },
+  {
+   "id": "K6_von",
+   "zweig": 6,
+   "geraet": "HV40",
+   "bolzen": "HV40.minus",
+   "bolzen_pos_mm": [
+    1543.0,
+    621.6,
+    141.5
+   ],
+   "bolzenachse_punkt_mm": [
+    1543.0,
+    621.6,
+    141.5
+   ],
+   "huelsenende_mm": [
+    1563.5,
+    621.6,
+    179.5
+   ],
+   "abgang_u": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "D_mm": 8.0,
+   "potential": "minus",
+   "abgang_vom_autor": "offen (Skizze)"
+  },
+  {
+   "id": "K6_nach",
+   "zweig": 6,
+   "geraet": "Abgriff_minus",
+   "bolzen": "Abgriff_minus",
+   "bolzen_pos_mm": [
+    1627.25,
+    694.25,
+    178.0
+   ],
+   "bolzenachse_punkt_mm": [
+    1627.2,
+    694.2,
+    184.4
+   ],
+   "huelsenende_mm": [
+    1627.2,
+    732.2,
+    183.3
+   ],
+   "abgang_u": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "D_mm": 8.0,
+   "potential": "minus",
+   "abgang_vom_autor": "offen (Skizze)"
+  }
+ ]
+}

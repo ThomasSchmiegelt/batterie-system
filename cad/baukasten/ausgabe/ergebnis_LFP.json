@@ -2,8 +2,8 @@
  "hinweis": "KI-generiert (Claude Opus, G5 montage.py), Entwurf",
  "variante": "LFP",
  "stueckliste_version": "0.3",
- "teile": 1418,
- "masse_kg": 628.414,
+ "teile": 1422,
+ "masse_kg": 628.517,
  "laenge_mm": 2373.0,
  "breite_mm": 1430.0,
  "hoehe_max_mm": 244.8,
@@ -53,7 +53,7 @@
    "stufe": "K",
    "soll": 1,
    "ist": 1,
-   "masse_cad_kg": 1.9307,
+   "masse_cad_kg": 1.8861,
    "masse_sl_kg": 1.368956,
    "sekunden": 0.3
   },
@@ -77,7 +77,7 @@
    "ist": 249,
    "masse_cad_kg": 1.1796,
    "masse_sl_kg": 1.92097,
-   "sekunden": 3.6
+   "sekunden": 3.5
   },
   {
    "pos": "400.3",
@@ -97,9 +97,9 @@
    "stufe": "F",
    "soll": 6,
    "ist": 6,
-   "masse_cad_kg": 0.0994,
+   "masse_cad_kg": 0.1188,
    "masse_sl_kg": 0.1,
-   "sekunden": 5.4,
+   "sekunden": 647.2,
    "hinweis": "Stückzahl aus CAD (Normteile), Stückliste übernimmt sie"
   },
   {
@@ -119,10 +119,10 @@
    "generator": "verbinder.stromschiene",
    "stufe": "K",
    "soll": 6,
-   "ist": 44,
-   "masse_cad_kg": 1.0002,
+   "ist": 46,
+   "masse_cad_kg": 1.074,
    "masse_sl_kg": 0.612668,
-   "sekunden": 0.1,
+   "sekunden": 0.3,
    "hinweis": "Stückzahl aus CAD (Normteile), Stückliste übernimmt sie"
   },
   {
@@ -364,8 +364,8 @@
    "generator": "normteile.schraube",
    "stufe": "F",
    "soll": 84,
-   "ist": 154,
-   "masse_cad_kg": 0.5345,
+   "ist": 156,
+   "masse_cad_kg": 0.5448,
    "masse_sl_kg": 0.125139,
    "sekunden": 0.1,
    "hinweis": "Stückzahl aus CAD (Normteile), Stückliste übernimmt sie"
@@ -377,7 +377,7 @@
    "stufe": "F",
    "soll": 8,
    "ist": 16,
-   "masse_cad_kg": 0.5764,
+   "masse_cad_kg": 0.618,
    "masse_sl_kg": 0.282979,
    "sekunden": 0.1,
    "hinweis": "Stückzahl aus CAD (Normteile), Stückliste übernimmt sie"
@@ -401,9 +401,9 @@
    "stufe": "F",
    "soll": 6,
    "ist": 16,
-   "masse_cad_kg": 0.0099,
+   "masse_cad_kg": 0.0128,
    "masse_sl_kg": 0.021709,
-   "sekunden": 0.5,
+   "sekunden": 0.4,
    "hinweis": "Stückzahl aus CAD (Normteile), Stückliste übernimmt sie"
   },
   {
@@ -492,7 +492,7 @@
    "ist": 2,
    "masse_cad_kg": 47.4453,
    "masse_sl_kg": 47.4453,
-   "sekunden": 2.9
+   "sekunden": 2.8
   },
   {
    "pos": "600.2",
@@ -569,7 +569,7 @@
    "ist": 8,
    "masse_cad_kg": 0.3503,
    "masse_sl_kg": 0.3503,
-   "sekunden": 0.4,
+   "sekunden": 0.3,
    "hinweis": "Stückzahl aus CAD (Normteile), Stückliste übernimmt sie"
   },
   {
@@ -587,128 +587,211 @@
  "kollisionen": [
   [
    "Schaltbox_Wanne",
-   "Bolzenverlaengerung_HV250.plus",
-   102.5
+   "Schrumpfschlauch_HV_Zweig_6_Abgriff_minus__HV40.minus_OFFEN_B_HV40",
+   114.9
   ],
   [
-   "Schaltbox_Wanne",
-   "Bolzenverlaengerung_HV250.minus",
-   102.5
+   "HV_Zweig_2_Vorladeschuetz.b__Vorladewiderstand.a_OFFEN",
+   "Schmelzsicherung",
+   828.4
   ],
   [
-   "Schaltbox_Wanne",
-   "Bolzenverlaengerung_HV40.plus",
-   63.7
+   "HV_Zweig_2_Vorladeschuetz.b__Vorladewiderstand.a_OFFEN",
+   "Kabelschuh_HV_Zweig_4_Abgriff_plus__Schmelzsicherung.a_OFFEN_B_Schmelzsicherung",
+   16.3
   ],
   [
-   "Schaltbox_Wanne",
-   "Bolzenverlaengerung_HV40.minus",
-   63.7
+   "HV_Zweig_3_Vorladewiderstand.b__Abgriff_plus_OFFEN",
+   "Schiene_Hauptschuetz_plus.b__HV250.plus",
+   101.7
   ],
   [
+   "HV_Zweig_3_Vorladewiderstand.b__Abgriff_plus_OFFEN",
+   "Kabelschuh_HV_Zweig_3_Vorladewiderstand.b__Abgriff_plus_OFFEN_A_Vorladewiderstand",
+   25.3
+  ],
+  [
+   "HV_Zweig_3_Vorladewiderstand.b__Abgriff_plus_OFFEN",
+   "Kabelschuh_HV_Zweig_3_Vorladewiderstand.b__Abgriff_plus_OFFEN_B_Abgriff_plus",
+   25.3
+  ],
+  [
+   "HV_Zweig_3_Vorladewiderstand.b__Abgriff_plus_OFFEN",
+   "Schrumpfschlauch_Hauptschuetz_plus.b__HV250.plus",
+   17.0
+  ],
+  [
+   "HV_Zweig_4_Abgriff_plus__Schmelzsicherung.a_OFFEN",
    "Schiene_Pyrosicherung.b__Hauptschuetz_plus.a",
-   "Kabelschuh_HV_Zweig_1_Pyrosicherung.b__Vorladeschuetz.a_A_Pyrosicherung",
-   393.8
+   311.8
   ],
   [
-   "Schiene_Pyrosicherung.b__Hauptschuetz_plus.a",
-   "Schrumpfschlauch_HV_Zweig_1_Pyrosicherung.b__Vorladeschuetz.a_A_Pyrosicherung",
-   47.8
+   "HV_Zweig_4_Abgriff_plus__Schmelzsicherung.a_OFFEN",
+   "Pyrosicherung",
+   2484.4
   ],
   [
+   "HV_Zweig_5_Schmelzsicherung.b__HV40.plus_OFFEN",
+   "Wanddurchfuehrung_0_2",
+   191.5
+  ],
+  [
+   "HV_Zweig_5_Schmelzsicherung.b__HV40.plus_OFFEN",
+   "Wanddurchfuehrung_2_0",
+   78.0
+  ],
+  [
+   "HV_Zweig_6_Abgriff_minus__HV40.minus_OFFEN",
    "Schiene_Hauptschuetz_plus.b__HV250.plus",
-   "Kabelschuh_HV_Zweig_3_Vorladewiderstand.b__Hauptschuetz_plus.b_B_Hauptschuetz_plus",
-   414.6
+   139.6
   ],
   [
-   "Schiene_Hauptschuetz_plus.b__HV250.plus",
-   "Kabelschuh_HV_Zweig_4_Hauptschuetz_plus.b__Schmelzsicherung.a_A_Hauptschuetz_plus",
-   8.2
-  ],
-  [
-   "Schiene_Hauptschuetz_plus.b__HV250.plus",
-   "Schrumpfschlauch_HV_Zweig_3_Vorladewiderstand.b__Hauptschuetz_plus.b_B_Hauptschuetz_plus",
-   54.4
-  ],
-  [
-   "Schiene_Hauptschuetz_plus.b__HV250.plus",
-   "Schrumpfschlauch_HV_Zweig_4_Hauptschuetz_plus.b__Schmelzsicherung.a_A_Hauptschuetz_plus",
-   11.0
-  ],
-  [
+   "HV_Zweig_6_Abgriff_minus__HV40.minus_OFFEN",
    "Schiene_Hauptschuetz_minus.b__HV250.minus",
-   "Kabelschuh_HV_Zweig_6_Hauptschuetz_minus.b__HV40.minus_A_Hauptschuetz_minus",
-   588.9
+   6.3
   ],
   [
-   "Schiene_Hauptschuetz_minus.b__HV250.minus",
-   "Schrumpfschlauch_HV_Zweig_6_Hauptschuetz_minus.b__HV40.minus_A_Hauptschuetz_minus",
-   52.2
+   "HV_Zweig_6_Abgriff_minus__HV40.minus_OFFEN",
+   "Wanddurchfuehrung_0_0",
+   589.7
   ],
   [
-   "Bolzenverlaengerung_Vorladewiderstand.a",
-   "Hauptschuetz_minus",
-   69.4
+   "HV_Zweig_6_Abgriff_minus__HV40.minus_OFFEN",
+   "Wanddurchfuehrung_0_3",
+   174.1
   ],
   [
-   "Bolzenverlaengerung_Vorladewiderstand.b",
-   "Hauptschuetz_minus",
-   69.4
+   "HV_Zweig_6_Abgriff_minus__HV40.minus_OFFEN",
+   "Kabelschuh_HV_Zweig_6_Abgriff_minus__HV40.minus_OFFEN_A_Abgriff_minus",
+   433.8
   ],
   [
-   "BMS_Platine",
-   "Linsenkopf_122_M5_BT-310",
-   188.5
+   "HV_Zweig_6_Abgriff_minus__HV40.minus_OFFEN",
+   "Kabelschuh_HV_Zweig_6_Abgriff_minus__HV40.minus_OFFEN_B_HV40",
+   111.0
   ],
   [
-   "BMS_Platine",
-   "Linsenkopf_123_M5_BT-310",
-   188.5
+   "HV_Zweig_6_Abgriff_minus__HV40.minus_OFFEN",
+   "Schrumpfschlauch_Hauptschuetz_plus.b__HV250.plus",
+   16.5
   ],
   [
-   "BMS_Platine",
-   "Linsenkopf_124_M5_BT-310",
-   188.5
+   "HV_Zweig_6_Abgriff_minus__HV40.minus_OFFEN",
+   "Schrumpfschlauch_Hauptschuetz_minus.b__HV250.minus",
+   37.5
   ],
   [
-   "BMS_Platine",
-   "Linsenkopf_125_M5_BT-310",
-   188.5
+   "Schiene_Hauptschuetz_plus.b__HV250.plus",
+   "Schrumpfschlauch_HV_Zweig_3_Vorladewiderstand.b__Abgriff_plus_OFFEN_B_Abgriff_plus",
+   3.3
+  ],
+  [
+   "Schiene_Shunt.b__Hauptschuetz_minus.a",
+   "Schrumpfschlauch_HV_Zweig_6_Abgriff_minus__HV40.minus_OFFEN_A_Abgriff_minus",
+   3.9
+  ],
+  [
+   "Abgriffbolzen_Abgriff_plus",
+   "Schrumpfschlauch_Hauptschuetz_plus.b__HV250.plus",
+   25.1
+  ],
+  [
+   "Abgriffbolzen_Abgriff_minus",
+   "Schrumpfschlauch_Hauptschuetz_minus.b__HV250.minus",
+   25.1
+  ],
+  [
+   "Wanddurchfuehrung_0_2",
+   "Hauptschuetz_plus",
+   31.9
+  ],
+  [
+   "Wanddurchfuehrung_0_2",
+   "Linsenkopf_132_M5_BT-711",
+   31.9
+  ],
+  [
+   "Wanddurchfuehrung_0_2",
+   "Deckel",
+   1916.6
+  ],
+  [
+   "Wanddurchfuehrung_0_3",
+   "Schrumpfschlauch_HV_Zweig_6_Abgriff_minus__HV40.minus_OFFEN_B_HV40",
+   190.9
+  ],
+  [
+   "Wanddurchfuehrung_2_0",
+   "Schrumpfschlauch_HV_Zweig_5_Schmelzsicherung.b__HV40.plus_OFFEN_B_HV40",
+   34.2
+  ],
+  [
+   "Kabelschuh_HV_Zweig_3_Vorladewiderstand.b__Abgriff_plus_OFFEN_B_Abgriff_plus",
+   "Schrumpfschlauch_Hauptschuetz_plus.b__HV250.plus",
+   210.3
+  ],
+  [
+   "Kabelschuh_HV_Zweig_4_Abgriff_plus__Schmelzsicherung.a_OFFEN_B_Schmelzsicherung",
+   "Schrumpfschlauch_HV_Zweig_2_Vorladeschuetz.b__Vorladewiderstand.a_OFFEN_B_Vorladewiderstand",
+   8.1
+  ],
+  [
+   "Kabelschuh_HV_Zweig_6_Abgriff_minus__HV40.minus_OFFEN_A_Abgriff_minus",
+   "Schrumpfschlauch_Hauptschuetz_minus.b__HV250.minus",
+   139.6
   ]
  ],
  "fehler": [
-  "700.1 schaltbox.gehaeuse: Masse CAD 1.931 kg gegen Stückliste 1.369 kg (+41.0 %)",
+  "700.1 schaltbox.gehaeuse: Masse CAD 1.886 kg gegen Stückliste 1.369 kg (+37.8 %)",
   "700.1b schaltbox.deckel: Masse CAD 0.937 kg gegen Stückliste 0.598 kg (+56.7 %)",
   "400.2 verbinder.zellverbinder_lfp: Masse CAD 1.180 kg gegen Stückliste 1.921 kg (-38.6 %)",
   "400.3 verbinder.hv_leitung: Masse CAD 0.578 kg gegen Stückliste 0.475 kg (+21.8 %)",
+  "400.4 verbinder.schaltbox_leitung: Masse CAD 0.119 kg gegen Stückliste 0.100 kg (+18.8 %)",
   "440.1 verbinder.pol_lasche: Masse CAD 0.016 kg gegen Stückliste 0.057 kg (-72.4 %)",
-  "440.2 verbinder.stromschiene: Masse CAD 1.000 kg gegen Stückliste 0.613 kg (+63.3 %)",
+  "440.2 verbinder.stromschiene: Masse CAD 1.074 kg gegen Stückliste 0.613 kg (+75.3 %)",
   "720.2 verbinder.trennbruecke: Masse CAD 0.052 kg gegen Stückliste 0.078 kg (-32.8 %)",
   "300.3 elektronik.ntc: Masse CAD 0.000 kg gegen Stückliste 0.000 kg (+44.9 %)",
   "360.3 elektronik.fpc_detail: Masse CAD 0.035 kg gegen Stückliste 0.022 kg (+54.3 %)",
   "580.1 normteile.dichtung: Masse CAD 0.021 kg gegen Stückliste 0.018 kg (+14.6 %)",
-  "590.1 normteile.schraube: Masse CAD 0.534 kg gegen Stückliste 0.125 kg (+327.1 %)",
-  "590.2 normteile.kabelschuh: Masse CAD 0.576 kg gegen Stückliste 0.283 kg (+103.7 %)",
+  "590.1 normteile.schraube: Masse CAD 0.545 kg gegen Stückliste 0.125 kg (+335.4 %)",
+  "590.2 normteile.kabelschuh: Masse CAD 0.618 kg gegen Stückliste 0.283 kg (+118.4 %)",
   "590.3 normteile.clip: Masse CAD 0.004 kg gegen Stückliste 0.007 kg (-50.1 %)",
-  "590.4 normteile.schrumpfschlauch: Masse CAD 0.010 kg gegen Stückliste 0.022 kg (-54.4 %)",
-  "Kollision Schaltbox_Wanne ↔ Bolzenverlaengerung_HV250.plus: 102.5 mm³",
-  "Kollision Schaltbox_Wanne ↔ Bolzenverlaengerung_HV250.minus: 102.5 mm³",
-  "Kollision Schaltbox_Wanne ↔ Bolzenverlaengerung_HV40.plus: 63.7 mm³",
-  "Kollision Schaltbox_Wanne ↔ Bolzenverlaengerung_HV40.minus: 63.7 mm³",
-  "Kollision Schiene_Pyrosicherung.b__Hauptschuetz_plus.a ↔ Kabelschuh_HV_Zweig_1_Pyrosicherung.b__Vorladeschuetz.a_A_Pyrosicherung: 393.8 mm³",
-  "Kollision Schiene_Pyrosicherung.b__Hauptschuetz_plus.a ↔ Schrumpfschlauch_HV_Zweig_1_Pyrosicherung.b__Vorladeschuetz.a_A_Pyrosicherung: 47.8 mm³",
-  "Kollision Schiene_Hauptschuetz_plus.b__HV250.plus ↔ Kabelschuh_HV_Zweig_3_Vorladewiderstand.b__Hauptschuetz_plus.b_B_Hauptschuetz_plus: 414.6 mm³",
-  "Kollision Schiene_Hauptschuetz_plus.b__HV250.plus ↔ Kabelschuh_HV_Zweig_4_Hauptschuetz_plus.b__Schmelzsicherung.a_A_Hauptschuetz_plus: 8.2 mm³",
-  "Kollision Schiene_Hauptschuetz_plus.b__HV250.plus ↔ Schrumpfschlauch_HV_Zweig_3_Vorladewiderstand.b__Hauptschuetz_plus.b_B_Hauptschuetz_plus: 54.4 mm³",
-  "Kollision Schiene_Hauptschuetz_plus.b__HV250.plus ↔ Schrumpfschlauch_HV_Zweig_4_Hauptschuetz_plus.b__Schmelzsicherung.a_A_Hauptschuetz_plus: 11.0 mm³",
-  "Kollision Schiene_Hauptschuetz_minus.b__HV250.minus ↔ Kabelschuh_HV_Zweig_6_Hauptschuetz_minus.b__HV40.minus_A_Hauptschuetz_minus: 588.9 mm³",
-  "Kollision Schiene_Hauptschuetz_minus.b__HV250.minus ↔ Schrumpfschlauch_HV_Zweig_6_Hauptschuetz_minus.b__HV40.minus_A_Hauptschuetz_minus: 52.2 mm³",
-  "Kollision Bolzenverlaengerung_Vorladewiderstand.a ↔ Hauptschuetz_minus: 69.4 mm³",
-  "Kollision Bolzenverlaengerung_Vorladewiderstand.b ↔ Hauptschuetz_minus: 69.4 mm³",
-  "Kollision BMS_Platine ↔ Linsenkopf_122_M5_BT-310: 188.5 mm³",
-  "Kollision BMS_Platine ↔ Linsenkopf_123_M5_BT-310: 188.5 mm³",
-  "Kollision BMS_Platine ↔ Linsenkopf_124_M5_BT-310: 188.5 mm³",
-  "Kollision BMS_Platine ↔ Linsenkopf_125_M5_BT-310: 188.5 mm³"
+  "590.4 normteile.schrumpfschlauch: Masse CAD 0.013 kg gegen Stückliste 0.022 kg (-41.0 %)",
+  "Kollision Schaltbox_Wanne ↔ Schrumpfschlauch_HV_Zweig_6_Abgriff_minus__HV40.minus_OFFEN_B_HV40: 114.9 mm³",
+  "Kollision HV_Zweig_2_Vorladeschuetz.b__Vorladewiderstand.a_OFFEN ↔ Schmelzsicherung: 828.4 mm³",
+  "Kollision HV_Zweig_2_Vorladeschuetz.b__Vorladewiderstand.a_OFFEN ↔ Kabelschuh_HV_Zweig_4_Abgriff_plus__Schmelzsicherung.a_OFFEN_B_Schmelzsicherung: 16.3 mm³",
+  "Kollision HV_Zweig_3_Vorladewiderstand.b__Abgriff_plus_OFFEN ↔ Schiene_Hauptschuetz_plus.b__HV250.plus: 101.7 mm³",
+  "Kollision HV_Zweig_3_Vorladewiderstand.b__Abgriff_plus_OFFEN ↔ Kabelschuh_HV_Zweig_3_Vorladewiderstand.b__Abgriff_plus_OFFEN_A_Vorladewiderstand: 25.3 mm³",
+  "Kollision HV_Zweig_3_Vorladewiderstand.b__Abgriff_plus_OFFEN ↔ Kabelschuh_HV_Zweig_3_Vorladewiderstand.b__Abgriff_plus_OFFEN_B_Abgriff_plus: 25.3 mm³",
+  "Kollision HV_Zweig_3_Vorladewiderstand.b__Abgriff_plus_OFFEN ↔ Schrumpfschlauch_Hauptschuetz_plus.b__HV250.plus: 17.0 mm³",
+  "Kollision HV_Zweig_4_Abgriff_plus__Schmelzsicherung.a_OFFEN ↔ Schiene_Pyrosicherung.b__Hauptschuetz_plus.a: 311.8 mm³",
+  "Kollision HV_Zweig_4_Abgriff_plus__Schmelzsicherung.a_OFFEN ↔ Pyrosicherung: 2484.4 mm³",
+  "Kollision HV_Zweig_5_Schmelzsicherung.b__HV40.plus_OFFEN ↔ Wanddurchfuehrung_0_2: 191.5 mm³",
+  "Kollision HV_Zweig_5_Schmelzsicherung.b__HV40.plus_OFFEN ↔ Wanddurchfuehrung_2_0: 78.0 mm³",
+  "Kollision HV_Zweig_6_Abgriff_minus__HV40.minus_OFFEN ↔ Schiene_Hauptschuetz_plus.b__HV250.plus: 139.6 mm³",
+  "Kollision HV_Zweig_6_Abgriff_minus__HV40.minus_OFFEN ↔ Schiene_Hauptschuetz_minus.b__HV250.minus: 6.3 mm³",
+  "Kollision HV_Zweig_6_Abgriff_minus__HV40.minus_OFFEN ↔ Wanddurchfuehrung_0_0: 589.7 mm³",
+  "Kollision HV_Zweig_6_Abgriff_minus__HV40.minus_OFFEN ↔ Wanddurchfuehrung_0_3: 174.1 mm³",
+  "Kollision HV_Zweig_6_Abgriff_minus__HV40.minus_OFFEN ↔ Kabelschuh_HV_Zweig_6_Abgriff_minus__HV40.minus_OFFEN_A_Abgriff_minus: 433.8 mm³",
+  "Kollision HV_Zweig_6_Abgriff_minus__HV40.minus_OFFEN ↔ Kabelschuh_HV_Zweig_6_Abgriff_minus__HV40.minus_OFFEN_B_HV40: 111.0 mm³",
+  "Kollision HV_Zweig_6_Abgriff_minus__HV40.minus_OFFEN ↔ Schrumpfschlauch_Hauptschuetz_plus.b__HV250.plus: 16.5 mm³",
+  "Kollision HV_Zweig_6_Abgriff_minus__HV40.minus_OFFEN ↔ Schrumpfschlauch_Hauptschuetz_minus.b__HV250.minus: 37.5 mm³",
+  "Kollision Schiene_Hauptschuetz_plus.b__HV250.plus ↔ Schrumpfschlauch_HV_Zweig_3_Vorladewiderstand.b__Abgriff_plus_OFFEN_B_Abgriff_plus: 3.3 mm³",
+  "Kollision Schiene_Shunt.b__Hauptschuetz_minus.a ↔ Schrumpfschlauch_HV_Zweig_6_Abgriff_minus__HV40.minus_OFFEN_A_Abgriff_minus: 3.9 mm³",
+  "Kollision Abgriffbolzen_Abgriff_plus ↔ Schrumpfschlauch_Hauptschuetz_plus.b__HV250.plus: 25.1 mm³",
+  "Kollision Abgriffbolzen_Abgriff_minus ↔ Schrumpfschlauch_Hauptschuetz_minus.b__HV250.minus: 25.1 mm³",
+  "Kollision Wanddurchfuehrung_0_2 ↔ Hauptschuetz_plus: 31.9 mm³",
+  "Kollision Wanddurchfuehrung_0_2 ↔ Linsenkopf_132_M5_BT-711: 31.9 mm³",
+  "Kollision Wanddurchfuehrung_0_2 ↔ Deckel: 1916.6 mm³",
+  "Kollision Wanddurchfuehrung_0_3 ↔ Schrumpfschlauch_HV_Zweig_6_Abgriff_minus__HV40.minus_OFFEN_B_HV40: 190.9 mm³",
+  "Kollision Wanddurchfuehrung_2_0 ↔ Schrumpfschlauch_HV_Zweig_5_Schmelzsicherung.b__HV40.plus_OFFEN_B_HV40: 34.2 mm³",
+  "Kollision Kabelschuh_HV_Zweig_3_Vorladewiderstand.b__Abgriff_plus_OFFEN_B_Abgriff_plus ↔ Schrumpfschlauch_Hauptschuetz_plus.b__HV250.plus: 210.3 mm³",
+  "Kollision Kabelschuh_HV_Zweig_4_Abgriff_plus__Schmelzsicherung.a_OFFEN_B_Schmelzsicherung ↔ Schrumpfschlauch_HV_Zweig_2_Vorladeschuetz.b__Vorladewiderstand.a_OFFEN_B_Vorladewiderstand: 8.1 mm³",
+  "Kollision Kabelschuh_HV_Zweig_6_Abgriff_minus__HV40.minus_OFFEN_A_Abgriff_minus ↔ Schrumpfschlauch_Hauptschuetz_minus.b__HV250.minus: 139.6 mm³",
+  "P6 Biegeradius Kabel HV_Zweig_3_Vorladewiderstand.b__Abgriff_plus_OFFEN: R_min 0.0 mm gegen 30.0 mm; Knick am Kabelschuh 57 Grad (1696.5, 661.7, 129.7); Knick am Kabelschuh 57 Grad (1661.8, 659.2, 182.3) (OFFEN-Zweig)",
+  "P6 Biegeradius Kabel HV_Zweig_6_Abgriff_minus__HV40.minus_OFFEN: R_min 0.0 mm gegen 40.0 mm; Knick am Kabelschuh 150 Grad (1627.2, 732.2, 183.3); Knick am Kabelschuh 88 Grad (1563.5, 621.6, 179.5) (OFFEN-Zweig)",
+  "P6 Biegeradius Kabel HV_Plus: R_min 70.0 mm gegen 70.0 mm; gerades Stück hinter der Hülse 0.0 mm < 14.0 (1994.5, 62.2, 155.0)",
+  "P6 Biegeradius Kabel HV_Minus: R_min 70.0 mm gegen 70.0 mm; gerades Stück hinter der Hülse 0.0 mm < 14.0 (1994.5, 1367.8, 155.0)"
  ],
  "ctx": {
   "var": "LFP",
@@ -1225,12 +1308,14 @@
   "A_g6_schienen_luftstrecke_mm",
   "A_g6_wanne_innenradius_mm",
   "A_g6_wanne_schraege_grad",
+  "A_g7_abgriffbolzen_mm",
   "A_g7_anordnung_datei",
   "A_g7_bolzen_ueberstand_mm",
   "A_g7_durchfuehrung_mm",
   "A_g7_geraet_fusslasche_mm",
   "A_g7_geraet_schraube_gewinde_mm",
   "A_g7_kabel_biegefaktor",
+  "A_g7_kabel_gerade_nach_huelse",
   "A_g7_kabel_vorlade_aussen_mm",
   "A_g7_kabel_vorlade_querschnitt_mm2",
   "A_g7_kabel_zweig40_aussen_mm",
@@ -1238,6 +1323,7 @@
   "A_g7_kabelschuh_zweig_mm",
   "A_g7_scheibe_mm",
   "A_g7_schrumpf_kabelende_mm",
+  "A_g7_wanddurchbruch_mm",
   "A_luft_mm",
   "A_pad_mm",
   "A_quertraeger_anzahl",
@@ -1251,6 +1337,6 @@
   "A_zellverbinder_LFP_mm",
   "A_zellzahl_LFP"
  ],
- "sekunden": 54.1,
+ "sekunden": 693.4,
  "nur": []
 }

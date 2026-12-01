@@ -102,6 +102,16 @@ isol = [t for t in teile if t["g"] == "isol"]
 umgebung = [t for t in teile if t["g"] in ("box", "befschr")]
 
 verletzt, notizen, minima = [], [], []
+ZONE = os.environ.get("LUFT_ZONE", "0") == "1"; zone_aus = []                 # Schalter: Anschlusszone (VER-009b, Annahme A_g7_anschlusszone_mm)
+ZONE_R = json.load(open("/home/cae/hermes/batterie/cad/baukasten/annahmen_g5.json", encoding="utf-8"))["A_g7_anschlusszone_mm"]["wert"]
+def gerat_von(n):
+    """Gerät/Stecker aus dem Teilenamen (Bolzen_<Gerät>_i, Kabelschuh ..._A_<Gerät>, Bolzenverlaengerung_/Scheibe_/Mutter_<Klemme>); None bei Schienen/Kabeln"""
+    m = re.match(r"(?:Bolzen_|Bolzenverlaengerung_|Abgriffbolzen_|Scheibe_|Mutter_\d+_M8_BT_440_)?(.*)", n); r_ = m.group(1)
+    if n.startswith("Kabelschuh_"): mm = re.search(r"_[AB]_(.+)$", n); r_ = mm.group(1) if mm else ""
+    elif n.startswith("Mutter_") or n.startswith("Schiene_") or n.startswith("HV_Zweig_"): return None
+    for g in geraete:
+        if r_ == g or r_.startswith(g + "_") or r_.startswith(g) and len(r_) <= len(g) + 3: return g
+    return None
 def isol_dazwischen(a, b):
     """Isolierteil (Durchführung/Schrumpfschlauch), das beide Teile (fast) berührt oder umschließt -> Vermerk."""
     for s in isol:
@@ -113,6 +123,8 @@ for i, j in itertools.combinations(range(len(leit)), 2):
     if a["netz"] == b["netz"] or a["pot"] == b["pot"] and a["pot"]: continue
     r = dist(a, b, GRENZE)
     if r and r[0] < GRENZE:
+        if ZONE and gerat_von(a["name"]) and gerat_von(a["name"]) == gerat_von(b["name"]) and r[0] < ZONE_R:      # VER-009b-Regel (S12b): Pole desselben Geräts/Steckers innerhalb der Anschlusszone nicht melden
+            zone_aus.append(dict(paar=[a["name"], b["name"]], abstand_mm=round(r[0], 2), geraet=gerat_von(a["name"]))); continue
         iso = isol_dazwischen(a, b)
         e = dict(paar=[a["name"], b["name"]], potentiale=[a["pot"], b["pot"]], abstand_mm=round(r[0], 2), punkt_mm=[round(r[1].x, 1), round(r[1].y, 1), round(r[1].z, 1)], art="blank-blank")
         if iso and r[0] >= KRIECH: notizen.append(dict(e, vermerk=f"Isolierteil {iso} dazwischen, Kriechstrecke {KRIECH} mm erfüllt")); continue
@@ -152,7 +164,7 @@ allem = [v["abstand_mm"] for v in verletzt]
 erg = dict(hinweis="KI-generiert (Claude Sonnet 5.5, luftstrecke3d.py), Entwurf", kennung=KENN, fcstd=FCSTD, grenze_mm=GRENZE, kriechstrecke_mm=KRIECH,
            leitfaehige_teile=len(leit), kabel=len(kabel), umgebungsteile=len(umgebung), isolierteile=len(isol), netze=len(netz), potential_konflikte=konflikt,
            potential_unbekannt=unbekannt, gruppen=gruppen, verletzungen=sorted(verletzt, key=lambda e: e["abstand_mm"]), vermerke=notizen, kleinster_abstand_mm=min(allem) if allem else None,
-           bestanden=(not verletzt and not konflikt))
+           zone_regel=ZONE, zone_ausgenommen=zone_aus, bestanden=(not verletzt and not konflikt))
 os.makedirs(AUS, exist_ok=True)
 json.dump(erg, open(os.path.join(AUS, f"luftstrecke3d_{KENN}.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 print("GRUPPEN", {k: (v["anzahl"], v["kleinster_abstand_mm"]) for k, v in gruppen.items()}); print("LUFT", KENN, "bestanden" if erg["bestanden"] else "DURCHGEFALLEN", len(verletzt), "Verletzungen,", len(konflikt), "Potentialkonflikte,", len(notizen), "Vermerke, Teile", len(leit))
