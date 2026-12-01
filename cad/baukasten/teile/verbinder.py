@@ -2,8 +2,10 @@
 """Verbinder: Zellverbinder/Abgriffe/Gruppenverbinder (BT-410/420), HV-Leitung BT-430, Pol-Lasche und Stromschiene BT-440, Berührschutz BT-450,
 Trennbrücke BT-720/721, Servicedeckel BT-520 (Pos 520.2, LFP). Verschaltung aus teile/_verdrahtung.py (LFP Schleife ENT-148, NMC Mäander ENT-145).
 Logik der Lage aus cad/pack/pack_e2d.py; Maße nur über p() und a(). Stufe K, HV-Leitung F."""
-import math, os, os
+import math, os, json
 from kern import teil, p, a, Teil, quader, zylinder, bohrungen, rohr, setze, einbau, VAR, Part, V
+from pathlib import Path
+ROOT = Path(__file__).resolve().parents[3]
 from teile._verdrahtung import verdr
 
 
@@ -576,6 +578,43 @@ def _lug(ctx, n, idx, u, rc, s_over=None):
     return dict(palme=pal, barrel=bar, ende=ende, dir=u, dc=dc)
 
 
+def _router_wege(S):
+    """Zweigwege vom Router (VER-007, Opus 2026-12-01 Nachtrag 3): Datei G5_WEGE (Standard pm/verlegung/BT-710/wege_G.json, Lauf G = Freerouting auf Gerätelage S8) und board_G.json (Padlagen).
+    Je Zweig k (Klemmenpaar na, nb) der kürzeste Linienzug im Netzgraphen von Pad na nach Pad nb als Liste (x, y); fehlt Datei oder Weg: Eintrag fehlt (Rückfall alter Planer).
+    G5_ROUTER=0 schaltet den Router ab."""
+    import heapq
+    if os.environ.get("G5_ROUTER", "1") == "0": return {}
+    pf = ROOT / os.environ.get("G5_WEGE", "pm/verlegung/BT-710/wege_G.json"); bf = pf.parent / pf.name.replace("wege_", "board_")
+    if not pf.exists() or not bf.exists(): return {}
+    W = json.load(open(pf, encoding="utf-8"))["verbindungen"]; K = json.load(open(bf, encoding="utf-8"))["klemmen"]; out = {}
+    for k, (na, nb, art) in enumerate(S["zweige"]):
+        for nm, w in W.items():
+            if w["klasse"] == "HAUPT" or not w["verlegt"] or na not in w["pads"] or nb not in w["pads"] or na not in K or nb not in K: continue
+            G = {}
+            def nd(pt): return (round(pt[0] * 20) / 20, round(pt[1] * 20) / 20)
+            for pl in w["polylinien"]:
+                for P, Q in zip(pl, pl[1:]):
+                    a_, b_ = nd(P), nd(Q)
+                    if a_ == b_: continue
+                    d_ = math.dist(a_, b_); G.setdefault(a_, []).append((b_, d_)); G.setdefault(b_, []).append((a_, d_))
+            def nah(pt):
+                c = min(G, key=lambda g: math.dist(g, pt), default=None); return c if c is not None and math.dist(c, pt) < 2.0 else None
+            s0, g0 = nah(K[na]), nah(K[nb])
+            if s0 is None or g0 is None: continue
+            dist = {s0: 0.0}; vor = {}; pq = [(0.0, s0)]
+            while pq:
+                dc, c = heapq.heappop(pq)
+                if c == g0: break
+                if dc > dist.get(c, 1e18): continue
+                for n2, d_ in G[c]:
+                    if dc + d_ < dist.get(n2, 1e18): dist[n2] = dc + d_; vor[n2] = c; heapq.heappush(pq, (dc + d_, n2))
+            if g0 not in dist: continue
+            pth = [g0]
+            while pth[-1] != s0: pth.append(vor[pth[-1]])
+            out[k] = [tuple(K[na])] + list(reversed(pth))[1:-1] + [tuple(K[nb])]; break
+    return out
+
+
 def _zweige(ctx):
     """Die 6 Zweige als HV-Leitung: Winkel-Kabelschuh M8 an jedem Bolzen (liegt im Stapel nach der Schiene), Kabel als Rohrzug aus dem Barrel (Austritt längs der Bolzenachse nach außen),
     Biegeradius A_g7_kabel_biegefaktor × Außen-Ø, Kabelebene über den Geräten (Berührung der Isolierung mit Schienen ist zulässig, kein Kabel über einem Bolzen).
@@ -583,7 +622,7 @@ def _zweige(ctx):
     Liste dict(name, art, shape, L, gerade, lugs[(Name, palme, barrel)], d, q, ende_a, ende_b, versuche)."""
     if "zweige" in _verb(ctx): return _verb(ctx)["zweige"]
     from teile.schaltbox import _layout
-    S = _layout(ctx); st = _stapel(ctx); rails = _schienen(ctx); res = []
+    S = _layout(ctx); st = _stapel(ctx); rails = _schienen(ctx); res = []; RW = _router_wege(S)
     wall = a("A_g54_kabelschuh_huelse_wand_mm"); fak = a("A_g7_kabel_biegefaktor"); zf = S["innen"][2]; zw = S["box"][5]; x0, y0, _, x1, y1, _ = S["box"]; wd = a("A_e2_box_wand_mm")
     t = a(f"A_e2d_schiene_cu_{VAR}_mm")[1]; hmax = max(g["l"][2] for g in S["geraete"].values())
     # Hindernisse: Gerätekörper, Schienen, Bolzen mit Stapel und Mutter (Zylinder), Kabelschuhe anderer Bolzen kommen beim Anlegen dazu
@@ -700,10 +739,12 @@ def _zweige(ctx):
                     keine Durchdringung mit Geräten, Bolzen, Schuhen. Bevorzugt in der Reihenfolge der Liste (+z zuerst)."""
                     dd_ = 2 * rc + 2.0; dv_ = st[n_]["dv"]; lat_ = dv_.cross(up); lat_.normalize()
                     dirs_ = [up, (up + lat_) * 0.7071, (up - lat_) * 0.7071, lat_, lat_ * -1.0]
-                    cand_ = []
+                    cand_ = []; out_ = []
                     for u_ in dirs_:
                         for so_ in (0.0, dd_, -dd_, 2 * dd_, -2 * dd_):
-                            L0_ = _lug(ctx, n_, idx_, u_, rc, so_); cand_.append((L0_["ende"].z + (R if abs(u_.z) > 0.99 else 2 * R), abs(so_), len(cand_), u_, so_, L0_))
+                            L0_ = _lug(ctx, n_, idx_, u_, rc, so_)
+                            if L0_['ende'].z - r < zf + 0.5: _dbg.setdefault((n_, so_), ('boden', 'huelse')); continue          # Kabel (Radius r) am Hülsenende nicht unter Boden + 0,5 mm
+                            cand_.append((L0_["ende"].z + (R if abs(u_.z) > 0.99 else 2 * R), abs(so_), len(cand_), u_, so_, L0_))
                     cand_.sort(key=lambda c_: (abs(c_[3].z) < 0.99, round(c_[0], 1), c_[1], c_[2]))             # erst senkrechte Hülse (+z), dann gedreht; je Klasse niedrigste Kabelebene (Box nicht erhöhen)
                     if True:
                         for (_zs, _a, _i, u_, so_, L_) in cand_:
@@ -724,26 +765,51 @@ def _zweige(ctx):
                                         except Exception: bad_ = True
                                     if bad_: ok_ = False; _dbg.setdefault((n_, so_), (nm_, 'palme' if part_ is L_['palme'] else 'barrel')); break
                                 if not ok_: break
-                            if ok_: L_["u"] = u_; return L_
+                            if ok_:
+                                L_["u"] = u_; out_.append(L_)
+                                if len(out_) >= 6: break
+                        if out_: return out_
                     raise SystemExit(f'Kabelschuh an {n_} (Lage {idx_}): keine kollisionsfreie Drehlage {[v for k_, v in _dbg.items() if k_[0] == n_][:7]}')
-                La = lug_waehlen(na, ends[0][2]); Lb_ = lug_waehlen(nb, ends[1][2])      # Ringkabelschuh gedreht (Opus 2026-12-01)
-                A_, B_ = La["ende"], Lb_["ende"]; ua, ub = La["u"], Lb_["u"]
-                def zstart(E_, u_): return E_.z + (R if abs(u_.z) > 0.99 else 2 * R)       # Kabelebene: senkrecht ab Hülse + Bogen oben, waagerecht ab Hülse: Bogen unten + Bogen oben
-                zmin_ = max(zstart(A_, ua), zstart(B_, ub)); defizit = zmin_ + r + 1.0 - zw      # > 0: Höhe unter dem Deckel reicht nicht
-                def kette_(E_, u_, zc_):
-                    if abs(u_.z) > 0.99: return [E_, V(E_.x, E_.y, zc_)]
-                    P1_ = E_ + u_ * (R + 1.0); return [E_, P1_, V(P1_.x, P1_.y, zc_)]
-                for dz_c in range(0, 200, 5):
-                    zc = zmin_ + dz_c
-                    if zc + r > zw_p - 1.0: break
-                    ca_, cb_ = kette_(A_, ua, zc), kette_(B_, ub, zc)
-                    w_ = plane(ca_[-1], cb_[-1], zc)
-                    if w_ is None: continue
-                    pts = ca_ + [V(x_, y_, zc) for (x_, y_) in w_[1:-1]] + list(reversed(cb_)); pp = [pts[0]]
-                    for q_ in pts[1:]:
-                        if (q_ - pp[-1]).Length > 1e-6: pp.append(q_)
-                    if len(pp) < 2 or not pfad_ok(pp): continue
-                    kandidaten.append((sum((pp[i] - pp[i - 1]).Length for i in range(1, len(pp))), pp, ua, ub, La, Lb_, 90.0, 0.0, 0.0, zc))
+                LAs_ = lug_waehlen(na, ends[0][2]); LBs_ = lug_waehlen(nb, ends[1][2])      # Ringkabelschuh gedreht (Opus 2026-12-01); bis 6 Drehlagen je Ende, alle Paarungen als Kandidaten (Biegeradius-Prüfung pfad_ok entscheidet)
+                for La in LAs_:
+                  for Lb_ in LBs_:
+                    A_, B_ = La["ende"], Lb_["ende"]; ua, ub = La["u"], Lb_["u"]
+                    def zstart(E_, u_): return E_.z + (R if abs(u_.z) > 0.99 else 2 * R)       # Kabelebene: senkrecht ab Hülse + Bogen oben, waagerecht ab Hülse: Bogen unten + Bogen oben
+                    zmin_ = max(zstart(A_, ua), zstart(B_, ub)); defizit = zmin_ + r + 1.0 - zw      # > 0: Höhe unter dem Deckel reicht nicht
+                    def kette_(E_, u_, zc_):
+                        if abs(u_.z) > 0.99: return [E_, V(E_.x, E_.y, zc_)]
+                        P1_ = E_ + u_ * (R + 1.0); return [E_, P1_, V(P1_.x, P1_.y, zc_)]
+                    for dz_c in range(0, 200, 5):
+                        zc = zmin_ + dz_c
+                        if zc + r > zw_p - 1.0: break
+                        ca_, cb_ = kette_(A_, ua, zc), kette_(B_, ub, zc)
+                        quellen_ = []
+                        if k in RW: quellen_.append((0.0, RW[k]))                      # Router-Weg (Nachtrag 3) zuerst, Planer nur als Rückfall
+                        w_ = plane(ca_[-1], cb_[-1], zc)
+                        if w_ is not None: quellen_.append((1e6, w_))
+                        for (rang_, wq_) in quellen_:
+                            inner_ = [(x_, y_) for (x_, y_) in wq_[1:-1]]
+                            def voll_(inner):
+                                pts = ca_ + [V(x_, y_, zc) for (x_, y_) in inner] + list(reversed(cb_)); pp_ = [pts[0]]
+                                for q_ in pts[1:]:
+                                    if (q_ - pp_[-1]).Length > 0.5: pp_.append(q_)         # doppelte/fast gleiche Punkte entfernen ('Line through identical points')
+                                i_ = 1
+                                while i_ < len(pp_) - 1:                                  # kollineare Punkte entfernen
+                                    d1_ = pp_[i_] - pp_[i_ - 1]; d2_ = pp_[i_ + 1] - pp_[i_]; d1_.normalize(); d2_.normalize()
+                                    if d1_.dot(d2_) > 1 - 1e-6: del pp_[i_]
+                                    else: i_ += 1
+                                return pp_
+                            pp = voll_(inner_)
+                            for _ in range(30):                                           # Router-Weg: zu kurzes Teilstück (Bogen passt nicht) durch Weglassen eines Wegpunkts auflösen (nur Wegpunkte des Routers, nie Kabelschuh-Steigung)
+                                if rang_ > 0 or not inner_ or pfad_ok(pp): break
+                                cand_i = [j_ for j_ in range(len(inner_)) if len(inner_) > 0]
+                                def seglen_(j_):
+                                    q = V(inner_[j_][0], inner_[j_][1], zc); prev = V(*inner_[j_ - 1], zc) if j_ > 0 else ca_[-1]; nxt = V(*inner_[j_ + 1], zc) if j_ + 1 < len(inner_) else cb_[-1]
+                                    return min((q - prev).Length, (nxt - q).Length)
+                                j_ = min(cand_i, key=seglen_); del inner_[j_]; pp = voll_(inner_)
+                            if os.environ.get('G5_DBG') and (len(pp) < 2 or not pfad_ok(pp)) and dz_c == 0: print(f'DBG Zweig {k + 1} pfad_ok falsch rang={rang_} zc={zc - zf:.1f} ua={tuple(round(c_, 2) for c_ in ua)} ub={tuple(round(c_, 2) for c_ in ub)} R={R:.0f} seg=' + str([round((pp[i_ + 1] - pp[i_]).Length) for i_ in range(len(pp) - 1)]), flush=True)
+                            if len(pp) < 2 or not pfad_ok(pp): continue
+                            kandidaten.append((rang_ + sum((pp[i] - pp[i - 1]).Length for i in range(1, len(pp))), pp, ua, ub, La, Lb_, 90.0, 0.0, 0.0, zc))
                 kandidaten.sort(key=lambda c: c[0]); gr = {}
                 fremd = obst + [("zweig", g["shape"]) for g in gelegt] + [("lug", x) for g in gelegt for (_n, pa_, ba_) in g["lugs"] for x in (pa_, ba_)]
                 for (L_poly, pp, ua, ub, La, Lb_, ang, sa, sb, zc) in kandidaten:
@@ -758,12 +824,16 @@ def _zweige(ctx):
                         if nm in eigene or not bb.intersect(ob.BoundBox): continue
                         try: v = sol.common(ob).Volume
                         except Exception: v = 1.0
-                        if v > 1.0: koll = True; gr[nm] = gr.get(nm, 0) + 1; break
+                        if v > 1.0:
+                            koll = True; gr[nm] = gr.get(nm, 0) + 1
+                            if os.environ.get('G5_DBG'):
+                                cb_ = sol.common(ob).BoundBox; print(f'DBG Zweig {k + 1} Kollision {nm} V={v:.0f} common x{cb_.XMin:.0f}..{cb_.XMax:.0f} y{cb_.YMin:.0f}..{cb_.YMax:.0f} z{cb_.ZMin - zf:.0f}..{cb_.ZMax - zf:.0f} pp=' + str([(round(q_.x), round(q_.y), round(q_.z - zf)) for q_ in pp]), flush=True)
+                            break
                     if koll: continue
                     best = (L_poly, pp, ua, ub, La, Lb_, ang, sa, sb, zc, sol, Ln, ger); break
                 if best is None: raise SystemExit(f"Zweig {k + 1} {na} → {nb}: Höhendefizit {max(defizit, 0.0):.1f} mm (Kabelebene {zmin_ - zf:.1f} mm über Boden + Bogen, innen {zw - zf:.1f} mm); Gründe {gr} zw={zw - zf:.1f} kein kollisionsfreier Kabelweg gefunden ({versuche} Versuche) → Abbruch (c)/(b), melden")
                 L_poly, pp, ua, ub, La, Lb_, ang, sa, sb, zc, sol, Ln, ger = best
-                print(f'ZWEIG {k + 1} {na}>{nb} zc={zc - zf:.1f} mm ueber Boden, Oberkante Kabel={zc + r - zf:.1f}, innen={zw - zf:.1f}, Defizit={max(0.0, zc + r + 1.0 - zw):.1f} mm, Laenge={Ln:.0f}', flush=True)
+                print(f'ZWEIG {k + 1} {na}>{nb} quelle={"router" if L_poly < 1e6 else "planer"} zc={zc - zf:.1f} mm ueber Boden, Oberkante Kabel={zc + r - zf:.1f}, innen={zw - zf:.1f}, Defizit={max(0.0, zc + r + 1.0 - zw):.1f} mm, Laenge={Ln:.0f}', flush=True)
                 res_k = dict(pp=pp, name=f"HV_Zweig_{k + 1}_{na}__{nb}", art=art, shape=sol, L=Ln, gerade=ger, d=D, q=q, r=r, rc=rc, ende_a=La["ende"], ende_b=Lb_["ende"], dir_a=La["dir"], dir_b=Lb_["dir"],
                              lugs=[(f"A_{na}", La["palme"], La["barrel"]), (f"B_{nb}", Lb_["palme"], Lb_["barrel"])], zc=zc, winkel=ang, sa=sa, sb=sb, versuche=versuche, bogen=R, na=na, nb=nb,
                              ua=(ua.x, ua.y, ua.z), ub=(ub.x, ub.y, ub.z))

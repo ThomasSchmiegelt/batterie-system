@@ -7,7 +7,7 @@ H = os.path.dirname(os.path.abspath(__file__)); L, MP = sys.argv[1], sys.argv[2]
 dsn = f"{H}/schaltbox_{L}.dsn"; log = f"{H}/router_{L}.log"; ses = f"{H}/schaltbox_{L}.ses"
 orig = open(dsn).read()
 kos = re.findall(r"    \(keepout [^\n]*\n[^\n]*\n", orig)
-cmd = [os.path.expanduser("~/.local/opt/freerouting/freerouting.sh"), "--gui.enabled=false", "--router.fanout.enabled=false", "-mt", "1"]
+cmd = [os.path.expanduser("~/.local/opt/freerouting/freerouting.sh"), "--gui.enabled=false", "--router.fanout.enabled=false", "-mt", "1"] + os.environ.get("FR_EXTRA", "").split()
 versuche = []; T0 = time.time()
 for v in range(1, 7):
     s = orig

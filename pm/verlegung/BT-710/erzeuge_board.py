@@ -4,6 +4,7 @@ Läuft unter KiCad-Python:  flatpak run --command=python org.kicad.KiCad erzeuge
 Stufen: build (Board+Projekt), dsn (Export), ses (SES importieren, speichern, Bahnen als JSON)
 Läufe:  A = Pads Ø Scheibe, Bahn 25, Original-Polabstand (ohne Lasche)
         B = wie A, HAUPT-Bahnbreite = Polabstand - 10 mm (Näherung der Verjüngung an den Pads)
+        G = wie F auf anordnung_S8.json (Env VER_ANORDNUNG), Zweigwege für CAD (Opus 2026-12-01 Nachtrag 3)
         F = wie C, Körper-Keepouts um 10 mm je Seite geschrumpft (Router wendet 10 mm Clearance auch auf Keepouts an; ergibt 0 mm Bahnkante-Körper)
         E = wie C, aber nur H2 und H5 als Netze (Diagnose: innere Schienen ohne Wand-/Steckerpads)
         C = Pads auf Laschenlage von S5 (lasche.versatz_mm_LFP), Bahn 25
@@ -17,7 +18,7 @@ HIER = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.abspath(os.path.join(HIER, "..", "..", ".."))
 Z = os.path.join(ROOT, "pm/zerlegung/BT-710/umordnung")
 M = json.load(open(os.path.join(Z, "modell.json")))
-S5 = json.load(open(os.path.join(Z, "anordnung_S5.json")))
+S5 = json.load(open(os.path.join(Z, os.environ.get("VER_ANORDNUNG", "anordnung_S5.json"))))      # Lauf G: VER_ANORDNUNG=anordnung_S8.json (Hauptpfad Handlösung S8)
 AG5 = json.load(open(os.path.join(ROOT, "cad/baukasten/annahmen_g5.json")))
 
 SCHEIBE_D = AG5["A_g7_scheibe_mm"]["wert"][0]          # 16 mm
@@ -85,7 +86,7 @@ def pro_json(lauf, b_haupt):
                                                    {"netclass": "VORLADE", "pattern": "K1"}, {"netclass": "VORLADE", "pattern": "K2"}]}}
 
 def build(lauf):
-    mit_lasche = lauf in ("C", "E", "F")
+    mit_lasche = lauf in ("C", "E", "F", "G", "H")
     K = klemmen_welt(mit_lasche)
     # kleinster Polabstand der HAUPT-Pole (Hauptschütze) für Lauf B
     pol = min(math.dist(K["Hauptschuetz_plus.a"], K["Hauptschuetz_plus.b"]), math.dist(K["Hauptschuetz_minus.a"], K["Hauptschuetz_minus.b"]))
@@ -142,7 +143,7 @@ def build(lauf):
         if geraet != "Shunt":
             lx, ly, _ = M["geraete"][geraet]["lx_ly_lz_mm"]; k_ = S5["geraete"][geraet]["drehung_k"]
             wx, wy = (lx, ly) if k_ % 2 == 0 else (ly, lx)
-            if lauf == "F": wx, wy = wx - 2 * CLEAR, wy - 2 * CLEAR      # F: Keepout schrumpft um die 10 mm Clearance, die der Router auf Keepouts anwendet
+            if lauf in ("F", "G", "H"): wx, wy = wx - 2 * CLEAR, wy - 2 * CLEAR      # F: Keepout schrumpft um die 10 mm Clearance, die der Router auf Keepouts anwendet
             z = pcbnew.ZONE(b); z.SetIsRuleArea(True); z.SetDoNotAllowTracks(True); z.SetDoNotAllowVias(True)
             z.SetDoNotAllowPads(False); z.SetDoNotAllowFootprints(False); z.SetDoNotAllowZoneFills(True)
             z.SetLayerSet(LS(pcbnew.F_Cu)); z.SetZoneName("Koerper_" + geraet)

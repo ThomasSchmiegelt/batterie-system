@@ -1,0 +1,247 @@
+(pcb "/home/cae/hermes/batterie/pm/verlegung/BT-710/schaltbox_H.dsn"
+  (parser
+    (string_quote ")
+    (space_in_quoted_tokens on)
+    (host_cad "KiCad's Pcbnew")
+    (host_version "10.0.8")
+  )
+  (resolution um 10)
+  (unit um)
+  (structure
+    (layer F.Cu
+      (type signal)
+      (property
+        (index 0)
+      )
+    )
+    (layer B.Cu
+      (type signal)
+      (property
+        (index 1)
+      )
+    )
+    (boundary
+      (path pcb 0  441000 -346500  2000 -346500  2000 -180000  -20000 -180000
+            -20000 -40000  2000 -40000  2000 -2000  441000 -2000  441000 -346500)
+    )
+    (keepout "" (polygon F.Cu 0  182500 -28500  237500 -28500  237500 -52500  182500 -52500
+            182500 -28500))
+    (keepout "" (polygon F.Cu 0  155005 -85520  184995 -85520  184995 -94480  155005 -94480
+            155005 -85520))
+    (keepout "" (polygon F.Cu 0  27750 -25000  82250 -25000  82250 -91000  27750 -91000
+            27750 -25000))
+    (keepout "" (polygon F.Cu 0  309750 -28700  370250 -28700  370250 -81300  309750 -81300
+            309750 -28700))
+    (keepout "" (polygon F.Cu 0  150750 -138000  205250 -138000  205250 -204000  150750 -204000
+            150750 -138000))
+    (keepout "" (polygon F.Cu 0  236000 -190000  416000 -190000  416000 -320000  236000 -320000
+            236000 -190000))
+    (keepout "" (polygon F.Cu 0  395000 -120000  415000 -120000  415000 -160000  395000 -160000
+            395000 -120000))
+    (keepout "" (polygon F.Cu 0  255500 -82500  274500 -82500  274500 -97500  255500 -97500
+            255500 -82500))
+    (keepout "" (polygon F.Cu 0  262500 -130000  337500 -130000  337500 -150000  262500 -150000
+            262500 -130000))
+    (via "Via[0-1]_40000:20000_um")
+    (rule
+      (width 8000)
+      (clearance 10000)
+      (clearance 10000 (type smd_smd))
+    )
+  )
+  (placement
+    (component verlegung:Shunt
+      (place Shunt 105000 -266000 front 0 (PN Shunt))
+    )
+    (component verlegung:Hauptschuetz_plus
+      (place Hauptschuetz_plus 55000 -58000 front 0 (PN Hauptschuetz_plus))
+    )
+    (component verlegung:Vorladewiderstand
+      (place Vorladewiderstand 170000 -90000 front 0 (PN Vorladewiderstand))
+    )
+    (component verlegung:Schmelzsicherung
+      (place Schmelzsicherung 300000 -140000 front 0 (PN Schmelzsicherung))
+    )
+    (component ""
+      (place Isolationswaechter 405000 -140000 front 0 (PN Isolationswaechter))
+    )
+    (component ::1
+      (place BMS_Platine 326000 -255000 front 0 (PN BMS_Platine))
+    )
+    (component verlegung:Vorladeschuetz
+      (place Vorladeschuetz 340000 -55000 front 0 (PN Vorladeschuetz))
+    )
+    (component verlegung:HV_ein_plus
+      (place HV_ein_plus 285000 -8000 front 0 (PN HV_ein_plus))
+    )
+    (component verlegung:HV250
+      (place HV250 -8500 -118500 front 0 (PN HV250))
+    )
+    (component verlegung:HV40
+      (place HV40 -8500 -60550 front 0 (PN HV40))
+    )
+    (component verlegung:HV_ein_minus
+      (place HV_ein_minus 185000 -340500 front 0 (PN HV_ein_minus))
+    )
+    (component ::2
+      (place Gassensor 265000 -90000 front 0 (PN Gassensor))
+    )
+    (component verlegung:Hauptschuetz_minus
+      (place Hauptschuetz_minus 178000 -171000 front 0 (PN Hauptschuetz_minus))
+    )
+    (component verlegung:Pyrosicherung
+      (place Pyrosicherung 210000 -40500 front 0 (PN Pyrosicherung))
+    )
+  )
+  (library
+    (image verlegung:Shunt
+      (pin Round[T]Pad_16000.000000_um a_H4 31500 0)
+      (pin Round[T]Pad_16000.000000_um b_H5 -31500 0)
+    )
+    (image verlegung:Hauptschuetz_plus
+      (outline (polygon signal 0  27245 -32995  -27245 -32995  -27245 32995  27245 32995))
+      (pin Round[T]Pad_16000.000000_um a_H2 50750 17500)
+      (pin Round[T]Pad_16000.000000_um b_H3 50750 -17500)
+      (pin Round[B]Pad_16000.000000_um b_K3 50750 -17500)
+    )
+    (image verlegung:Vorladewiderstand
+      (outline (polygon signal 0  14990 -4475  -14990 -4475  -14990 4475  14990 4475))
+      (pin Round[B]Pad_16000.000000_um a_K2 10515 -27980)
+      (pin Round[B]Pad_16000.000000_um b_K3 -10515 -27980)
+    )
+    (image verlegung:Schmelzsicherung
+      (outline (polygon signal 0  37495 -9995  -37495 -9995  -37495 9995  37495 9995))
+      (pin Round[B]Pad_16000.000000_um a_K3 -61000 0)
+      (pin Round[B]Pad_16000.000000_um b_K4 61000 0)
+    )
+    (image ""
+      (outline (polygon signal 0  9995 -19995  -9995 -19995  -9995 19995  9995 19995))
+    )
+    (image ::1
+      (outline (polygon signal 0  89995 -64995  -89995 -64995  -89995 64995  89995 64995))
+    )
+    (image verlegung:Vorladeschuetz
+      (outline (polygon signal 0  30245 -26295  -30245 -26295  -30245 26295  30245 26295))
+      (pin Round[B]Pad_16000.000000_um a_K1 20125 -49800)
+      (pin Round[B]Pad_16000.000000_um b_K2 -20125 -49800)
+    )
+    (image verlegung:HV_ein_plus
+      (pin Round[T]Pad_16000.000000_um HV_ein_plus_H1 0 0)
+    )
+    (image verlegung:HV250
+      (pin Round[T]Pad_16000.000000_um minus_H6 0 -35000)
+      (pin Round[T]Pad_16000.000000_um plus_H3 0 0)
+    )
+    (image verlegung:HV40
+      (pin Round[B]Pad_16000.000000_um minus_K5 0 -20300)
+      (pin Round[B]Pad_16000.000000_um plus_K4 0 0)
+    )
+    (image verlegung:HV_ein_minus
+      (pin Round[T]Pad_16000.000000_um HV_ein_minus_H4 0 0)
+    )
+    (image ::2
+      (outline (polygon signal 0  9495 -7495  -9495 -7495  -9495 7495  9495 7495))
+    )
+    (image verlegung:Hauptschuetz_minus
+      (outline (polygon signal 0  27245 -32995  -27245 -32995  -27245 32995  27245 32995))
+      (pin Round[T]Pad_16000.000000_um a_H5 -50750 -17500)
+      (pin Round[T]Pad_16000.000000_um b_H6 -50750 17500)
+      (pin Round[B]Pad_16000.000000_um b_K5 -50750 17500)
+    )
+    (image verlegung:Pyrosicherung
+      (outline (polygon signal 0  27495 -11995  -27495 -11995  -27495 11995  27495 11995))
+      (pin Round[T]Pad_16000.000000_um a_H1 51000 0)
+      (pin Round[T]Pad_16000.000000_um b_H2 -51000 0)
+      (pin Round[B]Pad_16000.000000_um b_K1 -51000 0)
+    )
+    (padstack Round[B]Pad_16000.000000_um
+      (shape (circle B.Cu 16000))
+      (attach off)
+    )
+    (padstack Round[T]Pad_16000.000000_um
+      (shape (circle F.Cu 16000))
+      (attach off)
+    )
+    (padstack "Via[0-1]_40000:20000_um"
+      (shape (circle F.Cu 40000))
+      (shape (circle B.Cu 40000))
+      (attach off)
+    )
+  )
+  (network
+    (net H4
+      (pins Shunt-a_H4 HV_ein_minus-HV_ein_minus_H4)
+    )
+    (net H5
+      (pins Shunt-b_H5 Hauptschuetz_minus-a_H5)
+    )
+    (net H2
+      (pins Hauptschuetz_plus-a_H2 Pyrosicherung-b_H2)
+    )
+    (net H3
+      (pins Hauptschuetz_plus-b_H3 HV250-plus_H3)
+    )
+    (net K3
+      (pins Hauptschuetz_plus-b_K3 Vorladewiderstand-b_K3 Schmelzsicherung-a_K3)
+    )
+    (net K2
+      (pins Vorladewiderstand-a_K2 Vorladeschuetz-b_K2)
+    )
+    (net K4
+      (pins Schmelzsicherung-b_K4 HV40-plus_K4)
+    )
+    (net K1
+      (pins Vorladeschuetz-a_K1 Pyrosicherung-b_K1)
+    )
+    (net H1
+      (pins HV_ein_plus-HV_ein_plus_H1 Pyrosicherung-a_H1)
+    )
+    (net H6
+      (pins HV250-minus_H6 Hauptschuetz_minus-b_H6)
+    )
+    (net K5
+      (pins HV40-minus_K5 Hauptschuetz_minus-b_K5)
+    )
+    (class kicad_default
+      (circuit
+        (use_via "Via[0-1]_40000:20000_um")
+      )
+      (rule
+        (width 8000)
+        (clearance 10000)
+      )
+    )
+    (class ZWEIG40 K3 K4 K5
+      (circuit
+        (use_layer B.Cu)
+        (use_via "Via[0-1]_40000:20000_um")
+      )
+      (rule
+        (width 8000)
+        (clearance 10000)
+      )
+    )
+    (class VORLADE K1 K2
+      (circuit
+        (use_layer B.Cu)
+        (use_via "Via[0-1]_40000:20000_um")
+      )
+      (rule
+        (width 6000)
+        (clearance 10000)
+      )
+    )
+    (class HAUPT H1 H2 H3 H4 H5 H6
+      (circuit
+        (use_layer F.Cu)
+        (use_via "Via[0-1]_40000:20000_um")
+      )
+      (rule
+        (width 25000)
+        (clearance 10000)
+      )
+    )
+  )
+  (wiring
+  )
+)
