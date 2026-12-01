@@ -821,5 +821,22 @@
   "einheit": "mm",
   "herkunft": "Annahme ENT-216 (Sonnet 2026-12-01 aus Montagemessungen m24-m31, Opus prüft): Abgriffbolzen mindestens 100 mm vom nächsten Zweig-Partner, damit Hülse (38 mm) und zwei Bögen R=5xD (30 mm) davor und dahinter Platz haben",
   "status": "vorgeschlagen (Sonnet, Stellgröße, Opus-Prüfung offen)"
+ },
+ "A_g7_wanddurchbruch_mm": {
+  "wert": [
+   3.25,
+   20.0
+  ],
+  "einheit": "mm",
+  "herkunft": "Annahme Sonnet zu Vorgabe V-003 (Autor 2026-12-01 'öffnungen in die wanne für die kabel', Opus Nachtrag 5): Durchbruch je Wanddurchgang eines Leiters = Hüllkörper der Leiter im Wandbereich + seitlicher Rand (3,25 = Hülsenwand 3 + Spiel 0,25 aus A_g7_durchfuehrung_mm) je Seite; Isolierdurchführung als Rahmen PA_HV, Überstand innen = Kriechweg 20 mm (A_g7_durchfuehrung_mm). Lesart 'Querschnitt + 2 x Kriechweg' seitlich NICHT umgesetzt (würde 20 mm je Seite), Rückfrage an Opus",
+  "status": "vorgeschlagen (Sonnet, Freigabe offen)"
+ },
+ "A_g7_kabel_gerade_nach_huelse": {
+  "wert": [
+   1.0
+  ],
+  "einheit": "x D (Kabelaußendurchmesser)",
+  "herkunft": "Annahme Opus Nachtrag 6 (Vorgabe V-004 des Autors 2026-12-01 'die kabel haben einen knick'): hinter jeder Kabelschuhhülse ein gerades Kabelstück von mindestens 1 x D, erst danach der erste Bogen mit R >= 5 x D; umgesetzt Sonnet",
+  "status": "vorgeschlagen (Opus, Freigabe offen)"
  }
 }

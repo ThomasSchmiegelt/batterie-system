@@ -105,6 +105,30 @@ if os.environ.get("G5_KOLLISION", "1") == "1":
                 koll.append((alle[i].name, alle[j].name, round(v, 1)))
     for k in koll[:50]: fehler.append(f"Kollision {k[0]} ↔ {k[1]}: {k[2]} mm³")
 
+# ---------------------------------------------------------------- Tor P6 Biegeradius (V-004) und Tor P7 Wandspalt (V-003, Prüflücke P1)
+p6 = []; p7 = []
+try:
+    from teile.verbinder import p6_biegeradius
+    p6 = p6_biegeradius(ctx)
+except BaseException as ex_:
+    fehler.append(f"P6 nicht berechenbar: {ex_!r}")
+for e_ in p6:
+    if not e_["ok"]: fehler.append(f"P6 Biegeradius {e_['art']} {e_['name']}: R_min {e_['rmin']} mm gegen {e_['soll']} mm" + ("; " + "; ".join(f"{o_[0]} {o_[1] if o_[1] else ''}" for o_ in e_["orte"]) if e_["orte"] else "") + (" (OFFEN-Zweig)" if e_.get("offen") else ""))
+# P7: Leiter gegen Wanne mit Abstand (die Wanne wird mit Leiterform ausgeschnitten, die Positionsprüfung oben sieht das nie): jeder Leiter, dessen Hüllquader die Wanne berührt, muss >= Spiel (A_g7_durchfuehrung_mm[2]) Abstand haben
+try:
+    SPIEL = K.a("A_g7_durchfuehrung_mm")[2]; wanne = [t for t in alle if t.name.replace(" ", "_") == "Schaltbox_Wanne"]
+    if wanne:
+        wb = wanne[0].shape.BoundBox
+        for t in alle:
+            if not t.name.startswith(("Schiene_", "HV_Zweig_", "HV_Plus", "HV_Minus", "HV_Mitte")): continue
+            if not t.shape.BoundBox.intersect(wb): continue
+            d_ = wanne[0].shape.distToShape(t.shape)[0]
+            if d_ < SPIEL - 1e-6: p7.append((t.name, round(d_, 3)))
+        for n_, d_ in p7: fehler.append(f"P7 Wandspalt: Leiter {n_} liegt mit {d_} mm an der Wanne (Soll >= {SPIEL} mm, Durchbruch mit Durchführung fehlt)")
+except BaseException as ex_:
+    fehler.append(f"P7 nicht berechenbar: {ex_!r}")
+(OUT / f"p6_p7_{VAR}.json").write_text(json.dumps(dict(p6=p6, p7=p7), ensure_ascii=False, indent=1, default=str), encoding="utf-8")
+
 # ---------------------------------------------------------------- Höhen
 zmax = max(t.shape.BoundBox.ZMax for t in alle) if alle else 0
 if alle:
