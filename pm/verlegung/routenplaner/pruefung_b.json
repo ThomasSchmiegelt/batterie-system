@@ -1,0 +1,68 @@
+{
+ "wege": "/home/cae/hermes/batterie/pm/verlegung/routenplaner/lauf_b/wege_laengste_frei.json",
+ "kabel": {
+  "5": {
+   "verlegt": false
+  },
+  "1": {
+   "verlegt": true,
+   "fehler": [],
+   "sweep_valid": true,
+   "laenge_mm": 240.5,
+   "radien_mm": [
+    30.0,
+    30.0,
+    30.0
+   ],
+   "R_min_mm": 30.0,
+   "R_soll_mm": 30.0,
+   "D_mm": 6.0,
+   "P6_bestanden": true,
+   "P6_hinweis": null,
+   "kollisionen_fest": [],
+   "kollisionen_gesamt": 0
+  },
+  "4": {
+   "verlegt": false
+  },
+  "2": {
+   "verlegt": true,
+   "fehler": [],
+   "sweep_valid": true,
+   "laenge_mm": 133.6,
+   "radien_mm": [
+    30.0,
+    30.0,
+    30.0
+   ],
+   "R_min_mm": 30.0,
+   "R_soll_mm": 30.0,
+   "D_mm": 6.0,
+   "P6_bestanden": true,
+   "P6_hinweis": null,
+   "kollisionen_fest": [],
+   "kollisionen_gesamt": 0
+  },
+  "3": {
+   "verlegt": true,
+   "fehler": [],
+   "sweep_valid": true,
+   "laenge_mm": 165.6,
+   "radien_mm": [
+    30.0,
+    30.0,
+    30.0
+   ],
+   "R_min_mm": 30.0,
+   "R_soll_mm": 30.0,
+   "D_mm": 6.0,
+   "P6_bestanden": true,
+   "P6_hinweis": null,
+   "kollisionen_fest": [],
+   "kollisionen_gesamt": 0
+  },
+  "6": {
+   "verlegt": false
+  }
+ }
+}

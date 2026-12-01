@@ -5,9 +5,9 @@ import sys, json, time, os, math
 import numpy as np
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import planer as P
-ordner, aus = sys.argv[1], sys.argv[2]; reih = sys.argv[3] if len(sys.argv) > 3 else "laengste"; FREI = (sys.argv[4] == "frei") if len(sys.argv) > 4 else False
+ordner, aus = sys.argv[1], sys.argv[2]; reih = sys.argv[3] if len(sys.argv) > 3 else "laengste"; FREI = (sys.argv[4] in ("frei", "alle")) if len(sys.argv) > 4 else False; ALLE = (sys.argv[4] == "alle") if len(sys.argv) > 4 else False
 term = json.load(open(f"{ordner}/terminals.json")); T0 = time.time()
-R = P.Raum(f"{ordner}/raster.npz", term); t_feld = time.time() - T0
+R = P.Raum(f"{ordner}/raster.npz", term); R.zone_an = os.environ.get("RP_ZONE", "1") == "1"; t_feld = time.time() - T0
 L = {k: float(np.linalg.norm(np.array(v["von"]["punkt"]) - np.array(v["nach"]["punkt"]))) for k, v in R.term.items()}
 reihenfolge = sorted(R.term, key=lambda k: -L[k] if reih == "laengste" else L[k])
 res = dict(reihenfolge=reihenfolge, variante=reih, voxel_mm=R.vox, felder_s=round(t_feld, 2), kabel={})
@@ -15,7 +15,7 @@ for k in reihenfolge:
     t0 = time.time(); r, S = P.plane_kabel(R, k, None); r["sekunden"] = round(time.time() - t0, 2); r["huelsenrichtung_geaendert"] = []
     if not r["ok"] and FREI:                # Variante a': Hülsenrichtung am Abgriff (waagerechte Hülse, z ca. 183 mm) frei drehbar, 8 Richtungen, beste zuerst
         tm = R.term[k]; Z = {"von": np.array(tm["von"]["punkt"]), "nach": np.array(tm["nach"]["punkt"])}
-        frei = [e for e in ("von", "nach") if abs(tm[e]["richtung_innen"][2]) < 0.1 and abs(Z[e][2] - 183.5) < 3.0]
+        frei = [e for e in ("von", "nach") if ALLE or (abs(tm[e]["richtung_innen"][2]) < 0.1 and abs(Z[e][2] - 183.5) < 3.0)]   # "alle": auch Geräteanschlüsse seitlich drehbar (V-002), nur Zusatzvariante
         for e in frei:
             ziel = Z["nach" if e == "von" else "von"] - Z[e]; ziel = ziel / np.linalg.norm(ziel)
             cand = sorted([np.array([math.cos(math.radians(a)), math.sin(math.radians(a)), 0.0]) for a in range(0, 360, 45)], key=lambda d: -(d @ ziel))

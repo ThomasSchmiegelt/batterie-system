@@ -19,11 +19,16 @@ class Raum:
         self.lug = {int(k[4:]): z[k] for k in z.files if k.startswith("lug_")}
         self.term = {int(k): v for k, v in term["kabel"].items()}
         self.edt = lambda m: ndi.distance_transform_edt(~m, sampling=self.vox).astype(np.float32)
+        self.own = {(int(k[4:].split("_")[0]), k.split("_")[2]): z[k] for k in z.files if k.startswith("own_")}
+        self.zone = {(int(k), e): v[e].get("zone") for k, v in term["kabel"].items() for e in ("von", "nach")}
+        self.zone_an = True                                   # VER-009b: Anschlusszone (Annahme Opus); False = VER-009 (Lauf 1)
+        self.blank_union = {}
         self.d_blank = {}
         for p in ("plus", "minus", "zwischen"):               # Abstand zu blanken Teilen ANDERER Potentiale
             m = np.zeros(self.shape, bool)
             for q in self.bare:
                 if q != p: m |= self.bare[q]
+            self.blank_union[p] = m
             self.d_blank[p] = self.edt(m)
         self.platziert = []                                   # (zeilen, D, edt der Mittellinie)
     def idx(self, P):  return (np.asarray(P, float) - self.o) / self.vox
@@ -32,11 +37,23 @@ class Raum:
 def luftfeld(R, k, D, forciert, vorwaerts=(), Rr=0.0):
     """Luft (mm) bis zur Sperrgrenze: >= 0 erlaubt. Körper D/2+1, blanke Fremdpotentiale 10+D/2, bereits verlegte Kabel D/2 + D_j/2 (anliegen erlaubt)."""
     t = R.term[k]; pot = t["potential"]
-    m = R.occ.copy()
+    zm = np.zeros(R.shape, bool)
+    if R.zone_an:
+        for e in ("von", "nach"):
+            z = R.zone.get((k, e)); own = R.own.get((k, e))
+            if not z or own is None: continue
+            c = np.array(z["achse_punkt"]); ax = np.array(z["achse_richtung"]); rr = z["radius_mm"]; ext = rr + max(abs(z["t_min"]), abs(z["t_max"])) + 4
+            a_, b_ = np.maximum(np.floor(R.idx(c - ext)).astype(int), 0), np.minimum(np.ceil(R.idx(c + ext)).astype(int) + 1, R.shape)
+            gx, gy, gz = np.meshgrid(*[np.arange(a_[i], b_[i]) for i in range(3)], indexing="ij"); Q = np.stack([gx, gy, gz], -1) * R.vox + R.o - c
+            tt = Q @ ax; rad = np.linalg.norm(Q - tt[..., None] * ax, axis=-1); cyl = (rad <= rr) & (tt >= z["t_min"]) & (tt <= z["t_max"])
+            sl = (slice(a_[0], b_[0]), slice(a_[1], b_[1]), slice(a_[2], b_[2])); zm[sl] |= cyl & own[sl]
+    m = R.occ & ~zm
     for j, l in R.lug.items():
         if j != k: m |= l                                     # eigene Kabelschuhe/Schrumpfschlauch sind kein Hindernis (Kabel sitzt dort)
     d_all = R.edt(m)
-    S = np.minimum(d_all - (D / 2 + LUFT_KOERPER), R.d_blank[pot] - (LUFT_BLANK + D / 2))
+    d_bl = R.edt(R.blank_union[pot] & ~zm) if zm.any() else R.d_blank[pot]
+    S = np.minimum(d_all - (D / 2 + LUFT_KOERPER), d_bl - (LUFT_BLANK + D / 2))
+    if zm.any(): S = np.minimum(S, R.edt(zm) - D / 2)         # in der Anschlusszone: nur Kontaktfreiheit zum eigenen Gerät (Kabelradius)
     for (_, Dj, dj) in R.platziert: S = np.minimum(S, dj - (D / 2 + Dj / 2))
     for (P_, d_, T_) in vorwaerts:                           # Halbraum: am Stummelende höchstens 90 Grad Ablenkung (Tangente <= R); der Stummel (Röhre) bleibt ausgenommen
         a_, b_ = np.maximum(np.floor(R.idx(P_ - 2 * Rr)).astype(int), 0), np.minimum(np.ceil(R.idx(P_ + 2 * Rr)).astype(int) + 1, R.shape)
@@ -148,6 +165,12 @@ def plane_kabel(R, k, Rad, rand_liste=RANDER, log=print, d0=None, d1=None, max_i
     p0, p1 = np.array(t["von"]["punkt"]), np.array(t["nach"]["punkt"])
     d0 = np.array(t["von"]["richtung_innen"]) if d0 is None else d0; d1 = np.array(t["nach"]["richtung_innen"]) if d1 is None else d1
     ok_g, Sg = gerade_ok(R, k, D, p0, d0, p1, d1)
+    if not ok_g:                                                   # Vorprüfung Anschluss: Hülsenachse 2D .. D+R muss frei sein (Stummel + Tangente)
+        S0 = luftfeld(R, k, D, [((p0, p0 + d0 * 2 * D), 1.0 * D), ((p1, p1 + d1 * 2 * D), 1.0 * D)])
+        xs = np.arange(2 * D, D + Rr + 0.1, 1.0)
+        for nm_, p_, d_ in (("von", p0, d0), ("nach", p1, d1)):
+            v_ = ndi.map_coordinates(S0, np.array([R.idx(p_ + d_ * x) for x in xs]).T, order=1, mode="nearest"); i_ = int(np.argmin(v_))
+            if v_[i_] < -0.5 * R.vox: return dict(ok=False, grund="Anschluss blockiert", anschluss=nm_, ort_mm=[round(float(x), 1) for x in p_ + d_ * xs[i_]], ueberschuss_mm=round(float(v_[i_]), 1), versuche=[]), S0
     if ok_g: return dict(ok=True, rand=0, poly=[list(map(float, p0)), list(map(float, p1))], D=D, R=Rr, versuche=[dict(art="Direktverbindung")], stub=[0, 0], pfad_zellen=0, d0=list(map(float, d0)), d1=list(map(float, d1))), Sg
     Ls, Le = GER * D, GER * D                                       # Stummel: 1xD gerade, wird nach der Ecke am Stummelende nachgeführt (Tangente)
     versuche = []

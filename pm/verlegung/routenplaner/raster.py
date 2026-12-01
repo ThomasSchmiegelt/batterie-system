@@ -53,7 +53,7 @@ for o in obj:
             ax = s.Axis; c = s.Center
             ts = [(v.Point - c).dot(ax) for v in f.Vertexes]; t0, t1 = min(ts), max(ts)
             if t1 - t0 < 2.0: continue
-            teile.append(dict(name=f"Bolzen_{o.Label}_{i}", g="bolzen", shape=Part.makeCylinder(s.Radius, t1 - t0, c + ax * t0, ax), pot=None, kab=None))
+            teile.append(dict(name=f"Bolzen_{o.Label}_{i}", g="bolzen", shape=Part.makeCylinder(s.Radius, t1 - t0, c + ax * t0, ax), pot=None, kab=None, ax=(ax.x, ax.y, ax.z), c=(c.x, c.y, c.z), dev=o.Label))
 for t in teile:
     t["bb"] = t["shape"].BoundBox
     if t["g"] == "schiene": t["pot"] = pot_schiene.get(t["name"])
@@ -121,8 +121,34 @@ for o in obj:
     for f in flach[:2]:
         n = f.normalAt(0, 0); c = f.CenterOfMass; ends.append(dict(punkt=[c.x, c.y, c.z], richtung_innen=[-n.x, -n.y, -n.z]))
     term[kn] = dict(label=o.Label, D=D, potential=pot_kab[kn], von=ends[0], nach=ends[1], laenge_alt_mm=o.Shape.Edges and sum(e.Length for e in o.Shape.Edges if "Circle" not in str(type(e.Curve)) and False) or None)
+# VER-009b: Anschlusszone je Anschluss (Annahme Opus 2026-12-01): Zylinder um den Bolzen, Radius = Kabelschuhlänge (Lb + Hülse) + 2 mm, Höhe = Bolzenstapel (Kabelschuh-Hüllquader entlang der Achse +-2 mm).
+# Für Teile desselben Geräts/Steckers (bzw. beim Abgriff: Abgriffbolzen und Schienen gleichen Potentials) gilt dort keine Sperrzone, nur Kontaktfreiheit (D/2).
+PW_, TL_, LB_, HU_ = AG["A_g7_kabelschuh_zweig_mm"]["wert"]; RZ = LB_ + HU_ + 2.0
+own_masks = {}
+def geraet_obj(name):
+    return [o for o in obj if (o.Label == name or o.Label.startswith(name + "_") or (o.Label.startswith(name) and len(o.Label) <= len(name) + 3)) and not gruppe(o.Label)]
+for kn, tm in term.items():
+    for e in ("von", "nach"):
+        P0 = FreeCAD.Vector(*tm[e]["punkt"]); vtx = Part.Vertex(P0)
+        lg = [t for t in teile if t["g"] == "lug" and t["kab"] == kn]
+        lg.sort(key=lambda t: vtx.distToShape(t["shape"])[0]); L0 = lg[0]
+        dev = re.search(r"_[AB]_(.+)$", L0["name"]).group(1)
+        if dev.startswith("Abgriff"):
+            ab = [o for o in obj if o.Label.startswith("Abgriffbolzen_") and o.Label.endswith(dev)]; ab.sort(key=lambda o: vtx.distToShape(o.Shape)[0]); b0 = ab[0]
+            own = [b0] + [o for o in obj if o.Label.startswith("Schiene_") and pot_schiene.get(san(o.Label)) == tm["potential"]]
+            bb = b0.Shape.BoundBox; c = (bb.Center.x, bb.Center.y, bb.Center.z); ax = (0.0, 0.0, 1.0)
+        else:
+            own = geraet_obj(dev) + [o for o in obj if o.Label.startswith("Bolzenverlaengerung_" + dev)]
+            bl = [t for t in teile if t["g"] == "bolzen" and t.get("dev") in [o.Label for o in own]]
+            bl.sort(key=lambda t: vtx.distToShape(t["shape"])[0]); c, ax = bl[0]["c"], bl[0]["ax"]
+        bbL = L0["shape"].BoundBox; axv = FreeCAD.Vector(*ax); cv = FreeCAD.Vector(*c)
+        ts = [(FreeCAD.Vector(x, y, z) - cv).dot(axv) for x in (bbL.XMin, bbL.XMax) for y in (bbL.YMin, bbL.YMax) for z in (bbL.ZMin, bbL.ZMax)]
+        m = np.zeros((nx, ny, nz), bool)
+        for o in own: raster(o.Shape, m)
+        own_masks[f"own_{kn}_{e}"] = m
+        tm[e]["zone"] = dict(geraet=dev, eigene_teile=[o.Label for o in own][:12], achse_punkt=list(c), achse_richtung=list(ax), radius_mm=RZ, t_min=min(ts) - 2.0, t_max=max(ts) + 2.0)
 np.savez_compressed(f"{OUT}/raster.npz", occ=occ, bare_plus=bare["plus"], bare_minus=bare["minus"], bare_zwischen=bare["zwischen"], origin=np.array([x0, y0, z0]), vox=VOX,
-                    **{f"lug_{k}": v for k, v in lug.items()})
+                    **{f"lug_{k}": v for k, v in lug.items()}, **own_masks)
 json.dump(dict(origin=[x0, y0, z0], vox=VOX, dim=[nx, ny, nz], box=[wanne.XMin, wanne.XMax, wanne.YMin, wanne.YMax, wanne.ZMin, wanne.ZMax], deckel_tiefer_mm=TIEFER, kabel=term,
                belegt=int(occ.sum()), bare={p: int(bare[p].sum()) for p in POTS}, teile_leit=len(leit)), open(f"{OUT}/terminals.json", "w"), indent=1)
 print("RASTER FERTIG", nx, ny, nz, int(occ.sum()), {p: int(bare[p].sum()) for p in POTS}, flush=True)

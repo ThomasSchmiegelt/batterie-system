@@ -1,0 +1,147 @@
+{
+ "K4_von": {
+  "punkt": [
+   1797.0,
+   718.7,
+   127.0
+  ],
+  "aktuell_ueberschuss_mm": -5.0,
+  "richtungen_ueberschuss_mm": {
+   "0grad": -3.0,
+   "45grad": -5.0,
+   "90grad": -5.0,
+   "135grad": -4.7,
+   "180grad": -5.0,
+   "225grad": -4.7,
+   "270grad": -1.0,
+   "315grad": -4.9,
+   "oben": 7.6
+  },
+  "frei": [
+   "270grad",
+   "oben"
+  ]
+ },
+ "K4_nach": {
+  "punkt": [
+   1661.8,
+   671.2,
+   183.3
+  ],
+  "aktuell_ueberschuss_mm": -2.6,
+  "richtungen_ueberschuss_mm": {
+   "0grad": -2.6,
+   "45grad": -7.7,
+   "90grad": -7.7,
+   "135grad": -12.8,
+   "180grad": -8.4,
+   "225grad": -4.9,
+   "270grad": -5.0,
+   "315grad": 1.3,
+   "oben": 2.7
+  },
+  "frei": [
+   "315grad",
+   "oben"
+  ]
+ },
+ "K5_von": {
+  "punkt": [
+   1563.5,
+   601.3,
+   179.5
+  ],
+  "aktuell_ueberschuss_mm": -3.5,
+  "richtungen_ueberschuss_mm": {
+   "0grad": 5.9,
+   "45grad": -5.1,
+   "90grad": -13.5,
+   "135grad": -9.9,
+   "180grad": 1.7,
+   "225grad": 7.0,
+   "270grad": -3.5,
+   "315grad": 2.8,
+   "oben": -3.5
+  },
+  "frei": [
+   "0grad",
+   "180grad",
+   "225grad",
+   "315grad"
+  ]
+ },
+ "K5_nach": {
+  "punkt": [
+   1933.0,
+   668.8,
+   177.0
+  ],
+  "aktuell_ueberschuss_mm": 9.0,
+  "richtungen_ueberschuss_mm": {
+   "0grad": 17.0,
+   "45grad": 29.0,
+   "90grad": 23.4,
+   "135grad": 13.0,
+   "180grad": 9.0,
+   "225grad": -2.2,
+   "270grad": -3.0,
+   "315grad": 13.5,
+   "oben": 9.0
+  },
+  "frei": [
+   "0grad",
+   "45grad",
+   "90grad",
+   "135grad",
+   "180grad",
+   "315grad",
+   "oben"
+  ]
+ },
+ "K6_von": {
+  "punkt": [
+   1563.5,
+   621.6,
+   179.5
+  ],
+  "aktuell_ueberschuss_mm": -9.7,
+  "richtungen_ueberschuss_mm": {
+   "0grad": 6.9,
+   "45grad": -11.5,
+   "90grad": -11.5,
+   "135grad": -9.2,
+   "180grad": 3.9,
+   "225grad": -9.9,
+   "270grad": -13.5,
+   "315grad": -4.3,
+   "oben": -3.5
+  },
+  "frei": [
+   "0grad",
+   "180grad"
+  ]
+ },
+ "K6_nach": {
+  "punkt": [
+   1591.9,
+   675.9,
+   183.3
+  ],
+  "aktuell_ueberschuss_mm": -9.7,
+  "richtungen_ueberschuss_mm": {
+   "0grad": -12.9,
+   "45grad": -1.2,
+   "90grad": 1.9,
+   "135grad": -5.0,
+   "180grad": -5.9,
+   "225grad": -7.7,
+   "270grad": -7.7,
+   "315grad": -14.0,
+   "oben": 2.7
+  },
+  "frei": [
+   "90grad",
+   "oben"
+  ]
+ }
+}
