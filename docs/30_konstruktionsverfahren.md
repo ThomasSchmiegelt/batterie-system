@@ -1,4 +1,4 @@
-| Dok.-Nr. | BAT-DOC-30 | Version | 0.1 | Status | Entwurf |
+| Dok.-Nr. | BAT-DOC-30 | Version | 0.2 | Status | Entwurf |
 |---|---|---|---|---|---|
 | Titel | Konstruktionsverfahren: Regeln vor dem CAD, Prüftore bei jeder Montage, Vorentwurf durch den Konstrukteur | Ersteller | Claude Opus 5.5 (KI) | Prüfer | – (Autor) |
 
@@ -79,6 +79,14 @@ Der KiCad-Weg ist frei und schon installiert, und er liefert die Machbarkeitsant
 | P5 | Masse, Stückliste | Montage plus Zerlegung P3 | ±2 % |
 
 Ziel ist ein Aufruf `bash cad/baukasten/tore.sh <BT>`, der P1 bis P5 nacheinander ausführt und einen Bericht schreibt. Bis dahin werden die Tore einzeln aufgerufen. Gerechnet wird über `systemd-run`, die Messläufe schreiben nach `cad/baukasten/ausgabe_mess/`.
+
+## 6 Grundsatz: fertigstellen mit benanntem Fehler (Autor 2026-12-01)
+> „prinzipiell ist ein fehler in ordnung so lange er auch benannt wird. auch das kann mit loops geregelt werden. bevor wir nichts haben, mit einem fehler fertigstellen und benennen.“
+
+1. **Jeder Lauf geht bis zum Ende,** also Montage, alle Tore, Bilder und Stand. Was nicht lösbar ist, bekommt im CAD die Kennung `…_OFFEN`. Es steht mit Ort, Tor und Grund in der **Fehlerliste** `pm/regeln/<BT>_fehler.json` bzw. im Torbericht.
+2. **Abbruch nur bei** technischem Defekt (Skript läuft nicht) oder einer neuen Auslegungsfrage, die der Autor entscheiden muss. Kollisionen, Luftstrecke und Biegeradius sind **kein** Abbruchgrund.
+3. **Fehlerschleife (/loop):** Je Durchlauf wird der schwerste offene Fehler bearbeitet. Danach laufen die Tore neu, der Stand wird archiviert (STAENDE.md) und die Fehlerliste aktualisiert. Die Schleife endet, wenn die Liste leer ist, wenn zwei Durchläufe keinen Fortschritt bringen oder wenn eine Auslegungsfrage an den Autor geht.
+4. **Freigabe** ist nur mit leerer oder vom Autor akzeptierter Fehlerliste möglich.
 
 ---
 *KI-generiert (Claude Opus 5.5, 2026-12-01). Status Entwurf. Freigabe nur durch den Autor.*
