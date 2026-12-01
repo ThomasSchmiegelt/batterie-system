@@ -768,6 +768,7 @@ def _zweige(ctx):
                             if ok_:
                                 L_["u"] = u_; out_.append(L_)
                                 if len(out_) >= 6: break
+                        if os.environ.get('G5_DBG'): print(f'DBG lug {n_} idx {idx_}: {len(out_)} Drehlagen ok; abgelehnt {[(k_[1], v_) for k_, v_ in _dbg.items() if k_[0] == n_][:8]}; ok u={[tuple(round(c_, 2) for c_ in l_["u"]) for l_ in out_]}', flush=True)
                         if out_: return out_
                     raise SystemExit(f'Kabelschuh an {n_} (Lage {idx_}): keine kollisionsfreie Drehlage {[v for k_, v in _dbg.items() if k_[0] == n_][:7]}')
                 LAs_ = lug_waehlen(na, ends[0][2]); LBs_ = lug_waehlen(nb, ends[1][2])      # Ringkabelschuh gedreht (Opus 2026-12-01); bis 6 Drehlagen je Ende, alle Paarungen als Kandidaten (Biegeradius-Prüfung pfad_ok entscheidet)

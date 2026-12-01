@@ -1,0 +1,585 @@
+{
+ "hinweis": "KI-generiert (Claude Sonnet 5.5, auswerte.py), Entwurf. Quelle: bahnen_/board_/drc_ Dateien dieses Ordners.",
+ "zusammenfassung": {
+  "lauf": "I",
+  "b_haupt_mm": 25.0,
+  "verlegt_haupt": 4,
+  "verlegt_zweig": 5,
+  "vias": 0,
+  "haupt_laenge_mm": 443.2,
+  "zweig_laenge_mm": 1197.7,
+  "kreuzungen_gleiche_lage": [],
+  "drc_arten": {
+   "clearance": 2,
+   "copper_edge_clearance": 2
+  },
+  "drc_summe": 4,
+  "drc_unverbunden": 2,
+  "rechenzeit_s": 4
+ },
+ "verbindungen": {
+  "H1": {
+   "klasse": "HAUPT",
+   "lage": "F",
+   "pads": [
+    "HV_ein_plus",
+    "Pyrosicherung.a"
+   ],
+   "verlegt": false,
+   "breite_mm": null,
+   "laenge_mm": 0,
+   "knicke": 0,
+   "polylinien": []
+  },
+  "H2": {
+   "klasse": "HAUPT",
+   "lage": "F",
+   "pads": [
+    "Pyrosicherung.b",
+    "Hauptschuetz_plus.a"
+   ],
+   "verlegt": true,
+   "breite_mm": 15.9998,
+   "laenge_mm": 53.3,
+   "knicke": 2,
+   "polylinien": [
+    [
+     [
+      105.75,
+      40.5
+     ],
+     [
+      105.75,
+      40.4434
+     ]
+    ],
+    [
+     [
+      105.75,
+      40.4434
+     ],
+     [
+      158.9434,
+      40.4434
+     ]
+    ],
+    [
+     [
+      158.9434,
+      40.4434
+     ],
+     [
+      159.0,
+      40.5
+     ]
+    ]
+   ]
+  },
+  "H3": {
+   "klasse": "HAUPT",
+   "lage": "F",
+   "pads": [
+    "Hauptschuetz_plus.b",
+    "HV250.plus"
+   ],
+   "verlegt": true,
+   "breite_mm": 15.9998,
+   "laenge_mm": 154.3,
+   "knicke": 3,
+   "polylinien": [
+    [
+     [
+      105.75,
+      113.5002
+     ],
+     [
+      52.6788,
+      113.5002
+     ]
+    ],
+    [
+     [
+      52.6788,
+      113.5002
+     ],
+     [
+      47.929,
+      118.25
+     ]
+    ],
+    [
+     [
+      105.75,
+      75.5
+     ],
+     [
+      105.75,
+      113.5002
+     ]
+    ],
+    [
+     [
+      -7.4881,
+      118.5
+     ],
+     [
+      -8.5,
+      118.5
+     ]
+    ],
+    [
+     [
+      47.929,
+      118.25
+     ],
+     [
+      47.679,
+      118.5
+     ]
+    ],
+    [
+     [
+      47.679,
+      118.5
+     ],
+     [
+      -7.4881,
+      118.5
+     ]
+    ]
+   ]
+  },
+  "H4": {
+   "klasse": "HAUPT",
+   "lage": "F",
+   "pads": [
+    "HV_ein_minus",
+    "Shunt.a"
+   ],
+   "verlegt": false,
+   "breite_mm": null,
+   "laenge_mm": 0,
+   "knicke": 0,
+   "polylinien": []
+  },
+  "H5": {
+   "klasse": "HAUPT",
+   "lage": "F",
+   "pads": [
+    "Shunt.b",
+    "Hauptschuetz_minus.a"
+   ],
+   "verlegt": true,
+   "breite_mm": 25.0,
+   "laenge_mm": 99.8,
+   "knicke": 2,
+   "polylinien": [
+    [
+     [
+      127.25,
+      202.2504
+     ],
+     [
+      73.5,
+      256.0004
+     ]
+    ],
+    [
+     [
+      73.5,
+      256.0004
+     ],
+     [
+      73.5,
+      266.0
+     ]
+    ],
+    [
+     [
+      127.25,
+      188.5
+     ],
+     [
+      127.25,
+      202.2504
+     ]
+    ]
+   ]
+  },
+  "H6": {
+   "klasse": "HAUPT",
+   "lage": "F",
+   "pads": [
+    "Hauptschuetz_minus.b",
+    "HV250.minus"
+   ],
+   "verlegt": true,
+   "breite_mm": 15.9998,
+   "laenge_mm": 135.8,
+   "knicke": 0,
+   "polylinien": [
+    [
+     [
+      -8.5,
+      153.5
+     ],
+     [
+      119.1162,
+      153.5
+     ]
+    ],
+    [
+     [
+      127.25,
+      153.5
+     ],
+     [
+      119.1162,
+      153.5
+     ]
+    ]
+   ]
+  },
+  "K1": {
+   "klasse": "VORLADE",
+   "lage": "B",
+   "pads": [
+    "Pyrosicherung.b",
+    "Vorladeschuetz.a"
+   ],
+   "verlegt": true,
+   "breite_mm": 6.0,
+   "laenge_mm": 227.8,
+   "knicke": 1,
+   "polylinien": [
+    [
+     [
+      159.0,
+      40.5
+     ],
+     [
+      295.825,
+      40.5
+     ]
+    ],
+    [
+     [
+      295.825,
+      40.5
+     ],
+     [
+      360.125,
+      104.8
+     ]
+    ]
+   ]
+  },
+  "K2": {
+   "klasse": "VORLADE",
+   "lage": "B",
+   "pads": [
+    "Vorladeschuetz.b",
+    "Vorladewiderstand.a"
+   ],
+   "verlegt": true,
+   "breite_mm": 6.0,
+   "laenge_mm": 175.4,
+   "knicke": 3,
+   "polylinien": [
+    [
+     [
+      190.515,
+      114.98
+     ],
+     [
+      190.515,
+      121.3018
+     ]
+    ],
+    [
+     [
+      190.515,
+      121.3018
+     ],
+     [
+      230.2174,
+      161.0042
+     ]
+    ],
+    [
+     [
+      230.2174,
+      161.0042
+     ],
+     [
+      263.6708,
+      161.0042
+     ]
+    ],
+    [
+     [
+      263.6708,
+      161.0042
+     ],
+     [
+      319.875,
+      104.8
+     ]
+    ]
+   ]
+  },
+  "K3": {
+   "klasse": "ZWEIG40",
+   "lage": "B",
+   "pads": [
+    "Vorladewiderstand.b",
+    "Hauptschuetz_plus.b",
+    "Schmelzsicherung.a"
+   ],
+   "verlegt": true,
+   "breite_mm": 6.0,
+   "laenge_mm": 193.4,
+   "knicke": 5,
+   "polylinien": [
+    [
+     [
+      169.485,
+      92.9628
+     ],
+     [
+      169.485,
+      114.98
+     ]
+    ],
+    [
+     [
+      169.485,
+      81.1278
+     ],
+     [
+      169.485,
+      92.9628
+     ]
+    ],
+    [
+     [
+      239.0,
+      140.0
+     ],
+     [
+      239.0,
+      132.3088
+     ]
+    ],
+    [
+     [
+      239.0,
+      132.3088
+     ],
+     [
+      199.654,
+      92.9628
+     ]
+    ],
+    [
+     [
+      199.654,
+      92.9628
+     ],
+     [
+      169.485,
+      92.9628
+     ]
+    ],
+    [
+     [
+      169.485,
+      81.1278
+     ],
+     [
+      168.5148,
+      81.1278
+     ]
+    ],
+    [
+     [
+      130.005,
+      75.5
+     ],
+     [
+      135.6328,
+      81.1278
+     ]
+    ],
+    [
+     [
+      135.6328,
+      81.1278
+     ],
+     [
+      168.5148,
+      81.1278
+     ]
+    ],
+    [
+     [
+      105.75,
+      75.5
+     ],
+     [
+      130.005,
+      75.5
+     ]
+    ]
+   ]
+  },
+  "K4": {
+   "klasse": "ZWEIG40",
+   "lage": "B",
+   "pads": [
+    "Schmelzsicherung.b",
+    "HV40.plus"
+   ],
+   "verlegt": true,
+   "breite_mm": 4.0,
+   "laenge_mm": 435.3,
+   "knicke": 8,
+   "polylinien": [
+    [
+     [
+      -6.7998,
+      58.8498
+     ],
+     [
+      -8.5,
+      60.55
+     ]
+    ],
+    [
+     [
+      36.9499,
+      58.8498
+     ],
+     [
+      -6.7998,
+      58.8498
+     ]
+    ],
+    [
+     [
+      149.6274,
+      135.4998
+     ],
+     [
+      139.3776,
+      125.25
+     ]
+    ],
+    [
+     [
+      139.3776,
+      125.25
+     ],
+     [
+      103.3501,
+      125.25
+     ]
+    ],
+    [
+     [
+      103.3501,
+      125.25
+     ],
+     [
+      36.9499,
+      58.8498
+     ]
+    ],
+    [
+     [
+      164.1002,
+      140.37
+     ],
+     [
+      159.23,
+      135.4998
+     ]
+    ],
+    [
+     [
+      159.23,
+      135.4998
+     ],
+     [
+      149.6274,
+      135.4998
+     ]
+    ],
+    [
+     [
+      361.0,
+      140.0
+     ],
+     [
+      322.9789,
+      178.0211
+     ]
+    ],
+    [
+     [
+      322.9789,
+      178.0211
+     ],
+     [
+      201.7513,
+      178.0211
+     ]
+    ],
+    [
+     [
+      201.7513,
+      178.0211
+     ],
+     [
+      164.1002,
+      140.37
+     ]
+    ]
+   ]
+  },
+  "K5": {
+   "klasse": "ZWEIG40",
+   "lage": "B",
+   "pads": [
+    "Hauptschuetz_minus.b",
+    "HV40.minus"
+   ],
+   "verlegt": true,
+   "breite_mm": 4.0,
+   "laenge_mm": 165.8,
+   "knicke": 1,
+   "polylinien": [
+    [
+     [
+      64.15,
+      153.5
+     ],
+     [
+      -8.5,
+      80.85
+     ]
+    ],
+    [
+     [
+      127.25,
+      153.5
+     ],
+     [
+      64.15,
+      153.5
+     ]
+    ]
+   ]
+  }
+ }
+}

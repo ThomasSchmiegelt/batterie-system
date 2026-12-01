@@ -1,7 +1,7 @@
 {
- "hinweis": "KI-generiert (Claude Sonnet 5.5, anordnung.py), Entwurf. VER-006 Schritt 2, Auftrag auftraege/2026-11-30_sonnet_umordnung_cad_BT-710.md. Koordinaten: Box-Außenecke vorn-links = (0,0), x nach hinten, y quer, mm.",
- "datum": "2026-12-01 09:24",
- "quelle_lauf": "start18.json",
+ "hinweis": "KI-generiert (Claude Sonnet 5.5), Entwurf. Stand S9 = S8 mit Vorladewiderstand um 10 mm in +x (weg von Hauptschuetz_plus.b, Opus-Entscheidung 2026-12-01, Zweig 3 Biegeradius 5xD).",
+ "datum": "2026-12-01 (S9)",
+ "quelle_lauf": "anordnung_S8.json, Vorladewiderstand +10 mm in x (Opus 2026-12-01)",
  "stecker_plus_y": "min",
  "box_aussen_mm": [
   443.0,
@@ -89,7 +89,7 @@
   },
   "Vorladewiderstand": {
    "mitte_mm": [
-    170.0,
+    180.0,
     87.0
    ],
    "drehung_k": 1,
@@ -102,11 +102,11 @@
     ],
     "schrauben_welt_mm": [
      [
-      185.0,
+      195.0,
       68.02
      ],
      [
-      155.0,
+      165.0,
       68.02
      ]
     ]
@@ -281,7 +281,7 @@
     -4.75
    ]
   },
-  "formel": "o = (Luftstrecke + Schienenbreite - Polabstand) / 2 je Pol nach außen (Annahme ENT-neu, ERWARTUNG §6)"
+  "formel": "o = (Luftstrecke + Schienenbreite - Polabstand) / 2 je Pol nach au\u00dfen (Annahme ENT-neu, ERWARTUNG \u00a76)"
  },
  "schienen": [
   {
@@ -438,14 +438,14 @@
    "von": "Vorladeschuetz.b",
    "nach": "Vorladewiderstand.a",
    "potential": "zwischen",
-   "luftlinie_manhattan_mm": 149.5
+   "luftlinie_manhattan_mm": 139.5
   },
   {
    "nr": 3,
    "von": "Vorladewiderstand.b",
    "nach": "Hauptschuetz_plus.b",
    "potential": "plus",
-   "luftlinie_manhattan_mm": 98.0
+   "luftlinie_manhattan_mm": 108.0
   },
   {
    "nr": 4,
@@ -516,7 +516,7 @@
     55.0
    ],
    "Vorladewiderstand": [
-    170.0,
+    180.0,
     87.0
    ],
    "Isolationswaechter": [

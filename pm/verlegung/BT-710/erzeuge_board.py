@@ -4,6 +4,7 @@ Läuft unter KiCad-Python:  flatpak run --command=python org.kicad.KiCad erzeuge
 Stufen: build (Board+Projekt), dsn (Export), ses (SES importieren, speichern, Bahnen als JSON)
 Läufe:  A = Pads Ø Scheibe, Bahn 25, Original-Polabstand (ohne Lasche)
         B = wie A, HAUPT-Bahnbreite = Polabstand - 10 mm (Näherung der Verjüngung an den Pads)
+        I = wie G auf anordnung_S9.json plus Steigzonen-Keepout (Hauptschienen auf B.Cu nur im Kreis Kabelschuhlänge Lb+hu + Biegeradius 5xD um jedes Zweig-Pad, ohne die am Pad endenden eigenen Schienen)
         G = wie F auf anordnung_S8.json (Env VER_ANORDNUNG), Zweigwege für CAD (Opus 2026-12-01 Nachtrag 3)
         F = wie C, Körper-Keepouts um 10 mm je Seite geschrumpft (Router wendet 10 mm Clearance auch auf Keepouts an; ergibt 0 mm Bahnkante-Körper)
         E = wie C, aber nur H2 und H5 als Netze (Diagnose: innere Schienen ohne Wand-/Steckerpads)
@@ -86,7 +87,7 @@ def pro_json(lauf, b_haupt):
                                                    {"netclass": "VORLADE", "pattern": "K1"}, {"netclass": "VORLADE", "pattern": "K2"}]}}
 
 def build(lauf):
-    mit_lasche = lauf in ("C", "E", "F", "G", "H")
+    mit_lasche = lauf in ("C", "E", "F", "G", "H", "I")
     K = klemmen_welt(mit_lasche)
     # kleinster Polabstand der HAUPT-Pole (Hauptschütze) für Lauf B
     pol = min(math.dist(K["Hauptschuetz_plus.a"], K["Hauptschuetz_plus.b"]), math.dist(K["Hauptschuetz_minus.a"], K["Hauptschuetz_minus.b"]))
@@ -143,7 +144,7 @@ def build(lauf):
         if geraet != "Shunt":
             lx, ly, _ = M["geraete"][geraet]["lx_ly_lz_mm"]; k_ = S5["geraete"][geraet]["drehung_k"]
             wx, wy = (lx, ly) if k_ % 2 == 0 else (ly, lx)
-            if lauf in ("F", "G", "H"): wx, wy = wx - 2 * CLEAR, wy - 2 * CLEAR      # F: Keepout schrumpft um die 10 mm Clearance, die der Router auf Keepouts anwendet
+            if lauf in ("F", "G", "H", "I"): wx, wy = wx - 2 * CLEAR, wy - 2 * CLEAR      # F: Keepout schrumpft um die 10 mm Clearance, die der Router auf Keepouts anwendet
             z = pcbnew.ZONE(b); z.SetIsRuleArea(True); z.SetDoNotAllowTracks(True); z.SetDoNotAllowVias(True)
             z.SetDoNotAllowPads(False); z.SetDoNotAllowFootprints(False); z.SetDoNotAllowZoneFills(True)
             z.SetLayerSet(LS(pcbnew.F_Cu)); z.SetZoneName("Koerper_" + geraet)
@@ -153,6 +154,45 @@ def build(lauf):
             ch.SetClosed(True); z.Outline().AddOutline(ch); b.Add(z)
             cy_ = pcbnew.PCB_SHAPE(fp); cy_.SetShape(pcbnew.SHAPE_T_RECT); cy_.SetLayer(pcbnew.F_CrtYd); cy_.SetWidth(mm(0.05))
             cy_.SetStart(VECTOR2I(mm(c[0] - wx / 2), mm(c[1] - wy / 2))); cy_.SetEnd(VECTOR2I(mm(c[0] + wx / 2), mm(c[1] + wy / 2))); fp.Add(cy_)
+
+    if lauf == "I" and os.environ.get("IZONEN", "1") == "1":
+        # Steigzone (Opus 2026-12-01 Nachtrag S9): Hauptschienen als Keepout auf B.Cu, nur im Kreis um jedes Zweig-Pad; Schienenhalbbreite um CLEAR geschrumpft (wie die Gerätekörper), da der Router CLEAR auf Keepouts anwendet
+        lb, hu = AG5["A_g7_kabelschuh_zweig_mm"]["wert"][2], AG5["A_g7_kabelschuh_zweig_mm"]["wert"][3]; fak = AG5["A_g7_kabel_biegefaktor"]["wert"]
+        DK = {"VORLADE": 6.0, "ZWEIG40": 8.0}; KL = {"K1": "VORLADE", "K2": "VORLADE", "K3": "ZWEIG40", "K4": "ZWEIG40", "K5": "ZWEIG40"}
+        def clip(poly, x0, y0, x1, y1):
+            out = poly
+            for ax, wert, keep_ge in ((0, x0, True), (0, x1, False), (1, y0, True), (1, y1, False)):
+                inp, out = out, []
+                for i in range(len(inp)):
+                    P, Q = inp[i], inp[(i + 1) % len(inp)]
+                    pi = P[ax] >= wert if keep_ge else P[ax] <= wert; qi = Q[ax] >= wert if keep_ge else Q[ax] <= wert
+                    if pi != qi:
+                        t = (wert - P[ax]) / (Q[ax] - P[ax]); out.append((P[0] + t * (Q[0] - P[0]), P[1] + t * (Q[1] - P[1])))
+                    if qi: out.append(Q)
+                if not out: break
+            return out
+        hb = B_HAUPT / 2 - CLEAR; nz = 0; zonen = []
+        for netz, pads in ZWEIG.items():
+            R_ = fak * DK[KL[netz]]; rad = lb + hu + R_
+            for pad in pads:
+                cx, cy = K[pad]
+                kreis = [(cx + rad * math.cos(2 * math.pi * i / 32), cy + rad * math.sin(2 * math.pi * i / 32)) for i in range(32)]
+                for sc in S5["schienen"]:
+                    if pad in (sc["von"], sc["nach"]): continue
+                    pl = sc["polylinie_mm"]
+                    for P, Q in zip(pl, pl[1:]):
+                        if abs(P[0] - Q[0]) > 1e-6 and abs(P[1] - Q[1]) > 1e-6: continue
+                        poly = clip(kreis, min(P[0], Q[0]) - hb, min(P[1], Q[1]) - hb, max(P[0], Q[0]) + hb, max(P[1], Q[1]) + hb)
+                        if len(poly) < 3: continue
+                        if os.environ.get("IBOX", "0") == "1":          # Rückfall: Rechteckhülle des Kreisausschnitts (konservativ, wenig Eckpunkte)
+                            xs = [q_[0] for q_ in poly]; ys = [q_[1] for q_ in poly]; poly = [(min(xs), min(ys)), (max(xs), min(ys)), (max(xs), max(ys)), (min(xs), max(ys))]
+                        z = pcbnew.ZONE(b); z.SetIsRuleArea(True); z.SetDoNotAllowTracks(True); z.SetDoNotAllowVias(True)
+                        z.SetDoNotAllowPads(False); z.SetDoNotAllowFootprints(False); z.SetDoNotAllowZoneFills(True)
+                        z.SetLayerSet(LS(pcbnew.B_Cu)); z.SetZoneName(f"Steigzone_{pad}_S{sc['nr']}_{nz}"); nz += 1
+                        ch = pcbnew.SHAPE_LINE_CHAIN()
+                        for (x_, y_) in poly: ch.Append(mm(x_), mm(y_))
+                        ch.SetClosed(True); z.Outline().AddOutline(ch); b.Add(z); zonen.append((pad, sc["nr"], round(rad, 1)))
+        print("steigzonen", len(zonen), zonen[:12])
     pcb = os.path.join(HIER, f"schaltbox_{lauf}.kicad_pcb")
     pcbnew.SaveBoard(pcb, b)
     json.dump(pro_json(lauf, b_haupt), open(os.path.join(HIER, f"schaltbox_{lauf}.kicad_pro"), "w"), indent=1)

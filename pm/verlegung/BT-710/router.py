@@ -7,9 +7,9 @@ H = os.path.dirname(os.path.abspath(__file__)); L, MP = sys.argv[1], sys.argv[2]
 dsn = f"{H}/schaltbox_{L}.dsn"; log = f"{H}/router_{L}.log"; ses = f"{H}/schaltbox_{L}.ses"
 orig = open(dsn).read()
 kos = re.findall(r"    \(keepout [^\n]*\n[^\n]*\n", orig)
-cmd = [os.path.expanduser("~/.local/opt/freerouting/freerouting.sh"), "--gui.enabled=false", "--router.fanout.enabled=false", "-mt", "1"] + os.environ.get("FR_EXTRA", "").split()
+cmd = [os.path.expanduser("~/.local/opt/freerouting/freerouting.sh"), "--gui.enabled=false", "--router.fanout.enabled=false", "-mt", os.environ.get("FR_MT", "1")] + os.environ.get("FR_EXTRA", "").split()
 versuche = []; T0 = time.time()
-for v in range(1, 7):
+for v in range(1, int(os.environ.get("VERSUCHE", "6")) + 1):
     s = orig
     if v > 1:
         k2 = kos[:]; random.Random(v).shuffle(k2)
@@ -19,12 +19,12 @@ for v in range(1, 7):
     t1 = time.time(); lf = open(log, "a"); lf.write(f"--- Versuch {v} Start {time.strftime('%F %H:%M:%S')}\n"); lf.flush()
     p = subprocess.Popen(cmd + ["-de", d, "-do", ses, "-mp", MP], stdout=lf, stderr=subprocess.STDOUT, start_new_session=True)
     ok = False
-    while time.time() - t1 < (150 if True else 0) or ok:
+    while time.time() - t1 < float(os.environ.get("FIRST", "150")) or ok:
         time.sleep(3)
         txt = open(log).read().split(f"--- Versuch {v}")[-1]
         if "pass #" in txt or p.poll() is not None: ok = True; break
     if not ok:
-        os.kill(p.pid, signal.SIGKILL); lf.write(f"--- Versuch {v} ohne ersten Durchlauf nach 150 s beendet\n"); lf.close(); versuche.append("haengt"); continue
+        os.kill(p.pid, signal.SIGKILL); lf.write(f"--- Versuch {v} ohne ersten Durchlauf nach FIRST s beendet\n"); lf.close(); versuche.append("haengt"); continue
     try:
         p.wait(timeout=int(os.environ.get("LIMIT", "1200")))
     except subprocess.TimeoutExpired:

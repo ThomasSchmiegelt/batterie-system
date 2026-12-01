@@ -41,5 +41,10 @@ Nacharbeit für „geeignet“: Wandpads als Randausnahme (flaches Bahnende) abb
 
 Vorschlag für `docs/08_ki_einsatz_protokoll.md`: 2026-12-01 | Sonnet 5.5 (claude-sonnet-5-5) | MEE.2/SYS.3 | Pilot VER-007 KiCad/Freerouting, Schaltbox BT-710 | pm/verlegung/BT-710/VER-007_ERGEBNIS.md | Prüfung: Opus liest drc.json, router.png, rechnet H2 nach | bedingt geeignet, offen: Einstufung durch Opus.
 
+## Nachtrag 2026-12-01 (Sonnet, Auftrag Opus): Einstellung Freerouting
+Für die Läufe G, H und I wird der Optimizer abgeschaltet (`--router.optimizer.enabled=false`, Umgebungsvariable `FR_EXTRA` in `router.py`). Grund: hängt sonst. Freerouting 2.5.0 blieb in der Optimizer-Stufe stehen (Lauf G in 6 Versuchen, Diagnoselauf H = Lauf F auf S5 ebenfalls); ohne Optimizer läuft Lauf G in 3 s (`router_G.log`). Von Opus bestätigt (Nachtrag 2026-12-01). Lauf G = F auf `anordnung_S8.json`, Lauf I = G auf `anordnung_S9.json` mit Steigzonen-Keepout auf B.Cu.
+
+**Grenze (Opus bestätigt 2026-12-01):** Keepouts auf B.Cu lassen Freerouting 2.5 hängen. Der Lauf I mit Steigzonen-Keepout (Hauptschienen als Kreisausschnitt Lb+hu+5xD um jedes Zweig-Pad, auch als Rechteckhülle) kam in keinem Versuch über den ersten Durchlauf (`router_I_haengt_mit_zonen.log`, `router_I_haengt_ibox.log`). Die Steigzone prüft stattdessen das CAD (Drehlagen-Auswahl und Kollisionsprüfung in `verbinder._zweige`). Auch ohne Zonen hängt Freerouting zufällig (S9: ein Lauf in 3 s, danach viele Versuche ohne Ergebnis); die Wege kommen aus `wege_I_ohneZonen.json`, sobald ein Versuch durchläuft.
+
 ---
 *KI-generiert (Claude Sonnet 5.5, 2026-12-01). Status Entwurf.*
