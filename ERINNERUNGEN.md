@@ -2,6 +2,32 @@
 
 KI-generiert (Claude Opus).
 
+
+## 2026-12-01 abends: Übergabe für morgen früh (Opus)
+- **Start morgen früh: Fehlerschleife BT-710** (BAT-DOC-30 §6) auf der Teilmontage.
+  - Werkzeug: `cad/teilmontage/tore_teil.sh`, ca. 1 min je Lauf.
+  - Ein Fehler je Durchlauf aus `pm/regeln/BT-710_fehler.json`, die schwersten zuerst:
+    1. F-S12b-L15 Kurzschluss Lasche Zweig 1 an Kabelschuh Zweig 2
+    2. Luftstrecken an Klemmen und Steckern (A)
+    3. Kollisionen
+  - Zweige 2/4/5/6 warten auf die Abgangsrichtungen des Autors (`pm/vorentwurf/BT-710/kabelenden_S12.json`, Skizze).
+  - Wanddurchführung: Entscheidung Autor offen.
+  - Schalter: ohne `G5_RP_WEGE` bzw. `G5_ALTPLANER=1` sind alle Kabel Platzhalter.
+- **Stand:**
+  - S12/S12b fertig mit 80 benannten Fehlern (TORE_S12b.md).
+  - VER-009 Routenplaner: mit exakten Enden 0/6, braucht Vorgaben.
+  - VER-010b Teilmontage PASS (66/26/57 s).
+- **Neu heute:**
+  - BAT-DOC-30 §6 (fertig mit benanntem Fehler) und §7 (nur Geändertes bauen)
+  - AGENTS.md „Rechenfehler vermeiden“
+  - W54 Mechanical SPICE
+  - Wissensnetz vernetzt mit Normteil-Ebene (Normteile 38 statt 64 seit a80dd3c, in der Fehlerliste)
+  - Ereignisgraph `~/hermes/buch/wissensgraph_ereignisse`
+- **Termine:**
+  - 9.12. Fraunhofer IEM, Gesprächsrunde im Format „Prof. Dumitrescu Tech Talk“. Vorbereitung `~/hermes/buch/vorbereitung_iem_0912/GESPRAECH.md`, Demopaket privat auf github.com/ThomasSchmiegelt/ki-engineering-demo. Der Autor testet auf dem Notebook bis ca. 5.12.
+  - 15.12. AI Tinkerers München, 2 min (Vorschlag im Chat, Ordner ait_1512/).
+- **Läuft weiter:** Skizzen-Server http://127.0.0.1:8765. Merge wip/umordnung-BT-710 → main nach der Schleife.
+
 ## 2026-11-30 – Ablauf an Automotive SPICE 4.1 ausgerichtet (Opus)
 - Auftrag Autor: Ablauf an ASPICE ausrichten, Recherche an Sonnet, Haiku und PI verteilen, danach umgestalten.
 - Recherche:
