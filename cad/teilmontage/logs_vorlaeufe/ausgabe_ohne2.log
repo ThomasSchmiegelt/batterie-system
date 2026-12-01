@@ -1,0 +1,5 @@
+TEILMONTAGE G5_NUR = zelle,schaltbox,verbinder,kaufteile,normteile,gehaeuse AUSGABE = cad/teilmontage/ausgabe_ohne2 OHNE_CACHE = 1
+CACHE: aus (--ohne-cache)
+fertig LFP: 1026 Teile, 573.87 kg, 48 Fehler, 830 s
+TEILMONTAGE fertig 830 s
+gesamt_s 846

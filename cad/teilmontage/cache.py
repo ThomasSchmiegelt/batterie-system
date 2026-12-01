@@ -26,7 +26,8 @@ def ser(o, blobs, FC, Part):
         if o.isNull(): sig = "null"
         else:
             b = o.BoundBox; c = o.CenterOfMass if hasattr(o, "CenterOfMass") and o.Volume else b.Center
-            sig = "%s|%.6g|%.6g|%.5g,%.5g,%.5g,%.5g,%.5g,%.5g|%.5g,%.5g,%.5g|%d,%d,%d" % (o.ShapeType, o.Volume, o.Area, b.XMin, b.YMin, b.ZMin, b.XMax, b.YMax, b.ZMax, c.x, c.y, c.z, len(o.Faces), len(o.Edges), len(o.Vertexes))
+            f_ = lambda x: "%.3f" % (round(x, 3) + 0.0)          # +0.0: aus -0.0 wird 0.0 (Vorzeichen von Rundungsrauschen war die Ursache instabiler Schluessel)
+            sig = "|".join([o.ShapeType, f_(o.Volume), f_(o.Area)] + [f_(v_) for v_ in (b.XMin, b.YMin, b.ZMin, b.XMax, b.YMax, b.ZMax, c.x, c.y, c.z)] + [str(len(o.Faces)), str(len(o.Edges)), str(len(o.Vertexes))])
         h = _sha(sig)
         if h not in blobs: blobs[h] = o.exportBrepToString()
         return {"__shape__": h}
@@ -64,10 +65,10 @@ def quellen(modul):
     return sorted(dat)
 
 def eingabe_hash():
-    h = hashlib.sha256()
+    h = hashlib.sha256(); h.update(Path(__file__).read_bytes())          # Schluesselverfahren selbst gehoert zum Schluessel
     fil = [ROOT / "pm/bauteile/parameter.json", BK / "farben.json"] + sorted(BK.glob("annahmen*.json"))
     for k, v in sorted(os.environ.items()):
-        if k.startswith(("G5_", "PACK_", "LUFT_")) and k != "G5_AUSGABE":
+        if k.startswith(("G5_", "PACK_", "LUFT_")) and k not in ("G5_AUSGABE", "G5_NUR"):
             h.update(f"{k}={v}\n".encode())
             p = ROOT / v
             if v and p.is_file(): fil.append(p)
