@@ -35,3 +35,21 @@ Gebaut werden nur die Schaltbox BT-710 und ihre Umgebung:
 - sich die Generatoren der Schaltbox oder die Prüfskripte ändern (Stichprobe Vollmontage je Schleifenende)
 - eine andere Baugruppe eine Teilmontage bekommt (eigener VER-Lauf)
 - vor jeder Freigabe: dann immer Vollmontage
+
+## Nachtrag VER-010b (2026-12-01, nach VER-010)
+Befund: `verbinder.schaltbox_leitung` braucht 647 s, das sind 91 % der Laufzeit. Die Zeit geht in die Suche des alten Planers für die Zweige, auch für Zweige, die am Ende OFFEN sind.
+
+**Erwartung nach Umbau:**
+- (1) Cache je Zweig bzw. je Leiter: Schlüssel aus den Endpunkten, der Richtung, dem Querschnitt und dem Weg.
+- (2) OFFEN-Zweige ohne Suche, nur als Platzhalter-Direktlinie, markiert. Der alte Planer läuft nur noch mit Schalter.
+- (3) Die 43 Fehltreffer im warmen Cache sind erklärt bzw. behoben.
+
+| Lauf | Erwartung |
+|---|---|
+| ohne Cache | ≤ 3 min |
+| eine Kabeländerung | ≤ 60 s |
+| warm | ≤ 60 s |
+
+**Ergebnisgleichheit:** Kollisionspaare und P2, P6, P7 wie S12b. Ausgenommen sind Paare, an denen OFFEN-Platzhalter beteiligt sind. Sie werden getrennt gelistet und gelten nicht als Fehler der Geometrie.
+
+**PASS/FAIL:** Die Laufzeiten werden erreicht, und die Gleichheit nach dieser Regel ist erfüllt.
