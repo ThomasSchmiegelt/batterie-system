@@ -1,0 +1,101 @@
+{
+ "anfrage": "battery disconnect unit bus bar pre-charge relay resistor layout insulated busbar junction box contactor",
+ "ab": "2015",
+ "inhaber": null,
+ "land": null,
+ "url": "https://patents.google.com/xhr/query?url=q%3D%28battery%2Bdisconnect%2Bunit%2Bbus%2Bbar%2Bpre-charge%2Brelay%2Bresistor%2Blayout%2Binsulated%2Bbusbar%2Bjunction%2Bbox%2Bcontactor%29%26num%3D10%26after%3Dpriority%3A20150101&exp=",
+ "zeit": "2026-12-01 21:41:27",
+ "gesamt": 47,
+ "treffer": [
+  {
+   "nr": "CN118478806A",
+   "url": "https://patents.google.com/patent/CN118478806A/en",
+   "titel": "Controller device for vehicle and new energy commercial vehicle",
+   "inhaber": "珠海格力电器股份有限公司",
+   "prioritaet": "2024-07-11",
+   "veroeffentlicht": "2024-08-13",
+   "kurz": "The present invention belongs to the technical field of new energy commercial vehicles, and discloses a vehicle controller device and a new energy commercial vehicle, the device includes a shell and a controller body, the controller body includes a four-in-one distribution box and a single motor …"
+  },
+  {
+   "nr": "CN222780274U",
+   "url": "https://patents.google.com/patent/CN222780274U/en",
+   "titel": "High voltage distribution box, battery pack and electric vehicle",
+   "inhaber": "孝感楚能新能源创新科技有限公司",
+   "prioritaet": "2024-07-23",
+   "veroeffentlicht": "2025-04-22",
+   "kurz": "The utility model relates to the technical field of high-voltage distribution boxes, and in particular to high-voltage distribution boxes, battery packs and electric vehicles. The high-voltage distribution box comprises a box body, a box cover and electrical components arranged on the upper part …"
+  },
+  {
+   "nr": "CN121355721A",
+   "url": "https://patents.google.com/patent/CN121355721A/en",
+   "titel": "High-voltage distribution boxes, battery systems and vehicles",
+   "inhaber": "惠州亿纬锂能股份有限公司",
+   "prioritaet": "2025-10-17",
+   "veroeffentlicht": "2026-01-16",
+   "kurz": "This application discloses a high-voltage distribution box, a battery system, and a vehicle. The high-voltage distribution box includes a distribution box body, a battery distribution unit, and at least one charging socket. The distribution box body is located inside the battery pack, the battery …"
+  },
+  {
+   "nr": "JP2025542231A",
+   "url": "https://patents.google.com/patent/JP2025542231A/en",
+   "titel": "Contactor device, high voltage power supply system and method for controlling …",
+   "inhaber": "ミューニック エレクトリフィケイション ゲー・エム・ベー・ハー",
+   "prioritaet": "2022-12-23",
+   "veroeffentlicht": "2025-12-25",
+   "kurz": "The present disclosure relates to a contactor device, a high-voltage power supply system including the contactor device, and a corresponding method for controlling the contactor device. The contactor device (200) comprises a contact arrangement including at least one movable busbar (106, 108) and …"
+  },
+  {
+   "nr": "CN122512571A",
+   "url": "https://patents.google.com/patent/CN122512571A/en",
+   "titel": "Energy storage battery systems and their control methods",
+   "inhaber": "合肥国轩高科动力能源有限公司",
+   "prioritaet": "2026-05-09",
+   "veroeffentlicht": "2026-08-04",
+   "kurz": "The application relates to the technical field of energy storage batteries and discloses an energy storage battery system and a control method thereof. The energy storage battery system comprises a comprehensive cabinet, a high-voltage box, a confluence cabinet, a battery management system and an …"
+  },
+  {
+   "nr": "CN121485417A",
+   "url": "https://patents.google.com/patent/CN121485417A/en",
+   "titel": "High-voltage control box and energy storage system",
+   "inhaber": "北京亿纬锂能有限公司",
+   "prioritaet": "2025-10-17",
+   "veroeffentlicht": "2026-02-06",
+   "kurz": "This application discloses a high-voltage control box and an energy storage system. The high-voltage control box includes a control circuit and a battery management module. The control circuit includes a fused switch, which comprises a main positive switch, a pre-charge positive switch, and a …"
+  },
+  {
+   "nr": "CN120511815A",
+   "url": "https://patents.google.com/patent/CN120511815A/en",
+   "titel": "Group string type converging and transforming integrated energy storage system",
+   "inhaber": "深圳市欣旺达能源科技有限公司",
+   "prioritaet": "2025-05-28",
+   "veroeffentlicht": "2025-08-19",
+   "kurz": "The present invention relates to the field of energy storage technology, and in particular to a string-type integrated energy storage system comprising a DC energy storage cabinet and a string-type integrated energy storage system. The string-type integrated energy storage system comprises an …"
+  },
+  {
+   "nr": "KR20250110311A",
+   "url": "https://patents.google.com/patent/KR20250110311A/en",
+   "titel": "Heat exchanger assembly and cooling system for EVTOL aircraft",
+   "inhaber": "아처 에비에이션 인크.",
+   "prioritaet": "2022-11-14",
+   "veroeffentlicht": "2025-07-18",
+   "kurz": "The cooling system includes a plurality of heat exchanger assemblies corresponding to a plurality of battery packs (120) and a fluid transfer assembly (1601, 2001, 2101). Each heat exchanger assembly (2200, 2220) includes a first heat exchanger inlet-outlet and a second heat exchanger inlet-outlet …"
+  },
+  {
+   "nr": "US20240047982A1",
+   "url": "https://patents.google.com/patent/US20240047982A1/en",
+   "titel": "Contactor damage and diagnostics",
+   "inhaber": "Eaton Intelligent Power Limited",
+   "prioritaet": "2019-05-31",
+   "veroeffentlicht": "2024-02-08",
+   "kurz": "A method includes interpreting a contactor open event and a contactor load value for a contactor positioned on a motive power circuit for a mobile application, determining that a contactor opening event under load has occurred in response to the contactor open event and the contactor load value, …"
+  },
+  {
+   "nr": "US20220337070A1",
+   "url": "https://patents.google.com/patent/US20220337070A1/en",
+   "titel": "Contactor damage and diagnostics",
+   "inhaber": "Eaton Intelligent Power Limited",
+   "prioritaet": "2017-11-08",
+   "veroeffentlicht": "2022-10-20",
+   "kurz": "A method includes interpreting a contactor open event and a contactor load value for a contactor positioned on a motive power circuit for a mobile application, determining that a contactor opening event under load has occurred in response to the contactor open event and the contactor load value, …"
+  }
+ ]
+}
