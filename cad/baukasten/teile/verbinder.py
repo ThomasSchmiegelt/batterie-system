@@ -498,6 +498,8 @@ def stromschiene(ctx, pos):
     for s in _schienen(ctx):
         teile.append(Teil("Schiene_" + s["name"], s["shape"], "Cu"))
         ctx.schneide(s["shape"], ["BT-710"], "wanddurchfuehrung")      # Durchführung der Schiene durch die Boxwand (Stecker liegen vor der Box)
+    for l_ in _laschen(ctx):                        # S12b: Laschen statt Kabel (Cu, isoliert nicht modelliert)
+        if l_["shape"] is not None: teile.append(Teil(l_["name"], l_["shape"], "Cu"))
     _zweige(ctx)                                    # Kabelschuhe der Zweige liegen im Stapel nach der Schiene; die Mutter sitzt am Stapelende (VER-006)
     for n, b in _stapel(ctx).items():
         P, d_ = b["pos"], b["dv"]
@@ -702,6 +704,107 @@ def _lugdir():
     return json.load(open(ROOT / pf, encoding="utf-8")) if pf and (ROOT / pf).exists() else {}
 
 
+def _laschen_set():
+    """Zweignummern (1-basiert), die als isolierte Kupferlasche statt als Kabel gebaut werden: Umgebungsvariable G5_LASCHEN="1,3" (Opus Nachtrag 1, Autor 2026-12-01)."""
+    return {int(x) for x in os.environ.get("G5_LASCHEN", "").split(",") if x.strip()}
+
+
+def _laschen(ctx):
+    """Laschen für kurze Zweige (S12b, Annahme A_g7_lasche): Cu-Streifen b x d (Vorladezweig 8 x 1,5, 40-A-Zweig 10 x 2) von Bolzen zu Bolzen, beide Bolzen senkrecht (Pad flach im Stapelplatz des
+    Zweigs, Quadrat 2 x Lochrand = 2 x 1,5 x 8 mm, Rundloch A_e2d_schiene_bohrung_mm), Z-Kröpfung: Steg am Padrand nach oben auf die Laschenebene z_run, waagerechter Zug in L-Form (x dann y oder y dann x).
+    Suche: Ebene z_run in 5-mm-Stufen, beide L-Formen; frei = kein Durchdringen (Volumen > 1 mm3) mit Geräten, Bolzenstapeln, Schienen und 10 mm Abstand zu blanken Schienen anderen Potentials;
+    sonst bester Versuch mit Vermerk OFFEN. NICHT modelliert: Biegeradien (scharfe Knicke), Schrumpfschlauch. Ergebnis in _verb(ctx)['laschen'] als Liste dict(name, shape, k, offen, grund, z_run, pfad)."""
+    if "laschen" in _verb(ctx): return _verb(ctx)["laschen"]
+    from teile.schaltbox import _layout
+    S = _layout(ctx); st = _stapel(ctx); rails = _schienen(ctx); res = []; LS = _laschen_set()
+    if not LS: _verb(ctx)["laschen"] = res; return res
+    AG_ = {k_: a(k_) for k_ in ("A_g7_lasche_vorlade_mm", "A_g7_lasche_zweig40_mm", "A_g7_lasche_lochrand_faktor")}
+    bo = a("A_e2d_schiene_bohrung_mm") / 2; tl = a("A_g7_kabelschuh_zweig_mm")[1]; zf = S["innen"][2]; zlim = S["box"][5] - 1.0
+    obst = []
+    for n, g in S["geraete"].items():
+        lx, ly, lz = g["l"]; obst.append(("geraet:" + n, setze(quader(-lx / 2, -ly / 2, 0, lx / 2, ly / 2, lz), S["lagen"][n])))
+    for s_ in rails: obst.append(("schiene:" + s_["name"], s_["shape"]))
+    nutm = a("A_g54_mutter_mm")[2]; nuts = a("A_g54_mutter_mm")[1]
+    for n, b in st.items(): obst.append(("bolzen:" + n, Part.makeCylinder(nuts / 2 + 0.5, b["ende"] + nutm, b["pos"], b["dv"])))
+    def strip(p0, p1, dick, bt, bw):
+        """Streifenstück von p0 nach p1 (achsparallel), Dicke bt, Breite bw; Dickenachse dick (nur bei senkrechtem Steg gebraucht, sonst z); verlängert um bt/2 an beiden Enden (Überlappung an der Kröpfung)."""
+        d = p1 - p0; u = _ax(d); n = dick if u == 2 else 2; m = 3 - u - n
+        lo = [0.0] * 3; hi = [0.0] * 3
+        lo[u] = min(p0[u], p1[u]) - bt / 2; hi[u] = max(p0[u], p1[u]) + bt / 2
+        lo[n] = p0[n] - bt / 2; hi[n] = p0[n] + bt / 2; lo[m] = p0[m] - bw / 2; hi[m] = p0[m] + bw / 2
+        return quader(lo[0], lo[1], lo[2], hi[0], hi[1], hi[2])
+    for k, (na, nb, art) in enumerate(S["zweige"]):
+        if (k + 1) not in LS: continue
+        bw, bt = AG_["A_g7_lasche_vorlade_mm"] if art == "vorlade" else AG_["A_g7_lasche_zweig40_mm"]
+        ph = AG_["A_g7_lasche_lochrand_faktor"] * 8.0                         # halbe Padkante = Lochrand 1,5 x d (d = M8)
+        pos = []; dvs = []
+        for n in (na, nb):
+            b = st[n]; idx = [i_ for i_, (kk, _e) in enumerate(b["lugs"]) if kk == k][0]
+            pos.append(b["pos"] + b["dv"] * (b["innen"] + idx * tl + tl / 2)); dvs.append(b["dv"])
+        A_, B_ = pos; minus_ = "minus" in na + nb; best = None; versuche = 0; G_ = 12.0     # G_: gerades Stück nach dem Steg vor der Richtungsänderung (Methodenwert)
+        def enden(P, dv, ziel, zr, vorz):
+            """Pad, Steg und erstes Beinstück eines Endes. Rückgabe (Teile, Top, h, Dickenachse). Senkrechter Bolzen: Steg am Padrand in Richtung vorz (Einheitsvektor x/y); waagerechter Bolzen: Steg senkrecht über dem Bolzen, erstes Bein längs der Bolzenachse zum Ziel hin (vorz = ±1)."""
+            teile_ = []
+            if abs(dv.z) > 0.99:
+                teile_.append(quader(P.x - ph, P.y - ph, P.z - bt / 2, P.x + ph, P.y + ph, P.z + bt / 2)); S_ = P + vorz * (ph - bt / 2); n_ax = _ax(vorz); h = vorz
+                teile_.append(strip(V(S_.x, S_.y, P.z), V(S_.x, S_.y, zr), n_ax, bt, bw)); top = V(S_.x, S_.y, zr)
+            else:
+                ax = _ax(dv); lo = [P.x - ph, P.y - ph, P.z - ph]; hi = [P.x + ph, P.y + ph, P.z + ph]; lo[ax] = P[ax] - bt / 2; hi[ax] = P[ax] + bt / 2
+                teile_.append(quader(lo[0], lo[1], lo[2], hi[0], hi[1], hi[2])); n_ax = ax; top = V(P.x, P.y, zr)
+                h = V(*[vorz if i_ == ax else 0 for i_ in range(3)])
+                teile_.append(strip(V(P.x, P.y, P.z), top, ax, bt, bw))
+            teile_.append(strip(top, top + h * G_, n_ax, bt, bw))
+            return teile_, top + h * G_, top
+        def kand_vorz(P, dv, Q):
+            if abs(dv.z) > 0.99:
+                d = Q - P; c = []
+                for ax in ((0, 1) if abs(d.x) >= abs(d.y) else (1, 0)):
+                    c.append(V(*[(1 if d[ax] >= 0 else -1) if i_ == ax else 0 for i_ in range(3)]))
+                return c
+            ax = _ax(dv); c = []
+            for sg in ((1, -1) if (Q - P)[ax] >= 0 else (-1, 1)): c.append(sg)
+            return c
+        for dz in range(5, 125, 5):
+            zr = max(A_.z, B_.z) + dz
+            if zr + bt / 2 > zlim: break
+            for va in kand_vorz(A_, dvs[0], B_):
+                for vb in kand_vorz(B_, dvs[1], A_):
+                    for erst_x in (True, False):
+                        TA, A1, _ta = enden(A_, dvs[0], B_, zr, va); TB, B1, _tb = enden(B_, dvs[1], A_, zr, vb)
+                        C_ = V(B1.x, A1.y, zr) if erst_x else V(A1.x, B1.y, zr)
+                        parts = TA + TB
+                        for p0_, p1_ in ((A1, C_), (C_, B1)):
+                            if (p1_ - p0_).Length > 1e-6: parts.append(strip(p0_, p1_, 2, bt, bw))
+                        sh = parts[0]
+                        for p_ in parts[1:]:
+                            try: sh = sh.fuse(p_)
+                            except Exception: pass
+                        sh = sh.removeSplitter()
+                        for P_, dv_ in ((A_, dvs[0]), (B_, dvs[1])): sh = sh.cut(Part.makeCylinder(bo, 3 * tl, P_ - dv_ * 1.5 * tl, dv_))
+                        versuche += 1; bb = sh.BoundBox; koll = []
+                        for nm, ob in obst:
+                            if nm in ("bolzen:" + na, "bolzen:" + nb): continue
+                            bo_ = ob.BoundBox; lim = 10.0 if nm.startswith("schiene:") and (("minus" in nm) != minus_) else 0.0
+                            if bb.XMin > bo_.XMax + lim or bo_.XMin > bb.XMax + lim or bb.YMin > bo_.YMax + lim or bo_.YMin > bb.YMax + lim or bb.ZMin > bo_.ZMax + lim or bo_.ZMin > bb.ZMax + lim: continue
+                            try:
+                                if lim and sh.distToShape(ob)[0] < lim: koll.append((nm, "<10 mm")); continue
+                                v = sh.common(ob).Volume
+                                if v > 1.0: koll.append((nm, round(v, 1)))
+                            except Exception: koll.append((nm, "?"))
+                        zug = sum(((p1_ - p0_).Length for p0_, p1_ in ((A1, C_), (C_, B1))))
+                        if best is None or (len(koll), zug) < (len(best[0]), best[5]): best = (koll, sh, zr, erst_x, [(q_.x, q_.y, q_.z) for q_ in (_ta, A1, C_, B1, _tb)], zug)
+                        if not koll: break
+                    if best and not best[0]: break
+                if best and not best[0]: break
+            if best and not best[0]: break
+        koll, sh, zr, erst_x, pts, zug = best
+        offen = None if not koll else f"Lasche trotz {versuche} Versuchen mit Treffern: {koll[:6]}"
+        res.append(dict(name=f"Lasche_Zweig_{k + 1}_{na}__{nb}" + ("_OFFEN" if offen else ""), shape=sh, k=k + 1, offen=offen, grund=offen, z_run=zr, pfad=pts, art=art, bw=bw, bt=bt, versuche=versuche, zug_mm=round(zug, 1)))
+        print(f"LASCHE {k + 1} {na}>{nb}: {bw:g} x {bt:g} mm, Ebene {zr - zf:.1f} mm über Boden, waagerechter Zug {zug:.0f} mm, {versuche} Versuche" + (f", OFFEN {offen[:200]}" if offen else ""), flush=True)
+    _verb(ctx)["laschen"] = res
+    return res
+
+
 def _zweige(ctx):
     """Die 6 Zweige als HV-Leitung: Winkel-Kabelschuh M8 an jedem Bolzen (liegt im Stapel nach der Schiene), Kabel als Rohrzug aus dem Barrel (Austritt längs der Bolzenachse nach außen),
     Biegeradius A_g7_kabel_biegefaktor × Außen-Ø, Kabelebene über den Geräten (Berührung der Isolierung mit Schienen ist zulässig, kein Kabel über einem Bolzen).
@@ -742,6 +845,9 @@ def _zweige(ctx):
         try:
             for k in reihenfolge:
                 na, nb, art = S["zweige"][k]
+                if (k + 1) in _laschen_set():                                   # S12b: Zweig wird Lasche (Autor 2026-12-01), kein Kabelschuh und kein Kabel; der Stapelplatz bleibt belegt
+                    for n_ in (na, nb): idx_stapel[n_] = idx_stapel.get(n_, 0) + 1
+                    continue
                 D, q = kz[art]; r = D / 2; R = fak * D; rc = r + wall; versuche = 0; best = None
                 up = V(0, 0, 1)
                 ends = []

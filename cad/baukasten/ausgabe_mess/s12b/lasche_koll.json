@@ -1,0 +1,68 @@
+{
+ "laschen": [
+  "Lasche_Zweig_1_Pyrosicherung_b__Vorladeschuetz_a",
+  "Lasche_Zweig_3_Vorladewiderstand_b__Abgriff_plus"
+ ],
+ "treffer": [
+  {
+   "lasche": "Lasche_Zweig_1_Pyrosicherung_b__Vorladeschuetz_a",
+   "mit": "HV_Zweig_2_Vorladeschuetz_b__Vorladewiderstand_a_OFFEN",
+   "mm3": 31.0,
+   "ort_mm": [
+    1825.1,
+    658.1,
+    161.2
+   ]
+  },
+  {
+   "lasche": "Lasche_Zweig_1_Pyrosicherung_b__Vorladeschuetz_a",
+   "mit": "Lasche_Zweig_3_Vorladewiderstand_b__Abgriff_plus",
+   "mm3": 18.0,
+   "ort_mm": [
+    1734.5,
+    655.2,
+    162.0
+   ]
+  },
+  {
+   "lasche": "Lasche_Zweig_3_Vorladewiderstand_b__Abgriff_plus",
+   "mit": "Schaltbox_Wanne",
+   "mm3": 46.1,
+   "ort_mm": [
+    1734.5,
+    655.2,
+    118.4
+   ]
+  },
+  {
+   "lasche": "Lasche_Zweig_3_Vorladewiderstand_b__Abgriff_plus",
+   "mit": "Lasche_Zweig_1_Pyrosicherung_b__Vorladeschuetz_a",
+   "mm3": 18.0,
+   "ort_mm": [
+    1734.5,
+    655.2,
+    162.0
+   ]
+  },
+  {
+   "lasche": "Lasche_Zweig_3_Vorladewiderstand_b__Abgriff_plus",
+   "mit": "Kabelschuh_HV_Zweig_4_Abgriff_plus__Schmelzsicherung_a_OFFEN_A_Abgriff_plus",
+   "mm3": 24.0,
+   "ort_mm": [
+    1632.0,
+    659.2,
+    181.0
+   ]
+  },
+  {
+   "lasche": "Lasche_Zweig_3_Vorladewiderstand_b__Abgriff_plus",
+   "mit": "Schrumpfschlauch_Hauptschuetz_plus_b__HV250_plus",
+   "mm3": 129.8,
+   "ort_mm": [
+    1620.8,
+    659.2,
+    178.4
+   ]
+  }
+ ]
+}

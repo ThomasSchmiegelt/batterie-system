@@ -3,36 +3,36 @@
  "offen": [
   "BT-710"
  ],
- "blaetter": 312,
+ "blaetter": 303,
  "pruefung": {
   "P1": {
    "ok": true,
-   "soll": 313,
+   "soll": 304,
    "fehlend": 0,
    "doppelt": 0,
    "unbekannt": 0
   },
   "P2": {
    "ok": true,
-   "blaetter": 312,
+   "blaetter": 303,
    "ohne_beleg": 0
   },
   "P3": {
    "ok": true,
-   "soll_kg": 7.565,
-   "ist_kg": 7.565,
+   "soll_kg": 7.548,
+   "ist_kg": 7.548,
    "abweichung_prozent": 0.0
   },
   "P4": {
    "ok": false,
-   "paare": 273,
-   "ohne_verbindung": 273,
+   "paare": 257,
+   "ohne_verbindung": 257,
    "verbindungsknoten": 0
   },
   "P5": {
    "ok": false,
-   "blaetter": 312,
-   "ungueltig": 178,
+   "blaetter": 303,
+   "ungueltig": 169,
    "beispiel": [
     "700.1/Schaltbox_Wanne/1 art=unbestimmt",
     "700.1b/Schaltbox_Deckel/1 art=unbestimmt",

@@ -1,0 +1,32 @@
+{
+ "teile_teilmontage": 1052,
+ "paare_ref_gesamt": 31,
+ "paare_ref_innerhalb": 30,
+ "paare_ref_ausserhalb": 1,
+ "paare_teil": 31,
+ "gleich": 30,
+ "nur_in_ref": [],
+ "nur_in_teil": [
+  [
+   "Linsenkopf_124_M5_BT-711",
+   "Wanddurchfuehrung_0_2"
+  ]
+ ],
+ "volumen_abweichung_gt_0_15": [],
+ "ausserhalb_beispiele": [
+  [
+   "Linsenkopf_132_M5_BT-711",
+   "Wanddurchfuehrung_0_2"
+  ]
+ ],
+ "p6_gleich": true,
+ "p6_ref": 14,
+ "p6_teil": 14,
+ "p7_gleich": true,
+ "p7_ref": [],
+ "p7_teil": [],
+ "sekunden_ref": 693.4,
+ "sekunden_teil": 768.7,
+ "teile_ref": 1422,
+ "teile_teil": 1026
+}

@@ -22,7 +22,14 @@ def ser(o, blobs, FC, Part):
     if isinstance(o, list): return [ser(x, blobs, FC, Part) for x in o]
     if isinstance(o, dict): return {"__dict__": [[ser(k, blobs, FC, Part), ser(v, blobs, FC, Part)] for k, v in o.items()]}
     if isinstance(o, Part.Shape):
-        s = o.exportBrepToString(); h = _sha(s); blobs[h] = s; return {"__shape__": h}
+        # Schluessel aus Geometrie-Signatur, nicht aus dem BREP-Text (BREP-Export nach Re-Import ist textlich nicht stabil, getestet 2026-12-01)
+        if o.isNull(): sig = "null"
+        else:
+            b = o.BoundBox; c = o.CenterOfMass if hasattr(o, "CenterOfMass") and o.Volume else b.Center
+            sig = "%s|%.6g|%.6g|%.5g,%.5g,%.5g,%.5g,%.5g,%.5g|%.5g,%.5g,%.5g|%d,%d,%d" % (o.ShapeType, o.Volume, o.Area, b.XMin, b.YMin, b.ZMin, b.XMax, b.YMax, b.ZMax, c.x, c.y, c.z, len(o.Faces), len(o.Edges), len(o.Vertexes))
+        h = _sha(sig)
+        if h not in blobs: blobs[h] = o.exportBrepToString()
+        return {"__shape__": h}
     if isinstance(o, FC.Vector): return {"__vec__": [o.x, o.y, o.z]}
     if isinstance(o, FC.Placement):
         q = o.Rotation.Q; return {"__pl__": [o.Base.x, o.Base.y, o.Base.z, q[0], q[1], q[2], q[3]]}

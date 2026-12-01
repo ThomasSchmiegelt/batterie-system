@@ -850,5 +850,23 @@
   "einheit": "mm",
   "herkunft": "Annahme Opus 2026-12-01 (S12 Entscheidung 4, VORLÄUFIG, Entscheidung Autor offen): Wanddurchführung innen so weit gekürzt, dass 1 mm Luft zum Hauptschütz bleibt; fehlender Kriechweg bis 20 mm wird über einen Kragen außen ergänzt",
   "status": "vorgeschlagen (Opus vorläufig, Entscheidung Autor offen)"
+ },
+ "A_g7_lasche_vorlade_mm": {
+  "wert": [8.0, 1.5],
+  "einheit": "mm (Breite, Dicke)",
+  "herkunft": "Annahme Opus Nachtrag 1 zu S12 (Autor 2026-12-01 'ja', Opus delegiert): Cu-ETP-Lasche für kurze Vorladezweige, Querschnitt 12 mm² >= 2 x 4 mm² (Vorladekabel); Biegeradius nach ENT-212 (4,5 mm, sonst 3 mm, NICHT modelliert); Ergänzung S12b",
+  "status": "vorgeschlagen (Opus delegiert, Freigabe offen)"
+ },
+ "A_g7_lasche_zweig40_mm": {
+  "wert": [10.0, 2.0],
+  "einheit": "mm (Breite, Dicke)",
+  "herkunft": "Annahme Opus Nachtrag 1 zu S12 (Autor 2026-12-01 'ja', Opus delegiert): Cu-ETP-Lasche für kurze 40-A-Zweige, Querschnitt 20 mm² >= 2 x 10 mm²; Ergänzung S12b",
+  "status": "vorgeschlagen (Opus delegiert, Freigabe offen)"
+ },
+ "A_g7_lasche_lochrand_faktor": {
+  "wert": 1.5,
+  "einheit": "x d (Bolzen M8)",
+  "herkunft": "Annahme Opus Nachtrag 1 zu S12: Lochrand >= 1,5 x d; daraus Padkante 2 x 1,5 x 8 = 24 mm (Pad breiter als der Streifen, sonst Rundloch 8,5 mm im 8-mm-Streifen unmöglich); Pad-Verbreiterung ist Annahme Sonnet, Opus prüft",
+  "status": "vorgeschlagen (Sonnet nach Opus-Vorgabe, Freigabe offen)"
  }
 }

@@ -5,9 +5,9 @@
     "id": "ISO_7380_Linsenkopf_M5",
     "name": "ISO 7380 Linsenkopfschraube M5 (M5×12)",
     "sammel": "Befestigungselemente",
-    "baum": 24,
+    "baum": 0,
     "cad": 52,
-    "pack": 154,
+    "pack": 156,
     "pos": "590.1"
    },
    {
@@ -16,7 +16,7 @@
     "sammel": "Befestigungselemente",
     "baum": 0,
     "cad": 6,
-    "pack": 154,
+    "pack": 156,
     "pos": "590.1"
    },
    {
@@ -25,7 +25,7 @@
     "sammel": "Befestigungselemente",
     "baum": 0,
     "cad": 20,
-    "pack": 154,
+    "pack": 156,
     "pos": "590.1"
    },
    {
@@ -34,7 +34,7 @@
     "sammel": "Befestigungselemente",
     "baum": 0,
     "cad": 16,
-    "pack": 44,
+    "pack": 47,
     "pos": "440.2"
    },
    {
@@ -43,7 +43,7 @@
     "sammel": "Befestigungselemente",
     "baum": 0,
     "cad": 0,
-    "pack": 154,
+    "pack": 156,
     "pos": "590.1"
    },
    {
@@ -52,7 +52,7 @@
     "sammel": "Befestigungselemente",
     "baum": 0,
     "cad": 0,
-    "pack": 154,
+    "pack": 156,
     "pos": "590.1"
    },
    {
@@ -61,7 +61,7 @@
     "sammel": "Befestigungselemente",
     "baum": 0,
     "cad": 14,
-    "pack": 44,
+    "pack": 47,
     "pos": "440.2"
    },
    {
@@ -77,9 +77,9 @@
     "id": "DIN_46235_Rohrkabelschuh_M8",
     "name": "DIN 46235 Rohrkabelschuh M8, 50 mm²",
     "sammel": "Elektrische Verbindungselemente",
-    "baum": 14,
-    "cad": 14,
-    "pack": 16,
+    "baum": 0,
+    "cad": 10,
+    "pack": 12,
     "pos": "590.2"
    },
    {
@@ -88,7 +88,7 @@
     "sammel": "Elektrische Verbindungselemente",
     "baum": 0,
     "cad": 2,
-    "pack": 44,
+    "pack": 47,
     "pos": "440.2"
    },
    {
@@ -96,8 +96,8 @@
     "name": "Schrumpfschlauch an Kabelschuh und Hülse",
     "sammel": "Elektrische Verbindungselemente",
     "baum": 0,
-    "cad": 16,
-    "pack": 16,
+    "cad": 12,
+    "pack": 12,
     "pos": "590.4"
    },
    {
@@ -110,19 +110,20 @@
     "pos": "580.1"
    }
   ],
-  "baum_normteile": 38,
-  "zugeordnet": 38,
+  "baum_normteile": 0,
+  "zugeordnet": 0,
   "nicht_zugeordnet": 0,
-  "kaufteil_stecker": 3,
-  "bodies": 173
+  "kaufteil_stecker": 0,
+  "bodies": 170
  },
  "akten": 216,
  "befunde": 63,
- "dokumente": 86,
+ "dokumente": 87,
  "recherche_rueckverweis": 58,
  "felder": {
-  "Zelle und Chemie": 1
+  "Zelle und Chemie": 1,
+  "Normen und Regelwerke": 1
  },
- "vorher_gesamt": 1071,
- "nachher_gesamt": 1087
+ "vorher_gesamt": 1055,
+ "nachher_gesamt": 1072
 }

@@ -1,0 +1,154 @@
+{
+ "p6": [
+  {
+   "name": "HV_Zweig_2_Vorladeschuetz.b__Vorladewiderstand.a_OFFEN",
+   "art": "Kabel",
+   "rmin": 30.0,
+   "soll": 30.0,
+   "ok": true,
+   "offen": true,
+   "orte": []
+  },
+  {
+   "name": "HV_Zweig_4_Abgriff_plus__Schmelzsicherung.a_OFFEN",
+   "art": "Kabel",
+   "rmin": 40.0,
+   "soll": 40.0,
+   "ok": true,
+   "offen": true,
+   "orte": []
+  },
+  {
+   "name": "HV_Zweig_5_Schmelzsicherung.b__HV40.plus_OFFEN",
+   "art": "Kabel",
+   "rmin": 40.0,
+   "soll": 40.0,
+   "ok": true,
+   "offen": true,
+   "orte": []
+  },
+  {
+   "name": "HV_Zweig_6_Abgriff_minus__HV40.minus_OFFEN",
+   "art": "Kabel",
+   "rmin": 0.0,
+   "soll": 40.0,
+   "ok": false,
+   "offen": true,
+   "orte": [
+    [
+     "Knick am Kabelschuh 150 Grad",
+     [
+      1627.2,
+      732.2,
+      183.3
+     ]
+    ],
+    [
+     "Knick am Kabelschuh 88 Grad",
+     [
+      1563.5,
+      621.6,
+      179.5
+     ]
+    ]
+   ]
+  },
+  {
+   "name": "HV_Plus",
+   "art": "Kabel",
+   "rmin": 70.0,
+   "soll": 70.0,
+   "ok": false,
+   "offen": false,
+   "orte": [
+    [
+     "gerades Stück hinter der Hülse 0.0 mm < 14.0",
+     [
+      1994.5,
+      62.2,
+      155.0
+     ]
+    ]
+   ]
+  },
+  {
+   "name": "HV_Minus",
+   "art": "Kabel",
+   "rmin": 70.0,
+   "soll": 70.0,
+   "ok": false,
+   "offen": false,
+   "orte": [
+    [
+     "gerades Stück hinter der Hülse 0.0 mm < 14.0",
+     [
+      1994.5,
+      1367.8,
+      155.0
+     ]
+    ]
+   ]
+  },
+  {
+   "name": "Schiene_HV_ein_plus__Pyrosicherung.a",
+   "art": "Schiene",
+   "rmin": 4.5,
+   "soll": 3.0,
+   "ok": true,
+   "offen": false,
+   "orte": [],
+   "R_innen_geplant": 4.5
+  },
+  {
+   "name": "Schiene_Pyrosicherung.b__Hauptschuetz_plus.a",
+   "art": "Schiene",
+   "rmin": 4.5,
+   "soll": 3.0,
+   "ok": true,
+   "offen": false,
+   "orte": [],
+   "R_innen_geplant": 4.5
+  },
+  {
+   "name": "Schiene_Hauptschuetz_plus.b__HV250.plus",
+   "art": "Schiene",
+   "rmin": 3.0,
+   "soll": 3.0,
+   "ok": true,
+   "offen": false,
+   "orte": [],
+   "R_innen_geplant": 3.0
+  },
+  {
+   "name": "Schiene_HV_ein_minus__Shunt.a",
+   "art": "Schiene",
+   "rmin": 4.5,
+   "soll": 3.0,
+   "ok": true,
+   "offen": false,
+   "orte": [],
+   "R_innen_geplant": 4.5
+  },
+  {
+   "name": "Schiene_Shunt.b__Hauptschuetz_minus.a",
+   "art": "Schiene",
+   "rmin": 4.5,
+   "soll": 3.0,
+   "ok": true,
+   "offen": false,
+   "orte": [],
+   "R_innen_geplant": 4.5
+  },
+  {
+   "name": "Schiene_Hauptschuetz_minus.b__HV250.minus",
+   "art": "Schiene",
+   "rmin": 4.5,
+   "soll": 3.0,
+   "ok": true,
+   "offen": false,
+   "orte": [],
+   "R_innen_geplant": 4.5
+  }
+ ],
+ "p7": []
+}

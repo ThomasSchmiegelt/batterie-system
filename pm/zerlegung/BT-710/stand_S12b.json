@@ -1,0 +1,63 @@
+{
+ "hinweis": "KI-generiert (Claude Sonnet 5.5, 2026-12-01), Entwurf. Stand S12b (LFP): Zweige 1 und 3 als Lasche.",
+ "stand": "S12b",
+ "variante_gerechnet": "LFP",
+ "nmc": "Montage technisch FAIL (Rohrzug Ecke 2 zu kurz R=60)",
+ "masse_kg": 628.5,
+ "kollisionen_montage": 30,
+ "lasche_treffer": 6,
+ "luftstrecke_stellen": 64,
+ "luftstrecke_stellen_mit_zone": 53,
+ "luftstrecke_kleinster_mm": 0.0,
+ "potentialkonflikte": 1,
+ "p3_pruefe": {
+  "vollstaendigkeit": "PASS 304/304",
+  "massenbilanz_kg": 7.548,
+  "verbindungen_ohne_begruendung": 257,
+  "blaetter_ungueltig": 169,
+  "blaetter": 303
+ },
+ "fertigbarkeit_teile": {
+  "A": 7,
+  "B": 7,
+  "C": 12
+ },
+ "fertigbarkeit_laschen_gemessen": false,
+ "stueckliste_positionen_ausser_toleranz": 15,
+ "p6": "FAIL Zweig 6, HV_Plus, HV_Minus (Zweige 1 und 3 entfallen, Laschen)",
+ "p7": "PASS 0 Treffer",
+ "laschen": {
+  "zweige": [
+   1,
+   3
+  ],
+  "ma_mm": {
+   "1": [
+    8,
+    1.5
+   ],
+   "3": [
+    8,
+    1.5
+   ]
+  },
+  "ebene_mm_ueber_boden": {
+   "1": 43.0,
+   "3": 65.0
+  },
+  "zug_mm": {
+   "1": 291,
+   "3": 98
+  }
+ },
+ "zweige_offen": [
+  2,
+  4,
+  5,
+  6
+ ],
+ "fehlerliste": "pm/regeln/BT-710_fehler.json",
+ "tore": "pm/zerlegung/BT-710/TORE_S12b.md",
+ "pack": "cad/baukasten/ausgabe_mess/s12b/pack_LFP.FCStd",
+ "kabelenden": "pm/vorentwurf/BT-710/kabelenden_S12.json"
+}

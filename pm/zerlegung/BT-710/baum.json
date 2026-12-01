@@ -26,7 +26,7 @@
    "werkstoff": "Al",
    "norm": null,
    "groesse": "467.0 x 372.5 x 120.0 mm (Hüllquader)",
-   "masse_kg": 1.886133,
+   "masse_kg": 1.894335,
    "beleg": "cad:700.1/Schaltbox_Wanne/1",
    "verbindung": null
   },
@@ -59,20 +59,6 @@
    "verbindung": null
   },
   {
-   "id": "400.4/HV_Zweig_1_Pyrosicherung.b__Vorladeschuetz.a_OFFEN/1",
-   "name": "HV_Zweig_1_Pyrosicherung.b__Vorladeschuetz.a_OFFEN",
-   "art": "unbestimmt",
-   "eltern": "BT-710",
-   "menge": 1,
-   "einheit": "Stk",
-   "werkstoff": "PA_HV",
-   "norm": null,
-   "groesse": "316.6 x 42.7 x 80.4 mm (Hüllquader)",
-   "masse_kg": 0.017372,
-   "beleg": "cad:400.4/HV_Zweig_1_Pyrosicherung.b__Vorladeschuetz.a_OFFEN/1",
-   "verbindung": null
-  },
-  {
    "id": "400.4/HV_Zweig_2_Vorladeschuetz.b__Vorladewiderstand.a_OFFEN/1",
    "name": "HV_Zweig_2_Vorladeschuetz.b__Vorladewiderstand.a_OFFEN",
    "art": "unbestimmt",
@@ -81,23 +67,9 @@
    "einheit": "Stk",
    "werkstoff": "PA_HV",
    "norm": null,
-   "groesse": "78.1 x 16.9 x 98.7 mm (Hüllquader)",
-   "masse_kg": 0.010508,
+   "groesse": "78.1 x 16.9 x 93.7 mm (Hüllquader)",
+   "masse_kg": 0.010149,
    "beleg": "cad:400.4/HV_Zweig_2_Vorladeschuetz.b__Vorladewiderstand.a_OFFEN/1",
-   "verbindung": null
-  },
-  {
-   "id": "400.4/HV_Zweig_3_Vorladewiderstand.b__Abgriff_plus_OFFEN/1",
-   "name": "HV_Zweig_3_Vorladewiderstand.b__Abgriff_plus_OFFEN",
-   "art": "unbestimmt",
-   "eltern": "BT-710",
-   "menge": 1,
-   "einheit": "Stk",
-   "werkstoff": "PA_HV",
-   "norm": null,
-   "groesse": "39.7 x 8.5 x 55.9 mm (Hüllquader)",
-   "masse_kg": 0.00226,
-   "beleg": "cad:400.4/HV_Zweig_3_Vorladewiderstand.b__Abgriff_plus_OFFEN/1",
    "verbindung": null
   },
   {
@@ -123,8 +95,8 @@
    "einheit": "Stk",
    "werkstoff": "PA_HV",
    "norm": null,
-   "groesse": "382.1 x 269.1 x 96.8 mm (Hüllquader)",
-   "masse_kg": 0.053707,
+   "groesse": "381.8 x 167.1 x 102.8 mm (Hüllquader)",
+   "masse_kg": 0.058726,
    "beleg": "cad:400.4/HV_Zweig_5_Schmelzsicherung.b__HV40.plus_OFFEN/1",
    "verbindung": null
   },
@@ -224,6 +196,34 @@
    "groesse": "138.8 x 25.0 x 50.2 mm (Hüllquader)",
    "masse_kg": 0.145696,
    "beleg": "cad:440.2/Schiene_Hauptschuetz_minus.b__HV250.minus/1",
+   "verbindung": null
+  },
+  {
+   "id": "440.2/Lasche_Zweig_1_Pyrosicherung.b__Vorladeschuetz.a/1",
+   "name": "Lasche_Zweig_1_Pyrosicherung.b__Vorladeschuetz.a",
+   "art": "unbestimmt",
+   "eltern": "BT-710",
+   "menge": 1,
+   "einheit": "Stk",
+   "werkstoff": "Cu",
+   "norm": null,
+   "groesse": "231.6 x 91.8 x 33.8 mm (Hüllquader)",
+   "masse_kg": 0.048736,
+   "beleg": "cad:440.2/Lasche_Zweig_1_Pyrosicherung.b__Vorladeschuetz.a/1",
+   "verbindung": null
+  },
+  {
+   "id": "440.2/Lasche_Zweig_3_Vorladewiderstand.b__Abgriff_plus/1",
+   "name": "Lasche_Zweig_3_Vorladewiderstand.b__Abgriff_plus",
+   "art": "unbestimmt",
+   "eltern": "BT-710",
+   "menge": 1,
+   "einheit": "Stk",
+   "werkstoff": "Cu",
+   "norm": null,
+   "groesse": "137.7 x 24.0 x 67.0 mm (Hüllquader)",
+   "masse_kg": 0.031702,
+   "beleg": "cad:440.2/Lasche_Zweig_3_Vorladewiderstand.b__Abgriff_plus/1",
    "verbindung": null
   },
   {
@@ -739,8 +739,8 @@
    "einheit": "Stk",
    "werkstoff": "PA_HV",
    "norm": null,
-   "groesse": "23.0 x 60.6 x 27.1 mm (Hüllquader)",
-   "masse_kg": 0.015228,
+   "groesse": "23.0 x 56.0 x 22.0 mm (Hüllquader)",
+   "masse_kg": 0.01343,
    "beleg": "cad:440.2/Wanddurchfuehrung_0_2/1",
    "verbindung": null
   },
@@ -759,20 +759,6 @@
    "verbindung": null
   },
   {
-   "id": "440.2/Wanddurchfuehrung_1_0/1",
-   "name": "Wanddurchfuehrung_1_0",
-   "art": "unbestimmt",
-   "eltern": "BT-710",
-   "menge": 1,
-   "einheit": "Stk",
-   "werkstoff": "PA_HV",
-   "norm": null,
-   "groesse": "23.0 x 19.7 x 82.5 mm (Hüllquader)",
-   "masse_kg": 0.017934,
-   "beleg": "cad:440.2/Wanddurchfuehrung_1_0/1",
-   "verbindung": null
-  },
-  {
    "id": "440.2/Wanddurchfuehrung_2_0/1",
    "name": "Wanddurchfuehrung_2_0",
    "art": "unbestimmt",
@@ -781,8 +767,8 @@
    "einheit": "Stk",
    "werkstoff": "PA_HV",
    "norm": null,
-   "groesse": "29.4 x 23.0 x 100.0 mm (Hüllquader)",
-   "masse_kg": 0.022988,
+   "groesse": "34.0 x 23.0 x 105.5 mm (Hüllquader)",
+   "masse_kg": 0.024871,
    "beleg": "cad:440.2/Wanddurchfuehrung_2_0/1",
    "verbindung": null
   },
@@ -2131,34 +2117,6 @@
    "verbindung": null
   },
   {
-   "id": "590.2/Kabelschuh_HV_Zweig_1_Pyrosicherung.b__Vorladeschuetz.a_OFFEN_A_Pyrosicherung/1",
-   "name": "Kabelschuh_HV_Zweig_1_Pyrosicherung.b__Vorladeschuetz.a_OFFEN_A_Pyrosicherung",
-   "art": "unbestimmt",
-   "eltern": "BT-710",
-   "menge": 1,
-   "einheit": "Stk",
-   "werkstoff": "Cu",
-   "norm": null,
-   "groesse": "8.5 x 46.0 x 22.0 mm (Hüllquader)",
-   "masse_kg": 0.019173,
-   "beleg": "cad:590.2/Kabelschuh_HV_Zweig_1_Pyrosicherung.b__Vorladeschuetz.a_OFFEN_A_Pyrosicherung/1",
-   "verbindung": null
-  },
-  {
-   "id": "590.2/Kabelschuh_HV_Zweig_1_Pyrosicherung.b__Vorladeschuetz.a_OFFEN_B_Vorladeschuetz/1",
-   "name": "Kabelschuh_HV_Zweig_1_Pyrosicherung.b__Vorladeschuetz.a_OFFEN_B_Vorladeschuetz",
-   "art": "unbestimmt",
-   "eltern": "BT-710",
-   "menge": 1,
-   "einheit": "Stk",
-   "werkstoff": "Cu",
-   "norm": null,
-   "groesse": "46.0 x 11.5 x 16.0 mm (Hüllquader)",
-   "masse_kg": 0.016807,
-   "beleg": "cad:590.2/Kabelschuh_HV_Zweig_1_Pyrosicherung.b__Vorladeschuetz.a_OFFEN_B_Vorladeschuetz/1",
-   "verbindung": null
-  },
-  {
    "id": "590.2/Kabelschuh_HV_Zweig_2_Vorladeschuetz.b__Vorladewiderstand.a_OFFEN_A_Vorladeschuetz/1",
    "name": "Kabelschuh_HV_Zweig_2_Vorladeschuetz.b__Vorladewiderstand.a_OFFEN_A_Vorladeschuetz",
    "art": "unbestimmt",
@@ -2184,34 +2142,6 @@
    "groesse": "46.0 x 11.5 x 22.0 mm (Hüllquader)",
    "masse_kg": 0.019603,
    "beleg": "cad:590.2/Kabelschuh_HV_Zweig_2_Vorladeschuetz.b__Vorladewiderstand.a_OFFEN_B_Vorladewiderstand/1",
-   "verbindung": null
-  },
-  {
-   "id": "590.2/Kabelschuh_HV_Zweig_3_Vorladewiderstand.b__Abgriff_plus_OFFEN_A_Vorladewiderstand/1",
-   "name": "Kabelschuh_HV_Zweig_3_Vorladewiderstand.b__Abgriff_plus_OFFEN_A_Vorladewiderstand",
-   "art": "unbestimmt",
-   "eltern": "BT-710",
-   "menge": 1,
-   "einheit": "Stk",
-   "werkstoff": "Cu",
-   "norm": null,
-   "groesse": "46.0 x 11.5 x 16.0 mm (Hüllquader)",
-   "masse_kg": 0.016807,
-   "beleg": "cad:590.2/Kabelschuh_HV_Zweig_3_Vorladewiderstand.b__Abgriff_plus_OFFEN_A_Vorladewiderstand/1",
-   "verbindung": null
-  },
-  {
-   "id": "590.2/Kabelschuh_HV_Zweig_3_Vorladewiderstand.b__Abgriff_plus_OFFEN_B_Abgriff_plus/1",
-   "name": "Kabelschuh_HV_Zweig_3_Vorladewiderstand.b__Abgriff_plus_OFFEN_B_Abgriff_plus",
-   "art": "unbestimmt",
-   "eltern": "BT-710",
-   "menge": 1,
-   "einheit": "Stk",
-   "werkstoff": "Cu",
-   "norm": null,
-   "groesse": "49.0 x 16.0 x 8.3 mm (Hüllquader)",
-   "masse_kg": 0.017209,
-   "beleg": "cad:590.2/Kabelschuh_HV_Zweig_3_Vorladewiderstand.b__Abgriff_plus_OFFEN_B_Abgriff_plus/1",
    "verbindung": null
   },
   {
@@ -2355,34 +2285,6 @@
    "verbindung": null
   },
   {
-   "id": "590.4/Schrumpfschlauch_HV_Zweig_1_Pyrosicherung.b__Vorladeschuetz.a_OFFEN_A_Pyrosicherung/1",
-   "name": "Schrumpfschlauch_HV_Zweig_1_Pyrosicherung.b__Vorladeschuetz.a_OFFEN_A_Pyrosicherung",
-   "art": "unbestimmt",
-   "eltern": "BT-710",
-   "menge": 1,
-   "einheit": "Stk",
-   "werkstoff": "Kunststoff",
-   "norm": null,
-   "groesse": "9.0 x 32.0 x 11.2 mm (Hüllquader)",
-   "masse_kg": 0.000447,
-   "beleg": "cad:590.4/Schrumpfschlauch_HV_Zweig_1_Pyrosicherung.b__Vorladeschuetz.a_OFFEN_A_Pyrosicherung/1",
-   "verbindung": null
-  },
-  {
-   "id": "590.4/Schrumpfschlauch_HV_Zweig_1_Pyrosicherung.b__Vorladeschuetz.a_OFFEN_B_Vorladeschuetz/1",
-   "name": "Schrumpfschlauch_HV_Zweig_1_Pyrosicherung.b__Vorladeschuetz.a_OFFEN_B_Vorladeschuetz",
-   "art": "unbestimmt",
-   "eltern": "BT-710",
-   "menge": 1,
-   "einheit": "Stk",
-   "werkstoff": "Kunststoff",
-   "norm": null,
-   "groesse": "30.0 x 9.0 x 9.0 mm (Hüllquader)",
-   "masse_kg": 0.000405,
-   "beleg": "cad:590.4/Schrumpfschlauch_HV_Zweig_1_Pyrosicherung.b__Vorladeschuetz.a_OFFEN_B_Vorladeschuetz/1",
-   "verbindung": null
-  },
-  {
    "id": "590.4/Schrumpfschlauch_HV_Zweig_2_Vorladeschuetz.b__Vorladewiderstand.a_OFFEN_A_Vorladeschuetz/1",
    "name": "Schrumpfschlauch_HV_Zweig_2_Vorladeschuetz.b__Vorladewiderstand.a_OFFEN_A_Vorladeschuetz",
    "art": "unbestimmt",
@@ -2408,34 +2310,6 @@
    "groesse": "30.0 x 9.0 x 9.0 mm (Hüllquader)",
    "masse_kg": 0.000405,
    "beleg": "cad:590.4/Schrumpfschlauch_HV_Zweig_2_Vorladeschuetz.b__Vorladewiderstand.a_OFFEN_B_Vorladewiderstand/1",
-   "verbindung": null
-  },
-  {
-   "id": "590.4/Schrumpfschlauch_HV_Zweig_3_Vorladewiderstand.b__Abgriff_plus_OFFEN_A_Vorladewiderstand/1",
-   "name": "Schrumpfschlauch_HV_Zweig_3_Vorladewiderstand.b__Abgriff_plus_OFFEN_A_Vorladewiderstand",
-   "art": "unbestimmt",
-   "eltern": "BT-710",
-   "menge": 1,
-   "einheit": "Stk",
-   "werkstoff": "Kunststoff",
-   "norm": null,
-   "groesse": "30.0 x 9.0 x 10.4 mm (Hüllquader)",
-   "masse_kg": 0.000982,
-   "beleg": "cad:590.4/Schrumpfschlauch_HV_Zweig_3_Vorladewiderstand.b__Abgriff_plus_OFFEN_A_Vorladewiderstand/1",
-   "verbindung": null
-  },
-  {
-   "id": "590.4/Schrumpfschlauch_HV_Zweig_3_Vorladewiderstand.b__Abgriff_plus_OFFEN_B_Abgriff_plus/1",
-   "name": "Schrumpfschlauch_HV_Zweig_3_Vorladewiderstand.b__Abgriff_plus_OFFEN_B_Abgriff_plus",
-   "art": "unbestimmt",
-   "eltern": "BT-710",
-   "menge": 1,
-   "einheit": "Stk",
-   "werkstoff": "Kunststoff",
-   "norm": null,
-   "groesse": "30.0 x 9.0 x 10.4 mm (Hüllquader)",
-   "masse_kg": 0.000982,
-   "beleg": "cad:590.4/Schrumpfschlauch_HV_Zweig_3_Vorladewiderstand.b__Abgriff_plus_OFFEN_B_Abgriff_plus/1",
    "verbindung": null
   },
   {
@@ -2476,7 +2350,7 @@
    "werkstoff": "Kunststoff",
    "norm": null,
    "groesse": "11.0 x 31.4 x 11.0 mm (Hüllquader)",
-   "masse_kg": 0.000527,
+   "masse_kg": 0.000529,
    "beleg": "cad:590.4/Schrumpfschlauch_HV_Zweig_5_Schmelzsicherung.b__HV40.plus_OFFEN_A_Schmelzsicherung/1",
    "verbindung": null
   },
@@ -2489,8 +2363,8 @@
    "einheit": "Stk",
    "werkstoff": "Kunststoff",
    "norm": null,
-   "groesse": "11.0 x 31.4 x 11.0 mm (Hüllquader)",
-   "masse_kg": 0.000529,
+   "groesse": "11.0 x 30.0 x 11.0 mm (Hüllquader)",
+   "masse_kg": 0.000518,
    "beleg": "cad:590.4/Schrumpfschlauch_HV_Zweig_5_Schmelzsicherung.b__HV40.plus_OFFEN_B_HV40/1",
    "verbindung": null
   },

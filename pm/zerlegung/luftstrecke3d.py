@@ -29,7 +29,7 @@ doc = FreeCAD.openDocument(FCSTD)
 obj = [o for o in doc.Objects if o.TypeId == "Part::Feature" and o.Shape and not o.Shape.isNull()]
 
 def gruppe(lab):
-    if lab.startswith("Schiene_"): return "schiene"
+    if lab.startswith("Schiene_") or lab.startswith("Lasche_"): return "schiene"
     if lab.startswith("Bolzenverlaengerung_") or lab.startswith("Abgriffbolzen_"): return "bolzenv"
     if lab.startswith("Scheibe_"): return "scheibe"
     if lab.startswith("Mutter_") and "BT_440" in lab: return "mutter"
@@ -59,6 +59,8 @@ for o in obj:
 for t in teile:
     t["bb"] = t["shape"].BoundBox
     if t["g"] == "schiene": t["pot"] = pot_schiene.get(t["name"])
+    if t["name"].startswith("Lasche_"):
+        m_ = re.match(r"Lasche_Zweig_(\d+)_", t["name"]); t["pot"] = pot_kabel.get(f"HV_Zweig_{m_.group(1)}_") if m_ else None
     if t["g"] in ("lug", "kabel"):
         for pre, p in pot_kabel.items():
             if re.search(r"(^|_)" + pre.replace("HV_Zweig_", "HV_Zweig_"), t["name"]): t["pot"] = p; break

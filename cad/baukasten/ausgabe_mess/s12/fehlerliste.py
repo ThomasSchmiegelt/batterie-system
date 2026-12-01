@@ -3,18 +3,18 @@
 Quellen (alle unter cad/baukasten/ausgabe_mess/s12/ bzw. pm/zerlegung/BT-710/): pruefung_LFP.txt, kollort.json, p6_p7_LFP.json, lauf_LFP.log, lauf_NMC.log, entwicklung/luftstrecke3d_S12.json, tore.log, TORE-Daten (optional).
 Felder je Fehler: id, tor, ort_mm, teile, grund, schwere (A sicherheitsrelevant / B funktional / C Darstellung), vorschlag, quelle."""
 import json, re, os
-R = "/home/cae/hermes/batterie/"; S = R + "cad/baukasten/ausgabe_mess/s12/"; F = []
-def add(tor, ort, teile, grund, schwere, vorschlag, quelle): F.append(dict(id=f"F-S12-{len(F)+1:03d}", tor=tor, ort_mm=ort, teile=teile, grund=grund, schwere=schwere, vorschlag=vorschlag, quelle=quelle))
+R = "/home/cae/hermes/batterie/"; S = R + "cad/baukasten/ausgabe_mess/" + os.environ.get("FL_DIR", "s12") + "/"; F = []; PRE = os.environ.get("FL_PREFIX", "F-S12-"); OUT = os.environ.get("FL_OUT", R + "pm/regeln/BT-710_fehler.json")
+def add(tor, ort, teile, grund, schwere, vorschlag, quelle): F.append(dict(id=f"{PRE}{len(F)+1:03d}", tor=tor, ort_mm=ort, teile=teile, grund=grund, schwere=schwere, vorschlag=vorschlag, quelle=quelle))
 log = open(S + "lauf_LFP.log", encoding="utf-8").read()
 dump = {}
-for z in open(S + "p0b/lugdump.jsonl", encoding="utf-8"):
+for z in open(R + "cad/baukasten/ausgabe_mess/s12/p0b/lugdump.jsonl", encoding="utf-8"):
     r = json.loads(z); dump.setdefault(r["k"], r["pos"])
 # Routenplaner / OFFEN-Zweige
 for m in re.finditer(r"^OFFEN Zweig (\d) (\S+) -> (\S+): (.{0,300})", log, re.M):
     k = int(m.group(1)); pos = dump.get(k)
     add("P1/VER-009", [round(x, 1) for x in pos] if pos else None, [f"HV_Zweig_{k}", m.group(2), m.group(3)], "Zweig OFFEN, kein Routenplaner-Weg: " + m.group(4), "B",
         "Anschlusslage ändern (Hülsen nicht gegeneinander richten, Abgriffbolzen weiter vom Partner) oder Biegeradius/gerades Stück beim Autor klären; dann Routenplaner (lugwahl.py) neu", "ausgabe_mess/s12/lauf_LFP.log, rp2/lauf_*.log")
-add("P1/VER-009", [1661.8, 659.2, 182.3], ["HV_Zweig_3", "Vorladewiderstand.b", "Abgriff_plus"], "Nicht erfüllbar wegen Regel R = 5xD (30 mm) und gerades Stück 1xD: Hülsenenden 35 mm auseinander bei 52 mm Höhenunterschied, beide Hülsen zeigen gegeneinander (rp2/wege_laengste.json: 8 Paarungen ohne Weg)", "B",
+if "3" not in os.environ.get("FL_LASCHEN", "").split(","): add("P1/VER-009", [1661.8, 659.2, 182.3], ["HV_Zweig_3", "Vorladewiderstand.b", "Abgriff_plus"], "Nicht erfüllbar wegen Regel R = 5xD (30 mm) und gerades Stück 1xD: Hülsenenden 35 mm auseinander bei 52 mm Höhenunterschied, beide Hülsen zeigen gegeneinander (rp2/wege_laengste.json: 8 Paarungen ohne Weg)", "B",
     "Rückfrage Autor: Abgriff_plus weiter weg (Partnerabstand 100 mm gilt zwischen Bolzen, nicht zwischen Hülsenenden) oder Kabelschuh-Richtung vom Partner weg", "ausgabe_mess/s12/rp2/lauf_laengste.log")
 # Kollisionen
 pot = lambda n: "minus" if "minus" in n.lower() and "plus" not in n.lower() else ("plus" if "plus" in n.lower() else None)
@@ -35,7 +35,7 @@ for r in p["p6"]:
 if p["p7"]:
     for o in p["p7"]: add("P7", None, [str(o)], "Leiter <0,25 mm von der Wanne", "A", "Spalt herstellen", "p6_p7_LFP.json")
 # P2
-L = json.load(open(R + "pm/zerlegung/BT-710/entwicklung/luftstrecke3d_S12.json", encoding="utf-8"))
+L = json.load(open(R + "pm/zerlegung/BT-710/entwicklung/luftstrecke3d_" + os.environ.get("FL_LUFT", "S12") + ".json", encoding="utf-8"))
 for g, v in L["gruppen"].items():
     add("P2", None, v["kleinstes_paar"], f"{g}: {v['anzahl']} Stellen unter 10 mm, kleinster Abstand {v['kleinster_abstand_mm']} mm", "A",
         "Abstand >=10 mm herstellen (Teile versetzen) oder Isolierung/Kriechstrecke nachweisen; Entscheidung Autor", "entwicklung/luftstrecke3d_S12.json")
@@ -51,5 +51,5 @@ add("P3/P5", None, ["pm/zerlegung/BT-710/baum.json", "teile.json"], "Seit Zerleg
 ex = R + "cad/baukasten/ausgabe_mess/s12/tore_zusatz.json"
 if os.path.exists(ex): F += json.load(open(ex, encoding="utf-8"))
 os.makedirs(R + "pm/regeln", exist_ok=True)
-json.dump(dict(hinweis="KI-generiert (Claude Sonnet 5.5, 2026-12-01), Entwurf. Fehlerliste BT-710 Stand S12 (BAT-DOC-30 §6: Ein Fehler ist in Ordnung, solange er benannt ist). Erzeugt von cad/baukasten/ausgabe_mess/s12/fehlerliste.py.", stand="S12", fehler=F), open(R + "pm/regeln/BT-710_fehler.json", "w", encoding="utf-8"), indent=1, ensure_ascii=False)
+json.dump(dict(hinweis="KI-generiert (Claude Sonnet 5.5, 2026-12-01), Entwurf. Fehlerliste BT-710 Stand S12 (BAT-DOC-30 §6: Ein Fehler ist in Ordnung, solange er benannt ist). Erzeugt von cad/baukasten/ausgabe_mess/s12/fehlerliste.py.", stand=os.environ.get("FL_DIR", "s12").upper(), fehler=F), open(OUT, "w", encoding="utf-8"), indent=1, ensure_ascii=False)
 from collections import Counter; print("FEHLER", len(F), dict(Counter(f["schwere"] for f in F)), dict(Counter(f["tor"] for f in F)))

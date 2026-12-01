@@ -1,0 +1,1184 @@
+{
+ "hinweis": "KI-generiert (Claude Sonnet 5.5, luftstrecke3d.py), Entwurf",
+ "kennung": "TEIL",
+ "fcstd": "/home/cae/hermes/batterie/cad/teilmontage/ausgabe_ohne2/pack_LFP.FCStd",
+ "grenze_mm": 10.0,
+ "kriechstrecke_mm": 20.0,
+ "leitfaehige_teile": 86,
+ "kabel": 6,
+ "umgebungsteile": 28,
+ "isolierteile": 18,
+ "netze": 15,
+ "potential_konflikte": [],
+ "potential_unbekannt": [
+  "Lasche_Minus",
+  "Lasche_Plus"
+ ],
+ "gruppen": {
+  "Geräteklemmen / Schützpole / Sicherungen / Shunt": {
+   "anzahl": 32,
+   "kleinster_abstand_mm": 2.36,
+   "kleinstes_paar": [
+    "Kabelschuh_HV_Zweig_2_Vorladeschuetz_b__Vorladewiderstand_a_OFFEN_B_Vorladewiderstand",
+    "Kabelschuh_HV_Zweig_4_Abgriff_plus__Schmelzsicherung_a_OFFEN_B_Schmelzsicherung"
+   ],
+   "art": [
+    "HV-Gehäuse/Schraube",
+    "blank-blank"
+   ]
+  },
+  "Sonstige": {
+   "anzahl": 8,
+   "kleinster_abstand_mm": 1.6,
+   "kleinstes_paar": [
+    "Mutter_100_M8_BT_440",
+    "Schaltbox_Wanne"
+   ],
+   "art": [
+    "HV-Gehäuse/Schraube",
+    "blank-blank"
+   ]
+  },
+  "Stecker (HV250, HV40)": {
+   "anzahl": 14,
+   "kleinster_abstand_mm": 4.25,
+   "kleinstes_paar": [
+    "Kabelschuh_HV_Zweig_5_Schmelzsicherung_b__HV40_plus_OFFEN_B_HV40",
+    "Schaltbox_Wanne"
+   ],
+   "art": [
+    "HV-Gehäuse/Schraube",
+    "blank-blank"
+   ]
+  },
+  "HV-Eingang / Durchführung": {
+   "anzahl": 4,
+   "kleinster_abstand_mm": 2.5,
+   "kleinstes_paar": [
+    "Schiene_HV_ein_plus__Pyrosicherung_a",
+    "Schaltbox_Deckel"
+   ],
+   "art": [
+    "HV-Gehäuse/Schraube"
+   ]
+  },
+  "Kabel über blankem Bolzen anderen Potentials": {
+   "anzahl": 2,
+   "kleinster_abstand_mm": 8.03,
+   "kleinstes_paar": [
+    "HV_Zweig_2_Vorladeschuetz_b__Vorladewiderstand_a_OFFEN",
+    "Scheibe_Schmelzsicherung_a"
+   ],
+   "art": [
+    "Kabel über blankem Bolzen anderen Potentials"
+   ]
+  }
+ },
+ "verletzungen": [
+  {
+   "paar": [
+    "Mutter_100_M8_BT_440",
+    "Schaltbox_Wanne"
+   ],
+   "potentiale": [
+    "plus",
+    "Gehäuse"
+   ],
+   "abstand_mm": 1.6,
+   "punkt_mm": [
+    1564.8,
+    659.2,
+    154.5
+   ],
+   "art": "HV-Gehäuse/Schraube",
+   "ursache": "Sonstige"
+  },
+  {
+   "paar": [
+    "Mutter_105_M8_BT_440",
+    "Schaltbox_Wanne"
+   ],
+   "potentiale": [
+    "minus",
+    "Gehäuse"
+   ],
+   "abstand_mm": 1.6,
+   "punkt_mm": [
+    1564.8,
+    694.2,
+    154.5
+   ],
+   "art": "HV-Gehäuse/Schraube",
+   "ursache": "Sonstige"
+  },
+  {
+   "paar": [
+    "Kabelschuh_HV_Zweig_2_Vorladeschuetz_b__Vorladewiderstand_a_OFFEN_B_Vorladewiderstand",
+    "Kabelschuh_HV_Zweig_4_Abgriff_plus__Schmelzsicherung_a_OFFEN_B_Schmelzsicherung"
+   ],
+   "potentiale": [
+    "zwischen",
+    "plus"
+   ],
+   "abstand_mm": 2.36,
+   "punkt_mm": [
+    1792.0,
+    662.4,
+    143.7
+   ],
+   "art": "blank-blank",
+   "vermerk": "Isolierteil Schrumpfschlauch_HV_Zweig_2_Vorladeschuetz_b__Vorladewiderstand_a_OFFEN_B_Vorladewiderstand dazwischen, Kriechstrecke 20.0 mm gilt, nur 2.4 mm",
+   "ursache": "Geräteklemmen / Schützpole / Sicherungen / Shunt"
+  },
+  {
+   "paar": [
+    "Schiene_HV_ein_plus__Pyrosicherung_a",
+    "Schaltbox_Deckel"
+   ],
+   "potentiale": [
+    "plus",
+    "Gehäuse"
+   ],
+   "abstand_mm": 2.5,
+   "punkt_mm": [
+    1862.5,
+    547.2,
+    237.5
+   ],
+   "art": "HV-Gehäuse/Schraube",
+   "ursache": "HV-Eingang / Durchführung"
+  },
+  {
+   "paar": [
+    "Schiene_HV_ein_minus__Shunt_a",
+    "Schaltbox_Deckel"
+   ],
+   "potentiale": [
+    "minus",
+    "Gehäuse"
+   ],
+   "abstand_mm": 2.5,
+   "punkt_mm": [
+    1762.5,
+    882.8,
+    237.5
+   ],
+   "art": "HV-Gehäuse/Schraube",
+   "ursache": "HV-Eingang / Durchführung"
+  },
+  {
+   "paar": [
+    "Mutter_113_M8_BT_440",
+    "Schaltbox_Wanne"
+   ],
+   "potentiale": [
+    "plus",
+    "Gehäuse"
+   ],
+   "abstand_mm": 2.7,
+   "punkt_mm": [
+    1563.8,
+    601.3,
+    149.0
+   ],
+   "art": "HV-Gehäuse/Schraube",
+   "ursache": "Sonstige"
+  },
+  {
+   "paar": [
+    "Mutter_115_M8_BT_440",
+    "Schaltbox_Wanne"
+   ],
+   "potentiale": [
+    "minus",
+    "Gehäuse"
+   ],
+   "abstand_mm": 2.7,
+   "punkt_mm": [
+    1563.8,
+    621.6,
+    149.0
+   ],
+   "art": "HV-Gehäuse/Schraube",
+   "ursache": "Sonstige"
+  },
+  {
+   "paar": [
+    "Scheibe_Vorladewiderstand_a",
+    "Schaltbox_Wanne"
+   ],
+   "potentiale": [
+    "zwischen",
+    "Gehäuse"
+   ],
+   "abstand_mm": 2.72,
+   "punkt_mm": [
+    1755.5,
+    657.8,
+    121.7
+   ],
+   "art": "HV-Gehäuse/Schraube",
+   "ursache": "Geräteklemmen / Schützpole / Sicherungen / Shunt"
+  },
+  {
+   "paar": [
+    "Scheibe_Vorladewiderstand_b",
+    "Schaltbox_Wanne"
+   ],
+   "potentiale": [
+    "plus",
+    "Gehäuse"
+   ],
+   "abstand_mm": 2.72,
+   "punkt_mm": [
+    1734.5,
+    657.8,
+    121.7
+   ],
+   "art": "HV-Gehäuse/Schraube",
+   "ursache": "Geräteklemmen / Schützpole / Sicherungen / Shunt"
+  },
+  {
+   "paar": [
+    "Kabelschuh_HV_Zweig_2_Vorladeschuetz_b__Vorladewiderstand_a_OFFEN_B_Vorladewiderstand",
+    "Schaltbox_Wanne"
+   ],
+   "potentiale": [
+    "zwischen",
+    "Gehäuse"
+   ],
+   "abstand_mm": 2.72,
+   "punkt_mm": [
+    1773.5,
+    654.2,
+    121.7
+   ],
+   "art": "HV-Gehäuse/Schraube",
+   "ursache": "Geräteklemmen / Schützpole / Sicherungen / Shunt"
+  },
+  {
+   "paar": [
+    "Kabelschuh_HV_Zweig_3_Vorladewiderstand_b__Abgriff_plus_OFFEN_A_Vorladewiderstand",
+    "Schaltbox_Wanne"
+   ],
+   "potentiale": [
+    "plus",
+    "Gehäuse"
+   ],
+   "abstand_mm": 2.72,
+   "punkt_mm": [
+    1716.5,
+    654.2,
+    121.7
+   ],
+   "art": "HV-Gehäuse/Schraube",
+   "ursache": "Geräteklemmen / Schützpole / Sicherungen / Shunt"
+  },
+  {
+   "paar": [
+    "Schiene_HV_ein_plus__Pyrosicherung_a",
+    "Schaltbox_Wanne"
+   ],
+   "potentiale": [
+    "plus",
+    "Gehäuse"
+   ],
+   "abstand_mm": 3.54,
+   "punkt_mm": [
+    1862.5,
+    547.3,
+    182.4
+   ],
+   "art": "HV-Gehäuse/Schraube",
+   "ursache": "HV-Eingang / Durchführung"
+  },
+  {
+   "paar": [
+    "Schiene_HV_ein_minus__Shunt_a",
+    "Schaltbox_Wanne"
+   ],
+   "potentiale": [
+    "minus",
+    "Gehäuse"
+   ],
+   "abstand_mm": 3.54,
+   "punkt_mm": [
+    1762.5,
+    882.7,
+    182.4
+   ],
+   "art": "HV-Gehäuse/Schraube",
+   "ursache": "HV-Eingang / Durchführung"
+  },
+  {
+   "paar": [
+    "Mutter_108_M8_BT_440",
+    "Schaltbox_Wanne"
+   ],
+   "potentiale": [
+    "zwischen",
+    "Gehäuse"
+   ],
+   "abstand_mm": 4.22,
+   "punkt_mm": [
+    1759.3,
+    657.8,
+    123.2
+   ],
+   "art": "HV-Gehäuse/Schraube",
+   "ursache": "Sonstige"
+  },
+  {
+   "paar": [
+    "Mutter_109_M8_BT_440",
+    "Schaltbox_Wanne"
+   ],
+   "potentiale": [
+    "plus",
+    "Gehäuse"
+   ],
+   "abstand_mm": 4.22,
+   "punkt_mm": [
+    1738.2,
+    657.8,
+    123.2
+   ],
+   "art": "HV-Gehäuse/Schraube",
+   "ursache": "Sonstige"
+  },
+  {
+   "paar": [
+    "Kabelschuh_HV_Zweig_5_Schmelzsicherung_b__HV40_plus_OFFEN_B_HV40",
+    "Schaltbox_Wanne"
+   ],
+   "potentiale": [
+    "plus",
+    "Gehäuse"
+   ],
+   "abstand_mm": 4.25,
+   "punkt_mm": [
+    1568.5,
+    585.3,
+    124.5
+   ],
+   "art": "HV-Gehäuse/Schraube",
+   "ursache": "Stecker (HV250, HV40)"
+  },
+  {
+   "paar": [
+    "Kabelschuh_HV_Zweig_5_Schmelzsicherung_b__HV40_plus_OFFEN_B_HV40",
+    "Kabelschuh_HV_Zweig_6_Abgriff_minus__HV40_minus_OFFEN_B_HV40"
+   ],
+   "potentiale": [
+    "plus",
+    "minus"
+   ],
+   "abstand_mm": 4.3,
+   "punkt_mm": [
+    1555.0,
+    609.3,
+    149.5
+   ],
+   "art": "blank-blank",
+   "ursache": "Stecker (HV250, HV40)"
+  },
+  {
+   "paar": [
+    "Scheibe_Vorladewiderstand_a",
+    "Scheibe_Vorladewiderstand_b"
+   ],
+   "potentiale": [
+    "zwischen",
+    "plus"
+   ],
+   "abstand_mm": 5.03,
+   "punkt_mm": [
+    1747.5,
+    657.8,
+    129.7
+   ],
+   "art": "blank-blank",
+   "ursache": "Geräteklemmen / Schützpole / Sicherungen / Shunt"
+  },
+  {
+   "paar": [
+    "Scheibe_Vorladewiderstand_a",
+    "Kabelschuh_HV_Zweig_3_Vorladewiderstand_b__Abgriff_plus_OFFEN_A_Vorladewiderstand"
+   ],
+   "potentiale": [
+    "zwischen",
+    "plus"
+   ],
+   "abstand_mm": 5.03,
+   "punkt_mm": [
+    1747.5,
+    656.2,
+    129.7
+   ],
+   "art": "blank-blank",
+   "ursache": "Geräteklemmen / Schützpole / Sicherungen / Shunt"
+  },
+  {
+   "paar": [
+    "Scheibe_Vorladewiderstand_b",
+    "Kabelschuh_HV_Zweig_2_Vorladeschuetz_b__Vorladewiderstand_a_OFFEN_B_Vorladewiderstand"
+   ],
+   "potentiale": [
+    "plus",
+    "zwischen"
+   ],
+   "abstand_mm": 5.03,
+   "punkt_mm": [
+    1742.5,
+    656.2,
+    129.7
+   ],
+   "art": "blank-blank",
+   "ursache": "Geräteklemmen / Schützpole / Sicherungen / Shunt"
+  },
+  {
+   "paar": [
+    "Kabelschuh_HV_Zweig_2_Vorladeschuetz_b__Vorladewiderstand_a_OFFEN_B_Vorladewiderstand",
+    "Kabelschuh_HV_Zweig_3_Vorladewiderstand_b__Abgriff_plus_OFFEN_A_Vorladewiderstand"
+   ],
+   "potentiale": [
+    "zwischen",
+    "plus"
+   ],
+   "abstand_mm": 5.03,
+   "punkt_mm": [
+    1747.5,
+    654.2,
+    121.7
+   ],
+   "art": "blank-blank",
+   "ursache": "Geräteklemmen / Schützpole / Sicherungen / Shunt"
+  },
+  {
+   "paar": [
+    "Scheibe_Vorladewiderstand_a",
+    "Mutter_109_M8_BT_440"
+   ],
+   "potentiale": [
+    "zwischen",
+    "plus"
+   ],
+   "abstand_mm": 5.52,
+   "punkt_mm": [
+    1747.5,
+    657.8,
+    129.7
+   ],
+   "art": "blank-blank",
+   "ursache": "Geräteklemmen / Schützpole / Sicherungen / Shunt"
+  },
+  {
+   "paar": [
+    "Scheibe_Vorladewiderstand_b",
+    "Mutter_108_M8_BT_440"
+   ],
+   "potentiale": [
+    "plus",
+    "zwischen"
+   ],
+   "abstand_mm": 5.52,
+   "punkt_mm": [
+    1742.5,
+    657.8,
+    129.7
+   ],
+   "art": "blank-blank",
+   "ursache": "Geräteklemmen / Schützpole / Sicherungen / Shunt"
+  },
+  {
+   "paar": [
+    "Mutter_108_M8_BT_440",
+    "Kabelschuh_HV_Zweig_3_Vorladewiderstand_b__Abgriff_plus_OFFEN_A_Vorladewiderstand"
+   ],
+   "potentiale": [
+    "zwischen",
+    "plus"
+   ],
+   "abstand_mm": 5.75,
+   "punkt_mm": [
+    1748.0,
+    657.8,
+    129.7
+   ],
+   "art": "blank-blank",
+   "ursache": "Geräteklemmen / Schützpole / Sicherungen / Shunt"
+  },
+  {
+   "paar": [
+    "Mutter_109_M8_BT_440",
+    "Kabelschuh_HV_Zweig_2_Vorladeschuetz_b__Vorladewiderstand_a_OFFEN_B_Vorladewiderstand"
+   ],
+   "potentiale": [
+    "plus",
+    "zwischen"
+   ],
+   "abstand_mm": 5.75,
+   "punkt_mm": [
+    1742.0,
+    657.8,
+    129.7
+   ],
+   "art": "blank-blank",
+   "ursache": "Geräteklemmen / Schützpole / Sicherungen / Shunt"
+  },
+  {
+   "paar": [
+    "Mutter_113_M8_BT_440",
+    "Kabelschuh_HV_Zweig_6_Abgriff_minus__HV40_minus_OFFEN_B_HV40"
+   ],
+   "potentiale": [
+    "plus",
+    "minus"
+   ],
+   "abstand_mm": 5.8,
+   "punkt_mm": [
+    1557.0,
+    607.8,
+    137.7
+   ],
+   "art": "blank-blank",
+   "ursache": "Stecker (HV250, HV40)"
+  },
+  {
+   "paar": [
+    "Mutter_115_M8_BT_440",
+    "Kabelschuh_HV_Zweig_5_Schmelzsicherung_b__HV40_plus_OFFEN_B_HV40"
+   ],
+   "potentiale": [
+    "minus",
+    "plus"
+   ],
+   "abstand_mm": 5.8,
+   "punkt_mm": [
+    1557.0,
+    615.1,
+    137.7
+   ],
+   "art": "blank-blank",
+   "ursache": "Stecker (HV250, HV40)"
+  },
+  {
+   "paar": [
+    "Mutter_108_M8_BT_440",
+    "Mutter_109_M8_BT_440"
+   ],
+   "potentiale": [
+    "zwischen",
+    "plus"
+   ],
+   "abstand_mm": 6.02,
+   "punkt_mm": [
+    1748.0,
+    657.8,
+    129.7
+   ],
+   "art": "blank-blank",
+   "ursache": "Sonstige"
+  },
+  {
+   "paar": [
+    "Schiene_Hauptschuetz_plus_b__HV250_plus",
+    "Schaltbox_Wanne"
+   ],
+   "potentiale": [
+    "plus",
+    "Gehäuse"
+   ],
+   "abstand_mm": 6.25,
+   "punkt_mm": [
+    1565.9,
+    646.8,
+    178.0
+   ],
+   "art": "HV-Gehäuse/Schraube",
+   "ursache": "Stecker (HV250, HV40)"
+  },
+  {
+   "paar": [
+    "Schiene_Hauptschuetz_minus_b__HV250_minus",
+    "Schaltbox_Wanne"
+   ],
+   "potentiale": [
+    "minus",
+    "Gehäuse"
+   ],
+   "abstand_mm": 6.25,
+   "punkt_mm": [
+    1567.9,
+    681.8,
+    178.0
+   ],
+   "art": "HV-Gehäuse/Schraube",
+   "ursache": "Stecker (HV250, HV40)"
+  },
+  {
+   "paar": [
+    "Bolzenverlaengerung_Vorladewiderstand_a",
+    "Schaltbox_Wanne"
+   ],
+   "potentiale": [
+    "zwischen",
+    "Gehäuse"
+   ],
+   "abstand_mm": 6.72,
+   "punkt_mm": [
+    1755.5,
+    667.1,
+    125.7
+   ],
+   "art": "HV-Gehäuse/Schraube",
+   "ursache": "Geräteklemmen / Schützpole / Sicherungen / Shunt"
+  },
+  {
+   "paar": [
+    "Bolzenverlaengerung_Vorladewiderstand_b",
+    "Schaltbox_Wanne"
+   ],
+   "potentiale": [
+    "plus",
+    "Gehäuse"
+   ],
+   "abstand_mm": 6.72,
+   "punkt_mm": [
+    1734.5,
+    667.1,
+    125.7
+   ],
+   "art": "HV-Gehäuse/Schraube",
+   "ursache": "Geräteklemmen / Schützpole / Sicherungen / Shunt"
+  },
+  {
+   "paar": [
+    "Bolzen_Vorladewiderstand_11",
+    "Schaltbox_Wanne"
+   ],
+   "potentiale": [
+    "plus",
+    "Gehäuse"
+   ],
+   "abstand_mm": 6.72,
+   "punkt_mm": [
+    1734.5,
+    657.2,
+    125.7
+   ],
+   "art": "HV-Gehäuse/Schraube",
+   "ursache": "Geräteklemmen / Schützpole / Sicherungen / Shunt"
+  },
+  {
+   "paar": [
+    "Bolzen_Vorladewiderstand_12",
+    "Schaltbox_Wanne"
+   ],
+   "potentiale": [
+    "zwischen",
+    "Gehäuse"
+   ],
+   "abstand_mm": 6.72,
+   "punkt_mm": [
+    1755.5,
+    657.2,
+    125.7
+   ],
+   "art": "HV-Gehäuse/Schraube",
+   "ursache": "Geräteklemmen / Schützpole / Sicherungen / Shunt"
+  },
+  {
+   "paar": [
+    "Mutter_113_M8_BT_440",
+    "Mutter_115_M8_BT_440"
+   ],
+   "potentiale": [
+    "plus",
+    "minus"
+   ],
+   "abstand_mm": 7.3,
+   "punkt_mm": [
+    1557.0,
+    607.8,
+    137.7
+   ],
+   "art": "blank-blank",
+   "ursache": "Sonstige"
+  },
+  {
+   "paar": [
+    "HV_Zweig_2_Vorladeschuetz_b__Vorladewiderstand_a_OFFEN",
+    "Scheibe_Schmelzsicherung_a"
+   ],
+   "potentiale": [
+    "zwischen",
+    "plus"
+   ],
+   "abstand_mm": 8.03,
+   "punkt_mm": [
+    1801.9,
+    664.7,
+    139.6
+   ],
+   "art": "Kabel über blankem Bolzen anderen Potentials",
+   "ursache": "Kabel über blankem Bolzen anderen Potentials"
+  },
+  {
+   "paar": [
+    "Kabelschuh_HV_Zweig_5_Schmelzsicherung_b__HV40_plus_OFFEN_B_HV40",
+    "Bolzen_HV40_20"
+   ],
+   "potentiale": [
+    "plus",
+    "minus"
+   ],
+   "abstand_mm": 8.3,
+   "punkt_mm": [
+    1555.0,
+    609.3,
+    141.5
+   ],
+   "art": "blank-blank",
+   "ursache": "Stecker (HV250, HV40)"
+  },
+  {
+   "paar": [
+    "Kabelschuh_HV_Zweig_6_Abgriff_minus__HV40_minus_OFFEN_B_HV40",
+    "Bolzen_HV40_21"
+   ],
+   "potentiale": [
+    "minus",
+    "plus"
+   ],
+   "abstand_mm": 8.3,
+   "punkt_mm": [
+    1555.0,
+    613.6,
+    141.5
+   ],
+   "art": "blank-blank",
+   "ursache": "Stecker (HV250, HV40)"
+  },
+  {
+   "paar": [
+    "Bolzen_HV250_24",
+    "Schaltbox_Wanne"
+   ],
+   "potentiale": [
+    "plus",
+    "Gehäuse"
+   ],
+   "abstand_mm": 8.46,
+   "punkt_mm": [
+    1558.0,
+    659.2,
+    151.0
+   ],
+   "art": "HV-Gehäuse/Schraube",
+   "ursache": "Stecker (HV250, HV40)"
+  },
+  {
+   "paar": [
+    "Bolzen_HV250_26",
+    "Schaltbox_Wanne"
+   ],
+   "potentiale": [
+    "minus",
+    "Gehäuse"
+   ],
+   "abstand_mm": 8.46,
+   "punkt_mm": [
+    1558.0,
+    694.2,
+    151.0
+   ],
+   "art": "HV-Gehäuse/Schraube",
+   "ursache": "Stecker (HV250, HV40)"
+  },
+  {
+   "paar": [
+    "Bolzen_HV40_20",
+    "Schaltbox_Wanne"
+   ],
+   "potentiale": [
+    "minus",
+    "Gehäuse"
+   ],
+   "abstand_mm": 8.56,
+   "punkt_mm": [
+    1558.0,
+    621.6,
+    145.5
+   ],
+   "art": "HV-Gehäuse/Schraube",
+   "ursache": "Stecker (HV250, HV40)"
+  },
+  {
+   "paar": [
+    "Bolzen_HV40_21",
+    "Schaltbox_Wanne"
+   ],
+   "potentiale": [
+    "plus",
+    "Gehäuse"
+   ],
+   "abstand_mm": 8.56,
+   "punkt_mm": [
+    1558.0,
+    601.3,
+    145.5
+   ],
+   "art": "HV-Gehäuse/Schraube",
+   "ursache": "Stecker (HV250, HV40)"
+  },
+  {
+   "paar": [
+    "Mutter_111_M8_BT_440",
+    "Kabelschuh_HV_Zweig_2_Vorladeschuetz_b__Vorladewiderstand_a_OFFEN_B_Vorladewiderstand"
+   ],
+   "potentiale": [
+    "plus",
+    "zwischen"
+   ],
+   "abstand_mm": 8.67,
+   "punkt_mm": [
+    1795.1,
+    674.2,
+    139.7
+   ],
+   "art": "blank-blank",
+   "ursache": "Geräteklemmen / Schützpole / Sicherungen / Shunt"
+  },
+  {
+   "paar": [
+    "Schiene_Pyrosicherung_b__Hauptschuetz_plus_a",
+    "Schaltbox_Wanne"
+   ],
+   "potentiale": [
+    "plus",
+    "Gehäuse"
+   ],
+   "abstand_mm": 8.75,
+   "punkt_mm": [
+    1669.2,
+    568.8,
+    127.8
+   ],
+   "art": "HV-Gehäuse/Schraube",
+   "ursache": "Geräteklemmen / Schützpole / Sicherungen / Shunt"
+  },
+  {
+   "paar": [
+    "Schiene_Shunt_b__Hauptschuetz_minus_a",
+    "Schaltbox_Wanne"
+   ],
+   "potentiale": [
+    "minus",
+    "Gehäuse"
+   ],
+   "abstand_mm": 8.75,
+   "punkt_mm": [
+    1693.8,
+    716.8,
+    127.8
+   ],
+   "art": "HV-Gehäuse/Schraube",
+   "ursache": "Geräteklemmen / Schützpole / Sicherungen / Shunt"
+  },
+  {
+   "paar": [
+    "Bolzenverlaengerung_Vorladewiderstand_a",
+    "Scheibe_Vorladewiderstand_b"
+   ],
+   "potentiale": [
+    "zwischen",
+    "plus"
+   ],
+   "abstand_mm": 9.03,
+   "punkt_mm": [
+    1751.5,
+    657.2,
+    129.7
+   ],
+   "art": "blank-blank",
+   "ursache": "Geräteklemmen / Schützpole / Sicherungen / Shunt"
+  },
+  {
+   "paar": [
+    "Scheibe_Vorladewiderstand_a",
+    "Bolzenverlaengerung_Vorladewiderstand_b"
+   ],
+   "potentiale": [
+    "zwischen",
+    "plus"
+   ],
+   "abstand_mm": 9.03,
+   "punkt_mm": [
+    1747.5,
+    657.8,
+    129.7
+   ],
+   "art": "blank-blank",
+   "ursache": "Geräteklemmen / Schützpole / Sicherungen / Shunt"
+  },
+  {
+   "paar": [
+    "Scheibe_Vorladewiderstand_a",
+    "Bolzen_Vorladewiderstand_11"
+   ],
+   "potentiale": [
+    "zwischen",
+    "plus"
+   ],
+   "abstand_mm": 9.03,
+   "punkt_mm": [
+    1747.5,
+    656.2,
+    129.7
+   ],
+   "art": "blank-blank",
+   "ursache": "Geräteklemmen / Schützpole / Sicherungen / Shunt"
+  },
+  {
+   "paar": [
+    "Scheibe_Vorladewiderstand_b",
+    "Bolzen_Vorladewiderstand_12"
+   ],
+   "potentiale": [
+    "plus",
+    "zwischen"
+   ],
+   "abstand_mm": 9.03,
+   "punkt_mm": [
+    1742.5,
+    656.2,
+    129.7
+   ],
+   "art": "blank-blank",
+   "ursache": "Geräteklemmen / Schützpole / Sicherungen / Shunt"
+  },
+  {
+   "paar": [
+    "Kabelschuh_HV_Zweig_2_Vorladeschuetz_b__Vorladewiderstand_a_OFFEN_B_Vorladewiderstand",
+    "Bolzen_Vorladewiderstand_11"
+   ],
+   "potentiale": [
+    "zwischen",
+    "plus"
+   ],
+   "abstand_mm": 9.03,
+   "punkt_mm": [
+    1747.5,
+    654.2,
+    129.7
+   ],
+   "art": "blank-blank",
+   "ursache": "Geräteklemmen / Schützpole / Sicherungen / Shunt"
+  },
+  {
+   "paar": [
+    "Kabelschuh_HV_Zweig_3_Vorladewiderstand_b__Abgriff_plus_OFFEN_A_Vorladewiderstand",
+    "Bolzen_Vorladewiderstand_12"
+   ],
+   "potentiale": [
+    "plus",
+    "zwischen"
+   ],
+   "abstand_mm": 9.03,
+   "punkt_mm": [
+    1742.5,
+    654.2,
+    129.7
+   ],
+   "art": "blank-blank",
+   "ursache": "Geräteklemmen / Schützpole / Sicherungen / Shunt"
+  },
+  {
+   "paar": [
+    "Bolzenverlaengerung_Vorladewiderstand_a",
+    "Kabelschuh_HV_Zweig_3_Vorladewiderstand_b__Abgriff_plus_OFFEN_A_Vorladewiderstand"
+   ],
+   "potentiale": [
+    "zwischen",
+    "plus"
+   ],
+   "abstand_mm": 9.09,
+   "punkt_mm": [
+    1751.5,
+    657.2,
+    129.7
+   ],
+   "art": "blank-blank",
+   "ursache": "Geräteklemmen / Schützpole / Sicherungen / Shunt"
+  },
+  {
+   "paar": [
+    "Bolzenverlaengerung_Vorladewiderstand_b",
+    "Kabelschuh_HV_Zweig_2_Vorladeschuetz_b__Vorladewiderstand_a_OFFEN_B_Vorladewiderstand"
+   ],
+   "potentiale": [
+    "plus",
+    "zwischen"
+   ],
+   "abstand_mm": 9.09,
+   "punkt_mm": [
+    1738.5,
+    657.2,
+    129.7
+   ],
+   "art": "blank-blank",
+   "ursache": "Geräteklemmen / Schützpole / Sicherungen / Shunt"
+  },
+  {
+   "paar": [
+    "Bolzenverlaengerung_Vorladewiderstand_a",
+    "Mutter_109_M8_BT_440"
+   ],
+   "potentiale": [
+    "zwischen",
+    "plus"
+   ],
+   "abstand_mm": 9.52,
+   "punkt_mm": [
+    1751.5,
+    657.8,
+    129.7
+   ],
+   "art": "blank-blank",
+   "ursache": "Geräteklemmen / Schützpole / Sicherungen / Shunt"
+  },
+  {
+   "paar": [
+    "Bolzenverlaengerung_Vorladewiderstand_b",
+    "Mutter_108_M8_BT_440"
+   ],
+   "potentiale": [
+    "plus",
+    "zwischen"
+   ],
+   "abstand_mm": 9.52,
+   "punkt_mm": [
+    1738.5,
+    657.8,
+    129.7
+   ],
+   "art": "blank-blank",
+   "ursache": "Geräteklemmen / Schützpole / Sicherungen / Shunt"
+  },
+  {
+   "paar": [
+    "HV_Zweig_2_Vorladeschuetz_b__Vorladewiderstand_a_OFFEN",
+    "Mutter_111_M8_BT_440"
+   ],
+   "potentiale": [
+    "zwischen",
+    "plus"
+   ],
+   "abstand_mm": 9.52,
+   "punkt_mm": [
+    1801.9,
+    664.7,
+    139.7
+   ],
+   "art": "Kabel über blankem Bolzen anderen Potentials",
+   "ursache": "Kabel über blankem Bolzen anderen Potentials"
+  },
+  {
+   "paar": [
+    "Mutter_108_M8_BT_440",
+    "Bolzen_Vorladewiderstand_11"
+   ],
+   "potentiale": [
+    "zwischen",
+    "plus"
+   ],
+   "abstand_mm": 9.54,
+   "punkt_mm": [
+    1748.0,
+    657.8,
+    129.7
+   ],
+   "art": "blank-blank",
+   "ursache": "Geräteklemmen / Schützpole / Sicherungen / Shunt"
+  },
+  {
+   "paar": [
+    "Mutter_109_M8_BT_440",
+    "Bolzen_Vorladewiderstand_12"
+   ],
+   "potentiale": [
+    "plus",
+    "zwischen"
+   ],
+   "abstand_mm": 9.54,
+   "punkt_mm": [
+    1742.0,
+    657.8,
+    129.7
+   ],
+   "art": "blank-blank",
+   "ursache": "Geräteklemmen / Schützpole / Sicherungen / Shunt"
+  },
+  {
+   "paar": [
+    "Mutter_113_M8_BT_440",
+    "Bolzen_HV40_20"
+   ],
+   "potentiale": [
+    "plus",
+    "minus"
+   ],
+   "abstand_mm": 9.8,
+   "punkt_mm": [
+    1557.0,
+    607.8,
+    141.5
+   ],
+   "art": "blank-blank",
+   "ursache": "Stecker (HV250, HV40)"
+  },
+  {
+   "paar": [
+    "Mutter_115_M8_BT_440",
+    "Bolzen_HV40_21"
+   ],
+   "potentiale": [
+    "minus",
+    "plus"
+   ],
+   "abstand_mm": 9.8,
+   "punkt_mm": [
+    1557.0,
+    615.1,
+    141.5
+   ],
+   "art": "blank-blank",
+   "ursache": "Stecker (HV250, HV40)"
+  }
+ ],
+ "vermerke": [
+  {
+   "paar": [
+    "Kabelschuh_HV_Zweig_6_Abgriff_minus__HV40_minus_OFFEN_B_HV40",
+    "Schaltbox_Wanne"
+   ],
+   "potentiale": [
+    "minus",
+    "Gehäuse"
+   ],
+   "abstand_mm": 4.25,
+   "punkt_mm": [
+    1566.4,
+    626.6,
+    157.5
+   ],
+   "art": "HV-Gehäuse/Schraube",
+   "vermerk": "Isolierteil Schrumpfschlauch_HV_Zweig_6_Abgriff_minus__HV40_minus_OFFEN_B_HV40 dazwischen: Kriechstrecke 20.0 mm (Hülsenüberstand innen) gilt"
+  }
+ ],
+ "kleinster_abstand_mm": 1.6,
+ "zone_regel": false,
+ "zone_ausgenommen": [],
+ "bestanden": false
+}

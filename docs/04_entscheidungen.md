@@ -1,6 +1,6 @@
-| Dok.-Nr. | BAT-DOC-04 | Version | automatisch | Status | Entwurf |
-|---|---|---|---|---|---|
-| Titel | Entscheidungen (erzeugt von pm/pm.py register aus pm/entscheidungen/) | Ersteller | pm.py | Prüfer | – |
+| Dok.-Nr. | BAT-DOC-04                                                            | Version   | automatisch | Status | Entwurf |
+| -------- | --------------------------------------------------------------------- | --------- | ----------- | ------ | ------- |
+| Titel    | Entscheidungen (erzeugt von pm/pm.py register aus pm/entscheidungen/) | Ersteller | pm.py       | Prüfer | –       |
 
 > **KI-generiert.** Nicht von Hand ändern; Quelle sind die Einzelakten ENT-*.md.
 
