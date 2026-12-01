@@ -4,14 +4,15 @@ Referenz-Paare werden auf Paare gefiltert, deren beide Teile in der Teilmontage 
 import json, sys, zipfile, re
 from pathlib import Path
 R, T = Path(sys.argv[1]), Path(sys.argv[2])
+def N(n): return re.sub(r"\W", "_", n)
 def namen(d):
     x = zipfile.ZipFile(d / "pack_LFP.FCStd").read("Document.xml").decode("utf-8")
-    return set(re.findall(r'<Object name="([^"]+)"', x))
+    return {N(n) for n in re.findall(r'<Object name="([^"]+)"', x)}
 def paare(d):
     e = json.load(open(d / "ergebnis_LFP.json", encoding="utf-8"))
     return {tuple(sorted((a.replace(" ", "_"), b.replace(" ", "_")))): v for a, b, v in e["kollisionen"]}, e
 pr, er = paare(R); pt, et = paare(T); nt = namen(T)
-inn = {k: v for k, v in pr.items() if k[0] in nt and k[1] in nt}
+inn = {k: v for k, v in pr.items() if N(k[0]) in nt and N(k[1]) in nt}
 aus = {k: v for k, v in pr.items() if k not in inn}
 ok = sorted(set(inn) & set(pt)); nur_ref = sorted(set(inn) - set(pt)); nur_teil = sorted(set(pt) - set(inn))
 vol = [(k, inn[k], pt[k]) for k in ok if abs(inn[k] - pt[k]) > 0.15]
