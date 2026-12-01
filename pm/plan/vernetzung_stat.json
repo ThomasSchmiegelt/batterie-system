@@ -1,0 +1,128 @@
+{
+ "normteile": {
+  "typen": [
+   {
+    "id": "ISO_7380_Linsenkopf_M5",
+    "name": "ISO 7380 Linsenkopfschraube M5 (M5×12)",
+    "sammel": "Befestigungselemente",
+    "baum": 24,
+    "cad": 52,
+    "pack": 154,
+    "pos": "590.1"
+   },
+   {
+    "id": "ISO_7380_Linsenkopf_M4",
+    "name": "ISO 7380 Linsenkopfschraube M4",
+    "sammel": "Befestigungselemente",
+    "baum": 0,
+    "cad": 6,
+    "pack": 154,
+    "pos": "590.1"
+   },
+   {
+    "id": "ISO_4032_Sechskantmutter_M8",
+    "name": "ISO 4032 Sechskantmutter M8",
+    "sammel": "Befestigungselemente",
+    "baum": 0,
+    "cad": 20,
+    "pack": 154,
+    "pos": "590.1"
+   },
+   {
+    "id": "ISO_7089_Scheibe_M8",
+    "name": "ISO 7089 Scheibe M8",
+    "sammel": "Befestigungselemente",
+    "baum": 0,
+    "cad": 16,
+    "pack": 44,
+    "pos": "440.2"
+   },
+   {
+    "id": "ISO_4017_Sechskantschraube",
+    "name": "ISO 4017 Sechskantschraube (M4 bis M8)",
+    "sammel": "Befestigungselemente",
+    "baum": 0,
+    "cad": 0,
+    "pack": 154,
+    "pos": "590.1"
+   },
+   {
+    "id": "ISO_10642_Senkschraube_M5",
+    "name": "ISO 10642 Senkschraube M5",
+    "sammel": "Befestigungselemente",
+    "baum": 0,
+    "cad": 0,
+    "pack": 154,
+    "pos": "590.1"
+   },
+   {
+    "id": "Gewindebolzen_M8_Bolzenverlaengerung",
+    "name": "Gewindebolzen M8 (Bolzenverlängerung am Gerätebolzen)",
+    "sammel": "Befestigungselemente",
+    "baum": 0,
+    "cad": 14,
+    "pack": 44,
+    "pos": "440.2"
+   },
+   {
+    "id": "Clip",
+    "name": "Clip (Pos. 590.3)",
+    "sammel": "Befestigungselemente",
+    "baum": 0,
+    "cad": 0,
+    "pack": 2,
+    "pos": "590.3"
+   },
+   {
+    "id": "DIN_46235_Rohrkabelschuh_M8",
+    "name": "DIN 46235 Rohrkabelschuh M8, 50 mm²",
+    "sammel": "Elektrische Verbindungselemente",
+    "baum": 14,
+    "cad": 14,
+    "pack": 16,
+    "pos": "590.2"
+   },
+   {
+    "id": "Abgriffbolzen_M8",
+    "name": "Abgriffbolzen M8 (Einpressbolzen auf der Hauptschiene)",
+    "sammel": "Elektrische Verbindungselemente",
+    "baum": 0,
+    "cad": 2,
+    "pack": 44,
+    "pos": "440.2"
+   },
+   {
+    "id": "Schrumpfschlauch_Kabelschuh",
+    "name": "Schrumpfschlauch an Kabelschuh und Hülse",
+    "sammel": "Elektrische Verbindungselemente",
+    "baum": 0,
+    "cad": 16,
+    "pack": 16,
+    "pos": "590.4"
+   },
+   {
+    "id": "Flachdichtung_Schaltbox_EPDM",
+    "name": "Flachdichtung Schaltbox (EPDM 3×3 mm)",
+    "sammel": "Dichtelemente",
+    "baum": 0,
+    "cad": 1,
+    "pack": 2,
+    "pos": "580.1"
+   }
+  ],
+  "baum_normteile": 38,
+  "zugeordnet": 38,
+  "nicht_zugeordnet": 0,
+  "kaufteil_stecker": 3,
+  "bodies": 173
+ },
+ "akten": 216,
+ "befunde": 63,
+ "dokumente": 86,
+ "recherche_rueckverweis": 58,
+ "felder": {
+  "Zelle und Chemie": 1
+ },
+ "vorher_gesamt": 1071,
+ "nachher_gesamt": 1087
+}

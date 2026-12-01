@@ -1,4 +1,4 @@
-"""KI-generiert, ergänzt Sonnet 2026-11-23 (AUFTRAG_OBSIDIAN_2: Typen Dokument, Bericht, Baustein, Steckbrief, Nachweis; Anforderungen mit VER-Bewertung; alle Recherchethemen), Auftrag Opus (Notizen für alle ENT-Akten und alle Befunde, auch ohne Vorgang); geändert 2026-11-16 Sonnet (Variante in Akten-Notizen, Tag #variante/V, AUFTRAG_VARIANTEN; Bauteilnotizen für alle Bauteile aus struktur.json, AUFTRAG_LFP_UMSTELLUNG).
+"""geändert 2026-12-01 Sonnet (Auftrag auftraege/2026-12-01_sonnet_wissensnetz_vernetzung.md: Vernetzung, Ebene Normteile, Aufruf wissensnetz_vernetzung.py); KI-generiert, ergänzt Sonnet 2026-11-23 (AUFTRAG_OBSIDIAN_2: Typen Dokument, Bericht, Baustein, Steckbrief, Nachweis; Anforderungen mit VER-Bewertung; alle Recherchethemen), Auftrag Opus (Notizen für alle ENT-Akten und alle Befunde, auch ohne Vorgang); geändert 2026-11-16 Sonnet (Variante in Akten-Notizen, Tag #variante/V, AUFTRAG_VARIANTEN; Bauteilnotizen für alle Bauteile aus struktur.json, AUFTRAG_LFP_UMSTELLUNG).
 wissensnetz_obsidian.py -- erzeugt aus pm/plan/wissensnetz.json eine Obsidian-Notizsammlung unter wissen/.
 
 KI-generiert. Vault-Wurzel ist das Projektverzeichnis; erzeugt wird nur wissen/ (plus .obsidian/-Schlüssel, .gitignore-Zeile).
@@ -413,6 +413,11 @@ for mb in re.finditer(r"^## (B-BAT-\d+)[^\n]*\n(.*?)(?=^## |\Z)", bf, re.M | re.
     k_ = f"Befund/{mb.group(1)}"
     if k_ in notes: notes[k_] = notes[k_].rstrip("\n") + "\n\n## Text aus BEFUNDE.md\n\n" + umschreiben(mb.group(2).strip(), k_) + "\n"
 
+# --- 2b. Vernetzung und Normteil-Ebene (Sonnet 2026-12-01, Auftrag sonnet_wissensnetz_vernetzung)
+sys.path.insert(0, str(Path(__file__).resolve().parent)); import wissensnetz_vernetzung as VN
+VN_STAT = VN.ergaenze(notes, bodies, D, ROOT)
+(ROOT / "pm/plan/vernetzung_stat.json").write_text(json.dumps(VN_STAT, ensure_ascii=False, indent=1))
+
 # --- 3. schreiben (.obsidian und _bilder bleiben erhalten), Tresor-Konfiguration, Prüfung nur innerhalb von wissen/
 if W.exists():
     if not (W / ".erzeugt").exists() and {c_.name for c_ in W.iterdir()} - {BILD_DIR, ".obsidian"}: raise SystemExit("wissen/ existiert ohne Markerdatei .erzeugt – abgebrochen")
@@ -428,7 +433,8 @@ def merge(name, upd):
     d.update(upd); f.write_text(json.dumps(d, ensure_ascii=False, indent=2))
 merge("app.json", {"userIgnoreFilters": []})
 farben = {"Vorgang": 0xE74C3C, "Anforderung": 0x3498DB, "Bauteil": 0xF39C12, "Recherche": 0x2ECC71, "Software": 0x9B59B6, "Befund": 0xE67E22, "Entscheidung": 0x1ABC9C,
-          "Teil": 0xF1C40F, "Dokument": 0x7F8C8D, "Bericht": 0x2C3E50, "Baustein": 0xE91E63, "Steckbrief": 0x8E44AD, "Nachweis": 0x16A085}
+          "Teil": 0xF1C40F, "Dokument": 0x7F8C8D, "Bericht": 0x2C3E50, "Baustein": 0xE91E63, "Steckbrief": 0x8E44AD, "Nachweis": 0x16A085,
+          "Normteil": 0x00BCD4, "Sammelknoten": 0xFF5722}
 ZF = {"baugruppe": 0x7F7F7F, "unbestimmt": 0xBDBDBD, "normteil": 0x1F77B4, "kaufteil": 0xFF7F0E, "bauelement": 0x2CA02C, "einzelteil": 0x9467BD, "werkstoff": 0x8C564B, "verbindung": 0xD62728}   # wie pm/zerlegung/bild_baum.py
 merge("graph.json", {"colorGroups": [{"query": f"path:{p}", "color": {"a": 1, "rgb": c}} for p, c in farben.items()]
                      + [{"query": f"tag:#{a_}", "color": {"a": 1, "rgb": c}} for a_, c in ZF.items()]})
