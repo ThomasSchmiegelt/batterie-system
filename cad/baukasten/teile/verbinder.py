@@ -558,17 +558,20 @@ def _basis(b, u):
 
 
 def _lug(ctx, n, idx, u, rc, s_over=None):
-    """90°-Winkelkabelschuh Nr. idx im Stapel des Bolzens n (VER-006, Opus 2026-12-01): Palme (Dicke tl, Breite pw) liegt im Stapel senkrecht zur Bolzenachse, reicht Lb in Richtung u (immer +z) und trägt
-    die Hülse (Länge hu, Radius rc) mit der Achse in u, damit verlässt das Kabel den Bolzen senkrecht nach oben. Hülsen mehrerer Schuhe am selben Bolzen sitzen seitlich versetzt (0, +d, -d, d = 2 rc + 2),
-    die Palme wird dann entsprechend breiter. Rückgabe dict(palme, barrel, ende (Hülsenende), dir = u)."""
-    b = _stapel(ctx)[n]; pw, tl, Lb, hu = a("A_g7_kabelschuh_zweig_mm"); bo = a("A_e2d_schiene_bohrung_mm") / 2
+    """90°-Winkelkabelschuh Nr. idx im Stapel des Bolzens n (VER-006, Opus 2026-12-01): Palme (Dicke tl, Breite pw) liegt im Stapel senkrecht zur Bolzenachse und reicht in Richtung u (immer +z) bis Lb;
+    oben knickt eine Brücke (Dicke tl, Breite 2 rc) nach außen zur Hülse, die Hülse (Länge hu, Radius rc) steht senkrecht, ihre Achse liegt außerhalb der Schienenplatte (x_b = Pad-Außenseite + rc + 0,5).
+    Je weiter außen der Schuh im Stapel liegt, desto niedriger sein Knick (Lb - i (tl + 1)), damit sich Brücken, Palmen und Hülsen mehrerer Schuhe am selben Bolzen nicht durchdringen;
+    die Hülsen sitzen seitlich versetzt (0, +d, -d, d = 2 rc + 2). Rückgabe dict(palme, barrel, ende (Hülsenende), dir = u)."""
+    b = _stapel(ctx)[n]; pw, tl, Lb0, hu = a("A_g7_kabelschuh_zweig_mm"); bo = a("A_e2d_schiene_bohrung_mm") / 2; nl = len(b["lugs"])
     dc = b["innen"] + idx * tl + tl / 2; M = _basis(b, u); pl = __import__("FreeCAD").Placement(M)
+    Lb = Lb0 + (nl - 1 - idx) * (tl + 1.0)
     dd_ = 2 * rc + 2.0; s_ = (0.0, dd_, -dd_)[idx % 3] if s_over is None else s_over
-    z0_, z1_ = min(-pw / 2, s_ - rc), max(pw / 2, s_ + rc)
-    pal = quader(dc - tl / 2, 0.0, z0_, dc + tl / 2, Lb, z1_).fuse(quader(dc - tl / 2, -pw / 2, -pw / 2, dc + tl / 2, 0.0, pw / 2)).cut(Part.makeCylinder(bo, tl + 2, V(dc - tl / 2 - 1, 0, 0), V(1, 0, 0)))
-    xb = dc + rc - tl / 2                       # Hülse sitzt außen auf der Palme (Palme innen), sonst ragt sie in die Schiene (Opus 2026-12-01, Stapel Gerät → Schiene → Kabelschuh)
+    xb = a("A_g54_schiene_pad_abstand_mm") + a(f"A_e2d_schiene_cu_{VAR}_mm")[1] / 2 + rc + 0.5
+    zl, zr = min(-pw / 2, s_ - rc), max(pw / 2, s_ + rc)
+    pal = quader(dc - tl / 2, -pw / 2, zl, dc + tl / 2, Lb, zr).cut(Part.makeCylinder(bo, tl + 2, V(dc - tl / 2 - 1, 0, 0), V(1, 0, 0)))
+    pal = pal.fuse(quader(dc - tl / 2, Lb - tl, s_ - rc, xb + rc, Lb, s_ + rc))
     bar = Part.makeCylinder(rc, hu, V(xb, Lb, s_), V(0, 1, 0))
-    pal = setze(pal, pl); bar = setze(bar, pl)
+    pal = setze(pal.removeSplitter(), pl); bar = setze(bar, pl)
     ende = pl.multVec(V(xb, Lb + hu, s_))
     return dict(palme=pal, barrel=bar, ende=ende, dir=u, dc=dc)
 
@@ -605,7 +608,7 @@ def _zweige(ctx):
     if os.environ.get('G5_ZWEIG_ORDER'): reihenfolge = [int(x) - 1 for x in os.environ['G5_ZWEIG_ORDER'].split(',')]      # Messung: feste Reihenfolge (1-basiert)
     orders = [reihenfolge]; _rng = __import__('random').Random(7)
     if not os.environ.get('G5_ZWEIG_ORDER'):
-        orders += [sorted(range(len(S['zweige'])), key=lambda i_: _manh(S['zweige'][i_])), list(range(len(S['zweige'])))] + [_rng.sample(range(len(S['zweige'])), len(S['zweige'])) for _ in range(60)]
+        orders += [sorted(range(len(S['zweige'])), key=lambda i_: _manh(S['zweige'][i_])), list(range(len(S['zweige'])))] + [_rng.sample(range(len(S['zweige'])), len(S['zweige'])) for _ in range(300)]
     letzter = None
     for reihenfolge in orders:
         gelegt = []; idx_stapel = {}; res = []; _verb(ctx).pop('zweige', None)
@@ -691,29 +694,52 @@ def _zweige(ctx):
                             sm_.append(pth[j]); i = j
                         res_ = sm_
                     _pl_cache[key] = res_; return res_
+                _dbg = {}
                 def lug_waehlen(n_, idx_):
-                    dd_ = 2 * rc + 2.0
-                    for so_ in (0.0, dd_, -dd_, 2 * dd_, -2 * dd_, 3 * dd_, -3 * dd_):
-                        L_ = _lug(ctx, n_, idx_, up, rc, so_); ok_ = True
-                        for part_ in (L_['palme'], L_['barrel']):
-                            bp_ = part_.BoundBox
-                            for nm_, ob_ in obst + [('lug', x_) for g_ in gelegt for (_n, pa_, ba_) in g_['lugs'] for x_ in (pa_, ba_)]:
-                                if nm_ == 'bolzen:' + n_ or not bp_.intersect(ob_.BoundBox): continue
-                                try: v_ = part_.common(ob_).Volume
-                                except Exception: v_ = 1.0
-                                if v_ > 0.5: ok_ = False; break
-                            if not ok_: break
-                        if ok_: return L_
-                    raise SystemExit(f'Kabelschuh an {n_}: keine kollisionsfreie seitliche Lage')
-                La = lug_waehlen(na, ends[0][2]); Lb_ = lug_waehlen(nb, ends[1][2])      # 90°-Winkelkabelschuhe: Abgang +z, seitlich versetzt wo die Schiene im Weg ist (Opus 2026-12-01)
-                A_, B_ = La["ende"], Lb_["ende"]; ua = ub = up
-                zmin_ = max(A_.z, B_.z) + R; defizit = zmin_ + r + 1.0 - zw      # Kabelebene: Abgang + Bogen R; > 0: Höhe unter dem Deckel reicht nicht
+                    """Ringkabelschuh um die Bolzenachse gedreht (Opus 2026-12-01 b): Hülsenrichtung u aus {+z, ±45°, ±90° (waagerecht)}, seitlicher Versatz 0/±d; Hülse + Schrumpfschlauch >= 2 mm von jeder Schiene,
+                    keine Durchdringung mit Geräten, Bolzen, Schuhen. Bevorzugt in der Reihenfolge der Liste (+z zuerst)."""
+                    dd_ = 2 * rc + 2.0; dv_ = st[n_]["dv"]; lat_ = dv_.cross(up); lat_.normalize()
+                    dirs_ = [up, (up + lat_) * 0.7071, (up - lat_) * 0.7071, lat_, lat_ * -1.0]
+                    cand_ = []
+                    for u_ in dirs_:
+                        for so_ in (0.0, dd_, -dd_, 2 * dd_, -2 * dd_):
+                            L0_ = _lug(ctx, n_, idx_, u_, rc, so_); cand_.append((L0_["ende"].z + (R if abs(u_.z) > 0.99 else 2 * R), abs(so_), len(cand_), u_, so_, L0_))
+                    cand_.sort(key=lambda c_: (abs(c_[3].z) < 0.99, round(c_[0], 1), c_[1], c_[2]))             # erst senkrechte Hülse (+z), dann gedreht; je Klasse niedrigste Kabelebene (Box nicht erhöhen)
+                    if True:
+                        for (_zs, _a, _i, u_, so_, L_) in cand_:
+                            ok_ = True
+                            for part_ in (L_['palme'], L_['barrel']):
+                                bp_ = part_.BoundBox
+                                for nm_, ob_ in obst + [('lug', x_) for g_ in gelegt for (_n, pa_, ba_) in g_['lugs'] for x_ in (pa_, ba_)]:
+                                    if nm_ == 'bolzen:' + n_: continue
+                                    rail_ = nm_.startswith('schiene:') and part_ is L_['barrel']      # Palme liegt im Stapel direkt auf der Schiene, nur die Hülse (+ Schrumpfschlauch) hält 2 mm Abstand
+                                    if rail_:
+                                        bo_ = ob_.BoundBox
+                                        if bp_.XMin > bo_.XMax + 2.5 or bo_.XMin > bp_.XMax + 2.5 or bp_.YMin > bo_.YMax + 2.5 or bo_.YMin > bp_.YMax + 2.5 or bp_.ZMin > bo_.ZMax + 2.5 or bo_.ZMin > bp_.ZMax + 2.5: continue
+                                        try: bad_ = part_.distToShape(ob_)[0] < 2.0
+                                        except Exception: bad_ = True
+                                    else:
+                                        if not bp_.intersect(ob_.BoundBox): continue
+                                        try: bad_ = part_.common(ob_).Volume > 0.5
+                                        except Exception: bad_ = True
+                                    if bad_: ok_ = False; _dbg.setdefault((n_, so_), (nm_, 'palme' if part_ is L_['palme'] else 'barrel')); break
+                                if not ok_: break
+                            if ok_: L_["u"] = u_; return L_
+                    raise SystemExit(f'Kabelschuh an {n_} (Lage {idx_}): keine kollisionsfreie Drehlage {[v for k_, v in _dbg.items() if k_[0] == n_][:7]}')
+                La = lug_waehlen(na, ends[0][2]); Lb_ = lug_waehlen(nb, ends[1][2])      # Ringkabelschuh gedreht (Opus 2026-12-01)
+                A_, B_ = La["ende"], Lb_["ende"]; ua, ub = La["u"], Lb_["u"]
+                def zstart(E_, u_): return E_.z + (R if abs(u_.z) > 0.99 else 2 * R)       # Kabelebene: senkrecht ab Hülse + Bogen oben, waagerecht ab Hülse: Bogen unten + Bogen oben
+                zmin_ = max(zstart(A_, ua), zstart(B_, ub)); defizit = zmin_ + r + 1.0 - zw      # > 0: Höhe unter dem Deckel reicht nicht
+                def kette_(E_, u_, zc_):
+                    if abs(u_.z) > 0.99: return [E_, V(E_.x, E_.y, zc_)]
+                    P1_ = E_ + u_ * (R + 1.0); return [E_, P1_, V(P1_.x, P1_.y, zc_)]
                 for dz_c in range(0, 200, 5):
                     zc = zmin_ + dz_c
                     if zc + r > zw_p - 1.0: break
-                    w_ = plane(V(A_.x, A_.y, zc), V(B_.x, B_.y, zc), zc)
+                    ca_, cb_ = kette_(A_, ua, zc), kette_(B_, ub, zc)
+                    w_ = plane(ca_[-1], cb_[-1], zc)
                     if w_ is None: continue
-                    pts = [A_, V(A_.x, A_.y, zc)] + [V(x_, y_, zc) for (x_, y_) in w_[1:-1]] + [V(B_.x, B_.y, zc), B_]; pp = [pts[0]]
+                    pts = ca_ + [V(x_, y_, zc) for (x_, y_) in w_[1:-1]] + list(reversed(cb_)); pp = [pts[0]]
                     for q_ in pts[1:]:
                         if (q_ - pp[-1]).Length > 1e-6: pp.append(q_)
                     if len(pp) < 2 or not pfad_ok(pp): continue

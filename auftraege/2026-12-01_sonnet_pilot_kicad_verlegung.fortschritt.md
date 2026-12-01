@@ -1,0 +1,3 @@
+- 2026-12-01 09:33 Auftrag gelesen; ERWARTUNG.md fehlt -> Abbruch, Ergebnisdatei pm/verlegung/BT-710/VER-007_ERGEBNIS.md mit offener Frage. Nächster Schritt: nach ERWARTUNG.md erzeuge_board.py schreiben.
+- 2026-12-01 09:35 Erwartung liegt vor, Start ab Schritt 1. Geometrie geprüft (Klemmenlage aus mitte/drehung/klemmen_lokal+13.5 stimmt mit S5-Polylinien). Nächster Schritt: erzeuge_board.py
+- 2026-12-01 09:45 erzeuge_board.py+lauf.sh fertig (Fixes: FPID je Gerät, Via-Keepout). Lauf A läuft (Dauer erwartet <5 min, Limit 20 min), dann B, C

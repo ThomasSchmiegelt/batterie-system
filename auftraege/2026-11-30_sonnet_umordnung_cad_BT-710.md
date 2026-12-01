@@ -25,3 +25,9 @@ Die Box wird nicht erhöht.
    - Abbruch nur, wenn nach dieser Einstufung echte HV-Paare unter 10 mm übrig bleiben. Dann gruppiert melden.
 5. **Messläufe** schreiben nach `cad/baukasten/ausgabe_mess/`, die Hauptausgabe bleibt unberührt.
 6. **Danach der volle S3-Lauf:** Montage LFP und NMC, luftstrecke3d, Regression, Fertigbarkeit, stand_umgeordnet.json, ENT-216 ausfüllen, Lager.
+
+## Nachtrag Opus 2026-12-01, 2
+- **(a)** Höhendefizit 0, die Schmelzsicherung bleibt an ihrem Platz.
+- **(b)** Den Ringkabelschuh automatisch um den Bolzen drehen. Hülse und Schrumpfschlauch liegen dann außerhalb der Schienenfläche + 2 mm.
+- **(c)** Die BMS-Schrauben kommen von oben in die Platinenlöcher. Lage aus KiCad, sonst 4 Ecken mit 4 mm Rand (A_g7_bms_loch_rand_mm).
+- **(d)** Die Bolzenverlängerung am Vorladewiderstand richtet sich nur nach dem Stapel. Reicht das nicht, Vorladewiderstand um das nötige Maß + 10 mm verschieben.

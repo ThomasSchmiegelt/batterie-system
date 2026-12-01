@@ -220,7 +220,7 @@ def bms_platine(ctx, pos):
         for sy in (-1, 1): s = s.fuse(zylinder(ao / 2, h, sx * (lx / 2 - ez), sy * (ly / 2 - ez), 0))
     for yy in ys: s = s.fuse(quader(lx / 2 - 10 - sb, -ly / 2 + yy, h + pd, lx / 2 - 10, -ly / 2 + yy + sl, h + pd + sh))
     from teile.schaltbox import gerate_schrauben      # Regel 8: Platine mit M5 Linsenkopf an den vier Abstandsbolzen (Bolzen-Mitte, Kopf auf der Platine)
-    gerate_schrauben(ctx, pl, [(sx * (lx / 2 - ez), sy * (ly / 2 - ez), h + pd) for sx in (-1, 1) for sy in (-1, 1)], "BT-310", laenge=h + pd + a("A_e2_box_wand_mm"))
+    gerate_schrauben(ctx, pl, [(sx * (lx / 2 - ez), sy * (ly / 2 - ez), h + pd) for sx in (-1, 1) for sy in (-1, 1)], "BT-310", laenge=h + pd + a("A_e2_box_wand_mm"), ein=["BT-710", "BT-310"])
     return [Teil("BMS_Platine", setze(s.removeSplitter(), pl), "Leiterplatte", masse_kg=a("A_e2_bms_masse_kg"))]
 
 
