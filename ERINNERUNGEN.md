@@ -3,6 +3,24 @@
 KI-generiert (Claude Opus).
 
 
+
+## 2026-12-02 vormittags: Kabelverlegung BT-710 nach V-005, Stand S12d (Opus)
+- **Vorgaben des Autors:**
+  - V-005: Kabel im Gehäuse und kollisionsfrei zuerst, Biegeradius und Zugang weich (Schwere C, Stufen 5→2×D).
+  - V-007 bis V-009: Skizzen zu Zweig 5, oben über die Geräte.
+  - V-010: Opus legt den Rest fest.
+  - KR3 (Kreativtechnik und Paarvergleich für die Verlegung) und die Viewer-Erweiterung (Arbeitsebene, ziehbare 3D-Linien) erst danach.
+- **Neu:**
+  - Tor P1i „im Gehäuse“ (B-BAT-064), Prüffall erkannt
+  - gestufter Biegeradius
+  - feste Hülsenrichtungen (RP_LUGFEST)
+  - Profile S12c und S12d in tore_teil.sh
+- **Stand S12d (VER-011 Lauf 2 FAIL):**
+  - Zweig 2 geroutet mit 5×D, Zweig 4 mit 3×D.
+  - Zweig 5 und 6 OFFEN: HV40 liegt nur 6,8 mm vor Hauptschuetz_plus, der Kabelschuh schneidet das Gerät.
+  - P1i 7 Treffer, Kabelkörper-Kollisionen 8 (vorher 19).
+- **Offen beim Autor:** Hauptschuetz_plus ca. 25 mm in +x rücken oder HV40 in der Wand seitlich versetzen.
+
 ## 2026-12-01 abends: Übergabe für morgen früh (Opus)
 - **Start morgen früh: Fehlerschleife BT-710** (BAT-DOC-30 §6) auf der Teilmontage.
   - Werkzeug: `cad/teilmontage/tore_teil.sh`, ca. 1 min je Lauf.
