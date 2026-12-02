@@ -1,6 +1,6 @@
 #!/bin/bash
 # KI-generiert (Claude Sonnet 5.5), Entwurf. VER-010: Teilmontage Schaltbox + P1 P2 P6 P7 (P1/P6/P7 laufen in montage.py mit, P2 per luftstrecke3d).
-# Profil TEIL_PROFIL=S12b (Standard), S12d0/S12d (VER-011 Lauf 2), S12e (VER-012, OMPL; Vorlauf = S12d0), S12, S12c0 (VER-011 Vorlauf, lugdump) oder S12c (VER-011, Wege aus Routenplaner mit Stufen); G5_ALTPLANER=1 schaltet den alten Planer ein.
+# Profil TEIL_PROFIL=S12b (Standard), S12d0/S12d (VER-011 Lauf 2), S12e (VER-012, OMPL; Vorlauf = S12d0), S12f (VER-013, Stroemung mit Trassen; Vorlauf = S12d0), S12, S12c0 (VER-011 Vorlauf, lugdump) oder S12c (VER-011, Wege aus Routenplaner mit Stufen); G5_ALTPLANER=1 schaltet den alten Planer ein.
 # Aufruf: tore_teil.sh [--ohne-cache] [--voll] ; Ausgabeordner: TEIL_AUS (Default cad/teilmontage/ausgabe). --voll (P3-P5) ist nicht umgesetzt (siehe VER-010_ERGEBNIS.md).
 cd /home/cae/hermes/batterie; source umgebung.sh >/dev/null 2>&1
 A=${TEIL_AUS:-cad/teilmontage/ausgabe}; mkdir -p $A; L=$A/lauf.log; rm -f $A/fertig
@@ -14,6 +14,7 @@ case ${TEIL_PROFIL:-S12b} in
   S12d0) export G5_AUSGABE=$A G5_ROUTER=0 G5_RP=0 G5_STEP=0 G5_ZWEIG_ORDER=1,2,3,4,5,6 G5_RP_LUFT=1 G5_LUGDIR=${G5_LUGDIR:-cad/baukasten/lugrichtung_S12d.json} G5_LASCHEN=1,3 PACK_VARIANTE=LFP G5_LUGDUMP=$A/lugdump.jsonl; rm -f $A/lugdump.jsonl ;;   # VER-011 Lauf 2 Vorlauf: feste Huelsenrichtungen V-007..V-010, HV40-Bolzenverlaengerung, schreibt lugdump; Pack = Rasterquelle
   S12d)  export G5_AUSGABE=$A G5_ROUTER=0 G5_RP=1 G5_STEP=0 G5_ZWEIG_ORDER=1,2,3,4,5,6 G5_RP_LUFT=1 G5_LUGDIR=${G5_LUGDIR:-cad/teilmontage/ausgabe_s12d_plan/lugdir_stufen.json} G5_RP_WEGE=${G5_RP_WEGE:-cad/teilmontage/ausgabe_s12d_plan/wege_stufen.json} G5_LASCHEN=1,3 PACK_VARIANTE=LFP ;;   # VER-011 Lauf 2: Kabelwege des Planers mit Wegvorgabe (wegvorgabe_S12d.json); S12c bleibt unveraendert
   S12e)  export G5_AUSGABE=$A G5_ROUTER=0 G5_RP=1 G5_STEP=0 G5_ZWEIG_ORDER=1,2,3,4,5,6 G5_RP_LUFT=1 G5_LUGDIR=${G5_LUGDIR:-cad/teilmontage/ausgabe_s12e_plan/lugdir_ompl.json} G5_RP_WEGE=${G5_RP_WEGE:-cad/teilmontage/ausgabe_s12e_plan/wege_ompl.json} G5_LASCHEN=1,3 PACK_VARIANTE=LFP ;;   # VER-012: Kabelwege des OMPL-Planers (dichte Mittellinie, gebaut als BSpline); S12d bleibt unveraendert
+  S12f)  export G5_AUSGABE=$A G5_ROUTER=0 G5_RP=1 G5_STEP=0 G5_ZWEIG_ORDER=1,2,3,4,5,6 G5_RP_LUFT=1 G5_LUGDIR=${G5_LUGDIR:-cad/teilmontage/ausgabe_s12f_plan/lugdir_stroemung.json} G5_RP_WEGE=${G5_RP_WEGE:-cad/teilmontage/ausgabe_s12f_plan/wege_stroemung.json} G5_LASCHEN=1,3 PACK_VARIANTE=LFP ;;   # VER-013: Kabelwege als Stromlinien des Potentialfelds mit Trassen (dichte Mittellinie wie S12e); S12e bleibt unveraendert
   S12)  export G5_AUSGABE=$A G5_ROUTER=0 G5_STEP=0 G5_ZWEIG_ORDER=1,2,3,4,5,6 G5_RP_LUFT=1 G5_LUGDIR=${G5_LUGDIR:-cad/baukasten/lugrichtung_S12.json} G5_RP_WEGE=cad/baukasten/ausgabe_mess/s12/rp/wege_laengste.json PACK_VARIANTE=LFP ;;
 esac
 echo "== montage $(date +%T)" > $L

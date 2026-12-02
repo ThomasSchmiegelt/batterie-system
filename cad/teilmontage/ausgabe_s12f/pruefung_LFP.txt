@@ -1,0 +1,53 @@
+G5 Montage LFP: 1412 Teile, 628.48 kg, L×B×H 2373×1430×247 mm, Stufen {'F': 29, 'K': 18, 'H': 4}
+51 Fehler
+700.1 schaltbox.gehaeuse: Masse CAD 1.926 kg gegen Stückliste 1.369 kg (+40.7 %)
+700.1b schaltbox.deckel: Masse CAD 0.935 kg gegen Stückliste 0.598 kg (+56.5 %)
+400.2 verbinder.zellverbinder_lfp: Masse CAD 1.180 kg gegen Stückliste 1.921 kg (-38.6 %)
+400.3 verbinder.hv_leitung: Masse CAD 0.578 kg gegen Stückliste 0.475 kg (+21.8 %)
+400.4 verbinder.schaltbox_leitung: Masse CAD 0.080 kg gegen Stückliste 0.100 kg (-20.1 %)
+440.1 verbinder.pol_lasche: Masse CAD 0.016 kg gegen Stückliste 0.057 kg (-72.4 %)
+440.2 verbinder.stromschiene: Masse CAD 1.105 kg gegen Stückliste 0.613 kg (+80.4 %)
+720.2 verbinder.trennbruecke: Masse CAD 0.052 kg gegen Stückliste 0.078 kg (-32.8 %)
+300.3 elektronik.ntc: Masse CAD 0.000 kg gegen Stückliste 0.000 kg (+44.9 %)
+360.3 elektronik.fpc_detail: Masse CAD 0.035 kg gegen Stückliste 0.022 kg (+54.3 %)
+580.1 normteile.dichtung: Masse CAD 0.021 kg gegen Stückliste 0.018 kg (+14.6 %)
+590.1 normteile.schraube: Masse CAD 0.545 kg gegen Stückliste 0.125 kg (+335.4 %)
+590.2 normteile.kabelschuh: Masse CAD 0.554 kg gegen Stückliste 0.283 kg (+95.6 %)
+590.3 normteile.clip: Masse CAD 0.004 kg gegen Stückliste 0.007 kg (-50.1 %)
+590.4 normteile.schrumpfschlauch: Masse CAD 0.010 kg gegen Stückliste 0.022 kg (-52.1 %)
+Kollision Schaltbox_Wanne ↔ Lasche_Zweig_3_Vorladewiderstand.b__Abgriff_plus: 46.1 mm³
+Kollision Schaltbox_Wanne ↔ Kabelschuh_HV_Zweig_6_Abgriff_minus__HV40.minus_OFFEN_B_HV40: 21.3 mm³
+Kollision HV_Zweig_2_Vorladeschuetz.b__Vorladewiderstand.a ↔ Kabelschuh_HV_Zweig_2_Vorladeschuetz.b__Vorladewiderstand.a_A_Vorladeschuetz: 2.4 mm³
+Kollision HV_Zweig_4_Abgriff_plus__Schmelzsicherung.a ↔ Kabelschuh_HV_Zweig_4_Abgriff_plus__Schmelzsicherung.a_A_Abgriff_plus: 82.0 mm³
+Kollision HV_Zweig_5_Schmelzsicherung.b__HV40.plus_OFFEN ↔ Schiene_HV_ein_plus__Pyrosicherung.a: 161.7 mm³
+Kollision HV_Zweig_5_Schmelzsicherung.b__HV40.plus_OFFEN ↔ Vorladeschuetz: 6075.5 mm³
+Kollision HV_Zweig_6_Abgriff_minus__HV40.minus_OFFEN ↔ Schiene_Hauptschuetz_minus.b__HV250.minus: 209.3 mm³
+Kollision HV_Zweig_6_Abgriff_minus__HV40.minus_OFFEN ↔ Wanddurchfuehrung_0_0: 11.1 mm³
+Kollision HV_Zweig_6_Abgriff_minus__HV40.minus_OFFEN ↔ Wanddurchfuehrung_0_1: 206.7 mm³
+Kollision HV_Zweig_6_Abgriff_minus__HV40.minus_OFFEN ↔ Kabelschuh_HV_Zweig_6_Abgriff_minus__HV40.minus_OFFEN_A_Abgriff_minus: 87.8 mm³
+Kollision HV_Zweig_6_Abgriff_minus__HV40.minus_OFFEN ↔ Kabelschuh_HV_Zweig_6_Abgriff_minus__HV40.minus_OFFEN_B_HV40: 10.9 mm³
+Kollision HV_Zweig_6_Abgriff_minus__HV40.minus_OFFEN ↔ Schrumpfschlauch_Hauptschuetz_minus.b__HV250.minus: 5.3 mm³
+Kollision Schiene_Hauptschuetz_minus.b__HV250.minus ↔ Schrumpfschlauch_HV_Zweig_6_Abgriff_minus__HV40.minus_OFFEN_A_Abgriff_minus: 3.6 mm³
+Kollision Lasche_Zweig_1_Pyrosicherung.b__Vorladeschuetz.a ↔ Kabelschuh_HV_Zweig_2_Vorladeschuetz.b__Vorladewiderstand.a_B_Vorladewiderstand: 29.6 mm³
+Kollision Lasche_Zweig_1_Pyrosicherung.b__Vorladeschuetz.a ↔ Schrumpfschlauch_HV_Zweig_2_Vorladeschuetz.b__Vorladewiderstand.a_B_Vorladewiderstand: 9.0 mm³
+Kollision Lasche_Zweig_3_Vorladewiderstand.b__Abgriff_plus ↔ Kabelschuh_HV_Zweig_4_Abgriff_plus__Schmelzsicherung.a_A_Abgriff_plus: 24.0 mm³
+Kollision Lasche_Zweig_3_Vorladewiderstand.b__Abgriff_plus ↔ Schrumpfschlauch_Hauptschuetz_plus.b__HV250.plus: 129.8 mm³
+Kollision Abgriffbolzen_Abgriff_plus ↔ Schrumpfschlauch_Hauptschuetz_plus.b__HV250.plus: 25.1 mm³
+Kollision Abgriffbolzen_Abgriff_minus ↔ Schrumpfschlauch_Hauptschuetz_minus.b__HV250.minus: 25.1 mm³
+Kollision Wanddurchfuehrung_0_1 ↔ Schrumpfschlauch_HV_Zweig_6_Abgriff_minus__HV40.minus_OFFEN_A_Abgriff_minus: 434.0 mm³
+Kollision Hauptschuetz_plus ↔ Kabelschuh_HV_Zweig_5_Schmelzsicherung.b__HV40.plus_OFFEN_B_HV40: 20.4 mm³
+Kollision Vorladeschuetz ↔ Schrumpfschlauch_HV_Zweig_5_Schmelzsicherung.b__HV40.plus_OFFEN_A_Schmelzsicherung: 124.2 mm³
+Kollision Kabelschuh_HV_Zweig_6_Abgriff_minus__HV40.minus_OFFEN_A_Abgriff_minus ↔ Schrumpfschlauch_Hauptschuetz_minus.b__HV250.minus: 186.8 mm³
+Kollision Kabelschuh_HV_Zweig_6_Abgriff_minus__HV40.minus_OFFEN_B_HV40 ↔ Deckel: 5.5 mm³
+P6 Biegeradius Kabel HV_Zweig_2_Vorladeschuetz.b__Vorladewiderstand.a: R_min 29.4 mm gegen 30.0 mm; gerades Stück hinter der Hülse 0.0 mm < 6.0 (1894.9, 651.5, 185.0)
+P6 Biegeradius Kabel HV_Zweig_4_Abgriff_plus__Schmelzsicherung.a: R_min 24.6 mm gegen 40.0 mm; gerades Stück hinter der Hülse 0.0 mm < 8.0 (1658.8, 647.2, 185.3)
+P6 Biegeradius Kabel HV_Zweig_6_Abgriff_minus__HV40.minus_OFFEN: R_min 0.0 mm gegen 40.0 mm; Knick am Kabelschuh 76 Grad (1589.2, 694.2, 183.3); Knick am Kabelschuh 14 Grad (1578.5, 665.4, 151.4) (OFFEN-Zweig)
+P6 Biegeradius Kabel HV_Plus: R_min 70.0 mm gegen 70.0 mm; gerades Stück hinter der Hülse 0.0 mm < 14.0 (1994.5, 62.2, 155.0)
+P6 Biegeradius Kabel HV_Minus: R_min 70.0 mm gegen 70.0 mm; gerades Stück hinter der Hülse 0.0 mm < 14.0 (1994.5, 1367.8, 155.0)
+P1i im Gehäuse: Leiter HV_Zweig_5_Schmelzsicherung.b__HV40.plus_OFFEN liegt mit 2064.4 mm³ außerhalb des Innenraums der Wanne, Ort (Schwerpunkt des Überstands) [1619.2, 596.9, 240.5] (Schwere A)
+P1i im Gehäuse: Leiter Schiene_HV_ein_plus__Pyrosicherung.a liegt mit 37.5 mm³ außerhalb des Innenraums der Wanne, Ort (Schwerpunkt des Überstands) [1850.0, 548.8, 237.2] (Schwere A)
+P1i im Gehäuse: Leiter Schiene_Hauptschuetz_plus.b__HV250.plus liegt mit 478.8 mm³ außerhalb des Innenraums der Wanne, Ort (Schwerpunkt des Überstands) [1560.9, 659.3, 176.2] (Schwere A)
+P1i im Gehäuse: Leiter Schiene_HV_ein_minus__Shunt.a liegt mit 37.5 mm³ außerhalb des Innenraums der Wanne, Ort (Schwerpunkt des Überstands) [1750.0, 881.2, 237.2] (Schwere A)
+P1i im Gehäuse: Leiter Schiene_Hauptschuetz_minus.b__HV250.minus liegt mit 504.9 mm³ außerhalb des Innenraums der Wanne, Ort (Schwerpunkt des Überstands) [1560.8, 694.2, 175.8] (Schwere A)
+P1i im Gehäuse: Leiter Lasche_Zweig_3_Vorladewiderstand.b__Abgriff_plus liegt mit 46.1 mm³ außerhalb des Innenraums der Wanne, Ort (Schwerpunkt des Überstands) [1734.5, 655.2, 118.4] (Schwere A)
+P1i im Gehäuse: Leiter Kabelschuh_HV_Zweig_6_Abgriff_minus__HV40.minus_OFFEN_B_HV40 liegt mit 26.8 mm³ außerhalb des Innenraums der Wanne, Ort (Schwerpunkt des Überstands) [1571.0, 636.4, 117.8] (Schwere A)

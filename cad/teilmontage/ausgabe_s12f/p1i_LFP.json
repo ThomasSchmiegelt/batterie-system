@@ -1,0 +1,91 @@
+{
+ "p1i": [
+  {
+   "name": "HV_Zweig_5_Schmelzsicherung.b__HV40.plus_OFFEN",
+   "mm3": 2064.4,
+   "ort_mm": [
+    1619.2,
+    596.9,
+    240.5
+   ],
+   "schwere": "A",
+   "kabel": true
+  },
+  {
+   "name": "Schiene_HV_ein_plus__Pyrosicherung.a",
+   "mm3": 37.5,
+   "ort_mm": [
+    1850.0,
+    548.8,
+    237.2
+   ],
+   "schwere": "A",
+   "kabel": false
+  },
+  {
+   "name": "Schiene_Hauptschuetz_plus.b__HV250.plus",
+   "mm3": 478.8,
+   "ort_mm": [
+    1560.9,
+    659.3,
+    176.2
+   ],
+   "schwere": "A",
+   "kabel": false
+  },
+  {
+   "name": "Schiene_HV_ein_minus__Shunt.a",
+   "mm3": 37.5,
+   "ort_mm": [
+    1750.0,
+    881.2,
+    237.2
+   ],
+   "schwere": "A",
+   "kabel": false
+  },
+  {
+   "name": "Schiene_Hauptschuetz_minus.b__HV250.minus",
+   "mm3": 504.9,
+   "ort_mm": [
+    1560.8,
+    694.2,
+    175.8
+   ],
+   "schwere": "A",
+   "kabel": false
+  },
+  {
+   "name": "Lasche_Zweig_3_Vorladewiderstand.b__Abgriff_plus",
+   "mm3": 46.1,
+   "ort_mm": [
+    1734.5,
+    655.2,
+    118.4
+   ],
+   "schwere": "A",
+   "kabel": false
+  },
+  {
+   "name": "Kabelschuh_HV_Zweig_6_Abgriff_minus__HV40.minus_OFFEN_B_HV40",
+   "mm3": 26.8,
+   "ort_mm": [
+    1571.0,
+    636.4,
+    117.8
+   ],
+   "schwere": "A",
+   "kabel": true
+  }
+ ],
+ "pruefall": null,
+ "schwelle_mm3": 1.0,
+ "innen_mm": [
+  1567.0,
+  542.75,
+  119.0,
+  2006.0,
+  887.25,
+  237.0
+ ]
+}

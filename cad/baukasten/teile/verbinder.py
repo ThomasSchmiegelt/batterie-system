@@ -1067,7 +1067,7 @@ def _zweige(ctx):
                             import sys as _sys; _sys.path.insert(0, str(ROOT / "pm/verlegung/kabel")); import kabel as KB
                             if w_.get("R") is not None: R = float(w_["R"])                 # VER-011: Radius aus dem Weg (Stufe des Planers), nicht neu mit 5 x D gerechnet; P6 liest ihn aus res_k["bogen"]
                             ppl_ = [tuple(q_) for q_ in w_["poly"]]
-                            sh_, rad_, inf_ = KB.kabel(ppl_, D, R, dict(hu=1.0, rc=r, dir_start=tuple(-x_ for x_ in w_["d0"]), dir_ende=tuple(-x_ for x_ in w_["d1"])), "kreis", dicht=bool(w_.get("ompl")))     # VER-012: OMPL-Weg = dichte Mittellinie, direkt als BSpline gebaut
+                            sh_, rad_, inf_ = KB.kabel(ppl_, D, R, dict(hu=1.0, rc=r, dir_start=tuple(-x_ for x_ in w_["d0"]), dir_ende=tuple(-x_ for x_ in w_["d1"])), "kreis", dicht=bool(w_.get("ompl")), paralleltransport=bool(w_.get("stroemung")))     # VER-012: OMPL-Weg = dichte Mittellinie, direkt als BSpline gebaut
                             if sh_ is not None:
                                 ger_ = [(e_.valueAt(e_.FirstParameter), e_.valueAt(e_.LastParameter)) for e_ in inf_["wire"].Edges if "Line" in str(type(e_.Curve))]
                                 La, Lb_ = ma_[0], mb_[0]; pp_ = [V(*q_) for q_ in ppl_]; zc_ = max(q_.z for q_ in pp_)

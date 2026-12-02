@@ -1,0 +1,4 @@
+Fall 1 homogen: max |phi - linear| = 2.9297198222977272e-08 {'unbekannte': 23200, 'cg_iter': 183, 'cg_info': 0, 'residuum_rel': 9.257763438375341e-11, 'sekunden_loeser': 2.91, 'zellen_gebiet': 24000}
+Fall 2 Schichten: max |phi - linear| = 2.9297198222977272e-08
+Fall 2 Fluss 37.288 soll 37.2881 Abw. % -0.0004
+Fall 3 Stromlinie: {'grund': 'Auslass erreicht', 'schritte': 105, 'S_min_roh_mm': 10.0} max Abweichung von gerader Linie (y,z) = 0.0 Punkte 106 Schritt 0.5

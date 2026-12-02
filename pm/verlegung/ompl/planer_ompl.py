@@ -10,7 +10,7 @@ from scipy import ndimage as ndi
 sys.path.insert(0, "/home/cae/hermes/batterie/pm/verlegung/routenplaner")
 import planer as P
 from ompl import base as ob, geometric as og, util as ou
-ou.setLogLevel(ou.LOG_NONE); ou.RNG.setSeed(20261202)      # feste Zufallszahlen: Lauf wiederholbar
+ou.setLogLevel(ou.LOG_NONE); ou.RNG.setSeed(int(os.environ.get("OMPL_SEED", "20261202")))      # feste Zufallszahlen: Lauf wiederholbar (VER-013: OMPL_SEED fuer Mehrfachlaeufe, Standard unveraendert)
 
 NICK_MAX_GRAD = float(os.environ.get("OMPL_NICK", "20"))     # Verfahrensparameter
 RHO_FAKTOREN = [1.15, 1.3, 1.5, 1.8]                              # Verfahrensparameter: rho = Faktor x R_Stufe, naechster bei gemessener Radiusverletzung

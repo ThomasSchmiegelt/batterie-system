@@ -71,7 +71,7 @@ def bspline_kante(pts):
     n = max(4, int(e.Length / 0.25)); ks = [e.curvatureAt(e.FirstParameter + (e.LastParameter - e.FirstParameter) * i / n) for i in range(n + 1)]
     km = max(ks); return e, (1.0 / km if km > 1e-12 else float("inf"))
 
-def kabel(mittellinie_3d, D, R, kabelschuh, profil="kreis", dicht=False):
+def kabel(mittellinie_3d, D, R, kabelschuh, profil="kreis", dicht=False, paralleltransport=False):
     info = {"profil": profil}
     if dicht:
         kante, rmin_geb = bspline_kante(mittellinie_3d); edges, ecken, fehler = [kante], [], []
@@ -86,7 +86,14 @@ def kabel(mittellinie_3d, D, R, kabelschuh, profil="kreis", dicht=False):
     prof = profil_wire(D, p0, t0, profil)
     try:
         if dicht:                                              # VER-012: Rohr als glatter Loft aus Kreisen senkrecht zur Mittellinie (alle 3 mm); makePipeShell versagt auf der BSpline (Frenet: MakeSolid, ohne Frenet: Querschnitt +5,8 %)
-            kt = edges[0]; nn = max(4, int(kt.Length / 3.0)); secs = [Part.Wire(Part.Circle(kt.valueAt(kt.FirstParameter + (kt.LastParameter - kt.FirstParameter) * i / nn), kt.tangentAt(kt.FirstParameter + (kt.LastParameter - kt.FirstParameter) * i / nn), D / 2).toShape()) for i in range(nn + 1)]
+            kt = edges[0]; nn = max(4, int(kt.Length / 3.0)); secs = []; u_ = None
+            for i in range(nn + 1):
+                par = kt.FirstParameter + (kt.LastParameter - kt.FirstParameter) * i / nn; c_ = Part.Circle(kt.valueAt(par), kt.tangentAt(par), D / 2)
+                if paralleltransport:                          # VER-013: Nahtstelle der Kreise parallel mitgefuehrt (rotationsminimal), sonst verdrillt der Loft bei grossen Richtungswechseln (Zweig 4 S12f: Volumen +66 %)
+                    t_i = kt.tangentAt(par); t_i.normalize()
+                    if u_ is None: u_ = c_.XAxis
+                    u_ = u_ - t_i * u_.dot(t_i); u_.normalize(); c_.XAxis = u_
+                secs.append(Part.Wire(c_.toShape()))
             sh = Part.makeLoft(secs, True, False, False)
         else: sh = wire.makePipeShell([prof], True, True, 0)       # solid, Frenet, Übergang 0 (rechtwinklig)
     except Exception as ex:

@@ -1,0 +1,6 @@
+EINGANG raster /home/cae/hermes/batterie/cad/teilmontage/ausgabe_s12d_plan/rp voxel 2.0 grob 1 innen [1567.0, 542.75, 119.0, 2006.0, 887.25, 237.0] z_geraet_top 191.0 z_deckel 237.0 k_trasse 10.0 kanal 30.0 trasse_an True glaettung 2.0 cg_rtol 1e-07 g0 1.0 reihenfolge [5, 4, 2, 6] huelsen aus /home/cae/hermes/batterie/cad/teilmontage/ausgabe_s12e_plan/wege_ompl.json
+Zweig 5 OFFEN Dump unvollstaendig (keine freie Kabelschuh-Drehlage): Strom findet vom Terminal-Anschluss einen Weg (Laenge Stromlinie roh, Radius nicht geprueft), aber ohne Drehlage nicht baubar 57.1 s
+Zweig 4 OK 285.4 mm, R 24.61 mm, S_min 10.0 mm, 57.4 s, CG 1632 Iter, Residuum 1.0e-07
+Zweig 2 OK 203.0 mm, R 29.39 mm, S_min 1.57 mm, 38.9 s, CG 1653 Iter, Residuum 9.8e-08
+Zweig 6 OFFEN Dump unvollstaendig (keine freie Kabelschuh-Drehlage): Strom findet vom Terminal-Anschluss einen Weg (Laenge Stromlinie roh, Radius nicht geprueft), aber ohne Drehlage nicht baubar 36.2 s
+GESAMT 2 / 4 Laenge 488.4 gesamt 190.0 s
