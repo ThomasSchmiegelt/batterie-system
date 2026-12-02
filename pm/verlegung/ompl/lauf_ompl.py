@@ -13,6 +13,7 @@ ordner, dumpf, aus_w, aus_l = sys.argv[1:5]; reih = sys.argv[5] if len(sys.argv)
 MAXTRY = int(os.environ.get("OMPL_MAXTRY", "4")); MAXH = int(os.environ.get("OMPL_MAXH", "3"))
 NUR = [int(x) for x in os.environ["OMPL_NUR"].split(",")] if os.environ.get("OMPL_NUR") else None
 STUFEN = P.stufen()
+if os.environ.get("OMPL_STUFEN_R"): STUFEN = [(g_, f_) for g_, f_ in STUFEN if f_ in [float(x) for x in os.environ["OMPL_STUFEN_R"].split(",")]]      # VER-015 Lauf 3: nur diese Radiusstufen (R_fak), z. B. 4
 term = json.load(open(f"{ordner}/terminals.json")); R = P.Raum(f"{ordner}/raster.npz", term)
 dump = {}
 for z in open(dumpf, encoding="utf-8"):
