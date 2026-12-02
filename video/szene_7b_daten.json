@@ -1,0 +1,2867 @@
+{
+ "hinweis": "KI-generiert (Claude Sonnet 5.5, 2026-12-02), Entwurf. Erzeugt von video/daten_7b.py ohne Hand-Zuordnung.",
+ "quellen": {
+  "teile": "/home/cae/cae_projekte/batterie_video/szene7b/teile_index.json (cad/teilmontage/ausgabe_s12d/pack_LFP.FCStd, Gruppe = BT)",
+  "stueckliste": "pm/bauteile/stueckliste.json",
+  "akten": "pm/entscheidungen/ENT-*.md (nur status entschieden*, ersetzte/vorgeschlagene zaehlen nicht)",
+  "bewertung": "docs/06_verifikationsplan.md Spalte Bewertung (Grundlage docs/27a)"
+ },
+ "farbregel": "gruen: alle REQ des Teils nachgewiesen; gelb: mindestens eine REQ offen/blockiert/rechnerisch erfuellt/ohne Eintrag; rot: REQ verfehlt oder Label OFFEN (Zweig 5/6, VER-011 Lauf 2 FAIL); grau: ohne Position oder ohne entschiedene Akte",
+ "zaehlung": {
+  "teile": 90,
+  "teile_je_status": {
+   "gruen": 2,
+   "gelb": 15,
+   "rot": 2,
+   "grau": 71
+  },
+  "positionen_im_bild": 10,
+  "positionen_je_status": {
+   "gruen": 2,
+   "gelb": 7,
+   "rot": 1
+  },
+  "bt_ohne_position": [
+   "BT-440",
+   "BT-580",
+   "BT-590"
+  ],
+  "teile_ohne_position": 71,
+  "teile_ohne_akte": 24,
+  "req_verknuepft": 5,
+  "req_je_status": {
+   "gelb": 4,
+   "gruen": 1
+  },
+  "req_bewertung_docs06": {
+   "nachgewiesen": 15,
+   "nachgewiesen (Kriterium Annahme, Autor offen)": 3,
+   "offen": 9,
+   "blockiert": 1,
+   "verfehlt (Kriterium Annahme, Autor offen)": 3,
+   "rechnerisch erfüllt (nicht validiert) (Kriterium Annahme, Autor offen)": 1
+  },
+  "req_in_docs06": 32
+ },
+ "req_status": {
+  "REQ-P03": "gelb",
+  "REQ-P05": "gelb",
+  "REQ-P11": "gelb",
+  "REQ-P13": "gelb",
+  "REQ-P15": "gruen"
+ },
+ "req_bewertung": {
+  "REQ-P01": "nachgewiesen",
+  "REQ-P02": "nachgewiesen (Kriterium Annahme, Autor offen)",
+  "REQ-P03": "offen",
+  "REQ-P04": "offen",
+  "REQ-P05": "blockiert",
+  "REQ-P06": "nachgewiesen",
+  "REQ-P07": "verfehlt (Kriterium Annahme, Autor offen)",
+  "REQ-P08": "offen",
+  "REQ-P09": "verfehlt (Kriterium Annahme, Autor offen)",
+  "REQ-P10": "offen",
+  "REQ-P11": "offen",
+  "REQ-P12": "rechnerisch erfüllt (nicht validiert) (Kriterium Annahme, Autor offen)",
+  "REQ-P13": "offen",
+  "REQ-P14": "verfehlt (Kriterium Annahme, Autor offen)",
+  "REQ-P15": "nachgewiesen (Kriterium Annahme, Autor offen)",
+  "REQ-P16": "nachgewiesen",
+  "REQ-D01": "nachgewiesen",
+  "REQ-D02": "offen",
+  "REQ-D03": "nachgewiesen",
+  "REQ-D04": "nachgewiesen",
+  "REQ-D05": "nachgewiesen",
+  "REQ-D06": "offen",
+  "REQ-D07": "nachgewiesen",
+  "REQ-D08": "nachgewiesen",
+  "REQ-D09": "nachgewiesen",
+  "REQ-D11": "nachgewiesen",
+  "REQ-D12": "nachgewiesen",
+  "REQ-D13": "nachgewiesen",
+  "REQ-D14": "nachgewiesen",
+  "REQ-D10": "nachgewiesen",
+  "REQ-G01": "nachgewiesen (Kriterium Annahme, Autor offen)",
+  "REQ-G02": "offen"
+ },
+ "positionen": {
+  "300.1": {
+   "status": "gruen",
+   "teile": [
+    "0053"
+   ]
+  },
+  "300.4": {
+   "status": "gruen",
+   "teile": [
+    "0054"
+   ]
+  },
+  "300.5": {
+   "status": "gelb",
+   "teile": [
+    "0055"
+   ]
+  },
+  "400.3": {
+   "status": "rot",
+   "teile": [
+    "0003",
+    "0004",
+    "0005",
+    "0006"
+   ]
+  },
+  "700.1": {
+   "status": "gelb",
+   "teile": [
+    "0001",
+    "0002",
+    "0000"
+   ]
+  },
+  "700.2": {
+   "status": "gelb",
+   "teile": [
+    "0057",
+    "0056"
+   ]
+  },
+  "700.3": {
+   "status": "gelb",
+   "teile": [
+    "0058",
+    "0059"
+   ]
+  },
+  "700.4": {
+   "status": "gelb",
+   "teile": [
+    "0060",
+    "0061"
+   ]
+  },
+  "700.6": {
+   "status": "gelb",
+   "teile": [
+    "0062",
+    "0063"
+   ]
+  },
+  "700.10": {
+   "status": "gelb",
+   "teile": [
+    "0064"
+   ]
+  },
+  "ohne:BT-440": {
+   "status": "grau",
+   "teile": [
+    "0046",
+    "0039",
+    "0048",
+    "0045",
+    "0027",
+    "0029",
+    "0019",
+    "0021",
+    "0015",
+    "0017",
+    "0041",
+    "0043",
+    "0023",
+    "0025",
+    "0031",
+    "0033",
+    "0035",
+    "0037",
+    "0050",
+    "0049",
+    "0013",
+    "0014",
+    "0047",
+    "0040",
+    "0028",
+    "0030",
+    "0020",
+    "0022",
+    "0016",
+    "0018",
+    "0042",
+    "0044",
+    "0024",
+    "0026",
+    "0032",
+    "0034",
+    "0036",
+    "0038",
+    "0010",
+    "0007",
+    "0012",
+    "0009",
+    "0008",
+    "0011",
+    "0051",
+    "0052"
+   ]
+  },
+  "ohne:BT-580": {
+   "status": "grau",
+   "teile": [
+    "0065"
+   ]
+  },
+  "ohne:BT-590": {
+   "status": "grau",
+   "teile": [
+    "0070",
+    "0071",
+    "0072",
+    "0073",
+    "0074",
+    "0075",
+    "0076",
+    "0077",
+    "0069",
+    "0068",
+    "0067",
+    "0066",
+    "0082",
+    "0083",
+    "0084",
+    "0085",
+    "0086",
+    "0087",
+    "0088",
+    "0089",
+    "0079",
+    "0081",
+    "0078",
+    "0080"
+   ]
+  }
+ },
+ "teile": [
+  {
+   "nr": "0053",
+   "label": "BMS_Platine",
+   "gruppe": "BT_310",
+   "vol_mm3": 64677.5,
+   "bb": [
+    1791.0,
+    720.8,
+    119.0,
+    1991.0,
+    870.8,
+    140.6
+   ],
+   "bt": "BT-310",
+   "pos": [
+    "300.1"
+   ],
+   "ent": [
+    "ENT-138",
+    "ENT-139",
+    "ENT-140",
+    "ENT-141"
+   ],
+   "req": [
+    "REQ-P15"
+   ],
+   "req_bewertung": {
+    "REQ-P15": "nachgewiesen (Kriterium Annahme, Autor offen)"
+   },
+   "status": "gruen",
+   "grund_grau": [],
+   "rot_grund": null
+  },
+  {
+   "nr": "0054",
+   "label": "Shunt",
+   "gruppe": "BT_340",
+   "vol_mm3": 105327.8,
+   "bb": [
+    1628.0,
+    756.1,
+    119.0,
+    1712.0,
+    848.4,
+    134.2
+   ],
+   "bt": "BT-340",
+   "pos": [
+    "300.4"
+   ],
+   "ent": [
+    "ENT-118",
+    "ENT-119"
+   ],
+   "req": [
+    "REQ-P15"
+   ],
+   "req_bewertung": {
+    "REQ-P15": "nachgewiesen (Kriterium Annahme, Autor offen)"
+   },
+   "status": "gruen",
+   "grund_grau": [],
+   "rot_grund": null
+  },
+  {
+   "nr": "0055",
+   "label": "Isolationswaechter",
+   "gruppe": "BT_350",
+   "vol_mm3": 36257.3,
+   "bb": [
+    1941.0,
+    650.8,
+    119.0,
+    1990.0,
+    710.8,
+    134.0
+   ],
+   "bt": "BT-350",
+   "pos": [
+    "300.5"
+   ],
+   "ent": [
+    "ENT-120"
+   ],
+   "req": [
+    "REQ-P13"
+   ],
+   "req_bewertung": {
+    "REQ-P13": "offen"
+   },
+   "status": "gelb",
+   "grund_grau": [],
+   "rot_grund": null
+  },
+  {
+   "nr": "0003",
+   "label": "HV_Zweig_2_Vorladeschuetz_b__Vorladewiderstand_a",
+   "gruppe": "BT_430",
+   "vol_mm3": 5130.3,
+   "bb": [
+    1762.5,
+    647.8,
+    167.7,
+    1897.9,
+    664.7,
+    224.5
+   ],
+   "bt": "BT-430",
+   "pos": [
+    "400.3"
+   ],
+   "ent": [
+    "ENT-100",
+    "ENT-101",
+    "ENT-142",
+    "ENT-143"
+   ],
+   "req": [
+    "REQ-P05",
+    "REQ-P13"
+   ],
+   "req_bewertung": {
+    "REQ-P05": "blockiert",
+    "REQ-P13": "offen"
+   },
+   "status": "gelb",
+   "grund_grau": [],
+   "rot_grund": null
+  },
+  {
+   "nr": "0004",
+   "label": "HV_Zweig_4_Abgriff_plus__Schmelzsicherung_a",
+   "gruppe": "BT_430",
+   "vol_mm3": 9055.7,
+   "bb": [
+    1658.8,
+    606.8,
+    135.0,
+    1801.0,
+    651.2,
+    189.3
+   ],
+   "bt": "BT-430",
+   "pos": [
+    "400.3"
+   ],
+   "ent": [
+    "ENT-100",
+    "ENT-101",
+    "ENT-142",
+    "ENT-143"
+   ],
+   "req": [
+    "REQ-P05",
+    "REQ-P13"
+   ],
+   "req_bewertung": {
+    "REQ-P05": "blockiert",
+    "REQ-P13": "offen"
+   },
+   "status": "gelb",
+   "grund_grau": [],
+   "rot_grund": null
+  },
+  {
+   "nr": "0005",
+   "label": "HV_Zweig_5_Schmelzsicherung_b__HV40_plus_OFFEN",
+   "gruppe": "BT_430",
+   "vol_mm3": 24164.3,
+   "bb": [
+    1574.5,
+    563.1,
+    123.0,
+    1937.0,
+    642.8,
+    245.9
+   ],
+   "bt": "BT-430",
+   "pos": [
+    "400.3"
+   ],
+   "ent": [
+    "ENT-100",
+    "ENT-101",
+    "ENT-142",
+    "ENT-143"
+   ],
+   "req": [
+    "REQ-P05",
+    "REQ-P13"
+   ],
+   "req_bewertung": {
+    "REQ-P05": "blockiert",
+    "REQ-P13": "offen"
+   },
+   "status": "rot",
+   "grund_grau": [],
+   "rot_grund": "Zweig 5/6 (Label OFFEN bzw. HV_Zweig_5/6), VER-011 Lauf 2 FAIL"
+  },
+  {
+   "nr": "0006",
+   "label": "HV_Zweig_6_Abgriff_minus__HV40_minus_OFFEN",
+   "gruppe": "BT_430",
+   "vol_mm3": 2227.2,
+   "bb": [
+    1574.6,
+    662.4,
+    148.6,
+    1593.1,
+    697.3,
+    186.1
+   ],
+   "bt": "BT-430",
+   "pos": [
+    "400.3"
+   ],
+   "ent": [
+    "ENT-100",
+    "ENT-101",
+    "ENT-142",
+    "ENT-143"
+   ],
+   "req": [
+    "REQ-P05",
+    "REQ-P13"
+   ],
+   "req_bewertung": {
+    "REQ-P05": "blockiert",
+    "REQ-P13": "offen"
+   },
+   "status": "rot",
+   "grund_grau": [],
+   "rot_grund": "Zweig 5/6 (Label OFFEN bzw. HV_Zweig_5/6), VER-011 Lauf 2 FAIL"
+  },
+  {
+   "nr": "0001",
+   "label": "Schaltbox_Deckel",
+   "gruppe": "BT_710",
+   "vol_mm3": 346213.0,
+   "bb": [
+    1553.0,
+    528.8,
+    240.0,
+    2020.0,
+    901.2,
+    242.0
+   ],
+   "bt": "BT-710",
+   "pos": [
+    "700.1"
+   ],
+   "ent": [
+    "ENT-144",
+    "ENT-213"
+   ],
+   "req": [
+    "REQ-P13"
+   ],
+   "req_bewertung": {
+    "REQ-P13": "offen"
+   },
+   "status": "gelb",
+   "grund_grau": [],
+   "rot_grund": null
+  },
+  {
+   "nr": "0002",
+   "label": "Schaltbox_Druckausgleich_Kappe",
+   "gruppe": "BT_710",
+   "vol_mm3": 232.3,
+   "bb": [
+    1780.7,
+    709.1,
+    240.0,
+    1792.3,
+    720.9,
+    243.9
+   ],
+   "bt": "BT-710",
+   "pos": [
+    "700.1"
+   ],
+   "ent": [
+    "ENT-144",
+    "ENT-213"
+   ],
+   "req": [
+    "REQ-P13"
+   ],
+   "req_bewertung": {
+    "REQ-P13": "offen"
+   },
+   "status": "gelb",
+   "grund_grau": [],
+   "rot_grund": null
+  },
+  {
+   "nr": "0000",
+   "label": "Schaltbox_Wanne",
+   "gruppe": "BT_710",
+   "vol_mm3": 713179.8,
+   "bb": [
+    1553.0,
+    528.8,
+    117.0,
+    2020.0,
+    901.2,
+    237.0
+   ],
+   "bt": "BT-710",
+   "pos": [
+    "700.1"
+   ],
+   "ent": [
+    "ENT-144",
+    "ENT-213"
+   ],
+   "req": [
+    "REQ-P13"
+   ],
+   "req_bewertung": {
+    "REQ-P13": "offen"
+   },
+   "status": "gelb",
+   "grund_grau": [],
+   "rot_grund": null
+  },
+  {
+   "nr": "0057",
+   "label": "Hauptschuetz_minus",
+   "gruppe": "BT_711",
+   "vol_mm3": 274446.9,
+   "bb": [
+    1690.8,
+    668.8,
+    119.0,
+    1789.2,
+    754.8,
+    161.5
+   ],
+   "bt": "BT-711",
+   "pos": [
+    "700.2"
+   ],
+   "ent": [
+    "ENT-123",
+    "ENT-124"
+   ],
+   "req": [
+    "REQ-P03",
+    "REQ-P05"
+   ],
+   "req_bewertung": {
+    "REQ-P03": "offen",
+    "REQ-P05": "blockiert"
+   },
+   "status": "gelb",
+   "grund_grau": [],
+   "rot_grund": null
+  },
+  {
+   "nr": "0056",
+   "label": "Hauptschuetz_plus",
+   "gruppe": "BT_711",
+   "vol_mm3": 274446.9,
+   "bb": [
+    1573.8,
+    555.8,
+    119.0,
+    1672.2,
+    641.8,
+    161.5
+   ],
+   "bt": "BT-711",
+   "pos": [
+    "700.2"
+   ],
+   "ent": [
+    "ENT-123",
+    "ENT-124"
+   ],
+   "req": [
+    "REQ-P03",
+    "REQ-P05"
+   ],
+   "req_bewertung": {
+    "REQ-P03": "offen",
+    "REQ-P05": "blockiert"
+   },
+   "status": "gelb",
+   "grund_grau": [],
+   "rot_grund": null
+  },
+  {
+   "nr": "0058",
+   "label": "Vorladeschuetz",
+   "gruppe": "BT_712",
+   "vol_mm3": 329430.2,
+   "bb": [
+    1864.8,
+    550.5,
+    119.0,
+    1945.2,
+    647.0,
+    175.0
+   ],
+   "bt": "BT-712",
+   "pos": [
+    "700.3"
+   ],
+   "ent": [
+    "ENT-125",
+    "ENT-126"
+   ],
+   "req": [
+    "REQ-P03"
+   ],
+   "req_bewertung": {
+    "REQ-P03": "offen"
+   },
+   "status": "gelb",
+   "grund_grau": [],
+   "rot_grund": null
+  },
+  {
+   "nr": "0059",
+   "label": "Vorladewiderstand",
+   "gruppe": "BT_712",
+   "vol_mm3": 33188.3,
+   "bb": [
+    1720.0,
+    604.3,
+    119.0,
+    1770.0,
+    657.2,
+    140.4
+   ],
+   "bt": "BT-712",
+   "pos": [
+    "700.3"
+   ],
+   "ent": [
+    "ENT-125",
+    "ENT-126"
+   ],
+   "req": [
+    "REQ-P03"
+   ],
+   "req_bewertung": {
+    "REQ-P03": "offen"
+   },
+   "status": "gelb",
+   "grund_grau": [],
+   "rot_grund": null
+  },
+  {
+   "nr": "0060",
+   "label": "Pyrosicherung",
+   "gruppe": "BT_713",
+   "vol_mm3": 116189.2,
+   "bb": [
+    1722.5,
+    550.2,
+    119.0,
+    1827.5,
+    603.2,
+    163.0
+   ],
+   "bt": "BT-713",
+   "pos": [
+    "700.4"
+   ],
+   "ent": [
+    "ENT-127",
+    "ENT-128",
+    "ENT-129"
+   ],
+   "req": [
+    "REQ-P13"
+   ],
+   "req_bewertung": {
+    "REQ-P13": "offen"
+   },
+   "status": "gelb",
+   "grund_grau": [],
+   "rot_grund": null
+  },
+  {
+   "nr": "0061",
+   "label": "Schmelzsicherung",
+   "gruppe": "BT_713",
+   "vol_mm3": 153840.4,
+   "bb": [
+    1802.5,
+    660.8,
+    119.0,
+    1927.5,
+    709.8,
+    159.0
+   ],
+   "bt": "BT-713",
+   "pos": [
+    "700.4"
+   ],
+   "ent": [
+    "ENT-127",
+    "ENT-128",
+    "ENT-129"
+   ],
+   "req": [
+    "REQ-P13"
+   ],
+   "req_bewertung": {
+    "REQ-P13": "offen"
+   },
+   "status": "gelb",
+   "grund_grau": [],
+   "rot_grund": null
+  },
+  {
+   "nr": "0062",
+   "label": "HV250",
+   "gruppe": "BT_730",
+   "vol_mm3": 213252.2,
+   "bb": [
+    1453.0,
+    641.8,
+    117.0,
+    1558.0,
+    711.8,
+    187.0
+   ],
+   "bt": "BT-730",
+   "pos": [
+    "700.6"
+   ],
+   "ent": [
+    "ENT-132",
+    "ENT-133"
+   ],
+   "req": [
+    "REQ-P13"
+   ],
+   "req_bewertung": {
+    "REQ-P13": "offen"
+   },
+   "status": "gelb",
+   "grund_grau": [],
+   "rot_grund": null
+  },
+  {
+   "nr": "0063",
+   "label": "HV40",
+   "gruppe": "BT_730",
+   "vol_mm3": 52747.5,
+   "bb": [
+    1495.3,
+    591.4,
+    117.0,
+    1558.0,
+    631.4,
+    166.0
+   ],
+   "bt": "BT-730",
+   "pos": [
+    "700.6"
+   ],
+   "ent": [
+    "ENT-132",
+    "ENT-133"
+   ],
+   "req": [
+    "REQ-P13"
+   ],
+   "req_bewertung": {
+    "REQ-P13": "offen"
+   },
+   "status": "gelb",
+   "grund_grau": [],
+   "rot_grund": null
+  },
+  {
+   "nr": "0064",
+   "label": "Gassensor",
+   "gruppe": "BT_770",
+   "vol_mm3": 37478.5,
+   "bb": [
+    1810.5,
+    613.2,
+    119.0,
+    1849.5,
+    657.2,
+    146.0
+   ],
+   "bt": "BT-770",
+   "pos": [
+    "700.10"
+   ],
+   "ent": [
+    "ENT-137"
+   ],
+   "req": [
+    "REQ-P11"
+   ],
+   "req_bewertung": {
+    "REQ-P11": "offen"
+   },
+   "status": "gelb",
+   "grund_grau": [],
+   "rot_grund": null
+  },
+  {
+   "nr": "0046",
+   "label": "Abgriffbolzen_Abgriff_minus",
+   "gruppe": "BT_440",
+   "vol_mm3": 648.4,
+   "bb": [
+    1623.2,
+    690.2,
+    178.0,
+    1631.2,
+    698.2,
+    190.9
+   ],
+   "bt": "BT-440",
+   "pos": [],
+   "ent": [
+    "ENT-212"
+   ],
+   "req": [
+    "REQ-P13"
+   ],
+   "req_bewertung": {
+    "REQ-P13": "offen"
+   },
+   "status": "grau",
+   "grund_grau": [
+    "keine Stuecklistenposition fuer BT-440"
+   ],
+   "rot_grund": null
+  },
+  {
+   "nr": "0039",
+   "label": "Abgriffbolzen_Abgriff_plus",
+   "gruppe": "BT_440",
+   "vol_mm3": 749.0,
+   "bb": [
+    1616.8,
+    655.2,
+    178.0,
+    1624.8,
+    663.2,
+    192.9
+   ],
+   "bt": "BT-440",
+   "pos": [],
+   "ent": [
+    "ENT-212"
+   ],
+   "req": [
+    "REQ-P13"
+   ],
+   "req_bewertung": {
+    "REQ-P13": "offen"
+   },
+   "status": "grau",
+   "grund_grau": [
+    "keine Stuecklistenposition fuer BT-440"
+   ],
+   "rot_grund": null
+  },
+  {
+   "nr": "0048",
+   "label": "Bolzenverlaengerung_HV40_minus",
+   "gruppe": "BT_440",
+   "vol_mm3": 1171.2,
+   "bb": [
+    1558.0,
+    617.6,
+    137.5,
+    1581.3,
+    625.6,
+    145.5
+   ],
+   "bt": "BT-440",
+   "pos": [],
+   "ent": [
+    "ENT-212"
+   ],
+   "req": [
+    "REQ-P13"
+   ],
+   "req_bewertung": {
+    "REQ-P13": "offen"
+   },
+   "status": "grau",
+   "grund_grau": [
+    "keine Stuecklistenposition fuer BT-440"
+   ],
+   "rot_grund": null
+  },
+  {
+   "nr": "0045",
+   "label": "Bolzenverlaengerung_HV40_plus",
+   "gruppe": "BT_440",
+   "vol_mm3": 1171.2,
+   "bb": [
+    1558.0,
+    597.3,
+    137.5,
+    1581.3,
+    605.3,
+    145.5
+   ],
+   "bt": "BT-440",
+   "pos": [],
+   "ent": [
+    "ENT-212"
+   ],
+   "req": [
+    "REQ-P13"
+   ],
+   "req_bewertung": {
+    "REQ-P13": "offen"
+   },
+   "status": "grau",
+   "grund_grau": [
+    "keine Stuecklistenposition fuer BT-440"
+   ],
+   "rot_grund": null
+  },
+  {
+   "nr": "0027",
+   "label": "Bolzenverlaengerung_Hauptschuetz_minus_a",
+   "gruppe": "BT_440",
+   "vol_mm3": 547.9,
+   "bb": [
+    1679.8,
+    720.5,
+    136.2,
+    1690.8,
+    728.5,
+    144.2
+   ],
+   "bt": "BT-440",
+   "pos": [],
+   "ent": [
+    "ENT-212"
+   ],
+   "req": [
+    "REQ-P13"
+   ],
+   "req_bewertung": {
+    "REQ-P13": "offen"
+   },
+   "status": "grau",
+   "grund_grau": [
+    "keine Stuecklistenposition fuer BT-440"
+   ],
+   "rot_grund": null
+  },
+  {
+   "nr": "0029",
+   "label": "Bolzenverlaengerung_Hauptschuetz_minus_b",
+   "gruppe": "BT_440",
+   "vol_mm3": 547.9,
+   "bb": [
+    1679.8,
+    695.0,
+    136.2,
+    1690.8,
+    703.0,
+    144.2
+   ],
+   "bt": "BT-440",
+   "pos": [],
+   "ent": [
+    "ENT-212"
+   ],
+   "req": [
+    "REQ-P13"
+   ],
+   "req_bewertung": {
+    "REQ-P13": "offen"
+   },
+   "status": "grau",
+   "grund_grau": [
+    "keine Stuecklistenposition fuer BT-440"
+   ],
+   "rot_grund": null
+  },
+  {
+   "nr": "0019",
+   "label": "Bolzenverlaengerung_Hauptschuetz_plus_a",
+   "gruppe": "BT_440",
+   "vol_mm3": 547.9,
+   "bb": [
+    1672.2,
+    582.0,
+    136.2,
+    1683.2,
+    590.0,
+    144.2
+   ],
+   "bt": "BT-440",
+   "pos": [],
+   "ent": [
+    "ENT-212"
+   ],
+   "req": [
+    "REQ-P13"
+   ],
+   "req_bewertung": {
+    "REQ-P13": "offen"
+   },
+   "status": "grau",
+   "grund_grau": [
+    "keine Stuecklistenposition fuer BT-440"
+   ],
+   "rot_grund": null
+  },
+  {
+   "nr": "0021",
+   "label": "Bolzenverlaengerung_Hauptschuetz_plus_b",
+   "gruppe": "BT_440",
+   "vol_mm3": 547.9,
+   "bb": [
+    1672.2,
+    607.5,
+    136.2,
+    1683.2,
+    615.5,
+    144.2
+   ],
+   "bt": "BT-440",
+   "pos": [],
+   "ent": [
+    "ENT-212"
+   ],
+   "req": [
+    "REQ-P13"
+   ],
+   "req_bewertung": {
+    "REQ-P13": "offen"
+   },
+   "status": "grau",
+   "grund_grau": [
+    "keine Stuecklistenposition fuer BT-440"
+   ],
+   "rot_grund": null
+  },
+  {
+   "nr": "0015",
+   "label": "Bolzenverlaengerung_Pyrosicherung_a",
+   "gruppe": "BT_440",
+   "vol_mm3": 547.9,
+   "bb": [
+    1827.5,
+    577.2,
+    137.0,
+    1838.4,
+    585.2,
+    145.0
+   ],
+   "bt": "BT-440",
+   "pos": [],
+   "ent": [
+    "ENT-212"
+   ],
+   "req": [
+    "REQ-P13"
+   ],
+   "req_bewertung": {
+    "REQ-P13": "offen"
+   },
+   "status": "grau",
+   "grund_grau": [
+    "keine Stuecklistenposition fuer BT-440"
+   ],
+   "rot_grund": null
+  },
+  {
+   "nr": "0017",
+   "label": "Bolzenverlaengerung_Pyrosicherung_b",
+   "gruppe": "BT_440",
+   "vol_mm3": 648.4,
+   "bb": [
+    1709.6,
+    577.2,
+    137.0,
+    1722.5,
+    585.2,
+    145.0
+   ],
+   "bt": "BT-440",
+   "pos": [],
+   "ent": [
+    "ENT-212"
+   ],
+   "req": [
+    "REQ-P13"
+   ],
+   "req_bewertung": {
+    "REQ-P13": "offen"
+   },
+   "status": "grau",
+   "grund_grau": [
+    "keine Stuecklistenposition fuer BT-440"
+   ],
+   "rot_grund": null
+  },
+  {
+   "nr": "0041",
+   "label": "Bolzenverlaengerung_Schmelzsicherung_a",
+   "gruppe": "BT_440",
+   "vol_mm3": 497.6,
+   "bb": [
+    1792.6,
+    676.8,
+    135.0,
+    1802.5,
+    684.8,
+    143.0
+   ],
+   "bt": "BT-440",
+   "pos": [],
+   "ent": [
+    "ENT-212"
+   ],
+   "req": [
+    "REQ-P13"
+   ],
+   "req_bewertung": {
+    "REQ-P13": "offen"
+   },
+   "status": "grau",
+   "grund_grau": [
+    "keine Stuecklistenposition fuer BT-440"
+   ],
+   "rot_grund": null
+  },
+  {
+   "nr": "0043",
+   "label": "Bolzenverlaengerung_Schmelzsicherung_b",
+   "gruppe": "BT_440",
+   "vol_mm3": 497.6,
+   "bb": [
+    1927.5,
+    676.8,
+    135.0,
+    1937.4,
+    684.8,
+    143.0
+   ],
+   "bt": "BT-440",
+   "pos": [],
+   "ent": [
+    "ENT-212"
+   ],
+   "req": [
+    "REQ-P13"
+   ],
+   "req_bewertung": {
+    "REQ-P13": "offen"
+   },
+   "status": "grau",
+   "grund_grau": [
+    "keine Stuecklistenposition fuer BT-440"
+   ],
+   "rot_grund": null
+  },
+  {
+   "nr": "0023",
+   "label": "Bolzenverlaengerung_Shunt_a",
+   "gruppe": "BT_440",
+   "vol_mm3": 547.9,
+   "bb": [
+    1697.5,
+    802.8,
+    149.2,
+    1705.5,
+    810.8,
+    160.1
+   ],
+   "bt": "BT-440",
+   "pos": [],
+   "ent": [
+    "ENT-212"
+   ],
+   "req": [
+    "REQ-P13"
+   ],
+   "req_bewertung": {
+    "REQ-P13": "offen"
+   },
+   "status": "grau",
+   "grund_grau": [
+    "keine Stuecklistenposition fuer BT-440"
+   ],
+   "rot_grund": null
+  },
+  {
+   "nr": "0025",
+   "label": "Bolzenverlaengerung_Shunt_b",
+   "gruppe": "BT_440",
+   "vol_mm3": 547.9,
+   "bb": [
+    1634.5,
+    802.8,
+    149.2,
+    1642.5,
+    810.8,
+    160.1
+   ],
+   "bt": "BT-440",
+   "pos": [],
+   "ent": [
+    "ENT-212"
+   ],
+   "req": [
+    "REQ-P13"
+   ],
+   "req_bewertung": {
+    "REQ-P13": "offen"
+   },
+   "status": "grau",
+   "grund_grau": [
+    "keine Stuecklistenposition fuer BT-440"
+   ],
+   "rot_grund": null
+  },
+  {
+   "nr": "0031",
+   "label": "Bolzenverlaengerung_Vorladeschuetz_a",
+   "gruppe": "BT_440",
+   "vol_mm3": 497.6,
+   "bb": [
+    1921.1,
+    647.0,
+    143.0,
+    1929.1,
+    656.9,
+    151.0
+   ],
+   "bt": "BT-440",
+   "pos": [],
+   "ent": [
+    "ENT-212"
+   ],
+   "req": [
+    "REQ-P13"
+   ],
+   "req_bewertung": {
+    "REQ-P13": "offen"
+   },
+   "status": "grau",
+   "grund_grau": [
+    "keine Stuecklistenposition fuer BT-440"
+   ],
+   "rot_grund": null
+  },
+  {
+   "nr": "0033",
+   "label": "Bolzenverlaengerung_Vorladeschuetz_b",
+   "gruppe": "BT_440",
+   "vol_mm3": 497.6,
+   "bb": [
+    1880.9,
+    647.0,
+    143.0,
+    1888.9,
+    656.9,
+    151.0
+   ],
+   "bt": "BT-440",
+   "pos": [],
+   "ent": [
+    "ENT-212"
+   ],
+   "req": [
+    "REQ-P13"
+   ],
+   "req_bewertung": {
+    "REQ-P13": "offen"
+   },
+   "status": "grau",
+   "grund_grau": [
+    "keine Stuecklistenposition fuer BT-440"
+   ],
+   "rot_grund": null
+  },
+  {
+   "nr": "0035",
+   "label": "Bolzenverlaengerung_Vorladewiderstand_a",
+   "gruppe": "BT_440",
+   "vol_mm3": 497.6,
+   "bb": [
+    1751.5,
+    657.2,
+    125.7,
+    1759.5,
+    667.1,
+    133.7
+   ],
+   "bt": "BT-440",
+   "pos": [],
+   "ent": [
+    "ENT-212"
+   ],
+   "req": [
+    "REQ-P13"
+   ],
+   "req_bewertung": {
+    "REQ-P13": "offen"
+   },
+   "status": "grau",
+   "grund_grau": [
+    "keine Stuecklistenposition fuer BT-440"
+   ],
+   "rot_grund": null
+  },
+  {
+   "nr": "0037",
+   "label": "Bolzenverlaengerung_Vorladewiderstand_b",
+   "gruppe": "BT_440",
+   "vol_mm3": 497.6,
+   "bb": [
+    1730.5,
+    657.2,
+    125.7,
+    1738.5,
+    667.1,
+    133.7
+   ],
+   "bt": "BT-440",
+   "pos": [],
+   "ent": [
+    "ENT-212"
+   ],
+   "req": [
+    "REQ-P13"
+   ],
+   "req_bewertung": {
+    "REQ-P13": "offen"
+   },
+   "status": "grau",
+   "grund_grau": [
+    "keine Stuecklistenposition fuer BT-440"
+   ],
+   "rot_grund": null
+  },
+  {
+   "nr": "0050",
+   "label": "Durchfuehrung_HV_ein_minus__Shunt_a_A",
+   "gruppe": "BT_440",
+   "vol_mm3": 3150.0,
+   "bb": [
+    1734.2,
+    867.2,
+    220.2,
+    1765.8,
+    882.2,
+    229.8
+   ],
+   "bt": "BT-440",
+   "pos": [],
+   "ent": [
+    "ENT-212"
+   ],
+   "req": [
+    "REQ-P13"
+   ],
+   "req_bewertung": {
+    "REQ-P13": "offen"
+   },
+   "status": "grau",
+   "grund_grau": [
+    "keine Stuecklistenposition fuer BT-440"
+   ],
+   "rot_grund": null
+  },
+  {
+   "nr": "0049",
+   "label": "Durchfuehrung_HV_ein_plus__Pyrosicherung_a_A",
+   "gruppe": "BT_440",
+   "vol_mm3": 3150.0,
+   "bb": [
+    1834.2,
+    547.8,
+    220.2,
+    1865.8,
+    562.8,
+    229.8
+   ],
+   "bt": "BT-440",
+   "pos": [],
+   "ent": [
+    "ENT-212"
+   ],
+   "req": [
+    "REQ-P13"
+   ],
+   "req_bewertung": {
+    "REQ-P13": "offen"
+   },
+   "status": "grau",
+   "grund_grau": [
+    "keine Stuecklistenposition fuer BT-440"
+   ],
+   "rot_grund": null
+  },
+  {
+   "nr": "0013",
+   "label": "Lasche_Zweig_1_Pyrosicherung_b__Vorladeschuetz_a",
+   "gruppe": "BT_440",
+   "vol_mm3": 5439.3,
+   "bb": [
+    1705.5,
+    569.2,
+    129.0,
+    1937.1,
+    661.0,
+    162.8
+   ],
+   "bt": "BT-440",
+   "pos": [],
+   "ent": [
+    "ENT-212"
+   ],
+   "req": [
+    "REQ-P13"
+   ],
+   "req_bewertung": {
+    "REQ-P13": "offen"
+   },
+   "status": "grau",
+   "grund_grau": [
+    "keine Stuecklistenposition fuer BT-440"
+   ],
+   "rot_grund": null
+  },
+  {
+   "nr": "0014",
+   "label": "Lasche_Zweig_3_Vorladewiderstand_b__Abgriff_plus",
+   "gruppe": "BT_440",
+   "vol_mm3": 3538.2,
+   "bb": [
+    1608.8,
+    647.2,
+    117.7,
+    1746.5,
+    671.2,
+    184.8
+   ],
+   "bt": "BT-440",
+   "pos": [],
+   "ent": [
+    "ENT-212"
+   ],
+   "req": [
+    "REQ-P13"
+   ],
+   "req_bewertung": {
+    "REQ-P13": "offen"
+   },
+   "status": "grau",
+   "grund_grau": [
+    "keine Stuecklistenposition fuer BT-440"
+   ],
+   "rot_grund": null
+  },
+  {
+   "nr": "0047",
+   "label": "Scheibe_Abgriff_minus",
+   "gruppe": "BT_440",
+   "vol_mm3": 233.0,
+   "bb": [
+    1619.2,
+    686.2,
+    180.0,
+    1635.2,
+    702.2,
+    181.6
+   ],
+   "bt": "BT-440",
+   "pos": [],
+   "ent": [
+    "ENT-212"
+   ],
+   "req": [
+    "REQ-P13"
+   ],
+   "req_bewertung": {
+    "REQ-P13": "offen"
+   },
+   "status": "grau",
+   "grund_grau": [
+    "keine Stuecklistenposition fuer BT-440"
+   ],
+   "rot_grund": null
+  },
+  {
+   "nr": "0040",
+   "label": "Scheibe_Abgriff_plus",
+   "gruppe": "BT_440",
+   "vol_mm3": 233.0,
+   "bb": [
+    1612.8,
+    651.2,
+    182.0,
+    1628.8,
+    667.2,
+    183.6
+   ],
+   "bt": "BT-440",
+   "pos": [],
+   "ent": [
+    "ENT-212"
+   ],
+   "req": [
+    "REQ-P13"
+   ],
+   "req_bewertung": {
+    "REQ-P13": "offen"
+   },
+   "status": "grau",
+   "grund_grau": [
+    "keine Stuecklistenposition fuer BT-440"
+   ],
+   "rot_grund": null
+  },
+  {
+   "nr": "0028",
+   "label": "Scheibe_Hauptschuetz_minus_a",
+   "gruppe": "BT_440",
+   "vol_mm3": 233.0,
+   "bb": [
+    1689.2,
+    716.5,
+    132.2,
+    1690.8,
+    732.5,
+    148.2
+   ],
+   "bt": "BT-440",
+   "pos": [],
+   "ent": [
+    "ENT-212"
+   ],
+   "req": [
+    "REQ-P13"
+   ],
+   "req_bewertung": {
+    "REQ-P13": "offen"
+   },
+   "status": "grau",
+   "grund_grau": [
+    "keine Stuecklistenposition fuer BT-440"
+   ],
+   "rot_grund": null
+  },
+  {
+   "nr": "0030",
+   "label": "Scheibe_Hauptschuetz_minus_b",
+   "gruppe": "BT_440",
+   "vol_mm3": 233.0,
+   "bb": [
+    1689.2,
+    691.0,
+    132.2,
+    1690.8,
+    707.0,
+    148.2
+   ],
+   "bt": "BT-440",
+   "pos": [],
+   "ent": [
+    "ENT-212"
+   ],
+   "req": [
+    "REQ-P13"
+   ],
+   "req_bewertung": {
+    "REQ-P13": "offen"
+   },
+   "status": "grau",
+   "grund_grau": [
+    "keine Stuecklistenposition fuer BT-440"
+   ],
+   "rot_grund": null
+  },
+  {
+   "nr": "0020",
+   "label": "Scheibe_Hauptschuetz_plus_a",
+   "gruppe": "BT_440",
+   "vol_mm3": 233.0,
+   "bb": [
+    1672.2,
+    578.0,
+    132.2,
+    1673.8,
+    594.0,
+    148.2
+   ],
+   "bt": "BT-440",
+   "pos": [],
+   "ent": [
+    "ENT-212"
+   ],
+   "req": [
+    "REQ-P13"
+   ],
+   "req_bewertung": {
+    "REQ-P13": "offen"
+   },
+   "status": "grau",
+   "grund_grau": [
+    "keine Stuecklistenposition fuer BT-440"
+   ],
+   "rot_grund": null
+  },
+  {
+   "nr": "0022",
+   "label": "Scheibe_Hauptschuetz_plus_b",
+   "gruppe": "BT_440",
+   "vol_mm3": 233.0,
+   "bb": [
+    1672.2,
+    603.5,
+    132.2,
+    1673.8,
+    619.5,
+    148.2
+   ],
+   "bt": "BT-440",
+   "pos": [],
+   "ent": [
+    "ENT-212"
+   ],
+   "req": [
+    "REQ-P13"
+   ],
+   "req_bewertung": {
+    "REQ-P13": "offen"
+   },
+   "status": "grau",
+   "grund_grau": [
+    "keine Stuecklistenposition fuer BT-440"
+   ],
+   "rot_grund": null
+  },
+  {
+   "nr": "0016",
+   "label": "Scheibe_Pyrosicherung_a",
+   "gruppe": "BT_440",
+   "vol_mm3": 233.0,
+   "bb": [
+    1827.5,
+    573.2,
+    133.0,
+    1829.1,
+    589.2,
+    149.0
+   ],
+   "bt": "BT-440",
+   "pos": [],
+   "ent": [
+    "ENT-212"
+   ],
+   "req": [
+    "REQ-P13"
+   ],
+   "req_bewertung": {
+    "REQ-P13": "offen"
+   },
+   "status": "grau",
+   "grund_grau": [
+    "keine Stuecklistenposition fuer BT-440"
+   ],
+   "rot_grund": null
+  },
+  {
+   "nr": "0018",
+   "label": "Scheibe_Pyrosicherung_b",
+   "gruppe": "BT_440",
+   "vol_mm3": 233.0,
+   "bb": [
+    1718.9,
+    573.2,
+    133.0,
+    1720.5,
+    589.2,
+    149.0
+   ],
+   "bt": "BT-440",
+   "pos": [],
+   "ent": [
+    "ENT-212"
+   ],
+   "req": [
+    "REQ-P13"
+   ],
+   "req_bewertung": {
+    "REQ-P13": "offen"
+   },
+   "status": "grau",
+   "grund_grau": [
+    "keine Stuecklistenposition fuer BT-440"
+   ],
+   "rot_grund": null
+  },
+  {
+   "nr": "0042",
+   "label": "Scheibe_Schmelzsicherung_a",
+   "gruppe": "BT_440",
+   "vol_mm3": 233.0,
+   "bb": [
+    1801.9,
+    672.8,
+    131.0,
+    1803.5,
+    688.8,
+    147.0
+   ],
+   "bt": "BT-440",
+   "pos": [],
+   "ent": [
+    "ENT-212"
+   ],
+   "req": [
+    "REQ-P13"
+   ],
+   "req_bewertung": {
+    "REQ-P13": "offen"
+   },
+   "status": "grau",
+   "grund_grau": [
+    "keine Stuecklistenposition fuer BT-440"
+   ],
+   "rot_grund": null
+  },
+  {
+   "nr": "0044",
+   "label": "Scheibe_Schmelzsicherung_b",
+   "gruppe": "BT_440",
+   "vol_mm3": 233.0,
+   "bb": [
+    1926.5,
+    672.8,
+    131.0,
+    1928.1,
+    688.8,
+    147.0
+   ],
+   "bt": "BT-440",
+   "pos": [],
+   "ent": [
+    "ENT-212"
+   ],
+   "req": [
+    "REQ-P13"
+   ],
+   "req_bewertung": {
+    "REQ-P13": "offen"
+   },
+   "status": "grau",
+   "grund_grau": [
+    "keine Stuecklistenposition fuer BT-440"
+   ],
+   "rot_grund": null
+  },
+  {
+   "nr": "0024",
+   "label": "Scheibe_Shunt_a",
+   "gruppe": "BT_440",
+   "vol_mm3": 233.0,
+   "bb": [
+    1693.5,
+    798.8,
+    149.2,
+    1709.5,
+    814.8,
+    150.8
+   ],
+   "bt": "BT-440",
+   "pos": [],
+   "ent": [
+    "ENT-212"
+   ],
+   "req": [
+    "REQ-P13"
+   ],
+   "req_bewertung": {
+    "REQ-P13": "offen"
+   },
+   "status": "grau",
+   "grund_grau": [
+    "keine Stuecklistenposition fuer BT-440"
+   ],
+   "rot_grund": null
+  },
+  {
+   "nr": "0026",
+   "label": "Scheibe_Shunt_b",
+   "gruppe": "BT_440",
+   "vol_mm3": 233.0,
+   "bb": [
+    1630.5,
+    798.8,
+    149.2,
+    1646.5,
+    814.8,
+    150.8
+   ],
+   "bt": "BT-440",
+   "pos": [],
+   "ent": [
+    "ENT-212"
+   ],
+   "req": [
+    "REQ-P13"
+   ],
+   "req_bewertung": {
+    "REQ-P13": "offen"
+   },
+   "status": "grau",
+   "grund_grau": [
+    "keine Stuecklistenposition fuer BT-440"
+   ],
+   "rot_grund": null
+  },
+  {
+   "nr": "0032",
+   "label": "Scheibe_Vorladeschuetz_a",
+   "gruppe": "BT_440",
+   "vol_mm3": 233.0,
+   "bb": [
+    1917.1,
+    646.0,
+    139.0,
+    1933.1,
+    647.6,
+    155.0
+   ],
+   "bt": "BT-440",
+   "pos": [],
+   "ent": [
+    "ENT-212"
+   ],
+   "req": [
+    "REQ-P13"
+   ],
+   "req_bewertung": {
+    "REQ-P13": "offen"
+   },
+   "status": "grau",
+   "grund_grau": [
+    "keine Stuecklistenposition fuer BT-440"
+   ],
+   "rot_grund": null
+  },
+  {
+   "nr": "0034",
+   "label": "Scheibe_Vorladeschuetz_b",
+   "gruppe": "BT_440",
+   "vol_mm3": 233.0,
+   "bb": [
+    1876.9,
+    646.0,
+    139.0,
+    1892.9,
+    647.6,
+    155.0
+   ],
+   "bt": "BT-440",
+   "pos": [],
+   "ent": [
+    "ENT-212"
+   ],
+   "req": [
+    "REQ-P13"
+   ],
+   "req_bewertung": {
+    "REQ-P13": "offen"
+   },
+   "status": "grau",
+   "grund_grau": [
+    "keine Stuecklistenposition fuer BT-440"
+   ],
+   "rot_grund": null
+  },
+  {
+   "nr": "0036",
+   "label": "Scheibe_Vorladewiderstand_a",
+   "gruppe": "BT_440",
+   "vol_mm3": 233.0,
+   "bb": [
+    1747.5,
+    656.2,
+    121.7,
+    1763.5,
+    657.8,
+    137.7
+   ],
+   "bt": "BT-440",
+   "pos": [],
+   "ent": [
+    "ENT-212"
+   ],
+   "req": [
+    "REQ-P13"
+   ],
+   "req_bewertung": {
+    "REQ-P13": "offen"
+   },
+   "status": "grau",
+   "grund_grau": [
+    "keine Stuecklistenposition fuer BT-440"
+   ],
+   "rot_grund": null
+  },
+  {
+   "nr": "0038",
+   "label": "Scheibe_Vorladewiderstand_b",
+   "gruppe": "BT_440",
+   "vol_mm3": 233.0,
+   "bb": [
+    1726.5,
+    656.2,
+    121.7,
+    1742.5,
+    657.8,
+    137.7
+   ],
+   "bt": "BT-440",
+   "pos": [],
+   "ent": [
+    "ENT-212"
+   ],
+   "req": [
+    "REQ-P13"
+   ],
+   "req_bewertung": {
+    "REQ-P13": "offen"
+   },
+   "status": "grau",
+   "grund_grau": [
+    "keine Stuecklistenposition fuer BT-440"
+   ],
+   "rot_grund": null
+  },
+  {
+   "nr": "0010",
+   "label": "Schiene_HV_ein_minus__Shunt_a",
+   "gruppe": "BT_440",
+   "vol_mm3": 15977.6,
+   "bb": [
+    1689.0,
+    794.2,
+    146.2,
+    1762.5,
+    882.8,
+    237.5
+   ],
+   "bt": "BT-440",
+   "pos": [],
+   "ent": [
+    "ENT-212"
+   ],
+   "req": [
+    "REQ-P13"
+   ],
+   "req_bewertung": {
+    "REQ-P13": "offen"
+   },
+   "status": "grau",
+   "grund_grau": [
+    "keine Stuecklistenposition fuer BT-440"
+   ],
+   "rot_grund": null
+  },
+  {
+   "nr": "0007",
+   "label": "Schiene_HV_ein_plus__Pyrosicherung_a",
+   "gruppe": "BT_440",
+   "vol_mm3": 11685.7,
+   "bb": [
+    1824.5,
+    547.2,
+    128.5,
+    1862.5,
+    593.8,
+    237.5
+   ],
+   "bt": "BT-440",
+   "pos": [],
+   "ent": [
+    "ENT-212"
+   ],
+   "req": [
+    "REQ-P13"
+   ],
+   "req_bewertung": {
+    "REQ-P13": "offen"
+   },
+   "status": "grau",
+   "grund_grau": [
+    "keine Stuecklistenposition fuer BT-440"
+   ],
+   "rot_grund": null
+  },
+  {
+   "nr": "0012",
+   "label": "Schiene_Hauptschuetz_minus_b__HV250_minus",
+   "gruppe": "BT_440",
+   "vol_mm3": 16260.7,
+   "bb": [
+    1555.0,
+    681.8,
+    127.8,
+    1693.8,
+    706.8,
+    178.0
+   ],
+   "bt": "BT-440",
+   "pos": [],
+   "ent": [
+    "ENT-212"
+   ],
+   "req": [
+    "REQ-P13"
+   ],
+   "req_bewertung": {
+    "REQ-P13": "offen"
+   },
+   "status": "grau",
+   "grund_grau": [
+    "keine Stuecklistenposition fuer BT-440"
+   ],
+   "rot_grund": null
+  },
+  {
+   "nr": "0009",
+   "label": "Schiene_Hauptschuetz_plus_b__HV250_plus",
+   "gruppe": "BT_440",
+   "vol_mm3": 20969.8,
+   "bb": [
+    1555.0,
+    603.8,
+    127.8,
+    1703.2,
+    671.8,
+    178.0
+   ],
+   "bt": "BT-440",
+   "pos": [],
+   "ent": [
+    "ENT-212"
+   ],
+   "req": [
+    "REQ-P13"
+   ],
+   "req_bewertung": {
+    "REQ-P13": "offen"
+   },
+   "status": "grau",
+   "grund_grau": [
+    "keine Stuecklistenposition fuer BT-440"
+   ],
+   "rot_grund": null
+  },
+  {
+   "nr": "0008",
+   "label": "Schiene_Pyrosicherung_b__Hauptschuetz_plus_a",
+   "gruppe": "BT_440",
+   "vol_mm3": 10523.2,
+   "bb": [
+    1669.2,
+    568.8,
+    127.8,
+    1725.5,
+    593.8,
+    178.0
+   ],
+   "bt": "BT-440",
+   "pos": [],
+   "ent": [
+    "ENT-212"
+   ],
+   "req": [
+    "REQ-P13"
+   ],
+   "req_bewertung": {
+    "REQ-P13": "offen"
+   },
+   "status": "grau",
+   "grund_grau": [
+    "keine Stuecklistenposition fuer BT-440"
+   ],
+   "rot_grund": null
+  },
+  {
+   "nr": "0011",
+   "label": "Schiene_Shunt_b__Hauptschuetz_minus_a",
+   "gruppe": "BT_440",
+   "vol_mm3": 22952.6,
+   "bb": [
+    1602.5,
+    716.8,
+    127.8,
+    1693.8,
+    819.3,
+    178.0
+   ],
+   "bt": "BT-440",
+   "pos": [],
+   "ent": [
+    "ENT-212"
+   ],
+   "req": [
+    "REQ-P13"
+   ],
+   "req_bewertung": {
+    "REQ-P13": "offen"
+   },
+   "status": "grau",
+   "grund_grau": [
+    "keine Stuecklistenposition fuer BT-440"
+   ],
+   "rot_grund": null
+  },
+  {
+   "nr": "0051",
+   "label": "Wanddurchfuehrung_0_0",
+   "gruppe": "BT_440",
+   "vol_mm3": 6486.0,
+   "bb": [
+    1564.0,
+    640.5,
+    168.8,
+    1587.0,
+    678.0,
+    184.2
+   ],
+   "bt": "BT-440",
+   "pos": [],
+   "ent": [
+    "ENT-212"
+   ],
+   "req": [
+    "REQ-P13"
+   ],
+   "req_bewertung": {
+    "REQ-P13": "offen"
+   },
+   "status": "grau",
+   "grund_grau": [
+    "keine Stuecklistenposition fuer BT-440"
+   ],
+   "rot_grund": null
+  },
+  {
+   "nr": "0052",
+   "label": "Wanddurchfuehrung_0_1",
+   "gruppe": "BT_440",
+   "vol_mm3": 6486.0,
+   "bb": [
+    1564.0,
+    675.5,
+    168.8,
+    1587.0,
+    713.0,
+    184.2
+   ],
+   "bt": "BT-440",
+   "pos": [],
+   "ent": [
+    "ENT-212"
+   ],
+   "req": [
+    "REQ-P13"
+   ],
+   "req_bewertung": {
+    "REQ-P13": "offen"
+   },
+   "status": "grau",
+   "grund_grau": [
+    "keine Stuecklistenposition fuer BT-440"
+   ],
+   "rot_grund": null
+  },
+  {
+   "nr": "0065",
+   "label": "Dichtung_Schaltbox",
+   "gruppe": "BT_580",
+   "vol_mm3": 14889.7,
+   "bb": [
+    1553.5,
+    529.2,
+    237.0,
+    2019.5,
+    900.8,
+    240.0
+   ],
+   "bt": "BT-580",
+   "pos": [],
+   "ent": [
+    "ENT-214"
+   ],
+   "req": [
+    "REQ-P13"
+   ],
+   "req_bewertung": {
+    "REQ-P13": "offen"
+   },
+   "status": "grau",
+   "grund_grau": [
+    "keine Stuecklistenposition fuer BT-580"
+   ],
+   "rot_grund": null
+  },
+  {
+   "nr": "0070",
+   "label": "Kabelschuh_HV_Zweig_2_Vorladeschuetz_b__Vorladewiderstand_a_A_Vorladeschuetz",
+   "gruppe": "BT_590",
+   "vol_mm3": 2187.8,
+   "bb": [
+    1876.9,
+    644.0,
+    139.0,
+    1898.9,
+    655.5,
+    185.0
+   ],
+   "bt": "BT-590",
+   "pos": [],
+   "ent": [],
+   "req": [],
+   "req_bewertung": {},
+   "status": "grau",
+   "grund_grau": [
+    "keine Stuecklistenposition fuer BT-590",
+    "keine entschiedene ENT-Akte fuer BT-590"
+   ],
+   "rot_grund": null
+  },
+  {
+   "nr": "0071",
+   "label": "Kabelschuh_HV_Zweig_2_Vorladeschuetz_b__Vorladewiderstand_a_B_Vorladewiderstand",
+   "gruppe": "BT_590",
+   "vol_mm3": 2187.8,
+   "bb": [
+    1747.5,
+    654.2,
+    121.7,
+    1769.5,
+    665.7,
+    167.7
+   ],
+   "bt": "BT-590",
+   "pos": [],
+   "ent": [],
+   "req": [],
+   "req_bewertung": {},
+   "status": "grau",
+   "grund_grau": [
+    "keine Stuecklistenposition fuer BT-590",
+    "keine entschiedene ENT-Akte fuer BT-590"
+   ],
+   "rot_grund": null
+  },
+  {
+   "nr": "0072",
+   "label": "Kabelschuh_HV_Zweig_4_Abgriff_plus__Schmelzsicherung_a_A_Abgriff_plus",
+   "gruppe": "BT_590",
+   "vol_mm3": 2923.3,
+   "bb": [
+    1612.8,
+    642.2,
+    180.0,
+    1658.8,
+    667.2,
+    190.3
+   ],
+   "bt": "BT-590",
+   "pos": [],
+   "ent": [],
+   "req": [],
+   "req_bewertung": {},
+   "status": "grau",
+   "grund_grau": [
+    "keine Stuecklistenposition fuer BT-590",
+    "keine entschiedene ENT-Akte fuer BT-590"
+   ],
+   "rot_grund": null
+  },
+  {
+   "nr": "0073",
+   "label": "Kabelschuh_HV_Zweig_4_Abgriff_plus__Schmelzsicherung_a_B_Schmelzsicherung",
+   "gruppe": "BT_590",
+   "vol_mm3": 2519.3,
+   "bb": [
+    1792.0,
+    642.8,
+    131.0,
+    1805.5,
+    688.8,
+    147.0
+   ],
+   "bt": "BT-590",
+   "pos": [],
+   "ent": [],
+   "req": [],
+   "req_bewertung": {},
+   "status": "grau",
+   "grund_grau": [
+    "keine Stuecklistenposition fuer BT-590",
+    "keine entschiedene ENT-Akte fuer BT-590"
+   ],
+   "rot_grund": null
+  },
+  {
+   "nr": "0074",
+   "label": "Kabelschuh_HV_Zweig_5_Schmelzsicherung_b__HV40_plus_OFFEN_A_Schmelzsicherung",
+   "gruppe": "BT_590",
+   "vol_mm3": 2987.3,
+   "bb": [
+    1924.5,
+    642.8,
+    122.0,
+    1938.0,
+    688.8,
+    147.0
+   ],
+   "bt": "BT-590",
+   "pos": [],
+   "ent": [],
+   "req": [],
+   "req_bewertung": {},
+   "status": "grau",
+   "grund_grau": [
+    "keine Stuecklistenposition fuer BT-590",
+    "keine entschiedene ENT-Akte fuer BT-590"
+   ],
+   "rot_grund": "Zweig 5/6 (Label OFFEN bzw. HV_Zweig_5/6), VER-011 Lauf 2 FAIL"
+  },
+  {
+   "nr": "0075",
+   "label": "Kabelschuh_HV_Zweig_5_Schmelzsicherung_b__HV40_plus_OFFEN_B_HV40",
+   "gruppe": "BT_590",
+   "vol_mm3": 2519.3,
+   "bb": [
+    1570.0,
+    593.3,
+    133.5,
+    1583.5,
+    609.3,
+    179.5
+   ],
+   "bt": "BT-590",
+   "pos": [],
+   "ent": [],
+   "req": [],
+   "req_bewertung": {},
+   "status": "grau",
+   "grund_grau": [
+    "keine Stuecklistenposition fuer BT-590",
+    "keine entschiedene ENT-Akte fuer BT-590"
+   ],
+   "rot_grund": "Zweig 5/6 (Label OFFEN bzw. HV_Zweig_5/6), VER-011 Lauf 2 FAIL"
+  },
+  {
+   "nr": "0076",
+   "label": "Kabelschuh_HV_Zweig_6_Abgriff_minus__HV40_minus_OFFEN_A_Abgriff_minus",
+   "gruppe": "BT_590",
+   "vol_mm3": 2455.3,
+   "bb": [
+    1589.2,
+    686.2,
+    178.0,
+    1635.2,
+    702.2,
+    188.3
+   ],
+   "bt": "BT-590",
+   "pos": [],
+   "ent": [],
+   "req": [],
+   "req_bewertung": {},
+   "status": "grau",
+   "grund_grau": [
+    "keine Stuecklistenposition fuer BT-590",
+    "keine entschiedene ENT-Akte fuer BT-590"
+   ],
+   "rot_grund": "Zweig 5/6 (Label OFFEN bzw. HV_Zweig_5/6), VER-011 Lauf 2 FAIL"
+  },
+  {
+   "nr": "0077",
+   "label": "Kabelschuh_HV_Zweig_6_Abgriff_minus__HV40_minus_OFFEN_B_HV40",
+   "gruppe": "BT_590",
+   "vol_mm3": 3611.3,
+   "bb": [
+    1570.0,
+    610.3,
+    115.3,
+    1583.5,
+    669.0,
+    159.9
+   ],
+   "bt": "BT-590",
+   "pos": [],
+   "ent": [],
+   "req": [],
+   "req_bewertung": {},
+   "status": "grau",
+   "grund_grau": [
+    "keine Stuecklistenposition fuer BT-590",
+    "keine entschiedene ENT-Akte fuer BT-590"
+   ],
+   "rot_grund": "Zweig 5/6 (Label OFFEN bzw. HV_Zweig_5/6), VER-011 Lauf 2 FAIL"
+  },
+  {
+   "nr": "0069",
+   "label": "Kabelschuh_Minus_Box",
+   "gruppe": "BT_590",
+   "vol_mm3": 9441.4,
+   "bb": [
+    1740.0,
+    882.8,
+    215.0,
+    1760.0,
+    926.8,
+    235.0
+   ],
+   "bt": "BT-590",
+   "pos": [],
+   "ent": [],
+   "req": [],
+   "req_bewertung": {},
+   "status": "grau",
+   "grund_grau": [
+    "keine Stuecklistenposition fuer BT-590",
+    "keine entschiedene ENT-Akte fuer BT-590"
+   ],
+   "rot_grund": null
+  },
+  {
+   "nr": "0068",
+   "label": "Kabelschuh_Minus_Zelle",
+   "gruppe": "BT_590",
+   "vol_mm3": 10521.9,
+   "bb": [
+    1984.5,
+    1359.8,
+    111.0,
+    2004.5,
+    1394.3,
+    155.0
+   ],
+   "bt": "BT-590",
+   "pos": [],
+   "ent": [],
+   "req": [],
+   "req_bewertung": {},
+   "status": "grau",
+   "grund_grau": [
+    "keine Stuecklistenposition fuer BT-590",
+    "keine entschiedene ENT-Akte fuer BT-590"
+   ],
+   "rot_grund": null
+  },
+  {
+   "nr": "0067",
+   "label": "Kabelschuh_Plus_Box",
+   "gruppe": "BT_590",
+   "vol_mm3": 9441.4,
+   "bb": [
+    1840.0,
+    503.2,
+    215.0,
+    1860.0,
+    547.2,
+    235.0
+   ],
+   "bt": "BT-590",
+   "pos": [],
+   "ent": [],
+   "req": [],
+   "req_bewertung": {},
+   "status": "grau",
+   "grund_grau": [
+    "keine Stuecklistenposition fuer BT-590",
+    "keine entschiedene ENT-Akte fuer BT-590"
+   ],
+   "rot_grund": null
+  },
+  {
+   "nr": "0066",
+   "label": "Kabelschuh_Plus_Zelle",
+   "gruppe": "BT_590",
+   "vol_mm3": 10521.9,
+   "bb": [
+    1984.5,
+    35.7,
+    111.0,
+    2004.5,
+    70.2,
+    155.0
+   ],
+   "bt": "BT-590",
+   "pos": [],
+   "ent": [],
+   "req": [],
+   "req_bewertung": {},
+   "status": "grau",
+   "grund_grau": [
+    "keine Stuecklistenposition fuer BT-590",
+    "keine entschiedene ENT-Akte fuer BT-590"
+   ],
+   "rot_grund": null
+  },
+  {
+   "nr": "0082",
+   "label": "Schrumpfschlauch_HV_Zweig_2_Vorladeschuetz_b__Vorladewiderstand_a_A_Vorladeschuetz",
+   "gruppe": "BT_590",
+   "vol_mm3": 379.4,
+   "bb": [
+    1890.4,
+    647.0,
+    175.0,
+    1899.4,
+    656.0,
+    205.0
+   ],
+   "bt": "BT-590",
+   "pos": [],
+   "ent": [],
+   "req": [],
+   "req_bewertung": {},
+   "status": "grau",
+   "grund_grau": [
+    "keine Stuecklistenposition fuer BT-590",
+    "keine entschiedene ENT-Akte fuer BT-590"
+   ],
+   "rot_grund": null
+  },
+  {
+   "nr": "0083",
+   "label": "Schrumpfschlauch_HV_Zweig_2_Vorladeschuetz_b__Vorladewiderstand_a_B_Vorladewiderstand",
+   "gruppe": "BT_590",
+   "vol_mm3": 359.1,
+   "bb": [
+    1761.0,
+    657.2,
+    157.7,
+    1770.0,
+    666.2,
+    187.7
+   ],
+   "bt": "BT-590",
+   "pos": [],
+   "ent": [],
+   "req": [],
+   "req_bewertung": {},
+   "status": "grau",
+   "grund_grau": [
+    "keine Stuecklistenposition fuer BT-590",
+    "keine entschiedene ENT-Akte fuer BT-590"
+   ],
+   "rot_grund": null
+  },
+  {
+   "nr": "0084",
+   "label": "Schrumpfschlauch_HV_Zweig_4_Abgriff_plus__Schmelzsicherung_a_A_Abgriff_plus",
+   "gruppe": "BT_590",
+   "vol_mm3": 433.2,
+   "bb": [
+    1648.8,
+    641.8,
+    179.8,
+    1678.8,
+    652.8,
+    190.8
+   ],
+   "bt": "BT-590",
+   "pos": [],
+   "ent": [],
+   "req": [],
+   "req_bewertung": {},
+   "status": "grau",
+   "grund_grau": [
+    "keine Stuecklistenposition fuer BT-590",
+    "keine entschiedene ENT-Akte fuer BT-590"
+   ],
+   "rot_grund": null
+  },
+  {
+   "nr": "0085",
+   "label": "Schrumpfschlauch_HV_Zweig_4_Abgriff_plus__Schmelzsicherung_a_B_Schmelzsicherung",
+   "gruppe": "BT_590",
+   "vol_mm3": 476.2,
+   "bb": [
+    1791.5,
+    622.8,
+    133.5,
+    1802.5,
+    652.8,
+    144.5
+   ],
+   "bt": "BT-590",
+   "pos": [],
+   "ent": [],
+   "req": [],
+   "req_bewertung": {},
+   "status": "grau",
+   "grund_grau": [
+    "keine Stuecklistenposition fuer BT-590",
+    "keine entschiedene ENT-Akte fuer BT-590"
+   ],
+   "rot_grund": null
+  },
+  {
+   "nr": "0086",
+   "label": "Schrumpfschlauch_HV_Zweig_5_Schmelzsicherung_b__HV40_plus_OFFEN_A_Schmelzsicherung",
+   "gruppe": "BT_590",
+   "vol_mm3": 432.0,
+   "bb": [
+    1927.5,
+    622.8,
+    121.5,
+    1938.5,
+    652.8,
+    132.5
+   ],
+   "bt": "BT-590",
+   "pos": [],
+   "ent": [],
+   "req": [],
+   "req_bewertung": {},
+   "status": "grau",
+   "grund_grau": [
+    "keine Stuecklistenposition fuer BT-590",
+    "keine entschiedene ENT-Akte fuer BT-590"
+   ],
+   "rot_grund": "Zweig 5/6 (Label OFFEN bzw. HV_Zweig_5/6), VER-011 Lauf 2 FAIL"
+  },
+  {
+   "nr": "0087",
+   "label": "Schrumpfschlauch_HV_Zweig_5_Schmelzsicherung_b__HV40_plus_OFFEN_B_HV40",
+   "gruppe": "BT_590",
+   "vol_mm3": 432.0,
+   "bb": [
+    1573.0,
+    595.8,
+    169.5,
+    1584.0,
+    606.8,
+    199.5
+   ],
+   "bt": "BT-590",
+   "pos": [],
+   "ent": [],
+   "req": [],
+   "req_bewertung": {},
+   "status": "grau",
+   "grund_grau": [
+    "keine Stuecklistenposition fuer BT-590",
+    "keine entschiedene ENT-Akte fuer BT-590"
+   ],
+   "rot_grund": "Zweig 5/6 (Label OFFEN bzw. HV_Zweig_5/6), VER-011 Lauf 2 FAIL"
+  },
+  {
+   "nr": "0088",
+   "label": "Schrumpfschlauch_HV_Zweig_6_Abgriff_minus__HV40_minus_OFFEN_A_Abgriff_minus",
+   "gruppe": "BT_590",
+   "vol_mm3": 1299.2,
+   "bb": [
+    1569.2,
+    688.8,
+    177.8,
+    1599.2,
+    699.8,
+    188.8
+   ],
+   "bt": "BT-590",
+   "pos": [],
+   "ent": [],
+   "req": [],
+   "req_bewertung": {},
+   "status": "grau",
+   "grund_grau": [
+    "keine Stuecklistenposition fuer BT-590",
+    "keine entschiedene ENT-Akte fuer BT-590"
+   ],
+   "rot_grund": "Zweig 5/6 (Label OFFEN bzw. HV_Zweig_5/6), VER-011 Lauf 2 FAIL"
+  },
+  {
+   "nr": "0089",
+   "label": "Schrumpfschlauch_HV_Zweig_6_Abgriff_minus__HV40_minus_OFFEN_B_HV40",
+   "gruppe": "BT_590",
+   "vol_mm3": 731.6,
+   "bb": [
+    1573.0,
+    654.5,
+    140.4,
+    1584.0,
+    682.8,
+    168.7
+   ],
+   "bt": "BT-590",
+   "pos": [],
+   "ent": [],
+   "req": [],
+   "req_bewertung": {},
+   "status": "grau",
+   "grund_grau": [
+    "keine Stuecklistenposition fuer BT-590",
+    "keine entschiedene ENT-Akte fuer BT-590"
+   ],
+   "rot_grund": "Zweig 5/6 (Label OFFEN bzw. HV_Zweig_5/6), VER-011 Lauf 2 FAIL"
+  },
+  {
+   "nr": "0079",
+   "label": "Schrumpfschlauch_HV_ein_minus__Shunt_a",
+   "gruppe": "BT_590",
+   "vol_mm3": 296.0,
+   "bb": [
+    1737.0,
+    829.2,
+    175.0,
+    1763.0,
+    847.8,
+    178.5
+   ],
+   "bt": "BT-590",
+   "pos": [],
+   "ent": [],
+   "req": [],
+   "req_bewertung": {},
+   "status": "grau",
+   "grund_grau": [
+    "keine Stuecklistenposition fuer BT-590",
+    "keine entschiedene ENT-Akte fuer BT-590"
+   ],
+   "rot_grund": null
+  },
+  {
+   "nr": "0081",
+   "label": "Schrumpfschlauch_Hauptschuetz_minus_b__HV250_minus",
+   "gruppe": "BT_590",
+   "vol_mm3": 1100.0,
+   "bb": [
+    1590.0,
+    681.2,
+    175.0,
+    1658.8,
+    707.2,
+    178.5
+   ],
+   "bt": "BT-590",
+   "pos": [],
+   "ent": [],
+   "req": [],
+   "req_bewertung": {},
+   "status": "grau",
+   "grund_grau": [
+    "keine Stuecklistenposition fuer BT-590",
+    "keine entschiedene ENT-Akte fuer BT-590"
+   ],
+   "rot_grund": null
+  },
+  {
+   "nr": "0078",
+   "label": "Schrumpfschlauch_Hauptschuetz_plus_b__HV250_plus",
+   "gruppe": "BT_590",
+   "vol_mm3": 1252.0,
+   "bb": [
+    1590.0,
+    646.2,
+    175.0,
+    1668.2,
+    672.2,
+    178.5
+   ],
+   "bt": "BT-590",
+   "pos": [],
+   "ent": [],
+   "req": [],
+   "req_bewertung": {},
+   "status": "grau",
+   "grund_grau": [
+    "keine Stuecklistenposition fuer BT-590",
+    "keine entschiedene ENT-Akte fuer BT-590"
+   ],
+   "rot_grund": null
+  },
+  {
+   "nr": "0080",
+   "label": "Schrumpfschlauch_Shunt_b__Hauptschuetz_minus_a",
+   "gruppe": "BT_590",
+   "vol_mm3": 520.0,
+   "bb": [
+    1602.0,
+    751.8,
+    175.0,
+    1628.0,
+    784.2,
+    178.5
+   ],
+   "bt": "BT-590",
+   "pos": [],
+   "ent": [],
+   "req": [],
+   "req_bewertung": {},
+   "status": "grau",
+   "grund_grau": [
+    "keine Stuecklistenposition fuer BT-590",
+    "keine entschiedene ENT-Akte fuer BT-590"
+   ],
+   "rot_grund": null
+  }
+ ]
+}

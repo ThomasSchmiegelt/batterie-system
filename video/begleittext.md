@@ -312,6 +312,20 @@ Bild: Die Stände der Schaltbox S5, S10, S11, S12c und S12d gehen ineinander üb
 
 Darstellung (Entscheidung der KI, keine Auslegung): Wanne und Deckel sind durchsichtig, die roten Körper sind die offenen Zweige (Datei `6_offen_zweige.stl`), Kabel grün, Schienen orange. Der Renderer ist Blender Workbench, nicht EEVEE wie in den Szenen 1 bis 8, daher ein anderer Bildstil.
 
+## Szene 7b Stückliste und Anforderungen (Schaltbox S12d, ca. 30 s, direkt nach Kapitel 7a)
+
+Bild: Erst fliegen die Teile der Schaltbox in der Reihenfolge der Stückliste in die Wanne, am Teil steht die Positionsnummer. Dann wird der HV-Stecker HV40 hervorgehoben, daneben läuft die Kette REQ-P13 → ENT-132 / ENT-133 → BT-730 → VER-011. Zuletzt färben sich alle Teile nach dem Nachweisstatus ihrer Anforderungen; am Rand stehen die Anforderungen als Punkte in denselben Farben. Im Bild stehen nur Kürzel und Nummern und unten der Name (Ausnahme zu Regel 1, Autor 2026-12-02).
+
+**Was der Autor vorgab:** Er wollte den Prozess nach Automotive SPICE im Video sehen, über die Anforderungen oder die Stückliste. Dem Vorschlag, beides in einer Szene zu zeigen, hat er zugestimmt. Kürzel und Nummern im Bild erlaubte er (2026-12-02).
+
+**Was die KI daraus gemacht hat (Quelle `video/szene_7b_daten.json`, erzeugt aus Stückliste, Akten und Verifikationsplan, ohne Hand-Zuordnung):**
+
+- Gezeigt werden 90 Einzelteile der Schaltbox aus 10 Stücklistenpositionen. Teile je Farbe: gruen 2, gelb 15, rot 2, grau 71.
+- Positionen je Farbe: gruen 2, gelb 7, rot 1. Grün heißt: alle Anforderungen des Teils sind nachgewiesen. Gelb: mindestens eine ist offen, blockiert oder nur gerechnet. Rot: verfehlt, oder Zweig 5 und 6, die in VER-011 Lauf 2 offen blieben (FAIL). Grau: keine Stücklistenposition bzw. keine entschiedene Akte.
+- Grau sind 71 Teile, weil die Bauteile BT-440, BT-580, BT-590 (Schienen und Laschen, Normteile, Dichtung) keine Position in `pm/bauteile/stueckliste.json` haben; 24 davon haben auch keine entschiedene Entscheidungsakte. Das ist ein Befund, keine Zuordnung der KI.
+- Die Kette am Beispiel HV40: REQ-P13 (Bewertung im Verifikationsplan: offen) → ENT-132, ENT-133 → BT-730 (Stücklistenposition 700.6) → VER-011. VER-011 ist die Verifikation der Teilmontage Schaltbox, ihr Lauf 2 steht auf FAIL.
+- Ehrlich gezählt: Von 32 Anforderungen im Verifikationsplan sind 18 nachgewiesen und 14 nicht (9 offen, 1 blockiert, 3 verfehlt, 1 nur gerechnet). Dazu kommen 6 Anforderungen im Lastenheft ohne Zeile im Verifikationsplan (`docs/27a`, `docs/06`). Von den 5 Anforderungen, die an die gezeigten Teile hängen, ist 1 grün und 4 gelb.
+
 ## Gestaltungsentscheidungen der KI (Darstellung, keine Auslegung)
 
 - Obere Pad-Lage (BT-230 oben) erscheint erst mit der Struktur (Szene 5) und hebt in Szene 6 ab, sonst verdeckt sie den Zellblock.
