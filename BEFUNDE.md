@@ -488,3 +488,16 @@ Status: Tor umgesetzt (VER-011, Prüffall erkannt); 9 Treffer offen in der Fehle
 - Anlass: Vorgabe V-005 des Autors „Kabel bleiben im gehäuse und kollidieren nicht“.
 - Befund Opus: P7 misst nur den Spalt Leiter zur Wanne. Ein Leiter, der ganz außerhalb der Wanne verläuft, wird von keinem Tor gemeldet. Der Routenplaner scheiterte bei den Zweigen 2/4/5/6 meist an „box:x1/y0“, die Verrundung mit 5×D drückt die Bahn an oder durch die Wand.
 - Maßnahme: neues Tor P1i (Volumen außerhalb ≥ 1 mm³ → Schwere A, Prüffall mit absichtlich verschobenem Leiter), Biegeradius gestuft 5→2×D als weiches Kriterium (Schwere C). Auftrag auftraege/2026-12-02_sonnet_kollisionsfrei_zuerst.md.
+
+## B-BAT-065 (2026-12-02) STL-Export ohne Hauptschütze, Stückliste ohne Schienen und Normteile
+Status: Export behoben; Stückliste und Video 7a offen
+- **Gefunden von Sonnet** (Szene 7b): Das Muster in `pm/vorentwurf/export_stl.py` enthielt „Schuetz“. Gegen „Hauptschuetz“ greift es nicht, weil der Vergleich Groß- und Kleinschreibung unterscheidet.
+  - Alle STL-Stände für den Skizzen-Viewer waren deshalb ohne die beiden Hauptschütze, auch S12c und S12d.
+  - Der Autor hat seine Skizzen V-007 bis V-009 ohne das Teil gezeichnet, das HV40 blockiert.
+  - Das Video-Kapitel 7a, die Antwortbilder und die Bericht-Bilder vom Vormittag sind betroffen.
+- **Behoben (Opus):** Muster `[Ss]chuetz`. S12c und S12d neu exportiert (2_geraete 17 statt 15 Teile). Antwortbilder, `bericht/bilder/s12d_iso.png` und v008/v009 neu, Bericht neu kompiliert.
+- **Offen:**
+  - Stände S5/S10/S11 und Video 7a neu exportieren bzw. rendern.
+  - 71 von 90 Teilen der Schaltbox haben keine Stücklistenposition: BT-440 Schienen und Laschen 46, BT-590 Normteile 24, BT-580 Dichtung 1. In `pm/bauteile/stueckliste.json` nachtragen.
+- **Lehre:** Eine Teilezählung je Gruppe gegen die Montage hätte den fehlenden Export sofort gezeigt.
+
