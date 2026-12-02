@@ -15,7 +15,7 @@ stehen vor der Box auf dem Deckel und zeigen nach vorn (−x, Kabelbaum des Fahr
 Gerätetabelle GERAETE: lokale Maße (lx in Klemmenrichtung, ly, lz Höhe über der Befestigungsfläche) und Klemmen lokal.
 kaufteile.py MUSS genau diese Maße und Klemmlagen bauen (eine Quelle: ctx.schaltbox["geraete"]).
 """
-import math, json
+import math, json, os
 from kern import teil, p, a, Teil, quader, quader_r, zylinder, bohrungen, einbau, VAR, FreeCAD, Part, V, ROOT
 
 
@@ -215,7 +215,7 @@ def gehaeuse(ctx, pos):
     pts = [(x, y) for x, y in pts if not any(abs(x - hx) < rhv + sk + 10 and abs(y - hy) < fl + wd + 5 for hx, hy in hv)]
     S["schrauben_xy"] = pts
     s = bohrungen(s, [(x, y, zw - fd - 1) for x, y in pts], sk / 2, fd + 2)
-    for k in ("HV_ein_plus", "HV_ein_minus"):
+    for k in (() if os.environ.get("G5_HV_EIN_DURCH") == "1" else ("HV_ein_plus", "HV_ein_minus")):      # S12g (V-012): Kabel geht nicht mehr durch die Wand, Rundbohrung entfällt (Schienendurchführung entsteht in verbinder.stromschiene)
         x, y, z, d = S["klemmen"][k]
         s = s.cut(zylinder(rhv + a("A_g5_hv_eingang_abstand_mm") / 2, 3 * wd, x, y - 1.5 * wd, z, "y"))
     for x, y in pts:

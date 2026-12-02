@@ -40,6 +40,11 @@ def _rohr_pfad(pts, R, r):
 def _bohr(cx, cy, z0, z1, r): return zylinder(r, z1 - z0, cx, cy, z0)
 
 
+def _hv_durch():
+    """S12g (V-012, Autor 2026-12-02 ja): HV_ein-Schiene läuft waagerecht durch die Wanddurchführung, Pad und Kabelschuh liegen außen (G5_HV_EIN_DURCH=1); sonst Stand S12e (Pad innen, Kabel durch die Wand)."""
+    return os.environ.get("G5_HV_EIN_DURCH") == "1"
+
+
 def _ax(v): return max(range(3), key=lambda i: abs(v[i]))
 
 
@@ -237,6 +242,7 @@ def _kabel(ctx):
         L = lasch[nm]; hx, hy = L["loch"]; zE = L["z_oben"] + pl_t + hu
         xi, yw, zin, _ = S["klemmen"]["HV_ein_" + nm.lower()]; sg = 1 if nm == "Plus" else -1       # sg: Richtung von der Wand ins Box-Innere
         ywall = yb0 if nm == "Plus" else yb1; yc = ywall + sg * (wd + dpal)                            # Mitte des Schienen-Pads (y); Palme zwischen Wand und Pad
+        if _hv_durch(): yc = ywall - sg * (1.0 + a("A_g7_durchfuehrung_mm")[1] + 2.0 + tb / 2)         # V-012 (Herkunft): Pad AUSSEN, Abstand Wand-Außenfläche = 1 mm Rahmenüberstand + Kriechweg 20 mm (A_g7_durchfuehrung_mm) + 2 mm Luft + halbe Padstärke; Kabel bleibt außen
         yE = yc - sg * (tb / 2 + pl_t + hu)                                                            # Ende des Leiters = Hülsenende außen an der Wand
         fy = hy + (1 if hy < ctx.B / 2 else -1) * (rhv + a("A_g54_kabelschuh_huelse_wand_mm") + a("A_g54_iso4017_mm")[10] / math.sqrt(3) + 1.0)                                            # Kabelfuß neben der Bohrung, zur Plattenmitte hin (e2d: Fuß rhv + 5 neben dem Loch)
         zt = max(zin, zE + R)    # Opus 2026-11-19: Eintritt liegt jetzt auf Höhe zE + R (schaltbox._layout) → waagerecht hinein, keine Schlaufe
@@ -332,9 +338,11 @@ def _schienen(ctx):
         x, y, z, d = K[n]; dv = V(*d); return V(x, y, z) + dv * e + V(*S.get("lasche_versatz", {}).get(n, (0.0, 0.0, 0.0))), dv, True
     def versatz_vec(n): return V(*S.get("lasche_versatz", {}).get(n, (0.0, 0.0, 0.0)))
     AN = S.get("anordnung"); x0_, y0_ = S["box"][0], S["box"][1]
-    def legs_aus_polylinie(i, hori_a, hori_b):
+    def legs_aus_polylinie(i, hori_a, hori_b, vor=None, nach=None):
         """Beine (Achse, signierte Länge) aus dem Schienenzug der Anordnung (Boxkoordinaten → Welt), ohne Padstrecke bei senkrechten Klemmen (Shunt)."""
         pl_ = [(x0_ + q[0], y0_ + q[1]) for q in AN["schienen"][i]["polylinie_mm"]]
+        if vor is not None and math.dist(vor, pl_[0]) > 0.05: pl_ = [vor] + pl_          # S12g: Pad außen, Schiene läuft zuerst waagerecht durch die Wand
+        if nach is not None and math.dist(nach, pl_[-1]) > 0.05: pl_ = pl_ + [nach]
         if not hori_a: pl_ = pl_[1:]
         if not hori_b: pl_ = pl_[:-1]
         legs = []
@@ -374,12 +382,13 @@ def _schienen(ctx):
         (A, da, bolzA), (B, db, bolzB) = term_[i]
         vA = versatz.get((i, "A"), (0, 0)); vB = versatz.get((i, "B"), (0, 0)); Au = A + da * (vA[0] * t); Bu = B + db * (vB[0] * t)
         pa, Sa, ta, s0a = zug(Au, da); pb, Sb, tb, s0b = zug(Bu, db)
-        legs, p0_ = legs_aus_polylinie(i, not bolzA or abs(da[2]) < 0.5, not bolzB or abs(db[2]) < 0.5)
+        legs, p0_ = legs_aus_polylinie(i, not bolzA or abs(da[2]) < 0.5, not bolzB or abs(db[2]) < 0.5, (Sa[0], Sa[1]) if _hv_durch() and not bolzA else None, (Sb[0], Sb[1]) if _hv_durch() and not bolzB else None)
         if (p0_[0] - Sa[0]) ** 2 + (p0_[1] - Sa[1]) ** 2 > 0.05 ** 2: raise SystemExit(f"Schienenzug {i}: Start {p0_} ≠ Pad {Sa}")
         for R in (Rb, Rk):                         # Radius 4,5, wo alle Schenkel es erlauben (Mindestlängen), sonst 3
             le, lm = mins(R); ok = abs(legs[0][1]) >= le - 1e-9 and abs(legs[-1][1]) >= le - 1e-9 and all(abs(l_[1]) >= lm - 1e-9 for l_ in legs[1:-1]) if len(legs) > 1 else abs(legs[0][1]) >= le - 1e-9
             if ok: break
-        info[i] = dict(Au=Au, Bu=Bu, da=da, db=db, pa=pa, pb=pb, Sa=Sa, Sb=Sb, legs=legs, ok=ok, R=R, stufe=max(vA[1], vB[1]))
+        pe_ = a("A_e2d_kabelschuh_lasche_laenge_mm") / 2 + 1.0          # S12g: Pad reicht nur bis Palme (halbe Palmenlänge) + 1 mm über die Pad-Mitte, nicht w/2 (sonst Oberkante 237,5 über dem Wannenrand)
+        info[i] = dict(Au=Au, Bu=Bu, da=da, db=db, pa=pa, pb=pb, Sa=Sa, Sb=Sb, legs=legs, ok=ok, R=R, stufe=max(vA[1], vB[1]), e0=pe_ if _hv_durch() and not bolzA else None, e1=pe_ if _hv_durch() and not bolzB else None)
     comp = list(range(len(ver)))
     def fd_(x):
         while comp[x] != x: x = comp[x]
@@ -396,7 +405,7 @@ def _schienen(ctx):
         if (pts[-1] - V(I["Sb"][0], I["Sb"][1], zr)).Length > 1e-3: pts.append(V(I["Sb"][0], I["Sb"][1], zr))
         return dd(dd(pts) + list(reversed(I["pb"])))
 
-    def gestalt(pts):
+    def gestalt(pts, e0_=None, e1_=None):
         """Dicken-/Breitenachse und Quader je Bein. Rückgabe (U, N, M, boxen[(lo, hi)], beine)."""
         nseg = len(pts) - 1; U = [_ax(pts[j + 1] - pts[j]) for j in range(nseg)]; N = [None] * nseg; M = [None] * nseg
         for j in range(nseg):
@@ -410,7 +419,7 @@ def _schienen(ctx):
             P_, Q_ = pts[j], pts[j + 1]; u, n, m = U[j], N[j], M[j]
             def ext(k):
                 nb = j - 1 if k == 0 else j + 1
-                if nb < 0 or nb >= nseg: return w / 2
+                if nb < 0 or nb >= nseg: return (e0_ if k == 0 else e1_) or w / 2
                 return w / 2 if (U[nb] != 2 and U[j] != 2) else t / 2
             e0, e1 = ext(0), ext(1); lo = [0.0] * 3; hi = [0.0] * 3
             lo[u] = min(P_[u], Q_[u]) - (e0 if P_[u] <= Q_[u] else e1); hi[u] = max(P_[u], Q_[u]) + (e1 if P_[u] <= Q_[u] else e0)
@@ -421,7 +430,7 @@ def _schienen(ctx):
     nmax = 0
     while zr0 + (nmax + 1) * pitch + 2 * t + t / 2 <= zlim: nmax += 1
     nmax = int(os.environ.get("G5_STAFFELUNG_NMAX", nmax))      # nur für die Analyse (pm/zerlegung/schienen_staffelung.py): mehr Ebenen zulassen
-    BX = {(i, L): [([lo[0], lo[1], lo[2] - luft / 2], [hi[0], hi[1], hi[2] + luft / 2]) for lo, hi in gestalt(pfad(i, zr0 + L * pitch + info[i]["stufe"] * t))[3]]
+    BX = {(i, L): [([lo[0], lo[1], lo[2] - luft / 2], [hi[0], hi[1], hi[2] + luft / 2]) for lo, hi in gestalt(pfad(i, zr0 + L * pitch + info[i]["stufe"] * t), info[i]["e0"], info[i]["e1"])[3]]
           for i in info for L in range(nmax + 1)}
     def koll(i, li, j, lj):
         for lo1, hi1 in BX[(i, li)]:
@@ -448,10 +457,11 @@ def _schienen(ctx):
         lev = {i: 0 for i in info}
     konf0 = [(i + 1, j + 1) for (i, j) in paare if koll(i, 0, j, 0)]
     _verb(ctx)["staffelung"] = dict(konflikte_ebene0=konf0, ebenen=nmax + 1, abstand_ebenen_mm=pitch, luft_mm=luft, gefunden=gefunden, unvermeidbar=[(ver[i][0] + ">" + ver[i][1], ver[j][0] + ">" + ver[j][1]) for i, j in unver], level={i + 1: lev[i] for i in lev}, zlim=zlim)
+    print(f"STAFFELUNG zr0={zr0:.2f} pitch={pitch:.2f} zlim={zlim:.2f} nmax={nmax} box_top={S['box'][5]:.2f} dichtung={S['dichtung']} ebenen={ {i + 1: lev[i] for i in lev} } gefunden={gefunden}", flush=True)
     muttern = {}
     for i, (na, nb) in enumerate(ver):
         I = info[i]; (A, da, bolzA), (B, db, bolzB) = term_[i]; Rr = I["R"]; zr = zr0 + lev[i] * pitch + I["stufe"] * t
-        pts = pfad(i, zr); U, N, M, boxen, beine = gestalt(pts); nseg = len(pts) - 1
+        pts = pfad(i, zr); U, N, M, boxen, beine = gestalt(pts, I["e0"], I["e1"]); nseg = len(pts) - 1
         sh = quader(*boxen[0][0], *boxen[0][1])
         for lo, hi in boxen[1:]: sh = sh.fuse(quader(lo[0], lo[1], lo[2], hi[0], hi[1], hi[2]))
         sh = sh.removeSplitter()
@@ -529,7 +539,7 @@ def stromschiene(ctx, pos):
     tw, kr, sp, ku, kd = a("A_g7_durchfuehrung_mm"); w_, t_ = a(f"A_e2d_schiene_cu_{VAR}_mm")[0], a(f"A_e2d_schiene_cu_{VAR}_mm")[1]
     for s in _schienen(ctx):
         for (c_, d_, bolz) in (s["A"], s["B"]):
-            if bolz: continue
+            if bolz or _hv_durch(): continue                            # S12g: Rahmen um die Schiene entsteht in der Wand (V-003-Verfahren unten), nicht am Pad
             ay = abs(d_.y) > abs(d_.x)                                  # Wandnormale der Durchführung (HV-Eingänge kommen durch die Seitenwand y min / y max)
             lo, hi = (S_["box"][1], S_["box"][4]) if ay else (x0_, x1_)
             c1 = c_.y if ay else c_.x; aussen_min = abs(c1 - lo) < abs(c1 - hi)
