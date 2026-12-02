@@ -1,4 +1,4 @@
-| Dok.-Nr. | VER-014 | Version | 0.1 | Status | Entwurf (vorgemerkt, Start nach Vergleich VER-012/013; Streuwerte zur Freigabe beim Autor) |
+| Dok.-Nr. | VER-014 | Version | 0.1 | Status | Entwurf (vorgemerkt, Start nach Vergleich VER-012/013); Streuwerte freigegeben (Autor 2026-12-02) |
 |---|---|---|---|---|---|
 | Titel | Erwartung: Monte-Carlo-Toleranz der Luftstrecken und Abstände der Kabel (Schaltbox BT-710) | Ersteller | Claude Opus 5.5 (KI) | Prüfer | – (Autor) |
 
@@ -9,7 +9,7 @@ KI-generiert (Claude Opus 5.5, 2026-12-02). Ebene **MEE.4 / HWE.3** (Luftstrecke
 ## Frage
 Mit welcher Wahrscheinlichkeit unterschreitet ein Kabel die Luftstrecke von 10 mm + D/2 zu blanken Teilen anderen Potentials bzw. berührt einen Körper, wenn Lage und Montage streuen? Und wo gehört eine Befestigung (Schelle, Binder) hin?
 
-## Streuwerte, **Annahme Opus, Freigabe durch den Autor**
+## Streuwerte: Vorschlag Opus, **freigegeben durch den Autor 2026-12-02** („das habe ich so noch nie betrachtet. wir machen das so“)
 | Größe | Vorschlag | Begründung |
 |---|---|---|
 | Querversatz der Mittellinie, frei verlegtes Stück | normalverteilt, σ = 2 mm (±6 mm bei 3σ) | Lagestreuung bei Handmontage ohne Führung (Annahme) |
