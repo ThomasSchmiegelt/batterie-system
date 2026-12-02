@@ -1,14 +1,53 @@
 {
- "_hinweis": "KI-generiert (Claude Sonnet 5.5, 2026-12-02), Entwurf. Feste Huelsenrichtungen S12g: wie S12d (V-007 bis V-010) plus Zweig 1 und 3 als Kabel (V-011, Auftrag 2026-12-02_sonnet_s12g_laschen_durchfuehrung): +z bevorzugt, wenn die Bolzenachse waagerecht liegt (wie V-007). Ist +z nicht moeglich (z. B. senkrechter Abgriffbolzen), bleiben die freien Richtungen des Dumps (lauf_ompl.py nimmt nur Kandidaten mit u.f > 0,98, sonst alle).",
- "Schmelzsicherung.a:4": [0.0, -1.0, 0.0],
- "Abgriff_minus:6": [0.0, 1.0, 0.0],
- "Schmelzsicherung.b:5": [0.0, 0.0, 1.0],
- "HV40.plus:5": [0.0, 0.0, 1.0],
- "HV40.minus:6": [0.0, 0.0, 1.0],
- "Vorladeschuetz.b:2": [0.0, 0.0, 1.0],
- "Vorladewiderstand.a:2": [0.0, 0.0, 1.0],
- "Pyrosicherung.b:1": [0.0, 0.0, 1.0],
- "Vorladeschuetz.a:1": [0.0, 0.0, 1.0],
- "Vorladewiderstand.b:3": [0.0, 0.0, 1.0],
- "Abgriff_plus:3": [0.0, 0.0, 1.0]
+ "_hinweis": "KI-generiert (Claude Sonnet 5.5, 2026-12-02), Entwurf. Feste Huelsenrichtungen S12g: wie S12d (V-007 bis V-010) plus Zweig 1 und 3 als Kabel (V-011, Auftrag 2026-12-02_sonnet_s12g_laschen_durchfuehrung): +z bei waagerechter Bolzenachse. Abgriff_plus:3 ohne Eintrag (senkrechter Abgriffbolzen, +z nicht moeglich: erzwungene senkrechte Richtung bricht dort den Bau ab, IndexError S12g0-Vorlauf 2026-12-02).",
+ "Schmelzsicherung.a:4": [
+  0.0,
+  -1.0,
+  0.0
+ ],
+ "Abgriff_minus:6": [
+  0.0,
+  1.0,
+  0.0
+ ],
+ "Schmelzsicherung.b:5": [
+  0.0,
+  0.0,
+  1.0
+ ],
+ "HV40.plus:5": [
+  0.0,
+  0.0,
+  1.0
+ ],
+ "HV40.minus:6": [
+  0.0,
+  0.0,
+  1.0
+ ],
+ "Vorladeschuetz.b:2": [
+  0.0,
+  0.0,
+  1.0
+ ],
+ "Vorladewiderstand.a:2": [
+  0.0,
+  0.0,
+  1.0
+ ],
+ "Pyrosicherung.b:1": [
+  0.0,
+  0.0,
+  1.0
+ ],
+ "Vorladeschuetz.a:1": [
+  0.0,
+  0.0,
+  1.0
+ ],
+ "Vorladewiderstand.b:3": [
+  0.0,
+  0.0,
+  1.0
+ ]
 }

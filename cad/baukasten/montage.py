@@ -101,6 +101,10 @@ if os.environ.get("G5_KOLLISION", "1") == "1":
         if (ROOT / KALT).exists(): alt = json.load(open(ROOT / KALT, encoding="utf-8"))
         sigs = [f"{t.name}§{ZC.shape_sig(t.shape)}" for t in alle]
     bbs = [t.shape.BoundBox for t in alle]
+    _gv = {}
+    def gueltig(k):
+        if k not in _gv: _gv[k] = bool(alle[k].shape.isValid())
+        return _gv[k]
     for i in range(len(alle)):
         for j in range(i + 1, len(alle)):
             if alle[i].pos == alle[j].pos or not bbs[i].intersect(bbs[j]): continue
@@ -109,7 +113,9 @@ if os.environ.get("G5_KOLLISION", "1") == "1":
                 v = alt[ks]; n_alt += 1
             else:
                 n_neu += 1
+                if os.environ.get("G5_P1_TRACE"): print("P1PAAR", alle[i].name, alle[j].name, flush=True)      # Diagnose haengende common() (VER-015)
                 try:
+                    if os.environ.get("G5_P1_GUELTIG") == "1" and not (gueltig(i) and gueltig(j)): raise ValueError("ungueltiger Koerper")      # VER-015: common() auf ungueltigem Koerper haengt (Schrumpfschlauch Zweig 1 S12g); Paar wird als nicht berechenbar (-1) gemeldet statt zu haengen
                     v = alle[i].shape.common(alle[j].shape).Volume
                 except Exception as e:
                     v = -1

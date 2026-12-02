@@ -4,9 +4,9 @@ Gruppen = je Teilart eine STL (einzeln ein-/ausblendbar im Browser): Wanne, Deck
 KI-generiert (Claude Opus 5.5, 2026-12-01)."""
 import os, re, FreeCAD, Mesh, MeshPart
 src = os.environ.get("FCSTD", "cad/baukasten/ausgabe/pack_LFP.FCStd")
-muster = re.compile(os.environ.get("MUSTER", r"BT-71|Schaltbox|[Ss]chuetz|Pyro|Shunt|Schmelz|Vorlade|BMS|Isolation|Gassensor|HV250|HV40|Schiene|Kabel|Abgriff"))
+muster = re.compile(os.environ.get("MUSTER", r"BT-71|Schaltbox|[Ss]chuetz|Pyro|Shunt|Schmelz|Vorlade|BMS|Isolation|Gassensor|HV250|HV40|Schiene|Kabel|Abgriff|^HV_(Plus|Minus)$"))   # VER-015: Pack-Kabel HV_Plus/HV_Minus (BT-430) mit exportieren, sonst haengt Kabelschuh_*_Zelle (Label passt auf Kabel) ohne Kabel frei im Raum (Nebenbefund gruenes Teil)
 ziel = os.environ.get("ZIEL", "pm/vorentwurf/BT-710/modell"); os.makedirs(ziel, exist_ok=True)
-GRUPPEN = [("6_offen_zweige", r"OFFEN"), ("7_laschen", r"^Lasche"), ("1_wanne", r"Wanne|Gehaeuse"), ("9_deckel", r"Deckel|Dichtung"), ("3_schienen", r"Schiene"), ("4_kabel", r"Kabel|Zweig"),
+GRUPPEN = [("6_offen_zweige", r"OFFEN"), ("7_laschen", r"^Lasche"), ("1_wanne", r"Wanne|Gehaeuse"), ("9_deckel", r"Deckel|Dichtung"), ("3_schienen", r"Schiene"), ("4_kabel", r"Kabel|Zweig|^HV_(Plus|Minus)$"),
            ("5_normteile", r"Schraube|Mutter|Scheibe|Bolzen|Linsenkopf|Kabelschuh|Schrumpf"), ("2_geraete", r".")]
 doc = FreeCAD.openDocument(src); teile = {}
 for o in doc.Objects:

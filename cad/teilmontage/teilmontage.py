@@ -11,6 +11,8 @@ os.environ["G5_NUR"] = os.environ.get("TEIL_NUR", ALLE)
 print("TEILMONTAGE G5_NUR =", os.environ["G5_NUR"], "AUSGABE =", os.environ["G5_AUSGABE"], "OHNE_CACHE =", os.environ.get("TEIL_OHNE_CACHE", "0"), flush=True)
 sys.path.insert(0, str(ROOT / "cad/baukasten")); sys.path.insert(0, str(Path(__file__).resolve().parent))
 import importlib, kern as K, cache, FreeCAD, Part
+if os.environ.get("TEIL_FAULT"):                      # Diagnose haengende Boolesche Operationen: Python-Stapel alle TEIL_FAULT Sekunden in <Ausgabe>/fault.log (VER-015)
+    import faulthandler; faulthandler.dump_traceback_later(int(os.environ["TEIL_FAULT"]), repeat=True, file=open(str(ROOT / os.environ["G5_AUSGABE"] / "fault.log"), "w"))
 for m in os.environ["G5_NUR"].split(","):
     if (ROOT / "cad/baukasten/teile" / f"{m}.py").exists(): importlib.import_module(f"teile.{m}")
 cache.installieren(K, FreeCAD, Part)

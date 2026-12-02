@@ -3,7 +3,7 @@
 (MODULFOLGE: zelle, schaltbox, verbinder, elektronik, kaufteile, normteile, gehaeuse, kuehlung): die Deckelschrauben von gehaeuse.py (ctx.deckelschrauben) und die Löcher-Schrauben
 der Kühlung kommen erst danach und fehlen hier (Wunsch an Opus, siehe Rückgabe). Stückzahlen kommen aus der Geometrie (menge_quelle CAD, Stückliste übernimmt sie).
 Schraubenlage: Placement mit Ursprung in der Kopfauflage, +z vom Material weg, Schaft nach −z (wie schaltbox.py). Normmaße: A_g54_iso7380_mm, _iso4017_mm, _iso10642_mm, _mutter_mm."""
-import math
+import math, os
 import FreeCAD
 from kern import teil, p, a, Teil, quader, quader_r, zylinder, sechskant, flachkopf, setze, einbau, VAR, Part, V
 from teile.verbinder import _verb, _kabel, _schienen, _service, _zweige
@@ -107,7 +107,13 @@ def schrumpfschlauch(ctx, pos):
     for z in _zweige(ctx):
         for (nm, pal, bar), E_, d_ in ((z["lugs"][0], z["ende_a"], z["dir_a"]), (z["lugs"][1], z["ende_b"], z["dir_b"])):
             t1 = Part.makeCylinder(z["rc"] + dd, ub, E_ - d_ * ub, d_).fuse(Part.makeCylinder(z["r"] + dd, Ls - ub, E_, d_))
-            teile.append(Teil(f"Schrumpfschlauch_{z['name']}_{nm.split('.')[0]}", t1.cut(Part.makeCompound([bar, z["shape"]])).removeSplitter(), "Kunststoff"))
+            sl_ = t1.cut(bar).cut(z["shape"]) if os.environ.get("G5_SCHLAUCH_SEQ") == "1" else t1.cut(Part.makeCompound([bar, z["shape"]]))      # VER-015: Hülse und Kabel stoßen an der Ebene E_ aneinander; als ein Compound im cut() entstand ein unorientierbarer Körper (Zweig 1/3 S12g). Gleiche Geometrie, nacheinander geschnitten.
+            sl_ = sl_.removeSplitter()
+            if os.environ.get("G5_SCHLAUCH_SEQ") == "1" and not sl_.isValid():      # VER-015: Reparatur mit Toleranz 1e-4 mm, nur wenn danach gültig und Volumen unverändert
+                t_ = sl_.copy(); v0_ = sl_.Volume; t_.fix(1e-4, 1e-4, 1e-4)
+                if t_.isValid() and abs(t_.Volume - v0_) < 0.01 * v0_: sl_ = t_
+                else: print(f"SCHLAUCH ungueltig, nicht reparierbar: {z['name']} {nm} (Volumen {v0_:.1f})", flush=True)
+            teile.append(Teil(f"Schrumpfschlauch_{z['name']}_{nm.split('.')[0]}", sl_, "Kunststoff"))
     return teile
 
 
