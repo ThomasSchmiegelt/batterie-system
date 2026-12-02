@@ -19,6 +19,26 @@ for n, bt, name, zeit in SZ:
     ra = re.search(r"## Anforderungen an mich \(Lastenheft\)\n(.*?)\n\n", k, re.S)
     if ra: o += ["", "Anforderungen:", "", ra.group(1)]
     o.append("")
+# --- Kapitel Schaltbox BT-710 (Schleife 2, Auftrag auftraege/2026-12-02_sonnet_video_schaltbox.md): Zitate des Autors wörtlich aus pm/vorentwurf/BT-710/VORGABEN.md ---
+vg = open(f"{R}/pm/vorentwurf/BT-710/VORGABEN.md").read()
+def zit(nr):
+    m = re.search(r"\| " + nr + r" \|[^|]*\|[^|]*\| („[^|]*?“|[^|]*?) \|", vg); return m.group(1).strip() if m else "(Zitat nicht gefunden)"
+o += ["## Kapitel Schaltbox BT-710 (Szene 7a, nach Szene 7; ca. 45 s)", "",
+      "Bild: Die Stände der Schaltbox S5, S10, S11, S12c und S12d gehen ineinander über (Rundflug). Danach zeigt das Video vier Skizzen des Autors, jeweils gefolgt vom Modell aus derselben Kamera: zuerst der alte Stand, dann S12d. Zum Schluss fährt die Kamera auf die roten, offenen Zweige 5 und 6 am Stecker HV40. Im Bild steht nur der Name.", "",
+      "**Was der Autor vorgab (wörtlich aus `pm/vorentwurf/BT-710/VORGABEN.md`, Skizzen in `pm/vorentwurf/BT-710/skizzen/`)**", "",
+      f"- V-002 (Skizze 2026-12-01_14-02-33, Stand S5): {zit('V-002')}",
+      f"- V-004 (Skizze 2026-12-01_14-14-58, Stand S10): {zit('V-004')}",
+      f"- V-008 (Skizze 2026-12-02_10-15-26, Stand S12c): {zit('V-008')}",
+      f"- V-009 (Skizze 2026-12-02_10-16-00, Stand S12c): {zit('V-009')}",
+      f"- V-005 (Chat 2026-12-02): {zit('V-005')}",
+      f"- V-010 (Chat 2026-12-02): {zit('V-010')}", "",
+      "**Was die KI daraus gemacht hat (Quelle `cad/teilmontage/VER-011_ERGEBNIS.md`, Lauf 2, Abschnitte L2.1 bis L2.7)**", "",
+      "- Die KI deutete V-002 so, dass die Kabel den Kabelschuh waagerecht zur Seite verlassen, V-004 so, dass der Biegeradius auch hinter der Hülse gelten muss, V-008 und V-009 so, dass Zweig 5 senkrecht, waagerecht auf Höhe von rund 200 mm und wieder senkrecht verläuft (Deutung Opus, Spalte „Deutung“ in VORGABEN.md).",
+      "- Ergebnis Stand S12d: Zweige 2 und 4 sind geroutet, die Zweige 5 und 6 sind offen. Grund laut VER-011 L2.2: Die HV40-Bolzen liegen unmittelbar vor dem Gerät Hauptschuetz_plus, zwischen Wanneninnenfläche und Gerät bleiben 6,8 mm; ein Kabelschuh mit Hülse nach oben schneidet das Gerät. Das Urteil für Lauf 2 lautet FAIL (VER-011 L2.1).",
+      "- Weitere benannte Fehler: Kollisionspaare mit Kabelkörper 19 → 11 → 8 (S12b → S12c → S12d), P1i-Treffer 9 → 7 (VER-011 L2.3).",
+      "- Die Kabelebene liegt nicht bei 200 mm, sondern bei etwa 221 bis 222 mm (VER-011 L2.5 Nr. 3). Der Biegeradius von 5 × D wird bei Zweig 4 mit 3 × D unterschritten, weil V-005 den Radius vorläufig nachrangig stellt (VER-011, Abschnitt L2.3).", "",
+      "**Offene Lagefrage (endet das Kapitel bewusst so):** Wie sollen die HV40-Anschlüsse von Zweig 5 und 6 liegen: Hauptschuetz_plus nach +x rücken, die Brückenhöhe des Kabelschuhs am HV40 erhöhen oder die HV40-Bolzen höher setzen? Die KI hat keinen dieser Auswege umgesetzt (VER-011 L2.2 und L2.7 Nr. 1). Die Entscheidung liegt bei Opus und dem Autor.", "",
+      "Darstellung (Entscheidung der KI, keine Auslegung): Wanne und Deckel sind durchsichtig, die roten Körper sind die offenen Zweige (Datei `6_offen_zweige.stl`), Kabel grün, Schienen orange. Der Renderer ist Blender Workbench, nicht EEVEE wie in den Szenen 1 bis 8, daher ein anderer Bildstil.", ""]
 o += ["## Gestaltungsentscheidungen der KI (Darstellung, keine Auslegung)", "", "- Obere Pad-Lage (BT-230 oben) erscheint erst mit der Struktur (Szene 5) und hebt in Szene 6 ab, sonst verdeckt sie den Zellblock.", "- Obere Kühlplattenhälfte (BT-610 oben) und Schaltboxdeckel (BT-710 eloxiert) erscheinen erst in der Explosion.", "- Stahl-Befestigungsmaterial BT-590 ist ausgeblendet (verdeckt Innenteile).", "- Szene 1 beginnt mit einer einzelnen Zelle (aus dem gemeinsamen BT-100-Netz abgetrennt: erste Zelle in x, erste von zwei in y), danach erscheint der Rest.", "- Ergebnisbilder (Kühlung V4p, Crash X3) werden nicht eingeblendet; die Ergebnisse stehen in den Berichten der Akten (sim/kuehlung/k3_gesamt, sim/mechanik/x3_crash_g5).", "",
      "---", "KI-generiert (Claude Sonnet). Entwurf, nicht freigegeben. Bildtext im Video nur: Thomas Schmiegelt."]
 open(f"{R}/video/begleittext.md", "w").write("\n".join(o) + "\n"); print("begleittext.md", len(o), "Zeilen")

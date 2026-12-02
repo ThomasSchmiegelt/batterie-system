@@ -1,8 +1,8 @@
-| Dok.-Nr. | BAT-DOC-13-T | Version | 0.1 | Status | freigegeben (Autor 2026-11-23) |
+| Dok.-Nr. | BAT-DOC-13-T | Version | 0.1 | Status | Entwurf |
 |---|---|---|---|---|---|
 | Titel | Abschlussvideo: Begleittext (DE) | Ersteller | Claude Sonnet (KI) | Prüfer | – |
 
-> **KI-generiert.** Erzeugt von `video/begleittext.py` aus `python3 pm/pm.py kontext <BT>` (Stand 2026-11-23). Im Video steht nur der Name; dieser Text begleitet es. Entwurf, nicht freigegeben.
+> **KI-generiert.** Erzeugt von `video/begleittext.py` aus `python3 pm/pm.py kontext <BT>` (Stand 2026-12-02). Im Video steht nur der Name; dieser Text begleitet es. Entwurf, nicht freigegeben.
 
 ## Szene 1: BT-100 Zelle (1 bis 12 s)
 
@@ -24,7 +24,7 @@ Entscheidungen, die die Form bestimmen (Quelle: Akten `pm/entscheidungen/`):
 Anforderungen:
 
 | REQ-P06 | Zellchemie | zwei Varianten gleicher Spezifikation (Autor 2026-11-16): LFP-Blade prismatisch (ENT-005) und NMC811-Rundzelle 4680 (ENT-007…011); Baum ENT-012 | Autor | Muss | entschieden |
-| REQ-P10 | Lebensdauer (Zyklen, Jahre, Restkapazität) | offen | Autor | Soll | offen |
+| REQ-P10 | Lebensdauer (Zyklen, Jahre, Restkapazität) | SOH ≥ 70 % nach 200.000 km (Autor, Freigaberunde 2026-11-23) | Autor | Soll | festgelegt |
 | REQ-P11 | Sicherheit: keine Ausbreitung des thermischen Durchgehens bzw. Warnzeit nach Norm | nach Norm (BAT-DOC-07) | Norm | Muss | offen |
 
 ## Szene 2: BT-200 Zellstack (12 bis 24 s)
@@ -35,11 +35,12 @@ Entscheidungen, die die Form bestimmen (Quelle: Akten `pm/entscheidungen/`):
 
 - **ENT-012** Bauteilbaum für zwei Varianten. Merkmal: - = None ; Anforderungen: REQ-P06, REQ-P11; Belege: B-BAT-009
 - **ENT-148** Verschaltung LFP Schleife 2 Reihen: Plus und Minus hinten, Mitte vorn. Merkmal: verschaltung = schleife_2reihen ; Anforderungen: REQ-P02; Belege: B-BAT-024
+- **ENT-160** Zellzahl LFP 250. Merkmal: zellen_anzahl = 250.0 "-"; Anforderungen: REQ-P02, REQ-P03; Belege: ENT-006, cad/baukasten/ausgabe/ergebnis_LFP.json (Annahme A_zellzahl_LFP in cad/baukasten/annahmen.json)
 
 Anforderungen:
 
 | REQ-P02 | nutzbarer Energieinhalt | aus Reichweite 400 km (Vorgabe Autor 2026-11-16) × Verbrauch (Annahme), Vergleich sim/chemie/vergleich_lfp_nmc | Autor | Muss | Reichweite: Vorgabe Autor |
-| REQ-P03 | Systemspannung (Nenn, min, max) | 800 V nominal (ENT-006, Autor 2026-11-16); min/max folgen aus Zellfenster | Autor | Muss | teilweise |
+| REQ-P03 | Systemspannung (Nenn, min, max) | 800 V nominal (ENT-006, Autor 2026-11-16); U_nenn 720–880 V, U_min und U_max ausweisen (Autor, Freigaberunde 2026-11-23) | Autor | Muss | festgelegt |
 
 ## Szene 3: BT-300 Regelung (BMS) (24 bis 34 s)
 
@@ -52,7 +53,7 @@ Entscheidungen, die die Form bestimmen (Quelle: Akten `pm/entscheidungen/`):
 Anforderungen:
 
 | REQ-P11 | Sicherheit: keine Ausbreitung des thermischen Durchgehens bzw. Warnzeit nach Norm | nach Norm (BAT-DOC-07) | Norm | Muss | offen |
-| REQ-P15 | Messung und BMS: Zellspannung, Temperatur, Isolationswächter | Umfang offen | Autor | Muss | offen |
+| REQ-P15 | Messung und BMS: Zellspannung, Temperatur, Isolationswächter | Messumfang: Zellspannung je Reihe, Temperaturfühler, Isolationswächter (Stücklistenposition) (Autor, Freigaberunde 2026-11-23) | Autor | Muss | festgelegt |
 
 ## Szene 4: BT-400 Verkabelung (34 bis 44 s)
 
@@ -64,8 +65,8 @@ Entscheidungen, die die Form bestimmen (Quelle: Akten `pm/entscheidungen/`):
 
 Anforderungen:
 
-| REQ-P04 | Dauer- und Spitzenleistung Entladen | offen (kW, s) | Autor | Muss | offen |
-| REQ-P13 | Schutzart, Isolation, Berührschutz | nach Norm | Norm | Muss | offen |
+| REQ-P04 | Dauer- und Spitzenleistung Entladen | P_spitze 10 s nach Startwert, P_dauer ≥ 60 kW (Autor, Freigaberunde 2026-11-23) | Autor | Muss | festgelegt |
+| REQ-P13 | Schutzart, Isolation, Berührschutz | IP67, R_iso ≥ 100 Ω/V (UN R100) (Autor, Freigaberunde 2026-11-23) | Norm | Muss | festgelegt |
 
 ## Szene 5: BT-500 Struktur (44 bis 58 s)
 
@@ -77,9 +78,9 @@ Entscheidungen, die die Form bestimmen (Quelle: Akten `pm/entscheidungen/`):
 
 Anforderungen:
 
-| REQ-P07 | Bauraum (L × B × H) und Masse | L = 1950 mm (ENT-013, Autor 2026-11-17); B = 1430 mm (ENT-030, Autor 2026-11-17); H 130 mm Annahme; Masse offen (30 % Gesamtmasse als Annahme) | Autor | Muss | teilweise |
-| REQ-P13 | Schutzart, Isolation, Berührschutz | nach Norm | Norm | Muss | offen |
-| REQ-P14 | Mechanik: Stoß, Schwingung, Crash | nach Norm | Norm | Muss | offen |
+| REQ-P07 | Bauraum (L × B × H) und Masse | L ≤ 2400 mm; B = 1430 mm (ENT-030, Autor 2026-11-17); H ≤ 130 mm im Zellbereich, Dom Schaltbox ≤ 250 mm; Masse LFP ≤ 600 kg, NMC ≤ 450 kg (Zellanteil ≥ 77 % bzw. ≥ 68 %, über Richtwert W51 70/65 %; Autor 2026-11-24, AEN-022); Fernziel 528/370 kg nur mit Cell-to-Pack (OPT-012) (Autor, Freigaberunde 2026-11-23) | Autor | Muss | festgelegt |
+| REQ-P13 | Schutzart, Isolation, Berührschutz | IP67, R_iso ≥ 100 Ω/V (UN R100) (Autor, Freigaberunde 2026-11-23) | Norm | Muss | festgelegt |
+| REQ-P14 | Mechanik: Stoß, Schwingung, Crash | Zellverschiebung ≤ 0,5 mm bei Pfahl 5 kJ und Quetschung nach R100 (100–105 kN) (Autor, Freigaberunde 2026-11-23) | Norm | Muss | festgelegt |
 
 ## Szene 6: BT-600 Kühlung (58 bis 72 s)
 
@@ -93,9 +94,9 @@ Entscheidungen, die die Form bestimmen (Quelle: Akten `pm/entscheidungen/`):
 Anforderungen:
 
 | REQ-P05 | Schnellladen 10 → 80 % | LFP 20 min, NMC-4680 30 min (Autor 2026-11-17 „30 minuten“, nach K1b; Variantenunterschied) | Autor | Muss | festgelegt |
-| REQ-P08 | Umgebungstemperatur Betrieb und Laden | offen (°C) | Autor / Norm | Muss | offen |
-| REQ-P09 | max. Zelltemperatur und Spreizung | T_max ≤ 45 °C, Spreizung in der Zelle ≤ 5 K (Autor 2026-11-17) | Autor | Muss | festgelegt |
-| REQ-P12 | Kühlmittel und Anschlüsse | Vorschlag Wasser-Glykol | Autor | Soll | offen |
+| REQ-P08 | Umgebungstemperatur Betrieb und Laden | Betrieb −20 … +45 °C, Laden 0 … +45 °C (Vorheizen unter 0 °C) (Autor, Freigaberunde 2026-11-23) | Autor / Norm | Muss | festgelegt |
+| REQ-P09 | max. Zelltemperatur und Spreizung | T_max ≤ 45 °C, Spreizung ΔT ≤ 5 K zwischen den Zellen (Autor, Freigaberunde 2026-11-23); Nachweis neu auswerten (Schleife 2) | Autor | Muss | festgelegt |
+| REQ-P12 | Kühlmittel und Anschlüsse | Wasser-Glykol, Δp je Platte ≤ 0,5 bar, Verteilung ±10 % (Autor, Freigaberunde 2026-11-23) | Autor | Soll | festgelegt |
 
 ## Szene 7: BT-700 Zusatzkomponenten (72 bis 82 s)
 
@@ -108,8 +109,8 @@ Entscheidungen, die die Form bestimmen (Quelle: Akten `pm/entscheidungen/`):
 Anforderungen:
 
 | REQ-P11 | Sicherheit: keine Ausbreitung des thermischen Durchgehens bzw. Warnzeit nach Norm | nach Norm (BAT-DOC-07) | Norm | Muss | offen |
-| REQ-P13 | Schutzart, Isolation, Berührschutz | nach Norm | Norm | Muss | offen |
-| REQ-P15 | Messung und BMS: Zellspannung, Temperatur, Isolationswächter | Umfang offen | Autor | Muss | offen |
+| REQ-P13 | Schutzart, Isolation, Berührschutz | IP67, R_iso ≥ 100 Ω/V (UN R100) (Autor, Freigaberunde 2026-11-23) | Norm | Muss | festgelegt |
+| REQ-P15 | Messung und BMS: Zellspannung, Temperatur, Isolationswächter | Messumfang: Zellspannung je Reihe, Temperaturfühler, Isolationswächter (Stücklistenposition) (Autor, Freigaberunde 2026-11-23) | Autor | Muss | festgelegt |
 
 ## Szene 8: BT-000 Gesamtsystem (82 bis 110 s)
 
@@ -226,13 +227,90 @@ Entscheidungen, die die Form bestimmen (Quelle: Akten `pm/entscheidungen/`):
 - **ENT-157** Kühlmodul hinten am Pack. Merkmal: einbauort = hinten_am_pack ; Anforderungen: REQ-P05, REQ-P09; Belege: B-BAT-034
 - **ENT-158** Kühlplatte optimieren: zwei parallele Mäander. Merkmal: kanalfuehrung = gruppiert_k2 ; Anforderungen: REQ-P05, REQ-P09; Belege: B-BAT-038, B-BAT-040, B-BAT-043, sim/kuehlung/k5_parallel/ergebnis_verteiler.json, sim/kuehlung/k3_gesamt/elmer_LFP_P0_V4/ergebnis.json
 - **ENT-159** Kühlplatte: Verteilerrohr außen Ø 25 mm für zwei parallele Mäander. Merkmal: verteilerrohr_d_mm = 25.0 mm; Anforderungen: REQ-P09, REQ-P12; Belege: B-BAT-043, sim/kuehlung/k5_parallel/ergebnis_verteiler.json
+- **ENT-160** Zellzahl LFP 250. Merkmal: zellen_anzahl = 250.0 "-"; Anforderungen: REQ-P02, REQ-P03; Belege: ENT-006, cad/baukasten/ausgabe/ergebnis_LFP.json (Annahme A_zellzahl_LFP in cad/baukasten/annahmen.json)
+- **ENT-163** CMU-Platine Lagen 4. Merkmal: lagen = 4.0 -; Anforderungen: REQ-P15, REQ-P17; Belege: B-BAT-050, sim/elektrik/e3_platine/ERWARTUNG.md
+- **ENT-164** CMU-Platine Dicke 1,6 mm. Merkmal: dicke_mm = 1.6 mm; Anforderungen: REQ-P15; Belege: B-BAT-050, sim/elektrik/e3_platine/ERWARTUNG.md
+- **ENT-165** CMU-Platine Kupfer außen 70 µm. Merkmal: kupfer_um = 70.0 um; Anforderungen: REQ-P15; Belege: B-BAT-050, sim/elektrik/e3_platine/ERWARTUNG.md
+- **ENT-166** CMU-Platine Länge 120 mm. Merkmal: laenge_mm = 120.0 mm; Anforderungen: REQ-P15; Belege: B-BAT-050, sim/elektrik/e3_platine/ERWARTUNG.md
+- **ENT-167** CMU-Platine Breite 60 mm. Merkmal: breite_mm = 60.0 mm; Anforderungen: REQ-P15; Belege: B-BAT-050, sim/elektrik/e3_platine/ERWARTUNG.md
+- **ENT-168** CMU-Platine Abstand innerhalb einer CMU 0,2 mm. Merkmal: kriechstrecke_mm = 0.2 mm; Anforderungen: REQ-P17, REQ-P19; Belege: B-BAT-050, sim/elektrik/e3_platine/ERWARTUNG.md
+- **ENT-169** Mess-IC 18 Kanäle. Merkmal: kanaele = 18.0 -; Anforderungen: REQ-P15, REQ-P18; Belege: B-BAT-050, sim/elektrik/e3_platine/ERWARTUNG.md
+- **ENT-170** Mess-IC ASIL D. Merkmal: asil = "D" -; Anforderungen: REQ-P18; Belege: B-BAT-050, sim/elektrik/e3_platine/ERWARTUNG.md
+- **ENT-171** Ausgleichswiderstand LFP 23,5 Ohm. Merkmal: widerstand_Ohm = 23.5 Ohm; Anforderungen: REQ-P15; Belege: B-BAT-050, sim/elektrik/e3_platine/ERWARTUNG.md
+- **ENT-173** Ausgleichsschalter N-MOSFET Logikpegel. Merkmal: schalter = "N-MOSFET Logikpegel, R_DS,on <= 0,5 Ohm, AEC-Q101" -; Anforderungen: REQ-P15; Belege: B-BAT-050, sim/elektrik/e3_platine/ERWARTUNG.md
+- **ENT-174** Daisy-Chain Prüfspannung 1,5 kV. Merkmal: pruefspannung_V = 1500.0 V; Anforderungen: REQ-P17, REQ-P19; Belege: B-BAT-050, sim/elektrik/e3_platine/ERWARTUNG.md
+- **ENT-175** Sekundärschutz Schwelle je Zelle LFP 3,75 V. Merkmal: schwelle_V = 3.75 V; Anforderungen: REQ-P18; Belege: B-BAT-050, B-BAT-055, sim/elektrik/e3_platine/ERWARTUNG.md
+- **ENT-177** Sekundärschutz Verzögerung 1000 ms. Merkmal: verzoegerung_ms = 1000.0 ms; Anforderungen: REQ-P18; Belege: B-BAT-050, sim/elektrik/e3_platine/ERWARTUNG.md
+- **ENT-178** BMS-Platine Kriechstrecke HV/NV 10 mm. Merkmal: kriechstrecke_hv_nv_mm = 10.0 mm; Anforderungen: REQ-P17, REQ-P19; Belege: B-BAT-050, sim/elektrik/e3_platine/ERWARTUNG.md
+- **ENT-179** Vorladung Pulsenergie 450 J. Merkmal: pulsenergie_J = 450.0 J; Anforderungen: REQ-P13; Belege: B-BAT-050, sim/elektrik/e3_platine/ERWARTUNG.md
+- **ENT-180** Vorladung Schalter Vorladeschütz. Merkmal: schalter = "Vorladeschütz + Widerstand" -; Anforderungen: REQ-P13; Belege: B-BAT-050, sim/elektrik/e3_platine/ERWARTUNG.md
+- **ENT-181** Messfilter Widerstand 100 Ohm. Merkmal: filter_R_Ohm = 100.0 Ohm; Anforderungen: REQ-P17; Belege: B-BAT-050, sim/elektrik/e3_platine/ERWARTUNG.md
+- **ENT-182** Messfilter Kondensator 100 nF. Merkmal: filter_C_nF = 100.0 nF; Anforderungen: REQ-P17; Belege: B-BAT-050, sim/elektrik/e3_platine/ERWARTUNG.md
+- **ENT-183** CMU-Platine Kriechstrecke Daisy-Chain-Ausgang 2,5 mm. Merkmal: kriechstrecke_daisy_mm = 2.5 mm; Anforderungen: REQ-P17, REQ-P19; Belege: B-BAT-050, sim/elektrik/e3_platine/ERWARTUNG.md
+- **ENT-184** CMU-Platine Wärmeabfuhr: Wärmeleitpad zur Kühlplatte. Merkmal: waermeabfuhr = waermeleitpad_kuehlplatte "-"; Anforderungen: REQ-P15, REQ-P20, REQ-D15; Belege: B-BAT-051, pm/kreativ/KR1/ERGEBNIS.md, pm/kreativ/KR1/rang.json, sim/elektrik/e3_platine/ergebnis_waerme.json
+- **ENT-185** Wärmeleitpad CMU 1,0 mm. Merkmal: pad_dicke_mm = 1.0 "mm"; Anforderungen: REQ-P20, REQ-P15; Belege: sim/elektrik/e3b_platine_waerme/ergebnis.json, sim/elektrik/e3b_platine_waerme/ERWARTUNG.md, ENT-184
+- **ENT-186** Wärmeleitpad CMU λ 3 W/mK. Merkmal: pad_lambda_W_mK = 3.0 "W/mK"; Anforderungen: REQ-P20, REQ-P15; Belege: sim/elektrik/e3b_platine_waerme/ergebnis.json, sim/elektrik/e3b_platine_waerme/ERWARTUNG.md, ENT-184
+- **ENT-187** Thermische Vias 8 je Widerstandspaar. Merkmal: vias_je_widerstandspaar = 8.0 "-"; Anforderungen: REQ-P20, REQ-P15; Belege: sim/elektrik/e3b_platine_waerme/ergebnis.json, sim/elektrik/e3b_platine_waerme/ERWARTUNG.md, ENT-184
+- **ENT-188** BMS-Platine BT-311 Länge 160 mm. Merkmal: laenge_mm = 160.0 mm; Anforderungen: REQ-P15, REQ-P19; Belege: sim/elektrik/e3c_bms_platine/ERWARTUNG.md
+- **ENT-189** BMS-Platine BT-311 Breite 100 mm. Merkmal: breite_mm = 100.0 mm; Anforderungen: REQ-P15, REQ-P19; Belege: sim/elektrik/e3c_bms_platine/ERWARTUNG.md
+- **ENT-190** BMS-Platine BT-311 vier Lagen. Merkmal: lagen = 4.0 "-"; Anforderungen: REQ-P15, REQ-P19; Belege: sim/elektrik/e3c_bms_platine/ERWARTUNG.md
+- **ENT-191** BMS-Platine Kriechstrecke HV/NV 10 mm. Merkmal: kriechstrecke_hv_nv_mm = 10.0 mm; Anforderungen: REQ-P17, REQ-P18, REQ-P19; Belege: sim/elektrik/e3c_bms_platine/ERWARTUNG.md
+- **ENT-192** Ausgleichsschalter Doppel-N-FET SOT-363, zwei Schalter in Reihe. Merkmal: schalter = "Doppel-N-FET SOT-363, zwei Schalter in Reihe, getrennte Gates, R_DS,on je FET <= 0,5 Ohm, AEC-Q101" -; Anforderungen: REQ-P15, REQ-P18; Belege: B-BAT-055, sim/elektrik/e3d_fmeda/ERGEBNIS.md, sim/elektrik/e3_platine/ERWARTUNG.md Nachtrag 7
+- **ENT-193** Sekundärschutz 3 x 6-Zellen-Überspannungsschutz TSSOP-16, Messung je Zelle. Merkmal: bauform = "3 x generischer 6-Zellen-Überspannungsschutz, TSSOP-16, je 7 Messeingänge, Ausgänge wired-OR auf ABSCHALT" -; Anforderungen: REQ-P18; Belege: B-BAT-055, sim/elektrik/e3d_fmeda/ERGEBNIS.md, sim/elektrik/e3_platine/ERWARTUNG.md Nachtrag 7
+- **ENT-194** Servicedeckel LFP: lichte Höhe Kopf M8 + 3 mm. Merkmal: lichte_hoehe_zugabe_mm = 3.0 "mm"; Anforderungen: REQ-P13; Belege: sim/elektrik/e3c_bms_platine/ERWARTUNG.md, sim/elektrik/e3c_bms_platine/ERGEBNIS.md
+- **ENT-195** BMS-Platine Luftstrecke HV/NV 8 mm. Merkmal: luftstrecke_hv_nv_mm = 8.0 "mm"; Anforderungen: REQ-P19; Belege: sim/elektrik/e3c_bms_platine/ERWARTUNG.md, sim/elektrik/e3c_bms_platine/ERGEBNIS.md
+- **ENT-196** BMS-Platine Abstand NV-Bereich 0,15 mm. Merkmal: abstand_nv_mm = 0.15 "mm"; Anforderungen: REQ-P19; Belege: sim/elektrik/e3c_bms_platine/ERWARTUNG.md, sim/elektrik/e3c_bms_platine/ERGEBNIS.md
+- **ENT-197** BMS-Platine drei Schützkanäle. Merkmal: schuetzkanaele = 3.0 "-"; Anforderungen: REQ-P18; Belege: sim/elektrik/e3c_bms_platine/ERWARTUNG.md, sim/elektrik/e3c_bms_platine/ERGEBNIS.md
+- **ENT-198** Schützansteuerung Haltestrom 0,45 A. Merkmal: haltestrom_A = 0.45 "A"; Anforderungen: REQ-P18; Belege: sim/elektrik/e3c_bms_platine/ERWARTUNG.md, sim/elektrik/e3c_bms_platine/ergebnis_schuetz.json
+- **ENT-199** Schützansteuerung Löschung Zener 36 V. Merkmal: loeschung = "Zener 36 V (Löschpfad Diode + Zener nach GND)" "-"; Anforderungen: REQ-P18; Belege: sim/elektrik/e3c_bms_platine/ERWARTUNG.md, sim/elektrik/e3c_bms_platine/ergebnis_schuetz.json
+- **ENT-200** SV1b Steckfreigang Hauptschütze Spulenstecker. Merkmal: steckfreigang_mm = "Steckerlänge + Steckweg 8 + Greifraum 25; quer je 10" "mm"; Anforderungen: REQ-P13, REQ-P14; Belege: sim/mechanik/sv1_stecker_verschraubung/ERWARTUNG.md (ERW-SV1 N2), cad/pack/entwurf/annahmen_sv1.json, sim/mechanik/sv1_stecker_verschraubung/ERGEBNIS.md
+- **ENT-201** SV1b Steckfreigang Service-Trennstecker. Merkmal: steckfreigang_mm = "Steckerhöhe + Steckweg 10 + Greifraum 25; quer je 10; Handraum Ø 75" "mm"; Anforderungen: REQ-P13, REQ-P07; Belege: sim/mechanik/sv1_stecker_verschraubung/ERWARTUNG.md (ERW-SV1 N2), cad/pack/entwurf/annahmen_sv1.json, sim/mechanik/sv1_stecker_verschraubung/ERGEBNIS.md
+- **ENT-202** SV1b Steckfreigang HV-Steckverbinder. Merkmal: steckfreigang_mm = "HV 250 A: Steckweg 30 + Länge 40 + Greifraum 25 (gesamt 95), quer je 10; HV 40 A: Steckerhöhe + Kappe 10 + Greifraum 25, quer je 10; Handraum Ø 75" "mm"; Anforderungen: REQ-P13, REQ-P07; Belege: sim/mechanik/sv1_stecker_verschraubung/ERWARTUNG.md (ERW-SV1 N2), cad/pack/entwurf/annahmen_sv1.json, sim/mechanik/sv1_stecker_verschraubung/ERGEBNIS.md
+- **ENT-203** SV1b Steckfreigang NV-Steckverbinder. Merkmal: steckfreigang_mm = "Steckerhöhe + Kappe 10 + Greifraum 25; quer je 10; Handraum Ø 75" "mm"; Anforderungen: REQ-P13, REQ-P07; Belege: sim/mechanik/sv1_stecker_verschraubung/ERWARTUNG.md (ERW-SV1 N2), cad/pack/entwurf/annahmen_sv1.json, sim/mechanik/sv1_stecker_verschraubung/ERGEBNIS.md
+- **ENT-204** SV1b Steckfreigang Messleitungen. Merkmal: steckfreigang_mm = "Steckerlänge + Steckweg 8 + Greifraum 25; quer je 10 (parallel zur Platine, ±y)" "mm"; Anforderungen: REQ-P13, REQ-P14; Belege: sim/mechanik/sv1_stecker_verschraubung/ERWARTUNG.md (ERW-SV1 N2), cad/pack/entwurf/annahmen_sv1.json, sim/mechanik/sv1_stecker_verschraubung/ERGEBNIS.md
+- **ENT-205** SV1b Steckfreigang BMS-Stecker. Merkmal: steckfreigang_mm = "Steckerlänge 12 + Steckweg 8 + Greifraum 25; quer je 10 (parallel zur Platine, zum nächsten Platinenrand)" "mm"; Anforderungen: REQ-P13, REQ-P14; Belege: sim/mechanik/sv1_stecker_verschraubung/ERWARTUNG.md (ERW-SV1 N2), cad/pack/entwurf/annahmen_sv1.json, sim/mechanik/sv1_stecker_verschraubung/ERGEBNIS.md
+- **ENT-206** SV1b Befestigung BMS-Platine. Merkmal: befestigung = "6 × M3 (ISO 14580, A2) mit Abstandsbolzen 8 mm auf den Boden der Schaltbox" "-"; Anforderungen: REQ-P14, REQ-P20; Belege: sim/mechanik/sv1_stecker_verschraubung/ERWARTUNG.md (ERW-SV1 N2), cad/pack/entwurf/annahmen_sv1.json, sim/mechanik/sv1_stecker_verschraubung/ERGEBNIS.md
+- **ENT-207** SV1b Bohrungsdurchmesser BMS-Platine. Merkmal: bohrung_d_mm = 3.2 "mm"; Anforderungen: REQ-P14, REQ-P20; Belege: sim/mechanik/sv1_stecker_verschraubung/ERWARTUNG.md (ERW-SV1 N2), cad/pack/entwurf/annahmen_sv1.json, sim/mechanik/sv1_stecker_verschraubung/ERGEBNIS.md
+- **ENT-208** SV1b Bohrungsanzahl BMS-Platine. Merkmal: bohrung_anzahl = 6.0 "-"; Anforderungen: REQ-P14, REQ-P20; Belege: sim/mechanik/sv1_stecker_verschraubung/ERWARTUNG.md (ERW-SV1 N2), cad/pack/entwurf/annahmen_sv1.json, sim/mechanik/sv1_stecker_verschraubung/ERGEBNIS.md
+- **ENT-209** SV1b Befestigung CMU-Platine. Merkmal: befestigung = "4 × M3 (ISO 14580, A2) mit Abstandsbolzen 6 mm in den Rahmen, Ecken (2,8|2,8)" "-"; Anforderungen: REQ-P14, REQ-P20; Belege: sim/mechanik/sv1_stecker_verschraubung/ERWARTUNG.md (ERW-SV1 N2), cad/pack/entwurf/annahmen_sv1.json, sim/mechanik/sv1_stecker_verschraubung/ERGEBNIS.md, sim/mechanik/sv1_stecker_verschraubung/ERWARTUNG.md (Nachtrag 3), sim/mechanik/sv1_stecker_verschraubung/frei_pruefung.txt
+- **ENT-210** SV1b Bohrungsdurchmesser CMU-Platine. Merkmal: bohrung_d_mm = 3.2 "mm"; Anforderungen: REQ-P14, REQ-P20; Belege: sim/mechanik/sv1_stecker_verschraubung/ERWARTUNG.md (ERW-SV1 N2), cad/pack/entwurf/annahmen_sv1.json, sim/mechanik/sv1_stecker_verschraubung/ERGEBNIS.md, sim/mechanik/sv1_stecker_verschraubung/ERWARTUNG.md (Nachtrag 3), sim/mechanik/sv1_stecker_verschraubung/frei_pruefung.txt
+- **ENT-211** SV1b Bohrungsanzahl CMU-Platine. Merkmal: bohrung_anzahl = 4.0 "-"; Anforderungen: REQ-P14, REQ-P20; Belege: sim/mechanik/sv1_stecker_verschraubung/ERWARTUNG.md (ERW-SV1 N2), cad/pack/entwurf/annahmen_sv1.json, sim/mechanik/sv1_stecker_verschraubung/ERGEBNIS.md, sim/mechanik/sv1_stecker_verschraubung/ERWARTUNG.md (Nachtrag 3), sim/mechanik/sv1_stecker_verschraubung/frei_pruefung.txt
+- **ENT-212** Stromschiene Schaltbox Stanz-Biegeteil Biegeradius 1,5 x Dicke. Merkmal: bauform = "Stanz-Biegeteil Cu, Innenbiegeradius 1,5 x Dicke (3 mm -> 4,5 mm), abwickelbar; am gemeinsamen Bolzen gestapelt (Versatz = Dicke), eine Mutter je Bolzen" "mm"; Anforderungen: REQ-P13; Belege: VER-005, B-BAT-061
+- **ENT-213** Schaltbox-Wanne Druckguss Entformung Innenradius. Merkmal: fertigung = "Druckguss AlSi, Entformungsschräge 1° an Seitenwänden innen und außen, Innenkantenradius 1 mm, Wanddurchführungen nach dem Guss gefräst (keine Schieber)" ""; Anforderungen: REQ-P13; Belege: VER-005, B-BAT-061
+- **ENT-214** Dichtung Schaltbox Flachdichtung Eckradius. Merkmal: bauform = "Schaltbox: Flachdichtung EPDM 3 x 3 mm geschnitten, Eckradius 6,5 mm (>= 6 mm = 2 x Querschnitt), ohne Nut, verpresst zwischen Flansch und Deckel" "mm"; Anforderungen: REQ-P13; Belege: VER-005, B-BAT-061
+- **ENT-215** Schienenebenen Schaltbox Luftstrecke 10 mm. Merkmal: ueberlappung_mm = "10" "mm"; Anforderungen: REQ-P13; Belege: B-BAT-063, B-BAT-061, VER-005
+- **ENT-216** Geräteanordnung Schaltbox Hauptpfad Schiene Zweige Kabel. Merkmal: anordnung = None mm; Anforderungen: REQ-P02; Belege: B-BAT-001
 
 Anforderungen:
 
 | REQ-P01 | Anwendung / Fahrzeugklasse | Pkw, Fahrzeugmasse etwa 1500 kg, Anhaltswert (Autor 2026-11-16); Auslegung rechnet Fall A (mit Batterie) und Fall B (ohne Batterie) als Spanne | Autor | Muss | Vorgabe Autor |
 | REQ-P02 | nutzbarer Energieinhalt | aus Reichweite 400 km (Vorgabe Autor 2026-11-16) × Verbrauch (Annahme), Vergleich sim/chemie/vergleich_lfp_nmc | Autor | Muss | Reichweite: Vorgabe Autor |
-| REQ-P03 | Systemspannung (Nenn, min, max) | 800 V nominal (ENT-006, Autor 2026-11-16); min/max folgen aus Zellfenster | Autor | Muss | teilweise |
-| REQ-P07 | Bauraum (L × B × H) und Masse | L = 1950 mm (ENT-013, Autor 2026-11-17); B = 1430 mm (ENT-030, Autor 2026-11-17); H 130 mm Annahme; Masse offen (30 % Gesamtmasse als Annahme) | Autor | Muss | teilweise |
+| REQ-P03 | Systemspannung (Nenn, min, max) | 800 V nominal (ENT-006, Autor 2026-11-16); U_nenn 720–880 V, U_min und U_max ausweisen (Autor, Freigaberunde 2026-11-23) | Autor | Muss | festgelegt |
+| REQ-P07 | Bauraum (L × B × H) und Masse | L ≤ 2400 mm; B = 1430 mm (ENT-030, Autor 2026-11-17); H ≤ 130 mm im Zellbereich, Dom Schaltbox ≤ 250 mm; Masse LFP ≤ 600 kg, NMC ≤ 450 kg (Zellanteil ≥ 77 % bzw. ≥ 68 %, über Richtwert W51 70/65 %; Autor 2026-11-24, AEN-022); Fernziel 528/370 kg nur mit Cell-to-Pack (OPT-012) (Autor, Freigaberunde 2026-11-23) | Autor | Muss | festgelegt |
+
+## Kapitel Schaltbox BT-710 (Szene 7a, nach Szene 7; ca. 45 s)
+
+Bild: Die Stände der Schaltbox S5, S10, S11, S12c und S12d gehen ineinander über (Rundflug). Danach zeigt das Video vier Skizzen des Autors, jeweils gefolgt vom Modell aus derselben Kamera: zuerst der alte Stand, dann S12d. Zum Schluss fährt die Kamera auf die roten, offenen Zweige 5 und 6 am Stecker HV40. Im Bild steht nur der Name.
+
+**Was der Autor vorgab (wörtlich aus `pm/vorentwurf/BT-710/VORGABEN.md`, Skizzen in `pm/vorentwurf/BT-710/skizzen/`)**
+
+- V-002 (Skizze 2026-12-01_14-02-33, Stand S5): „auch hier die grünen kabel müssten seitlich gehen. die busbaren passen eigentlich“
+- V-004 (Skizze 2026-12-01_14-14-58, Stand S10): „die kabel haben einen knick“
+- V-008 (Skizze 2026-12-02_10-15-26, Stand S12c): „Leitung über die Koponennten legen“
+- V-009 (Skizze 2026-12-02_10-16-00, Stand S12c): „Leitung über die Koponennten legen hier die seitenansicht“
+- V-005 (Chat 2026-12-02): „wichtig ist momentan, Kabel bleiben im gehäuse und kollidieren nicht. biegeradien und zugänglichkeit sind ersteinmal nicht so wichtig.“
+- V-010 (Chat 2026-12-02): „ne ich möchte ein ergebniss und das abschließen, verbesserung danach“
+
+**Was die KI daraus gemacht hat (Quelle `cad/teilmontage/VER-011_ERGEBNIS.md`, Lauf 2, Abschnitte L2.1 bis L2.7)**
+
+- Die KI deutete V-002 so, dass die Kabel den Kabelschuh waagerecht zur Seite verlassen, V-004 so, dass der Biegeradius auch hinter der Hülse gelten muss, V-008 und V-009 so, dass Zweig 5 senkrecht, waagerecht auf Höhe von rund 200 mm und wieder senkrecht verläuft (Deutung Opus, Spalte „Deutung“ in VORGABEN.md).
+- Ergebnis Stand S12d: Zweige 2 und 4 sind geroutet, die Zweige 5 und 6 sind offen. Grund laut VER-011 L2.2: Die HV40-Bolzen liegen unmittelbar vor dem Gerät Hauptschuetz_plus, zwischen Wanneninnenfläche und Gerät bleiben 6,8 mm; ein Kabelschuh mit Hülse nach oben schneidet das Gerät. Das Urteil für Lauf 2 lautet FAIL (VER-011 L2.1).
+- Weitere benannte Fehler: Kollisionspaare mit Kabelkörper 19 → 11 → 8 (S12b → S12c → S12d), P1i-Treffer 9 → 7 (VER-011 L2.3).
+- Die Kabelebene liegt nicht bei 200 mm, sondern bei etwa 221 bis 222 mm (VER-011 L2.5 Nr. 3). Der Biegeradius von 5 × D wird bei Zweig 4 mit 3 × D unterschritten, weil V-005 den Radius vorläufig nachrangig stellt (VER-011, Abschnitt L2.3).
+
+**Offene Lagefrage (endet das Kapitel bewusst so):** Wie sollen die HV40-Anschlüsse von Zweig 5 und 6 liegen: Hauptschuetz_plus nach +x rücken, die Brückenhöhe des Kabelschuhs am HV40 erhöhen oder die HV40-Bolzen höher setzen? Die KI hat keinen dieser Auswege umgesetzt (VER-011 L2.2 und L2.7 Nr. 1). Die Entscheidung liegt bei Opus und dem Autor.
+
+Darstellung (Entscheidung der KI, keine Auslegung): Wanne und Deckel sind durchsichtig, die roten Körper sind die offenen Zweige (Datei `6_offen_zweige.stl`), Kabel grün, Schienen orange. Der Renderer ist Blender Workbench, nicht EEVEE wie in den Szenen 1 bis 8, daher ein anderer Bildstil.
 
 ## Gestaltungsentscheidungen der KI (Darstellung, keine Auslegung)
 

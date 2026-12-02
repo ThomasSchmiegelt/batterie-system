@@ -1,4 +1,4 @@
-| Dok.-Nr. | BAT-DOC-13 | Version | 0.1 | Status | freigegeben (Autor 2026-11-23) |
+| Dok.-Nr. | BAT-DOC-13 | Version | 0.2 | Status | Entwurf (0.2 KI-Änderung 2026-12-02; 0.1 freigegeben Autor 2026-11-23) |
 |---|---|---|---|---|---|
 | Titel | Abschlussvideo: Storyboard | Ersteller | Claude Opus (KI) | Prüfer | – |
 
@@ -19,8 +19,10 @@
 | 5 | BT-500 Struktur | Träger, Rahmen, Gehäuse, Deckel | Bauraum, Crash, Cell-to-Pack |
 | 6 | BT-600 Kühlung | Kühlplatte, Kanäle, Strömung (FluidX3D), Temperatur (Elmer) als Farbe | Auslegungsfall Schnellladen |
 | 7 | BT-700 Zusatzkomponenten | Schütze, Sicherung, Stecker, Entgasung | Schutzkonzept |
+| 7a | BT-710 Schaltbox (Kapitel, ca. 45 s, seit 0.2, 2026-12-02) | Stände S5 → S10 → S11 → S12c → S12d gehen ineinander über; vier Skizzen des Autors (V-002, V-004, V-008, V-009), je gefolgt vom Modell aus derselben Kamera (alter Stand, dann S12d); Schluss: offene Zweige 5/6 rot, Kapitel endet mit offener Lagefrage | Vorgaben des Autors wörtlich (`pm/vorentwurf/BT-710/VORGABEN.md`), Befunde KI (`cad/teilmontage/VER-011_ERGEBNIS.md`), getrennt |
 | 8 | BT-000 Gesamtsystem | Rundflug, Explosionsdarstellung, Zusammenfahren | Erfüllung der Anforderungen (docs/03) |
 
 ## Technik
 FreeCAD (Maße nur aus `pm/bauteile/parameter.json`) → Export glTF/STL je Bauteil → Blender (Kamera, Licht, Einblenden in Reihenfolge) → ffmpeg.
 Ergebnisbilder aus Elmer und FluidX3D als Textur oder eingeblendete Ebene. Ausgabe `video/abschluss.mp4` und `video/begleittext.md` (DE/EN).
+Kapitel 7a: Blender Workbench (`video/szenen_schaltbox.py`, `video/erzeuge_video_schaltbox.py`, `.sh`), einzeln als `video/schaltbox.mp4`; `abschluss.mp4` = Szenen 1–7, Kapitel 7a, Szene 8. Vorgängerfassung `video/abschluss_v1.2.mp4`.
