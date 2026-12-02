@@ -6,6 +6,7 @@
 
 ## Regeln (Autor)
 - Im Bild steht nur „Thomas Schmiegelt“ unten. Erklärungen gehören in den Begleittext bzw. Sprechertext, nicht ins Bild.
+  - **Ausnahme (Autor 2026-12-02, „ja“ auf Vorschlag Opus):** Kürzel und Nummern dürfen ins Bild, also Positionsnummern der Stückliste, REQ-…, ENT-…, VER-…, BT-…. Keine Sätze.
 - Jede Szene zeigt ein Bauteil aus `pm/bauteile/struktur.json`. Der Begleittext nennt die Entscheidungen (ENT-…), die die Form bestimmt haben. Er entsteht aus `pm.py kontext <BT>`, nicht frei formuliert.
 - Einzelbilder erst nach Freigabe löschen.
 
