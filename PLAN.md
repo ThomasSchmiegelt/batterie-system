@@ -62,3 +62,9 @@ Projektplan mit kritischem Pfad: `pm/plan/plan_batterie.py` → `plan_batterie.j
 
 - 2026-11-17 Autor: „einverstanden. mach erst elektronik auch mit darstellung und kabel. dann crash. dann bericht.“ → E2 (BMS, Schaltbox, Kabel, CAD+Render+Schaltbild) → X Crash → Bericht 0.3.
 - 2026-11-17 Autor wählt Schaltbox Fall b (auf Deckel vorne); Fortsetzung 2026-11-18, siehe ERINNERUNGEN.
+
+## 2026-12-02 vorgemerkt (Opus)
+- **VER-013 Strömungsverfahren mit Trassen** (Idee des Autors, Zustimmung „genau. machen wir so.“): Start nach VER-012 (OMPL). Erwartung in `pm/verlegung/stroemung/ERWARTUNG.md`. Danach Vergleich A* (S12d), OMPL (S12e) und Strömung (S12f).
+  - Trassen-Skizze des Autors erbeten, sonst Annahme Opus.
+  - Animierte Stromlinien mit FluidX3D wären ein Kandidat für das Video.
+- **Danach:** Video fortsetzen (Auftrag `auftraege/2026-12-02_sonnet_video_kicad_routings.md` mit Nachtrag).
