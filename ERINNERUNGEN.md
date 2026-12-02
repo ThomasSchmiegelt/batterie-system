@@ -4,6 +4,13 @@ KI-generiert (Claude Opus).
 
 
 
+## 2026-12-02 abends: Recherche Requirements und Mechanical SPICE (PI, qwen3.8)
+- **Auftrag:** Recherche zu Requirements (REQ-Ebenen für M2) und Mechanical SPICE (MEE.1–5) nur auf vorhandener Quellenlage (kein Web außer zwei Seiten, die schon in urls.txt standen).
+- **Neu:** `forschung/aspice/RECHERCHE_REQ_MECH.md` (0.1, Entwurf): SYS.1/SYS.2 voll (Zweck, BPs, Notes), Definition 17-00/17-54, Prüfbarkeit im Anforderungstext (GL 2.3.3.1), Strukturierungs- und Rückverfolgbarkeitsregeln (GL TAC/SYS.2/HWE.1), MEE.1–5 aus der 2.0-Präsentation, v2.1 aus Process Fellows (Sekundär). Abschnitt 3 = Deutung für M2 (Anforderungsebenen REQ-S/REQ-P/REQ-H/REQ-M, Spalte „Kriterium“ im Anforderungstext, manuelle Rückverfolgbarkeit erlaubt, MEE.3 nicht anwendbar – keine Muster).
+- **Prüfung:** `pruefe.py`: 69 Belege bestätigt, 0 Fehler. Fünf Zitate gekürzt, weil Zeilenumbrüche/Bildunterschriften in den TXT-Dateien Wortlauten brechen (Wortlaut-Untermengen).
+- **Offen:** MEE v2.1 Original (intacs-Login) fehlt – BPs aus 2.0-Präsentation, v2.1-Änderungen aus Sekundärquelle. Freigabe durch Opus/Autor ausstehend. Deutung in Abschnitt 3 muss Opus lesen.
+
+
 ## 2026-12-02 vormittags: Kabelverlegung BT-710 nach V-005, Stand S12d (Opus)
 - **Vorgaben des Autors:**
   - V-005: Kabel im Gehäuse und kollisionsfrei zuerst, Biegeradius und Zugang weich (Schwere C, Stufen 5→2×D).

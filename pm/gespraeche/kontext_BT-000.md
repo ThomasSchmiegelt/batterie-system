@@ -16,8 +16,8 @@ Batteriesystem (BT-000). Aufgabe: Gesamtsystem im Fahrzeug. Teil von: –. Meine
 ## Anforderungen an mich (Lastenheft)
 | REQ-P01 | Anwendung / Fahrzeugklasse | Pkw, Fahrzeugmasse etwa 1500 kg, Anhaltswert (Autor 2026-11-16); Auslegung rechnet Fall A (mit Batterie) und Fall B (ohne Batterie) als Spanne | Autor | Muss | Vorgabe Autor |
 | REQ-P02 | nutzbarer Energieinhalt | aus Reichweite 400 km (Vorgabe Autor 2026-11-16) × Verbrauch (Annahme), Vergleich sim/chemie/vergleich_lfp_nmc | Autor | Muss | Reichweite: Vorgabe Autor |
-| REQ-P03 | Systemspannung (Nenn, min, max) | 800 V nominal (ENT-006, Autor 2026-11-16); min/max folgen aus Zellfenster | Autor | Muss | teilweise |
-| REQ-P07 | Bauraum (L × B × H) und Masse | L = 1950 mm (ENT-013, Autor 2026-11-17); B = 1430 mm (ENT-030, Autor 2026-11-17); H 130 mm Annahme; Masse offen (30 % Gesamtmasse als Annahme) | Autor | Muss | teilweise |
+| REQ-P03 | Systemspannung (Nenn, min, max) | 800 V nominal (ENT-006, Autor 2026-11-16); U_nenn 720–880 V, U_min und U_max ausweisen (Autor, Freigaberunde 2026-11-23) | Autor | Muss | festgelegt |
+| REQ-P07 | Bauraum (L × B × H) und Masse | L ≤ 2400 mm; B = 1430 mm (ENT-030, Autor 2026-11-17); H ≤ 130 mm im Zellbereich, Dom Schaltbox ≤ 250 mm; Masse LFP ≤ 600 kg, NMC ≤ 450 kg (Zellanteil ≥ 77 % bzw. ≥ 68 %, über Richtwert W51 70/65 %; Autor 2026-11-24, AEN-022); Fernziel 528/370 kg nur mit Cell-to-Pack (OPT-012) (Autor, Freigaberunde 2026-11-23) | Autor | Muss | festgelegt |
 
 ## Entscheidungen, die mich betreffen (vollständig)
 ### ENT-001 PI recherchiert ohne Werkzeuge in drei Stufen (2026-11-11, entschieden (Autor, Regel aus Moltbot 2026-11-11), Opus; Variante: alle)
@@ -1383,7 +1383,7 @@ G4 neu (NMC-Gehäuse 1950 mm), Breite 1430 bleibt gemeinsam. Zweiter bewusster V
 ---
 *KI-generiert (Claude Opus, 2026-11-17).*
 
-### ENT-104 Kühlplatte: Kanalbreite 4 mm (2026-11-17, vorgeschlagen, Opus (Vorschlag nach K2, sim/kuehlung/k2_kuehlplatte/ergebnis_nachtrag.json); Variante: alle)
+### ENT-104 Kühlplatte: Kanalbreite 4 mm (2026-11-17, ersetzt durch ENT-153, Opus (Vorschlag nach K2, sim/kuehlung/k2_kuehlplatte/ergebnis_nachtrag.json); Variante: alle)
 Merkmal: kanal_breite_mm = 4.0 mm; Anforderungen: REQ-P09; Belege: B-BAT-021
 ## Entscheidung und Begründung
 K2-Nachtrag (864 Varianten): nur 4-mm-Kanäle erreichen U ≥ 500 W/(m²K) bezogen auf die Grundfläche (LFP 595, NMC 565) bei Δp ≈ 0,005 bar; Mäander bringt kein höheres U (laminar), nur Druckverlust. Stegwirkungsgrad, Pad, k_Kühlmittel 0,40 sind Annahmen; Kontaktwiderstand Zelle–Pad fehlt noch. Fertigung (≈ 280 Kanäle je Platte, gelötet) offen.
@@ -1393,7 +1393,7 @@ K0/K1-Annahme h 500 bleibt gültig (U 565–595). Durchfluss: Autor-Frage (ΔT K
 ---
 *KI-generiert (Claude Opus, 2026-11-17).*
 
-### ENT-105 Kühlplatte: Kanalhöhe 5 mm (2026-11-17, vorgeschlagen, Opus (Vorschlag nach K2, sim/kuehlung/k2_kuehlplatte/ergebnis_nachtrag.json); Variante: alle)
+### ENT-105 Kühlplatte: Kanalhöhe 5 mm (2026-11-17, ersetzt durch ENT-154, Opus (Vorschlag nach K2, sim/kuehlung/k2_kuehlplatte/ergebnis_nachtrag.json); Variante: alle)
 Merkmal: kanal_hoehe_mm = 5.0 mm; Anforderungen: REQ-P09; Belege: B-BAT-021
 ## Entscheidung und Begründung
 K2-Nachtrag (864 Varianten): nur 4-mm-Kanäle erreichen U ≥ 500 W/(m²K) bezogen auf die Grundfläche (LFP 595, NMC 565) bei Δp ≈ 0,005 bar; Mäander bringt kein höheres U (laminar), nur Druckverlust. Stegwirkungsgrad, Pad, k_Kühlmittel 0,40 sind Annahmen; Kontaktwiderstand Zelle–Pad fehlt noch. Fertigung (≈ 280 Kanäle je Platte, gelötet) offen.
@@ -1403,7 +1403,7 @@ K0/K1-Annahme h 500 bleibt gültig (U 565–595). Durchfluss: Autor-Frage (ΔT K
 ---
 *KI-generiert (Claude Opus, 2026-11-17).*
 
-### ENT-106 Kühlplatte: Werkstoff Al, gelötete Platte mit parallelen Kanälen quer (2026-11-17, vorgeschlagen, Opus (Vorschlag nach K2, sim/kuehlung/k2_kuehlplatte/ergebnis_nachtrag.json); Variante: alle)
+### ENT-106 Kühlplatte: Werkstoff Al, gelötete Platte mit parallelen Kanälen quer (2026-11-17, ersetzt durch ENT-155, Opus (Vorschlag nach K2, sim/kuehlung/k2_kuehlplatte/ergebnis_nachtrag.json); Variante: alle)
 Merkmal: werkstoff = "Al, gelötet, parallele Kanäle quer, 1 Durchgang" ; Anforderungen: REQ-P09; Belege: B-BAT-021
 ## Entscheidung und Begründung
 K2-Nachtrag (864 Varianten): nur 4-mm-Kanäle erreichen U ≥ 500 W/(m²K) bezogen auf die Grundfläche (LFP 595, NMC 565) bei Δp ≈ 0,005 bar; Mäander bringt kein höheres U (laminar), nur Druckverlust. Stegwirkungsgrad, Pad, k_Kühlmittel 0,40 sind Annahmen; Kontaktwiderstand Zelle–Pad fehlt noch. Fertigung (≈ 280 Kanäle je Platte, gelötet) offen.
@@ -1433,7 +1433,7 @@ Schnittstelle Fahrzeugkreis BT-660; Pumpe/Kühler im Fahrzeug.
 ---
 *KI-generiert (Claude Opus, 2026-11-17).*
 
-### ENT-109 Schaltbox auf dem Deckel vorne (Fall b), beide Varianten (2026-11-18, ersetzt, Opus (Vorschlag Fall a/b, ERW-E2) / Autor (2026-11-17: Fall b); Variante: LFP, NMC)
+### ENT-109 Schaltbox auf dem Deckel vorne (Fall b), beide Varianten (2026-11-18, ersetzt durch ENT-144, Opus (Vorschlag Fall a/b, ERW-E2) / Autor (2026-11-17: Fall b); Variante: LFP, NMC)
 Merkmal: einbauort = deckel_vorne ; Anforderungen: REQ-P13; Belege: B-BAT-024
 ## Entscheidung und Begründung
 Fall a (vordere Endzone) verlängert das Pack um Boxlänge + 10 mm, also ≥ 360 mm. Fall b (auf dem Deckel vorne) hält die Länge und kostet nur Höhe im vorderen Bereich, unter den Vordersitzen/Fußraum. Der Deckel über den Zellen bleibt frei für die obere Kühlplatte (ENT-088).
@@ -1445,7 +1445,7 @@ Höhenzuwachs vorne (≤ 90 mm + Halter) im CAD melden. Durchführung HV/NV durc
 ---
 *KI-generiert (Claude Opus, 2026-11-18).*
 
-### ENT-110 Zentrales BMS mit Zellüberwachung (CMU) in isolierter Daisy-Chain (2026-11-18, vorgeschlagen, Opus (Annahme ERW-E2); Variante: alle)
+### ENT-110 Zentrales BMS mit Zellüberwachung (CMU) in isolierter Daisy-Chain (2026-11-18, entschieden (Opus, delegiert durch Autor 2026-11-23), Opus (Annahme ERW-E2); Variante: alle)
 Merkmal: architektur = zentral_BMS_CMU_Daisy-Chain ; Anforderungen: REQ-P15; Belege: B-BAT-024
 ## Frage
 Auslegungswert architektur von BT-300 für E2 (Elektronik, Kabel).
@@ -1459,7 +1459,7 @@ Eingabe für cad/pack/pack.py (E2) und sim/elektrik/e2_elektronik/elektronik.py.
 ---
 *KI-generiert (Claude Sonnet, 2026-11-18), im Auftrag von Opus.*
 
-### ENT-111 CMU 18 Kanäle (2026-11-18, vorgeschlagen, Opus (Annahme ERW-E2); Variante: alle)
+### ENT-111 CMU 18 Kanäle (2026-11-18, entschieden (Opus, delegiert durch Autor 2026-11-23), Opus (Annahme ERW-E2); Variante: alle)
 Merkmal: kanaele = 18.0 -; Anforderungen: REQ-P15; Belege: B-BAT-024
 ## Frage
 Auslegungswert kanaele von BT-320 für E2 (Elektronik, Kabel).
@@ -1473,7 +1473,7 @@ Eingabe für cad/pack/pack.py (E2) und sim/elektrik/e2_elektronik/elektronik.py.
 ---
 *KI-generiert (Claude Sonnet, 2026-11-18), im Auftrag von Opus.*
 
-### ENT-112 CMU-Anzahl LFP 14 (2026-11-18, vorgeschlagen, Opus (Annahme ERW-E2); Variante: LFP)
+### ENT-112 CMU-Anzahl LFP 14 (2026-11-18, entschieden (Opus, delegiert durch Autor 2026-11-23), Opus (Annahme ERW-E2); Variante: LFP)
 Merkmal: anzahl = 14.0 -; Anforderungen: REQ-P15; Belege: B-BAT-024
 ## Frage
 Auslegungswert anzahl von BT-320 für E2 (Elektronik, Kabel).
@@ -1487,7 +1487,7 @@ Eingabe für cad/pack/pack.py (E2) und sim/elektrik/e2_elektronik/elektronik.py.
 ---
 *KI-generiert (Claude Sonnet, 2026-11-18), im Auftrag von Opus.*
 
-### ENT-113 CMU-Anzahl NMC 13 (2026-11-18, vorgeschlagen, Opus (Annahme ERW-E2); Variante: NMC)
+### ENT-113 CMU-Anzahl NMC 13 (2026-11-18, entschieden (Opus, delegiert durch Autor 2026-11-23), Opus (Annahme ERW-E2); Variante: NMC)
 Merkmal: anzahl = 13.0 -; Anforderungen: REQ-P15; Belege: B-BAT-024
 ## Frage
 Auslegungswert anzahl von BT-320 für E2 (Elektronik, Kabel).
@@ -1501,7 +1501,7 @@ Eingabe für cad/pack/pack.py (E2) und sim/elektrik/e2_elektronik/elektronik.py.
 ---
 *KI-generiert (Claude Sonnet, 2026-11-18), im Auftrag von Opus.*
 
-### ENT-114 Zellausgleich passiv (2026-11-18, vorgeschlagen, Opus (Annahme ERW-E2); Variante: alle)
+### ENT-114 Zellausgleich passiv (2026-11-18, entschieden (Opus, delegiert durch Autor 2026-11-23), Opus (Annahme ERW-E2); Variante: alle)
 Merkmal: ausgleich = passiv ; Anforderungen: REQ-P15; Belege: B-BAT-024
 ## Frage
 Auslegungswert ausgleich von BT-320 für E2 (Elektronik, Kabel).
@@ -1515,7 +1515,7 @@ Eingabe für cad/pack/pack.py (E2) und sim/elektrik/e2_elektronik/elektronik.py.
 ---
 *KI-generiert (Claude Sonnet, 2026-11-18), im Auftrag von Opus.*
 
-### ENT-115 Ausgleichsstrom 150 mA (2026-11-18, vorgeschlagen, Opus (Annahme ERW-E2); Variante: LFP)
+### ENT-115 Ausgleichsstrom 150 mA (2026-11-18, entschieden (Opus, delegiert durch Autor 2026-11-23), Opus (Annahme ERW-E2); Variante: LFP)
 Merkmal: ausgleichsstrom_mA = 150.0 mA; Anforderungen: REQ-P15; Belege: B-BAT-024
 ## Frage
 Auslegungswert ausgleichsstrom_mA von BT-320 für E2 (Elektronik, Kabel).
@@ -1529,7 +1529,7 @@ Eingabe für cad/pack/pack.py (E2) und sim/elektrik/e2_elektronik/elektronik.py.
 ---
 *KI-generiert (Claude Sonnet, 2026-11-18), im Auftrag von Opus.*
 
-### ENT-116 Temperaturfühler LFP 56 (4 je CMU) (2026-11-18, vorgeschlagen, Opus (Annahme ERW-E2); Variante: LFP)
+### ENT-116 Temperaturfühler LFP 56 (4 je CMU) (2026-11-18, entschieden (Opus, delegiert durch Autor 2026-11-23), Opus (Annahme ERW-E2); Variante: LFP)
 Merkmal: anzahl = 56.0 -; Anforderungen: REQ-P15; Belege: B-BAT-024
 ## Frage
 Auslegungswert anzahl von BT-330 für E2 (Elektronik, Kabel).
@@ -1543,7 +1543,7 @@ Eingabe für cad/pack/pack.py (E2) und sim/elektrik/e2_elektronik/elektronik.py.
 ---
 *KI-generiert (Claude Sonnet, 2026-11-18), im Auftrag von Opus.*
 
-### ENT-117 Temperaturfühler NMC 52 (4 je CMU) (2026-11-18, vorgeschlagen, Opus (Annahme ERW-E2); Variante: NMC)
+### ENT-117 Temperaturfühler NMC 52 (4 je CMU) (2026-11-18, entschieden (Opus, delegiert durch Autor 2026-11-23), Opus (Annahme ERW-E2); Variante: NMC)
 Merkmal: anzahl = 52.0 -; Anforderungen: REQ-P15; Belege: B-BAT-024
 ## Frage
 Auslegungswert anzahl von BT-330 für E2 (Elektronik, Kabel).
@@ -1557,7 +1557,7 @@ Eingabe für cad/pack/pack.py (E2) und sim/elektrik/e2_elektronik/elektronik.py.
 ---
 *KI-generiert (Claude Sonnet, 2026-11-18), im Auftrag von Opus.*
 
-### ENT-118 Strommessung Shunt plus Hall redundant (2026-11-18, vorgeschlagen, Opus (Annahme ERW-E2); Variante: alle)
+### ENT-118 Strommessung Shunt plus Hall redundant (2026-11-18, entschieden (Opus, delegiert durch Autor 2026-11-23), Opus (Annahme ERW-E2); Variante: alle)
 Merkmal: prinzip = Shunt_Hall_redundant ; Anforderungen: REQ-P15; Belege: B-BAT-024
 ## Frage
 Auslegungswert prinzip von BT-340 für E2 (Elektronik, Kabel).
@@ -1571,7 +1571,7 @@ Eingabe für cad/pack/pack.py (E2) und sim/elektrik/e2_elektronik/elektronik.py.
 ---
 *KI-generiert (Claude Sonnet, 2026-11-18), im Auftrag von Opus.*
 
-### ENT-119 Strommessbereich ±500 A (2026-11-18, vorgeschlagen, Opus (Annahme ERW-E2); Variante: alle)
+### ENT-119 Strommessbereich ±500 A (2026-11-18, entschieden (Opus, delegiert durch Autor 2026-11-23), Opus (Annahme ERW-E2); Variante: alle)
 Merkmal: messbereich_A = 500.0 A; Anforderungen: REQ-P15; Belege: B-BAT-024
 ## Frage
 Auslegungswert messbereich_A von BT-340 für E2 (Elektronik, Kabel).
@@ -1585,7 +1585,7 @@ Eingabe für cad/pack/pack.py (E2) und sim/elektrik/e2_elektronik/elektronik.py.
 ---
 *KI-generiert (Claude Sonnet, 2026-11-18), im Auftrag von Opus.*
 
-### ENT-120 Isolationswächter Warnschwelle 400 kΩ (500 Ω/V) (2026-11-18, vorgeschlagen, Opus (Annahme ERW-E2); Variante: alle)
+### ENT-120 Isolationswächter Warnschwelle 400 kΩ (500 Ω/V) (2026-11-18, entschieden (Opus, delegiert durch Autor 2026-11-23), Opus (Annahme ERW-E2); Variante: alle)
 Merkmal: ansprechwert_kOhm = 400.0 kOhm; Anforderungen: REQ-P13; Belege: B-BAT-024
 ## Frage
 Auslegungswert ansprechwert_kOhm von BT-350 für E2 (Elektronik, Kabel).
@@ -1599,7 +1599,7 @@ Eingabe für cad/pack/pack.py (E2) und sim/elektrik/e2_elektronik/elektronik.py.
 ---
 *KI-generiert (Claude Sonnet, 2026-11-18), im Auftrag von Opus.*
 
-### ENT-121 Messleitungen als flexible Leiterplatte (2026-11-18, vorgeschlagen, Opus (Annahme ERW-E2); Variante: alle)
+### ENT-121 Messleitungen als flexible Leiterplatte (2026-11-18, entschieden (Opus, delegiert durch Autor 2026-11-23), Opus (Annahme ERW-E2); Variante: alle)
 Merkmal: art = FPC ; Anforderungen: REQ-P15; Belege: B-BAT-024
 ## Frage
 Auslegungswert art von BT-360 für E2 (Elektronik, Kabel).
@@ -1613,7 +1613,7 @@ Eingabe für cad/pack/pack.py (E2) und sim/elektrik/e2_elektronik/elektronik.py.
 ---
 *KI-generiert (Claude Sonnet, 2026-11-18), im Auftrag von Opus.*
 
-### ENT-122 Messleitung FPC Breite 20 mm (2026-11-18, vorgeschlagen, Opus (Annahme ERW-E2); Variante: NMC)
+### ENT-122 Messleitung FPC Breite 20 mm (2026-11-18, entschieden (Opus, delegiert durch Autor 2026-11-23), Opus (Annahme ERW-E2); Variante: NMC)
 Merkmal: breite_mm = 20.0 mm; Anforderungen: REQ-P15; Belege: B-BAT-024
 ## Frage
 Auslegungswert breite_mm von BT-360 für E2 (Elektronik, Kabel).
@@ -1627,7 +1627,7 @@ Eingabe für cad/pack/pack.py (E2) und sim/elektrik/e2_elektronik/elektronik.py.
 ---
 *KI-generiert (Claude Sonnet, 2026-11-18), im Auftrag von Opus.*
 
-### ENT-123 Hauptschütze 250 A (2026-11-18, vorgeschlagen, Opus (Annahme ERW-E2); Variante: alle)
+### ENT-123 Hauptschütze 250 A (2026-11-18, entschieden (Opus, delegiert durch Autor 2026-11-23), Opus (Annahme ERW-E2); Variante: alle)
 Merkmal: nennstrom_A = 250.0 A; Anforderungen: REQ-P05; Belege: B-BAT-024
 ## Frage
 Auslegungswert nennstrom_A von BT-711 für E2 (Elektronik, Kabel).
@@ -1641,7 +1641,7 @@ Eingabe für cad/pack/pack.py (E2) und sim/elektrik/e2_elektronik/elektronik.py.
 ---
 *KI-generiert (Claude Sonnet, 2026-11-18), im Auftrag von Opus.*
 
-### ENT-124 Hauptschütze 1000 V DC (2026-11-18, vorgeschlagen, Opus (Annahme ERW-E2); Variante: alle)
+### ENT-124 Hauptschütze 1000 V DC (2026-11-18, entschieden (Opus, delegiert durch Autor 2026-11-23), Opus (Annahme ERW-E2); Variante: alle)
 Merkmal: nennspannung_V = 1000.0 V; Anforderungen: REQ-P03; Belege: B-BAT-024
 ## Frage
 Auslegungswert nennspannung_V von BT-711 für E2 (Elektronik, Kabel).
@@ -1655,7 +1655,7 @@ Eingabe für cad/pack/pack.py (E2) und sim/elektrik/e2_elektronik/elektronik.py.
 ---
 *KI-generiert (Claude Sonnet, 2026-11-18), im Auftrag von Opus.*
 
-### ENT-125 Vorladewiderstand 100 Ω (2026-11-18, vorgeschlagen, Opus (Annahme ERW-E2); Variante: alle)
+### ENT-125 Vorladewiderstand 100 Ω (2026-11-18, entschieden (Opus, delegiert durch Autor 2026-11-23), Opus (Annahme ERW-E2); Variante: alle)
 Merkmal: widerstand_Ohm = 100.0 Ohm; Anforderungen: REQ-P03; Belege: B-BAT-024
 ## Frage
 Auslegungswert widerstand_Ohm von BT-712 für E2 (Elektronik, Kabel).
@@ -1669,7 +1669,7 @@ Eingabe für cad/pack/pack.py (E2) und sim/elektrik/e2_elektronik/elektronik.py.
 ---
 *KI-generiert (Claude Sonnet, 2026-11-18), im Auftrag von Opus.*
 
-### ENT-126 Vorladezeit 300 ms (2026-11-18, vorgeschlagen, Opus (Annahme ERW-E2); Variante: alle)
+### ENT-126 Vorladezeit 300 ms (2026-11-18, entschieden (Opus, delegiert durch Autor 2026-11-23), Opus (Annahme ERW-E2); Variante: alle)
 Merkmal: vorladezeit_ms = 300.0 ms; Anforderungen: REQ-P03; Belege: B-BAT-024
 ## Frage
 Auslegungswert vorladezeit_ms von BT-712 für E2 (Elektronik, Kabel).
@@ -1683,7 +1683,7 @@ Eingabe für cad/pack/pack.py (E2) und sim/elektrik/e2_elektronik/elektronik.py.
 ---
 *KI-generiert (Claude Sonnet, 2026-11-18), im Auftrag von Opus.*
 
-### ENT-127 Hauptsicherung Pyro- plus Schmelzsicherung (2026-11-18, vorgeschlagen, Opus (Annahme ERW-E2); Variante: alle)
+### ENT-127 Hauptsicherung Pyro- plus Schmelzsicherung (2026-11-18, entschieden (Opus, delegiert durch Autor 2026-11-23), Opus (Annahme ERW-E2); Variante: alle)
 Merkmal: art = Pyro_plus_Schmelzsicherung ; Anforderungen: REQ-P13; Belege: B-BAT-024
 ## Frage
 Auslegungswert art von BT-713 für E2 (Elektronik, Kabel).
@@ -1697,7 +1697,7 @@ Eingabe für cad/pack/pack.py (E2) und sim/elektrik/e2_elektronik/elektronik.py.
 ---
 *KI-generiert (Claude Sonnet, 2026-11-18), im Auftrag von Opus.*
 
-### ENT-128 Hauptsicherung LFP 350 A (2026-11-18, vorgeschlagen, Opus (Annahme ERW-E2); Variante: LFP)
+### ENT-128 Hauptsicherung LFP 350 A (2026-11-18, entschieden (Opus, delegiert durch Autor 2026-11-23), Opus (Annahme ERW-E2); Variante: LFP)
 Merkmal: nennstrom_A = 350.0 A; Anforderungen: REQ-P13; Belege: B-BAT-024
 ## Frage
 Auslegungswert nennstrom_A von BT-713 für E2 (Elektronik, Kabel).
@@ -1711,7 +1711,7 @@ Eingabe für cad/pack/pack.py (E2) und sim/elektrik/e2_elektronik/elektronik.py.
 ---
 *KI-generiert (Claude Sonnet, 2026-11-18), im Auftrag von Opus.*
 
-### ENT-129 Hauptsicherung NMC 315 A (2026-11-18, vorgeschlagen, Opus (Annahme ERW-E2); Variante: NMC)
+### ENT-129 Hauptsicherung NMC 315 A (2026-11-18, entschieden (Opus, delegiert durch Autor 2026-11-23), Opus (Annahme ERW-E2); Variante: NMC)
 Merkmal: nennstrom_A = 315.0 A; Anforderungen: REQ-P13; Belege: B-BAT-024
 ## Frage
 Auslegungswert nennstrom_A von BT-713 für E2 (Elektronik, Kabel).
@@ -1725,7 +1725,7 @@ Eingabe für cad/pack/pack.py (E2) und sim/elektrik/e2_elektronik/elektronik.py.
 ---
 *KI-generiert (Claude Sonnet, 2026-11-18), im Auftrag von Opus.*
 
-### ENT-130 Service-Trennstecker 250 A (2026-11-18, vorgeschlagen, Opus (Annahme ERW-E2); Variante: alle)
+### ENT-130 Service-Trennstecker 250 A (2026-11-18, entschieden (Opus, delegiert durch Autor 2026-11-23), Opus (Annahme ERW-E2); Variante: alle)
 Merkmal: nennstrom_A = 250.0 A; Anforderungen: REQ-P13; Belege: B-BAT-024
 ## Frage
 Auslegungswert nennstrom_A von BT-720 für E2 (Elektronik, Kabel).
@@ -1739,7 +1739,7 @@ Eingabe für cad/pack/pack.py (E2) und sim/elektrik/e2_elektronik/elektronik.py.
 ---
 *KI-generiert (Claude Sonnet, 2026-11-18), im Auftrag von Opus.*
 
-### ENT-131 Service-Trennstecker in der Mitte der Reihe (2026-11-18, vorgeschlagen, Opus (Annahme ERW-E2); Variante: NMC)
+### ENT-131 Service-Trennstecker in der Mitte der Reihe (2026-11-18, entschieden (Opus, delegiert durch Autor 2026-11-23), Opus (Annahme ERW-E2); Variante: NMC)
 Merkmal: einbauort = reihenmitte ; Anforderungen: REQ-P13; Belege: B-BAT-024
 ## Frage
 Auslegungswert einbauort von BT-720 für E2 (Elektronik, Kabel).
@@ -1753,7 +1753,7 @@ Eingabe für cad/pack/pack.py (E2) und sim/elektrik/e2_elektronik/elektronik.py.
 ---
 *KI-generiert (Claude Sonnet, 2026-11-18), im Auftrag von Opus.*
 
-### ENT-132 HV-Stecker Anzahl 2 (2026-11-18, vorgeschlagen, Opus (Annahme ERW-E2); Variante: alle)
+### ENT-132 HV-Stecker Anzahl 2 (2026-11-18, entschieden (Opus, delegiert durch Autor 2026-11-23), Opus (Annahme ERW-E2); Variante: alle)
 Merkmal: anzahl = 2.0 -; Anforderungen: REQ-P13; Belege: B-BAT-024
 ## Frage
 Auslegungswert anzahl von BT-730 für E2 (Elektronik, Kabel).
@@ -1767,7 +1767,7 @@ Eingabe für cad/pack/pack.py (E2) und sim/elektrik/e2_elektronik/elektronik.py.
 ---
 *KI-generiert (Claude Sonnet, 2026-11-18), im Auftrag von Opus.*
 
-### ENT-133 HV-Stecker Antrieb/Laden 250 A (2026-11-18, vorgeschlagen, Opus (Annahme ERW-E2); Variante: alle)
+### ENT-133 HV-Stecker Antrieb/Laden 250 A (2026-11-18, entschieden (Opus, delegiert durch Autor 2026-11-23), Opus (Annahme ERW-E2); Variante: alle)
 Merkmal: nennstrom_A = 250.0 A; Anforderungen: REQ-P13; Belege: B-BAT-024
 ## Frage
 Auslegungswert nennstrom_A von BT-730 für E2 (Elektronik, Kabel).
@@ -1781,7 +1781,7 @@ Eingabe für cad/pack/pack.py (E2) und sim/elektrik/e2_elektronik/elektronik.py.
 ---
 *KI-generiert (Claude Sonnet, 2026-11-18), im Auftrag von Opus.*
 
-### ENT-134 NV-Stecker 26-polig (2026-11-18, vorgeschlagen, Opus (Annahme ERW-E2); Variante: alle)
+### ENT-134 NV-Stecker 26-polig (2026-11-18, entschieden (Opus, delegiert durch Autor 2026-11-23), Opus (Annahme ERW-E2); Variante: alle)
 Merkmal: polzahl = 26.0 -; Anforderungen: REQ-P13; Belege: B-BAT-024
 ## Frage
 Auslegungswert polzahl von BT-740 für E2 (Elektronik, Kabel).
@@ -1795,7 +1795,7 @@ Eingabe für cad/pack/pack.py (E2) und sim/elektrik/e2_elektronik/elektronik.py.
 ---
 *KI-generiert (Claude Sonnet, 2026-11-18), im Auftrag von Opus.*
 
-### ENT-135 Heizung PTC im Kühlkreis (Fahrzeug) (2026-11-18, vorgeschlagen, Opus (Annahme ERW-E2); Variante: alle)
+### ENT-135 Heizung PTC im Kühlkreis (Fahrzeug) (2026-11-18, entschieden (Opus, delegiert durch Autor 2026-11-23), Opus (Annahme ERW-E2); Variante: alle)
 Merkmal: art = PTC_im_Kuehlkreis_Fahrzeug ; Anforderungen: REQ-P08; Belege: B-BAT-024
 ## Frage
 Auslegungswert art von BT-760 für E2 (Elektronik, Kabel).
@@ -1809,7 +1809,7 @@ Eingabe für cad/pack/pack.py (E2) und sim/elektrik/e2_elektronik/elektronik.py.
 ---
 *KI-generiert (Claude Sonnet, 2026-11-18), im Auftrag von Opus.*
 
-### ENT-136 Heizleistung 5 kW (2026-11-18, vorgeschlagen, Opus (Annahme ERW-E2); Variante: alle)
+### ENT-136 Heizleistung 5 kW (2026-11-18, entschieden (Opus, delegiert durch Autor 2026-11-23), Opus (Annahme ERW-E2); Variante: alle)
 Merkmal: leistung_kW = 5.0 kW; Anforderungen: REQ-P08; Belege: B-BAT-024
 ## Frage
 Auslegungswert leistung_kW von BT-760 für E2 (Elektronik, Kabel).
@@ -1823,7 +1823,7 @@ Eingabe für cad/pack/pack.py (E2) und sim/elektrik/e2_elektronik/elektronik.py.
 ---
 *KI-generiert (Claude Sonnet, 2026-11-18), im Auftrag von Opus.*
 
-### ENT-137 Gas- und Drucksensor (2026-11-18, vorgeschlagen, Opus (Annahme ERW-E2); Variante: alle)
+### ENT-137 Gas- und Drucksensor (2026-11-18, entschieden (Opus, delegiert durch Autor 2026-11-23), Opus (Annahme ERW-E2); Variante: alle)
 Merkmal: prinzip = Druck_plus_H2_CO2 ; Anforderungen: REQ-P11; Belege: B-BAT-024
 ## Frage
 Auslegungswert prinzip von BT-770 für E2 (Elektronik, Kabel).
@@ -1837,7 +1837,7 @@ Eingabe für cad/pack/pack.py (E2) und sim/elektrik/e2_elektronik/elektronik.py.
 ---
 *KI-generiert (Claude Sonnet, 2026-11-18), im Auftrag von Opus.*
 
-### ENT-138 BMS-Hauptsteuergerät auf dem Deckel hinten, in der Schaltbox (ENT-144) (2026-11-18, vorgeschlagen, Opus (Annahme ERW-E2); Variante: alle)
+### ENT-138 BMS-Hauptsteuergerät auf dem Deckel hinten, in der Schaltbox (ENT-144) (2026-11-18, entschieden (Opus, delegiert durch Autor 2026-11-23), Opus (Annahme ERW-E2); Variante: alle)
 Merkmal: einbauort = deckel_hinten ; Anforderungen: REQ-P15; Belege: B-BAT-024
 ## Frage
 Auslegungswert einbauort von BT-310 für E2 (Elektronik, Kabel).
@@ -1851,7 +1851,7 @@ Eingabe für cad/pack/pack.py (E2) und sim/elektrik/e2_elektronik/elektronik.py.
 ---
 *KI-generiert (Claude Sonnet, 2026-11-18), im Auftrag von Opus.*
 
-### ENT-139 BMS-Platine Länge 200 mm (2026-11-18, vorgeschlagen, Opus (Annahme ERW-E2); Variante: alle)
+### ENT-139 BMS-Platine Länge 200 mm (2026-11-18, entschieden (Opus, delegiert durch Autor 2026-11-23), Opus (Annahme ERW-E2); Variante: alle)
 Merkmal: laenge_mm = 200.0 mm; Anforderungen: REQ-P15; Belege: B-BAT-024
 ## Frage
 Auslegungswert laenge_mm von BT-310 für E2 (Elektronik, Kabel).
@@ -1865,7 +1865,7 @@ Eingabe für cad/pack/pack.py (E2) und sim/elektrik/e2_elektronik/elektronik.py.
 ---
 *KI-generiert (Claude Sonnet, 2026-11-18), im Auftrag von Opus.*
 
-### ENT-140 BMS-Platine Breite 150 mm (2026-11-18, vorgeschlagen, Opus (Annahme ERW-E2); Variante: alle)
+### ENT-140 BMS-Platine Breite 150 mm (2026-11-18, entschieden (Opus, delegiert durch Autor 2026-11-23), Opus (Annahme ERW-E2); Variante: alle)
 Merkmal: breite_mm = 150.0 mm; Anforderungen: REQ-P15; Belege: B-BAT-024
 ## Frage
 Auslegungswert breite_mm von BT-310 für E2 (Elektronik, Kabel).
@@ -1879,7 +1879,7 @@ Eingabe für cad/pack/pack.py (E2) und sim/elektrik/e2_elektronik/elektronik.py.
 ---
 *KI-generiert (Claude Sonnet, 2026-11-18), im Auftrag von Opus.*
 
-### ENT-141 BMS-Platine Höhe 20 mm (2026-11-18, vorgeschlagen, Opus (Annahme ERW-E2); Variante: alle)
+### ENT-141 BMS-Platine Höhe 20 mm (2026-11-18, entschieden (Opus, delegiert durch Autor 2026-11-23), Opus (Annahme ERW-E2); Variante: alle)
 Merkmal: hoehe_mm = 20.0 mm; Anforderungen: REQ-P15; Belege: B-BAT-024
 ## Frage
 Auslegungswert hoehe_mm von BT-310 für E2 (Elektronik, Kabel).
@@ -1893,7 +1893,7 @@ Eingabe für cad/pack/pack.py (E2) und sim/elektrik/e2_elektronik/elektronik.py.
 ---
 *KI-generiert (Claude Sonnet, 2026-11-18), im Auftrag von Opus.*
 
-### ENT-142 HV-Leitung Biegeradius 5×D = 70 mm (LFP) (2026-11-18, vorgeschlagen, Opus (Annahme ERW-E2); Variante: LFP)
+### ENT-142 HV-Leitung Biegeradius 5×D = 70 mm (LFP) (2026-11-18, entschieden (Opus, delegiert durch Autor 2026-11-23), Opus (Annahme ERW-E2); Variante: LFP)
 Merkmal: biegeradius_min_mm = 70.0 mm; Anforderungen: REQ-P13; Belege: B-BAT-024
 ## Frage
 Auslegungswert biegeradius_min_mm von BT-430 für E2 (Elektronik, Kabel).
@@ -1907,7 +1907,7 @@ Eingabe für cad/pack/pack.py (E2) und sim/elektrik/e2_elektronik/elektronik.py.
 ---
 *KI-generiert (Claude Sonnet, 2026-11-18), im Auftrag von Opus.*
 
-### ENT-143 HV-Leitung Biegeradius 5×D = 60 mm (NMC) (2026-11-18, vorgeschlagen, Opus (Annahme ERW-E2); Variante: NMC)
+### ENT-143 HV-Leitung Biegeradius 5×D = 60 mm (NMC) (2026-11-18, entschieden (Opus, delegiert durch Autor 2026-11-23), Opus (Annahme ERW-E2); Variante: NMC)
 Merkmal: biegeradius_min_mm = 60.0 mm; Anforderungen: REQ-P13; Belege: B-BAT-024
 ## Frage
 Auslegungswert biegeradius_min_mm von BT-430 für E2 (Elektronik, Kabel).
@@ -1933,7 +1933,7 @@ Turm 89 mm über dem Deckel hinten (CAD E2). Verschaltungsfolge so, dass Plus, M
 ---
 *KI-generiert (Claude Opus, 2026-11-18).*
 
-### ENT-145 Verschaltung Mäander (4 Bänder aus Spaltenzügen): Plus, Minus, Mitte hinten (2026-11-18, vorgeschlagen, Opus (Vorschlag, AUFTRAG E2 Fortsetzung 2; Geometrie Sonnet); Variante: NMC)
+### ENT-145 Verschaltung Mäander (4 Bänder aus Spaltenzügen): Plus, Minus, Mitte hinten (2026-11-18, entschieden (Opus, delegiert durch Autor 2026-11-23), Opus (Vorschlag, AUFTRAG E2 Fortsetzung 2; Geometrie Sonnet); Variante: NMC)
 Merkmal: verschaltung = maeander ; Anforderungen: REQ-P02; Belege: B-BAT-024
 ## Frage
 BT-200 Verschaltung so wählen, dass Plus, Minus und die Mitte (Service-Trennstecker, ENT-131) in der hinteren Endzone liegen (Schaltbox hinten, ENT-144). Eine Leitung längs durch das Pack ist nicht erlaubt.
@@ -1953,7 +1953,7 @@ Zellverbinder (Gruppenverbinder und Reihenbrücken aus G4) sind in `pack.py` noc
 ---
 *KI-generiert (Claude Sonnet, 2026-11-18), im Auftrag von Opus.*
 
-### ENT-146 Ausgleichsstrom NMC 130 mA (2026-11-18, vorgeschlagen, Opus (Annahme, AUFTRAG E2 Fortsetzung 2); Variante: NMC)
+### ENT-146 Ausgleichsstrom NMC 130 mA (2026-11-18, entschieden (Opus, delegiert durch Autor 2026-11-23), Opus (Annahme, AUFTRAG E2 Fortsetzung 2); Variante: NMC)
 Merkmal: ausgleichsstrom_mA = 130.0 mA; Anforderungen: REQ-P15; Belege: B-BAT-024
 ## Frage
 Ausgleichsstrom der NMC-Zellüberwachung (BT-320). Bei 150 mA und Höchstspannung 4,2 V erzeugt eine CMU mit 18 Kanälen 11,34 W (ENT-115, ERW-E2 Punkt 2, sim/elektrik/e2_elektronik/ergebnis.json), das Band war ≤ 10 W.
@@ -1967,7 +1967,7 @@ Ausgleichsstrom der NMC-Zellüberwachung (BT-320). Bei 150 mA und Höchstspannun
 ---
 *KI-generiert (Claude Sonnet, 2026-11-18), im Auftrag von Opus.*
 
-### ENT-147 Bauraumlänge LFP 2050 mm (CMU hochkant in beiden Endzonen, je +10 mm) (2026-11-18, vorgeschlagen, Opus (Annahme, AUFTRAG E2 Fortsetzung 2); Variante: LFP)
+### ENT-147 Bauraumlänge LFP 2050 mm (CMU hochkant in beiden Endzonen, je +10 mm) (2026-11-18, entschieden (Opus, delegiert durch Autor 2026-11-23), Opus (Annahme, AUFTRAG E2 Fortsetzung 2); Variante: LFP)
 Merkmal: bauraum_laenge_mm = 2050.0 mm; Anforderungen: REQ-P07; Belege: B-BAT-024
 ## Frage
 LFP-Gehäuse: Die Endzone vorn/hinten ist 3,0 mm frei (cad/pack/entwurf/ergebnis_LFP_e2.json, e2.freier_spalt_endzone_vorn_mm im Lauf vom 2026-11-18). Die CMU-Platine (120 × 60 × 10 mm) steht hochkant (Dicke 10 mm in Längsrichtung).
@@ -1981,7 +1981,7 @@ Gehäuse-CAD LFP, Masse (Rahmen, Kühlplatten), Crash X, Kühlplatte K2.
 ---
 *KI-generiert (Claude Sonnet, 2026-11-18), im Auftrag von Opus.*
 
-### ENT-148 Verschaltung LFP Schleife 2 Reihen: Plus und Minus hinten, Mitte vorn (2026-11-18, vorgeschlagen, Opus (Vorschlag, AUFTRAG E2 Fortsetzung 3; Geometrie Sonnet); Variante: LFP)
+### ENT-148 Verschaltung LFP Schleife 2 Reihen: Plus und Minus hinten, Mitte vorn (2026-11-18, entschieden (Opus, delegiert durch Autor 2026-11-23), Opus (Vorschlag, AUFTRAG E2 Fortsetzung 3; Geometrie Sonnet); Variante: LFP)
 Merkmal: verschaltung = schleife_2reihen ; Anforderungen: REQ-P02; Belege: B-BAT-024
 ## Frage
 BT-200 Verschaltung LFP (250s1p, 2 Zellreihen zu je 125 Zellen) so, dass Plus und Minus hinten bei der Schaltbox liegen (ENT-144) und der Service-Trennstecker von oben zugänglich ist (ERWARTUNG Nachtrag 2).
@@ -1998,7 +1998,7 @@ HV intern LFP nur hinten (Plus, Minus), Mitte vorn mit Trennstecker. ENT-145 ble
 ---
 *KI-generiert (Claude Sonnet, 2026-11-18), im Auftrag von Opus.*
 
-### ENT-149 Messleitung FPC Breite LFP 16 mm (2026-11-18, vorgeschlagen, Opus (Vorschlag, AUFTRAG E2 Fortsetzung 3; Geometrie Sonnet); Variante: LFP)
+### ENT-149 Messleitung FPC Breite LFP 16 mm (2026-11-18, entschieden (Opus, delegiert durch Autor 2026-11-23), Opus (Vorschlag, AUFTRAG E2 Fortsetzung 3; Geometrie Sonnet); Variante: LFP)
 Merkmal: breite_mm = 16.0 mm; Anforderungen: REQ-P02; Belege: B-BAT-024
 ## Frage
 Breite der Messleitung FPC (BT-360) für LFP.
@@ -2015,7 +2015,7 @@ pack.py LFP liest die Breite aus ENT-149.
 ---
 *KI-generiert (Claude Sonnet, 2026-11-18), im Auftrag von Opus.*
 
-### ENT-150 Service-Trennbrücke LFP unter Servicedeckel (2026-11-18, vorgeschlagen, Opus (Vorschlag, AUFTRAG E2 Änderung zu Punkt 4, Autor 2026-11-18); Geometrie Sonnet; Variante: LFP)
+### ENT-150 Service-Trennbrücke LFP unter Servicedeckel (2026-11-18, entschieden (Opus, delegiert durch Autor 2026-11-23), Opus (Vorschlag, AUFTRAG E2 Änderung zu Punkt 4, Autor 2026-11-18); Geometrie Sonnet; Variante: LFP)
 Merkmal: bauform = trennbruecke_servicedeckel_vorn ; Anforderungen: REQ-P13; Belege: B-BAT-024
 ## Frage
 Ausführung des Service-Trennstecker für LFP (BT-720): Stecker 60 mm hoch steht 58 mm über dem Deckel (Oberkante 179 mm gegen 130 mm).
@@ -2201,23 +2201,870 @@ Welcher Innendurchmesser des außen liegenden Verteilerrohrs speist die zwei par
 ## Folgen
 Rohr außen am Pack (Lage im CAD, Kollisionsprüfung G5), Anschlüsse je Plattenhälfte, Stückliste und Kosten.
 
+### ENT-160 Zellzahl LFP 250 (wie gebaut, folgt aus 800 V) (2026-11-23, entschieden (Opus, delegiert durch Autor 2026-11-23), Opus (Vorschlag, Wert wie gebaut; erstellt durch Sonnet) / Opus delegiert durch Autor; Variante: LFP)
+Merkmal: zellen_anzahl = 250.0 "-"; Anforderungen: REQ-P02, REQ-P03; Belege: ENT-006, cad/baukasten/ausgabe/ergebnis_LFP.json (Annahme A_zellzahl_LFP in cad/baukasten/annahmen.json)
+## Frage
+Zellzahl LFP: 250 in Reihe, folgt aus 800 V (ENT-006) und Zellspannung 3,2 V (ENT-005). Wert wie gebaut (Annahme A_zellzahl_LFP = 250, cad/baukasten/annahmen.json), nicht geändert. Freigaberunde 2026-11-23 Runde 4.
+## Alternativen
+| Alternative | dafür | dagegen |
+|---|---|---|
+## Entscheidung und Begründung
+Warum diese, mit Bezug auf Anforderung und Beleg.
+## Folgen
+Was hängt davon ab (andere Bauteile, Merkmale, Risiken RIS-…)?
+
+### ENT-161 Zellzahl NMC 868 (wie gebaut) (2026-11-23, entschieden (Opus, delegiert durch Autor 2026-11-23), Opus (Vorschlag, Wert wie gebaut; erstellt durch Sonnet) / Opus delegiert durch Autor; Variante: NMC)
+Merkmal: zellen_anzahl = 868.0 "-"; Anforderungen: REQ-P02, REQ-P03; Belege: ENT-006, cad/baukasten/ausgabe/ergebnis_NMC.json (Annahme A_zellzahl_NMC in cad/baukasten/annahmen.json)
+## Frage
+Zellzahl NMC: 868 wie gebaut (Annahme A_zellzahl_NMC = 868, G1 Fall A, cad/baukasten/annahmen.json), folgt aus 800 V (ENT-006) und der Zellspannung. Freigaberunde 2026-11-23 Runde 4.
+## Alternativen
+| Alternative | dafür | dagegen |
+|---|---|---|
+## Entscheidung und Begründung
+Warum diese, mit Bezug auf Anforderung und Beleg.
+## Folgen
+Was hängt davon ab (andere Bauteile, Merkmale, Risiken RIS-…)?
+
+### ENT-162 Zellabstand NMC 2,0 mm (wie gebaut) (2026-11-23, entschieden (Opus, delegiert durch Autor 2026-11-23), Opus (Vorschlag, Wert wie gebaut; erstellt durch Sonnet) / Opus delegiert durch Autor; Variante: NMC)
+Merkmal: zellabstand_mm = 2.0 mm; Anforderungen: REQ-P06, REQ-P11; Belege: ENT-006, cad/baukasten/ausgabe/ergebnis_NMC.json (Annahme A_zellabstand_NMC_mm in cad/baukasten/annahmen.json)
+## Frage
+Zellabstand NMC 2,0 mm wie gebaut (A_zellabstand_NMC_mm, cad/baukasten/annahmen.json). Der LFP-Wert A_zellabstand_LFP_mm = 1,0 hat in struktur.json kein Merkmal (BT-250 nur NMC); offen, siehe Ergebnismeldung. Freigaberunde 2026-11-23 Runde 4.
+## Alternativen
+| Alternative | dafür | dagegen |
+|---|---|---|
+## Entscheidung und Begründung
+Warum diese, mit Bezug auf Anforderung und Beleg.
+## Folgen
+Was hängt davon ab (andere Bauteile, Merkmale, Risiken RIS-…)?
+
+### ENT-163 CMU-Platine Lagen 4 (2026-11-24, vorgeschlagen, Opus (Annahme ERW-E3); Akte angelegt von Sonnet; Variante: alle)
+Merkmal: lagen = 4.0 -; Anforderungen: REQ-P15, REQ-P17; Belege: B-BAT-050, sim/elektrik/e3_platine/ERWARTUNG.md
+## Frage
+Welchen Wert hat lagen von BT-321? (Annahme ERW-E3, KI-generiert, Entwurf)
+## Alternativen
+Nicht untersucht (Annahme laut ERW-E3).
+## Entscheidung und Begründung
+Annahme Opus (Herkunft ERW-E3, ohne Quellenbeleg): 4 -. Wärmespreizung der Ausgleichswiderstände.
+## Folgen
+CMU-Schaltplan und Layout E3 (sim/elektrik/e3_platine/). Freigabe nur Autor bzw. Opus delegiert.
+
+### ENT-164 CMU-Platine Dicke 1,6 mm (2026-11-24, vorgeschlagen, Opus (Annahme ERW-E3); Akte angelegt von Sonnet; Variante: alle)
+Merkmal: dicke_mm = 1.6 mm; Anforderungen: REQ-P15; Belege: B-BAT-050, sim/elektrik/e3_platine/ERWARTUNG.md
+## Frage
+Welchen Wert hat dicke_mm von BT-321? (Annahme ERW-E3, KI-generiert, Entwurf)
+## Alternativen
+Nicht untersucht (Annahme laut ERW-E3).
+## Entscheidung und Begründung
+Annahme Opus (Herkunft ERW-E3, ohne Quellenbeleg): 1.6 mm. Standarddicke 4 Lagen, Wärmespreizung.
+## Folgen
+CMU-Schaltplan und Layout E3 (sim/elektrik/e3_platine/). Freigabe nur Autor bzw. Opus delegiert.
+
+### ENT-165 CMU-Platine Kupfer außen 70 µm (2026-11-24, vorgeschlagen, Opus (Annahme ERW-E3); Akte angelegt von Sonnet; Variante: alle)
+Merkmal: kupfer_um = 70.0 um; Anforderungen: REQ-P15; Belege: B-BAT-050, sim/elektrik/e3_platine/ERWARTUNG.md
+## Frage
+Welchen Wert hat kupfer_um von BT-321? (Annahme ERW-E3, KI-generiert, Entwurf)
+## Alternativen
+Nicht untersucht (Annahme laut ERW-E3).
+## Entscheidung und Begründung
+Annahme Opus (Herkunft ERW-E3, ohne Quellenbeleg): 70 um. Wärmespreizung der Ausgleichswiderstände.
+## Folgen
+CMU-Schaltplan und Layout E3 (sim/elektrik/e3_platine/). Freigabe nur Autor bzw. Opus delegiert.
+
+### ENT-166 CMU-Platine Länge 120 mm (2026-11-24, vorgeschlagen, Opus (Annahme ERW-E3); Akte angelegt von Sonnet; Variante: alle)
+Merkmal: laenge_mm = 120.0 mm; Anforderungen: REQ-P15; Belege: B-BAT-050, sim/elektrik/e3_platine/ERWARTUNG.md
+## Frage
+Welchen Wert hat laenge_mm von BT-321? (Annahme ERW-E3, KI-generiert, Entwurf)
+## Alternativen
+Nicht untersucht (Annahme laut ERW-E3).
+## Entscheidung und Begründung
+Annahme Opus (Herkunft ERW-E3, ohne Quellenbeleg): 120 mm. aus ERW-E2 N1, Passprüfung in E3 (Erwartung 6).
+## Folgen
+CMU-Schaltplan und Layout E3 (sim/elektrik/e3_platine/). Freigabe nur Autor bzw. Opus delegiert.
+
+### ENT-167 CMU-Platine Breite 60 mm (2026-11-24, vorgeschlagen, Opus (Annahme ERW-E3); Akte angelegt von Sonnet; Variante: alle)
+Merkmal: breite_mm = 60.0 mm; Anforderungen: REQ-P15; Belege: B-BAT-050, sim/elektrik/e3_platine/ERWARTUNG.md
+## Frage
+Welchen Wert hat breite_mm von BT-321? (Annahme ERW-E3, KI-generiert, Entwurf)
+## Alternativen
+Nicht untersucht (Annahme laut ERW-E3).
+## Entscheidung und Begründung
+Annahme Opus (Herkunft ERW-E3, ohne Quellenbeleg): 60 mm. aus ERW-E2 N1, Passprüfung in E3 (Erwartung 6).
+## Folgen
+CMU-Schaltplan und Layout E3 (sim/elektrik/e3_platine/). Freigabe nur Autor bzw. Opus delegiert.
+
+### ENT-168 CMU-Platine Abstand innerhalb einer CMU 0,2 mm (Leiterplattenwerkstoff, PD2, ≤ 100 V) (2026-11-24, vorgeschlagen, Opus (Annahme ERW-E3, korrigiert ERW-E3 N5); Akte angelegt von Sonnet; Variante: alle)
+Merkmal: kriechstrecke_mm = 0.2 mm; Anforderungen: REQ-P17, REQ-P19; Belege: B-BAT-050, sim/elektrik/e3_platine/ERWARTUNG.md
+## Frage
+Welchen Wert hat kriechstrecke_mm von BT-321? (Annahme ERW-E3, KI-generiert, Entwurf)
+## Alternativen
+Nicht untersucht (Annahme laut ERW-E3).
+## Entscheidung und Begründung
+Annahme Opus (Herkunft ERW-E3, ohne Quellenbeleg): 0.6 mm. innerhalb CMU ≤ 76 V; am Daisy-Chain-Ausgang ≥ 2,5 mm (kein eigenes Merkmal, nur Netzklassenregel). IEC 60664-1 PD2 IIIa aus dem Gedächtnis, Beleg fehlt (W45/W46 beauftragt).
+## Folgen
+CMU-Schaltplan und Layout E3 (sim/elektrik/e3_platine/). Freigabe nur Autor bzw. Opus delegiert.
+
+## Korrektur 2026-11-24 (Opus, ERW-E3 N5)
+0,6 mm war als globaler Abstand zu streng. Bei 0,5 mm Pinabstand (AFE LQFP-64, FPC-Stecker) kommt keine Leiterbahn aus dem Pinfeld heraus, und das Routing blieb zu 74–154 von 219 Verbindungen offen. Innerhalb einer CMU liegen höchstens ≈ 76 V an, zwischen benachbarten Netzen ≤ 4,2 V. Für Leiterplattenwerkstoff gibt IEC 60664-1 (Spalte Leiterplatten, PD2) bei 100 V etwa 0,16 mm an (Gedächtnis, Annahme, Normtext liegt nicht vor). Gewählt: 0,2 mm. Über die Trennstelle gelten weiter 2,5 mm (ENT-183).
+
+### ENT-169 Mess-IC 18 Kanäle (2026-11-24, vorgeschlagen, Opus (Annahme ERW-E3); Akte angelegt von Sonnet; Variante: alle)
+Merkmal: kanaele = 18.0 -; Anforderungen: REQ-P15, REQ-P18; Belege: B-BAT-050, sim/elektrik/e3_platine/ERWARTUNG.md
+## Frage
+Welchen Wert hat kanaele von BT-322? (Annahme ERW-E3, KI-generiert, Entwurf)
+## Alternativen
+Nicht untersucht (Annahme laut ERW-E3).
+## Entscheidung und Begründung
+Annahme Opus (Herkunft ERW-E3, ohne Quellenbeleg): 18 -. generischer 18-Kanal-AFE, eigenes KiCad-Symbol, kein Herstellerteil.
+## Folgen
+CMU-Schaltplan und Layout E3 (sim/elektrik/e3_platine/). Freigabe nur Autor bzw. Opus delegiert.
+
+### ENT-170 Mess-IC ASIL D (2026-11-24, vorgeschlagen, Opus (Annahme ERW-E3); Akte angelegt von Sonnet; Variante: alle)
+Merkmal: asil = "D" -; Anforderungen: REQ-P18; Belege: B-BAT-050, sim/elektrik/e3_platine/ERWARTUNG.md
+## Frage
+Welchen Wert hat asil von BT-322? (Annahme ERW-E3, KI-generiert, Entwurf)
+## Alternativen
+Nicht untersucht (Annahme laut ERW-E3).
+## Entscheidung und Begründung
+Annahme Opus (Herkunft ERW-E3, ohne Quellenbeleg): D -. ASIL-D-fähig (HARA BAT-DOC-24).
+## Folgen
+CMU-Schaltplan und Layout E3 (sim/elektrik/e3_platine/). Freigabe nur Autor bzw. Opus delegiert.
+
+### ENT-171 Ausgleichswiderstand LFP 23,5 Ohm (2 x 47 Ohm parallel) (2026-11-24, vorgeschlagen, Opus (Annahme ERW-E3); Akte angelegt von Sonnet; Variante: LFP)
+Merkmal: widerstand_Ohm = 23.5 Ohm; Anforderungen: REQ-P15; Belege: B-BAT-050, sim/elektrik/e3_platine/ERWARTUNG.md
+## Frage
+Welchen Wert hat widerstand_Ohm von BT-323? (Annahme ERW-E3, KI-generiert, Entwurf)
+## Alternativen
+Nicht untersucht (Annahme laut ERW-E3).
+## Entscheidung und Begründung
+Annahme Opus (Herkunft ERW-E3, ohne Quellenbeleg): 23.5 Ohm. R = U_max/I = 3,65 V / 150 mA, zwei 2512 je 1 W.
+## Folgen
+CMU-Schaltplan und Layout E3 (sim/elektrik/e3_platine/). Freigabe nur Autor bzw. Opus delegiert.
+
+### ENT-172 Ausgleichswiderstand NMC 32,45 Ohm (2 x 64,9 Ohm parallel, E96) (2026-11-24, vorgeschlagen, Opus (Annahme ERW-E3, korrigiert ERW-E3 N1); Akte angelegt von Sonnet; Variante: NMC)
+Merkmal: widerstand_Ohm = 32.45 Ohm; Anforderungen: REQ-P15; Belege: B-BAT-050, sim/elektrik/e3_platine/ERWARTUNG.md
+## Frage
+Welchen Wert hat widerstand_Ohm von BT-323? (Annahme ERW-E3, KI-generiert, Entwurf)
+## Alternativen
+| Alternative | dafür | dagegen |
+|---|---|---|
+| 2 × 68 Ω = 34 Ω (E24) | Standardreihe | 124 mA statt 130 mA (SPICE), Ausgleich 15,2 h statt 14,2 h, verfehlt ENT-146 |
+| 2 × 62 Ω = 31 Ω (E24) | Standardreihe | 135 mA, 0,57 W je Kanal, CMU > 10 W |
+| 2 × 64,9 Ω = 32,45 Ω (E96, 1 %) | trifft 130 mA (ENT-146), CMU ≈ 9,8 W wie E2 | E96 statt E24, AEC-Q200 in 2512 verfügbar (Annahme) |
+## Entscheidung und Begründung
+Annahme Opus (Herkunft ERW-E3, ohne Quellenbeleg): 32,45 Ohm (2 × 64,9 Ω, 2512, je 1 W). R = U_max/I = 4,2 V / 130 mA = 32,3 Ω. Korrektur 2026-11-24 nach SPICE E3: 34 Ω ergab 121,7 mA (ergebnis_ausgleich.json), verfehlt ENT-146. Die ERW-E3-Tabelle hatte 34 Ω irrtümlich aus der E24-Reihe gerundet.
+## Folgen
+CMU-Schaltplan und Layout E3 (sim/elektrik/e3_platine/). Freigabe nur Autor bzw. Opus delegiert.
+
+### ENT-173 Ausgleichsschalter N-MOSFET Logikpegel (2026-11-24, ersetzt (durch ENT-192), Opus (Annahme ERW-E3); Akte angelegt von Sonnet; Variante: alle)
+Merkmal: schalter = "N-MOSFET Logikpegel, R_DS,on <= 0,5 Ohm, AEC-Q101" -; Anforderungen: REQ-P15; Belege: B-BAT-050, sim/elektrik/e3_platine/ERWARTUNG.md
+## Frage
+Welchen Wert hat schalter von BT-323? (Annahme ERW-E3, KI-generiert, Entwurf)
+## Alternativen
+Nicht untersucht (Annahme laut ERW-E3).
+## Entscheidung und Begründung
+Annahme Opus (Herkunft ERW-E3, ohne Quellenbeleg): N-MOSFET Logikpegel, R_DS,on <= 0,5 Ohm, AEC-Q101 -. generisches Modell Level 1.
+## Folgen
+CMU-Schaltplan und Layout E3 (sim/elektrik/e3_platine/). Freigabe nur Autor bzw. Opus delegiert.
+
+### ENT-174 Daisy-Chain Prüfspannung 1,5 kV (2026-11-24, vorgeschlagen, Opus (Annahme ERW-E3); Akte angelegt von Sonnet; Variante: alle)
+Merkmal: pruefspannung_V = 1500.0 V; Anforderungen: REQ-P17, REQ-P19; Belege: B-BAT-050, sim/elektrik/e3_platine/ERWARTUNG.md
+## Frage
+Welchen Wert hat pruefspannung_V von BT-324? (Annahme ERW-E3, KI-generiert, Entwurf)
+## Alternativen
+Nicht untersucht (Annahme laut ERW-E3).
+## Entscheidung und Begründung
+Annahme Opus (Herkunft ERW-E3, ohne Quellenbeleg): 1500 V. Basisisolierung CMU zu CMU, ca. 2 x 76 V anliegend.
+## Folgen
+CMU-Schaltplan und Layout E3 (sim/elektrik/e3_platine/). Freigabe nur Autor bzw. Opus delegiert.
+
+### ENT-175 Sekundärschutz Schwelle je Zelle LFP 3,75 V (2026-11-24, vorgeschlagen, Opus (Annahme ERW-E3); Akte angelegt von Sonnet; Variante: LFP)
+Merkmal: schwelle_V = 3.75 V; Anforderungen: REQ-P18; Belege: B-BAT-050, B-BAT-055, sim/elektrik/e3_platine/ERWARTUNG.md
+## Frage
+Welchen Wert hat schwelle_V von BT-325? (Annahme ERW-E3, KI-generiert, Entwurf)
+## Alternativen
+Nicht untersucht (Annahme laut ERW-E3).
+## Entscheidung und Begründung
+Annahme Opus (Herkunft ERW-E3, ohne Quellenbeleg): 3.75 V. FSR-01 knapp über U_max 3,65 V.
+## Folgen
+CMU-Schaltplan und Layout E3 (sim/elektrik/e3_platine/). Freigabe nur Autor bzw. Opus delegiert.
+
+Nachtrag 2026-11-24 (ERW-E3 N7, B-BAT-055): Die Schwelle gilt je Zelle und wird von 3 x 6-Zellen-OVP geprüft (ENT-193), nicht an der Summe.
+
+### ENT-176 Sekundärschutz Schwelle je Zelle NMC 4,25 V (2026-11-24, vorgeschlagen, Opus (Annahme ERW-E3); Akte angelegt von Sonnet; Variante: NMC)
+Merkmal: schwelle_V = 4.25 V; Anforderungen: REQ-P18; Belege: B-BAT-050, B-BAT-055, sim/elektrik/e3_platine/ERWARTUNG.md
+## Frage
+Welchen Wert hat schwelle_V von BT-325? (Annahme ERW-E3, KI-generiert, Entwurf)
+## Alternativen
+Nicht untersucht (Annahme laut ERW-E3).
+## Entscheidung und Begründung
+Annahme Opus (Herkunft ERW-E3, ohne Quellenbeleg): 4.25 V. FSR-01 knapp über U_max 4,2 V.
+## Folgen
+CMU-Schaltplan und Layout E3 (sim/elektrik/e3_platine/). Freigabe nur Autor bzw. Opus delegiert.
+
+Nachtrag 2026-11-24 (ERW-E3 N7, B-BAT-055): Die Schwelle gilt je Zelle und wird von 3 x 6-Zellen-OVP geprüft (ENT-193), nicht an der Summe.
+
+### ENT-177 Sekundärschutz Verzögerung 1000 ms (2026-11-24, vorgeschlagen, Opus (Annahme ERW-E3); Akte angelegt von Sonnet; Variante: alle)
+Merkmal: verzoegerung_ms = 1000.0 ms; Anforderungen: REQ-P18; Belege: B-BAT-050, sim/elektrik/e3_platine/ERWARTUNG.md
+## Frage
+Welchen Wert hat verzoegerung_ms von BT-325? (Annahme ERW-E3, KI-generiert, Entwurf)
+## Alternativen
+Nicht untersucht (Annahme laut ERW-E3).
+## Entscheidung und Begründung
+Annahme Opus (Herkunft ERW-E3, ohne Quellenbeleg): 1000 ms. 1 s laut ERW-E3.
+## Folgen
+CMU-Schaltplan und Layout E3 (sim/elektrik/e3_platine/). Freigabe nur Autor bzw. Opus delegiert.
+
+### ENT-178 BMS-Platine Kriechstrecke HV/NV 10 mm (2026-11-24, vorgeschlagen, Opus (Annahme ERW-E3); Akte angelegt von Sonnet; Variante: alle)
+Merkmal: kriechstrecke_hv_nv_mm = 10.0 mm; Anforderungen: REQ-P17, REQ-P19; Belege: B-BAT-050, sim/elektrik/e3_platine/ERWARTUNG.md
+## Frage
+Welchen Wert hat kriechstrecke_hv_nv_mm von BT-311? (Annahme ERW-E3, KI-generiert, Entwurf)
+## Alternativen
+Nicht untersucht (Annahme laut ERW-E3).
+## Entscheidung und Begründung
+Annahme Opus (Herkunft ERW-E3, ohne Quellenbeleg): 10 mm. verstärkt, 1000-V-Klasse, nur Vorgabe (BT-311 wird in E3 nicht gebaut), Beleg fehlt.
+## Folgen
+CMU-Schaltplan und Layout E3 (sim/elektrik/e3_platine/). Freigabe nur Autor bzw. Opus delegiert.
+
+### ENT-179 Vorladung Pulsenergie 450 J (2026-11-24, vorgeschlagen, Opus (Annahme ERW-E3); Akte angelegt von Sonnet; Variante: alle)
+Merkmal: pulsenergie_J = 450.0 J; Anforderungen: REQ-P13; Belege: B-BAT-050, sim/elektrik/e3_platine/ERWARTUNG.md
+## Frage
+Welchen Wert hat pulsenergie_J von BT-712? (Annahme ERW-E3, KI-generiert, Entwurf)
+## Alternativen
+Nicht untersucht (Annahme laut ERW-E3).
+## Entscheidung und Begründung
+Annahme Opus (Herkunft ERW-E3, ohne Quellenbeleg): 450 J. Widerstand muss ½CU² = 416 J bei 912 V aushalten (Erwartung 4).
+## Folgen
+CMU-Schaltplan und Layout E3 (sim/elektrik/e3_platine/). Freigabe nur Autor bzw. Opus delegiert.
+
+### ENT-180 Vorladung Schalter Vorladeschütz (2026-11-24, vorgeschlagen, Opus (Annahme ERW-E3); Akte angelegt von Sonnet; Variante: alle)
+Merkmal: schalter = "Vorladeschütz + Widerstand" -; Anforderungen: REQ-P13; Belege: B-BAT-050, sim/elektrik/e3_platine/ERWARTUNG.md
+## Frage
+Welchen Wert hat schalter von BT-712? (Annahme ERW-E3, KI-generiert, Entwurf)
+## Alternativen
+Nicht untersucht (Annahme laut ERW-E3).
+## Entscheidung und Begründung
+Annahme Opus (Herkunft ERW-E3, ohne Quellenbeleg): Vorladeschütz + Widerstand -. MOSFET-Variante später aus KR.
+## Folgen
+CMU-Schaltplan und Layout E3 (sim/elektrik/e3_platine/). Freigabe nur Autor bzw. Opus delegiert.
+
+### ENT-181 Messfilter Widerstand 100 Ohm (2026-11-24, vorgeschlagen, Opus (Annahme ERW-E3 N1); Akte angelegt von Sonnet; Variante: alle)
+Merkmal: filter_R_Ohm = 100.0 Ohm; Anforderungen: REQ-P17; Belege: B-BAT-050, sim/elektrik/e3_platine/ERWARTUNG.md
+## Frage
+Welchen Wert hat filter_R_Ohm von BT-323? (Annahme ERW-E3 N1, KI-generiert, Entwurf)
+## Alternativen
+Nicht untersucht.
+## Entscheidung und Begründung
+Annahme Opus (ERW-E3, ohne Quellenbeleg): 100 Ohm. EMV und Aliasing.
+## Folgen
+CMU-Schaltplan und Layout E3.
+
+### ENT-182 Messfilter Kondensator 100 nF (2026-11-24, vorgeschlagen, Opus (Annahme ERW-E3 N1); Akte angelegt von Sonnet; Variante: alle)
+Merkmal: filter_C_nF = 100.0 nF; Anforderungen: REQ-P17; Belege: B-BAT-050, sim/elektrik/e3_platine/ERWARTUNG.md
+## Frage
+Welchen Wert hat filter_C_nF von BT-323? (Annahme ERW-E3 N1, KI-generiert, Entwurf)
+## Alternativen
+Nicht untersucht.
+## Entscheidung und Begründung
+Annahme Opus (ERW-E3, ohne Quellenbeleg): 100 nF. EMV und Aliasing.
+## Folgen
+CMU-Schaltplan und Layout E3.
+
+### ENT-183 CMU-Platine Kriechstrecke Daisy-Chain-Ausgang 2,5 mm (2026-11-24, vorgeschlagen, Opus (Annahme ERW-E3 N1); Akte angelegt von Sonnet; Variante: alle)
+Merkmal: kriechstrecke_daisy_mm = 2.5 mm; Anforderungen: REQ-P17, REQ-P19; Belege: B-BAT-050, sim/elektrik/e3_platine/ERWARTUNG.md
+## Frage
+Welchen Wert hat kriechstrecke_daisy_mm von BT-321? (Annahme ERW-E3 N1, KI-generiert, Entwurf)
+## Alternativen
+Nicht untersucht.
+## Entscheidung und Begründung
+Annahme Opus (ERW-E3, ohne Quellenbeleg): 2.5 mm. IEC 60664-1 PD2 IIIa aus dem Gedächtnis, Beleg fehlt.
+## Folgen
+CMU-Schaltplan und Layout E3.
+
+### ENT-184 CMU-Platine Wärmeabfuhr: Wärmeleitpad zur Kühlplatte (KR1 K2) (2026-11-24, entschieden (Mensch), Autor (Auswahl 2026-11-24 im Chat), Vorschlag Opus aus KR1; Variante: alle)
+Merkmal: waermeabfuhr = waermeleitpad_kuehlplatte "-"; Anforderungen: REQ-P15, REQ-P20, REQ-D15; Belege: B-BAT-051, pm/kreativ/KR1/ERGEBNIS.md, pm/kreativ/KR1/rang.json, sim/elektrik/e3_platine/ergebnis_waerme.json
+## Frage
+Wie kommt die Ausgleichswärme der CMU (9,6–10 W auf 120 × 60 mm, ohne Wärmepfad 112–184 °C, B-BAT-051) unter die 105-°C-Grenze, ohne die Ausgleichszeit zu verlängern?
+## Alternativen
+Herkunft: KR1 (TRIZ, Morphologischer Kasten, Kopfstand, Paarvergleich mit den Gewichten des Autors, Lauf 3). K1 und K3 schieden vor dem Vergleich an der Festforderung 105 °C aus.
+
+| Alternative | dafür | dagegen |
+|---|---|---|
+| K2 passiv + Wärmeleitpad zur Kühlplatte (**gewählt**) | Rang 0,544 (Autor) bzw. 0,560 (gleich), bewährt, Platine bleibt fast gleich | Pad als neue mechanische Fehlerquelle (Lösen, Alterung); Wirkung muss E3b zeigen |
+| K6 aktiv kapazitiv | Rang 0,563 (Autor), kaum Verlustwärme, hoher Wirkungsgrad | mehr Schalter und Steuerlogik (FSR), Serienreife unbelegt, Platine neu |
+| K4 Widerstände auf Kühlplatte bzw. Zellverbinder | Wärme ganz aus der CMU | Leitungen von der CMU zum Widerstand, mehr Fehlermöglichkeiten |
+| K5 aktiv induktiv | kaum Verlustwärme | Übertrager, Kosten, Reife, Rang 0,421 |
+| K1 Ist (Konvektion), K3 getaktet | – | verfehlen 105 °C (K3 verdoppelt die mittlere Wärme) |
+## Entscheidung und Begründung
+K2: Der Autor wählt es nach Vorschlag Opus. K6 und K2 liegen innerhalb der Empfindlichkeitsspanne. Das hohe Gewicht des Wirkungsgrads zählt beim Ausgleich wenig, denn verschoben wird nur die kleine Ladungsdifferenz (Einschätzung Opus, nicht gerechnet). K2 löst die Festforderung mit bewährter Technik und den geringsten Änderungen. Gilt für beide Varianten: Der Befund (LFP 9,99 W, NMC 9,64 W) ist physikalisch gleich, der Pilot lief für NMC.
+## Folgen
+- E3b (Elmer): Platinentemperatur mit Pad nachweisen. Dicke und Wärmeleitfähigkeit des Pads werden eigene Akten.
+- Pack-CAD: Pad zwischen CMU-Unterseite und Kühlplatte bzw. Gehäuse, Bauraum 10 mm prüfen.
+- FMEA: Pad gelöst oder gealtert → Übertemperatur. Erkennen über einen Temperaturfühler auf der CMU, Strom zurücknehmen (Kopfstand KR1).
+- K6 bleibt Rückfalllösung, falls E3b verfehlt.
+
+### ENT-185 Wärmeleitpad CMU 1,0 mm (2026-11-24, entschieden (Opus, delegiert durch Autor 2026-11-24), Opus (Annahme ERW-E3b, durch E3b bestätigt); Variante: alle)
+Merkmal: pad_dicke_mm = 1.0 "mm"; Anforderungen: REQ-P20, REQ-P15; Belege: sim/elektrik/e3b_platine_waerme/ergebnis.json, sim/elektrik/e3b_platine_waerme/ERWARTUNG.md, ENT-184
+## Frage
+Wärmeleitpad CMU 1,0 mm: konservative Auslegung des Wärmepfads nach ENT-184.
+## Alternativen
+| Alternative | dafür | dagegen |
+|---|---|---|
+| Pad + 8 Vias je Paar (gewählt) | T_max 52,6 °C (konservativ, Cu ohne Querleitung, LFP) bzw. 49,1 °C | Vias im Layout setzen |
+| Pad ohne Vias | billiger (OPT-003) | 93,9 °C konservativ, nur 11 K Reserve |
+| ohne Pad | – | 120 °C > 105 °C |
+## Entscheidung und Begründung
+E3b (Elmer, zwei Netze, Netzunterschied ≤ 0,55 K): Mit Pad und Vias bleibt die Platine im ungünstigsten Modellfall bei ≤ 52,6 °C, Reserve 52 K zur Grenze 105 °C. Wand mit 45 °C angesetzt (konservativ, die Wand ist an die Kühlplatten angebunden). Regel „erst konservativ“: Die Vias bleiben drin.
+## Folgen
+Layout E3: Vias unter jedem Widerstandspaar setzen. Pack-CAD: Pad zwischen CMU und Rahmen, Bauraum prüfen. OPT-003 und OPT-004 bleiben zurückgestellt.
+
+### ENT-186 Wärmeleitpad CMU λ 3 W/mK (2026-11-24, entschieden (Opus, delegiert durch Autor 2026-11-24), Opus (Annahme ERW-E3b, durch E3b bestätigt); Variante: alle)
+Merkmal: pad_lambda_W_mK = 3.0 "W/mK"; Anforderungen: REQ-P20, REQ-P15; Belege: sim/elektrik/e3b_platine_waerme/ergebnis.json, sim/elektrik/e3b_platine_waerme/ERWARTUNG.md, ENT-184
+## Frage
+Wärmeleitpad CMU λ 3 W/mK: konservative Auslegung des Wärmepfads nach ENT-184.
+## Alternativen
+| Alternative | dafür | dagegen |
+|---|---|---|
+| Pad + 8 Vias je Paar (gewählt) | T_max 52,6 °C (konservativ, Cu ohne Querleitung, LFP) bzw. 49,1 °C | Vias im Layout setzen |
+| Pad ohne Vias | billiger (OPT-003) | 93,9 °C konservativ, nur 11 K Reserve |
+| ohne Pad | – | 120 °C > 105 °C |
+## Entscheidung und Begründung
+E3b (Elmer, zwei Netze, Netzunterschied ≤ 0,55 K): Mit Pad und Vias bleibt die Platine im ungünstigsten Modellfall bei ≤ 52,6 °C, Reserve 52 K zur Grenze 105 °C. Wand mit 45 °C angesetzt (konservativ, die Wand ist an die Kühlplatten angebunden). Regel „erst konservativ“: Die Vias bleiben drin.
+## Folgen
+Layout E3: Vias unter jedem Widerstandspaar setzen. Pack-CAD: Pad zwischen CMU und Rahmen, Bauraum prüfen. OPT-003 und OPT-004 bleiben zurückgestellt.
+
+### ENT-187 Thermische Vias 8 je Widerstandspaar (2026-11-24, entschieden (Opus, delegiert durch Autor 2026-11-24), Opus (Annahme ERW-E3b, durch E3b bestätigt); Variante: alle)
+Merkmal: vias_je_widerstandspaar = 8.0 "-"; Anforderungen: REQ-P20, REQ-P15; Belege: sim/elektrik/e3b_platine_waerme/ergebnis.json, sim/elektrik/e3b_platine_waerme/ERWARTUNG.md, ENT-184
+## Frage
+Thermische Vias 8 je Widerstandspaar: konservative Auslegung des Wärmepfads nach ENT-184.
+## Alternativen
+| Alternative | dafür | dagegen |
+|---|---|---|
+| Pad + 8 Vias je Paar (gewählt) | T_max 52,6 °C (konservativ, Cu ohne Querleitung, LFP) bzw. 49,1 °C | Vias im Layout setzen |
+| Pad ohne Vias | billiger (OPT-003) | 93,9 °C konservativ, nur 11 K Reserve |
+| ohne Pad | – | 120 °C > 105 °C |
+## Entscheidung und Begründung
+E3b (Elmer, zwei Netze, Netzunterschied ≤ 0,55 K): Mit Pad und Vias bleibt die Platine im ungünstigsten Modellfall bei ≤ 52,6 °C, Reserve 52 K zur Grenze 105 °C. Wand mit 45 °C angesetzt (konservativ, die Wand ist an die Kühlplatten angebunden). Regel „erst konservativ“: Die Vias bleiben drin.
+## Folgen
+Layout E3: Vias unter jedem Widerstandspaar setzen. Pack-CAD: Pad zwischen CMU und Rahmen, Bauraum prüfen. OPT-003 und OPT-004 bleiben zurückgestellt.
+
+### ENT-188 BMS-Platine BT-311 Länge 160 mm (2026-11-24, entschieden (Opus, delegiert durch Autor 2026-11-23), Opus (Annahme ERW-E3c); Akte angelegt von Sonnet; Variante: alle)
+Merkmal: laenge_mm = 160.0 mm; Anforderungen: REQ-P15, REQ-P19; Belege: sim/elektrik/e3c_bms_platine/ERWARTUNG.md
+## Frage
+Länge 160 mm (Erwartung 1: ≈ 160 x 100 mm). Festlegen für die BMS-Leiterplatte BT-311.
+## Alternativen
+| Alternative | dafür | dagegen |
+|---|---|---|
+| Wert dieser Akte | konservativ nach ERW-E3c | Optimierungen (OPT-009: Schlitz, CTI) bewusst zurückgestellt |
+## Entscheidung und Begründung
+Annahme Opus (Herkunft ERW-E3c, `sim/elektrik/e3c_bms_platine/ERWARTUNG.md`, Tabelle Teil B / Erwartung 1), noch nicht gerechnet; Sonnet hat sie nur eingetragen. Regel „erst konservativ“.
+## Folgen
+Umriss der BMS-Platine; muss in BT-310 (200 x 150 mm, ENT-139/140) und die Schaltbox passen.
+
+---
+*KI-generiert (Claude Sonnet, 2026-11-24), im Auftrag von Opus. Status Entwurf.*
+
+### ENT-189 BMS-Platine BT-311 Breite 100 mm (2026-11-24, entschieden (Opus, delegiert durch Autor 2026-11-23), Opus (Annahme ERW-E3c); Akte angelegt von Sonnet; Variante: alle)
+Merkmal: breite_mm = 100.0 mm; Anforderungen: REQ-P15, REQ-P19; Belege: sim/elektrik/e3c_bms_platine/ERWARTUNG.md
+## Frage
+Breite 100 mm (Erwartung 1: ≈ 160 x 100 mm). Festlegen für die BMS-Leiterplatte BT-311.
+## Alternativen
+| Alternative | dafür | dagegen |
+|---|---|---|
+| Wert dieser Akte | konservativ nach ERW-E3c | Optimierungen (OPT-009: Schlitz, CTI) bewusst zurückgestellt |
+## Entscheidung und Begründung
+Annahme Opus (Herkunft ERW-E3c, `sim/elektrik/e3c_bms_platine/ERWARTUNG.md`, Tabelle Teil B / Erwartung 1), noch nicht gerechnet; Sonnet hat sie nur eingetragen. Regel „erst konservativ“.
+## Folgen
+wie Länge.
+
+---
+*KI-generiert (Claude Sonnet, 2026-11-24), im Auftrag von Opus. Status Entwurf.*
+
+### ENT-190 BMS-Platine BT-311 vier Lagen (2026-11-24, entschieden (Opus, delegiert durch Autor 2026-11-23), Opus (Annahme ERW-E3c); Akte angelegt von Sonnet; Variante: alle)
+Merkmal: lagen = 4.0 "-"; Anforderungen: REQ-P15, REQ-P19; Belege: sim/elektrik/e3c_bms_platine/ERWARTUNG.md
+## Frage
+4 Lagen, FR4 (Tabelle Teil B). Festlegen für die BMS-Leiterplatte BT-311.
+## Alternativen
+| Alternative | dafür | dagegen |
+|---|---|---|
+| Wert dieser Akte | konservativ nach ERW-E3c | Optimierungen (OPT-009: Schlitz, CTI) bewusst zurückgestellt |
+## Entscheidung und Begründung
+Annahme Opus (Herkunft ERW-E3c, `sim/elektrik/e3c_bms_platine/ERWARTUNG.md`, Tabelle Teil B / Erwartung 1), noch nicht gerechnet; Sonnet hat sie nur eingetragen. Regel „erst konservativ“.
+## Folgen
+vier Lagen: zwei Innenlagen für Versorgung und Masse, getrennte Zonen HV/NV.
+
+---
+*KI-generiert (Claude Sonnet, 2026-11-24), im Auftrag von Opus. Status Entwurf.*
+
+### ENT-191 BMS-Platine Kriechstrecke HV/NV 10 mm (Luftstrecke 8 mm, Höhe 3000 m) (2026-11-24, entschieden (Opus, delegiert durch Autor 2026-11-23), Opus (Annahme ERW-E3c); Akte angelegt von Sonnet; Variante: alle)
+Merkmal: kriechstrecke_hv_nv_mm = 10.0 mm; Anforderungen: REQ-P17, REQ-P18, REQ-P19; Belege: sim/elektrik/e3c_bms_platine/ERWARTUNG.md
+## Frage
+Kriechstrecke 10 mm HV/NV, Luftstrecke 8 mm (inkl. Höhe 3000 m, Faktor 1,25). Festlegen für die BMS-Leiterplatte BT-311.
+## Alternativen
+| Alternative | dafür | dagegen |
+|---|---|---|
+| Wert dieser Akte | konservativ nach ERW-E3c | Optimierungen (OPT-009: Schlitz, CTI) bewusst zurückgestellt |
+## Entscheidung und Begründung
+Annahme Opus (Herkunft ERW-E3c, `sim/elektrik/e3c_bms_platine/ERWARTUNG.md`, Tabelle Teil B / Erwartung 1), noch nicht gerechnet; Sonnet hat sie nur eingetragen. Regel „erst konservativ“.
+## Folgen
+durchgehende Sperrzone; Schlitz = OPT-009, nicht gebaut; verstärkte Isolation zur ersten CMU (REQ-P17, REQ-P18).
+
+---
+*KI-generiert (Claude Sonnet, 2026-11-24), im Auftrag von Opus. Status Entwurf.*
+
+### ENT-192 Ausgleichsschalter Doppel-N-FET SOT-363, zwei Schalter in Reihe (2026-11-24, vorgeschlagen (Opus, delegiert durch Autor 2026-11-23), Opus (Maßnahme M1 der FMEDA E3d, ERW-E3 N7); Akte angelegt von Sonnet; Variante: alle)
+Merkmal: schalter = "Doppel-N-FET SOT-363, zwei Schalter in Reihe, getrennte Gates, R_DS,on je FET <= 0,5 Ohm, AEC-Q101" -; Anforderungen: REQ-P15, REQ-P18; Belege: B-BAT-055, sim/elektrik/e3d_fmeda/ERGEBNIS.md, sim/elektrik/e3_platine/ERWARTUNG.md Nachtrag 7
+## Frage
+Wie wird ein Ausgleichskanal so geschaltet, dass ein einzelner FET-Kurzschluss den Ausgleich nicht dauerhaft einschaltet (SG-02, ASIL C)?
+## Alternativen
+| Alternative | dafür | dagegen |
+|---|---|---|
+| Einzel-FET (ENT-173) | ein Bauteil | FET-Kurzschluss hält den Ausgleich an (SPFM SG-02 95,71 %) |
+| Doppel-N-FET SOT-363, beide in Reihe | gleiche Gehäuseanzahl, SPFM SG-02 97,85 % (E3d) | zweiter Gate-Ausgang am AFE nötig (generisch) |
+## Entscheidung und Begründung
+Doppel-N-FET im SOT-363 mit beiden FETs in Reihe (Drain 1 an den Widerstand, Source 2 an das Zellminus). Die Gates werden getrennt vom AFE angesteuert (zweiter Ausgang je Kanal, generisch, Annahme). Maßnahme M1 aus E3d, Pflicht für das ASIL-C-Ziel von SG-02. Ersetzt ENT-173 (OPT-013 erledigt).
+## Folgen
+CMU-Schaltplan und Layout E3 (18 Gehäuse bleiben), AFE braucht 18 zusätzliche Gate-Ausgänge (Footprint LQFP-80). FMEDA E3d. Freigabe nur Autor bzw. Opus delegiert.
+
+### ENT-193 Sekundärschutz 3 x 6-Zellen-Überspannungsschutz TSSOP-16, Messung je Zelle (2026-11-24, vorgeschlagen (Opus, delegiert durch Autor 2026-11-23), Opus (Korrektur ERW-E3 N7); Akte angelegt von Sonnet; Variante: alle)
+Merkmal: bauform = "3 x generischer 6-Zellen-Überspannungsschutz, TSSOP-16, je 7 Messeingänge, Ausgänge wired-OR auf ABSCHALT" -; Anforderungen: REQ-P18; Belege: B-BAT-055, sim/elektrik/e3d_fmeda/ERGEBNIS.md, sim/elektrik/e3_platine/ERWARTUNG.md Nachtrag 7
+## Frage
+Wie misst der Sekundärschutz jede Zelle, damit die Schwelle je Zelle (ENT-175/176) prüfbar ist (FSR-01)?
+## Alternativen
+| Alternative | dafür | dagegen |
+|---|---|---|
+| 1 x Summe VTOP/VBOT (bisher) | ein Bauteil | misst die Summe, Einzelzelle nicht prüfbar, FSR-01 nicht erfüllt |
+| 3 x 6-Zellen-OVP | je Zelle, konservativ, bewährtes Prinzip | 2 Bauteile mehr, mehr Platz |
+## Entscheidung und Begründung
+3 x generischer 6-Zellen-Überspannungsschutz (TSSOP-16, je 7 Messeingänge an den T-Netzen: T0–T6, T6–T12, T12–T18). Die Ausgänge liegen als wired-OR auf ABSCHALT (FSR-06). Die Schwelle (ENT-175/176) gilt je Zelle.
+## Folgen
+CMU-Schaltplan und Layout E3: 3 Teile statt 1. FMEDA E3d (FSR-01, neu FSR-12). Freigabe nur Autor bzw. Opus delegiert.
+
+### ENT-194 Servicedeckel LFP: lichte Höhe Kopf M8 + 3 mm (2026-11-24, entschieden (Opus, delegiert durch Autor 2026-11-23), Opus (Annahme ERW-E3c), umgesetzt Sonnet E3c; Variante: alle)
+Merkmal: lichte_hoehe_zugabe_mm = 3.0 "mm"; Anforderungen: REQ-P13; Belege: sim/elektrik/e3c_bms_platine/ERWARTUNG.md, sim/elektrik/e3c_bms_platine/ERGEBNIS.md
+## Frage
+Was war zu entscheiden?
+## Alternativen
+| Alternative | dafür | dagegen |
+|---|---|---|
+## Entscheidung und Begründung
+Warum diese, mit Bezug auf Anforderung und Beleg.
+## Folgen
+Was hängt davon ab (andere Bauteile, Merkmale, Risiken RIS-…)?
+
+## Begründung
+Konservative Annahme aus ERW-E3c, in E3c umgesetzt und geprüft (DRC 0, LFP 0 Kollisionen). Klare Empfehlung, daher Opus delegiert.
+
+### ENT-195 BMS-Platine Luftstrecke HV/NV 8 mm (3000 m) (2026-11-24, entschieden (Opus, delegiert durch Autor 2026-11-23), Opus (Annahme ERW-E3c), umgesetzt Sonnet E3c; Variante: alle)
+Merkmal: luftstrecke_hv_nv_mm = 8.0 "mm"; Anforderungen: REQ-P19; Belege: sim/elektrik/e3c_bms_platine/ERWARTUNG.md, sim/elektrik/e3c_bms_platine/ERGEBNIS.md
+## Frage
+Was war zu entscheiden?
+## Alternativen
+| Alternative | dafür | dagegen |
+|---|---|---|
+## Entscheidung und Begründung
+Warum diese, mit Bezug auf Anforderung und Beleg.
+## Folgen
+Was hängt davon ab (andere Bauteile, Merkmale, Risiken RIS-…)?
+
+## Begründung
+Konservative Annahme aus ERW-E3c, in E3c umgesetzt und geprüft (DRC 0, LFP 0 Kollisionen). Klare Empfehlung, daher Opus delegiert.
+
+### ENT-196 BMS-Platine Abstand NV-Bereich 0,15 mm (2026-11-24, entschieden (Opus, delegiert durch Autor 2026-11-23), Opus (Annahme ERW-E3c), umgesetzt Sonnet E3c; Variante: alle)
+Merkmal: abstand_nv_mm = 0.15 "mm"; Anforderungen: REQ-P19; Belege: sim/elektrik/e3c_bms_platine/ERWARTUNG.md, sim/elektrik/e3c_bms_platine/ERGEBNIS.md
+## Frage
+Was war zu entscheiden?
+## Alternativen
+| Alternative | dafür | dagegen |
+|---|---|---|
+## Entscheidung und Begründung
+Warum diese, mit Bezug auf Anforderung und Beleg.
+## Folgen
+Was hängt davon ab (andere Bauteile, Merkmale, Risiken RIS-…)?
+
+## Begründung
+Konservative Annahme aus ERW-E3c, in E3c umgesetzt und geprüft (DRC 0, LFP 0 Kollisionen). Klare Empfehlung, daher Opus delegiert.
+
+### ENT-197 BMS-Platine drei Schützkanäle (Plus, Minus, Vorladung) (2026-11-24, entschieden (Opus, delegiert durch Autor 2026-11-23), Opus (Annahme ERW-E3c), umgesetzt Sonnet E3c; Variante: alle)
+Merkmal: schuetzkanaele = 3.0 "-"; Anforderungen: REQ-P18; Belege: sim/elektrik/e3c_bms_platine/ERWARTUNG.md, sim/elektrik/e3c_bms_platine/ERGEBNIS.md
+## Frage
+Was war zu entscheiden?
+## Alternativen
+| Alternative | dafür | dagegen |
+|---|---|---|
+## Entscheidung und Begründung
+Warum diese, mit Bezug auf Anforderung und Beleg.
+## Folgen
+Was hängt davon ab (andere Bauteile, Merkmale, Risiken RIS-…)?
+
+## Begründung
+Konservative Annahme aus ERW-E3c, in E3c umgesetzt und geprüft (DRC 0, LFP 0 Kollisionen). Klare Empfehlung, daher Opus delegiert.
+
+### ENT-198 Schützansteuerung Haltestrom 0,45 A (Sparschaltung OPT-006) (2026-11-24, vorgeschlagen, Opus (Annahme ERW-E3c N1), umgesetzt Sonnet; Variante: alle)
+Merkmal: haltestrom_A = 0.45 "A"; Anforderungen: REQ-P18; Belege: sim/elektrik/e3c_bms_platine/ERWARTUNG.md, sim/elektrik/e3c_bms_platine/ergebnis_schuetz.json
+## Frage
+Mit welchem Haltestrom wird das Schütz nach dem Anzug gehalten (0,3 x I_Anzug 1,5 A, PWM 20 kHz)?
+## Alternativen
+| Alternative | dafür | dagegen |
+|---|---|---|
+| Haltestrom 0,45 A | Haltleistung rund 1,5 W statt 18 W | Abfallstrom 0,225 A liegt darunter, Reserve zum Abfall klein |
+| Ohne Sparschaltung (Dauerstrom 1,5 A, 18 W je Schütz) | einfach | 3 x 18 W Dauerverlust (OPT-006) |
+## Entscheidung und Begründung
+Haltestrom 0,45 A (0,3 x 1,5 A). Annahme Opus (ERW-E3c N1) aus ERWARTUNG.md Nachtrag 1, solange keine Schützdaten vorliegen; SPICE: ergebnis_schuetz.json. Vorgeschlagen, nicht freigegeben.
+## Folgen
+Schaltung BT-311: Freilaufdiode je Kanal (3 Dioden); Diagnose über Spulenstrom-Shunt (SG-05). Merkmale für Anzugzeit, PWM-Frequenz, Spulendaten fehlen im Bauteilbaum (gemeldet).
+
+### ENT-199 Schützansteuerung Löschung Zener 36 V (Sparschaltung OPT-006) (2026-11-24, vorgeschlagen, Opus (Annahme ERW-E3c N1), umgesetzt Sonnet; Variante: alle)
+Merkmal: loeschung = "Zener 36 V (Löschpfad Diode + Zener nach GND)" "-"; Anforderungen: REQ-P18; Belege: sim/elektrik/e3c_bms_platine/ERWARTUNG.md, sim/elektrik/e3c_bms_platine/ergebnis_schuetz.json
+## Frage
+Wie wird die Spule beim Öffnen gelöscht?
+## Alternativen
+| Alternative | dafür | dagegen |
+|---|---|---|
+| Zener 36 V im Löschpfad | schneller Stromabbau | Zener-Verlustenergie wenige mJ |
+| Ohne Sparschaltung (Dauerstrom 1,5 A, 18 W je Schütz) | einfach | 3 x 18 W Dauerverlust (OPT-006) |
+## Entscheidung und Begründung
+Löschung über Zener 36 V (Spulenende N über Diode und Zener nach GND, PWM-Freilauf über Diode von GND auf das HS-Ende). Annahme Opus (ERW-E3c N1) aus ERWARTUNG.md Nachtrag 1, solange keine Schützdaten vorliegen; SPICE: ergebnis_schuetz.json. Vorgeschlagen, nicht freigegeben.
+## Folgen
+Pflicht für SG-01/03 (Trennen innerhalb der FTTI). Zener 36 V ist Annahme.
+
+### ENT-200 SV1b Steckfreigang Hauptschütze Spulenstecker (2026-11-25, vorgeschlagen, Opus (Annahme ERW-SV1 N2), vorbereitet Sonnet SV1b; Variante: alle)
+Merkmal: steckfreigang_mm = "Steckerlänge + Steckweg 8 + Greifraum 25; quer je 10" "mm"; Anforderungen: REQ-P13, REQ-P14; Belege: sim/mechanik/sv1_stecker_verschraubung/ERWARTUNG.md (ERW-SV1 N2), cad/pack/entwurf/annahmen_sv1.json, sim/mechanik/sv1_stecker_verschraubung/ERGEBNIS.md
+## Frage
+Welche Freiraumregel (Steckfreigang) gilt für die Stecker dieses Bauteils im Pack-CAD (Merkmal steckfreigang_mm)?
+## Alternativen
+| Alternative | dafür | dagegen |
+|---|---|---|
+| Wert der ERW-SV1 (gewählt, konservativ) | liegt vor, Regel „erst konservativ“ | nicht belegt (Annahme) |
+| Kleinerer Freigang bzw. weniger Befestigung | weniger Bauraum | nicht konservativ, Service- und Vibrationsfall (REQ-P13, REQ-P20) |
+## Entscheidung und Begründung
+Regel ERW-SV1: in Steckrichtung Steckerlänge + Steckweg + 25 mm Greifraum, quer je 10 mm. Steckweg 8 mm = A_sv1_steckweg_platine_mm (Spulenstecker seitlich +y, Gegenstück = Schütz). Konservativ (Autor 2026-11-24).
+## Folgen
+CAD: Körper `Steckfreigang_*` in der Gruppe E2_Steckfreigang (cad/pack/pack_e2d.py PACK_SV1=1), Kollisionsprüfung gegen feste Teile. Verletzungen sind in `sim/mechanik/sv1_stecker_verschraubung/ERGEBNIS.md` (v0.2) gruppiert und gehen an Opus.
+
+> KI-generiert (Claude Sonnet, 2026-11-25), Entwurf, Status vorgeschlagen. Der Wert ist eine **Annahme** (Herkunft ERW-SV1), kein belegter Wert.
+
+### ENT-201 SV1b Steckfreigang Service-Trennstecker (2026-11-25, vorgeschlagen, Opus (Annahme ERW-SV1 N2), vorbereitet Sonnet SV1b; Variante: alle)
+Merkmal: steckfreigang_mm = "Steckerhöhe + Steckweg 10 + Greifraum 25; quer je 10; Handraum Ø 75" "mm"; Anforderungen: REQ-P13, REQ-P07; Belege: sim/mechanik/sv1_stecker_verschraubung/ERWARTUNG.md (ERW-SV1 N2), cad/pack/entwurf/annahmen_sv1.json, sim/mechanik/sv1_stecker_verschraubung/ERGEBNIS.md
+## Frage
+Welche Freiraumregel (Steckfreigang) gilt für die Stecker dieses Bauteils im Pack-CAD (Merkmal steckfreigang_mm)?
+## Alternativen
+| Alternative | dafür | dagegen |
+|---|---|---|
+| Wert der ERW-SV1 (gewählt, konservativ) | liegt vor, Regel „erst konservativ“ | nicht belegt (Annahme) |
+| Kleinerer Freigang bzw. weniger Befestigung | weniger Bauraum | nicht konservativ, Service- und Vibrationsfall (REQ-P13, REQ-P20) |
+## Entscheidung und Begründung
+Regel ERW-SV1, Steckweg 10 mm = A_sv1_steckweg_service_mm, Stecker von oben durch die Deckelöffnung, Handraum Ø 75 über dem Stecker (Servicefall).
+## Folgen
+CAD: Körper `Steckfreigang_*` in der Gruppe E2_Steckfreigang (cad/pack/pack_e2d.py PACK_SV1=1), Kollisionsprüfung gegen feste Teile. Verletzungen sind in `sim/mechanik/sv1_stecker_verschraubung/ERGEBNIS.md` (v0.2) gruppiert und gehen an Opus.
+
+> KI-generiert (Claude Sonnet, 2026-11-25), Entwurf, Status vorgeschlagen. Der Wert ist eine **Annahme** (Herkunft ERW-SV1), kein belegter Wert.
+
+### ENT-202 SV1b Steckfreigang HV-Steckverbinder (2026-11-25, vorgeschlagen, Opus (Annahme ERW-SV1 N2), vorbereitet Sonnet SV1b; Variante: alle)
+Merkmal: steckfreigang_mm = "HV 250 A: Steckweg 30 + Länge 40 + Greifraum 25 (gesamt 95), quer je 10; HV 40 A: Steckerhöhe + Kappe 10 + Greifraum 25, quer je 10; Handraum Ø 75" "mm"; Anforderungen: REQ-P13, REQ-P07; Belege: sim/mechanik/sv1_stecker_verschraubung/ERWARTUNG.md (ERW-SV1 N2), cad/pack/entwurf/annahmen_sv1.json, sim/mechanik/sv1_stecker_verschraubung/ERGEBNIS.md
+## Frage
+Welche Freiraumregel (Steckfreigang) gilt für die Stecker dieses Bauteils im Pack-CAD (Merkmal steckfreigang_mm)?
+## Alternativen
+| Alternative | dafür | dagegen |
+|---|---|---|
+| Wert der ERW-SV1 (gewählt, konservativ) | liegt vor, Regel „erst konservativ“ | nicht belegt (Annahme) |
+| Kleinerer Freigang bzw. weniger Befestigung | weniger Bauraum | nicht konservativ, Service- und Vibrationsfall (REQ-P13, REQ-P20) |
+## Entscheidung und Begründung
+Regel ERW-SV1; A_sv1_steckweg_hv250_mm = 30, A_sv1_stecker_kappe_mm = 10, A_sv1_greifraum_mm = 25, A_sv1_quer_mm = 10, A_sv1_handraum_d_mm = 75. HV 250 A koaxial entlang des Körpers (Vereinfachung, ERGEBNIS SV1 Punkt 5).
+## Folgen
+CAD: Körper `Steckfreigang_*` in der Gruppe E2_Steckfreigang (cad/pack/pack_e2d.py PACK_SV1=1), Kollisionsprüfung gegen feste Teile. Verletzungen sind in `sim/mechanik/sv1_stecker_verschraubung/ERGEBNIS.md` (v0.2) gruppiert und gehen an Opus.
+
+> KI-generiert (Claude Sonnet, 2026-11-25), Entwurf, Status vorgeschlagen. Der Wert ist eine **Annahme** (Herkunft ERW-SV1), kein belegter Wert.
+
+### ENT-203 SV1b Steckfreigang NV-Steckverbinder (2026-11-25, vorgeschlagen, Opus (Annahme ERW-SV1 N2), vorbereitet Sonnet SV1b; Variante: alle)
+Merkmal: steckfreigang_mm = "Steckerhöhe + Kappe 10 + Greifraum 25; quer je 10; Handraum Ø 75" "mm"; Anforderungen: REQ-P13, REQ-P07; Belege: sim/mechanik/sv1_stecker_verschraubung/ERWARTUNG.md (ERW-SV1 N2), cad/pack/entwurf/annahmen_sv1.json, sim/mechanik/sv1_stecker_verschraubung/ERGEBNIS.md
+## Frage
+Welche Freiraumregel (Steckfreigang) gilt für die Stecker dieses Bauteils im Pack-CAD (Merkmal steckfreigang_mm)?
+## Alternativen
+| Alternative | dafür | dagegen |
+|---|---|---|
+| Wert der ERW-SV1 (gewählt, konservativ) | liegt vor, Regel „erst konservativ“ | nicht belegt (Annahme) |
+| Kleinerer Freigang bzw. weniger Befestigung | weniger Bauraum | nicht konservativ, Service- und Vibrationsfall (REQ-P13, REQ-P20) |
+## Entscheidung und Begründung
+Regel ERW-SV1 für den NV-Stecker 26-polig auf dem Deckel (Steckrichtung senkrecht zum Deckel).
+## Folgen
+CAD: Körper `Steckfreigang_*` in der Gruppe E2_Steckfreigang (cad/pack/pack_e2d.py PACK_SV1=1), Kollisionsprüfung gegen feste Teile. Verletzungen sind in `sim/mechanik/sv1_stecker_verschraubung/ERGEBNIS.md` (v0.2) gruppiert und gehen an Opus.
+
+> KI-generiert (Claude Sonnet, 2026-11-25), Entwurf, Status vorgeschlagen. Der Wert ist eine **Annahme** (Herkunft ERW-SV1), kein belegter Wert.
+
+### ENT-204 SV1b Steckfreigang Messleitungen (FPC und Daisy auf der CMU) (2026-11-25, vorgeschlagen, Opus (Annahme ERW-SV1 N2), vorbereitet Sonnet SV1b; Variante: alle)
+Merkmal: steckfreigang_mm = "Steckerlänge + Steckweg 8 + Greifraum 25; quer je 10 (parallel zur Platine, ±y)" "mm"; Anforderungen: REQ-P13, REQ-P14; Belege: sim/mechanik/sv1_stecker_verschraubung/ERWARTUNG.md (ERW-SV1 N2), cad/pack/entwurf/annahmen_sv1.json, sim/mechanik/sv1_stecker_verschraubung/ERGEBNIS.md
+## Frage
+Welche Freiraumregel (Steckfreigang) gilt für die Stecker dieses Bauteils im Pack-CAD (Merkmal steckfreigang_mm)?
+## Alternativen
+| Alternative | dafür | dagegen |
+|---|---|---|
+| Wert der ERW-SV1 (gewählt, konservativ) | liegt vor, Regel „erst konservativ“ | nicht belegt (Annahme) |
+| Kleinerer Freigang bzw. weniger Befestigung | weniger Bauraum | nicht konservativ, Service- und Vibrationsfall (REQ-P13, REQ-P20) |
+## Entscheidung und Begründung
+Regel ERW-SV1 für FPC- und Daisy-Stecker je CMU. Steckweg 8 mm = A_sv1_steckweg_platine_mm.
+## Folgen
+CAD: Körper `Steckfreigang_*` in der Gruppe E2_Steckfreigang (cad/pack/pack_e2d.py PACK_SV1=1), Kollisionsprüfung gegen feste Teile. Verletzungen sind in `sim/mechanik/sv1_stecker_verschraubung/ERGEBNIS.md` (v0.2) gruppiert und gehen an Opus.
+
+> KI-generiert (Claude Sonnet, 2026-11-25), Entwurf, Status vorgeschlagen. Der Wert ist eine **Annahme** (Herkunft ERW-SV1), kein belegter Wert.
+
+### ENT-205 SV1b Steckfreigang BMS-Stecker (2026-11-25, vorgeschlagen, Opus (Annahme ERW-SV1 N2), vorbereitet Sonnet SV1b; Variante: alle)
+Merkmal: steckfreigang_mm = "Steckerlänge 12 + Steckweg 8 + Greifraum 25; quer je 10 (parallel zur Platine, zum nächsten Platinenrand)" "mm"; Anforderungen: REQ-P13, REQ-P14; Belege: sim/mechanik/sv1_stecker_verschraubung/ERWARTUNG.md (ERW-SV1 N2), cad/pack/entwurf/annahmen_sv1.json, sim/mechanik/sv1_stecker_verschraubung/ERGEBNIS.md
+## Frage
+Welche Freiraumregel (Steckfreigang) gilt für die Stecker dieses Bauteils im Pack-CAD (Merkmal steckfreigang_mm)?
+## Alternativen
+| Alternative | dafür | dagegen |
+|---|---|---|
+| Wert der ERW-SV1 (gewählt, konservativ) | liegt vor, Regel „erst konservativ“ | nicht belegt (Annahme) |
+| Kleinerer Freigang bzw. weniger Befestigung | weniger Bauraum | nicht konservativ, Service- und Vibrationsfall (REQ-P13, REQ-P20) |
+## Entscheidung und Begründung
+Regel ERW-SV1 für die BMS-Kabelstecker (A_sv1_bms_kabelstecker_mm = 12 × 8 × 8), Richtung zum nächsten Platinenrand (Annahme Sonnet SV1).
+## Folgen
+CAD: Körper `Steckfreigang_*` in der Gruppe E2_Steckfreigang (cad/pack/pack_e2d.py PACK_SV1=1), Kollisionsprüfung gegen feste Teile. Verletzungen sind in `sim/mechanik/sv1_stecker_verschraubung/ERGEBNIS.md` (v0.2) gruppiert und gehen an Opus.
+
+> KI-generiert (Claude Sonnet, 2026-11-25), Entwurf, Status vorgeschlagen. Der Wert ist eine **Annahme** (Herkunft ERW-SV1), kein belegter Wert.
+
+### ENT-206 SV1b Befestigung BMS-Platine (2026-11-25, vorgeschlagen, Opus (Annahme ERW-SV1 N2), vorbereitet Sonnet SV1b; Variante: alle)
+Merkmal: befestigung = "6 × M3 (ISO 14580, A2) mit Abstandsbolzen 8 mm auf den Boden der Schaltbox" "-"; Anforderungen: REQ-P14, REQ-P20; Belege: sim/mechanik/sv1_stecker_verschraubung/ERWARTUNG.md (ERW-SV1 N2), cad/pack/entwurf/annahmen_sv1.json, sim/mechanik/sv1_stecker_verschraubung/ERGEBNIS.md
+## Frage
+Wie wird die BMS-Platine in der Schaltbox befestigt (Merkmal befestigung)?
+## Alternativen
+| Alternative | dafür | dagegen |
+|---|---|---|
+| Wert der ERW-SV1 (gewählt, konservativ) | liegt vor, Regel „erst konservativ“ | nicht belegt (Annahme) |
+| Kleinerer Freigang bzw. weniger Befestigung | weniger Bauraum | nicht konservativ, Service- und Vibrationsfall (REQ-P13, REQ-P20) |
+## Entscheidung und Begründung
+Nach ERW-SV1: 6 × M3 mit Abstandsbolzen 8 mm, Bohrungen nur im NV-Bereich bzw. im HV-Bereich mit Kriechstrecke 10 mm zum NV-Bezug. **Noch nicht im KiCad-Layout** (BMS-Platine nicht neu geroutet, ERGEBNIS SV1 Punkt 3).
+## Folgen
+Layout E3c muss die Bohrungen aufnehmen (DRC erneut 0), danach BMS-STEP im Pack ersetzen. Offen, an Opus.
+
+> KI-generiert (Claude Sonnet, 2026-11-25), Entwurf, Status vorgeschlagen. Der Wert ist eine **Annahme** (Herkunft ERW-SV1), kein belegter Wert.
+
+### ENT-207 SV1b Bohrungsdurchmesser BMS-Platine (2026-11-25, entschieden (Opus, delegiert durch Autor 2026-11-23), Opus (Annahme ERW-SV1 N2), vorbereitet Sonnet SV1b; Variante: alle)
+Merkmal: bohrung_d_mm = 3.2 "mm"; Anforderungen: REQ-P14, REQ-P20; Belege: sim/mechanik/sv1_stecker_verschraubung/ERWARTUNG.md (ERW-SV1 N2), cad/pack/entwurf/annahmen_sv1.json, sim/mechanik/sv1_stecker_verschraubung/ERGEBNIS.md
+## Frage
+Welchen Durchmesser haben die Befestigungsbohrungen der BMS-Platine?
+## Alternativen
+| Alternative | dafür | dagegen |
+|---|---|---|
+| Wert der ERW-SV1 (gewählt, konservativ) | liegt vor, Regel „erst konservativ“ | nicht belegt (Annahme) |
+| Kleinerer Freigang bzw. weniger Befestigung | weniger Bauraum | nicht konservativ, Service- und Vibrationsfall (REQ-P13, REQ-P20) |
+## Entscheidung und Begründung
+3,2 mm (M3 mit Spiel, ISO 14580). Die ERW-SV1 nennt Ø 3,2 nur in der CMU-Zeile; für die BMS-Platine (6 × M3) ist derselbe Wert **übernommen** und von Opus zu bestätigen.
+## Folgen
+Layout E3c, Bohrungsregel `SV1_Bohrung_Kupfer_2mm` entsprechend.
+
+> KI-generiert (Claude Sonnet, 2026-11-25), Entwurf, Status vorgeschlagen. Der Wert ist eine **Annahme** (Herkunft ERW-SV1), kein belegter Wert.
+
+### ENT-208 SV1b Bohrungsanzahl BMS-Platine (2026-11-25, vorgeschlagen, Opus (Annahme ERW-SV1 N2), vorbereitet Sonnet SV1b; Variante: alle)
+Merkmal: bohrung_anzahl = 6.0 "-"; Anforderungen: REQ-P14, REQ-P20; Belege: sim/mechanik/sv1_stecker_verschraubung/ERWARTUNG.md (ERW-SV1 N2), cad/pack/entwurf/annahmen_sv1.json, sim/mechanik/sv1_stecker_verschraubung/ERGEBNIS.md
+## Frage
+Wie viele Befestigungsbohrungen hat die BMS-Platine?
+## Alternativen
+| Alternative | dafür | dagegen |
+|---|---|---|
+| Wert der ERW-SV1 (gewählt, konservativ) | liegt vor, Regel „erst konservativ“ | nicht belegt (Annahme) |
+| Kleinerer Freigang bzw. weniger Befestigung | weniger Bauraum | nicht konservativ, Service- und Vibrationsfall (REQ-P13, REQ-P20) |
+## Entscheidung und Begründung
+6 (ERW-SV1: „6 × M3 mit Abstandsbolzen 8 mm“).
+## Folgen
+Layout E3c, Pack-Schrauben der BMS-Platine (heute nicht modelliert).
+
+> KI-generiert (Claude Sonnet, 2026-11-25), Entwurf, Status vorgeschlagen. Der Wert ist eine **Annahme** (Herkunft ERW-SV1), kein belegter Wert.
+
+### ENT-209 SV1b Befestigung CMU-Platine (2026-11-25, entschieden (Opus, delegiert durch Autor 2026-11-23), Opus (Annahme ERW-SV1 N2), vorbereitet Sonnet SV1b; Variante: alle)
+Merkmal: befestigung = "4 × M3 (ISO 14580, A2) mit Abstandsbolzen 6 mm in den Rahmen, Ecken (2,8|2,8)" "-"; Anforderungen: REQ-P14, REQ-P20; Belege: sim/mechanik/sv1_stecker_verschraubung/ERWARTUNG.md (ERW-SV1 N2), cad/pack/entwurf/annahmen_sv1.json, sim/mechanik/sv1_stecker_verschraubung/ERGEBNIS.md, sim/mechanik/sv1_stecker_verschraubung/ERWARTUNG.md (Nachtrag 3), sim/mechanik/sv1_stecker_verschraubung/frei_pruefung.txt
+## Frage
+Wie wird die CMU-Platine befestigt (Merkmal befestigung)?
+## Alternativen
+| Alternative | dafür | dagegen |
+|---|---|---|
+| Wert der ERW-SV1 (gewählt, konservativ) | liegt vor, Regel „erst konservativ“ | nicht belegt (Annahme) |
+| Kleinerer Freigang bzw. weniger Befestigung | weniger Bauraum | nicht konservativ, Service- und Vibrationsfall (REQ-P13, REQ-P20) |
+## Entscheidung und Begründung
+Entscheidung Opus (ERWARTUNG Nachtrag 3): Variante B4, 4 Bohrungen in den Ecken (2,8|2,8), Bolzen 6 mm. Grund: Abstand Kupfer zu Bohrung an allen 4 Ecken ≥ 2,0 mm (frei_pruefung.txt: 2,11 / 8,10 / 2,01 / 8,06 mm); das Scheitern in SV1/W1 lag an der fehlenden Daisy-Netzklasse. Abnahme erfüllt (DRC 0, 0 offen, 144 Thermovias, davon 3 mit Via-Ausnahme 0,45/0,2), ERGEBNIS v0.4.
+## Folgen
+Platine (KiCad), CMU-STEP im Pack (Schrauben, Bolzen sind in pack_e2d.py modelliert). Konflikt Bolzen/Wärmepad ENT-185 weiter offen.
+
+> KI-generiert (Claude Sonnet, 2026-11-25), Entwurf, Status vorgeschlagen. Der Wert ist eine **Annahme** (Herkunft ERW-SV1), kein belegter Wert.
+
+### ENT-210 SV1b Bohrungsdurchmesser CMU-Platine (2026-11-25, entschieden (Opus, delegiert durch Autor 2026-11-23), Opus (Annahme ERW-SV1 N2), vorbereitet Sonnet SV1b; Variante: alle)
+Merkmal: bohrung_d_mm = 3.2 "mm"; Anforderungen: REQ-P14, REQ-P20; Belege: sim/mechanik/sv1_stecker_verschraubung/ERWARTUNG.md (ERW-SV1 N2), cad/pack/entwurf/annahmen_sv1.json, sim/mechanik/sv1_stecker_verschraubung/ERGEBNIS.md, sim/mechanik/sv1_stecker_verschraubung/ERWARTUNG.md (Nachtrag 3), sim/mechanik/sv1_stecker_verschraubung/frei_pruefung.txt
+## Frage
+Welchen Durchmesser haben die Befestigungsbohrungen der CMU-Platine?
+## Alternativen
+| Alternative | dafür | dagegen |
+|---|---|---|
+| Wert der ERW-SV1 (gewählt, konservativ) | liegt vor, Regel „erst konservativ“ | nicht belegt (Annahme) |
+| Kleinerer Freigang bzw. weniger Befestigung | weniger Bauraum | nicht konservativ, Service- und Vibrationsfall (REQ-P13, REQ-P20) |
+## Entscheidung und Begründung
+3,2 mm (M3 mit Spiel), ERW-SV1, Kupferabstand zur Bohrung ≥ 2,0 mm (DRC-Regel SV1_Bohrung_Kupfer_2mm). Abnahme erfüllt (DRC 0, 0 offen, 144 Thermovias, davon 3 mit Via-Ausnahme 0,45/0,2), ERGEBNIS v0.4.
+## Folgen
+Platine, DRC-Regel.
+
+> KI-generiert (Claude Sonnet, 2026-11-25), Entwurf, Status vorgeschlagen. Der Wert ist eine **Annahme** (Herkunft ERW-SV1), kein belegter Wert.
+
+### ENT-211 SV1b Bohrungsanzahl CMU-Platine (2026-11-25, entschieden (Opus, delegiert durch Autor 2026-11-23), Opus (Annahme ERW-SV1 N2), vorbereitet Sonnet SV1b; Variante: alle)
+Merkmal: bohrung_anzahl = 4.0 "-"; Anforderungen: REQ-P14, REQ-P20; Belege: sim/mechanik/sv1_stecker_verschraubung/ERWARTUNG.md (ERW-SV1 N2), cad/pack/entwurf/annahmen_sv1.json, sim/mechanik/sv1_stecker_verschraubung/ERGEBNIS.md, sim/mechanik/sv1_stecker_verschraubung/ERWARTUNG.md (Nachtrag 3), sim/mechanik/sv1_stecker_verschraubung/frei_pruefung.txt
+## Frage
+Wie viele Befestigungsbohrungen hat die CMU-Platine?
+## Alternativen
+| Alternative | dafür | dagegen |
+|---|---|---|
+| Wert der ERW-SV1 (gewählt, konservativ) | liegt vor, Regel „erst konservativ“ | nicht belegt (Annahme) |
+| Kleinerer Freigang bzw. weniger Befestigung | weniger Bauraum | nicht konservativ, Service- und Vibrationsfall (REQ-P13, REQ-P20) |
+## Entscheidung und Begründung
+4 (Ecken, Variante B4, Entscheidung Opus ERW-SV1 N3). Abnahme erfüllt (DRC 0, 0 offen, 144 Thermovias, davon 3 mit Via-Ausnahme 0,45/0,2), ERGEBNIS v0.4.
+## Folgen
+Platine, Pack-Schrauben.
+
+> KI-generiert (Claude Sonnet, 2026-11-25), Entwurf, Status vorgeschlagen. Der Wert ist eine **Annahme** (Herkunft ERW-SV1), kein belegter Wert.
+
+### ENT-212 Stromschiene Schaltbox Stanz-Biegeteil Biegeradius 1,5 x Dicke (2026-11-30, entschieden (Opus, delegiert durch Autor 2026-11-23), Opus (Entscheidung 2026-11-30), umgesetzt Sonnet (claude-sonnet-5-5); Freigabe offen; Variante: alle)
+Merkmal: bauform = "Stanz-Biegeteil Cu, Innenbiegeradius 1,5 x Dicke (3 mm -> 4,5 mm), abwickelbar; am gemeinsamen Bolzen gestapelt (Versatz = Dicke), eine Mutter je Bolzen" "mm"; Anforderungen: REQ-P13; Belege: VER-005, B-BAT-061
+## Frage
+Wie sind die Stromschienen der Schaltbox (BT-440) fertigbar auszuführen? VER-005 bewertet alle 12 Schienen mit C (scharfe Innenknicke, nicht abwickelbar), B-BAT-061 meldet Durchdringungen an gemeinsamen Bolzen.
+## Alternativen
+| Alternative | dafür | dagegen |
+|---|---|---|
+| Innenradius 1,5 x Dicke (gewählt, konservativ) | weniger Rückfederung und Rissgefahr | etwas mehr Bauraum |
+| Innenradius 1 x Dicke | knapper | mehr Rückfederung; der Richtwert 1 x t ist Annahme |
+| gefräste Schienen | scharfe Ecken möglich | teuer |
+| flexible Schienen (Kaufteil) | kein Biegeproblem | Kaufteil, eigene Auswahl nötig |
+## Entscheidung und Begründung
+Stanz-Biegeteil, Innenradius 4,5 mm (1,5 x 3 mm). Der Richtwert 1 x Dicke ist eine Annahme (übliche Konstruktionsregel, nicht recherchiert), 1,5 x ist konservativ (Regel „erst konservativ“, Autor 2026-11-24). Schienen, die sich einen Bolzen teilen, werden in Achsrichtung gestapelt (Versatz = Dicke), eine Mutter je Bolzen (oberste Lage). Einzelmaß als Annahme A_g6_schiene_biegeradius_mm in cad/baukasten/annahmen_g5.json.
+
+**Nachtrag Opus 2026-11-30:** Innenradius 1,5 × t = 4,5 mm, wo der Schenkel es erlaubt; sonst 1 × t = 3 mm (Richtwert, Annahme A_g6_schiene_biegeradius_klein_mm). Geht es auch mit 3 mm nicht, wird die Schiene gemeldet, nicht umgeroutet.
+## Folgen
+CAD: verbinder._schienen/stromschiene. Prüfung: Montage, Zerlegung P1–P5, Fertigbarkeit neu. Rückfederung und Abwicklung sind nicht gerechnet (Annahme).
+
+### ENT-213 Schaltbox-Wanne Druckguss Entformung Innenradius (2026-11-30, entschieden (Opus, delegiert durch Autor 2026-11-23), Opus (Entscheidung 2026-11-30), umgesetzt Sonnet (claude-sonnet-5-5); Freigabe offen; Variante: alle)
+Merkmal: fertigung = "Druckguss AlSi, Entformungsschräge 1° an Seitenwänden innen und außen, Innenkantenradius 1 mm, Wanddurchführungen nach dem Guss gefräst (keine Schieber)" ""; Anforderungen: REQ-P13; Belege: VER-005, B-BAT-061
+## Frage
+Wie wird die Schaltbox-Wanne (BT-710) gefertigt? VER-005 bewertet die Wanne mit B (Schräge 0°, 49 scharfe Innenkanten).
+## Alternativen
+| Alternative | dafür | dagegen |
+|---|---|---|
+| Druckguss mit 1° Schräge, 1 mm Innenradius, Durchführungen gefräst (gewählt) | übliche Serienfertigung, kein Schieber | Nacharbeit der Durchführungen |
+| Schieber im Werkzeug | Durchführungen im Guss | teureres Werkzeug |
+| Blechwanne geschweißt | keine Schräge nötig | Schweißverzug, Dichtheit IP67 aufwändiger |
+## Entscheidung und Begründung
+Druckguss AlSi mit Schräge 1° an den Seitenwänden (innen und außen) und Innenkantenradius 1 mm; die Wanddurchführungen werden nach dem Guss gefräst. Die Werte 1° und 1 mm sind Annahmen (übliche Gussregel, nicht recherchiert) in annahmen_g5.json (A_g6_wanne_schraege_grad, A_g6_wanne_innenradius_mm). Das Merkmal „fertigung“ wurde für BT-710 in struktur.json ergänzt.
+**Nachtrag Opus 2026-11-30:** Trennebene oben am Flansch; Wände laufen innen und außen nach unten ein (tan 1° × Tiefe), Außenkontur an der Flanschunterkante und Innenkontur oben bleiben wie bisher, Wand 2 mm.
+## Folgen
+CAD: schaltbox.gehaeuse. Innenmaß an der engsten Stelle bleibt, außen wächst. Prüfung wie ENT-212.
+
+### ENT-214 Dichtung Schaltbox Flachdichtung Eckradius (2026-11-30, entschieden (Opus, delegiert durch Autor 2026-11-23), Opus (Entscheidung 2026-11-30), umgesetzt Sonnet (claude-sonnet-5-5); Freigabe offen; Variante: alle)
+Merkmal: bauform = "Schaltbox: Flachdichtung EPDM 3 x 3 mm geschnitten, Eckradius 6,5 mm (>= 6 mm = 2 x Querschnitt), ohne Nut, verpresst zwischen Flansch und Deckel" "mm"; Anforderungen: REQ-P13; Belege: VER-005, B-BAT-061
+## Frage
+Wie ist die Dichtung der Schaltbox (BT-580) fertigbar? VER-005 bewertet sie mit B (8 scharfe Ecken, Richtwert Radius >= 2 x Querschnitt = 6 mm).
+## Alternativen
+| Alternative | dafür | dagegen |
+|---|---|---|
+| Flachdichtung EPDM geschnitten, Eckradius 14 mm, ohne Nut (gewählt) | einfach, Radius 10 mm >= 6 mm | Verpressung nur über Flansch und Deckel |
+| Nut im verbreiterten Flansch | definierte Verpressung | breiterer Flansch, teurer: als OPT-016 in pm/optimierungen.md, nicht umgesetzt |
+## Entscheidung und Begründung
+Flachdichtung EPDM 3 x 3 mm, Eckradius 14 mm (Richtwert >= 2 x Querschnitt ist Annahme), ohne Nut. Einzelmaß als Annahme A_g6_dichtung_eckradius_mm in annahmen_g5.json. **Nachtrag Opus 2026-11-30:** Eckradius = Flanschradius 17 mm − Abstand der Dichtung von der Außenkante 3 mm = 14 mm (ragt nicht über die Flanschrundung). Die Nut-Variante bleibt als OPT-016 eingetragen.
+## Folgen
+CAD: normteile.dichtung (Schaltbox). Der Servicedeckel-Ring (LFP) bleibt unverändert (nicht Gegenstand von VER-005).
+
+
+**Entscheidung Opus 2026-11-30 (nach Kollision 4 x Dichtung/Linsenkopf in Montage LFP, 25 mm³ je Paar bei R 14):** Eckradius = größter Wert ≤ 14 mm, bei dem die Eckschrauben ≥ 1 mm Abstand zum Dichtungsring haben, Untergrenze 6 mm. Rechnung (Schraubenmitte 6,5 mm von der Ecke, Schaft r 2,5 mm, Ringbreite 3 mm): R ≤ 6,5 mm, gewählt 6,5 mm (Annahme A_g6_dichtung_eckradius_mm). Läge der Wert unter 6 mm, würden die Eckschrauben entlang der Kante versetzt, damit R 6 mm frei ist.
+
+### ENT-215 Schienenebenen Schaltbox Luftstrecke 10 mm (2026-11-30, abgelehnt, Opus (Entscheidung 2026-11-30), umgesetzt Sonnet; Freigabe offen; Variante: alle)
+Merkmal: ueberlappung_mm = "10" "mm"; Anforderungen: REQ-P13; Belege: B-BAT-063, B-BAT-061, VER-005
+## Frage
+Wie werden die Stromschienen der Schaltbox (BT-440), die sich im Grundriss kreuzen oder überlappen, getrennt? (B-BAT-063: alle Waagerechten lagen auf einer Höhe.)
+## Alternativen
+| Alternative | dafür | dagegen |
+|---|---|---|
+| Höhenstaffelung, lichter Abstand 10 mm (gewählt) | keine Umrouting, einfach | Schaltbox-Innenhöhe begrenzt die Ebenenzahl |
+| Umrouten im Grundriss | flach | Platz in der Gasse fehlt |
+| Isolierschicht statt Luft | weniger Höhe | Isolierstoff, Nachweis nötig |
+## Entscheidung und Begründung
+Schienenebenen im Abstand Dicke + 10 mm (lichter Abstand 10 mm). **Der Wert 10 mm ist eine Annahme für die Luftstrecke bei 800 V, nicht recherchiert.** Einzelmaß: A_g6_schienen_luftstrecke_mm in cad/baukasten/annahmen_g5.json. Übergänge zwischen Ebenen sind Biegungen mit den Radien aus ENT-212.
+**Vermerk (Sonnet, Opus 2026-11-30): nicht umsetzbar im jetzigen Layout: 7 Ebenen nötig, 4 verfügbar (Deckel-Unterseite − 10 mm), 4 unvermeidbare Paare. Im CAD Rückfall: alle Schienen auf Ebene 0. Umrouten ist Auslegungsfrage für den Autor (B-BAT-063).** Status: abgelehnt, ersetzt durch ENT-216 (Umordnen im Grundriss, eine Ebene, ERWARTUNG_UMORDNUNG §6). Die Höhenstaffelung ist als Alternative in ENT-216 dokumentiert; Akte, Rechnung (VER-005) und Stand S1/S2 bleiben erhalten.
+## Folgen
+verbinder._schienen; Prüfung gegen Deckel-Unterseite und Geräte; Schrumpfschläuche folgen den Schienen.
+
+### ENT-216 Geräteanordnung Schaltbox Hauptpfad Schiene Zweige Kabel (2026-11-30, vorgeschlagen, Opus (Vorschlag) / Autor (Freigabe); Variante: alle)
+Merkmal: anordnung = None mm; Anforderungen: REQ-P02; Belege: B-BAT-001
+## Frage
+Was war zu entscheiden?
+## Alternativen
+| Alternative | dafür | dagegen |
+|---|---|---|
+## Entscheidung und Begründung
+Warum diese, mit Bezug auf Anforderung und Beleg.
+## Folgen
+Was hängt davon ab (andere Bauteile, Merkmale, Risiken RIS-…)?
+
+## Nachtrag 2026-12-01 (Stand S10, Entwurf KI-generiert Claude Sonnet 5.5, Entscheidung Opus): Abgriffbolzen statt Gerätebolzen
+- **Entscheidung (Opus 2026-12-01):** Zweige 3, 4 (am Hauptschuetz_plus.b) und 6 (am Hauptschuetz_minus.b) enden an einem Einpressbolzen auf der Hauptschiene (Abgriff_plus auf HS+.b→HV250.plus, Abgriff_minus auf HS−.b→HV250.minus). Elektrisch gleichwertig, jeder Punkt der Schiene liegt auf demselben Potential.
+- **Begründung:** Der Kabelabgang am Schützbolzen ist geometrisch blockiert (Stände S8, S9): senkrechte Hülse durchdringt die eigene Schiene, seitliche Drehlagen führen durch Nachbarschienen, Hülsenenden bei Zweig 3 nur 52 mm statt 60 mm = 2R auseinander (`cad/baukasten/ausgabe_mess/m11` bis `m14`).
+- **Annahmen:** A_g7_abgriffbolzen_mm (M8, Opus nannte M6, Kabelschuhbohrung ist M8, Abweichung gemeldet), A_g7_abgriff_abstand_mm 25 (in `cad/baukasten/annahmen_g5.json`, Status vorgeschlagen). Lage automatisch: `pm/zerlegung/BT-710/umordnung/abgriff.py` (gerades Stück, ≥ 25 mm von Biegung, Schienenende, Gerätebolzen) → `anordnung_S10.json`: Abgriff_plus (100,75 | 118,5), Abgriff_minus (17,25 | 153,5).
+- **Stand der Umsetzung:** Router Lauf J (S10, ohne Zonen, Optimizer aus): K1–K5 verlegt (`pm/verlegung/BT-710/wege_J.json`). Montage noch nicht durchgängig, siehe Fortschrittsdatei des Auftrags.
+- Status: vorgeschlagen, Freigabe nur durch den Autor.
+
+## Stand S10, Ergebnis der Durchführung (Entwurf KI-generiert, Claude Sonnet 5.5, 2026-12-01; Autor-Vorgabe „ziehe es einmal durch“)
+Quellen: `cad/baukasten/ausgabe_mess/s10/` (Montage, Prüfung), `pm/zerlegung/BT-710/entwicklung/luftstrecke3d_S10.json`, `pm/zerlegung/BT-710/TORE_S10.md`, `pm/zerlegung/BT-710/stand_umgeordnet.json`.
+- Abgriff_plus (55,75 | 118,5), Abgriff_minus (62,25 | 153,5): `abgriff.py` mit Partnerabstand 100 mm (Annahme A_g7_abgriff_partnerabstand_mm).
+- Kabelwege: Router für diese Lage hing in allen Versuchen, Montage mit altem Planer (G5_ROUTER=0).
+**Offene Punkte (Liste):**
+1. Zweig 4 (Abgriff_plus → Schmelzsicherung.a) OFFEN: kein gültiger Rohrzug, `box:zf` in 16 Versuchen; Körper `HV_Zweig_4_…_OFFEN` kollidiert mit BMS-Platine und Linsenkopf.
+2. Zweig 6 (Abgriff_minus → HV40.minus) OFFEN: keine Kandidaten, Direktlinie; Körper `HV_Zweig_6_…_OFFEN` kollidiert mit der Schiene Hauptschuetz_plus.b→HV250.plus und den Kabelschuhen.
+3. Abgriffbolzen und Kabelschuhe am Abgriff kollidieren mit dem Schrumpfschlauch der Hauptschienen (Schlauchlänge am Schützbolzen reicht über den Abgriff).
+4. HV40-Stecker: Kabelschuhe und Schrumpfschläuche Zweig 5 und 6 gegen Wanne (40,8 und 69,3 mm³).
+5. NMC: Montage läuft technisch nicht (`verbinder.hv_leitung`: Teilstück 75,5 mm für zwei Bögen R=60 mm; HV-Eintritt x=285 aus der Anordnung). NMC-Tore deshalb ohne Ergebnis.
+6. luftstrecke3d: 66 Stellen unter 10 mm (kleinster Abstand 0,0 mm), gruppiert in `luftstrecke3d_S10.json`.
+7. Zerlegung: P4 84 Berührungen ohne Begründung, P5 106 ungültige Blätter (neue Körper Abgriffbolzen, Kabelschuhe, Schrumpfschläuche ohne Baumeintrag).
+8. Router (Freerouting 2.5) hängt zufällig, B.Cu-Keepouts lassen ihn hängen (VER-007_ERGEBNIS.md).
+9. Bolzengröße M8 statt M6, Partnerabstand 100 mm und alle Abgriff-Annahmen warten auf Opus-Prüfung und Freigabe durch den Autor.
+
+## Nachtrag 2026-12-01 (Stand S12, Entwurf KI-generiert Claude Sonnet 5.5, Entscheidungen Opus laut Auftrag `auftraege/2026-12-01_sonnet_S12_BT-710.md`)
+- **Annahme A_g7_anschlusszone_mm = 40 mm** (Kabelschuh 18 + Hülse 20 + 2 mm; `cad/baukasten/annahmen_g5.json`, Status vorgeschlagen, Opus): Zylinder um jede Bolzenachse. Für Teile desselben Geräts bzw. Potentials gilt dort nur Kontaktfreiheit; sie steuert im Routenplaner (`pm/verlegung/routenplaner/raster.py`, Zone) die Sperrzonenausnahme. Freigabe offen.
+- **Lagefehler aus VER-009b:** K4 und K6 erhalten erzwungene Hülsenrichtungen (`cad/baukasten/lugrichtung_S12.json`: Schmelzsicherung.a Zweig 4 nach -y, Abgriff_minus Zweig 6 nach +y, weg von der Plus-Schiene); neue Luftregel `G5_RP_LUFT=1`: Hülse (und beim Abgriff auch der Kabelschuh) hält 10 mm + D/2 zu blanken Schienen anderen Potentials. K5 (HV40.plus) bleibt mit seitlicher Lage nach den Möglichkeiten des Generators; Ergebnis siehe `pm/zerlegung/BT-710/TORE_S12.md`.
+- **Wanddurchführung gegen Hauptschütz plus (vorläufig, Entscheidung Autor offen):** Überstand innen so weit gekürzt, dass 1 mm Luft zum Gerät bleibt, fehlender Kriechweg (bis 20 mm) als Kragen außen (`A_g7_kragen_aussen_mm`, `G5_KRAGEN=0` schaltet ab). Alternative „Durchbruch verschieben“: TORE_S12.md.
+- **Routenplaner-Kabel:** `verbinder._rp_wege` (Schalter `G5_RP`, Datei `G5_RP_WEGE`) baut Kabelkörper aus `pm/verlegung/kabel/kabel.py`; alter Planer bleibt Rückfall. In S12 fand der Routenplaner mit den Anschlüssen aus dem Generator keinen gültigen Weg (0/6), alle Zweige OFFEN (`pm/regeln/BT-710_fehler.json`).
+
+## Ergänzung S12b, Opus delegiert (Entwurf KI-generiert Claude Sonnet 5.5, 2026-12-01; Autor „ja“ zu Laschen für kurze Zweige)
+- **Kriterium Lasche statt Kabel:** (a) Routenplaner meldet den Zweig als nicht erfüllbar, oder (b) Abstand der Bolzenachsen < 2 × (R_kabel + D) (Vorladezweig D 6, R 30: 72 mm; 40-A-Zweig D 8, R 40: 96 mm). Liste mit Abständen: `pm/zerlegung/BT-710/TORE_S12b.md`.
+- **Annahmen** (`annahmen_g5.json`, Status vorgeschlagen): `A_g7_lasche_vorlade_mm` 8 × 1,5, `A_g7_lasche_zweig40_mm` 10 × 2, `A_g7_lasche_lochrand_faktor` 1,5 (Lochrand 12 mm, Pad 24 × 24 mm, Pad breiter als der Streifen, Annahme Sonnet). Cu-ETP, Z-Kröpfung, L-förmiger Zug.
+- **Gebaut** in `verbinder._laschen` (Schalter `G5_LASCHEN="1,3"`), im selben Modul wie die Schienen, aber **nicht** mit dem Schienengenerator (`_schienen`: global 25 × 3, Staffelung, Pad = Streifenbreite); Biegeradien (ENT-212) und Schrumpfschlauch sind **nicht modelliert** (scharfe Knicke), als C in der Fehlerliste. Laschen nur bei senkrechten Bolzen; HV40-Bolzen sind waagerecht, Zweig 5 bleibt OFFEN.
+- **P2 mit Anschlusszone:** `luftstrecke3d.py`, Schalter `LUFT_ZONE=1`: Pole desselben Geräts/Steckers innerhalb A_g7_anschlusszone_mm werden nicht gemeldet; beide Zahlen in TORE_S12b.md.
+
+## Befund B-BAT-001
+B-BAT-001 (2026-11-12) PI-Recherche W01 (LFP): Stufe B funktioniert, Zitatprüfung 12/14
+Status: Altbestand vor ASPICE (2026-11-30), nicht rückwirkend bewertet
+- Erster PI-Lauf im Projekt: 4 min 15 s, 0 Werkzeugaufrufe, keine Links außerhalb des Pakets.
+- pruefe.py: zuerst 11 bestätigt / 3 Fehler. Opus am Rohtext (recherche_ablage/926e09b6d3b5.txt, pakete/W01.md): alle 3 Werte stehen in der Quelle, nichts erfunden.
+  Ursache 1: Wikipedia-Abruf setzt Link-Adressen „[https://…]“ in den Satz, PI lässt sie weg → pruefe.py ignoriert sie jetzt auf beiden Seiten (Skill web-recherche, auch Fusion). Danach 12/2.
+  Ursache 2 (bleibt Fehler, zu Recht): PI kürzt Zitate („(Wh/kg)“ fehlt) bzw. zieht Infobox-Zeilen zusammen.
+- Inhaltlich: Werte korrekt übernommen (3,2 V nominal; 3,60–3,65 V Ladeschluss; 2,0–2,8 V Entladeschluss; 95–172 Wh/kg; 2 500–9 000 Zyklen; Kälte: 141,8 / 92,7 / 57,9 / 46,7 mAh/g bei 23 / 0 / −10 / −20 °C).
+  Schwächen: Bezeichnung „Spezialeistung“ statt spezifische Kapazität; 12-V-Folgerung für ein Fahrzeug-HV-Pack unerheblich; 66 %/33 % selbst gerechnet (richtig: 65 %/33 %), ohne Kennzeichnung.
+- Folge: Ergebnisse brauchen weiter die Lesung durch Opus (R4); pruefe.py allein reicht nicht. Vorgang: [R1] [R4]
+
+## B-BAT-002 (2026-11-12) „0 Belege“ hieß „nicht geprüft“: Zitate ohne „Beleg:“ rutschten durch
+Status: Altbestand vor ASPICE (2026-11-30), nicht rückwirkend bewertet
+- T02, T05, T06, T08 (und W05) meldeten 0 bestätigte Belege. Ursache: PI zitierte wörtlich, aber o
+
 ## Befund B-BAT-004
 B-BAT-004 (2026-11-16) Analyse: Was fehlt für die komplette Batterie (Struktur gegen Information)
+Status: Altbestand vor ASPICE (2026-11-30), nicht rückwirkend bewertet
 Fundstellen: `pm/bauteile/struktur.json`, `stueckliste.json`, `parameter.json`, `pm/startwerte.json`, `pm/entscheidungen/`, `forschung/ergebnis/*.pruefung.txt`. Erwartung: entfällt (Bestandsaufnahme, keine Rechnung).
 1. **Struktur zu flach.** struktur.json hat 8 Bauteile. Merkmale gibt es nur bei BT-100 (5) und BT-200 (2). BT-300 bis BT-700 haben keine. Die Stückliste hat 37 Positionen, aber keine davon ist ein eigenes Bauteil. Folge: Für Gehäuse, Querträger, Kühlplatte, Zellverbinder usw. kann `pm.py pruefe` keine Akte annehmen, also gibt es kein Maß fürs CAD. Das ist der Hauptblocker.
 2. **Keine Maßentscheidung.** parameter.json: alle 7 Merkmale `null`. ENT-001…003 betreffen Methoden. ENT-002 (PyBaMM) steht noch auf „vorgeschlagen“.
 3. **Widerspruch Energie.** startwerte.json: 73,9 kWh brutto. stueckliste.json: 79,9 kWh (219s1p × 100 Ah × 3,65 V, beide Zellwerte Annahme). Die Zellzahl ist auf ganze Reihen gerundet, die Energie aber nicht zurückgeführt.
-4. **Widerspruch Chemie gegen Vorbild.** Die Startwerte wählen NMC, weil die LFP-Packdichte als 180 Wh/L **angenommen** ist (startwerte.py, „Zelle × Füllgrad ~0,6“, unbelegt), nötig wären 214 Wh/L. Die Recherche belegt für Blade-LFP nur Werte je kg (190–210 Wh/kg Zelle, W03), keinen Wert je Liter. Die Stückliste führt deshalb eine „lang prismatische NMC-Zelle“. Für dieses Format gibt es in der Recherche keinen Beleg, das Blade-Fo
+4. **Widerspruch Chemie gegen Vorbild.** Die Startwerte wählen NMC, weil die LFP-Packdichte als 180 Wh/L **angenommen** ist (startwerte.py, „Zelle × Füllgrad ~0,6“, unbelegt), nötig wären 214 Wh/L. Die Recherche belegt für Blade-LFP nur Werte je kg (190–210 Wh/kg Zelle, W03), keinen Wert je Liter. Die Stückliste führt deshalb eine „lang prismatische NMC-Zelle“
 
 ## Befund B-BAT-005
 B-BAT-005 (2026-11-16) R4: Recherche geprüft, kein erfundener Wert, ein Spaltenfehler (PI), Wh/L-Frage bleibt offen
+Status: Altbestand vor ASPICE (2026-11-30), nicht rückwirkend bewertet
 - Vorprüfung Sonnet (forschung/R4_vorpruefung.md, 5 min): 22 FEHLT-Zeilen = 21 Wortlaut abweichend, Wert im Rohtext / 0 Wert fehlt im Rohtext / 1 unklar (T07 Z7, ohne Zahl). Erwartung „keine erfundenen Zahlen, Wortlautfehler wie B-BAT-001“: erfüllt.
 - Opus-Stichprobe an pakete/: W02 Z12 („100 to 250 W·h“ steht in Infobox, Zeile 94) ✓. W01 Z15 („Next gen: 180–205 Wh/kg“, Zeile 9) ✓. **W06 Z22 falsch zugeordnet:** Rohtext (Zeilen 10–18) Kopf „Li-NMC | LFP | …“, erster Block 150-275 / 150-220 / 165 = NMC, zweiter Block 80-150 / 210 / 90-160 / 135 = LFP. PI gab 150–220 als LFP aus (Fehler eines lokalen Agenten, Tabelle mit verlorenen Spaltengrenzen).
 - W01 Z16 „LFP 227–396 Wh/L“: Rechenkommentar im Rohtext `3.96/((1.85/2)^2*3.14159*6.495/1000)` = 18650-Rundzelle. Für das Blade-Format gibt es keinen Wh/L-Wert. Die Chemiewahl LFP/NMC (B-BAT-004 Punkt 4) bleibt unbelegt.
 - Ergebnis: forschung/R4_ergebnis.md (verwendbare Werte mit Bauteil/Merkmal, gesperrte Werte, Lücken mit Weg). Neue Quelle: Zerlegungsstudie Blade/4680 (doi:10.1016/j.xcrp.2025.102453, CC-BY), automatisch nicht abrufbar. Thema W18 (314-Ah-LFP-Zelle, thermisch) gestartet.
 - Folge für PI-Aufträge: Tabellen ohne Spaltengrenzen sind fehleranfällig. pruefe.py findet das nicht, weil der Wert im Text steht. Vorgang: [R4]
 
-## B-BAT-025 (2026-11-18) E2 Fortsetzung 2: NMC-Mäander machbar, LFP nicht; LFP-FPC pass
+## B-BAT-025 (202
 
 ## Befund B-BAT-006
 B-BAT-006) gilt nur mit den Herstellerwerten der 2. Generation.
@@ -2225,28 +3072,31 @@ B-BAT-006) gilt nur mit den Herstellerwerten der 2. Generation.
 - Werkzeuglücke: lauf.sh/AUFTRAG muss PI die genaue Quell-URL vorgeben; pruefe.py scheitert an zweispaltigem PDF-Satz (pdftotext -layout). Vorgang: [R4] [C0] [G1] [V1]
 
 ## B-BAT-008 (2026-11-16) W19 geprüft; Energiewiderspruch Stückliste 112 kWh gegen 73,9 kWh
+Status: Altbestand vor ASPICE (2026-11-30), nicht rückwirkend bewertet
 - W19 (drpress HSET 2022, Studentenarbeit, Sekundärquelle): 20/20 Belege wörtlich bestätigt, inhaltlich schwach. **Gesperrt:** 332 Wh/kg „BYD battery“ (für LFP unplausibel, Bezug fehlt), 155 Wh/100 km Model Y (Einheit falsch), „ordinary 250 Wh/kg“ (Chemie offen), 180 Wh/kg „blade battery“ (Zelle oder Pack unklar). **Als Hinweis verwendbar (Pack, Sekundärquelle):** Volumennutzung Blade-Pack bis 60 %, konventionell etwa 40 %; Zelle ca. 0,6 m × 13,5 mm (Short Blade); Pack BYD Han ca. 79 kWh.
 - Folge für den Bauraum: Bei 60 % Volumennutzung braucht die Zelle 357 Wh/L (Fall A) bzw. 427 Wh/L (Fall B). Das ist jetzt die Prüfgröße für die Blade-Zelle (Volumen Long Blade 1,166 L aus W03-Maßen). Die Blade-Kapazität (Ah) und damit die Wh/L der Zelle ist weiter **nicht belegt**.
-- Sonnet-Umstellung (pm/AUFTRAG_LFP_UMSTELLUNG_ergebnis.txt): startwerte.json chemie = LFP (ENT-005 vor Bauraumregel), Warnung Bauraum offen; Obsidian 49 Bauteilnotizen (struktur.json hat 49 Einträge inkl. BT-000 und Ba
+- Sonnet-Umstellung (pm/AUFTRAG_LFP_UMSTELLUNG_ergebnis.txt): startwerte.json chemie = LFP (ENT-005 vor Bauraumregel), Warnung Bauraum offen; Obsidi
 
 ## Befund B-BAT-008
 B-BAT-008 (2026-11-16) W19 geprüft; Energiewiderspruch Stückliste 112 kWh gegen 73,9 kWh
+Status: Altbestand vor ASPICE (2026-11-30), nicht rückwirkend bewertet
 - W19 (drpress HSET 2022, Studentenarbeit, Sekundärquelle): 20/20 Belege wörtlich bestätigt, inhaltlich schwach. **Gesperrt:** 332 Wh/kg „BYD battery“ (für LFP unplausibel, Bezug fehlt), 155 Wh/100 km Model Y (Einheit falsch), „ordinary 250 Wh/kg“ (Chemie offen), 180 Wh/kg „blade battery“ (Zelle oder Pack unklar). **Als Hinweis verwendbar (Pack, Sekundärquelle):** Volumennutzung Blade-Pack bis 60 %, konventionell etwa 40 %; Zelle ca. 0,6 m × 13,5 mm (Short Blade); Pack BYD Han ca. 79 kWh.
 - Folge für den Bauraum: Bei 60 % Volumennutzung braucht die Zelle 357 Wh/L (Fall A) bzw. 427 Wh/L (Fall B). Das ist jetzt die Prüfgröße für die Blade-Zelle (Volumen Long Blade 1,166 L aus W03-Maßen). Die Blade-Kapazität (Ah) und damit die Wh/L der Zelle ist weiter **nicht belegt**.
 - Sonnet-Umstellung (pm/AUFTRAG_LFP_UMSTELLUNG_ergebnis.txt): startwerte.json chemie = LFP (ENT-005 vor Bauraumregel), Warnung Bauraum offen; Obsidian 49 Bauteilnotizen (struktur.json hat 49 Einträge inkl. BT-000 und Baugruppen; die Zahl „46“ in früheren Notizen ist falsch). Opus geprüft: startwerte.json, docs/13, wissen/Bauteil, pm.py pruefe 0 Fehler.
-- **Widerspruch:** Stückliste 250s × 1p × 3,2 V × 140 Ah = 112,0 kWh gegen Bedarf 73,9 kWh (+51 %). Die 140 Ah sind eine Annahme aus stueckliste.py. Bei 800 V und 1p bräuchte die Zelle 92 Ah, bei 400 V (125s) 185 Ah. Das ist eine Auslegungsfrage (Systemspannung und Zellgröße, G
+- **Widerspruch:** Stückliste 250s × 1p × 3,2 V × 140 Ah = 112,0 kWh gegen Bedarf 73,9 kWh (+51 %). Die 140 Ah sind eine Annahme aus stueckliste.py. Bei 800 V und 1p bräuchte die Zelle 92 Ah, bei 400 V (125s
 
 ## Befund B-BAT-009
 B-BAT-009 (2026-11-16) Zerlegungsstudie Blade (W20): Gen-1-Zelle 160 Wh/kg, 355 Wh/L; Bauraum Fall A genau an der Grenze
+Status: Altbestand vor ASPICE (2026-11-30), nicht rückwirkend bewertet
 - Quelle: Cell Rep. Phys. Sci. 6, 102453 (2025), CC-BY, PDF vom Autor in quellen/blade_zerlegung/. PI-Lauf W20: 0/21, weil PI die DOI statt der file://-URL angab. Opus: URL ersetzt → 17/21; die 4 Reste stehen im Fließtext (pdftotext ohne -layout, zweispaltiger Satz). Z25 („around 23 of the heat“) gesperrt: Bruch bei der Textumwandlung verloren.
 - **Blade-Zelle (gemessen, Tabelle 1):** 135 Ah, 432 Wh, 3,2 V, Fenster 2,6–3,65 V, 2,7 ± 0,3 kg, 1216 mL, **160 Wh/kg, 355,3 Wh/L**, 965 × 90 × 14 mm, Wandstärke Gehäuse 0,3 mm, ein Z-gefalteter Elektrodenstapel, Aktivmasse etwa 60 % der Zellmasse. Zum Vergleich Tesla 4680 (NMC811): 241 Wh/kg, 643 Wh/L.
 - **Folge Bauraum:** 355 Wh/L × 60 % Volumennutzung (W19) = 213 Wh/L Pack. Nötig: 214 (Fall A), 256 (Fall B). Fall A passt knapp, Fall B nicht. Prüfpunkt von ENT-005 damit **an der Grenze, nicht klar erfüllt**.
 - **Folge Masse:** 160 Wh/kg liegt unter dem C0-Band 185–210 (W03, Hersteller, Long Blade 2.0). Mit 160 Wh/kg, Zellanteil 0,75: Packmasse Fall A 616 kg (543–711), Fall B 739 kg. Eine 4680-NMC-Zelle ergäbe Fall A etwa 409 kg. Der Satz „kein belegter Massenunterschied“ (B-BAT-006) gilt nur mit den Herstellerwerten der 2. Generation.
-- Folge 800 V (ENT-006): Eine Original-Blade-Zelle (135 Ah) gäbe 250s × 135 Ah × 3,2 V = 108 kWh. Nötig 92 Ah (A) → bei gleichem Querschnitt etwa 660 mm statt 965 mm Länge (G1).
-- We
+- Folge 800 V (ENT-006): Eine Original-Blade-Zelle (135 Ah) gäbe 250s × 135 Ah × 3,2 V = 108 kWh. Nötig 92 Ah (
 
 ## Befund B-BAT-011
 B-BAT-011 (2026-11-16) Variantenvergleich mit Messwerten: NMC-4680 ein Drittel leichter, LFP-Blade im Bauraum knapp
+Status: Altbestand vor ASPICE (2026-11-30), nicht rückwirkend bewertet
 - Rechnung sim/chemie/varianten_lfp_nmc/ (Sonnet; Opus-Gegenrechnung gleich). Fall A: LFP 616 kg (160 Wh/kg gemessen; 469 kg bei 210 Gen 2), NMC 411 kg (217s×4p = 868 Zellen, 74,3 kWh). Anteil 41 % gegen 27 %.
 - Fall B: LFP 93,0 kWh / 775 kg, NMC 86,6 kWh Bedarf, 5p → 92,8 kWh / 514 kg.
 - Bauraum: LFP A −0,3 % (knapp), B nicht erfüllt; NMC erfüllt. Zyklen: LFP erfüllt, NMC unsicher.
@@ -2254,12 +3104,14 @@ B-BAT-011 (2026-11-16) Variantenvergleich mit Messwerten: NMC-4680 ein Drittel l
 - Deutung DEUTUNG.md. Vorgang: [C0] [V1] [G3]
 
 ## B-BAT-010 (2026-11-16) Zwei Varianten parallel: LFP-Blade und NMC-4680, gleiche Spezifikation
+Status: Altbestand vor ASPICE (2026-11-30), nicht rückwirkend bewertet
 - Autor: „kannst du auch zwei varianten paralell bauen? bei mit den selben spezifikationen“; Wahl NMC = Rundzelle 4680.
 - Umsetzung (Sonnet, Auftrag pm/AUFTRAG_VARIANTEN.md, Opus geprüft): Akten haben `variante:` (null = alle); pm.py pruefe erlaubt gleiche Merkmale in verschiedenen Varianten; parameter.json (gemeinsam) + parameter_LFP/NMC.json; startwerte.py/stueckliste.py `--variante`. Gemeinsam: ENT-004 Baum, ENT-006 800 V.
-- Akten: ENT-005 nur [LFP]; ENT-007…011 [NMC] (NMC811, Rundzelle 4680, 23,125 Ah, 3,7 V, 355 g; W20), entschieden (Mensch, Formatwahl des Autors, Werte gemesse
+- Akten: ENT-005 
 
 ## Befund B-BAT-012
 B-BAT-012 (2026-11-17) G1-Vorprüfung Zellanordnung: LFP-Blade passt nur ohne Zwischenraum, NMC-4680 mit Reserve
+Status: Altbestand vor ASPICE (2026-11-30), nicht rückwirkend bewertet
 - Rechnung sim/geometrie/g1_anordnung/ (Sonnet; Opus Bild angesehen, Zählung NMC nachvollzogen: 32 Reihen × ~38 = 1200 Plätze).
 - LFP A: 92,4 Ah → Zelle 660 × 90 × 14 mm, zwei Reihen quer (1320 ≤ 1340 mm). 125 Zellen je Reihe = 1874 mm gegen 1840 mm innen: passt nicht bei 1 mm Abstand; Grenze 0,73 mm. Blade-Zwischenlage (BT-220) und Wärmeschutz haben so keinen Platz. Höhe 120/130 mm passt.
 - LFP B: 116,2 Ah → 831 mm, passt in keiner Lage. (Erwartung nannte 111 Ah/790 mm: Opus hatte die C0-Energie statt der C0b-Energie 93,0 kWh eingesetzt; Urteil unverändert.)
@@ -2267,12 +3119,13 @@ B-BAT-012 (2026-11-17) G1-Vorprüfung Zellanordnung: LFP-Blade passt nur ohne Zw
 - Folge: Bestätigt C0b geometrisch. LFP braucht mehr Länge (≥ 1,93 m bei 1 mm), dünnere Rand-Annahme oder Fall A mit kleinerer Reichweite. Annahmen Rand 30 mm / Höhen bestätigt unkritisch; kritisch nur der LFP-Zellabstand. Vorgang: [G1] [G4]
 
 ## B-BAT-011 (2026-11-16) Variantenvergleich mit Messwerten: NMC-4680 ein Drittel leichter, LFP-Blade im Bauraum knapp
+Status: Altbestand vor ASPICE (2026-11-30), nicht rückwirkend bewertet
 - Rechnung sim/chemie/varianten_lfp_nmc/ (Sonnet; Opus-Gegenrechnung gleich). Fall A: LFP 616 kg (160 Wh/kg gemessen; 469 kg bei 210 Gen 2), NMC 411 kg (217s×4p = 868 Zellen, 74,3 kWh). Anteil 41 % gegen 27 %.
-- Fall B: LFP 93,0 kWh / 775 kg, NMC 86,6 kWh Bedarf, 5p → 92,8 kWh / 514 kg.
-- Bauraum: LFP A −0,3 % (knapp), B nicht erfüllt; NMC erfüllt. Zyklen: LFP erfüllt, NMC unsich
+- Fall B: LFP 93,0 kWh / 775 k
 
 ## Befund B-BAT-013
 B-BAT-013 (2026-11-17) Entscheidungen des Autors: ENT-012 freigegeben, Bauraum verlängert (ENT-013)
+Status: Altbestand vor ASPICE (2026-11-30), nicht rückwirkend bewertet
 - Autor 2026-11-17: „ENT 012 ist freigegeben, verlängere den Bauraum, dokumentiere die entscheidungen“.
 - ENT-012 (Baum mit Varianten, BT-250 Zellhalter) entschieden (Mensch). ENT-013: BT-000 bauraum_laenge_mm = 1950 mm für beide Varianten; Zahl von Opus aus G1 (1874 mm Stapel + 2 × 30 mm Rand = 1934 mm, + 16 mm Reserve). Breite 1400 und Höhe 130 mm bleiben Annahmen.
 - Nachgeführt: Lastenheft REQ-P03 (800 V), REQ-P06 (zwei Varianten), REQ-P07 (L 1950 mm); docs/09 AEN-006…011; docs/04 (13 Akten, 0 Fehler).
@@ -2280,73 +3133,83 @@ B-BAT-013 (2026-11-17) Entscheidungen des Autors: ENT-012 freigegeben, Bauraum v
 - Werkzeughinweis: erzeuge_bericht.py setzt die Kernaussage im Folienbaustein auf „(Opus)“ zurück → Skript muss vorhandene Kernaussage erhalten (offen für Sonnet). Vorgang: [G1] [V1] [C0]
 
 ## B-BAT-012 (2026-11-17) G1-Vorprüfung Zellanordnung: LFP-Blade passt nur ohne Zwischenraum, NMC-4680 mit Reserve
+Status: Altbestand vor ASPICE (2026-11-30), nicht rückwirkend bewertet
 - Rechnung sim/geometrie/g1_anordnung/ (Sonnet; Opus Bild angesehen, Zählung NMC nachvollzogen: 32 Reihen × ~38 = 1200 Plätze).
-- LFP A: 92,4 Ah → Zelle 660 × 90 × 14 mm, zwei Reihen quer (1320 ≤ 1340 mm). 125 Zellen je Reihe = 1874 mm gegen 1840 mm innen: passt nicht bei 1 mm Absta
+- LFP A: 92,4
 
 ## Befund B-BAT-015
 B-BAT-015 (2026-11-17) Innenaufbau beider Zellen aus der Zerlegung; Korrektur LFP-Länge 681 mm; Bauraumbreite 1430 mm
+Status: Altbestand vor ASPICE (2026-11-30), nicht rückwirkend bewertet
 - Autor: „kann man die zellen weiter detailieren ist die nmc nicht eine gewickelte folie? Isolatoren und so müssten ja auch noch rein. auch eine LFP sollte detailiertzer dargestellt werden“.
 - Opus liest W20 Tabelle 1, Abb. 2 (alle Innenbauteile), Abb. 4 (Kontaktierung), Abb. 5 (Elektrodenmaße) → cad/zelle/aufbau_W20.json. Werte aus Abbildungen sind von Opus abgelesen (pruefe.py kann Bilder nicht prüfen). Tabelle 1: Einheit „mm“ ist µm (Satzfehler; Probe: Blade-Stapel 38 × 160 + 39 × 140 + 78 × 12 µm = 12,5 mm bei 14 mm Zelle).
 - **Eigener Fehler gefunden:** ENT-015 (660 mm) skalierte die Endzone mit. Elektrode 899,5 von 965 mm → Endzone 65,5 mm bleibt fest → **681 mm**. Zwei Reihen 1362 mm > 1340 mm innen → Autor wählt Bauraumbreite **1430 mm** (ENT-030, entschieden). ENT-015 korrigiert (vorgeschlagen).
 - 4680-Wickel: Kathode 3215 × 72 mm, Anode 3305 × 73, Separator 2 × 3550 × 75; Wickeldicke je Windung ≈ 0,45 mm → ≈ 34 Windungen, Kern Ø ≈ 14 mm (**abgeleitet, nicht gemessen**).
 - Baum: BT-111 Kathode, 112 Anode, 113 Separator, 114 Isolierrand, 115 Wickelkern [NMC], 116 Fixierung/Isolationsbeutel, 121 Gehäusefolie [LFP], 122 Füllöffnung, 131 Stromschiene/Tab-Scheibe, 132 Polisolation; BT-140 lage. 60 Einträge (ENT-031). Akten ENT-032…080 vorgeschlagen.
-- Unsicher: Bedeutung der Fahnenmaße in Abb. 5A (27,1/9 bzw. 20,5/7 mm). Vorgang: [G1] [G2] [C1]
-- **Nachtra
+- Unsicher: Bedeutung der Fahnenmaße 
 
 ## Befund B-BAT-017
 B-BAT-017 (2026-11-17) Vorgaben Kühlung (REQ-P09, ENT-081); Bericht begonnen
+Status: Altbestand vor ASPICE (2026-11-30), nicht rückwirkend bewertet
 - Autor: „45 °C und 5 K passen, Kühlplatte unten, bitte auch temperaturverläufe grafisch am besten als gerendertes Bild, und für die dikoumentation abspeichern, fange auch an den bericht zu schreiben“.
 - REQ-P09: T_max ≤ 45 °C, Spreizung in der Zelle ≤ 5 K (festgelegt). ENT-081 BT-600 kuehlart = Kühlplatte unten (beide Varianten, entschieden). K0: K1 Hauptfall, gerenderte Temperaturbilder und Film (pvbatch) nachbeauftragt.
 - Bericht BAT-DOC-17 (bericht/bericht.tex, LaTeX wie Fusion-Bericht, Lesehilfe je Bild, Begriffskästen) an Sonnet nach Gliederung von Opus. Vorgang: [K0] [B1]
 
 ## B-BAT-016 (2026-11-17) Detailmodell Innenaufbau fertig; 4680-Wickel ragte über den Becher (Opus-Fehler im Kern)
+Status: Altbestand vor ASPICE (2026-11-30), nicht rückwirkend bewertet
 - Sonnet (cad/zelle/AUFTRAG_DETAIL.md, 42 min, CPU): FreeCAD-Detailmodelle beider Zellen, 7 Schnitt-/Explosionsbilder, Neulauf G1/C0b mit 1430 mm (LFP A passt, Reserve L 16 / B 8 mm; nötig 203,9 Wh/L; NMC 1260 Plätze).
 - LFP-Stapel 12,476 mm in 13,4 mm (Rest 0,92 mm) – wie erwartet. Bild LFP_schnitt angesehen: Schichtfolge, Fahnen, Stromschiene, Halter, O-Ring, Isolationsbeutel erkennbar und beschriftet.
-- **Verfehlt:** 4680-Wickel Außenradius 23,75 mm > 22,6 mm. Ursache 1 (Opus): ENT-074 Kern Ø 14 mm nur aus Kathodenfläche abgeleitet; mit allen Bändern (1477 mm²) Kern ≤ 12,75 mm → ENT-074 auf 12,5 mm korrigiert. Ursache 2 (Modell): feste Steigung 0,45 mm auch dort, wo nur noch Anode/Separator liegt → flächentre
+- **Verfehlt:** 4680-Wickel Außenradius 23,75 mm > 22,6 mm. Ursache 1 (Opus): ENT-074 Kern Ø 14 mm nur aus Kathodenfläche abgeleitet; mit allen Bändern (1477 mm²) Kern ≤ 1
 
 ## Befund B-BAT-019
 B-BAT-019 (2026-11-17) Schnellladen in den Griff bekommen (K1); Gehäuserecherche W21
+Status: Altbestand vor ASPICE (2026-11-30), nicht rückwirkend bewertet
 - Autor: „Ja das schnellladen müssen wir in den griff bekommen. man läd schwellenartig könnte auch sein, oder nur bestimmte zellen im wechsel, kühlen kann man auch und dann natürlcih begrenzen. mach die renderings neu. bei der gesamtbatterie müssen verstrebungen vorgehalten werden du kannst mal eine recherche machen wie ein batteriegehäuse aufgebaut ist.“
 - Opus vorab: Bei fester Ladezeit erzeugt konstanter Strom die wenigste Joulewärme; Stufen +9 %, Puls/Zellen im Wechsel +100 %. In Reihe führen alle Zellen denselben Strom → Wechsel einzelner Zellen nur bei Parallelgruppen und dann wärmer. Spreizung hängt am Wärmeweg: nur beidseitige Kühlung oder kleinerer Strom (LFP ≤ 1,29C, NMC ≤ 1,02C stationär) bringt 5 K. Prüfung durch Rechnung K1.
 - Autor (Nachtrag): „bei der Breite sind wir nicht so variabel letzten endes von straßenbreite begrenzt, länge ist etwas einfacher.“ → Breite 1430 mm gilt als fest, Länge darf wachsen. Folge Opus: Querträger quer zur Fahrtrichtung kosten Länge (zulässig); ein Längsträger zwischen den zwei LFP-Zellreihen und breitere Seitenrahmen kosten Breite (Reserve 8 mm) → kritisch, Seitenrahmenbreite aus W22 gegen den angenommenen Rand prüfen.
-- Verstrebungen: struktur.json hat BT-530 Querträger, BT-540 Seitenrahmen, BT-550 Unterfahrschutz; W21 soll Werte liefern. Wichtig für Bauraum: Querträger kosten Länge/Breite (G1-Reserve LFP 16/8 mm!). - W21 (12/0): Bauweise CTP, Wa
+- Verstrebungen: struktur.json hat BT-530 Querträger, BT-540 Seitenrahmen, BT-550 Unterfahrschutz; W21 soll Werte liefern. Wichtig für Bauraum: Querträger kosten
 
 ## Befund B-BAT-020
 B-BAT-020 (2026-11-17) Fixierung, Kontaktierung, Kühlung der 4680 nach Herstellervergleich
+Status: Altbestand vor ASPICE (2026-11-30), nicht rückwirkend bewertet
 - Autor: „du musst aber auch fixierung sowie kontaktierung der rundzellen vorsehen“; „schau mal erst wie andere hersteller das ... machen“; „verteile die rechereche“. PI W24 (24/0), W25 (10/0), W26 (14/0), P14 leer; Sonnet Quellensuche; Haiku Tabelle forschung/vergleich_rundzellen.md.
 - Belegt: einseitige Kontaktierung (Lucid, Rivian, Tesla), Al-Verbinder (Lucid), Verguss zwischen Zelle und Kühlung (Tesla), Ableiterscheiben Al 400 µm / Cu 260 µm, DCIR 4680 5,4–7 mΩ (bestätigt K0-Annahme 6,5).
 - **Widerspruch:** Becherwand 4680 laut W24/W25 (batterydesign.net, Sammelseite) 0,5–0,6 mm, ENT-029 0,4 mm aus W20 (eigene Zerlegung, Primärquelle). Opus: ENT-029 bleibt, W24-Wert als Band in der Akte nennen; Unterschied evtl. Zellgeneration.
 - Nicht belegt: wo Hersteller Rundzellen kühlen (Seite/Boden/oben) – nur Vorab-Websuche (Tesla Seitenbänder), nicht zitatgeprüft.
-- Vorschlag ENT-092…095 [NMC]: Träger unten + Verguss, Al-Verbinder einseitig oben, Laserschweißen (Annahme), isolierendes Pad zwischen Verbindern und oberer Kühlplatte. K1b (h_eff 214 oben): NMC 20 min 42,8 °C/8,1 K ✗, 25 min 36,8/5,4 ✗ (knapp), 30 min 33,3/3,8 ✓; 25 min erfüllt bei Bedeckung φ ≥ 0,7. Erwartung Opus 1–3 K zu hoch (Pad-Widerstand überschätzt bzw. Verguss/Boden trägt mehr). - Autor: „30 minuten“ → REQ-P05: NMC-4680 schnellladen 10→80 % in 30 min (LFP 20 min). Erster bewusster Spezifikationsunterschied der Varianten.
+- Vorschlag ENT-092…095 [NMC]: Träger unten + Verguss, Al-Verbinder einseitig oben, Laserschweißen (Annahme), isolierendes Pad zwischen Verbindern und oberer Kühlplatte. K1b (h_eff 214 oben): NMC 20 min 42,8 °C/8,1 K ✗, 25 min 36,8/5,4 ✗ (knapp), 30 min 33,3/3,8 ✓; 25 min erfüllt bei Bedeckung φ ≥ 0,7. Erwartung Opus 1–3 K zu hoch (Pad-Widerstand überschätzt bzw. Verguss/Boden trägt mehr). - Autor: „30 minuten“ → REQ-P05: NMC-4680 schnellladen 10→80 % in 30 min 
 
 ## Befund B-BAT-021
 B-BAT-021 (2026-11-17) Kühlplatten K2: laminar, U nur mit 4-mm-Kanälen ≥ 500; Durchfluss offen
+Status: Altbestand vor ASPICE (2026-11-30), nicht rückwirkend bewertet
 - K2 (Sonnet, 1D): Re 27–188, h_Kanal 260–316 W/(m²K) (Erwartung Opus 500–1000 zu optimistisch: laminar Nu ≈ 4–5). Mit Stegen auf Grundfläche bezogen und Pad/Blech in Reihe: U 565–595 nur bei 4 × 5 mm Kanälen. Δp ≈ 0,005 bar, Pumpe < 1 W. Mäander ohne Nutzen.
 - Durchfluss für ΔT_Kühlmittel 5 K: LFP 47 L/min, NMC 20 L/min; bei 10 K halbiert, U gleich (laminar). Autor: „ja setzte deinen vorschlag um.“ → ENT-107 LFP 23 L/min (10 K), ENT-108 NMC 20 L/min (5 K). ENT-104…106 vorgeschlagen. Vorgang: [K2]
 
 ## B-BAT-020 (2026-11-17) Fixierung, Kontaktierung, Kühlung der 4680 nach Herstellervergleich
+Status: Altbestand vor ASPICE (2026-11-30), nicht rückwirkend bewertet
 - Autor: „du musst aber auch fixierung sowie kontaktierung der rundzellen vorsehen“; „schau mal erst wie andere hersteller das ... machen“; „verteile die rechereche“. PI W24 (24/0), W25 (10/0), W26 (14/0), P14 leer; Sonnet Quellensuche; Haiku Tabelle forschung/vergleich_rundzellen.md.
 - Belegt: einseitige Kontaktierung (Lucid, Rivian, Tesla), Al-Verbinder (Lucid), Verguss zwischen Zelle und Kühlung (Tesla), Ableiterscheiben Al 400 µm / Cu 260 µm, DCIR 4680 5,4–7 mΩ (bestätigt K0-Annahme 6,5).
-- **Widerspruch:** Becherwand 4680 laut W24/W25 (batterydesign.net, Sammelseite) 0,5–0,6 mm, ENT-029 0,4 mm aus W20 (eigene Zerlegung, Primärquelle). Opus: ENT-029 bleibt, W24-Wert als Band in der Akte nennen; Unterschied evtl. Zellgeneration.
-- Nicht belegt: wo Hersteller Rundzellen kühlen (Seite/Boden/oben
+- **Widerspruch:** Becherwand 4680 laut W24/W25 (batterydesign.net, Sammelseite) 0,5–0,6 mm, ENT-029 0,4 mm aus W20 (eigene Zerlegung, Primärquelle). Opus: ENT-029 ble
 
 ## Befund B-BAT-024
 B-BAT-024 (2026-11-18) E2 Elektronik Teil 1: Abgriffe, Ausgleich, Vorladung ok; HV-Verlust 13 W/m akzeptiert; Schaltbox Fall b
+Status: Altbestand vor ASPICE (2026-11-30), nicht rückwirkend bewertet
 - Teil 1 (`sim/elektrik/e2_elektronik/ERGEBNIS.md`): 251/218 Abgriffe, Ausgleich 12,3 h, Vorladung 8 A/320 J/300 ms. Opus-Fehler in der Erwartung: ≤ 15 W bei 3–5 m HV-Leitung war mit 50 mm² nicht möglich (≈ 13 W/m, nur beim Schnellladen). NMC-Heizung 26 min unter dem Band, weil die Zellmasse kleiner ist (308 kg).
 - CMU-Wärme NMC 9,95 W bei Nennspannung, bei Ladeschluss über 10 W → Rechnung mit Zellhöchstspannung nachholen.
 - Autor: Schaltbox auf dem Deckel vorne (ENT-109). Antworten auf Sonnets Fragen 1–3 im Nachtrag 1 der ERWARTUNG; 4: 139 A (1,5C) gilt; 5: Höchstspannung LFP 3,65 V, NMC 4,2 V (Annahme). Vorgang: [E2]
 
 ## B-BAT-023 (2026-11-17) C2 Kalibrierung: Blade-Widerstand gemessen 0,877 mΩ; 4680 schafft 30 min bei 1,5C, Plating-Risiko im Modell
+Status: Altbestand vor ASPICE (2026-11-30), nicht rückwirkend bewertet
 - Blade 25 °C, 15–90 % SOC: RMS 15,3 mV, R10 Modell 0,827 / Messung 0,877 mΩ (Test#5). Temperaturfit verfehlt (158 mV), OCV des Literatursatzes 143 mV daneben → **DFN für LFP nicht belastbar; Opus: für Wärme den gemessenen Widerstand nutzen** (unsere Zelle 1,28 mΩ → 48 W statt 55 W bei 2,1C; K1 war konservativ).
-- 4680 (Chen2020-Material, W20-Geometrie, DCIR 6,4 mΩ im Band): 10→80 % in 29,7 min bei 1,5C CC-CV → REQ-P05 erfüllbar. Wärme 7,4 W (Modell) bzw. 11,5 W (I·ΔU) gegen K1b-Annahme 6,7 W → K1c: LFP 32,7 °C / 4,0 K ✓; 4680 mit Modellwärme 34,0 / 4,15 ✓, mit I·ΔU 39,1 / 6,5 ✗ (5 K). Opus: Differenz de
+- 4680 (Chen2020-Material, W20-Geometrie, DCIR 6,4 mΩ im Band): 10→80 % in 29,7 min bei 1,5C CC-CV → REQ-P05 erfüllbar. Wärme 7,4 W (Modell) bzw. 11,5 W (I
 
 ## Befund B-BAT-030
 B-BAT-030 (2026-11-18) X1 Seitenpfahl: Pack hat keine Knautschzone, Zellberührung bei ≈ 30 kN
+Status: Altbestand vor ASPICE (2026-11-30), nicht rückwirkend bewertet
 - CalculiX quasistatisch, Pfahl Ø 254 (Annahme). Die Innenwand des Seitenrahmens erreicht die Zellen nach 1 mm (LFP-Verbinder) bzw. 0 mm (NMC, gerade Reihen). Das geschieht bei 29–31 kN und 18–20 J, auch auf dem Querträger (LF2 ≈ LF1). PEEQ 21 % nach 5,5 mm. Netzstudie < 1 %.
 - Opus-Fehler: In der Erwartung (1–3 kJ, 30–80 kN) waren die 30 mm Rahmen als freier Weg gezählt.
 - Folge: Der Seitencrash muss vollständig über den Schweller gehen (Autor 2026-11-17). Eine Knautschzone im Pack (≈ 15–30 mm je Seite, Annahme) kostet bei fester Breite Zellen → Frage an den Autor. X2 (dynamisch) bringt erst mit Fahrzeugstruktur etwas. Vorgang: [X1]
 
 ## B-BAT-029 (2026-11-18) KO1 Kosten: LFP ≈ 80 €/kWh, NMC ≈ 110 €/kWh, vollständig geschätzt
+Status: Altbestand vor ASPICE (2026-11-30), nicht rückwirkend bewertet
 - Untere Schranke: 15 Positionen bei LFP und 12 bei NMC haben keine Masse bzw. Menge. Werte:
 
   | Variante | €/Pack | €/kWh | Zellanteil |
@@ -2356,16 +3219,13 @@ B-BAT-030 (2026-11-18) X1 Seitenpfahl: Pack hat keine Knautschzone, Zellberühru
 
 - Verifiziert ist nur der BNEF-Packpreis BEV 2024 von 97 USD/kWh (W29), etwa 89 €/kWh. Er dient zum Abgleich. 100 % der Summe beruhen auf Schätzungen (ERW-KO1).
 - Wirkung des Zellpreises: ±20 % beim Zellpreis ergeben ±12,5 % (LFP) bzw. ±13,7 % (NMC) beim Packpreis.
-- Opus-Fehler in Lauf 1: Fertigungszuschlag auf die Zellen gerechnet, Kühlplatte als Vollmaterial. Korrigiert in Nachtrag 1.
-- REQ-P16 ohne Zielwert (Autor).
-- Vorgang: [KO1]
-
-## 
+- Opus-Fehler in Lauf 1: Fertigungszu
 
 ## Befund B-BAT-031
 B-BAT-031. Studie engere Querträger entfällt. Schnittstelle: Schweller stoppt den Pfahl vor dem Rahmen (Zellberührung ≈ 30 kN, X1). Erwartung: –.
 
 ## B-BAT-031 (2026-11-18) X1b/X2 OpenCourant: Knautschprofil bringt kaum Reserve, die Rahmen-Innenwand gibt zuerst nach
+Status: Altbestand vor ASPICE (2026-11-30), nicht rückwirkend bewertet
 - Explizit (OpenCourant latest-20261011), Pfahl 1500 kg mit 5 kJ. Energie bis zur Zellberührung (4 mm):
 
   | Variante | Energie | Anteil an 5 kJ |
@@ -2379,59 +3239,120 @@ B-BAT-031. Studie engere Querträger entfällt. Schnittstelle: Schweller stoppt 
 - **Deutung (Opus):** Das Profil staucht mit ≈ 80 kN. Diese Kraft biegt die Innenwand zwischen den Querträgern (Spannweite ≈ 500 mm) schon, bevor das Profil zusammengefaltet ist. Mehr Breite w hilft daher kaum, von 15 auf 30 mm sind es nur +37 %.
 - 5 kJ bei 80 kN brauchen etwa 60 mm Weg. Das ist bei fester Breite nicht unterzubringen.
 - **Folge:** Eine Knautschzone im Pack lohnt sich nicht (LFP −2,4 % Energie für +10 % Reserve). Der Seitencrash bleibt beim Schweller (ENT 2026-11-17). Wer Reserve will, braucht eine steifere Innenwand bzw. engere Querträger, als eigene Studie.
-- **Werkzeug:** /RFILE-Zwischendateien in OpenCourant latest-20261011 nicht lesbar (Segfault). Der Neustart läuft über 10 Abschnitte (Vergleich 0 Abweichung). Opus-Fehler in ERW-X1b: Erwartung ab w 20 mm, 5 kJ, ohne die Rahmenbiegung zu bedenken. Vorgang: [X1] [X2]
-
-## B-BAT-030 
+- **Werkzeug:** /RFILE-Zwischendateien in OpenCourant latest-20261011 nicht lesbar (Segfault). Der Neustart läuft über 10 Abschnitte (Vergleich 0 Abweichung). Opus-Fehler in ERW-X1b: Erwartung ab w 20 mm, 5 kJ
 
 ## Befund B-BAT-033
 B-BAT-033 (2026-11-19) G5 Zwischenstand: Kühlplatte mit echten Kanälen +28 kg, Recherche liefert keine Kaufteilmaße
+Status: Altbestand vor ASPICE (2026-11-30), nicht rückwirkend bewertet
 - Kühlplatten (2 Stück) mit den K2-Kanälen (4 × 5 mm, Steg 3, 281 je Platte, Blech 1,5): **75,5 kg statt 46,9 kg**. Der alte Füllgrad 0,4 (A_KUEHLPLATTE_FUELLGRAD) passte nicht zur K2-Geometrie (dort 0,64). Erwartung ERW-G5 75 kg: erfüllt. Fundstelle cad/baukasten/ausgabe/ergebnis_LFP.json (Teillauf gehaeuse,kuehlung).
 - Seitenrahmen 3-Kammer-Profil 14,5 kg. ERW-G5 6–7 kg **verfehlt**: Opus hielt die alten 21,8 kg für ein Vollprofil, sie enthielten aber schon Kammern (Vollprofil wären 60 kg). Profilfläche 790 mm² ist geprüft.
 - Schaltbox mit liegenden Geräten: Innenhöhe 70 mm (Ziel ≤ 90), Turm 77 mm über dem Packdeckel, Oberkante LFP 198 mm (Grenze 210). Erwartung erfüllt.
 - W31 (Preise) und W34 (Kaufteilformen): Die Quellen (Wikipedia) nennen keine Preise und keine Maße. Von den Kaufteilen sind 4–6 Positionen weiter in Stufe H. W32: Al-Dichte 2,70 g/cm³, E 69 GPa, Rp0,2 100–260 MPa (6005) sind bestätigt, die Dichte gilt jetzt als belegt. Für Maße und Preise braucht es Datenblätter von Herstellern (Frage an den Autor).
 
 ## B-BAT-032 (2026-11-19) Entscheidung: keine Knautschzone im Pack (ENT-151)
-- Autor folgt der Opus-Empfehlung aus B-BAT-031. Studie engere Querträger entfällt. Schnittstelle: Schweller stoppt den Pfahl vor dem Rahmen (Zellberührung ≈ 30 kN, X1). Erwartung: –.
-
-## B-BAT-031 (2026-11-18) X1b/X2 OpenCourant: Knautschprofil bringt kaum Reserve, die 
+Status: Altbestand vor ASPICE (2026-11-30), nicht rückwirkend bewertet
+- Autor folgt der Opus-Empfehlung aus B-BAT-031. Studie engere Querträger entfällt. Schnittstelle: Schweller stoppt den Pfahl vor
 
 ## Befund B-BAT-034
 B-BAT-034 (2026-11-19) K2b Blech-Kühlplatte 1/4/1 mm mit Mäander (Autor-Vorschlag ENT-152)
+Status: Altbestand vor ASPICE (2026-11-30), nicht rückwirkend bewertet
 - 48 Varianten je Pack (sim/kuehlung/k2_kuehlplatte/ergebnis_k2b.json). U ≥ 500 nur mit mehr Bahnen oder schmalen Teilkanälen. **Auswahl Opus n = 8 Bahnen längs, w = 8 mm: U 558 W/(m²K), Δp 0,215 bar, 46,6 kg für 2 Platten** (statt 75,5 kg), Plattendicke 6 statt 8 mm (ENT-152…156).
 - ERW-K2b teils verfehlt: n = 4, w = 8 längs ergibt U 487 statt ≈ 550. Breite Kanäle (w = 40) liegen bei 405–518 statt 350–420, weil die Einlaufströmung (Graetz-Term) Nu anhebt. Δp bei n = 8 ist mit 0,215 bar kleiner als erwartet (0,4–1). Erfüllt: Δp bei n = 4 (0,05 bar), Masse 38–49 kg.
 - Offen: Der Kontaktwiderstand Zelle–Pad–Blech ist nicht gerechnet, die Reserve beträgt 12 %.
 
 ## B-BAT-033 (2026-11-19) G5 Zwischenstand: Kühlplatte mit echten Kanälen +28 kg, Recherche liefert keine Kaufteilmaße
+Status: Altbestand vor ASPICE (2026-11-30), nicht rückwirkend bewertet
 - Kühlplatten (2 Stück) mit den K2-Kanälen (4 × 5 mm, Steg 3, 281 je Platte, Blech 1,5): **75,5 kg statt 46,9 kg**. Der alte Füllgrad 0,4 (A_KUEHLPLATTE_FUELLGRAD) passte nicht zur K2-Geometrie (dort 0,64). Erwartung ERW-G5 75 kg: erfüllt. Fundstelle cad/baukasten/ausgabe/ergebnis_LFP.json (Teillauf gehaeuse,kuehlung).
-- Seitenrahmen 3-Kammer-Profil 14,5 kg. ERW-G5 6–7 kg **verfehlt**: Opus hielt die alten 21,8 kg für ein Vollprofil, sie enthielten aber schon Kammern (Vollprofil wären 60 kg). Profilfläche 790 mm² ist geprüft.
-- Schaltbox mit liegenden Geräten: Innenhöhe 70 mm (Ziel ≤ 90), Turm 77 mm über dem Packdec
+- Seitenrahmen 3-Kammer-Profil 14,5 kg. ERW-G5 6–7 kg **verfehlt**: Opus hielt die alten 21,8 kg für ein Vollprofil, sie enthielten aber schon Kammern (Vollprof
 
 ## Befund B-BAT-038
 B-BAT-038 (2026-11-21) Thermik K3/K4 Probe: Pack ΔT 16 K, Erwartung von Opus falsch, LBM an der Stabilitätsgrenze
+Status: Altbestand vor ASPICE (2026-11-30), nicht rückwirkend bewertet
 - K4 LFP Schnellladen (sim/kuehlung/k3_gesamt/elmer/ergebnis.json): T_max 42,6 °C, ΔT 16,4 K. Die Erwartung 33–37 °C hatte die Kühlmittelaufwärmung von 10,2 K aus K2b vergessen (Opus-Fehler). Das Ergebnis ist plausibel, **verfehlt aber ΔT ≤ 5 K** und wird zum Verbesserungsvorschlag. Varianten gegensinnig und Durchfluss ×2 sind beauftragt.
 - K3 FluidX3D: τ ≈ 0,502 bei Re 760 mit 2 Zellen/mm, also Δp +228 %, h +129 %, Temperatur NaN. Methode geändert: Re 100/200, 4 Zellen/mm, Nu und f·Re der ausgebildeten Strömung übertragen.
 
 ## B-BAT-037 (2026-11-21) Nachtrag Zahlen zur Kollisionsbereinigung G5 (Opus, aus den Laufausgaben der Sitzung 2026-11-19/20)
+Status: Altbestand vor ASPICE (2026-11-30), nicht rückwirkend bewertet
 - Erster Gesamtlauf LFP (2026-11-19): 1342 Teile, 628,89 kg, 67 Fehler (Massenabweichungen und Kollisionen zusammen). Größte Kollisionen: Zellen 217/218/248/249 ↔ Verteiler/Sammler je 18 253–21 092 mm³, weil die Verteiler in der Endzone lagen.
 - NMC aus G5.4 (Sonnet): 5 Kollisionen des Trennsteckers mit der Schaltbox, die größte Hauptschütz minus 60 381 mm³, Wanne 7 960 mm³.
 - Nach Verteiler außen, Kragen und Einbauorten (2026-11-20): LFP 31 Fehler, darunter 17 Kollisionen, NMC 15. Größte: Kabelschuh HV ↔ Kühlplatte 1 190 mm³ bzw. 1 217 mm³.
-- Danach LFP 1 Kollision, dann 0 und NMC 0.
-- HV-Leitung: Der Eintritt knapp über dem Boxboden hätte eine Schlaufe bis z ≈ 275 mm erfordert (Sonnet G5.4). Behoben mit Eintritt auf H
+- Danach LFP 1 Kollision, dann 0 und NM
 
 ## Befund B-BAT-040
 B-BAT-040 Thermik-Varianten K4 und Crash LFP_a neu (2026-11-21, Opus)
+Status: Altbestand vor ASPICE (2026-11-30), nicht rückwirkend bewertet
 - K4, Tabelle T_max/ΔT aus rechnen/log_K4_*.txt, LFP-Schnellladen: V0 42,6/16,4; V1 gegensinnig 38,4/10,5; V2 Durchfluss ×2 37,0/11,1; V3 beides 34,8/8,1. Die Schätzung von Opus vorab (11–12 / 10–11 / 7–8 K) traf. Keine Variante erreicht ΔT ≤ 5 K, daher wird eine Parallelführung mit Z-Verteiler zum Verbesserungsvorschlag. NMC 30 min: V0 34,1/5,9, V3 30,1/1,5. Dauerfahrt: LFP 29,0/3,8, NMC 29,7/3,0.
 - X3 LFP_a nach der Korrektur (Nachtrag 3): Pfahl 13,6 mm, Zellblock 6,7 mm, Innenwand 7,8 mm, 472 kN, Energiefehler 0,18 %, max |U| der Zellen 7,4 mm. Opus-Fehler im Kriterium „kinetische Energie am Ende < 5 %“: Darin steckte auch der Rückprall des Pfahls (17,6 %). Neu gilt die kinetische Energie ohne Pfahl, das sind 2,4 %. Modellprüfung bestanden. Das Kennzahlenbild entspricht dem ungültigen Lauf (13,9/8,1 mm), weil die gleitenden Reihen weit vom Pfahl wenig zur Steifigkeit beitrugen.
 - Zweiter Fehler: In der untesteten Auswertung von Sonnet war `pw` nicht definiert; bei der Reparatur der Zeile hat Opus den Rest der Zeile in einen Kommentar verschoben. Beides ist behoben, die Auswertung ist an LFP_a getestet.
-- X3 LFP_a2 (20 kJ): Pfahl 38,2 mm (Erwartung 50–120 mm verfehlt, steifer), Zellblock 16,1 mm, 657 kN, Energiefehler 0,2 %, max |U| der Zellen 22,2 mm, kinetische Energie 1,5 %, Modellprüfung bestanden. Im Bild ist der Querträger in Packmitte direkt getroffen und trägt ein (Opus, Stichprobe Bild).
-
-## B-BA
+- X3 LFP_a2 (20 kJ): Pfahl 38,2 mm (Erwartung 50–120 mm verfehlt, steifer), Zellblock 16,1 mm, 657 kN, Energiefehler 0,2 %, max |U| der Zellen 22,2 mm, kinetische Energie 1,5 %, Modellprüfung bestanden. Im Bild ist der Querträger in Pac
 
 ## Befund B-BAT-043
 B-BAT-043 Parallelführung mit Z-Verteiler in der Platte funktioniert nicht (2026-11-23, Opus)
+Status: Altbestand vor ASPICE (2026-11-30), nicht rückwirkend bewertet
 - Die Verteilerrechnung (Sonnet, sim/kuehlung/k5_parallel) zeigt: Die Platte hat 120 Kanäle mit zusammen 3 840 mm² Querschnitt. Ein Sammler in Kanalhöhe (25 × 4 mm = 100 mm²) verteilt das Kühlmittel extrem ungleich, einzelne Kanäle bekommen bis zum 11-Fachen des Mittels, mittlere fast nichts. Bei Durchfluss ×3 steigt Δp auf 0,44 bar.
 - Fehler von Opus: Beim Schreiben der Erwartung hatte Opus wenige breite Bahnen vor Augen statt 120 einzelner Kanäle. Die Erwartung war klar verfehlt, Sonnet brach deshalb ab, wie im Auftrag vorgesehen, ohne die Erwartung anzupassen.
 - Neue Variante: k parallele kurze Mäander aus einem außen liegenden Verteilerrohr (ERWARTUNG Nachtrag 1). ENT-158 muss danach überarbeitet werden.
 - K5 gerechnet (23.11.): Mit k = 2 parallelen Mäandern aus einem Rohr Ø 25 weicht die Verteilung um höchstens 2 % ab, Δp liegt bei ×3 bei 0,171 bar. K4 LFP: ΔT 7,6 K, T_max 34,1 °C. NMC: ΔT 1,3 K. Opus hat Re (etwa 1100) und Δp (Schätzung 0,16 bar) im Kopf nachgerechnet, beides passt. ENT-158 ist überarbeitet (wert gruppiert_k2). Offen für den Autor: ob ΔT ≤ 5 K die Spreizung zwischen den Zellen meint oder auch das Gefälle innerhalb einer Zelle.
-- G5.9 im CAD (Sonnet, 23.11.): 0 Kollisionen, Breite 1430 mm, Länge +38 mm (LFP 2373, NMC 2273 mm), Platte −0,22 kg, je 2 Verteiler- und Sammelrohre Ø 25 zusammen 0,49 kg, Kosten +0,16 % (LFP) bzw. +0,11 % (NMC). Alles im Erwartungsband 
+- G5.9 im CAD (Sonnet, 23.11.): 0 Kollisionen, Breite 1430 mm, Länge +38 mm (LFP 2373, NMC 2273 mm), Platte −0,22 kg, je 2 Verteiler- und Sammelrohre Ø 25 zusammen 0,4
+
+## Befund B-BAT-050
+B-BAT-050 Elektronik nur als Block, EMV und funktionale Sicherheit fehlten im Lastenheft (2026-11-24, gefunden von Opus auf Frage des Autors)
+Status: Altbestand vor ASPICE (2026-11-30), nicht rückwirkend bewertet
+- Stand: BT-300/700 als Kaufteile ohne Innenleben. Kein REQ zu EMV, ISO 26262 und Kriechstrecken (nur docs/07 Zeile „sobald BMS ausgelegt wird“).
+- Maßnahme: REQ-P17…P21 und REQ-D15 als Vorschlag. HARA-Entwurf BAT-DOC-24 (SG-01 Überladung ASIL D vorgeschlagen). BT-311, BT-321…325, BT-715 neu. Aufträge E3 (CMU-Platine KiCad, SPICE) und KR1 (Kreativmethode + Paarvergleich).
+- Erwartung, die verfehlt werden kann: Die Wärme der Ausgleichswiderstände auf der CMU-Platine liegt ohne Wärmepfad vermutlich über 105 °C (ERW-E3 Punkt 3). Vorladung bei 912 V statt 800 V: 416 J statt 320 J.
+- Offen beim Autor: Fragen F-S1…F-S6 (BAT-DOC-24), Pegel REQ-P17, Gewichte KR1.
+
+## B-BAT-051 E3 CMU-Platine: Wärme der Ausgleichswiderstände zu hoch, Layout ungeroutet (2026-11-24, Sonnet, Deutung Opus)
+Status: Altbestand vor ASPICE (2026-11-30), nicht rückwirkend bewertet
+- SPICE an den Rohdaten geprüft (`sim/elektrik/e3_platine/ergebnis_*.json`): Ausgleich LFP 152 mA / NMC 127,4 mA bei U_max. Bei U_nenn dauert der Ausgleich +14 % länger als in E2 gerechnet. Vorladung 912 V: 9,12 A, 416 J, 300 ms. ENT-172 von 34 auf 32,45 Ω korrigiert; der Fehler lag in der Opus-Tabelle ERW-E3.
+- **Wärme verfehlt (erwartet):** 9,6–10 W auf 120 × 60 mm ergeben ΔT 67 K (h = 10 W/m²K) bis 139 K (h = 5), also 112
+
+## Befund B-BAT-051
+B-BAT-051 E3 CMU-Platine: Wärme der Ausgleichswiderstände zu hoch, Layout ungeroutet (2026-11-24, Sonnet, Deutung Opus)
+Status: Altbestand vor ASPICE (2026-11-30), nicht rückwirkend bewertet
+- SPICE an den Rohdaten geprüft (`sim/elektrik/e3_platine/ergebnis_*.json`): Ausgleich LFP 152 mA / NMC 127,4 mA bei U_max. Bei U_nenn dauert der Ausgleich +14 % länger als in E2 gerechnet. Vorladung 912 V: 9,12 A, 416 J, 300 ms. ENT-172 von 34 auf 32,45 Ω korrigiert; der Fehler lag in der Opus-Tabelle ERW-E3.
+- **Wärme verfehlt (erwartet):** 9,6–10 W auf 120 × 60 mm ergeben ΔT 67 K (h = 10 W/m²K) bis 139 K (h = 5), also 112–184 °C bei 45 °C Umgebung. Deutung Opus: Die Strahlung ist nicht berücksichtigt (h_Strahlung ≈ 6 W/m²K), realistisch ≈ 90–110 °C, damit Grenze 105 °C erreicht. Folge: Wärmepfad zur Kühlplatte oder Taktung nötig → E3b (Elmer) und KR1-Ergebnis.
+- Layout: 106 Teile (Erwartung 130–170; es fehlen Entkopplung, ESD und Abschlüsse, sie sind als Platzhalter offen). DRC 0 Verstöße, 212 Verbindungen nicht geroutet (Freerouting-Download vom Rechtesystem blockiert, Autor gefragt). Kollisionsfrei im Pack (NMC 0; LFP 3 Kollisionen schon vor E3).
+- Opus-Entscheidungen: Ausnahme Pad-Abstand innerhalb eines Bauteils (0,15 mm) ist zulässig, die Kriechstrecke im Gehäuse verantwortet der Bauteilhersteller. Platinenmasse als Annahme aus FR4 1,85 g/cm³ und Cu-Anteil, offen bis E3b.
+
+## B-BAT-052 Normtexte vom Autor ausgewertet: W47–W50, je 0 Zitatfehler (2026-11-24, PI, Prüfung Opus)
+Status
+
+## Befund B-BAT-055
+B-BAT-055 FMEDA E3d: Sekundärschutz misst die Summe statt jeder Zelle, SG-02 verfehlt ASIL C (2026-11-24, gefunden von Sonnet in E3d, Deutung Opus)
+Status: Altbestand vor ASPICE (2026-11-30), nicht rückwirkend bewertet
+- SG-01: SPFM 99,92 %, LFM 98,14 % (ASIL D erreicht). **Gilt erst nach der Korrektur:** Der Sekundärschutz in `cmu_skidl.py` misst T18–T0, also die Summe. Eine Überladung einer einzelnen Zelle wird so nicht unabhängig erkannt (FSR-01 verletzt, Unschärfe in ERW-E3 von Opus). → 3 × 6-Zellen-Überspannungsschutz, neu FSR-12.
+- SG-02: SPFM 95,71 % < 97 %. Beiträge: FET-Kurzschluss 0,72 FIT, AFE „Ausgleich hängt an“ 0,40 FIT. → Maßnahme M1, zwei Schalter in Reihe: 97,85 %. Wird umgesetzt (ERW-E3 N7).
+- Einstufungen von Sonnet bestätigt: Stecker J1 als gemeinsame Ursache, Kurzschluss des Ausgleichswiderstands, Kommunikationsausfall „sicher“ nur mit Zeitüberwachung → neu FSR-11. PMHF nur der Restfehleranteil (grob).
+- B-BAT-E3c: BT-722 hat kein Merkmal für lichte Höhe, BT-311 nur 4 Merkmale (Luftstrecke, Abstände, Schützkanäle ohne Akte); Passivwerte, HV-Hilfsversorgung und Schützstrom offen (E3c ERGEBNIS.md, Abschnitt Grenzen).
+
+## B-BAT-056 KR2: Konzept K4 verletzt die Festforderung, von PI gefunden (2026-11-24)
+Status: Altbestand vor ASPICE (2026-11-30), nicht rückwirkend bewertet
+- KR2 Rang mit den Gewichten des Autors: K1 0,731 (stabil Platz 1), K3 0,609, K4 0,603, K5 0,425, K2 0,131. **K1 bestätigt das FSR-Konzept** in docs/24.
+- K4 (Warnung 2 s ohne Drosseln) ve
+
+## Befund B-BAT-061
+B-BAT-061 Schaltbox-CAD: Teile durchdringen sich, BMS-Platinenmasse 6× zu hoch (2026-11-30)
+Status: offen
+Gefunden bei der Zerlegung BT-710 Stufe 0 (`pm/zerlegung/BT-710/beruehrungen.json`, 47 Durchdringungen > 1 mm³ unter 235 Berührungen):
+- **Stromschienen 440.2:** Die 12 Schienen durchdringen sich in 33 Paaren, bis 28 227 mm³. Ursache vermutlich: Schienen, die sich am selben Klemmbolzen treffen, sind übereinander statt gestapelt modelliert.
+- **Muttern:** 5 Paare liegen deckungsgleich, je 653 mm³, zum Beispiel Mutter 097/099. Doppelt erzeugt oder ein Bolzen zweimal belegt.
+- **Schrumpfschläuche:** 9 Paare durchdringen sich.
+
+`montage.py` prüft Kollisionen nur zwischen Positionen, nicht innerhalb einer Position. Deshalb blieb das bisher unentdeckt.
+
+**BMS-Platine:** CAD 0,40 kg gegen 66,6 g in `sim/elektrik/e3c_bms_platine/ERGEBNIS.md`.
+
+Folge für die Zerlegung: In P4 sind diese Paare mit dem Grund „Modellfehler B-BAT-061“ zulässig. Die Reparatur im Generator wird nur angekündigt (AGENTS.md Regel 4), sie kommt nicht in dieser Schleife.
+
+## B-BAT-062 Schaltbox: Befestigungen und HV-Isolation fehlen im CAD (Zerlegung D2, 2026-11-30)
+Status: offen (an Autor gemeldet, Konstruktionsänderung in der nächsten Schleife)
+Gefunden, weil die Zerlegung jede Berührung als Verbindung oder Anlage begründen muss (`pm/zerlegung/BT-710/rueckfragen.json` R5–R9):
+- **R7, sicherheitsrelevant:** 8 Stromschienen 440.2 liegen mit Abstand 0 mm an der Aluminiumwanne. Es gibt weder Isolierträger noch 
+
+## Befund B-BAT-063
+B-BAT-063 HV-Stromschienen kreuzen sich auf gleicher Höhe (2026-11-30)
+Status: analysiert, Lösung in Arbeit (ENT-215, Höhenstaffelung)
+Bei der Nachbesserung der Schienen (VER-005) zeigte sich: Nach dem Beseitigen der Bolzen-Durchdringungen bleiben 21 überlappende Schienenpaare, weil alle waagerechten Abschnitte auf einer Höhe liegen. In B-BAT-061 stand das als „Modellfehler“. Es ist aber ein **Konstruktionsfehler**: Sich kreuzende HV-Schienen ohne Abstand wären ein Kurzschluss. Lösung: Ebenen mit Luftstrecke 10 mm. **Beleg W53** (PI, 22/22 Zitate, Sekundärquelle batterydesign.net zu IEC 60664-1): OVC III und PD 3 im Pack ergeben 8 mm bei einfacher Isolierung. Mit dem Höhenfaktor 1,235 für 3000 m (REQ-P19) folgt 9,9 mm, also 10 mm. Kriechstrecke über Isolierflächen 16–20 mm, konservativ 20 mm. Status: Annahme mit Sekundärbeleg, bis IEC 60664-1 im Original geprüft ist. **Ergebnis der Ebenensuche:** 7 Ebenen nötig, 4 verfügbar, 4 Paare in jeder Wahl unvermeidbar. Damit ist ein Umrouten bzw. eine Entscheidung des Autors nötig (Optionen: Box höher, Geräte neu anordnen, isolierte Schienen mit Stegen, Teilstrecken als Kabel). **Nachtrag 2026-11-30 (VER-006 Schritt 1):** Auch eine Umordnung allein löst es nicht. Die Schiene ist 25 mm breit, die Pole liegen bei HV40 20,3 mm, beim Vorladewiderstand 21 mm und beim Schütz 25,5 mm auseinander. Mit 10 mm Luftstrecke darf ein Anschluss dort höchstens 10–15 mm breit sein. Außerdem verlangen zwei parallele Verbraucher (HV250 und HV40) an der 
 

@@ -117,13 +117,13 @@
   "bodies": 170
  },
  "akten": 216,
- "befunde": 63,
- "dokumente": 87,
+ "befunde": 64,
+ "dokumente": 88,
  "recherche_rueckverweis": 58,
  "felder": {
   "Zelle und Chemie": 1,
-  "Normen und Regelwerke": 1
+  "Elektrik und Steuerung": 1
  },
- "vorher_gesamt": 1055,
- "nachher_gesamt": 1072
+ "vorher_gesamt": 1060,
+ "nachher_gesamt": 1077
 }

@@ -19,7 +19,7 @@ tags: ["normteil", "sammel/Befestigungselemente"]
 - Anzugsmoment: offen (R16: weder Akte noch Annahme, siehe pm/zerlegung/BT-710/ZERLEGEPLAN.md)
 - Anzahl in der Zerlegung BT-710 (`pm/zerlegung/BT-710/baum.json`, Knoten art normteil): 0
 - Anzahl CAD-Körper in der Schaltbox-Auswahl (`pm/zerlegung/BT-710/teile.json`): 16
-- Anzahl im Pack-CAD, Position 440.2 (`cad/baukasten/ausgabe/ergebnis_LFP.json`): 44 (alle Typen der Position zusammen)
+- Anzahl im Pack-CAD, Position 440.2 (`cad/baukasten/ausgabe/ergebnis_LFP.json`): 47 (alle Typen der Position zusammen)
 - Hinweis: Im CAD Teil der Stromschienen-Montage (Generator verbinder.stromschiene).
 
 ## Akte bzw. Annahme (Normmaß)

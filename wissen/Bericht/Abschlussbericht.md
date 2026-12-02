@@ -1,9 +1,9 @@
 ---
 typ: bericht
-version: "1.2"
+version: "1.3"
 tags: ["bericht"]
 ---
-# Abschlussbericht BAT-DOC-17, Version 1.2
+# Abschlussbericht BAT-DOC-17, Version 1.3
 
 > KI-generiert, erzeugt aus pm/plan/wissensnetz.json – nicht von Hand bearbeiten
 
@@ -29,20 +29,23 @@ tags: ["bericht"]
 - 14 Stückliste und Kosten (Stand G5.9) (S. 57)
 - 15 Crash G5 (X3, OpenCourant) (S. 58)
 - 16 Fehler und Korrekturen (S. 68)
-- 17 Werkzeuge und Rechenregeln (S. 74)
-- 18 Entscheidungen (S. 75)
-- 19 Geometrische Integration durch KI: Grenzen, Fehler, Unsicherheiten (S. 78)
-- 20 Analyse möglicher Verbesserungen (S. 83)
-- 21 Lehren für die nächste Konstruktionsschleife (S. 85)
-- 22 Offene Punkte und nächste Schritte (S. 86)
-- A Anhang: Entwicklungsgang (überholte Zwischenstände) (S. 88)
-  - A.1 Wärme der Einzelzelle (K0, K1, K1b) (S. 88)
-  - A.2 Pack: M0 und G4 (S. 99)
-  - A.3 Stückliste und Kosten im Stand E2D (S. 101)
-  - A.4 Seitencrash (X1, X1b/X2) (S. 103)
-- B Quellen (S. 108)
-- C Software (S. 109)
-- D Stücklisten (LFP und NMC, Stand G5.9) (S. 110)
+- 17 Werkzeuge und Rechenregeln (S. 75)
+- 18 Entscheidungen (S. 76)
+- 19 Prozess nach Automotive SPICE 4.1 (S. 79)
+- 20 Konstruktionsverfahren BAT-DOC-30 (S. 81)
+- 21 Schaltbox BT-710: Entwicklung von S5 bis S12d (S. 83)
+- 22 Geometrische Integration durch KI: Grenzen, Fehler, Unsicherheiten (S. 90)
+- 23 Analyse möglicher Verbesserungen (S. 97)
+- 24 Lehren für die nächste Konstruktionsschleife (S. 99)
+- 25 Offene Punkte und nächste Schritte (S. 100)
+- A Anhang: Entwicklungsgang (überholte Zwischenstände) (S. 102)
+  - A.1 Wärme der Einzelzelle (K0, K1, K1b) (S. 102)
+  - A.2 Pack: M0 und G4 (S. 113)
+  - A.3 Stückliste und Kosten im Stand E2D (S. 115)
+  - A.4 Seitencrash (X1, X1b/X2) (S. 117)
+- B Quellen (S. 122)
+- C Software (S. 123)
+- D Stücklisten (LFP und NMC, Stand G5.9) (S. 124)
 
 ## Im Bericht genannte Anforderungen, Entscheidungen, Befunde, Bauteile (Textvorkommen in bericht.tex)
 - [[Befund/B-BAT-002|B-BAT-002]]
@@ -83,6 +86,17 @@ tags: ["bericht"]
 - [[Befund/B-BAT-041|B-BAT-041]]
 - [[Befund/B-BAT-042|B-BAT-042]]
 - [[Befund/B-BAT-043|B-BAT-043]]
+- [[Befund/B-BAT-044|B-BAT-044]]
+- [[Befund/B-BAT-046|B-BAT-046]]
+- [[Befund/B-BAT-049|B-BAT-049]]
+- [[Befund/B-BAT-055|B-BAT-055]]
+- [[Befund/B-BAT-056|B-BAT-056]]
+- [[Befund/B-BAT-057|B-BAT-057]]
+- [[Befund/B-BAT-058|B-BAT-058]]
+- [[Befund/B-BAT-061|B-BAT-061]]
+- [[Befund/B-BAT-062|B-BAT-062]]
+- [[Befund/B-BAT-063|B-BAT-063]]
+- [[Befund/B-BAT-064|B-BAT-064]]
 - [[Bauteil/BT-000|BT-000]]
 - [[Bauteil/BT-100|BT-100]]
 - [[Bauteil/BT-110|BT-110]]
@@ -186,6 +200,7 @@ tags: ["bericht"]
 - [[Entscheidung/ENT-152|ENT-152]]
 - [[Entscheidung/ENT-158|ENT-158]]
 - [[Entscheidung/ENT-159|ENT-159]]
+- [[Entscheidung/ENT-216|ENT-216]]
 - [[Anforderung/REQ-D01|REQ-D01]]
 - [[Anforderung/REQ-D02|REQ-D02]]
 - [[Anforderung/REQ-D03|REQ-D03]]
@@ -200,6 +215,9 @@ tags: ["bericht"]
 - [[Anforderung/REQ-D12|REQ-D12]]
 - [[Anforderung/REQ-D13|REQ-D13]]
 - [[Anforderung/REQ-D14|REQ-D14]]
+- [[Anforderung/REQ-D15|REQ-D15]]
+- [[Anforderung/REQ-G01|REQ-G01]]
+- [[Anforderung/REQ-G02|REQ-G02]]
 - [[Anforderung/REQ-P01|REQ-P01]]
 - [[Anforderung/REQ-P02|REQ-P02]]
 - [[Anforderung/REQ-P03|REQ-P03]]
@@ -216,6 +234,7 @@ tags: ["bericht"]
 - [[Anforderung/REQ-P14|REQ-P14]]
 - [[Anforderung/REQ-P15|REQ-P15]]
 - [[Anforderung/REQ-P16|REQ-P16]]
+- [[Anforderung/REQ-P17|REQ-P17]]
 
 ## Verifikation
 - [[Dokument/06_verifikationsplan]] (REQ-Übersicht im Bericht, Kapitel 2)

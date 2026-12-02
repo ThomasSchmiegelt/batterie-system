@@ -16,6 +16,7 @@ tags: ["dokument"]
 
 ## Genannte Anforderungen (Textvorkommen)
 - [[Anforderung/REQ-D13|REQ-D13]]
+- [[Anforderung/REQ-D14|REQ-D14]]
 - [[Anforderung/REQ-G02|REQ-G02]]
 - [[Anforderung/REQ-P01|REQ-P01]]
 - [[Anforderung/REQ-P03|REQ-P03]]
@@ -148,6 +149,7 @@ tags: ["dokument"]
 
 **Anforderung**
 - [[Anforderung/REQ-D13|REQ-D13]]
+- [[Anforderung/REQ-D14|REQ-D14]]
 - [[Anforderung/REQ-P03|REQ-P03]]
 - [[Anforderung/REQ-P07|REQ-P07]]
 - [[Anforderung/REQ-P09|REQ-P09]]
@@ -208,6 +210,7 @@ tags: ["dokument"]
 - [[Recherche/W51|W51]]
 - [[Recherche/W52|W52]]
 - [[Recherche/W53|W53]]
+- [[Recherche/W54|W54]]
 
 **Dokument**
 - [[Dokument/00_dokumentenlenkung]]
@@ -470,4 +473,11 @@ Eine Zeile je verteiltem Auftrag (CLAUDE.md, Regel 3). Dauer aus `date`, nicht g
 | 2026-12-01 | claude-sonnet-5-5 (sonnet-umsetzer), MEE.4, auftraege/2026-12-01_sonnet_pilot_kabel_mittellinie.md | VER-008 Kabel aus Mittellinie (Idee Autor) | pm/verlegung/kabel/VER-008_ERGEBNIS.md | Opus: p6.json (Radien 30/40 mm exakt), bild.png gesehen | Baustein kabel.py übernehmen (6/6 Sweeps gültig, Kreis = Quadrat mit Eckenradius); Freerouting für Kabel verworfen (hängt 5/5); Clearance-Formel Opus falsch (Kabel–Kabel isoliert, keine 10 mm) | – |
 | 2026-12-01 | claude-sonnet-5-5 (sonnet-umsetzer), MEE.3/MEE.4, Umordnung Nachträge 4–6 (Vorgaben V-002–V-004) | Stand S11, Tore P6/P7, Vergleichsbilder aus Skizzenkameras | pm/zerlegung/BT-710/TORE_S11.md, pm/vorentwurf/BT-710/vergleich/ | Opus: vergleich_14-02-33.png gesehen | S11 schlechter als S10 (34 statt 16 Kollisionen); P7 bestätigt Prüflücke Leiter–Wanne (4 Leiter 0 mm in S10); nicht weiter repariert → S12 mit Routenplaner | – |
 | 2026-12-01 | claude-sonnet-5-5 (sonnet-umsetzer), MEE.4, auftraege/2026-12-01_sonnet_pilot_routenplaner.md | VER-009 Routenplaner (Raster 2 mm, Abstandsfeld, A*) | pm/verlegung/routenplaner/VER-009_ERGEBNIS.md | Opus: anschluss.json, pruefung.json gelesen | FAIL streng (3/6), aber kein Hängen, reproduzierbar, P6/Kollision/Luft an verlegten Kabeln ok; Fehlschläge an Anschlüssen, die schon in der Sperrzone liegen; Widerspruch „frei“ bei 3,3 mm (K3_von) zu klären | – |
+| 2026-12-01 | claude-sonnet-5-5 (sonnet-umsetzer), SUP.8/SUP.1, REQ-D14, auftraege/2026-12-01_sonnet_wissensnetz_vernetzung.md | Vernetzung Obsidian-Tresor und Ebene Normteile | pm/plan/VERNETZUNG.md | Opus: Normteilnotiz und baum.json-Historie stichprobenartig gelesen | Pass/Fail erfüllt (isoliert 0, Recherche lose 0, Dokument lose 3); Normteile 38 statt 64: seit Zerlegungslauf S10 (a80dd3c) fehlen Muttern/Scheiben/Bolzen als Normteil-Knoten → Fehlerliste BT-710 | – |
+| 2026-12-01 | PI lokal qwen3.8:27b-mtp-q4_K_M-ctx100k, SUP.1/MAN.3, auftraege/2026-12-01_pi_w54_mechanical_spice.md | W54 Mechanical SPICE (intacs) | forschung/ergebnis/W54.md | pruefe.py 9/9, Opus las Folgerungen | Belegt: Mechanical SPICE v2.1 als Erweiterung zu ASPICE 4.0 (intacs), MEE.1–MEE.5 (UL, Sekundär). Fehler PI: Reifegrade „0 bis 6“ (richtig 0–5, nicht belegt), Cybersecurity-Satz ohne Beleg; „Widerspruch 4.0/4.1“ ist keiner (PAM 4.1 seit 2026, BA-106) | – |
+| 2026-12-01 | claude-sonnet-5-5 (sonnet-umsetzer), SPL.2, REQ-D14, auftraege/2026-12-01_sonnet_demo_0912.md | Demopaket Fraunhofer IEM 9.12. (Nachträge 1–3) | ~/hermes/demo_0912/BERICHT.md | Opus: Datenschutz-Stichprobe (Mail, Schlüssel, Pfade), Lizenzen | 187 MB, Testlauf Port 8766 ok; Ereignisnotizen aufgenommen (privat); plotly-Lizenz ergänzt; als privates Repo ki-engineering-demo hochgeladen (Autor: „nach github in ein privates repo“) | – |
+| 2026-12-01 | claude-sonnet-5-5 (sonnet-umsetzer), MEE.3/MEE.4, VER-006/VER-009, auftraege/2026-12-01_sonnet_S12_BT-710.md + Nachtrag 1 | Schaltbox S12/S12b, Laschen Zweige 1 und 3, Tore P1–P7, Fehlerliste | TORE_S12.md, TORE_S12b.md, pm/regeln/BT-710_fehler.json | Opus: Fehlerliste ausgezählt, Vergleichsbild 14-02-33 gesehen | P1–P6 FAIL, P7 PASS; 80 Einträge (19 behoben, 61 offen, davon 7 A); Routenplaner mit exakten Enden 0/6 → Abgangsrichtungen vom Autor nötig; Agentenfehler: Torlauf auf falschem Pack überschrieb s12/tore.log (vermerkt) | – |
+| 2026-12-01 | claude-sonnet-5-5 (sonnet-umsetzer), MEE.4/SUP.1, auftraege/2026-12-01_sonnet_teilmontage.md | VER-010/010b Teilmontage und Bauteil-Cache Schaltbox | cad/teilmontage/VER-010_ERGEBNIS.md | Opus: lauf.log gesamt_s gelesen (66/26/96 s) | VER-010 teilweise (Engpass Leitungsgenerator 647 s gefunden), VER-010b PASS: ohne Cache 66 s, warm 26 s, Kabeländerung 57 s (vorher Vollmontage 559 s); Gleichheit ohne OFFEN-Platzhalter erfüllt; offen: P3–P5 inkrementell, NMC | – |
+| 2026-12-02 | claude-sonnet-5-5 (sonnet-umsetzer), MEE.4/SUP.10, auftraege/2026-12-02_sonnet_kollisionsfrei_zuerst.md | VER-011 nach V-005: gestufter Biegeradius im Planer, Tor P1i „im Gehäuse“, Lauf S12c | cad/teilmontage/VER-011_ERGEBNIS.md | Opus 2026-12-02: P1i_pruefall_nachweis.json (TEST_P1I_Leiter 2000 mm³ erkannt) und ausgabe_s12c/p1i_LFP.json (9 Treffer, Orte) gelesen; raster.py-Diff gesehen (Innenquader nur mit RP_INNEN) | PASS mit Vorbehalten: P1i-Prüffall erkannt (2000 mm³), Zweig 4 geroutet (3 x D), Zweige 2/5/6 OFFEN (Anschluss blockiert), Kabelpaare 28 → 20, 9 P1i-Treffer |
+| 2026-12-02 | claude-sonnet-5-5 (sonnet-umsetzer), MEE.4/SUP.10, auftraege/2026-12-02_sonnet_s12d_abschluss.md | VER-011 Lauf 2: S12d nach V-007…V-010 (feste Hülsenrichtungen, Wegvorgabe, HV40-Bolzenverlängerung, P1i-Ausnahme HV250) | cad/teilmontage/VER-011_ERGEBNIS.md (Lauf 2) | Opus 2026-12-02: ausgabe_s12d/p1i_LFP.json gelesen (7 Treffer, Zweig 5 Platzhalter 2064 mm³, Kabelschuh Z6 26,8 mm³), antwort_S12d.png gegen Skizze 10-15-26 gesehen (Zweig 5 weiter Platzhalter an der Seitenwand) | FAIL: Zweig 2 und 4 geroutet, 5 und 6 OFFEN (HV40 vor Hauptschuetz_plus, 6,8 mm Platz), P1i 9 → 7, Kabelpaare 11 → 8 |
 

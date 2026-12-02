@@ -3522,6 +3522,31 @@
   <data key="d5">1.0</data>
   <data key="d3">cad/baukasten/annahmen_g5.json</data>
 </node>
+<node id="A_g7_lasche_vorlade_mm">
+  <data key="d0">Annahme</data>
+  <data key="d11">[8.0, 1.5]</data>
+  <data key="d3">cad/baukasten/annahmen_g5.json</data>
+</node>
+<node id="A_g7_lasche_zweig40_mm">
+  <data key="d0">Annahme</data>
+  <data key="d11">[10.0, 2.0]</data>
+  <data key="d3">cad/baukasten/annahmen_g5.json</data>
+</node>
+<node id="A_g7_lasche_lochrand_faktor">
+  <data key="d0">Annahme</data>
+  <data key="d5">1.5</data>
+  <data key="d3">cad/baukasten/annahmen_g5.json</data>
+</node>
+<node id="A_g7_kabel_biegefaktor_stufen">
+  <data key="d0">Annahme</data>
+  <data key="d11">[5.0, 4.0, 3.0, 2.0]</data>
+  <data key="d3">cad/baukasten/annahmen_g5.json</data>
+</node>
+<node id="A_g7_hv40_bolzenverlaengerung_mm">
+  <data key="d0">Annahme</data>
+  <data key="d5">15.0</data>
+  <data key="d3">cad/baukasten/annahmen_g5.json</data>
+</node>
 <node id="startwert:annahmen.reserve">
   <data key="d0">Annahme</data>
   <data key="d3">pm/startwerte_NMC.json</data>
@@ -5672,6 +5697,12 @@
   <data key="d17">2026-11-30</data>
   <data key="d3">BEFUNDE.md</data>
 </node>
+<node id="B-BAT-064">
+  <data key="d0">Befund</data>
+  <data key="d1">(2026-12-02) Prüflücke: Kein Tor prüft, ob Leiter im Gehäuse bleiben</data>
+  <data key="d17">2026-12-02</data>
+  <data key="d3">BEFUNDE.md</data>
+</node>
 <node id="P01">
   <data key="d0">Quelle</data>
   <data key="d12">2 Belege bestaetigt, 0 Fehler</data>
@@ -5741,6 +5772,11 @@
   <data key="d0">Quelle</data>
   <data key="d12">0 Belege bestaetigt, 0 Fehler</data>
   <data key="d3">forschung/ergebnis/P14.md</data>
+</node>
+<node id="P15">
+  <data key="d0">Quelle</data>
+  <data key="d12">6 Belege bestaetigt, 0 Fehler</data>
+  <data key="d3">forschung/ergebnis/P15.md</data>
 </node>
 <node id="T01">
   <data key="d0">Quelle</data>
@@ -6041,6 +6077,16 @@
   <data key="d0">Quelle</data>
   <data key="d12">22 Belege bestaetigt, 0 Fehler</data>
   <data key="d3">forschung/ergebnis/W53.md</data>
+</node>
+<node id="W54">
+  <data key="d0">Quelle</data>
+  <data key="d12">9 Belege bestaetigt, 0 Fehler</data>
+  <data key="d3">forschung/ergebnis/W54.md</data>
+</node>
+<node id="W55">
+  <data key="d0">Quelle</data>
+  <data key="d12">11 Belege bestaetigt, 0 Fehler</data>
+  <data key="d3">forschung/ergebnis/W55.md</data>
 </node>
 <node id="UN-Regelung Nr. 100 (Rev. 3)">
   <data key="d0">Norm</data>
@@ -17383,6 +17429,12 @@
   <data key="d3">praesentation/bausteine/SV1.md</data>
   <data key="d4">bausteine</data>
 </node>
+<node id="praesentation/bausteine/VER-011.md">
+  <data key="d0">Dokument</data>
+  <data key="d1">VER-011</data>
+  <data key="d3">praesentation/bausteine/VER-011.md</data>
+  <data key="d4">bausteine</data>
+</node>
 <node id="praesentation/bausteine/V_Modell.md">
   <data key="d0">Dokument</data>
   <data key="d1">V_Modell</data>
@@ -21654,7 +21706,15 @@
   <data key="d23">erwaehnt</data>
   <data key="d24">Textvorkommen</data>
 </edge>
+<edge source="docs/08_ki_einsatz_protokoll.md" target="P15" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen</data>
+</edge>
 <edge source="docs/08_ki_einsatz_protokoll.md" target="REQ-D13" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen</data>
+</edge>
+<edge source="docs/08_ki_einsatz_protokoll.md" target="REQ-D14" id="erwaehnt">
   <data key="d23">erwaehnt</data>
   <data key="d24">Textvorkommen</data>
 </edge>
@@ -21839,6 +21899,10 @@
   <data key="d24">Textvorkommen</data>
 </edge>
 <edge source="docs/08_ki_einsatz_protokoll.md" target="W53" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen</data>
+</edge>
+<edge source="docs/08_ki_einsatz_protokoll.md" target="W54" id="erwaehnt">
   <data key="d23">erwaehnt</data>
   <data key="d24">Textvorkommen</data>
 </edge>
@@ -27537,6 +27601,10 @@
   <data key="d23">erwaehnt</data>
   <data key="d24">Textvorkommen</data>
 </edge>
+<edge source="ENT-216" target="ENT-212" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen</data>
+</edge>
 <edge source="B-BAT-001" target="W01" id="erwaehnt">
   <data key="d23">erwaehnt</data>
   <data key="d24">Textvorkommen</data>
@@ -29121,19 +29189,19 @@
   <data key="d23">erwaehnt</data>
   <data key="d24">Textvorkommen</data>
 </edge>
-<edge source="sim/chemie/varianten_lfp_nmc" target="REQ-P06" id="gehoert_zu">
-  <data key="d23">gehoert_zu</data>
-  <data key="d24">ERWARTUNG ## Anforderung</data>
-</edge>
-<edge source="sim/chemie/varianten_lfp_nmc" target="REQ-P06" id="erwaehnt">
-  <data key="d23">erwaehnt</data>
-  <data key="d24">Textvorkommen</data>
-</edge>
 <edge source="sim/chemie/varianten_lfp_nmc" target="REQ-P02" id="gehoert_zu">
   <data key="d23">gehoert_zu</data>
   <data key="d24">ERWARTUNG ## Anforderung</data>
 </edge>
 <edge source="sim/chemie/varianten_lfp_nmc" target="REQ-P02" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen</data>
+</edge>
+<edge source="sim/chemie/varianten_lfp_nmc" target="REQ-P06" id="gehoert_zu">
+  <data key="d23">gehoert_zu</data>
+  <data key="d24">ERWARTUNG ## Anforderung</data>
+</edge>
+<edge source="sim/chemie/varianten_lfp_nmc" target="REQ-P06" id="erwaehnt">
   <data key="d23">erwaehnt</data>
   <data key="d24">Textvorkommen</data>
 </edge>
@@ -29205,19 +29273,19 @@
   <data key="d23">erwaehnt</data>
   <data key="d24">Textvorkommen</data>
 </edge>
-<edge source="sim/chemie/vergleich_lfp_nmc" target="REQ-P06" id="gehoert_zu">
-  <data key="d23">gehoert_zu</data>
-  <data key="d24">ERWARTUNG ## Anforderung</data>
-</edge>
-<edge source="sim/chemie/vergleich_lfp_nmc" target="REQ-P06" id="erwaehnt">
-  <data key="d23">erwaehnt</data>
-  <data key="d24">Textvorkommen</data>
-</edge>
 <edge source="sim/chemie/vergleich_lfp_nmc" target="REQ-P02" id="gehoert_zu">
   <data key="d23">gehoert_zu</data>
   <data key="d24">ERWARTUNG ## Anforderung</data>
 </edge>
 <edge source="sim/chemie/vergleich_lfp_nmc" target="REQ-P02" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen</data>
+</edge>
+<edge source="sim/chemie/vergleich_lfp_nmc" target="REQ-P06" id="gehoert_zu">
+  <data key="d23">gehoert_zu</data>
+  <data key="d24">ERWARTUNG ## Anforderung</data>
+</edge>
+<edge source="sim/chemie/vergleich_lfp_nmc" target="REQ-P06" id="erwaehnt">
   <data key="d23">erwaehnt</data>
   <data key="d24">Textvorkommen</data>
 </edge>
@@ -29685,27 +29753,11 @@
   <data key="d23">erwaehnt</data>
   <data key="d24">Textvorkommen</data>
 </edge>
-<edge source="sim/elektrik/e3_platine" target="REQ-P17" id="gehoert_zu">
-  <data key="d23">gehoert_zu</data>
-  <data key="d24">ERWARTUNG ## Anforderung</data>
-</edge>
-<edge source="sim/elektrik/e3_platine" target="REQ-P17" id="erwaehnt">
-  <data key="d23">erwaehnt</data>
-  <data key="d24">Textvorkommen</data>
-</edge>
 <edge source="sim/elektrik/e3_platine" target="REQ-P19" id="gehoert_zu">
   <data key="d23">gehoert_zu</data>
   <data key="d24">ERWARTUNG ## Anforderung</data>
 </edge>
 <edge source="sim/elektrik/e3_platine" target="REQ-P19" id="erwaehnt">
-  <data key="d23">erwaehnt</data>
-  <data key="d24">Textvorkommen</data>
-</edge>
-<edge source="sim/elektrik/e3_platine" target="REQ-P20" id="gehoert_zu">
-  <data key="d23">gehoert_zu</data>
-  <data key="d24">ERWARTUNG ## Anforderung</data>
-</edge>
-<edge source="sim/elektrik/e3_platine" target="REQ-P20" id="erwaehnt">
   <data key="d23">erwaehnt</data>
   <data key="d24">Textvorkommen</data>
 </edge>
@@ -29722,6 +29774,22 @@
   <data key="d24">ERWARTUNG ## Anforderung</data>
 </edge>
 <edge source="sim/elektrik/e3_platine" target="REQ-P18" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen</data>
+</edge>
+<edge source="sim/elektrik/e3_platine" target="REQ-P17" id="gehoert_zu">
+  <data key="d23">gehoert_zu</data>
+  <data key="d24">ERWARTUNG ## Anforderung</data>
+</edge>
+<edge source="sim/elektrik/e3_platine" target="REQ-P17" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen</data>
+</edge>
+<edge source="sim/elektrik/e3_platine" target="REQ-P20" id="gehoert_zu">
+  <data key="d23">gehoert_zu</data>
+  <data key="d24">ERWARTUNG ## Anforderung</data>
+</edge>
+<edge source="sim/elektrik/e3_platine" target="REQ-P20" id="erwaehnt">
   <data key="d23">erwaehnt</data>
   <data key="d24">Textvorkommen</data>
 </edge>
@@ -29961,14 +30029,6 @@
   <data key="d23">erwaehnt</data>
   <data key="d24">Textvorkommen</data>
 </edge>
-<edge source="sim/elektrik/e3b_platine_waerme" target="REQ-P09" id="gehoert_zu">
-  <data key="d23">gehoert_zu</data>
-  <data key="d24">ERWARTUNG ## Anforderung</data>
-</edge>
-<edge source="sim/elektrik/e3b_platine_waerme" target="REQ-P09" id="erwaehnt">
-  <data key="d23">erwaehnt</data>
-  <data key="d24">Textvorkommen</data>
-</edge>
 <edge source="sim/elektrik/e3b_platine_waerme" target="REQ-P20" id="gehoert_zu">
   <data key="d23">gehoert_zu</data>
   <data key="d24">ERWARTUNG ## Anforderung</data>
@@ -29982,6 +30042,14 @@
   <data key="d24">ERWARTUNG ## Anforderung</data>
 </edge>
 <edge source="sim/elektrik/e3b_platine_waerme" target="REQ-P15" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen</data>
+</edge>
+<edge source="sim/elektrik/e3b_platine_waerme" target="REQ-P09" id="gehoert_zu">
+  <data key="d23">gehoert_zu</data>
+  <data key="d24">ERWARTUNG ## Anforderung</data>
+</edge>
+<edge source="sim/elektrik/e3b_platine_waerme" target="REQ-P09" id="erwaehnt">
   <data key="d23">erwaehnt</data>
   <data key="d24">Textvorkommen</data>
 </edge>
@@ -30009,35 +30077,11 @@
   <data key="d23">erwaehnt</data>
   <data key="d24">Textvorkommen</data>
 </edge>
-<edge source="sim/elektrik/e3c_bms_platine" target="REQ-P17" id="gehoert_zu">
-  <data key="d23">gehoert_zu</data>
-  <data key="d24">ERWARTUNG ## Anforderung</data>
-</edge>
-<edge source="sim/elektrik/e3c_bms_platine" target="REQ-P17" id="erwaehnt">
-  <data key="d23">erwaehnt</data>
-  <data key="d24">Textvorkommen</data>
-</edge>
 <edge source="sim/elektrik/e3c_bms_platine" target="REQ-P19" id="gehoert_zu">
   <data key="d23">gehoert_zu</data>
   <data key="d24">ERWARTUNG ## Anforderung</data>
 </edge>
 <edge source="sim/elektrik/e3c_bms_platine" target="REQ-P19" id="erwaehnt">
-  <data key="d23">erwaehnt</data>
-  <data key="d24">Textvorkommen</data>
-</edge>
-<edge source="sim/elektrik/e3c_bms_platine" target="REQ-P20" id="gehoert_zu">
-  <data key="d23">gehoert_zu</data>
-  <data key="d24">ERWARTUNG ## Anforderung</data>
-</edge>
-<edge source="sim/elektrik/e3c_bms_platine" target="REQ-P20" id="erwaehnt">
-  <data key="d23">erwaehnt</data>
-  <data key="d24">Textvorkommen</data>
-</edge>
-<edge source="sim/elektrik/e3c_bms_platine" target="REQ-P13" id="gehoert_zu">
-  <data key="d23">gehoert_zu</data>
-  <data key="d24">ERWARTUNG ## Anforderung</data>
-</edge>
-<edge source="sim/elektrik/e3c_bms_platine" target="REQ-P13" id="erwaehnt">
   <data key="d23">erwaehnt</data>
   <data key="d24">Textvorkommen</data>
 </edge>
@@ -30054,6 +30098,30 @@
   <data key="d24">ERWARTUNG ## Anforderung</data>
 </edge>
 <edge source="sim/elektrik/e3c_bms_platine" target="REQ-P18" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen</data>
+</edge>
+<edge source="sim/elektrik/e3c_bms_platine" target="REQ-P17" id="gehoert_zu">
+  <data key="d23">gehoert_zu</data>
+  <data key="d24">ERWARTUNG ## Anforderung</data>
+</edge>
+<edge source="sim/elektrik/e3c_bms_platine" target="REQ-P17" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen</data>
+</edge>
+<edge source="sim/elektrik/e3c_bms_platine" target="REQ-P20" id="gehoert_zu">
+  <data key="d23">gehoert_zu</data>
+  <data key="d24">ERWARTUNG ## Anforderung</data>
+</edge>
+<edge source="sim/elektrik/e3c_bms_platine" target="REQ-P20" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen</data>
+</edge>
+<edge source="sim/elektrik/e3c_bms_platine" target="REQ-P13" id="gehoert_zu">
+  <data key="d23">gehoert_zu</data>
+  <data key="d24">ERWARTUNG ## Anforderung</data>
+</edge>
+<edge source="sim/elektrik/e3c_bms_platine" target="REQ-P13" id="erwaehnt">
   <data key="d23">erwaehnt</data>
   <data key="d24">Textvorkommen</data>
 </edge>
@@ -36081,19 +36149,19 @@
   <data key="d23">erwaehnt</data>
   <data key="d24">Textvorkommen</data>
 </edge>
-<edge source="sim/mechanik/sv1_stecker_verschraubung" target="REQ-P20" id="gehoert_zu">
-  <data key="d23">gehoert_zu</data>
-  <data key="d24">ERWARTUNG ## Anforderung</data>
-</edge>
-<edge source="sim/mechanik/sv1_stecker_verschraubung" target="REQ-P20" id="erwaehnt">
-  <data key="d23">erwaehnt</data>
-  <data key="d24">Textvorkommen</data>
-</edge>
 <edge source="sim/mechanik/sv1_stecker_verschraubung" target="REQ-P13" id="gehoert_zu">
   <data key="d23">gehoert_zu</data>
   <data key="d24">ERWARTUNG ## Anforderung</data>
 </edge>
 <edge source="sim/mechanik/sv1_stecker_verschraubung" target="REQ-P13" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen</data>
+</edge>
+<edge source="sim/mechanik/sv1_stecker_verschraubung" target="REQ-P20" id="gehoert_zu">
+  <data key="d23">gehoert_zu</data>
+  <data key="d24">ERWARTUNG ## Anforderung</data>
+</edge>
+<edge source="sim/mechanik/sv1_stecker_verschraubung" target="REQ-P20" id="erwaehnt">
   <data key="d23">erwaehnt</data>
   <data key="d24">Textvorkommen</data>
 </edge>
@@ -38029,19 +38097,19 @@
   <data key="d23">erwaehnt</data>
   <data key="d24">Textvorkommen</data>
 </edge>
-<edge source="sim/verifikation_werkzeuge" target="REQ-D01" id="gehoert_zu">
-  <data key="d23">gehoert_zu</data>
-  <data key="d24">ERWARTUNG ## Anforderung</data>
-</edge>
-<edge source="sim/verifikation_werkzeuge" target="REQ-D01" id="erwaehnt">
-  <data key="d23">erwaehnt</data>
-  <data key="d24">Textvorkommen</data>
-</edge>
 <edge source="sim/verifikation_werkzeuge" target="REQ-D09" id="gehoert_zu">
   <data key="d23">gehoert_zu</data>
   <data key="d24">ERWARTUNG ## Anforderung</data>
 </edge>
 <edge source="sim/verifikation_werkzeuge" target="REQ-D09" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen</data>
+</edge>
+<edge source="sim/verifikation_werkzeuge" target="REQ-D01" id="gehoert_zu">
+  <data key="d23">gehoert_zu</data>
+  <data key="d24">ERWARTUNG ## Anforderung</data>
+</edge>
+<edge source="sim/verifikation_werkzeuge" target="REQ-D01" id="erwaehnt">
   <data key="d23">erwaehnt</data>
   <data key="d24">Textvorkommen</data>
 </edge>
@@ -41361,6 +41429,10 @@
   <data key="d23">erwaehnt</data>
   <data key="d24">Textvorkommen</data>
 </edge>
+<edge source="docs/16_ergebnisbilder.md" target="BT-710" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen</data>
+</edge>
 <edge source="docs/16_ergebnisbilder.md" target="ENT-023" id="erwaehnt">
   <data key="d23">erwaehnt</data>
   <data key="d24">Textvorkommen</data>
@@ -41790,6 +41862,10 @@
   <data key="d24">Textvorkommen Pfad</data>
 </edge>
 <edge source="docs/16_ergebnisbilder.md" target="sim/elektrik/e3d_fmeda/e3d_fmeda.png" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen Pfad</data>
+</edge>
+<edge source="docs/16_ergebnisbilder.md" target="sim/elektrik/w1_kolibri_waechter/offen.png" id="erwaehnt">
   <data key="d23">erwaehnt</data>
   <data key="d24">Textvorkommen Pfad</data>
 </edge>
@@ -42977,6 +43053,10 @@
   <data key="d23">erwaehnt</data>
   <data key="d24">Textvorkommen</data>
 </edge>
+<edge source="docs/22_qualitaetsnachweis.md" target="P15" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen</data>
+</edge>
 <edge source="docs/22_qualitaetsnachweis.md" target="REQ-P02" id="erwaehnt">
   <data key="d23">erwaehnt</data>
   <data key="d24">Textvorkommen</data>
@@ -43281,11 +43361,19 @@
   <data key="d23">erwaehnt</data>
   <data key="d24">Textvorkommen</data>
 </edge>
+<edge source="docs/25_loesungen_aus_kreativmethoden.md" target="B-BAT-064" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen</data>
+</edge>
 <edge source="docs/25_loesungen_aus_kreativmethoden.md" target="BT-311" id="erwaehnt">
   <data key="d23">erwaehnt</data>
   <data key="d24">Textvorkommen</data>
 </edge>
 <edge source="docs/25_loesungen_aus_kreativmethoden.md" target="BT-324" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen</data>
+</edge>
+<edge source="docs/25_loesungen_aus_kreativmethoden.md" target="BT-710" id="erwaehnt">
   <data key="d23">erwaehnt</data>
   <data key="d24">Textvorkommen</data>
 </edge>
@@ -43393,6 +43481,10 @@
   <data key="d23">erwaehnt</data>
   <data key="d24">Textvorkommen</data>
 </edge>
+<edge source="docs/30_konstruktionsverfahren.md" target="B-BAT-064" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen</data>
+</edge>
 <edge source="docs/30_konstruktionsverfahren.md" target="BT-710" id="erwaehnt">
   <data key="d23">erwaehnt</data>
   <data key="d24">Textvorkommen</data>
@@ -43458,6 +43550,10 @@
   <data key="d24">Textvorkommen</data>
 </edge>
 <edge source="docs/startparameter.md" target="P14" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen</data>
+</edge>
+<edge source="docs/startparameter.md" target="P15" id="erwaehnt">
   <data key="d23">erwaehnt</data>
   <data key="d24">Textvorkommen</data>
 </edge>
@@ -43541,6 +43637,10 @@
   <data key="d23">erwaehnt</data>
   <data key="d24">Textvorkommen</data>
 </edge>
+<edge source="docs/startparameter_LFP.md" target="P15" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen</data>
+</edge>
 <edge source="docs/startparameter_LFP.md" target="REQ-P01" id="erwaehnt">
   <data key="d23">erwaehnt</data>
   <data key="d24">Textvorkommen</data>
@@ -43614,6 +43714,10 @@
   <data key="d24">Textvorkommen</data>
 </edge>
 <edge source="docs/startparameter_NMC.md" target="P14" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen</data>
+</edge>
+<edge source="docs/startparameter_NMC.md" target="P15" id="erwaehnt">
   <data key="d23">erwaehnt</data>
   <data key="d24">Textvorkommen</data>
 </edge>
@@ -43814,6 +43918,50 @@
   <data key="d24">Textvorkommen</data>
 </edge>
 <edge source="bericht/bericht.tex" target="B-BAT-043" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen</data>
+</edge>
+<edge source="bericht/bericht.tex" target="B-BAT-044" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen</data>
+</edge>
+<edge source="bericht/bericht.tex" target="B-BAT-046" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen</data>
+</edge>
+<edge source="bericht/bericht.tex" target="B-BAT-049" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen</data>
+</edge>
+<edge source="bericht/bericht.tex" target="B-BAT-055" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen</data>
+</edge>
+<edge source="bericht/bericht.tex" target="B-BAT-056" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen</data>
+</edge>
+<edge source="bericht/bericht.tex" target="B-BAT-057" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen</data>
+</edge>
+<edge source="bericht/bericht.tex" target="B-BAT-058" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen</data>
+</edge>
+<edge source="bericht/bericht.tex" target="B-BAT-061" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen</data>
+</edge>
+<edge source="bericht/bericht.tex" target="B-BAT-062" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen</data>
+</edge>
+<edge source="bericht/bericht.tex" target="B-BAT-063" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen</data>
+</edge>
+<edge source="bericht/bericht.tex" target="B-BAT-064" id="erwaehnt">
   <data key="d23">erwaehnt</data>
   <data key="d24">Textvorkommen</data>
 </edge>
@@ -44229,7 +44377,15 @@
   <data key="d23">erwaehnt</data>
   <data key="d24">Textvorkommen</data>
 </edge>
+<edge source="bericht/bericht.tex" target="ENT-216" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen</data>
+</edge>
 <edge source="bericht/bericht.tex" target="P02" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen</data>
+</edge>
+<edge source="bericht/bericht.tex" target="P03" id="erwaehnt">
   <data key="d23">erwaehnt</data>
   <data key="d24">Textvorkommen</data>
 </edge>
@@ -44250,6 +44406,10 @@
   <data key="d24">Textvorkommen</data>
 </edge>
 <edge source="bericht/bericht.tex" target="P14" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen</data>
+</edge>
+<edge source="bericht/bericht.tex" target="P15" id="erwaehnt">
   <data key="d23">erwaehnt</data>
   <data key="d24">Textvorkommen</data>
 </edge>
@@ -44306,6 +44466,18 @@
   <data key="d24">Textvorkommen</data>
 </edge>
 <edge source="bericht/bericht.tex" target="REQ-D14" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen</data>
+</edge>
+<edge source="bericht/bericht.tex" target="REQ-D15" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen</data>
+</edge>
+<edge source="bericht/bericht.tex" target="REQ-G01" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen</data>
+</edge>
+<edge source="bericht/bericht.tex" target="REQ-G02" id="erwaehnt">
   <data key="d23">erwaehnt</data>
   <data key="d24">Textvorkommen</data>
 </edge>
@@ -44370,6 +44542,10 @@
   <data key="d24">Textvorkommen</data>
 </edge>
 <edge source="bericht/bericht.tex" target="REQ-P16" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen</data>
+</edge>
+<edge source="bericht/bericht.tex" target="REQ-P17" id="erwaehnt">
   <data key="d23">erwaehnt</data>
   <data key="d24">Textvorkommen</data>
 </edge>
@@ -44454,6 +44630,18 @@
   <data key="d24">Textvorkommen</data>
 </edge>
 <edge source="bericht/bericht.tex" target="W30" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen</data>
+</edge>
+<edge source="bericht/bericht.tex" target="W35" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen</data>
+</edge>
+<edge source="bericht/bericht.tex" target="W51" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen</data>
+</edge>
+<edge source="bericht/bericht.tex" target="W53" id="erwaehnt">
   <data key="d23">erwaehnt</data>
   <data key="d24">Textvorkommen</data>
 </edge>
@@ -45069,6 +45257,10 @@
   <data key="d23">erwaehnt</data>
   <data key="d24">Textvorkommen</data>
 </edge>
+<edge source="ERINNERUNGEN.md" target="B-BAT-064" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen</data>
+</edge>
 <edge source="ERINNERUNGEN.md" target="BT-000" id="erwaehnt">
   <data key="d23">erwaehnt</data>
   <data key="d24">Textvorkommen</data>
@@ -45285,6 +45477,10 @@
   <data key="d23">erwaehnt</data>
   <data key="d24">Textvorkommen</data>
 </edge>
+<edge source="ERINNERUNGEN.md" target="P15" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen</data>
+</edge>
 <edge source="ERINNERUNGEN.md" target="REQ-D01" id="erwaehnt">
   <data key="d23">erwaehnt</data>
   <data key="d24">Textvorkommen</data>
@@ -45434,6 +45630,10 @@
   <data key="d24">Textvorkommen</data>
 </edge>
 <edge source="ERINNERUNGEN.md" target="W52" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen</data>
+</edge>
+<edge source="ERINNERUNGEN.md" target="W54" id="erwaehnt">
   <data key="d23">erwaehnt</data>
   <data key="d24">Textvorkommen</data>
 </edge>
@@ -45788,6 +45988,10 @@
 <edge source="praesentation/bausteine/SV1.md" target="sim/mechanik/sv1_stecker_verschraubung/sv1_LFP_schaltbox.png" id="erwaehnt">
   <data key="d23">erwaehnt</data>
   <data key="d24">Textvorkommen Pfad</data>
+</edge>
+<edge source="praesentation/bausteine/VER-011.md" target="BT-710" id="erwaehnt">
+  <data key="d23">erwaehnt</data>
+  <data key="d24">Textvorkommen</data>
 </edge>
 <edge source="praesentation/bausteine/V_Modell.md" target="praesentation/unternehmenspraesentation.pptx" id="erwaehnt">
   <data key="d23">erwaehnt</data>

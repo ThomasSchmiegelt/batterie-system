@@ -55,7 +55,7 @@ tags: ["dokument"]
 |---|---|---|---|---|---|
 | Titel | ASPICE-Nachweise (Prüfskript, erzeugt) | Ersteller | Claude Sonnet 5.5 (KI), pm/aspice/nachweise.py | Prüfer | – (Opus offen) |
 
-> **KI-generiert.** Entwurf, nicht vom Menschen freigegeben. Testprojekt „KI im Engineering“, kein Produkt. **Erzeugt am 2026-11-30 14:54 von `pm/aspice/nachweise.py`, nicht von Hand bearbeiten.** Zahlen auch in `pm/aspice/nachweise.json`. Grundlage: `docs/27_prozess_aspice.md` (M4, M9).
+> **KI-generiert.** Entwurf, nicht vom Menschen freigegeben. Testprojekt „KI im Engineering“, kein Produkt. **Erzeugt am 2026-12-02 11:35 von `pm/aspice/nachweise.py`, nicht von Hand bearbeiten.** Zahlen auch in `pm/aspice/nachweise.json`. Grundlage: `docs/27_prozess_aspice.md` (M4, M9).
 
 ## 1 Waisen (SYS.2, SYS.4/5, HWE.3/4)
 | Prüfung | Anzahl | Fundstellen | Quelle |
@@ -72,24 +72,24 @@ VER-IDs in sim/**/*.md gefunden: keine. VER-IDs im Anhang von docs/06 (Altstand 
 ## 2 SUP.9 Problemlösung (Befunde)
 | Größe | Wert | Quelle |
 |---|---|---|
-| B-BAT gesamt | 60 | BEFUNDE.md |
-| mit Zeile `Status:` | 60 | BEFUNDE.md |
+| B-BAT gesamt | 64 | BEFUNDE.md |
+| mit Zeile `Status:` | 64 | BEFUNDE.md |
 | ohne Zeile `Status:` (Altbestand vor ASPICE bis M8 eingeführt) | 0 | BEFUNDE.md |
-| davon Status offen | 0 | BEFUNDE.md (Status beginnt mit „offen“) |
+| davon Status offen | 2 | BEFUNDE.md (Status beginnt mit „offen“) |
 
 ## 3 SUP.10 Änderungen
 | Größe | Wert | Quelle |
 |---|---|---|
-| AEN-Zeilen | 24 | docs/09_aenderungen.md |
+| AEN-Zeilen | 25 | docs/09_aenderungen.md |
 | Spalten der Tabelle | 8: Nr, Datum, Änderung, Dokumente, Grund, Auslöser (B-BAT/Autor), genehmigt von, Umsetzung bestätigt | docs/09_aenderungen.md (Tabellenkopf) |
 | neue Spalten (Auslöser/genehmigt/bestätigt) vorhanden | Auslöser (B-BAT/Autor), genehmigt von, Umsetzung bestätigt | docs/09_aenderungen.md |
 
 ## 4 SUP.8 Konfiguration
 | Größe | Wert | Quelle |
 |---|---|---|
-| Baselines (Git-Tags `BL-*`) | 1 | git tag -l 'BL-*' |
-| letzter Tag | BL-2026-11-30-aspice | git tag |
-| Zeilen in docs/08 (KI-Protokoll) | 193 | docs/08_ki_einsatz_protokoll.md |
+| Baselines (Git-Tags `BL-*`) | 2 | git tag -l 'BL-*' |
+| letzter Tag | BL-2026-12-02-s12d | git tag |
+| Zeilen in docs/08 (KI-Protokoll) | 215 | docs/08_ki_einsatz_protokoll.md |
 
 ## 5 Kennzahlen (M9)
 Bewertungswörter in `docs/06_verifikationsplan.md` (Spalte Bewertung, Zusatz „(Kriterium Annahme, Autor offen)“ abgetrennt; 7 Zeilen tragen den Zusatz):
@@ -107,13 +107,13 @@ Eine Zeile ist ein Kriterium, nicht eine REQ; eine REQ kann mehrere Zeilen haben
 | Kennzahl | Wert | Quelle |
 |---|---|---|
 | Anteil Zeilen mit Bewertung „nachgewiesen“ (ohne Zusatz „Kriterium Annahme“ gezählt wie dort ausgewiesen) | 18 von 32 = 56 % | docs/06_verifikationsplan.md |
-| Anteil ENT entschieden (alle Formen) | 174 von 211 = 82 % | pm/entscheidungen/ENT-*.md |
-| ENT-Status | entschieden 174, vorgeschlagen 32, ersetzt 5 | pm/entscheidungen/ENT-*.md |
-| offene B-BAT (Status offen) | 0 (davon 0 ohne Statuszeile, nicht bewertbar) | BEFUNDE.md |
+| Anteil ENT entschieden (alle Formen) | 177 von 216 = 82 % | pm/entscheidungen/ENT-*.md |
+| ENT-Status | entschieden 177, vorgeschlagen 33, ersetzt 5, abgelehnt 1 | pm/entscheidungen/ENT-*.md |
+| offene B-BAT (Status offen) | 2 (davon 0 ohne Statuszeile, nicht bewertbar) | BEFUNDE.md |
 | REQ ohne Zeile in docs/06 | 6 von 36 | docs/01, docs/06 |
 
 Hinweis: „entschieden“ zählt „Mensch“ und „Opus, delegiert“ zusammen; die Aufteilung steht in `pm/aspice/nachweise.json` (`ent_status_roh`). Ziele zu diesen Kennzahlen setzt Opus (M9, nächste Schleife): offen (Opus).
 
 ---
-*KI-generiert (Claude Sonnet 5.5, 2026-11-30). Status Entwurf. Freigabe nur durch den Autor. Erzeugt, nicht von Hand bearbeiten.*
+*KI-generiert (Claude Sonnet 5.5, 2026-12-02). Status Entwurf. Freigabe nur durch den Autor. Erzeugt, nicht von Hand bearbeiten.*
 

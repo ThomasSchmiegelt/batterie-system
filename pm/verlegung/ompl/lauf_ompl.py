@@ -9,7 +9,12 @@ from scipy import ndimage as ndi
 HIER = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HIER)
 import planer_ompl as O
 P = O.P
+def drehung_(poly, h=5.0):
+    P_ = np.array(poly, float); d_ = np.linalg.norm(np.diff(P_, axis=0), axis=1); s_ = np.concatenate([[0], np.cumsum(d_)]); q_ = np.arange(0, s_[-1], h)
+    Q_ = np.stack([np.interp(q_, s_, P_[:, i]) for i in range(3)], 1); T_ = np.diff(Q_, axis=0); T_ /= np.linalg.norm(T_, axis=1)[:, None]
+    return float(np.degrees(np.arccos(np.clip((T_[:-1] * T_[1:]).sum(1), -1, 1))).sum())
 ordner, dumpf, aus_w, aus_l = sys.argv[1:5]; reih = sys.argv[5] if len(sys.argv) > 5 else "laengste"
+ALLE = os.environ.get("OMPL_ALLE_PAARE") == "1"      # VER-015 Lauf 3b: alle zulaessigen Huelsenpaarungen, kein break nach Erfolg; Auswahl: kleinste Gesamtdrehung, dann Laenge; Standard aus
 MAXTRY = int(os.environ.get("OMPL_MAXTRY", "4")); MAXH = int(os.environ.get("OMPL_MAXH", "3"))
 NUR = [int(x) for x in os.environ["OMPL_NUR"].split(",")] if os.environ.get("OMPL_NUR") else None
 STUFEN = P.stufen()
@@ -104,21 +109,27 @@ def durchgang(folge, name):
                 ang = math.degrees(math.acos(max(-1, min(1, float((partner - p) @ d / (np.linalg.norm(partner - p) or 1)))))); lst.append((vl >= -0.5 * R.vox, round(ang / 15.0), -float(v), abs(c["so"]), c, float(v)))
             lst.sort(key=lambda x: (not x[0], x[1], x[2], x[3])); rank[e] = lst
         combos = sorted([(i + j, i, j) for i in range(len(rank["von"])) for j in range(len(rank["nach"]))])
-        paare = [(rank["von"][i], rank["nach"][j]) for _, i, j in combos if rank["von"][i][0] and rank["nach"][j][0]][:MAXTRY]
-        ok = None; stv = []; gr = None
+        paare = [(rank["von"][i], rank["nach"][j]) for _, i, j in combos if rank["von"][i][0] and rank["nach"][j][0]][:(10**6 if ALLE else MAXTRY)]
+        ok = None; stv = []; gr = None; alle = []
         for g, f in STUFEN:
             for a_, b_ in paare:
                 info, voll = versuche_paar(k, D, np.array(a_[4]["ende"]), O.einheit(a_[4]["u"]), np.array(b_[4]["ende"]), O.einheit(b_[4]["u"]), g, f, None)
                 gr = info.get("grund")
+                if ALLE:
+                    alle.append(dict(R_fak=f, d0=list(map(float, a_[4]["u"])), d1=list(map(float, b_[4]["u"])), ok=bool(info["ok"]), grund=None if info["ok"] else (gr or "?"), drehung=drehung_(voll) if info["ok"] else None, laenge=float(np.linalg.norm(np.diff(voll, axis=0), axis=1).sum()) if info["ok"] else None, sekunden=info.get("sekunden_planer")))
+                    if info["ok"]:
+                        dr_ = drehung_(voll)
+                        if ok is None or (dr_, alle[-1]["laenge"]) < ok[4]: ok = (info, voll, a_, b_, (dr_, alle[-1]["laenge"]))
+                    continue
                 if info["ok"]: ok = (info, voll, a_, b_); break
             stv.append(dict(gerade_fak=g, R_fak=f, ok=ok is not None, grund=None if ok else (gr or "keine Paarung mit freier Huelsenachse"), paarungen=len(paare)))
             print(f"  {name} Zweig {k} Stufe gerade {g} x D, R {f} x D:", "OK" if ok else stv[-1]["grund"], f"{time.time() - t0:.0f} s", flush=True)
             if ok: break
         if ok:
-            info, voll, a_, b_ = ok; ds = np.linalg.norm(np.diff(voll, axis=0), axis=1)
+            info, voll, a_, b_ = ok[:4]; ds = np.linalg.norm(np.diff(voll, axis=0), axis=1)
             res[str(k)] = dict(ok=True, ompl=True, poly=[[round(float(x), 6) for x in q] for q in voll], D=D, R=info["R_stufe_mm"], stufe_R_fak=f, stufe_gerade_fak=g, d0=list(map(float, O.einheit(a_[4]["u"]))), d1=list(map(float, O.einheit(b_[4]["u"]))),
                                laenge_mm=round(float(ds.sum()), 1), abstand_max_mm=round(float(ds.max()), 3), R_plan_gemessen_mm=info["R_gemessen_mm"], planer=info.get("planer"), rho_mm=info["rho"], zustaende=info.get("zustaende"), versuche_paarungen=info["versuche"],
-                               stufen_versuche=stv, sekunden=round(time.time() - t0, 1), potential=pot, huelsen_h=info["hs"])
+                               stufen_versuche=stv, sekunden=round(time.time() - t0, 1), potential=pot, huelsen_h=info["hs"], alle_paarungen=alle)
             for e, c in (("von", a_[4]), ("nach", b_[4])): ldir[f"{ends[e][0]}:{k}"] = list(c["u"]) + [c["so"]]
             mask_melden(k, D, voll)
         else:

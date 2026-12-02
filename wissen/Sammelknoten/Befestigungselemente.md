@@ -10,7 +10,7 @@ tags: ["sammelknoten", "normteil_ebene"]
 - Ebene: Normteile und Befestigungselemente (Autor 2026-12-01)
 
 ## Normteiltypen
-- [[Normteil/ISO_7380_Linsenkopf_M5|ISO 7380 Linsenkopfschraube M5 (M5×12)]] – Zerlegung BT-710: 24 Stk, CAD-Körper: 52
+- [[Normteil/ISO_7380_Linsenkopf_M5|ISO 7380 Linsenkopfschraube M5 (M5×12)]] – Zerlegung BT-710: 0 Stk, CAD-Körper: 52
 - [[Normteil/ISO_7380_Linsenkopf_M4|ISO 7380 Linsenkopfschraube M4]] – Zerlegung BT-710: 0 Stk, CAD-Körper: 6
 - [[Normteil/ISO_4032_Sechskantmutter_M8|ISO 4032 Sechskantmutter M8]] – Zerlegung BT-710: 0 Stk, CAD-Körper: 20
 - [[Normteil/ISO_7089_Scheibe_M8|ISO 7089 Scheibe M8]] – Zerlegung BT-710: 0 Stk, CAD-Körper: 16

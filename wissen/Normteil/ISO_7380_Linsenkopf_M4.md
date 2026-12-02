@@ -19,7 +19,7 @@ tags: ["normteil", "sammel/Befestigungselemente"]
 - Anzugsmoment: offen (R16: weder Akte noch Annahme, siehe pm/zerlegung/BT-710/ZERLEGEPLAN.md)
 - Anzahl in der Zerlegung BT-710 (`pm/zerlegung/BT-710/baum.json`, Knoten art normteil): 0
 - Anzahl CAD-Körper in der Schaltbox-Auswahl (`pm/zerlegung/BT-710/teile.json`): 6
-- Anzahl im Pack-CAD, Position 590.1 (`cad/baukasten/ausgabe/ergebnis_LFP.json`): 154 (alle Typen der Position zusammen)
+- Anzahl im Pack-CAD, Position 590.1 (`cad/baukasten/ausgabe/ergebnis_LFP.json`): 156 (alle Typen der Position zusammen)
 - Hinweis: Nur außerhalb der Schaltbox (teile.json: in_schaltbox falsch).
 
 ## Akte bzw. Annahme (Normmaß)

@@ -3,7 +3,7 @@ typ: normteil
 sammelknoten: "Elektrische Verbindungselemente"
 norm: "offen"
 anzahl_zerlegung_BT710: 0
-anzahl_cad_koerper_BT710: 16
+anzahl_cad_koerper_BT710: 12
 tags: ["normteil", "sammel/Elektrische_Verbindungselemente"]
 ---
 # Schrumpfschlauch an Kabelschuh und Hülse
@@ -18,8 +18,8 @@ tags: ["normteil", "sammel/Elektrische_Verbindungselemente"]
 - Festigkeitsklasse: offen
 - Anzugsmoment: offen (R16: weder Akte noch Annahme, siehe pm/zerlegung/BT-710/ZERLEGEPLAN.md)
 - Anzahl in der Zerlegung BT-710 (`pm/zerlegung/BT-710/baum.json`, Knoten art normteil): 0
-- Anzahl CAD-Körper in der Schaltbox-Auswahl (`pm/zerlegung/BT-710/teile.json`): 16
-- Anzahl im Pack-CAD, Position 590.4 (`cad/baukasten/ausgabe/ergebnis_LFP.json`): 16 (alle Typen der Position zusammen)
+- Anzahl CAD-Körper in der Schaltbox-Auswahl (`pm/zerlegung/BT-710/teile.json`): 12
+- Anzahl im Pack-CAD, Position 590.4 (`cad/baukasten/ausgabe/ergebnis_LFP.json`): 12 (alle Typen der Position zusammen)
 - Hinweis: In der Zerlegung sind die 16 Verbindungen als „aufschrumpfen“ geführt, nicht als Normteil-Knoten.
 
 ## Akte bzw. Annahme (Normmaß)

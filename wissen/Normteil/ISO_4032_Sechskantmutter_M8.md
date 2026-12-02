@@ -19,7 +19,7 @@ tags: ["normteil", "sammel/Befestigungselemente"]
 - Anzugsmoment: offen (R16: weder Akte noch Annahme, siehe pm/zerlegung/BT-710/ZERLEGEPLAN.md)
 - Anzahl in der Zerlegung BT-710 (`pm/zerlegung/BT-710/baum.json`, Knoten art normteil): 0
 - Anzahl CAD-Körper in der Schaltbox-Auswahl (`pm/zerlegung/BT-710/teile.json`): 20
-- Anzahl im Pack-CAD, Position 590.1 (`cad/baukasten/ausgabe/ergebnis_LFP.json`): 154 (alle Typen der Position zusammen)
+- Anzahl im Pack-CAD, Position 590.1 (`cad/baukasten/ausgabe/ergebnis_LFP.json`): 156 (alle Typen der Position zusammen)
 
 ## Akte bzw. Annahme (Normmaß)
 - `A_g54_mutter_mm` = [8, 13, 6.8] – Annahme Sonnet G5.4: Sechskantmutter ISO 4032 M8 als Tripel d, s, m; Norm, nicht in den Akten

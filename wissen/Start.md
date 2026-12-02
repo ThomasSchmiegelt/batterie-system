@@ -12,13 +12,13 @@ Weiter: [[Dokument/PLAN]] · [[Dokument/BEFUNDE]] · [[Dokument/03_anforderungsv
 
 ## Einstiege
 
-- Bericht: [[Bericht/Abschlussbericht]] (Version 1.2)
+- Bericht: [[Bericht/Abschlussbericht]] (Version 1.3)
 - V-Modell-Matrix: [[Dokument/06_verifikationsplan]] (Bewertung je Anforderung in den Anforderungsnotizen, Tag `bewertung/...`)
 - Workflow: [[Dokument/17_workflow_schleife]] · Freigaberunde: [[Dokument/19_freigaberunde]]
 - Normen und Regelwerke: [[Dokument/07_normen_und_vorschriften]]
-- Präsentation: [[Dokument/praesentation__STORYBOARD]] (37 Folienbausteine, Ordner wissen/Baustein)
+- Präsentation: [[Dokument/praesentation__STORYBOARD]] (38 Folienbausteine, Ordner wissen/Baustein)
 - Steckbriefe: [[Steckbrief/BT-610_LFP|BT-610_LFP]]
-- Dokumente: Ordner wissen/Dokument (38 Notizen)
+- Dokumente: Ordner wissen/Dokument (39 Notizen)
 
 ## Verifikation der Anforderungen
 
@@ -99,6 +99,7 @@ Weiter: [[Dokument/PLAN]] · [[Dokument/BEFUNDE]] · [[Dokument/03_anforderungsv
 | [[Recherche/P12\|P12]] | fertig | 5 Belege bestaetigt, 0 Fehler |
 | [[Recherche/P13\|P13]] | fertig | 6 Belege bestaetigt, 0 Fehler |
 | [[Recherche/P14\|P14]] | fertig | 0 Belege bestaetigt, 0 Fehler |
+| [[Recherche/P15\|P15]] | fertig | 6 Belege bestaetigt, 0 Fehler |
 | [[Recherche/T01\|T01]] | fertig | 5 Belege bestaetigt, 0 Fehler |
 | [[Recherche/T02\|T02]] | fertig | 4 Belege bestaetigt, 0 Fehler |
 | [[Recherche/T03\|T03]] | fertig | 2 Belege bestaetigt, 0 Fehler |
@@ -166,6 +167,8 @@ Weiter: [[Dokument/PLAN]] · [[Dokument/BEFUNDE]] · [[Dokument/03_anforderungsv
 | [[Recherche/W51\|W51]] | fertig | 9 Belege bestaetigt, 0 Fehler |
 | [[Recherche/W52\|W52]] | fertig | 6 Belege bestaetigt, 0 Fehler |
 | [[Recherche/W53\|W53]] | fertig | 22 Belege bestaetigt, 0 Fehler |
+| [[Recherche/W54\|W54]] | fertig | 9 Belege bestaetigt, 0 Fehler |
+| [[Recherche/W55\|W55]] | fertig | 11 Belege bestaetigt, 0 Fehler |
 
 ---
 *KI-generiert, erzeugt aus pm/plan/wissensnetz.json – nicht von Hand bearbeiten*

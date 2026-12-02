@@ -9510,7 +9510,7 @@
    "stem": "25_loesungen_aus_kreativmethoden",
    "nr": "BAT-DOC-25",
    "titel": "Lösungen aus Kreativ- und Lösungsfindung: wer hat was gefunden, was wurde verworfen",
-   "version": "0.1",
+   "version": "0.2",
    "status": "Entwurf",
    "auftrag": false
   },
@@ -9564,7 +9564,7 @@
    "stem": "30_konstruktionsverfahren",
    "nr": "BAT-DOC-30",
    "titel": "Konstruktionsverfahren: Regeln vor dem CAD, Prüftore bei jeder Montage, Vorentwurf durch den Konstrukteur",
-   "version": "0.3",
+   "version": "0.4",
    "status": "Entwurf",
    "auftrag": false
   },
@@ -9633,7 +9633,7 @@
   }
  ],
  "bericht": {
-  "version": "1.2",
+  "version": "1.3",
   "pdf": "bericht/bericht.pdf",
   "tex": "bericht/bericht.tex",
   "kapitel": [
@@ -9743,85 +9743,103 @@
     "ebene": "section",
     "nr": "17",
     "titel": "Werkzeuge und Rechenregeln",
-    "seite": 74
+    "seite": 75
    },
    {
     "ebene": "section",
     "nr": "18",
     "titel": "Entscheidungen",
-    "seite": 75
+    "seite": 76
    },
    {
     "ebene": "section",
     "nr": "19",
-    "titel": "Geometrische Integration durch KI: Grenzen, Fehler, Unsicherheiten",
-    "seite": 78
+    "titel": "Prozess nach Automotive SPICE 4.1",
+    "seite": 79
    },
    {
     "ebene": "section",
     "nr": "20",
-    "titel": "Analyse möglicher Verbesserungen",
-    "seite": 83
+    "titel": "Konstruktionsverfahren BAT-DOC-30",
+    "seite": 81
    },
    {
     "ebene": "section",
     "nr": "21",
-    "titel": "Lehren für die nächste Konstruktionsschleife",
-    "seite": 85
+    "titel": "Schaltbox BT-710: Entwicklung von S5 bis S12d",
+    "seite": 83
    },
    {
     "ebene": "section",
     "nr": "22",
+    "titel": "Geometrische Integration durch KI: Grenzen, Fehler, Unsicherheiten",
+    "seite": 90
+   },
+   {
+    "ebene": "section",
+    "nr": "23",
+    "titel": "Analyse möglicher Verbesserungen",
+    "seite": 97
+   },
+   {
+    "ebene": "section",
+    "nr": "24",
+    "titel": "Lehren für die nächste Konstruktionsschleife",
+    "seite": 99
+   },
+   {
+    "ebene": "section",
+    "nr": "25",
     "titel": "Offene Punkte und nächste Schritte",
-    "seite": 86
+    "seite": 100
    },
    {
     "ebene": "section",
     "nr": "A",
     "titel": "Anhang: Entwicklungsgang (überholte Zwischenstände)",
-    "seite": 88
+    "seite": 102
    },
    {
     "ebene": "subsection",
     "nr": "A.1",
     "titel": "Wärme der Einzelzelle (K0, K1, K1b)",
-    "seite": 88
+    "seite": 102
    },
    {
     "ebene": "subsection",
     "nr": "A.2",
     "titel": "Pack: M0 und G4",
-    "seite": 99
+    "seite": 113
    },
    {
     "ebene": "subsection",
     "nr": "A.3",
     "titel": "Stückliste und Kosten im Stand E2D",
-    "seite": 101
+    "seite": 115
    },
    {
     "ebene": "subsection",
     "nr": "A.4",
     "titel": "Seitencrash (X1, X1b/X2)",
-    "seite": 103
+    "seite": 117
    },
    {
     "ebene": "section",
     "nr": "B",
     "titel": "Quellen",
-    "seite": 108
+    "seite": 122
    },
    {
     "ebene": "section",
     "nr": "C",
     "titel": "Software",
-    "seite": 109
+    "seite": 123
    },
    {
     "ebene": "section",
     "nr": "D",
     "titel": "Stücklisten (LFP und NMC, Stand G5.9)",
-    "seite": 110
+    "seite": 124
    }
   ],
   "ids": [
@@ -9863,6 +9881,17 @@
    "B-BAT-041",
    "B-BAT-042",
    "B-BAT-043",
+   "B-BAT-044",
+   "B-BAT-046",
+   "B-BAT-049",
+   "B-BAT-055",
+   "B-BAT-056",
+   "B-BAT-057",
+   "B-BAT-058",
+   "B-BAT-061",
+   "B-BAT-062",
+   "B-BAT-063",
+   "B-BAT-064",
    "BT-000",
    "BT-100",
    "BT-110",
@@ -9966,6 +9995,7 @@
    "ENT-152",
    "ENT-158",
    "ENT-159",
+   "ENT-216",
    "REQ-D01",
    "REQ-D02",
    "REQ-D03",
@@ -9980,6 +10010,9 @@
    "REQ-D12",
    "REQ-D13",
    "REQ-D14",
+   "REQ-D15",
+   "REQ-G01",
+   "REQ-G02",
    "REQ-P01",
    "REQ-P02",
    "REQ-P03",
@@ -9995,7 +10028,8 @@
    "REQ-P13",
    "REQ-P14",
    "REQ-P15",
-   "REQ-P16"
+   "REQ-P16",
+   "REQ-P17"
   ]
  },
  "bausteine": [
@@ -10380,6 +10414,27 @@
     "sim/mechanik/sv1_stecker_verschraubung/ergebnis_v03.json",
     "sim/mechanik/sv1_stecker_verschraubung/ergebnis_v04.json",
     "sim/mechanik/sv1_stecker_verschraubung/sv1_LFP_schaltbox.png"
+   ]
+  },
+  {
+   "datei": "praesentation/bausteine/VER-011.md",
+   "stem": "VER-011",
+   "titel": "Kabel müssen im Gehäuse bleiben: Ein neues Prüftor fängt 9 Leiter außerhalb, aber nur 1 von 4 Kabeln findet einen Weg",
+   "ids": [
+    "BT-710"
+   ],
+   "quellen": [
+    "cad/teilmontage/P1i_pruefall_nachweis.json",
+    "cad/teilmontage/VER-011_ERGEBNIS.md",
+    "cad/teilmontage/ausgabe_s12b_vor/ergebnis_LFP.json",
+    "cad/teilmontage/ausgabe_s12c/ergebnis_LFP.json",
+    "cad/teilmontage/ausgabe_s12c/p1i_LFP.json",
+    "cad/teilmontage/ausgabe_s12c_plan/wege_stufen.json",
+    "cad/teilmontage/ausgabe_s12d/p1i_LFP.json",
+    "cad/teilmontage/ausgabe_s12d_plan/wege_stufen.json",
+    "cad/teilmontage/bild_s12c.png",
+    "cad/teilmontage/bild_s12d.png",
+    "pm/vorentwurf/BT-710/skizzen/2026-12-02_10-15-26/antwort_S12d.png"
    ]
   },
   {
@@ -10893,6 +10948,13 @@
    "thema": "Mechanical SPICE (intacs, Erweiterung zu Automotive SPICE 4.0): Prozesse MEE.x, Zweck, Ergebnisse, Basispraktiken, Verhältnis zu ASPICE 4.0/4.1 und Hardware SPICE; ersetzt Annahme MEE.1–5 in docs/27 (BAT-DOC-27), Gesprächsvorbereitung IEM 9.12."
   },
   {
+   "id": "W55",
+   "status": "fertig",
+   "pruefung": "11 Belege bestaetigt, 0 Fehler",
+   "datei": "forschung/ergebnis/W55.md",
+   "thema": "Aufbau Batterie-Trenneinheit (BDU, entspricht Schaltbox BT-710): Stromschienen oder Kabel für Vorlade- und 40-A-Nebenzweige, isolierte Schienen, Halterung, Toleranzausgleich; Grundlage Variante S13 „alle Zweige als Schiene“"
+  },
+  {
    "id": "T01",
    "status": "fertig",
    "pruefung": "5 Belege bestaetigt, 0 Fehler",
@@ -11052,6 +11114,13 @@
    "pruefung": "0 Belege bestaetigt, 0 Fehler",
    "datei": "forschung/ergebnis/P14.md",
    "thema": "Fixierung und Kontaktierung Rundzellen (BT-250, BT-410)"
+  },
+  {
+   "id": "P15",
+   "status": "fertig",
+   "pruefung": "6 Belege bestaetigt, 0 Fehler",
+   "datei": "forschung/ergebnis/P15.md",
+   "thema": "Aufbau BDU/Schaltbox: Stromschienen gegen Kabel im Vorladezweig, Schienenführung, Isolierung (BT-710, Variante S13)"
   }
  ],
  "zerlegung": {
