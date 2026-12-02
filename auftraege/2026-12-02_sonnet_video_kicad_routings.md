@@ -42,3 +42,10 @@
 
 ---
 *KI-generiert (Claude Opus 5.5, 2026-12-02). Status Entwurf.*
+
+## Nachtrag 2026-12-02 (Opus, Autor „ja“)
+- **Pause:** Der Auftrag wurde pausiert. Fortsetzung erst nach VER-012 (OMPL), damit die Kabelwege aus S12e ins Video kommen.
+- **Steuergeräte, Entscheidung:**
+  - Der fertige Clip „steuer“ aus dem Elektronik-Video (`video/szenen_elektronik3d_v3.py`) wird ins Abschlussvideo übernommen, bei bzw. nach Szene 3 BT-300. Szene 3 wird nicht neu gerendert.
+  - In 7a/7b wird die echte BMS-Platine (`bms.step`, 160 × 100 mm) in den Platzhalter (200 × 150 × 21,6 mm) gesetzt: mittig, auf Abstandsbolzen bzw. Bodenhöhe des Blocks. Die Abweichung über 5 mm ist bekannt und zulässig. Der Platzhalter ist größer, das liegt auf der sicheren Seite.
+- **Stand der Kabel:** S12e statt S12d, wenn VER-012 PASS oder bedingt. Sonst S12d.
