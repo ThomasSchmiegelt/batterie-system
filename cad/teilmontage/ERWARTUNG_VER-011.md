@@ -42,3 +42,19 @@ KI-generiert (Claude Opus 5.5, 2026-12-02). Ebene **MEE.4** (Mechanik-Integratio
 
 ## Neu verifizieren
 Bei jeder Änderung an `planer.py`, `lugwahl.py`, `verbinder.py` (Kabel, Kabelschuh), an der Anordnung (`anordnung*.json`), an `A_g7_*` oder an der Wanne.
+
+## Nachtrag Lauf 2 (S12d, 2026-12-02, Opus): Vorgaben V-007 bis V-010
+Ausgelöst durch die Regel „neu verifizieren“, weil sich lugwahl, Anordnung (Bolzenverlängerung HV40) und P1i ändern.
+- **Erwartung:**
+  - Zweig 5 und 6 werden mit den Vorgaben geroutet, auf Stufe 5×D oder 4×D. Senkrechte Hülsen geben dem Bogen Platz nach oben.
+  - Zweig 2 wird geroutet oder bleibt OFFEN wegen Anschlusslage am Vorladewiderstand, mit benanntem Grund.
+  - P1i fällt von 9 auf ≤ 3. Übrig bleiben die kleinen Überstände an Deckel und Boden (HV_ein 2×, Lasche 3).
+  - Die Kollisionen der Kabelkörper liegen bei ≤ 11.
+- **PASS**, wenn alle drei Punkte erfüllt sind:
+  - Zweig 5 und 6 sind geroutet.
+  - Kein Kabel und kein Kabelschuh hat einen P1i-Treffer.
+  - Die Kabelkörper-Kollisionen liegen bei ≤ 11.
+- **FAIL**, wenn eines davon zutrifft:
+  - Zweig 5 oder 6 bleibt OFFEN.
+  - Ein Kabel liegt außerhalb.
+  - Die Kollisionen nehmen zu.

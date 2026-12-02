@@ -5,7 +5,7 @@ import bpy, sys, json, os, math, mathutils
 sk, ordner, out = sys.argv[sys.argv.index("--") + 1:][:3]
 J = json.load(open(sk)); c = J["camera"]
 bpy.ops.wm.read_factory_settings(use_empty=True)
-FARBE = {"1_wanne": (0.75, 0.55, 0.55), "2_geraete": (0.35, 0.37, 0.6), "3_schienen": (0.85, 0.45, 0.2), "4_kabel": (0.55, 0.55, 0.3), "5_normteile": (0.6, 0.6, 0.6)}
+FARBE = {"1_wanne": (0.75, 0.55, 0.55), "2_geraete": (0.35, 0.37, 0.6), "3_schienen": (0.85, 0.45, 0.2), "4_kabel": (0.55, 0.55, 0.3), "5_normteile": (0.6, 0.6, 0.6), "6_offen_zweige": (0.9, 0.1, 0.1), "7_laschen": (0.85, 0.65, 0.2)}
 for n, col in FARBE.items():
     f = os.path.join(ordner, n + ".stl")
     if not os.path.exists(f): continue
