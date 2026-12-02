@@ -7,6 +7,7 @@
 ## Software
 | Paket | Lizenz | Hinweis |
 |---|---|---|
+| ompl 2.0.1 (pip) | BSD-3-Clause | Open Motion Planning Library, Rice University; nur als Bibliothek genutzt, kein Code im Repo |
 | PyBaMM | BSD-3-Clause (laut Projekt, prüfen) | Parametersätze mit Literaturzitat angeben |
 | FreeCAD | LGPL-2.0+ (prüfen) | – |
 | ElmerFEM | GPL/LGPL (prüfen) | – |

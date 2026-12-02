@@ -26,6 +26,7 @@ KI-generiert (Claude Opus). Jeder Eintrag wurde auf diesem Rechner aufgerufen.
 | Schaltplan als Code E3 | SKiDL (MIT) 3.0.0, spicelib 1.6.4 | in `.venv` | `import skidl` | installiert (2026-11-24), Nutzung offen |
 | Leiterplatte E3 | KiCad (Flatpak, GPL-3) | 10.0.8 (nicht 9) | `werkzeuge/kicad-cli.sh`, `werkzeuge/kicad-python.sh` (pcbnew) | Platine gebaut, DRC, Gerber, STEP, Render ✓ (2026-11-24) ; Freerouting siehe nächste Zeile |
 | Autorouter E3 | Freerouting CLI (GPL-3) | 2.5.0 (Native Image, von Opus installiert, `$FREEROUTING`) | `$FREEROUTING -de x.dsn -do x.ses -mp N` | **stürzt ab** (UnsupportedFeatureError ComponentOutline, GraalVM-Serialisierung), keine SES erzeugt (2026-11-24) |
+| Bahnplanung Kabel | OMPL (Python-Wheel, BSD-3-Clause) | 2.0.1 (pip in .venv, Auftrag Autor 2026-12-02 „installiere mal ompl“) | `from ompl import base as ob, geometric as og` (Dubins-, SE3-Zustandsraum) | installiert, Rauchtest DubinsStateSpace/SE3StateSpace ✓ (2026-12-02) |
 
 Nicht vorhanden und nicht nötig: OpenFOAM (FluidX3D und Elmer decken die Strömung ab), ngspice (die Elektrik wird in Python gerechnet, die Netzwerke sind klein).
 Mögliche spätere Ergänzung: Cantera (Gaszusammensetzung beim thermischen Durchgehen), nur wenn Schritt 1 das verlangt.
