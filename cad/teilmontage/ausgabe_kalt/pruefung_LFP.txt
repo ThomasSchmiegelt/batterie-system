@@ -1,29 +1,33 @@
-G5 Montage LFP: 1026 Teile, 573.87 kg, L×B×H 2091×1430×245 mm, Stufen {'F': 16, 'K': 14, 'H': 3}
-48 Fehler
-700.1 schaltbox.gehaeuse: Masse CAD 1.887 kg gegen Stückliste 1.369 kg (+37.8 %)
+G5 Montage LFP: 1413 Teile, 628.46 kg, L×B×H 2373×1430×245 mm, Stufen {'F': 29, 'K': 18, 'H': 4}
+56 Fehler
+700.1 schaltbox.gehaeuse: Masse CAD 1.861 kg gegen Stückliste 1.369 kg (+36.0 %)
 700.1b schaltbox.deckel: Masse CAD 0.937 kg gegen Stückliste 0.598 kg (+56.7 %)
 400.2 verbinder.zellverbinder_lfp: Masse CAD 1.180 kg gegen Stückliste 1.921 kg (-38.6 %)
 400.3 verbinder.hv_leitung: Masse CAD 0.578 kg gegen Stückliste 0.475 kg (+21.8 %)
-400.4 verbinder.schaltbox_leitung: Masse CAD 0.119 kg gegen Stückliste 0.100 kg (+18.8 %)
+400.4 verbinder.schaltbox_leitung: Masse CAD 0.072 kg gegen Stückliste 0.100 kg (-28.4 %)
 440.1 verbinder.pol_lasche: Masse CAD 0.016 kg gegen Stückliste 0.057 kg (-72.4 %)
-440.2 verbinder.stromschiene: Masse CAD 1.074 kg gegen Stückliste 0.613 kg (+75.3 %)
+440.2 verbinder.stromschiene: Masse CAD 1.174 kg gegen Stückliste 0.613 kg (+91.6 %)
 720.2 verbinder.trennbruecke: Masse CAD 0.052 kg gegen Stückliste 0.078 kg (-32.8 %)
+300.3 elektronik.ntc: Masse CAD 0.000 kg gegen Stückliste 0.000 kg (+44.9 %)
+360.3 elektronik.fpc_detail: Masse CAD 0.035 kg gegen Stückliste 0.022 kg (+54.3 %)
 580.1 normteile.dichtung: Masse CAD 0.021 kg gegen Stückliste 0.018 kg (+14.6 %)
-590.1 normteile.schraube: Masse CAD 0.527 kg gegen Stückliste 0.125 kg (+321.3 %)
-590.2 normteile.kabelschuh: Masse CAD 0.618 kg gegen Stückliste 0.283 kg (+118.4 %)
+590.1 normteile.schraube: Masse CAD 0.545 kg gegen Stückliste 0.125 kg (+335.4 %)
+590.2 normteile.kabelschuh: Masse CAD 0.533 kg gegen Stückliste 0.283 kg (+88.2 %)
 590.3 normteile.clip: Masse CAD 0.004 kg gegen Stückliste 0.007 kg (-50.1 %)
-590.4 normteile.schrumpfschlauch: Masse CAD 0.013 kg gegen Stückliste 0.022 kg (-41.0 %)
+590.4 normteile.schrumpfschlauch: Masse CAD 0.013 kg gegen Stückliste 0.022 kg (-42.4 %)
+Kollision Schaltbox_Wanne ↔ Lasche_Zweig_3_Vorladewiderstand.b__Abgriff_plus: 46.1 mm³
 Kollision Schaltbox_Wanne ↔ Schrumpfschlauch_HV_Zweig_6_Abgriff_minus__HV40.minus_OFFEN_B_HV40: 114.9 mm³
-Kollision HV_Zweig_2_Vorladeschuetz.b__Vorladewiderstand.a_OFFEN ↔ Schmelzsicherung: 828.4 mm³
-Kollision HV_Zweig_2_Vorladeschuetz.b__Vorladewiderstand.a_OFFEN ↔ Kabelschuh_HV_Zweig_4_Abgriff_plus__Schmelzsicherung.a_OFFEN_B_Schmelzsicherung: 16.3 mm³
-Kollision HV_Zweig_3_Vorladewiderstand.b__Abgriff_plus_OFFEN ↔ Schiene_Hauptschuetz_plus.b__HV250.plus: 101.7 mm³
-Kollision HV_Zweig_3_Vorladewiderstand.b__Abgriff_plus_OFFEN ↔ Kabelschuh_HV_Zweig_3_Vorladewiderstand.b__Abgriff_plus_OFFEN_A_Vorladewiderstand: 25.3 mm³
-Kollision HV_Zweig_3_Vorladewiderstand.b__Abgriff_plus_OFFEN ↔ Kabelschuh_HV_Zweig_3_Vorladewiderstand.b__Abgriff_plus_OFFEN_B_Abgriff_plus: 25.3 mm³
-Kollision HV_Zweig_3_Vorladewiderstand.b__Abgriff_plus_OFFEN ↔ Schrumpfschlauch_Hauptschuetz_plus.b__HV250.plus: 17.0 mm³
-Kollision HV_Zweig_4_Abgriff_plus__Schmelzsicherung.a_OFFEN ↔ Schiene_Pyrosicherung.b__Hauptschuetz_plus.a: 311.8 mm³
-Kollision HV_Zweig_4_Abgriff_plus__Schmelzsicherung.a_OFFEN ↔ Pyrosicherung: 2484.4 mm³
-Kollision HV_Zweig_5_Schmelzsicherung.b__HV40.plus_OFFEN ↔ Wanddurchfuehrung_0_2: 191.5 mm³
-Kollision HV_Zweig_5_Schmelzsicherung.b__HV40.plus_OFFEN ↔ Wanddurchfuehrung_2_0: 78.0 mm³
+Kollision HV_Zweig_2_Vorladeschuetz.b__Vorladewiderstand.a_OFFEN ↔ Kabelschuh_HV_Zweig_2_Vorladeschuetz.b__Vorladewiderstand.a_OFFEN_A_Vorladeschuetz: 9.8 mm³
+Kollision HV_Zweig_2_Vorladeschuetz.b__Vorladewiderstand.a_OFFEN ↔ Kabelschuh_HV_Zweig_2_Vorladeschuetz.b__Vorladewiderstand.a_OFFEN_B_Vorladewiderstand: 9.8 mm³
+Kollision HV_Zweig_2_Vorladeschuetz.b__Vorladewiderstand.a_OFFEN ↔ Kabelschuh_HV_Zweig_4_Abgriff_plus__Schmelzsicherung.a_OFFEN_B_Schmelzsicherung: 21.4 mm³
+Kollision HV_Zweig_4_Abgriff_plus__Schmelzsicherung.a_OFFEN ↔ Schiene_Hauptschuetz_plus.b__HV250.plus: 477.9 mm³
+Kollision HV_Zweig_4_Abgriff_plus__Schmelzsicherung.a_OFFEN ↔ Lasche_Zweig_1_Pyrosicherung.b__Vorladeschuetz.a: 47.4 mm³
+Kollision HV_Zweig_4_Abgriff_plus__Schmelzsicherung.a_OFFEN ↔ Kabelschuh_HV_Zweig_4_Abgriff_plus__Schmelzsicherung.a_OFFEN_A_Abgriff_plus: 15.2 mm³
+Kollision HV_Zweig_4_Abgriff_plus__Schmelzsicherung.a_OFFEN ↔ Kabelschuh_HV_Zweig_4_Abgriff_plus__Schmelzsicherung.a_OFFEN_B_Schmelzsicherung: 129.0 mm³
+Kollision HV_Zweig_4_Abgriff_plus__Schmelzsicherung.a_OFFEN ↔ Schrumpfschlauch_Hauptschuetz_plus.b__HV250.plus: 1.2 mm³
+Kollision HV_Zweig_5_Schmelzsicherung.b__HV40.plus_OFFEN ↔ Wanddurchfuehrung_0_2: 150.8 mm³
+Kollision HV_Zweig_5_Schmelzsicherung.b__HV40.plus_OFFEN ↔ Wanddurchfuehrung_2_0: 269.7 mm³
+Kollision HV_Zweig_5_Schmelzsicherung.b__HV40.plus_OFFEN ↔ Vorladeschuetz: 4090.3 mm³
 Kollision HV_Zweig_6_Abgriff_minus__HV40.minus_OFFEN ↔ Schiene_Hauptschuetz_plus.b__HV250.plus: 139.6 mm³
 Kollision HV_Zweig_6_Abgriff_minus__HV40.minus_OFFEN ↔ Schiene_Hauptschuetz_minus.b__HV250.minus: 6.3 mm³
 Kollision HV_Zweig_6_Abgriff_minus__HV40.minus_OFFEN ↔ Wanddurchfuehrung_0_0: 589.7 mm³
@@ -32,19 +36,23 @@ Kollision HV_Zweig_6_Abgriff_minus__HV40.minus_OFFEN ↔ Kabelschuh_HV_Zweig_6_A
 Kollision HV_Zweig_6_Abgriff_minus__HV40.minus_OFFEN ↔ Kabelschuh_HV_Zweig_6_Abgriff_minus__HV40.minus_OFFEN_B_HV40: 111.0 mm³
 Kollision HV_Zweig_6_Abgriff_minus__HV40.minus_OFFEN ↔ Schrumpfschlauch_Hauptschuetz_plus.b__HV250.plus: 16.5 mm³
 Kollision HV_Zweig_6_Abgriff_minus__HV40.minus_OFFEN ↔ Schrumpfschlauch_Hauptschuetz_minus.b__HV250.minus: 37.5 mm³
-Kollision Schiene_Hauptschuetz_plus.b__HV250.plus ↔ Schrumpfschlauch_HV_Zweig_3_Vorladewiderstand.b__Abgriff_plus_OFFEN_B_Abgriff_plus: 3.3 mm³
 Kollision Schiene_Shunt.b__Hauptschuetz_minus.a ↔ Schrumpfschlauch_HV_Zweig_6_Abgriff_minus__HV40.minus_OFFEN_A_Abgriff_minus: 3.9 mm³
+Kollision Lasche_Zweig_3_Vorladewiderstand.b__Abgriff_plus ↔ Kabelschuh_HV_Zweig_4_Abgriff_plus__Schmelzsicherung.a_OFFEN_A_Abgriff_plus: 166.2 mm³
+Kollision Lasche_Zweig_3_Vorladewiderstand.b__Abgriff_plus ↔ Schrumpfschlauch_Hauptschuetz_plus.b__HV250.plus: 129.8 mm³
+Kollision Lasche_Zweig_3_Vorladewiderstand.b__Abgriff_plus ↔ Schrumpfschlauch_HV_Zweig_4_Abgriff_plus__Schmelzsicherung.a_OFFEN_A_Abgriff_plus: 16.9 mm³
 Kollision Abgriffbolzen_Abgriff_plus ↔ Schrumpfschlauch_Hauptschuetz_plus.b__HV250.plus: 25.1 mm³
 Kollision Abgriffbolzen_Abgriff_minus ↔ Schrumpfschlauch_Hauptschuetz_minus.b__HV250.minus: 25.1 mm³
-Kollision Wanddurchfuehrung_0_2 ↔ Hauptschuetz_plus: 31.9 mm³
-Kollision Wanddurchfuehrung_0_2 ↔ Linsenkopf_124_M5_BT-711: 31.9 mm³
-Kollision Wanddurchfuehrung_0_2 ↔ Deckel: 1916.6 mm³
 Kollision Wanddurchfuehrung_0_3 ↔ Schrumpfschlauch_HV_Zweig_6_Abgriff_minus__HV40.minus_OFFEN_B_HV40: 190.9 mm³
-Kollision Wanddurchfuehrung_2_0 ↔ Schrumpfschlauch_HV_Zweig_5_Schmelzsicherung.b__HV40.plus_OFFEN_B_HV40: 34.2 mm³
-Kollision Kabelschuh_HV_Zweig_3_Vorladewiderstand.b__Abgriff_plus_OFFEN_B_Abgriff_plus ↔ Schrumpfschlauch_Hauptschuetz_plus.b__HV250.plus: 210.3 mm³
-Kollision Kabelschuh_HV_Zweig_4_Abgriff_plus__Schmelzsicherung.a_OFFEN_B_Schmelzsicherung ↔ Schrumpfschlauch_HV_Zweig_2_Vorladeschuetz.b__Vorladewiderstand.a_OFFEN_B_Vorladewiderstand: 8.1 mm³
+Kollision Wanddurchfuehrung_2_0 ↔ Pyrosicherung: 211.0 mm³
+Kollision Wanddurchfuehrung_2_0 ↔ Linsenkopf_140_M5_BT-713: 59.2 mm³
+Kollision Wanddurchfuehrung_2_0 ↔ Linsenkopf_141_M5_BT-713: 59.2 mm³
+Kollision Wanddurchfuehrung_2_0 ↔ Schrumpfschlauch_HV_Zweig_5_Schmelzsicherung.b__HV40.plus_OFFEN_B_HV40: 42.2 mm³
+Kollision Vorladeschuetz ↔ Schrumpfschlauch_HV_Zweig_5_Schmelzsicherung.b__HV40.plus_OFFEN_A_Schmelzsicherung: 124.2 mm³
+Kollision Kabelschuh_HV_Zweig_4_Abgriff_plus__Schmelzsicherung.a_OFFEN_B_Schmelzsicherung ↔ Schrumpfschlauch_HV_Zweig_2_Vorladeschuetz.b__Vorladewiderstand.a_OFFEN_B_Vorladewiderstand: 6.1 mm³
 Kollision Kabelschuh_HV_Zweig_6_Abgriff_minus__HV40.minus_OFFEN_A_Abgriff_minus ↔ Schrumpfschlauch_Hauptschuetz_minus.b__HV250.minus: 139.6 mm³
-P6 Biegeradius Kabel HV_Zweig_3_Vorladewiderstand.b__Abgriff_plus_OFFEN: R_min 0.0 mm gegen 30.0 mm; Knick am Kabelschuh 57 Grad (1696.5, 661.7, 129.7); Knick am Kabelschuh 57 Grad (1661.8, 659.2, 182.3) (OFFEN-Zweig)
+P6 Biegeradius Kabel HV_Zweig_2_Vorladeschuetz.b__Vorladewiderstand.a_OFFEN: R_min 0.0 mm gegen 30.0 mm; Knick am Kabelschuh 29 Grad (1846.9, 651.5, 157.0); Knick am Kabelschuh 29 Grad (1793.5, 661.7, 129.7) (OFFEN-Zweig)
+P6 Biegeradius Kabel HV_Zweig_4_Abgriff_plus__Schmelzsicherung.a_OFFEN: R_min 0.0 mm gegen 40.0 mm; Knick am Kabelschuh 20 Grad (1658.8, 659.2, 185.3); Knick am Kabelschuh 96 Grad (1797.0, 642.8, 139.0) (OFFEN-Zweig)
 P6 Biegeradius Kabel HV_Zweig_6_Abgriff_minus__HV40.minus_OFFEN: R_min 0.0 mm gegen 40.0 mm; Knick am Kabelschuh 150 Grad (1627.2, 732.2, 183.3); Knick am Kabelschuh 88 Grad (1563.5, 621.6, 179.5) (OFFEN-Zweig)
 P6 Biegeradius Kabel HV_Plus: R_min 70.0 mm gegen 70.0 mm; gerades Stück hinter der Hülse 0.0 mm < 14.0 (1994.5, 62.2, 155.0)
 P6 Biegeradius Kabel HV_Minus: R_min 70.0 mm gegen 70.0 mm; gerades Stück hinter der Hülse 0.0 mm < 14.0 (1994.5, 1367.8, 155.0)
+P7 Wandspalt: Leiter HV_Zweig_5_Schmelzsicherung.b__HV40.plus_OFFEN liegt mit 0.0 mm an der Wanne (Soll >= 0.25 mm, Durchbruch mit Durchführung fehlt)

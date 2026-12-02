@@ -8,6 +8,12 @@ import sys, json, glob, os, itertools, statistics
 import numpy as np
 from scipy.spatial import cKDTree
 streu, diag, aus = sys.argv[1:4]
+REGEL = int(os.environ.get("AUSWAHL_REGEL", "1"))      # 2 = Opus Lauf 2: kuerzester gueltiger Weg mit R >= 4 x D; 5 x D nur wenn <= 20 % laenger als der kuerzeste; Gesamtdrehung > 270 Grad verworfen
+def drehung(poly, h=5.0):
+    """Gesamtdrehung der Mittellinie in Grad: Summe der Winkel zwischen aufeinanderfolgenden Tangenten, Polylinie auf ~h mm ausgeduennt (1-mm-Punkte rauschen)."""
+    P = np.array(poly, float); d = np.linalg.norm(np.diff(P, axis=0), axis=1); s_ = np.concatenate([[0], np.cumsum(d)]); q = np.arange(0, s_[-1], h)
+    Q = np.stack([np.interp(q, s_, P[:, i]) for i in range(3)], 1); T = np.diff(Q, axis=0); T /= np.linalg.norm(T, axis=1)[:, None]
+    return float(np.degrees(np.arccos(np.clip((T[:-1] * T[1:]).sum(1), -1, 1))).sum())
 seeds = sorted(glob.glob(f"{streu}/seed_*/wege_ompl.json"))
 assert seeds, f"keine Laeufe in {streu}"
 Ws = {}
@@ -25,7 +31,20 @@ for k in zweige:
         zeilen.append(dict(seed=s, ok=bool(e["ok"]), stufe_R_fak=e.get("stufe_R_fak"), laenge_mm=e.get("laenge_mm"), R_plan_mm=e.get("R_plan_gemessen_mm"), sekunden=e.get("sekunden"), grund=None if e["ok"] else e.get("grund")))
     tab[k] = zeilen
     gut = [z for z in zeilen if z["ok"]]
-    rang[k] = sorted(gut, key=lambda z: (-z["stufe_R_fak"], z["laenge_mm"]))
+    if REGEL == 2:
+        for z in gut: z["drehung_grad"] = drehung(Ws[z["seed"]][0]["kabel"][k]["poly"])
+        zul = [z for z in gut if z["stufe_R_fak"] >= 4 and z["drehung_grad"] <= 270.0]
+        for z in gut:
+            z["verworfen"] = None if z in zul else ("R < 4 x D" if z["stufe_R_fak"] < 4 else "Drehung > 270 Grad")
+        if zul:
+            l0 = min(z["laenge_mm"] for z in zul); bev = sorted([z for z in zul if z["stufe_R_fak"] >= 5 and z["laenge_mm"] <= 1.2 * l0], key=lambda z: z["laenge_mm"])
+            rang[k] = bev + sorted([z for z in zul if z not in bev], key=lambda z: z["laenge_mm"])
+        else:                                   # Regel nicht erfuellbar (alle Wege > 270 Grad): Rueckfall = kleinste Drehung, dann Laenge; benannte Regelverletzung (Opus melden)
+            fb = [z for z in gut if z["stufe_R_fak"] >= 4]
+            for z in fb: z["verworfen"] = "RUECKFALL (Drehung > 270 Grad, Regel nicht erfuellbar)"
+            rang[k] = sorted(fb, key=lambda z: (z["drehung_grad"], z["laenge_mm"]))
+            print(f"WARNUNG Zweig {k}: kein Weg mit Drehung <= 270 Grad, Rueckfall kleinste Drehung", flush=True)
+    else: rang[k] = sorted(gut, key=lambda z: (-z["stufe_R_fak"], z["laenge_mm"]))
 def pl(s, k): return np.array(Ws[s][0]["kabel"][k]["poly"], float)
 def D(s, k): return float(Ws[s][0]["kabel"][k]["D"])
 def konflikt(a_, b_):
@@ -58,7 +77,7 @@ if diag != "-" and os.path.exists(diag):
 ref = Ws[sorted(Ws)[0]][0]
 out = dict(variante=ref["variante"], voxel_mm=ref["voxel_mm"], planer=ref["planer"] + " (Auswahl aus %d Laeufen)" % len(Ws), nick_max_grad=ref["nick_max_grad"], durchgang_gewaehlt="A",
            kabel=kabel, verlegt=sum(1 for v in kabel.values() if v["ok"]), laenge_summe_mm=round(sum(v.get("laenge_mm", 0) for v in kabel.values() if v["ok"]), 1),
-           auswahl=dict(regel="je Zweig kuerzester gueltiger Weg mit hoechster Radiusstufe (Rang: -R_Faktor, Laenge), Konfliktpruefung Mittellinien-Abstand >= (D_i+D_j)/2 + 1 mm", seeds=sorted(Ws), gewaehlt={k: wahl[k] for k in wahl}, beste_ohne_konflikt=beste, konflikte_vor_wahl=konf_info, tabelle=tab))
+           auswahl=dict(regel=("Lauf 2: kuerzester gueltiger Weg mit R >= 4 x D, 5 x D wenn <= 20 % laenger, Drehung <= 270 Grad; " if REGEL == 2 else "je Zweig kuerzester gueltiger Weg mit hoechster Radiusstufe (Rang: -R_Faktor, Laenge), ")+"Konfliktpruefung Mittellinien-Abstand >= (D_i+D_j)/2 + 1 mm", seeds=sorted(Ws), gewaehlt={k: wahl[k] for k in wahl}, beste_ohne_konflikt=beste, konflikte_vor_wahl=konf_info, tabelle=tab))
 os.makedirs(aus, exist_ok=True)
 json.dump(out, open(f"{aus}/wege_ompl.json", "w"), indent=1); json.dump(ldir, open(f"{aus}/lugdir_ompl.json", "w"), indent=1)
 # Streuung als Text
@@ -68,8 +87,8 @@ for k in zweige:
     L.append(f"## Zweig {k}: {len(g)} von {len(z)} Laeufen mit gueltigem Weg")
     if g:
         la = [x["laenge_mm"] for x in g]; L.append(f"Laenge mm: min {min(la):.1f}, Mittel {statistics.mean(la):.1f}, max {max(la):.1f}, s {statistics.pstdev(la):.1f}; Radiusstufen (R-Faktor): " + ", ".join(f"{f}x D: {sum(1 for x in g if x['stufe_R_fak'] == f)}" for f in sorted({x['stufe_R_fak'] for x in g}, reverse=True)))
-    L.append("| Seed | ok | R-Stufe (x D) | Laenge mm | R Planer mm | Zeit s | Grund |"); L.append("|---|---|---|---|---|---|---|")
-    for x in z: L.append(f"| {x['seed']} | {x['ok']} | {x['stufe_R_fak']} | {x['laenge_mm']} | {x['R_plan_mm']} | {x['sekunden']} | {x['grund'] or ''} |")
+    L.append("| Seed | ok | R-Stufe (x D) | Laenge mm | R Planer mm | Drehung Grad | Zeit s | Grund |"); L.append("|---|---|---|---|---|---|---|---|")
+    for x in z: L.append(f"| {x['seed']} | {x['ok']} | {x['stufe_R_fak']} | {x['laenge_mm']} | {x['R_plan_mm']} | {round(x['drehung_grad']) if x.get('drehung_grad') is not None else ''} | {x['sekunden']} | {x['grund'] or x.get('verworfen') or ''} |")
     L.append(f"Gewaehlt: Seed {wahl.get(k)}" if k in wahl else "Gewaehlt: kein gueltiger Weg"); L.append("")
 open(f"{aus}/auswahl.md", "w").write("\n".join(L))
 print("GESCHRIEBEN", aus, "verlegt", out["verlegt"], "Laenge", out["laenge_summe_mm"])

@@ -171,6 +171,10 @@ try:
         if not nm_.startswith(("HV_Zweig_", "Lasche_Zweig_", "TEST_P1I")):      # Kabelkörper und Laschen haben keine Durchführung (sie bleiben im Gehäuse, V-005); die Rahmen entstehen für jeden Leiter, der die Wand kreuzt, und würden sonst alles freistellen
             for ax_ in ausn_ + (hv250_ if nm_.startswith("Schiene_") else []):
                 if ue_.Volume > 0 and ue_.BoundBox.intersect(ax_.BoundBox): ue_ = ue_.cut(ax_)
+        if os.environ.get("G5_P1I_PAD_AUSSEN") == "1" and nm_.startswith("Schiene_HV_ein") and ue_.Volume > 0:      # VER-015 Lauf 2 (Entscheidung Opus): Anschlusspad aussen samt Stueck bis zur Durchfuehrung ausgenommen, nur Schiene HV_ein, nur ausserhalb der Wand in y
+            big_ = 1.0e5
+            for sl_ in (P_.makeBox(2 * big_, yi0 - (yi0 - 1.0e4), 2 * big_, V_(-big_, yi0 - 1.0e4, -big_)), P_.makeBox(2 * big_, 1.0e4, 2 * big_, V_(-big_, yi1, -big_))):
+                if ue_.Volume > 0 and ue_.BoundBox.intersect(sl_.BoundBox): ue_ = ue_.cut(sl_)
         if ue_.Volume >= P1I_MM3:
             sol_ = [x_ for x_ in ue_.Solids if x_.Volume > 0]; vs_ = sum(x_.Volume for x_ in sol_); c_ = V_(sum(x_.CenterOfMass.x * x_.Volume for x_ in sol_) / vs_, sum(x_.CenterOfMass.y * x_.Volume for x_ in sol_) / vs_, sum(x_.CenterOfMass.z * x_.Volume for x_ in sol_) / vs_); ort_ = [round(c_.x, 1), round(c_.y, 1), round(c_.z, 1)]
             p1i.append(dict(name=nm_, mm3=round(ue_.Volume, 1), ort_mm=ort_, schwere="A", kabel=nm_.startswith(("HV_Zweig_", "Kabelschuh_HV_Zweig_"))))

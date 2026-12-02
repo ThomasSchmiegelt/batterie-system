@@ -1,25 +1,7 @@
 {
  "p6": [
   {
-   "name": "HV_Zweig_1_Pyrosicherung.b__Vorladeschuetz.a_OFFEN",
-   "art": "Kabel",
-   "rmin": 30.0,
-   "soll": 30.0,
-   "ok": true,
-   "offen": true,
-   "orte": []
-  },
-  {
    "name": "HV_Zweig_2_Vorladeschuetz.b__Vorladewiderstand.a_OFFEN",
-   "art": "Kabel",
-   "rmin": 30.0,
-   "soll": 30.0,
-   "ok": true,
-   "offen": true,
-   "orte": []
-  },
-  {
-   "name": "HV_Zweig_3_Vorladewiderstand.b__Abgriff_plus_OFFEN",
    "art": "Kabel",
    "rmin": 0.0,
    "soll": 30.0,
@@ -27,19 +9,19 @@
    "offen": true,
    "orte": [
     [
-     "Knick am Kabelschuh 57 Grad",
+     "Knick am Kabelschuh 29 Grad",
      [
-      1696.5,
-      661.7,
-      129.7
+      1846.9,
+      651.5,
+      157.0
      ]
     ],
     [
-     "Knick am Kabelschuh 57 Grad",
+     "Knick am Kabelschuh 29 Grad",
      [
-      1661.8,
-      659.2,
-      182.3
+      1793.5,
+      661.7,
+      129.7
      ]
     ]
    ]
@@ -47,11 +29,28 @@
   {
    "name": "HV_Zweig_4_Abgriff_plus__Schmelzsicherung.a_OFFEN",
    "art": "Kabel",
-   "rmin": 40.0,
+   "rmin": 0.0,
    "soll": 40.0,
-   "ok": true,
+   "ok": false,
    "offen": true,
-   "orte": []
+   "orte": [
+    [
+     "Knick am Kabelschuh 20 Grad",
+     [
+      1658.8,
+      659.2,
+      185.3
+     ]
+    ],
+    [
+     "Knick am Kabelschuh 96 Grad",
+     [
+      1797.0,
+      642.8,
+      139.0
+     ]
+    ]
+   ]
   },
   {
    "name": "HV_Zweig_5_Schmelzsicherung.b__HV40.plus_OFFEN",
@@ -71,15 +70,15 @@
    "offen": true,
    "orte": [
     [
-     "Knick am Kabelschuh 150 Grad",
+     "Knick am Kabelschuh 62 Grad",
      [
       1627.2,
-      732.2,
+      656.2,
       183.3
      ]
     ],
     [
-     "Knick am Kabelschuh 88 Grad",
+     "Knick am Kabelschuh 87 Grad",
      [
       1563.5,
       621.6,
@@ -185,5 +184,10 @@
    "R_innen_geplant": 4.5
   }
  ],
- "p7": []
+ "p7": [
+  [
+   "HV_Zweig_5_Schmelzsicherung.b__HV40.plus_OFFEN",
+   0.0
+  ]
+ ]
 }

@@ -4,23 +4,44 @@
  "fcstd": "/home/cae/hermes/batterie/cad/teilmontage/ausgabe_warm/pack_LFP.FCStd",
  "grenze_mm": 10.0,
  "kriechstrecke_mm": 20.0,
- "leitfaehige_teile": 86,
- "kabel": 6,
+ "leitfaehige_teile": 84,
+ "kabel": 4,
  "umgebungsteile": 28,
- "isolierteile": 18,
- "netze": 15,
- "potential_konflikte": [],
+ "isolierteile": 14,
+ "netze": 12,
+ "potential_konflikte": [
+  {
+   "paar": [
+    "Lasche_Zweig_1_Pyrosicherung_b__Vorladeschuetz_a",
+    "Kabelschuh_HV_Zweig_2_Vorladeschuetz_b__Vorladewiderstand_a_OFFEN_A_Vorladeschuetz"
+   ],
+   "potentiale": [
+    "plus",
+    "zwischen"
+   ]
+  },
+  {
+   "paar": [
+    "Kabelschuh_HV_Zweig_2_Vorladeschuetz_b__Vorladewiderstand_a_OFFEN_B_Vorladewiderstand",
+    "Kabelschuh_HV_Zweig_4_Abgriff_plus__Schmelzsicherung_a_OFFEN_B_Schmelzsicherung"
+   ],
+   "potentiale": [
+    "zwischen",
+    "plus"
+   ]
+  }
+ ],
  "potential_unbekannt": [
   "Lasche_Minus",
   "Lasche_Plus"
  ],
  "gruppen": {
   "Geräteklemmen / Schützpole / Sicherungen / Shunt": {
-   "anzahl": 32,
-   "kleinster_abstand_mm": 2.36,
+   "anzahl": 35,
+   "kleinster_abstand_mm": 0.0,
    "kleinstes_paar": [
-    "Kabelschuh_HV_Zweig_2_Vorladeschuetz_b__Vorladewiderstand_a_OFFEN_B_Vorladewiderstand",
-    "Kabelschuh_HV_Zweig_4_Abgriff_plus__Schmelzsicherung_a_OFFEN_B_Schmelzsicherung"
+    "Lasche_Zweig_3_Vorladewiderstand_b__Abgriff_plus",
+    "Schaltbox_Wanne"
    ],
    "art": [
     "HV-Gehäuse/Schraube",
@@ -40,10 +61,10 @@
    ]
   },
   "Stecker (HV250, HV40)": {
-   "anzahl": 14,
-   "kleinster_abstand_mm": 4.25,
+   "anzahl": 15,
+   "kleinster_abstand_mm": 3.0,
    "kleinstes_paar": [
-    "Kabelschuh_HV_Zweig_5_Schmelzsicherung_b__HV40_plus_OFFEN_B_HV40",
+    "Kabelschuh_HV_Zweig_5_Schmelzsicherung_b__HV40_plus_OFFEN_A_Schmelzsicherung",
     "Schaltbox_Wanne"
    ],
    "art": [
@@ -61,20 +82,101 @@
    "art": [
     "HV-Gehäuse/Schraube"
    ]
-  },
-  "Kabel über blankem Bolzen anderen Potentials": {
-   "anzahl": 2,
-   "kleinster_abstand_mm": 8.03,
-   "kleinstes_paar": [
-    "HV_Zweig_2_Vorladeschuetz_b__Vorladewiderstand_a_OFFEN",
-    "Scheibe_Schmelzsicherung_a"
-   ],
-   "art": [
-    "Kabel über blankem Bolzen anderen Potentials"
-   ]
   }
  },
  "verletzungen": [
+  {
+   "paar": [
+    "Lasche_Zweig_3_Vorladewiderstand_b__Abgriff_plus",
+    "Schaltbox_Wanne"
+   ],
+   "potentiale": [
+    "plus",
+    "Gehäuse"
+   ],
+   "abstand_mm": 0.0,
+   "punkt_mm": [
+    1746.5,
+    656.0,
+    119.0
+   ],
+   "art": "HV-Gehäuse/Schraube",
+   "ursache": "Geräteklemmen / Schützpole / Sicherungen / Shunt"
+  },
+  {
+   "paar": [
+    "Lasche_Zweig_1_Pyrosicherung_b__Vorladeschuetz_a",
+    "Kabelschuh_HV_Zweig_2_Vorladeschuetz_b__Vorladewiderstand_a_OFFEN_A_Vorladeschuetz"
+   ],
+   "potentiale": [
+    "plus",
+    "zwischen"
+   ],
+   "abstand_mm": 0.25,
+   "punkt_mm": [
+    1868.9,
+    655.5,
+    161.3
+   ],
+   "art": "blank-blank",
+   "vermerk": "Isolierteil Schrumpfschlauch_HV_Zweig_2_Vorladeschuetz_b__Vorladewiderstand_a_OFFEN_A_Vorladeschuetz dazwischen, Kriechstrecke 20.0 mm gilt, nur 0.2 mm",
+   "ursache": "Geräteklemmen / Schützpole / Sicherungen / Shunt"
+  },
+  {
+   "paar": [
+    "Kabelschuh_HV_Zweig_2_Vorladeschuetz_b__Vorladewiderstand_a_OFFEN_B_Vorladewiderstand",
+    "Kabelschuh_HV_Zweig_4_Abgriff_plus__Schmelzsicherung_a_OFFEN_B_Schmelzsicherung"
+   ],
+   "potentiale": [
+    "zwischen",
+    "plus"
+   ],
+   "abstand_mm": 0.4,
+   "punkt_mm": [
+    1792.0,
+    662.7,
+    133.6
+   ],
+   "art": "blank-blank",
+   "vermerk": "Isolierteil Schrumpfschlauch_HV_Zweig_2_Vorladeschuetz_b__Vorladewiderstand_a_OFFEN_B_Vorladewiderstand dazwischen, Kriechstrecke 20.0 mm gilt, nur 0.4 mm",
+   "ursache": "Geräteklemmen / Schützpole / Sicherungen / Shunt"
+  },
+  {
+   "paar": [
+    "Lasche_Zweig_3_Vorladewiderstand_b__Abgriff_plus",
+    "Kabelschuh_HV_Zweig_2_Vorladeschuetz_b__Vorladewiderstand_a_OFFEN_B_Vorladewiderstand"
+   ],
+   "potentiale": [
+    "plus",
+    "zwischen"
+   ],
+   "abstand_mm": 1.03,
+   "punkt_mm": [
+    1746.5,
+    656.0,
+    137.7
+   ],
+   "art": "blank-blank",
+   "ursache": "Geräteklemmen / Schützpole / Sicherungen / Shunt"
+  },
+  {
+   "paar": [
+    "Lasche_Zweig_3_Vorladewiderstand_b__Abgriff_plus",
+    "Scheibe_Vorladewiderstand_a"
+   ],
+   "potentiale": [
+    "plus",
+    "zwischen"
+   ],
+   "abstand_mm": 1.06,
+   "punkt_mm": [
+    1746.5,
+    656.0,
+    129.7
+   ],
+   "art": "blank-blank",
+   "ursache": "Geräteklemmen / Schützpole / Sicherungen / Shunt"
+  },
   {
    "paar": [
     "Mutter_100_M8_BT_440",
@@ -113,21 +215,20 @@
   },
   {
    "paar": [
-    "Kabelschuh_HV_Zweig_2_Vorladeschuetz_b__Vorladewiderstand_a_OFFEN_B_Vorladewiderstand",
-    "Kabelschuh_HV_Zweig_4_Abgriff_plus__Schmelzsicherung_a_OFFEN_B_Schmelzsicherung"
+    "Lasche_Zweig_3_Vorladewiderstand_b__Abgriff_plus",
+    "Mutter_108_M8_BT_440"
    ],
    "potentiale": [
-    "zwischen",
-    "plus"
+    "plus",
+    "zwischen"
    ],
-   "abstand_mm": 2.36,
+   "abstand_mm": 2.4,
    "punkt_mm": [
-    1792.0,
-    662.4,
-    143.7
+    1746.5,
+    656.0,
+    129.7
    ],
    "art": "blank-blank",
-   "vermerk": "Isolierteil Schrumpfschlauch_HV_Zweig_2_Vorladeschuetz_b__Vorladewiderstand_a_OFFEN_B_Vorladewiderstand dazwischen, Kriechstrecke 20.0 mm gilt, nur 2.4 mm",
    "ursache": "Geräteklemmen / Schützpole / Sicherungen / Shunt"
   },
   {
@@ -258,21 +359,21 @@
   },
   {
    "paar": [
-    "Kabelschuh_HV_Zweig_3_Vorladewiderstand_b__Abgriff_plus_OFFEN_A_Vorladewiderstand",
+    "Kabelschuh_HV_Zweig_5_Schmelzsicherung_b__HV40_plus_OFFEN_A_Schmelzsicherung",
     "Schaltbox_Wanne"
    ],
    "potentiale": [
     "plus",
     "Gehäuse"
    ],
-   "abstand_mm": 2.72,
+   "abstand_mm": 3.0,
    "punkt_mm": [
-    1716.5,
-    654.2,
-    121.7
+    1926.5,
+    664.8,
+    122.0
    ],
    "art": "HV-Gehäuse/Schraube",
-   "ursache": "Geräteklemmen / Schützpole / Sicherungen / Shunt"
+   "ursache": "Stecker (HV250, HV40)"
   },
   {
    "paar": [
@@ -359,7 +460,7 @@
    "punkt_mm": [
     1568.5,
     585.3,
-    124.5
+    146.5
    ],
    "art": "HV-Gehäuse/Schraube",
    "ursache": "Stecker (HV250, HV40)"
@@ -377,10 +478,28 @@
    "punkt_mm": [
     1555.0,
     609.3,
-    149.5
+    133.5
    ],
    "art": "blank-blank",
    "ursache": "Stecker (HV250, HV40)"
+  },
+  {
+   "paar": [
+    "Lasche_Zweig_3_Vorladewiderstand_b__Abgriff_plus",
+    "Bolzen_Vorladewiderstand_12"
+   ],
+   "potentiale": [
+    "plus",
+    "zwischen"
+   ],
+   "abstand_mm": 5.03,
+   "punkt_mm": [
+    1746.5,
+    656.0,
+    129.7
+   ],
+   "art": "blank-blank",
+   "ursache": "Geräteklemmen / Schützpole / Sicherungen / Shunt"
   },
   {
    "paar": [
@@ -395,24 +514,6 @@
    "punkt_mm": [
     1747.5,
     657.8,
-    129.7
-   ],
-   "art": "blank-blank",
-   "ursache": "Geräteklemmen / Schützpole / Sicherungen / Shunt"
-  },
-  {
-   "paar": [
-    "Scheibe_Vorladewiderstand_a",
-    "Kabelschuh_HV_Zweig_3_Vorladewiderstand_b__Abgriff_plus_OFFEN_A_Vorladewiderstand"
-   ],
-   "potentiale": [
-    "zwischen",
-    "plus"
-   ],
-   "abstand_mm": 5.03,
-   "punkt_mm": [
-    1747.5,
-    656.2,
     129.7
    ],
    "art": "blank-blank",
@@ -438,18 +539,18 @@
   },
   {
    "paar": [
-    "Kabelschuh_HV_Zweig_2_Vorladeschuetz_b__Vorladewiderstand_a_OFFEN_B_Vorladewiderstand",
-    "Kabelschuh_HV_Zweig_3_Vorladewiderstand_b__Abgriff_plus_OFFEN_A_Vorladewiderstand"
+    "Lasche_Zweig_3_Vorladewiderstand_b__Abgriff_plus",
+    "Bolzenverlaengerung_Vorladewiderstand_a"
    ],
    "potentiale": [
-    "zwischen",
-    "plus"
+    "plus",
+    "zwischen"
    ],
-   "abstand_mm": 5.03,
+   "abstand_mm": 5.18,
    "punkt_mm": [
-    1747.5,
-    654.2,
-    121.7
+    1746.5,
+    656.0,
+    129.7
    ],
    "art": "blank-blank",
    "ursache": "Geräteklemmen / Schützpole / Sicherungen / Shunt"
@@ -484,24 +585,6 @@
    "abstand_mm": 5.52,
    "punkt_mm": [
     1742.5,
-    657.8,
-    129.7
-   ],
-   "art": "blank-blank",
-   "ursache": "Geräteklemmen / Schützpole / Sicherungen / Shunt"
-  },
-  {
-   "paar": [
-    "Mutter_108_M8_BT_440",
-    "Kabelschuh_HV_Zweig_3_Vorladewiderstand_b__Abgriff_plus_OFFEN_A_Vorladewiderstand"
-   ],
-   "potentiale": [
-    "zwischen",
-    "plus"
-   ],
-   "abstand_mm": 5.75,
-   "punkt_mm": [
-    1748.0,
     657.8,
     129.7
    ],
@@ -708,21 +791,39 @@
   },
   {
    "paar": [
-    "HV_Zweig_2_Vorladeschuetz_b__Vorladewiderstand_a_OFFEN",
-    "Scheibe_Schmelzsicherung_a"
+    "Lasche_Zweig_1_Pyrosicherung_b__Vorladeschuetz_a",
+    "Mutter_107_M8_BT_440"
    ],
    "potentiale": [
-    "zwischen",
-    "plus"
+    "plus",
+    "zwischen"
    ],
-   "abstand_mm": 8.03,
+   "abstand_mm": 7.75,
    "punkt_mm": [
-    1801.9,
-    664.7,
-    139.6
+    1888.6,
+    654.4,
+    161.3
    ],
-   "art": "Kabel über blankem Bolzen anderen Potentials",
-   "ursache": "Kabel über blankem Bolzen anderen Potentials"
+   "art": "blank-blank",
+   "ursache": "Geräteklemmen / Schützpole / Sicherungen / Shunt"
+  },
+  {
+   "paar": [
+    "Lasche_Zweig_1_Pyrosicherung_b__Vorladeschuetz_a",
+    "Scheibe_Vorladeschuetz_b"
+   ],
+   "potentiale": [
+    "plus",
+    "zwischen"
+   ],
+   "abstand_mm": 8.26,
+   "punkt_mm": [
+    1884.9,
+    653.0,
+    161.2
+   ],
+   "art": "blank-blank",
+   "ursache": "Geräteklemmen / Schützpole / Sicherungen / Shunt"
   },
   {
    "paar": [
@@ -831,24 +932,6 @@
    ],
    "art": "HV-Gehäuse/Schraube",
    "ursache": "Stecker (HV250, HV40)"
-  },
-  {
-   "paar": [
-    "Mutter_111_M8_BT_440",
-    "Kabelschuh_HV_Zweig_2_Vorladeschuetz_b__Vorladewiderstand_a_OFFEN_B_Vorladewiderstand"
-   ],
-   "potentiale": [
-    "plus",
-    "zwischen"
-   ],
-   "abstand_mm": 8.67,
-   "punkt_mm": [
-    1795.1,
-    674.2,
-    139.7
-   ],
-   "art": "blank-blank",
-   "ursache": "Geräteklemmen / Schützpole / Sicherungen / Shunt"
   },
   {
    "paar": [
@@ -978,42 +1061,6 @@
   },
   {
    "paar": [
-    "Kabelschuh_HV_Zweig_3_Vorladewiderstand_b__Abgriff_plus_OFFEN_A_Vorladewiderstand",
-    "Bolzen_Vorladewiderstand_12"
-   ],
-   "potentiale": [
-    "plus",
-    "zwischen"
-   ],
-   "abstand_mm": 9.03,
-   "punkt_mm": [
-    1742.5,
-    654.2,
-    129.7
-   ],
-   "art": "blank-blank",
-   "ursache": "Geräteklemmen / Schützpole / Sicherungen / Shunt"
-  },
-  {
-   "paar": [
-    "Bolzenverlaengerung_Vorladewiderstand_a",
-    "Kabelschuh_HV_Zweig_3_Vorladewiderstand_b__Abgriff_plus_OFFEN_A_Vorladewiderstand"
-   ],
-   "potentiale": [
-    "zwischen",
-    "plus"
-   ],
-   "abstand_mm": 9.09,
-   "punkt_mm": [
-    1751.5,
-    657.2,
-    129.7
-   ],
-   "art": "blank-blank",
-   "ursache": "Geräteklemmen / Schützpole / Sicherungen / Shunt"
-  },
-  {
-   "paar": [
     "Bolzenverlaengerung_Vorladewiderstand_b",
     "Kabelschuh_HV_Zweig_2_Vorladeschuetz_b__Vorladewiderstand_a_OFFEN_B_Vorladewiderstand"
    ],
@@ -1065,24 +1112,6 @@
    ],
    "art": "blank-blank",
    "ursache": "Geräteklemmen / Schützpole / Sicherungen / Shunt"
-  },
-  {
-   "paar": [
-    "HV_Zweig_2_Vorladeschuetz_b__Vorladewiderstand_a_OFFEN",
-    "Mutter_111_M8_BT_440"
-   ],
-   "potentiale": [
-    "zwischen",
-    "plus"
-   ],
-   "abstand_mm": 9.52,
-   "punkt_mm": [
-    1801.9,
-    664.7,
-    139.7
-   ],
-   "art": "Kabel über blankem Bolzen anderen Potentials",
-   "ursache": "Kabel über blankem Bolzen anderen Potentials"
   },
   {
    "paar": [
@@ -1155,6 +1184,24 @@
    ],
    "art": "blank-blank",
    "ursache": "Stecker (HV250, HV40)"
+  },
+  {
+   "paar": [
+    "Mutter_111_M8_BT_440",
+    "Kabelschuh_HV_Zweig_2_Vorladeschuetz_b__Vorladewiderstand_a_OFFEN_B_Vorladewiderstand"
+   ],
+   "potentiale": [
+    "plus",
+    "zwischen"
+   ],
+   "abstand_mm": 9.81,
+   "punkt_mm": [
+    1795.1,
+    674.2,
+    135.2
+   ],
+   "art": "blank-blank",
+   "ursache": "Geräteklemmen / Schützpole / Sicherungen / Shunt"
   }
  ],
  "vermerke": [
@@ -1177,7 +1224,7 @@
    "vermerk": "Isolierteil Schrumpfschlauch_HV_Zweig_6_Abgriff_minus__HV40_minus_OFFEN_B_HV40 dazwischen: Kriechstrecke 20.0 mm (Hülsenüberstand innen) gilt"
   }
  ],
- "kleinster_abstand_mm": 1.6,
+ "kleinster_abstand_mm": 0.0,
  "zone_regel": false,
  "zone_ausgenommen": [],
  "bestanden": false

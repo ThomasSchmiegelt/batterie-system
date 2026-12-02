@@ -66,3 +66,15 @@ Die Länge „Planer“ ist die Länge der Mittellinie des gewählten Laufs. Zwe
   2. **P1i am Außenpad der Durchführung:** Das Anschlusspad ist absichtlich außen, als Anschluss des Pack-Kabels. Ausgenommen werden das Stück in der Durchführung und das Außenpad bis zum Kragen, wie die Ausnahme HV250. Alles andere zählt weiter.
   3. Die Zeitgrenze von 30 s je Lauf genügt, alle 10 Läufe waren erfolgreich.
   4. Die niedrigere Box kommt als OPT in `pm/optimierungen.md`. Sie wird nicht umgesetzt (erst konservativ).
+
+## Lauf 2 (Sonnet, 2026-12-02, KI-generiert, Entwurf)
+Auftrag: Entscheidungen Opus oben. Profil `S12g2` (Lauf-1-Ausgabe `ausgabe_s12g` bleibt). Bau 86 s (`ausgabe_s12g2/lauf.log`, `gesamt_s`), Skript `cad/teilmontage/s12g2_gesamt.sh`.
+- **Auswahl** (`ausgabe_s12g2_plan/auswahl.md`, `AUSWAHL_REGEL=2` in `pm/verlegung/ompl/auswahl.py`, nur aus den vorhandenen Seeds 101-110, kein neuer Planerlauf): Z1 Seed 101 (282,6 mm, 5xD), Z2 Seed 104 (174,0 mm, 5xD), Z3 Seed 102 (364,4 mm, 5xD, Drehung 394 Grad), Z4 Seed 106 (196,1 mm, 4xD).
+- **Warnung Regelverletzung:** Für Z3 hat KEIN Seed einen Weg mit Drehung <= 270 Grad (alle 9 gültigen: 394-519 Grad). Rückfall = kleinste Drehung (Seed 102). Die Regel ist für Z3 nicht erfüllbar mit den vorhandenen Läufen. Z3 bleibt eine Schleife.
+- **P1i-Ausnahme** (`G5_P1I_PAD_AUSSEN=1`, `montage.py`): nur `Schiene_HV_ein*`, nur Volumen ausserhalb der Wand (y). P1i jetzt 4 (3074,9 mm³), HV_ein 0 Treffer (`p1i_LFP.json`). Rest: HV40-Plus Zweig 5 (2064,4), HV250 plus/minus (478,8/504,9; bekannte Ausnahme-Rest), Kabelschuh Zweig 6 (26,8). Zweig 5/6 weiter ungeroutet (offen).
+- **Paare** (`ergebnis_LFP.json`, `pm/verlegung/ompl/vergleich_s12g.txt`): S12e 22, S12g 24, **S12g2 25** (Kabelkörper 8/10/11). Z3: 7 Paare, alle am Schrumpfschlauch Z3 A (ungültiger Körper, "SCHLAUCH ungueltig, nicht reparierbar", `lauf.log` Z. 54), also Prüfartefakt des Schlauchs, nicht geometrische Durchdringung (Volumen -81,8 mm³ bzw. -1).
+- **Schiene HV_ein:** Staffelung/Oberkante unverändert 236,0 mm < 237 (aus Lauf 1, `STAFFELUNG box_top=237`).
+- P6: Z1-Z3 ok; Z4 R_gebaut 33,4 mm gegen Soll 40,0 mm (P6 ok False, unverändert zu Lauf 1); P2 60 Verletzungen (`luftstrecke3d_TEIL.json`).
+- Bilder: `pm/vorentwurf/BT-710/skizzen/2026-12-02_14-09-01/antwort_S12g2.png` angesehen: Z3 bildet weiterhin eine Schleife (Überkreuzung mit Z2), Z1/Z2/Z4 plausibel, HV_ein-Schiene waagerecht durch die Wand mit Pad aussen.
+- **Urteil Lauf 2 nach VER-015: FAIL.** Zweig 1+3 geroutet: ja. Schiene <= 237: ja. P1i <= 3 ohne HV_ein: NEIN (4, davon 3 HV250/Zweig-5/6-Reste ohne HV_ein; Zählung 4 > 3). Alle Paare <= 18: NEIN (25). Kollisionen nahmen gegenüber Lauf 1 zu (24 -> 25).
+- **Offene Fragen an Opus:** (a) Z3-Schleife: neuer Planerlauf mit Vorgabe Drehung <= 270 Grad (Kostenfunktion, neue Annahme) oder Z3 mit Vorgabe-Trasse? (b) Schrumpfschlauch Z3 A ungültig: Prüfartefakt (Paare -1) aus der Zählung nehmen? (c) Z4 4xD R 33,4 < 40: Sollwert 40 oder Stufe 3,34xD? (d) Zweig 5/6 (HV40-Lage) weiter beim Autor.

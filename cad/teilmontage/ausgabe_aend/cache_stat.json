@@ -1,167 +1,257 @@
 [
  [
   "zelle.zelle_prismatisch",
-  "gebaut",
-  0.5666241645812988
+  "treffer",
+  0.1359555721282959
  ],
  [
   "zelle.zwischenlage",
-  "gebaut",
-  0.08551430702209473
+  "treffer",
+  0.04847264289855957
  ],
  [
   "zelle.pad",
-  "gebaut",
-  0.004296302795410156
+  "treffer",
+  0.002788543701171875
  ],
  [
   "schaltbox.gehaeuse",
-  "gebaut",
-  0.3779182434082031
+  "treffer",
+  0.027730226516723633
  ],
  [
   "schaltbox.deckel",
-  "gebaut",
-  0.09754681587219238
+  "treffer",
+  0.04889941215515137
  ],
  [
   "verbinder.zellverbinder_lfp",
   "gebaut",
-  6.205585241317749
+  4.131316423416138
  ],
  [
   "verbinder.hv_leitung",
   "gebaut",
-  0.04883289337158203
+  0.1261138916015625
  ],
  [
   "verbinder.schaltbox_leitung",
   "gebaut",
-  804.3300721645355
+  1.667975664138794
  ],
  [
   "verbinder.pol_lasche",
   "gebaut",
-  0.07010960578918457
+  0.23199033737182617
  ],
  [
   "verbinder.stromschiene",
   "gebaut",
-  0.514897346496582
+  2.996671438217163
  ],
  [
   "verbinder.trennbruecke",
   "gebaut",
-  0.10237765312194824
+  0.3404359817504883
+ ],
+ [
+  "elektronik.bms_platine",
+  "gebaut",
+  0.35997748374938965
+ ],
+ [
+  "elektronik.cmu",
+  "gebaut",
+  0.6200578212738037
+ ],
+ [
+  "elektronik.ntc",
+  "gebaut",
+  0.4003334045410156
+ ],
+ [
+  "elektronik.shunt",
+  "gebaut",
+  0.3834395408630371
+ ],
+ [
+  "elektronik.isolationswaechter",
+  "gebaut",
+  0.3766186237335205
+ ],
+ [
+  "elektronik.fpc",
+  "gebaut",
+  0.45220947265625
+ ],
+ [
+  "elektronik.fpc_detail",
+  "gebaut",
+  0.693885326385498
+ ],
+ [
+  "elektronik.daisy_kette",
+  "gebaut",
+  0.42841315269470215
+ ],
+ [
+  "elektronik.fpc_halter",
+  "gebaut",
+  0.401580810546875
  ],
  [
   "kaufteile.druckausgleich",
   "gebaut",
-  0.08617949485778809
+  0.40960192680358887
  ],
  [
   "kaufteile.temperaturfuehler_kuehlmittel",
   "gebaut",
-  0.10029172897338867
+  0.42254018783569336
  ],
  [
   "kaufteile.schuetz_haupt",
   "gebaut",
-  0.13698244094848633
+  0.45548057556152344
  ],
  [
   "kaufteile.schuetz_vorlade",
   "gebaut",
-  0.14011144638061523
+  0.452136754989624
  ],
  [
   "kaufteile.sicherungen",
   "gebaut",
-  0.14829659461975098
+  0.4607424736022949
  ],
  [
   "kaufteile.hv_stecker",
   "gebaut",
-  0.15764689445495605
+  0.48151445388793945
  ],
  [
   "kaufteile.nv_stecker",
   "gebaut",
-  0.10491824150085449
+  0.4261813163757324
  ],
  [
   "kaufteile.entgasungsventil",
   "gebaut",
-  0.08510994911193848
+  0.4222886562347412
  ],
  [
   "kaufteile.gassensor",
   "gebaut",
-  0.11303877830505371
+  0.43437957763671875
  ],
  [
   "kaufteile.typschild",
   "gebaut",
-  0.10045623779296875
+  0.4167821407318115
  ],
  [
   "normteile.dichtung",
   "gebaut",
-  0.14096570014953613
+  0.4681715965270996
  ],
  [
   "normteile.schraube",
   "gebaut",
-  0.22971749305725098
+  0.7104263305664062
  ],
  [
   "normteile.kabelschuh",
   "gebaut",
-  0.23740839958190918
+  0.5895428657531738
  ],
  [
   "normteile.clip",
   "gebaut",
-  0.10874629020690918
+  0.4827463626861572
  ],
  [
   "normteile.schrumpfschlauch",
   "gebaut",
-  0.7014880180358887
+  0.8383619785308838
  ],
  [
   "gehaeuse.wanne",
   "gebaut",
-  0.10353517532348633
+  0.4757804870605469
  ],
  [
   "gehaeuse.deckel",
   "gebaut",
-  0.23037934303283691
+  0.5887744426727295
  ],
  [
   "gehaeuse.servicedeckel",
   "gebaut",
-  0.11210823059082031
+  0.491321325302124
  ],
  [
   "gehaeuse.quertraeger",
   "gebaut",
-  0.14938616752624512
+  0.536959171295166
  ],
  [
   "gehaeuse.seitenrahmen",
   "gebaut",
-  0.12481927871704102
+  0.5111837387084961
  ],
  [
   "gehaeuse.unterfahrschutz",
   "gebaut",
-  0.1215372085571289
+  0.5089244842529297
  ],
  [
   "gehaeuse.befestigung",
   "gebaut",
-  0.1389451026916504
+  0.5327844619750977
+ ],
+ [
+  "kuehlung.kuehlplatte",
+  "gebaut",
+  3.6126415729522705
+ ],
+ [
+  "kuehlung.verteiler",
+  "gebaut",
+  0.7257170677185059
+ ],
+ [
+  "kuehlung.verteilerrohr",
+  "gebaut",
+  0.8872742652893066
+ ],
+ [
+  "kuehlung.anschluss",
+  "gebaut",
+  0.5359103679656982
+ ],
+ [
+  "kuehlung.pumpe",
+  "gebaut",
+  0.5383241176605225
+ ],
+ [
+  "kuehlung.chiller",
+  "gebaut",
+  0.545804500579834
+ ],
+ [
+  "kuehlung.ventil",
+  "gebaut",
+  0.5791451930999756
+ ],
+ [
+  "kuehlung.schlauch",
+  "gebaut",
+  0.8775947093963623
+ ],
+ [
+  "kuehlung.ausgleichsbehaelter",
+  "gebaut",
+  0.571296215057373
  ]
 ]

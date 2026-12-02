@@ -1,167 +1,257 @@
 [
  [
   "zelle.zelle_prismatisch",
-  "gebaut",
-  0.5132768154144287
+  "treffer",
+  0.1386091709136963
  ],
  [
   "zelle.zwischenlage",
-  "gebaut",
-  0.07319402694702148
+  "treffer",
+  0.04990267753601074
  ],
  [
   "zelle.pad",
-  "gebaut",
-  0.0039017200469970703
+  "treffer",
+  0.002844572067260742
  ],
  [
   "schaltbox.gehaeuse",
-  "gebaut",
-  0.3367424011230469
+  "treffer",
+  0.027905941009521484
  ],
  [
   "schaltbox.deckel",
-  "gebaut",
-  0.08504462242126465
+  "treffer",
+  0.04880928993225098
  ],
  [
   "verbinder.zellverbinder_lfp",
-  "gebaut",
-  4.689187288284302
+  "treffer",
+  0.139390230178833
  ],
  [
   "verbinder.hv_leitung",
-  "gebaut",
-  0.04288291931152344
+  "treffer",
+  0.06276845932006836
  ],
  [
   "verbinder.schaltbox_leitung",
-  "gebaut",
-  793.4456219673157
+  "treffer",
+  0.06949138641357422
  ],
  [
   "verbinder.pol_lasche",
-  "gebaut",
-  0.06351327896118164
+  "treffer",
+  0.11300182342529297
  ],
  [
   "verbinder.stromschiene",
-  "gebaut",
-  0.45580244064331055
+  "treffer",
+  0.1391124725341797
  ],
  [
   "verbinder.trennbruecke",
-  "gebaut",
-  0.0947573184967041
+  "treffer",
+  0.16045022010803223
+ ],
+ [
+  "elektronik.bms_platine",
+  "treffer",
+  0.1467139720916748
+ ],
+ [
+  "elektronik.cmu",
+  "treffer",
+  0.1441357135772705
+ ],
+ [
+  "elektronik.ntc",
+  "treffer",
+  0.14280939102172852
+ ],
+ [
+  "elektronik.shunt",
+  "treffer",
+  0.13638067245483398
+ ],
+ [
+  "elektronik.isolationswaechter",
+  "treffer",
+  0.13999652862548828
+ ],
+ [
+  "elektronik.fpc",
+  "treffer",
+  0.15813779830932617
+ ],
+ [
+  "elektronik.fpc_detail",
+  "treffer",
+  0.23679757118225098
+ ],
+ [
+  "elektronik.daisy_kette",
+  "treffer",
+  0.17412853240966797
+ ],
+ [
+  "elektronik.fpc_halter",
+  "treffer",
+  0.18566656112670898
  ],
  [
   "kaufteile.druckausgleich",
-  "gebaut",
-  0.07992243766784668
+  "treffer",
+  0.17842984199523926
  ],
  [
   "kaufteile.temperaturfuehler_kuehlmittel",
-  "gebaut",
-  0.0952754020690918
+  "treffer",
+  0.1688978672027588
  ],
  [
   "kaufteile.schuetz_haupt",
-  "gebaut",
-  0.1331477165222168
+  "treffer",
+  0.17446470260620117
  ],
  [
   "kaufteile.schuetz_vorlade",
-  "gebaut",
-  0.1293175220489502
+  "treffer",
+  0.16692137718200684
  ],
  [
   "kaufteile.sicherungen",
-  "gebaut",
-  0.13696050643920898
+  "treffer",
+  0.1687314510345459
  ],
  [
   "kaufteile.hv_stecker",
-  "gebaut",
-  0.14973020553588867
+  "treffer",
+  0.17006874084472656
  ],
  [
   "kaufteile.nv_stecker",
-  "gebaut",
-  0.09683942794799805
+  "treffer",
+  0.1687471866607666
  ],
  [
   "kaufteile.entgasungsventil",
-  "gebaut",
-  0.07982563972473145
+  "treffer",
+  0.16974258422851562
  ],
  [
   "kaufteile.gassensor",
-  "gebaut",
-  0.10468077659606934
+  "treffer",
+  0.1668987274169922
  ],
  [
   "kaufteile.typschild",
-  "gebaut",
-  0.09288501739501953
+  "treffer",
+  0.16488242149353027
  ],
  [
   "normteile.dichtung",
-  "gebaut",
-  0.12253880500793457
+  "treffer",
+  0.16761136054992676
  ],
  [
   "normteile.schraube",
-  "gebaut",
-  0.19907093048095703
+  "treffer",
+  0.24271559715270996
  ],
  [
   "normteile.kabelschuh",
-  "gebaut",
-  0.2111053466796875
+  "treffer",
+  0.20413637161254883
  ],
  [
   "normteile.clip",
-  "gebaut",
-  0.10059261322021484
+  "treffer",
+  0.1806333065032959
  ],
  [
   "normteile.schrumpfschlauch",
-  "gebaut",
-  0.6197030544281006
+  "treffer",
+  0.22031140327453613
  ],
  [
   "gehaeuse.wanne",
-  "gebaut",
-  0.09257292747497559
+  "treffer",
+  0.1957683563232422
  ],
  [
   "gehaeuse.deckel",
-  "gebaut",
-  0.20106744766235352
+  "treffer",
+  0.1921999454498291
  ],
  [
   "gehaeuse.servicedeckel",
-  "gebaut",
-  0.09946846961975098
+  "treffer",
+  0.19249987602233887
  ],
  [
   "gehaeuse.quertraeger",
-  "gebaut",
-  0.14566254615783691
+  "treffer",
+  0.18925213813781738
  ],
  [
   "gehaeuse.seitenrahmen",
-  "gebaut",
-  0.13070964813232422
+  "treffer",
+  0.18753457069396973
  ],
  [
   "gehaeuse.unterfahrschutz",
-  "gebaut",
-  0.11247801780700684
+  "treffer",
+  0.18691039085388184
  ],
  [
   "gehaeuse.befestigung",
-  "gebaut",
-  0.12813901901245117
+  "treffer",
+  0.20911526679992676
+ ],
+ [
+  "kuehlung.kuehlplatte",
+  "treffer",
+  0.271254301071167
+ ],
+ [
+  "kuehlung.verteiler",
+  "treffer",
+  0.21258068084716797
+ ],
+ [
+  "kuehlung.verteilerrohr",
+  "treffer",
+  0.19855546951293945
+ ],
+ [
+  "kuehlung.anschluss",
+  "treffer",
+  0.1935408115386963
+ ],
+ [
+  "kuehlung.pumpe",
+  "treffer",
+  0.19377923011779785
+ ],
+ [
+  "kuehlung.chiller",
+  "treffer",
+  0.20492815971374512
+ ],
+ [
+  "kuehlung.ventil",
+  "treffer",
+  0.19915127754211426
+ ],
+ [
+  "kuehlung.schlauch",
+  "treffer",
+  0.20370078086853027
+ ],
+ [
+  "kuehlung.ausgleichsbehaelter",
+  "treffer",
+  0.19645285606384277
  ]
 ]
