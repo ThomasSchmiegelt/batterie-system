@@ -13,4 +13,4 @@ KI-generiert (Claude Sonnet 5.5, 2026-12-02), Entwurf.
 | 15:37 | Bau 3/4 S12g (119 s): Schrumpfschlauch Zweig 3 A bleibt ungültig (4 Paare -1); Vergleich S12e/S12g, Bilder gesehen (bild_s12g.png, S12g_iso.png, 2 Antwortbilder), Fehlerliste (99 Einträge), VER-015_ERGEBNIS, Folienbaustein, docs/08. Urteil FAIL (Paare 22 -> 24, P1i HV_ein außen 2 Treffer). Hinweis: die Uhrzeiten der Zeilen 14:58/15:08/15:42 sind Schätzwerte, belegt sind nur die `date`-Ausgaben 14:35 bis 15:39 | erledigt |
 | 15:45 | Zwischenstand committet (kein Push), Rückgabe an Opus | erledigt |
 | 15:55 | Lauf 2 (S12g2): Auswahl Regel 2, P1i-Ausnahme Pad aussen, Bau 86 s, Vergleich, Bild gesehen; FAIL (Paare 25, P1i 4, Z3 Drehung nicht erfuellbar) | erledigt |
-| 16:00 | Lauf 3 (nur Z3): 30 Planerlaeufe Stufen 5/4/3, Huelse frei, Auswahl: keine Loesung <= 270 Grad (426-677); kein Bau; Befund Paarung +x/+z immer gleich | erledigt, FAIL |
+| 15:52 | Lauf 3 (nur Z3): 30 Planerlaeufe Stufen 5/4/3, Huelse frei, Auswahl: keine Loesung <= 270 Grad (426-677); kein Bau; Befund Paarung +x/+z immer gleich | erledigt, FAIL |
