@@ -19,6 +19,7 @@ for j in JOBS:
         f = f"{R}/schaltbox_{j['stand']}/{n}.stl"
         if not os.path.exists(f): continue
         bpy.ops.wm.stl_import(filepath=f); o = bpy.context.selected_objects[0]
+        o.data.shade_smooth(); o.data.use_auto_smooth = True; o.data.auto_smooth_angle = math.radians(30)   # Opus 2026-12-02: ebene Flaechen eben, Zylinder rund (vorher sahen Flaechen gewoelbt aus)
         c = list(col)
         if dim and n not in ("6_offen_zweige",): c = [0.55, 0.55, 0.58, 0.18 if n not in ("1_wanne", "9_deckel") else 0.06]   # Schluss: alles ausser den offenen Zweigen zurueckgenommen
         m = bpy.data.materials.new(n); m.diffuse_color = tuple(c); o.data.materials.append(m)

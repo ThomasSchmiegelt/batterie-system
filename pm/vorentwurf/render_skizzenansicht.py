@@ -10,6 +10,7 @@ for n, col in FARBE.items():
     f = os.path.join(ordner, n + ".stl")
     if not os.path.exists(f): continue
     bpy.ops.wm.stl_import(filepath=f); o = bpy.context.selected_objects[0]
+    o.data.shade_smooth(); o.data.use_auto_smooth = True; o.data.auto_smooth_angle = math.radians(30)   # Opus 2026-12-02: ebene Flaechen eben, Zylinder rund (vorher sahen Flaechen gewoelbt aus)
     m = bpy.data.materials.new(n); m.diffuse_color = (*col, 1); o.data.materials.append(m)
 cam = bpy.data.cameras.new("c"); cam.sensor_fit = "VERTICAL"; cam.angle_y = math.radians(c["fov_deg"]); cam.clip_start = 1; cam.clip_end = 20000
 co = bpy.data.objects.new("c", cam); bpy.context.scene.collection.objects.link(co)
