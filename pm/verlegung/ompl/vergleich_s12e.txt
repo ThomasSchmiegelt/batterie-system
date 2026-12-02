@@ -3,3 +3,8 @@
   Zweig 4: geroutet True, Stufe R 3.0 x D, Laenge_Planer 192.4, R_Planer None, R_gebaut(P6) 24.0, P6 ok False, Paare 1 (24.0 mm3), P1i 0 ([]), Planerzeit 16.8 s
   Zweig 5: geroutet False, Stufe R None x D, Laenge_Planer None, R_Planer None, R_gebaut(P6) 40.0, P6 ok True, Paare 4 (6381.8 mm3), P1i 1 ([2064.4]), Planerzeit None s
   Zweig 6: geroutet False, Stufe R None x D, Laenge_Planer None, R_Planer None, R_gebaut(P6) 0.0, P6 ok False, Paare 11 (1182.3 mm3), P1i 1 ([26.8]), Planerzeit None s
+## S12e (ausgabe_s12e): Paare gesamt 22, mit Kabelkoerper 8, mit Kabelkoerper/Kabelschuh/Schlauch 18, P1i 7, Fehler 48
+  Zweig 2: geroutet True, Stufe R 5.0 x D, Laenge_Planer 189.1, R_Planer 34.43, R_gebaut(P6) 34.4, P6 ok True, Paare 2 (38.6 mm3), P1i 0 ([]), Planerzeit 19.6 s
+  Zweig 4: geroutet True, Stufe R 4.0 x D, Laenge_Planer 194.0, R_Planer 33.62, R_gebaut(P6) 33.6, P6 ok False, Paare 1 (24.0 mm3), P1i 0 ([]), Planerzeit 91.7 s
+  Zweig 5: geroutet False, Stufe R None x D, Laenge_Planer None, R_Planer None, R_gebaut(P6) 40.0, P6 ok True, Paare 4 (6381.8 mm3), P1i 1 ([2064.4]), Planerzeit 26.8 s
+  Zweig 6: geroutet False, Stufe R None x D, Laenge_Planer None, R_Planer None, R_gebaut(P6) 0.0, P6 ok False, Paare 11 (1182.3 mm3), P1i 1 ([26.8]), Planerzeit 13.5 s

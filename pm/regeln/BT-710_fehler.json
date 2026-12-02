@@ -1,6 +1,6 @@
 {
- "hinweis": "KI-generiert (Claude Sonnet 5.5, 2026-12-02), Entwurf. Fehlerliste BT-710 Stand S12d (VER-011, V-005: Schwere neu gewichtet, schwere_vorher). Erzeugt von cad/teilmontage/fehlerliste_c.py; Stand S12b gesichert in pm/regeln/BT-710_fehler_S12b.json.",
- "stand": "S12d",
+ "hinweis": "KI-generiert (Claude Sonnet 5.5, 2026-12-02), Entwurf. Fehlerliste BT-710 Stand S12e (VER-012, V-005: Schwere neu gewichtet, schwere_vorher). Erzeugt von cad/teilmontage/fehlerliste_e.py; Stand S12b gesichert in pm/regeln/BT-710_fehler_S12b.json.",
+ "stand": "S12e",
  "fehler": [
   {
    "id": "F-S12-001",
@@ -151,10 +151,10 @@
    "schwere": "A",
    "vorschlag": "OFFEN-Zweig neu verlegen bzw. Anschlusslage ändern; Wanddurchführung: Entscheidung Autor",
    "quelle": "ausgabe_mess/s12/pruefung_LFP.txt, kollort.json",
-   "status": "behoben S12d",
+   "status": "behoben S12e",
    "stand_S12b": "Durchdringung 114.9 mm³ (Wanddurchführung/Wanne: vorläufige Lösung, siehe F-S12-WD)",
    "schwere_vorher": "B",
-   "stand_S12d": "nicht mehr in der Kollisionsliste"
+   "stand_S12e": "nicht mehr in der Kollisionsliste"
   },
   {
    "id": "F-S12-009",
@@ -172,10 +172,10 @@
    "schwere": "A",
    "vorschlag": "OFFEN-Zweig neu verlegen bzw. Anschlusslage ändern; Wanddurchführung: Entscheidung Autor",
    "quelle": "ausgabe_mess/s12/pruefung_LFP.txt, kollort.json",
-   "status": "behoben S12d",
+   "status": "behoben S12e",
    "stand_S12b": "Durchdringung 828.4 mm³",
    "schwere_vorher": "B",
-   "stand_S12d": "nicht mehr in der Kollisionsliste"
+   "stand_S12e": "nicht mehr in der Kollisionsliste"
   },
   {
    "id": "F-S12-010",
@@ -193,10 +193,10 @@
    "schwere": "A",
    "vorschlag": "OFFEN-Zweig neu verlegen bzw. Anschlusslage ändern; Wanddurchführung: Entscheidung Autor",
    "quelle": "ausgabe_mess/s12/pruefung_LFP.txt, kollort.json",
-   "status": "behoben S12d",
+   "status": "behoben S12e",
    "stand_S12b": "Durchdringung 16.3 mm³",
    "schwere_vorher": "B",
-   "stand_S12d": "nicht mehr in der Kollisionsliste"
+   "stand_S12e": "nicht mehr in der Kollisionsliste"
   },
   {
    "id": "F-S12-011",
@@ -290,10 +290,10 @@
    "schwere": "A",
    "vorschlag": "OFFEN-Zweig neu verlegen bzw. Anschlusslage ändern; Wanddurchführung: Entscheidung Autor",
    "quelle": "ausgabe_mess/s12/pruefung_LFP.txt, kollort.json",
-   "status": "behoben S12d",
+   "status": "behoben S12e",
    "stand_S12b": "Durchdringung 311.8 mm³",
    "schwere_vorher": "B",
-   "stand_S12d": "nicht mehr in der Kollisionsliste"
+   "stand_S12e": "nicht mehr in der Kollisionsliste"
   },
   {
    "id": "F-S12-016",
@@ -311,10 +311,10 @@
    "schwere": "A",
    "vorschlag": "OFFEN-Zweig neu verlegen bzw. Anschlusslage ändern; Wanddurchführung: Entscheidung Autor",
    "quelle": "ausgabe_mess/s12/pruefung_LFP.txt, kollort.json",
-   "status": "behoben S12d",
+   "status": "behoben S12e",
    "stand_S12b": "Durchdringung 2484.4 mm³",
    "schwere_vorher": "B",
-   "stand_S12d": "nicht mehr in der Kollisionsliste"
+   "stand_S12e": "nicht mehr in der Kollisionsliste"
   },
   {
    "id": "F-S12-017",
@@ -332,10 +332,10 @@
    "schwere": "A",
    "vorschlag": "OFFEN-Zweig neu verlegen bzw. Anschlusslage ändern; Wanddurchführung: Entscheidung Autor",
    "quelle": "ausgabe_mess/s12/pruefung_LFP.txt, kollort.json",
-   "status": "behoben S12d",
+   "status": "behoben S12e",
    "stand_S12b": "Durchdringung 150.8 mm³ (Wanddurchführung/Wanne: vorläufige Lösung, siehe F-S12-WD)",
    "schwere_vorher": "B",
-   "stand_S12d": "nicht mehr in der Kollisionsliste"
+   "stand_S12e": "nicht mehr in der Kollisionsliste"
   },
   {
    "id": "F-S12-018",
@@ -353,10 +353,10 @@
    "schwere": "A",
    "vorschlag": "OFFEN-Zweig neu verlegen bzw. Anschlusslage ändern; Wanddurchführung: Entscheidung Autor",
    "quelle": "ausgabe_mess/s12/pruefung_LFP.txt, kollort.json",
-   "status": "behoben S12d",
+   "status": "behoben S12e",
    "stand_S12b": "Durchdringung 246.6 mm³ (Wanddurchführung/Wanne: vorläufige Lösung, siehe F-S12-WD)",
    "schwere_vorher": "B",
-   "stand_S12d": "nicht mehr in der Kollisionsliste"
+   "stand_S12e": "nicht mehr in der Kollisionsliste"
   },
   {
    "id": "F-S12-019",
@@ -374,9 +374,9 @@
    "schwere": "A",
    "vorschlag": "OFFEN-Zweig neu verlegen bzw. Anschlusslage ändern; Wanddurchführung: Entscheidung Autor",
    "quelle": "ausgabe_mess/s12/pruefung_LFP.txt, kollort.json",
-   "status": "behoben S12d",
+   "status": "behoben S12e",
    "stand_S12b": "Durchdringung 139.6 mm³",
-   "stand_S12d": "nicht mehr in der Kollisionsliste"
+   "stand_S12e": "nicht mehr in der Kollisionsliste"
   },
   {
    "id": "F-S12-020",
@@ -397,7 +397,7 @@
    "status": "offen",
    "stand_S12b": "Durchdringung 6.3 mm³",
    "schwere_vorher": "B",
-   "stand_S12d": "209.3 mm³"
+   "stand_S12e": "209.3 mm³"
   },
   {
    "id": "F-S12-021",
@@ -418,7 +418,7 @@
    "status": "offen",
    "stand_S12b": "Durchdringung 589.7 mm³ (Wanddurchführung/Wanne: vorläufige Lösung, siehe F-S12-WD)",
    "schwere_vorher": "B",
-   "stand_S12d": "11.1 mm³"
+   "stand_S12e": "11.1 mm³"
   },
   {
    "id": "F-S12-022",
@@ -436,10 +436,10 @@
    "schwere": "A",
    "vorschlag": "OFFEN-Zweig neu verlegen bzw. Anschlusslage ändern; Wanddurchführung: Entscheidung Autor",
    "quelle": "ausgabe_mess/s12/pruefung_LFP.txt, kollort.json",
-   "status": "behoben S12d",
+   "status": "behoben S12e",
    "stand_S12b": "Durchdringung 174.1 mm³ (Wanddurchführung/Wanne: vorläufige Lösung, siehe F-S12-WD)",
    "schwere_vorher": "B",
-   "stand_S12d": "nicht mehr in der Kollisionsliste"
+   "stand_S12e": "nicht mehr in der Kollisionsliste"
   },
   {
    "id": "F-S12-023",
@@ -460,7 +460,7 @@
    "status": "offen",
    "stand_S12b": "Durchdringung 433.8 mm³",
    "schwere_vorher": "B",
-   "stand_S12d": "87.8 mm³"
+   "stand_S12e": "87.8 mm³"
   },
   {
    "id": "F-S12-024",
@@ -481,7 +481,7 @@
    "status": "offen",
    "stand_S12b": "Durchdringung 111.0 mm³",
    "schwere_vorher": "B",
-   "stand_S12d": "10.9 mm³"
+   "stand_S12e": "10.9 mm³"
   },
   {
    "id": "F-S12-025",
@@ -499,10 +499,10 @@
    "schwere": "A",
    "vorschlag": "OFFEN-Zweig neu verlegen bzw. Anschlusslage ändern; Wanddurchführung: Entscheidung Autor",
    "quelle": "ausgabe_mess/s12/pruefung_LFP.txt, kollort.json",
-   "status": "behoben S12d",
+   "status": "behoben S12e",
    "stand_S12b": "Durchdringung 16.5 mm³",
    "schwere_vorher": "B",
-   "stand_S12d": "nicht mehr in der Kollisionsliste"
+   "stand_S12e": "nicht mehr in der Kollisionsliste"
   },
   {
    "id": "F-S12-026",
@@ -523,7 +523,7 @@
    "status": "offen",
    "stand_S12b": "Durchdringung 37.5 mm³",
    "schwere_vorher": "B",
-   "stand_S12d": "5.3 mm³"
+   "stand_S12e": "5.3 mm³"
   },
   {
    "id": "F-S12-027",
@@ -560,10 +560,10 @@
    "schwere": "A",
    "vorschlag": "OFFEN-Zweig neu verlegen bzw. Anschlusslage ändern; Wanddurchführung: Entscheidung Autor",
    "quelle": "ausgabe_mess/s12/pruefung_LFP.txt, kollort.json",
-   "status": "behoben S12d",
+   "status": "behoben S12e",
    "stand_S12b": "Durchdringung 3.9 mm³",
    "schwere_vorher": "B",
-   "stand_S12d": "nicht mehr in der Kollisionsliste"
+   "stand_S12e": "nicht mehr in der Kollisionsliste"
   },
   {
    "id": "F-S12-029",
@@ -584,7 +584,7 @@
    "status": "offen",
    "stand_S12b": "Durchdringung 25.1 mm³",
    "schwere_vorher": "B",
-   "stand_S12d": "25.1 mm³"
+   "stand_S12e": "25.1 mm³"
   },
   {
    "id": "F-S12-030",
@@ -605,7 +605,7 @@
    "status": "offen",
    "stand_S12b": "Durchdringung 25.1 mm³",
    "schwere_vorher": "B",
-   "stand_S12d": "25.1 mm³"
+   "stand_S12e": "25.1 mm³"
   },
   {
    "id": "F-S12-031",
@@ -623,10 +623,10 @@
    "schwere": "A",
    "vorschlag": "OFFEN-Zweig neu verlegen bzw. Anschlusslage ändern; Wanddurchführung: Entscheidung Autor",
    "quelle": "ausgabe_mess/s12/pruefung_LFP.txt, kollort.json",
-   "status": "behoben S12d",
+   "status": "behoben S12e",
    "stand_S12b": "Durchdringung 250.7 mm³ (Wanddurchführung/Wanne: vorläufige Lösung, siehe F-S12-WD)",
    "schwere_vorher": "B",
-   "stand_S12d": "nicht mehr in der Kollisionsliste"
+   "stand_S12e": "nicht mehr in der Kollisionsliste"
   },
   {
    "id": "F-S12-032",
@@ -644,10 +644,10 @@
    "schwere": "A",
    "vorschlag": "OFFEN-Zweig neu verlegen bzw. Anschlusslage ändern; Wanddurchführung: Entscheidung Autor",
    "quelle": "ausgabe_mess/s12/pruefung_LFP.txt, kollort.json",
-   "status": "behoben S12d",
+   "status": "behoben S12e",
    "stand_S12b": "Durchdringung 76.7 mm³ (Wanddurchführung/Wanne: vorläufige Lösung, siehe F-S12-WD)",
    "schwere_vorher": "B",
-   "stand_S12d": "nicht mehr in der Kollisionsliste"
+   "stand_S12e": "nicht mehr in der Kollisionsliste"
   },
   {
    "id": "F-S12-033",
@@ -684,10 +684,10 @@
    "schwere": "A",
    "vorschlag": "OFFEN-Zweig neu verlegen bzw. Anschlusslage ändern; Wanddurchführung: Entscheidung Autor",
    "quelle": "ausgabe_mess/s12/pruefung_LFP.txt, kollort.json",
-   "status": "behoben S12d",
+   "status": "behoben S12e",
    "stand_S12b": "Durchdringung 190.9 mm³ (Wanddurchführung/Wanne: vorläufige Lösung, siehe F-S12-WD)",
    "schwere_vorher": "B",
-   "stand_S12d": "nicht mehr in der Kollisionsliste"
+   "stand_S12e": "nicht mehr in der Kollisionsliste"
   },
   {
    "id": "F-S12-035",
@@ -705,10 +705,10 @@
    "schwere": "A",
    "vorschlag": "OFFEN-Zweig neu verlegen bzw. Anschlusslage ändern; Wanddurchführung: Entscheidung Autor",
    "quelle": "ausgabe_mess/s12/pruefung_LFP.txt, kollort.json",
-   "status": "behoben S12d",
+   "status": "behoben S12e",
    "stand_S12b": "Durchdringung 42.2 mm³ (Wanddurchführung/Wanne: vorläufige Lösung, siehe F-S12-WD)",
    "schwere_vorher": "B",
-   "stand_S12d": "nicht mehr in der Kollisionsliste"
+   "stand_S12e": "nicht mehr in der Kollisionsliste"
   },
   {
    "id": "F-S12-036",
@@ -745,10 +745,10 @@
    "schwere": "A",
    "vorschlag": "OFFEN-Zweig neu verlegen bzw. Anschlusslage ändern; Wanddurchführung: Entscheidung Autor",
    "quelle": "ausgabe_mess/s12/pruefung_LFP.txt, kollort.json",
-   "status": "behoben S12d",
+   "status": "behoben S12e",
    "stand_S12b": "Durchdringung 8.1 mm³",
    "schwere_vorher": "B",
-   "stand_S12d": "nicht mehr in der Kollisionsliste"
+   "stand_S12e": "nicht mehr in der Kollisionsliste"
   },
   {
    "id": "F-S12-038",
@@ -769,7 +769,7 @@
    "status": "offen",
    "stand_S12b": "Durchdringung 139.6 mm³",
    "schwere_vorher": "B",
-   "stand_S12d": "186.8 mm³"
+   "stand_S12e": "186.8 mm³"
   },
   {
    "id": "F-S12-039",
@@ -807,7 +807,7 @@
    "status": "offen",
    "stand_S12b": "Knick am Kabelschuh 150 Grad; Knick am Kabelschuh 88 Grad (R_min 0.0 mm, soll 40.0 mm)",
    "schwere_vorher": "B",
-   "stand_S12d": "R_min 0.0 mm gegen 40.0 mm; Knick am Kabelschuh 76 Grad; Knick am Kabelschuh 14 Grad"
+   "stand_S12e": "R_min 0.0 mm gegen 40.0 mm; Knick am Kabelschuh 76 Grad; Knick am Kabelschuh 14 Grad"
   },
   {
    "id": "F-S12-041",
@@ -827,7 +827,7 @@
    "status": "offen",
    "stand_S12b": "gerades Stück hinter der Hülse 0.0 mm < 14.0 (R_min 70.0 mm, soll 70.0 mm)",
    "schwere_vorher": "B",
-   "stand_S12d": "R_min 70.0 mm gegen 70.0 mm; gerades Stück hinter der Hülse 0.0 mm < 14.0"
+   "stand_S12e": "R_min 70.0 mm gegen 70.0 mm; gerades Stück hinter der Hülse 0.0 mm < 14.0"
   },
   {
    "id": "F-S12-042",
@@ -847,7 +847,7 @@
    "status": "offen",
    "stand_S12b": "gerades Stück hinter der Hülse 0.0 mm < 14.0 (R_min 70.0 mm, soll 70.0 mm)",
    "schwere_vorher": "B",
-   "stand_S12d": "R_min 70.0 mm gegen 70.0 mm; gerades Stück hinter der Hülse 0.0 mm < 14.0"
+   "stand_S12e": "R_min 70.0 mm gegen 70.0 mm; gerades Stück hinter der Hülse 0.0 mm < 14.0"
   },
   {
    "id": "F-S12-043",
@@ -1018,9 +1018,9 @@
    "schwere": "B",
    "vorschlag": "Anschlusslage ändern (Hülsen nicht gegeneinander richten, Abgriffbolzen weiter vom Partner) oder Biegeradius/gerades Stück beim Autor klären; dann Routenplaner (lugwahl.py) neu",
    "quelle": "ausgabe_mess/s12/lauf_LFP.log, rp2/lauf_*.log",
-   "status": "behoben S12d",
+   "status": "behoben S12e",
    "stand_S12b": "Zweig OFFEN, kein Routenplaner-Weg: Höhendefizit 0.0 mm, Gründe {'geraet:Schmelzsicherung': 16, 'box:zw': 8}, 24 Versuche",
-   "stand_S12d": "geroutet (Routenplaner mit Stufen)"
+   "stand_S12e": "geroutet (OMPL)"
   },
   {
    "id": "F-S12b-002",
@@ -1039,9 +1039,9 @@
    "schwere": "B",
    "vorschlag": "Anschlusslage ändern (Hülsen nicht gegeneinander richten, Abgriffbolzen weiter vom Partner) oder Biegeradius/gerades Stück beim Autor klären; dann Routenplaner (lugwahl.py) neu",
    "quelle": "ausgabe_mess/s12/lauf_LFP.log, rp2/lauf_*.log",
-   "status": "behoben S12d",
+   "status": "behoben S12e",
    "stand_S12b": "Zweig OFFEN, kein Routenplaner-Weg: Höhendefizit 0.0 mm, Gründe {'geraet:Pyrosicherung': 138, 'box:zf': 71}, 209 Versuche",
-   "stand_S12d": "geroutet (Routenplaner mit Stufen)"
+   "stand_S12e": "geroutet (OMPL)"
   },
   {
    "id": "F-S12b-003",
@@ -1062,7 +1062,7 @@
    "quelle": "ausgabe_mess/s12/lauf_LFP.log, rp2/lauf_*.log",
    "status": "offen",
    "stand_S12b": "Zweig OFFEN, kein Routenplaner-Weg: Höhendefizit 0.0 mm, Gründe {'box:y0,zf': 48, 'box:y0,zw,zf': 24, 'box:y0': 24, 'box:y0,zw': 12}, 108 Versuche",
-   "stand_S12d": "weiter OFFEN (siehe lauf.log)"
+   "stand_S12e": "weiter OFFEN (siehe lauf.log)"
   },
   {
    "id": "F-S12b-004",
@@ -1083,7 +1083,7 @@
    "quelle": "ausgabe_mess/s12/lauf_LFP.log, rp2/lauf_*.log",
    "status": "offen",
    "stand_S12b": "Zweig OFFEN, kein Routenplaner-Weg: Höhendefizit 0.0 mm, Gründe {}, 0 Versuche (Direktlinie)",
-   "stand_S12d": "weiter OFFEN (siehe lauf.log)"
+   "stand_S12e": "weiter OFFEN (siehe lauf.log)"
   },
   {
    "id": "F-S12b-005",
@@ -1104,7 +1104,7 @@
    "status": "offen",
    "stand_S12b": "Durchdringung 46.1 mm³ (Wanddurchführung/Wanne: vorläufige Lösung, siehe F-S12-WD)",
    "schwere_vorher": "B",
-   "stand_S12d": "46.1 mm³"
+   "stand_S12e": "46.1 mm³"
   },
   {
    "id": "F-S12b-007",
@@ -1122,10 +1122,10 @@
    "schwere": "A",
    "vorschlag": "OFFEN-Zweig neu verlegen bzw. Anschlusslage ändern; Wanddurchführung: Entscheidung Autor",
    "quelle": "ausgabe_mess/s12/pruefung_LFP.txt, kollort.json",
-   "status": "behoben S12d",
+   "status": "behoben S12e",
    "stand_S12b": "Durchdringung 31.0 mm³",
    "schwere_vorher": "B",
-   "stand_S12d": "nicht mehr in der Kollisionsliste"
+   "stand_S12e": "nicht mehr in der Kollisionsliste"
   },
   {
    "id": "F-S12b-014",
@@ -1146,7 +1146,7 @@
    "status": "offen",
    "stand_S12b": "Durchdringung 3474.9 mm³",
    "schwere_vorher": "B",
-   "stand_S12d": "6075.5 mm³"
+   "stand_S12e": "6075.5 mm³"
   },
   {
    "id": "F-S12b-024",
@@ -1167,7 +1167,7 @@
    "status": "offen",
    "stand_S12b": "Durchdringung 24.0 mm³",
    "schwere_vorher": "B",
-   "stand_S12d": "24.0 mm³"
+   "stand_S12e": "24.0 mm³"
   },
   {
    "id": "F-S12b-025",
@@ -1188,7 +1188,7 @@
    "status": "offen",
    "stand_S12b": "Durchdringung 129.8 mm³",
    "schwere_vorher": "B",
-   "stand_S12d": "129.8 mm³"
+   "stand_S12e": "129.8 mm³"
   },
   {
    "id": "F-S12b-032",
@@ -1209,7 +1209,7 @@
    "status": "offen",
    "stand_S12b": "Durchdringung 133.3 mm³",
    "schwere_vorher": "B",
-   "stand_S12d": "124.2 mm³"
+   "stand_S12e": "124.2 mm³"
   },
   {
    "id": "F-S12b-L01",
@@ -1527,150 +1527,146 @@
    "schwere_vorher": "B"
   },
   {
-   "id": "F-S12d-K01",
+   "id": "F-S12e-K01",
    "tor": "P1",
    "ort_mm": null,
    "teile": [
     "Kabelschuh_HV_Zweig_6_Abgriff_minus__HV40_minus_B_HV40",
     "Schaltbox_Wanne"
    ],
-   "grund": "Durchdringung 21.3 mm³ (neu in S12d)",
+   "grund": "Durchdringung 21.3 mm³ (neu in S12e)",
    "schwere": "A",
    "vorschlag": "Weg/Lage prüfen",
-   "quelle": "/home/cae/hermes/batterie/cad/teilmontage/ausgabe_s12d/ergebnis_LFP.json",
-   "status": "neu S12d"
+   "quelle": "/home/cae/hermes/batterie/cad/teilmontage/ausgabe_s12e/ergebnis_LFP.json",
+   "status": "neu S12e"
   },
   {
-   "id": "F-S12d-K02",
+   "id": "F-S12e-K02",
    "tor": "P1",
    "ort_mm": null,
    "teile": [
     "HV_Zweig_5_Schmelzsicherung_b__HV40_plus",
     "Schiene_HV_ein_plus__Pyrosicherung_a"
    ],
-   "grund": "Durchdringung 161.7 mm³ (neu in S12d)",
+   "grund": "Durchdringung 161.7 mm³ (neu in S12e)",
    "schwere": "A",
    "vorschlag": "Weg/Lage prüfen",
-   "quelle": "/home/cae/hermes/batterie/cad/teilmontage/ausgabe_s12d/ergebnis_LFP.json",
-   "status": "neu S12d"
+   "quelle": "/home/cae/hermes/batterie/cad/teilmontage/ausgabe_s12e/ergebnis_LFP.json",
+   "status": "neu S12e"
   },
   {
-   "id": "F-S12d-K03",
+   "id": "F-S12e-K03",
    "tor": "P1",
    "ort_mm": null,
    "teile": [
     "HV_Zweig_6_Abgriff_minus__HV40_minus",
     "Wanddurchfuehrung_0_1"
    ],
-   "grund": "Durchdringung 206.7 mm³ (neu in S12d)",
+   "grund": "Durchdringung 206.7 mm³ (neu in S12e)",
    "schwere": "A",
    "vorschlag": "Weg/Lage prüfen",
-   "quelle": "/home/cae/hermes/batterie/cad/teilmontage/ausgabe_s12d/ergebnis_LFP.json",
-   "status": "neu S12d"
+   "quelle": "/home/cae/hermes/batterie/cad/teilmontage/ausgabe_s12e/ergebnis_LFP.json",
+   "status": "neu S12e"
   },
   {
-   "id": "F-S12d-K04",
+   "id": "F-S12e-K04",
    "tor": "P1",
    "ort_mm": null,
    "teile": [
     "Schiene_Hauptschuetz_minus_b__HV250_minus",
     "Schrumpfschlauch_HV_Zweig_6_Abgriff_minus__HV40_minus_A_Abgriff_minus"
    ],
-   "grund": "Durchdringung 3.6 mm³ (neu in S12d)",
+   "grund": "Durchdringung 3.6 mm³ (neu in S12e)",
    "schwere": "A",
    "vorschlag": "Weg/Lage prüfen",
-   "quelle": "/home/cae/hermes/batterie/cad/teilmontage/ausgabe_s12d/ergebnis_LFP.json",
-   "status": "neu S12d"
+   "quelle": "/home/cae/hermes/batterie/cad/teilmontage/ausgabe_s12e/ergebnis_LFP.json",
+   "status": "neu S12e"
   },
   {
-   "id": "F-S12d-K05",
+   "id": "F-S12e-K05",
    "tor": "P1",
    "ort_mm": null,
    "teile": [
     "Kabelschuh_HV_Zweig_2_Vorladeschuetz_b__Vorladewiderstand_a_B_Vorladewiderstand",
     "Lasche_Zweig_1_Pyrosicherung_b__Vorladeschuetz_a"
    ],
-   "grund": "Durchdringung 29.6 mm³ (neu in S12d)",
+   "grund": "Durchdringung 29.6 mm³ (neu in S12e)",
    "schwere": "A",
    "vorschlag": "Weg/Lage prüfen",
-   "quelle": "/home/cae/hermes/batterie/cad/teilmontage/ausgabe_s12d/ergebnis_LFP.json",
-   "status": "neu S12d"
+   "quelle": "/home/cae/hermes/batterie/cad/teilmontage/ausgabe_s12e/ergebnis_LFP.json",
+   "status": "neu S12e"
   },
   {
-   "id": "F-S12d-K06",
+   "id": "F-S12e-K06",
    "tor": "P1",
    "ort_mm": null,
    "teile": [
     "Lasche_Zweig_1_Pyrosicherung_b__Vorladeschuetz_a",
     "Schrumpfschlauch_HV_Zweig_2_Vorladeschuetz_b__Vorladewiderstand_a_B_Vorladewiderstand"
    ],
-   "grund": "Durchdringung 9.0 mm³ (neu in S12d)",
+   "grund": "Durchdringung 9.0 mm³ (neu in S12e)",
    "schwere": "A",
    "vorschlag": "Weg/Lage prüfen",
-   "quelle": "/home/cae/hermes/batterie/cad/teilmontage/ausgabe_s12d/ergebnis_LFP.json",
-   "status": "neu S12d"
+   "quelle": "/home/cae/hermes/batterie/cad/teilmontage/ausgabe_s12e/ergebnis_LFP.json",
+   "status": "neu S12e"
   },
   {
-   "id": "F-S12d-K07",
+   "id": "F-S12e-K07",
    "tor": "P1",
    "ort_mm": null,
    "teile": [
     "Schrumpfschlauch_HV_Zweig_6_Abgriff_minus__HV40_minus_A_Abgriff_minus",
     "Wanddurchfuehrung_0_1"
    ],
-   "grund": "Durchdringung 434.0 mm³ (neu in S12d)",
+   "grund": "Durchdringung 434.0 mm³ (neu in S12e)",
    "schwere": "A",
    "vorschlag": "Weg/Lage prüfen",
-   "quelle": "/home/cae/hermes/batterie/cad/teilmontage/ausgabe_s12d/ergebnis_LFP.json",
-   "status": "neu S12d"
+   "quelle": "/home/cae/hermes/batterie/cad/teilmontage/ausgabe_s12e/ergebnis_LFP.json",
+   "status": "neu S12e"
   },
   {
-   "id": "F-S12d-K08",
+   "id": "F-S12e-K08",
    "tor": "P1",
    "ort_mm": null,
    "teile": [
     "Hauptschuetz_plus",
     "Kabelschuh_HV_Zweig_5_Schmelzsicherung_b__HV40_plus_B_HV40"
    ],
-   "grund": "Durchdringung 20.4 mm³ (neu in S12d)",
+   "grund": "Durchdringung 20.4 mm³ (neu in S12e)",
    "schwere": "A",
    "vorschlag": "Weg/Lage prüfen",
-   "quelle": "/home/cae/hermes/batterie/cad/teilmontage/ausgabe_s12d/ergebnis_LFP.json",
-   "status": "neu S12d"
+   "quelle": "/home/cae/hermes/batterie/cad/teilmontage/ausgabe_s12e/ergebnis_LFP.json",
+   "status": "neu S12e"
   },
   {
-   "id": "F-S12d-K09",
+   "id": "F-S12e-K09",
    "tor": "P1",
    "ort_mm": null,
    "teile": [
     "Deckel",
     "Kabelschuh_HV_Zweig_6_Abgriff_minus__HV40_minus_B_HV40"
    ],
-   "grund": "Durchdringung 5.5 mm³ (neu in S12d)",
+   "grund": "Durchdringung 5.5 mm³ (neu in S12e)",
    "schwere": "A",
    "vorschlag": "Weg/Lage prüfen",
-   "quelle": "/home/cae/hermes/batterie/cad/teilmontage/ausgabe_s12d/ergebnis_LFP.json",
-   "status": "neu S12d"
+   "quelle": "/home/cae/hermes/batterie/cad/teilmontage/ausgabe_s12e/ergebnis_LFP.json",
+   "status": "neu S12e"
   },
   {
-   "id": "F-S12d-B01",
+   "id": "F-S12e-B01",
    "tor": "P6",
-   "ort_mm": [
-    1797.0,
-    642.8,
-    139.0
-   ],
+   "ort_mm": null,
    "teile": [
     "HV_Zweig_4_Abgriff_plus__Schmelzsicherung.a"
    ],
-   "grund": "gerades Stück hinter der Hülse 8.0 mm < 8.0 (R_min 24.0 mm, soll 40.0 mm)",
+   "grund": " (R_min 33.6 mm, soll 40.0 mm)",
    "schwere": "C",
    "vorschlag": "Radius/gerades Stück ist weich (V-005), Zielwert 5 x D bleibt",
-   "quelle": "/home/cae/hermes/batterie/cad/teilmontage/ausgabe_s12d/p6_p7_LFP.json",
-   "status": "neu S12d"
+   "quelle": "/home/cae/hermes/batterie/cad/teilmontage/ausgabe_s12e/p6_p7_LFP.json",
+   "status": "neu S12e"
   },
   {
-   "id": "F-S12d-I01",
+   "id": "F-S12e-I01",
    "tor": "P1i",
    "ort_mm": [
     1619.2,
@@ -1683,11 +1679,11 @@
    "grund": "2064.4 mm³ außerhalb des Innenquaders der Wanne; Ursache (Deutung Sonnet): Kabel verläuft außerhalb des Innenraums",
    "schwere": "A",
    "vorschlag": "Opus/Autor: Ausnahme Stecker-Raum klären bzw. Teil in die Wanne legen",
-   "quelle": "/home/cae/hermes/batterie/cad/teilmontage/ausgabe_s12d/p1i_LFP.json",
-   "status": "neu S12d"
+   "quelle": "/home/cae/hermes/batterie/cad/teilmontage/ausgabe_s12e/p1i_LFP.json",
+   "status": "neu S12e"
   },
   {
-   "id": "F-S12d-I02",
+   "id": "F-S12e-I02",
    "tor": "P1i",
    "ort_mm": [
     1850.0,
@@ -1700,11 +1696,11 @@
    "grund": "37.5 mm³ außerhalb des Innenquaders der Wanne; Ursache (Deutung Sonnet): Schiene tritt oben durch den Deckel, Durchführung deckt nur einen Teil der Höhe",
    "schwere": "A",
    "vorschlag": "Opus/Autor: Ausnahme Stecker-Raum klären bzw. Teil in die Wanne legen",
-   "quelle": "/home/cae/hermes/batterie/cad/teilmontage/ausgabe_s12d/p1i_LFP.json",
-   "status": "neu S12d"
+   "quelle": "/home/cae/hermes/batterie/cad/teilmontage/ausgabe_s12e/p1i_LFP.json",
+   "status": "neu S12e"
   },
   {
-   "id": "F-S12d-I03",
+   "id": "F-S12e-I03",
    "tor": "P1i",
    "ort_mm": [
     1560.9,
@@ -1717,11 +1713,11 @@
    "grund": "478.8 mm³ außerhalb des Innenquaders der Wanne; Ursache (Deutung Sonnet): Schiene läuft durch die Wand zum HV250-Stecker vor der Wanne (V-003); der Raum zwischen Durchführung und Stecker ist nicht als Ausnahme definiert, Frage an Opus",
    "schwere": "A",
    "vorschlag": "Opus/Autor: Ausnahme Stecker-Raum klären bzw. Teil in die Wanne legen",
-   "quelle": "/home/cae/hermes/batterie/cad/teilmontage/ausgabe_s12d/p1i_LFP.json",
-   "status": "neu S12d"
+   "quelle": "/home/cae/hermes/batterie/cad/teilmontage/ausgabe_s12e/p1i_LFP.json",
+   "status": "neu S12e"
   },
   {
-   "id": "F-S12d-I04",
+   "id": "F-S12e-I04",
    "tor": "P1i",
    "ort_mm": [
     1750.0,
@@ -1734,11 +1730,11 @@
    "grund": "37.5 mm³ außerhalb des Innenquaders der Wanne; Ursache (Deutung Sonnet): Schiene tritt oben durch den Deckel, Durchführung deckt nur einen Teil der Höhe",
    "schwere": "A",
    "vorschlag": "Opus/Autor: Ausnahme Stecker-Raum klären bzw. Teil in die Wanne legen",
-   "quelle": "/home/cae/hermes/batterie/cad/teilmontage/ausgabe_s12d/p1i_LFP.json",
-   "status": "neu S12d"
+   "quelle": "/home/cae/hermes/batterie/cad/teilmontage/ausgabe_s12e/p1i_LFP.json",
+   "status": "neu S12e"
   },
   {
-   "id": "F-S12d-I05",
+   "id": "F-S12e-I05",
    "tor": "P1i",
    "ort_mm": [
     1560.8,
@@ -1751,11 +1747,11 @@
    "grund": "504.9 mm³ außerhalb des Innenquaders der Wanne; Ursache (Deutung Sonnet): Schiene läuft durch die Wand zum HV250-Stecker vor der Wanne (V-003); der Raum zwischen Durchführung und Stecker ist nicht als Ausnahme definiert, Frage an Opus",
    "schwere": "A",
    "vorschlag": "Opus/Autor: Ausnahme Stecker-Raum klären bzw. Teil in die Wanne legen",
-   "quelle": "/home/cae/hermes/batterie/cad/teilmontage/ausgabe_s12d/p1i_LFP.json",
-   "status": "neu S12d"
+   "quelle": "/home/cae/hermes/batterie/cad/teilmontage/ausgabe_s12e/p1i_LFP.json",
+   "status": "neu S12e"
   },
   {
-   "id": "F-S12d-I06",
+   "id": "F-S12e-I06",
    "tor": "P1i",
    "ort_mm": [
     1734.5,
@@ -1768,11 +1764,11 @@
    "grund": "46.1 mm³ außerhalb des Innenquaders der Wanne; Ursache (Deutung Sonnet): Pad der Lasche reicht unter die Innenfläche des Wannenbodens",
    "schwere": "A",
    "vorschlag": "Opus/Autor: Ausnahme Stecker-Raum klären bzw. Teil in die Wanne legen",
-   "quelle": "/home/cae/hermes/batterie/cad/teilmontage/ausgabe_s12d/p1i_LFP.json",
-   "status": "neu S12d"
+   "quelle": "/home/cae/hermes/batterie/cad/teilmontage/ausgabe_s12e/p1i_LFP.json",
+   "status": "neu S12e"
   },
   {
-   "id": "F-S12d-I07",
+   "id": "F-S12e-I07",
    "tor": "P1i",
    "ort_mm": [
     1571.0,
@@ -1785,8 +1781,8 @@
    "grund": "26.8 mm³ außerhalb des Innenquaders der Wanne; Ursache (Deutung Sonnet): Anschlusslage: Kabelschuh am HV40-Stecker sitzt an der Wand",
    "schwere": "A",
    "vorschlag": "Opus/Autor: Ausnahme Stecker-Raum klären bzw. Teil in die Wanne legen",
-   "quelle": "/home/cae/hermes/batterie/cad/teilmontage/ausgabe_s12d/p1i_LFP.json",
-   "status": "neu S12d"
+   "quelle": "/home/cae/hermes/batterie/cad/teilmontage/ausgabe_s12e/p1i_LFP.json",
+   "status": "neu S12e"
   }
  ],
  "fehler_alt_S12": [

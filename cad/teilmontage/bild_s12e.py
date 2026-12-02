@@ -7,7 +7,7 @@ import matplotlib; matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 from matplotlib.patches import Rectangle
 P, M, OUT = sys.argv[1].rstrip("/") + "/", sys.argv[2].rstrip("/") + "/", sys.argv[3]
-W = json.load(open(P + "wege_ompl.json"))["kabel"]; T = json.load(open(P + "rp/terminals.json"))["kabel"]; I = json.load(open(M + "p1i_LFP.json")); P67 = json.load(open(M + "p6_p7_LFP.json"))
+W = json.load(open(P + "wege_ompl.json"))["kabel"]; T = json.load(open("/home/cae/hermes/batterie/cad/teilmontage/ausgabe_s12d_plan/rp/terminals.json"))["kabel"]; I = json.load(open(M + "p1i_LFP.json")); P67 = json.load(open(M + "p6_p7_LFP.json"))
 xa, ya, za, xb, yb, zb = I["innen_mm"]
 rmin = {}
 for r in P67["p6"]:
