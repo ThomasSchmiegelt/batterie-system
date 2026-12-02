@@ -1054,7 +1054,7 @@ def _zweige(ctx):
                 seit_ = os.environ.get('G5_SEITLICH', '1') != '0'
                 LAs_ = (seit_ and lug_waehlen(na, ends[0][2], st[nb]["pos"], True)) or lug_waehlen(na, ends[0][2], st[nb]["pos"]); LBs_ = (seit_ and lug_waehlen(nb, ends[1][2], st[na]["pos"], True)) or lug_waehlen(nb, ends[1][2], st[na]["pos"])      # Ringkabelschuh gedreht (Opus 2026-12-01); bis 6 Drehlagen je Ende, alle Paarungen als Kandidaten (Biegeradius-Prüfung pfad_ok entscheidet)
                 LAs_ = [dict(L_, dp=dp_) for L_ in LAs_ for dp_ in ((5.0, R + 1.0, 2 * R, R + Gh + 1.0, 2 * R + Gh + 1.0) if L_.get('flach') else (None,))]; LBs_ = [dict(L_, dp=dp_) for L_ in LBs_ for dp_ in ((5.0, R + 1.0, 2 * R, R + Gh + 1.0, 2 * R + Gh + 1.0) if L_.get('flach') else (None,))]
-                rp_grund = None
+                rp_grund = None; ompl_rmin_ = None; ompl_rplan_ = None
                 if (k + 1) in RPW:                                              # S12: Kabel aus dem Routenplaner (VER-009), Körper aus pm/verlegung/kabel/kabel.py (VER-008)
                     w_ = RPW[k + 1]
                     if w_.get("ok"):
@@ -1067,11 +1067,11 @@ def _zweige(ctx):
                             import sys as _sys; _sys.path.insert(0, str(ROOT / "pm/verlegung/kabel")); import kabel as KB
                             if w_.get("R") is not None: R = float(w_["R"])                 # VER-011: Radius aus dem Weg (Stufe des Planers), nicht neu mit 5 x D gerechnet; P6 liest ihn aus res_k["bogen"]
                             ppl_ = [tuple(q_) for q_ in w_["poly"]]
-                            sh_, rad_, inf_ = KB.kabel(ppl_, D, R, dict(hu=1.0, rc=r, dir_start=tuple(-x_ for x_ in w_["d0"]), dir_ende=tuple(-x_ for x_ in w_["d1"])), "kreis")
+                            sh_, rad_, inf_ = KB.kabel(ppl_, D, R, dict(hu=1.0, rc=r, dir_start=tuple(-x_ for x_ in w_["d0"]), dir_ende=tuple(-x_ for x_ in w_["d1"])), "kreis", dicht=bool(w_.get("ompl")))     # VER-012: OMPL-Weg = dichte Mittellinie, direkt als BSpline gebaut
                             if sh_ is not None:
                                 ger_ = [(e_.valueAt(e_.FirstParameter), e_.valueAt(e_.LastParameter)) for e_ in inf_["wire"].Edges if "Line" in str(type(e_.Curve))]
                                 La, Lb_ = ma_[0], mb_[0]; pp_ = [V(*q_) for q_ in ppl_]; zc_ = max(q_.z for q_ in pp_)
-                                best = (0.0, pp_, La["u"], Lb_["u"], La, Lb_, 90.0, 0.0, 0.0, zc_, sh_, inf_["laenge_mm"], ger_); versuche = 1
+                                best = (0.0, pp_, La["u"], Lb_["u"], La, Lb_, 90.0, 0.0, 0.0, zc_, sh_, inf_["laenge_mm"], ger_); versuche = 1; ompl_rmin_ = inf_.get("rmin_gebaut_mm") if w_.get("ompl") else None; ompl_rplan_ = w_.get("R_plan_gemessen_mm") if w_.get("ompl") else None
                             else: rp_grund = f"Routenplaner-Weg, kabel.py: {inf_.get('fehler') or inf_.get('sweep_fehler')}"
                         else: rp_grund = "Routenplaner-Weg: Kabelschuh-Lage (Hülsenende/Richtung) passt nicht zum Anschluss des Planers"
                     else: rp_grund = f"Routenplaner: kein Weg ({w_.get('grund')})"
@@ -1195,7 +1195,7 @@ def _zweige(ctx):
                 L_poly, pp, ua, ub, La, Lb_, ang, sa, sb, zc, sol, Ln, ger = best
                 print(f'ZWEIG {k + 1} {na}>{nb} quelle={"routenplaner" if (k + 1) in RPW and best is not None and L_poly == 0.0 else ("router" if L_poly < 1e6 else "planer")} zc={zc - zf:.1f} mm ueber Boden, Oberkante Kabel={zc + r - zf:.1f}, innen={zw - zf:.1f}, Defizit={max(0.0, zc + r + 1.0 - zw):.1f} mm, Laenge={Ln:.0f}', flush=True)
                 res_k = dict(pp=pp, name=f"HV_Zweig_{k + 1}_{na}__{nb}" + ("_OFFEN" if offen_grund else ""), offen=offen_grund, art=art, shape=sol, L=Ln, gerade=ger, d=D, q=q, r=r, rc=rc, ende_a=La["ende"], ende_b=Lb_["ende"], dir_a=La["dir"], dir_b=Lb_["dir"],
-                             lugs=[(f"A_{na}", La["palme"], La["barrel"]), (f"B_{nb}", Lb_["palme"], Lb_["barrel"])], zc=zc, winkel=ang, sa=sa, sb=sb, versuche=versuche, bogen=R, na=na, nb=nb,
+                             lugs=[(f"A_{na}", La["palme"], La["barrel"]), (f"B_{nb}", Lb_["palme"], Lb_["barrel"])], zc=zc, winkel=ang, sa=sa, sb=sb, versuche=versuche, bogen=R, na=na, nb=nb, ompl_rmin=ompl_rmin_, ompl_rplan=ompl_rplan_,
                              ua=(ua.x, ua.y, ua.z), ub=(ub.x, ub.y, ub.z))
                 gelegt.append(res_k); res.append(res_k)
                 if key_ is not None:
@@ -1295,6 +1295,18 @@ def p6_biegeradius(ctx):
         ok = rmin + 1e-6 >= soll and not orte
         out.append(dict(name=name, art="Kabel", rmin=None if rmin == float("inf") else round(rmin, 1), soll=round(soll, 1), ok=ok, offen=bool(offen), orte=orte))
     for z in _zweige(ctx):
+        if z.get("ompl_rmin") is not None:                                                 # VER-012: gebauter Radius der BSpline-Kante (Kruemmung), nicht der nominelle Planerradius; Planer-Radius zum Vergleich
+            soll_ = 5 * z["d"]; rm_ = z["ompl_rmin"]; pp_ = [V(q.x, q.y, q.z) for q in z["pp"]]; uu_ = V(*z["ua"]); orte_ = []
+            lang_ = 0.0
+            for i_ in range(1, len(pp_)):
+                dd_ = pp_[i_] - pp_[0]
+                if dd_.Length < 1e-9: continue
+                dn_ = V(dd_.x, dd_.y, dd_.z); dn_.normalize()
+                if dn_.dot(uu_) < math.cos(math.radians(1.0)): break
+                lang_ = dd_.Length
+            if lang_ < gfak * z["d"] - 1e-6: orte_.append((f"gerades Stück hinter der Hülse {lang_:.1f} mm < {gfak * z['d']:.1f}", tuple(round(x, 1) for x in pp_[0])))
+            out.append(dict(name=z["name"], art="Kabel", rmin=round(rm_, 1), soll=round(soll_, 1), ok=rm_ + 1e-6 >= soll_ and not orte_, offen=False, orte=orte_, R_planer_mm=z.get("ompl_rplan"), R_stufe_mm=z["bogen"], quelle="gebaute BSpline-Kante (OMPL)"))
+            continue
         kabel(z["name"], z["pp"], z["bogen"], z["d"], z["ua"], z["ub"], z.get("offen"))
     for nm, k in _kabel(ctx).items():
         if k.get("ende_b") is None: continue

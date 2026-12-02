@@ -62,7 +62,7 @@ def versuche_paar(k, D, p0, d0, p1, d1, g, f, ctx, budget_s=None):
             pts, info = PL.plane((qa, ua), (qb, -ub), Rad, Rstufe)
             if pts is None: grund_letzt = info["grund"]; break              # Start/Ziel ungueltig oder Zeitgrenze: groesseres rho hilft nicht
             voll = np.vstack([np.array(stub_pts(p0, d0, Ls)), np.array(pa[1:]).reshape(-1, 3), pts[1:], np.array(pb[::-1][1:]).reshape(-1, 3), np.array(stub_pts(b, -d1, Ls))[1:]])
-            voll, r_an, abw = O.entrauschen(voll)
+            voll, r_an, abw = O.entrauschen(voll); voll = np.round(voll, 6)      # Export mit 6 Nachkommastellen: 3 Stellen machten am Interpolationsspline 2,6 mm Radiusunterschied (34,4 gegen 31,8)
             if os.environ.get('OMPL_DEBUG'): np.save(os.environ['OMPL_DEBUG'] + f'_k{k}_g{g}_f{f}_rho{rf}.npy', voll)
             rm = O.rmin_spline(voll); info.update(R_gemessen_mm=round(rm, 2), R_analytisch_glatt_mm=round(r_an, 2), entrauschen_abw_mm=round(abw, 3), R_stufe_mm=Rstufe, rho_faktor=rf)
             print(f"    k{k} g{g} f{f} rho {rf}: R_gemessen {rm:.1f} (Stufe {Rstufe:.1f}), Punkte {len(voll)}, {info.get('sekunden_planer')} s", flush=True)
@@ -115,7 +115,7 @@ def durchgang(folge, name):
             if ok: break
         if ok:
             info, voll, a_, b_ = ok; ds = np.linalg.norm(np.diff(voll, axis=0), axis=1)
-            res[str(k)] = dict(ok=True, ompl=True, poly=[[round(float(x), 3) for x in q] for q in voll], D=D, R=info["R_stufe_mm"], stufe_R_fak=f, stufe_gerade_fak=g, d0=list(map(float, O.einheit(a_[4]["u"]))), d1=list(map(float, O.einheit(b_[4]["u"]))),
+            res[str(k)] = dict(ok=True, ompl=True, poly=[[round(float(x), 6) for x in q] for q in voll], D=D, R=info["R_stufe_mm"], stufe_R_fak=f, stufe_gerade_fak=g, d0=list(map(float, O.einheit(a_[4]["u"]))), d1=list(map(float, O.einheit(b_[4]["u"]))),
                                laenge_mm=round(float(ds.sum()), 1), abstand_max_mm=round(float(ds.max()), 3), R_plan_gemessen_mm=info["R_gemessen_mm"], planer=info.get("planer"), rho_mm=info["rho"], zustaende=info.get("zustaende"), versuche_paarungen=info["versuche"],
                                stufen_versuche=stv, sekunden=round(time.time() - t0, 1), potential=pot, huelsen_h=info["hs"])
             for e, c in (("von", a_[4]), ("nach", b_[4])): ldir[f"{ends[e][0]}:{k}"] = list(c["u"]) + [c["so"]]

@@ -8,3 +8,5 @@ KI-generiert (Claude Sonnet 5.5, 2026-12-02), Entwurf.
 
 | 13:20 | Befund: BIT* geht nicht mit VanaOwen (Informed Sampler nur RealVector/SE2/SE3/Dubins) -> RRT* (Rueckfall nach Auftrag). VanaOwen haelt rho nicht exakt, Rauschen ~0,03 mm erzeugt Kruemmungsspitzen: Entrauschen (Ausgleichsspline 0,03 mm), Radius = kubischer Interpolationsspline wie FreeCAD (24,98 gegen 24,99 mm), rho-Leiter 1,15..1,8 x R, Nickgrenze 20 Grad mit Uebergangsbogen | Verfahren (Annahme) |
 | 13:32 | Volllauf beide Durchgaenge gestartet: hermes-batterie-ompl-lauf2, ca. 15-30 min, CPU, Ausgabe cad/teilmontage/ausgabe_s12e_plan | laeuft |
+| 13:45 | Lauf 2 (ausgabe_s12e_plan_v1_runden3): Durchgang A Zweig 4 R 4xD aber 427 mm, B Zweig 4 R 3xD 182 mm; Montage scheiterte (Null shape): makePipeShell auf BSpline versagt -> Kabelkoerper jetzt als Loft aus Kreisen (alle 3 mm, Volumen 0,02 % gegen analytisch). Radius Planer 34,4 gegen gebaut 32,1: Ursache Export mit 3 Nachkommastellen -> 6 Stellen, Zufallszahlen fest | Fehler behoben |
+| 13:43 | Planerlauf 3 gestartet (hermes-batterie-ompl-lauf3, ca. 9 min) | laeuft |

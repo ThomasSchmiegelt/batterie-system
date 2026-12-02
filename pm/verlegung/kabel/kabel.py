@@ -64,18 +64,31 @@ def profil_wire(D, p0, t0, art):
         q.append(Part.Arc(p0 + a0 * r, p0 + am * r, p0 + a1 * r).toShape())
     return Part.Wire(q)
 
-def kabel(mittellinie_3d, D, R, kabelschuh, profil="kreis"):
+def bspline_kante(pts):
+    """VER-012: dichte Mittellinie (OMPL, Abstand <= 2 mm) -> eine kubische interpolierende BSpline-Kante durch ALLE Punkte, keine Verrundung, kein Glaetten.
+    Rueckgabe (kante, radius_min_mm aus der Kruemmung der gebauten Kante, Abtastung 0,25 mm)."""
+    P = [V(*p) for p in pts]; bs = Part.BSplineCurve(); bs.interpolate(P); e = bs.toShape()
+    n = max(4, int(e.Length / 0.25)); ks = [e.curvatureAt(e.FirstParameter + (e.LastParameter - e.FirstParameter) * i / n) for i in range(n + 1)]
+    km = max(ks); return e, (1.0 / km if km > 1e-12 else float("inf"))
+
+def kabel(mittellinie_3d, D, R, kabelschuh, profil="kreis", dicht=False):
     info = {"profil": profil}
-    edges, ecken, fehler = verrunde(mittellinie_3d, R)
+    if dicht:
+        kante, rmin_geb = bspline_kante(mittellinie_3d); edges, ecken, fehler = [kante], [], []
+        info["rmin_gebaut_mm"] = rmin_geb
+    else: edges, ecken, fehler = verrunde(mittellinie_3d, R)
     info["fehler"] = fehler; info["ok_verrundung"] = not fehler; info["ecken"] = ecken
     wire = Part.Wire(edges); info["wire"] = wire; info["laenge_mm"] = wire.Length
-    radien = radien_aus_kanten(wire)
+    radien = radien_aus_kanten(wire) if not dicht else [{"kante": 0, "radius_mm": info["rmin_gebaut_mm"], "winkel_grad": None, "laenge_mm": wire.Length}]
     if fehler: return None, radien, info
     p0 = edges[0].valueAt(edges[0].FirstParameter); t0 = edges[0].tangentAt(edges[0].FirstParameter)
     t_ = time.time()
     prof = profil_wire(D, p0, t0, profil)
     try:
-        sh = wire.makePipeShell([prof], True, True, 0)       # solid, Frenet, Übergang 0 (rechtwinklig)
+        if dicht:                                              # VER-012: Rohr als glatter Loft aus Kreisen senkrecht zur Mittellinie (alle 3 mm); makePipeShell versagt auf der BSpline (Frenet: MakeSolid, ohne Frenet: Querschnitt +5,8 %)
+            kt = edges[0]; nn = max(4, int(kt.Length / 3.0)); secs = [Part.Wire(Part.Circle(kt.valueAt(kt.FirstParameter + (kt.LastParameter - kt.FirstParameter) * i / nn), kt.tangentAt(kt.FirstParameter + (kt.LastParameter - kt.FirstParameter) * i / nn), D / 2).toShape()) for i in range(nn + 1)]
+            sh = Part.makeLoft(secs, True, False, False)
+        else: sh = wire.makePipeShell([prof], True, True, 0)       # solid, Frenet, Übergang 0 (rechtwinklig)
     except Exception as ex:
         info["sweep_fehler"] = str(ex); info["sweep_valid"] = False; return None, radien, info
     info["sweep_s"] = time.time() - t_

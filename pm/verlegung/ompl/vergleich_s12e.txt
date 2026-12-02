@@ -1,0 +1,5 @@
+## S12d (ausgabe_s12d): Paare gesamt 22, mit Kabelkoerper 8, mit Kabelkoerper/Kabelschuh/Schlauch 18, P1i 7, Fehler 48
+  Zweig 2: geroutet True, Stufe R 5.0 x D, Laenge_Planer 201.2, R_Planer None, R_gebaut(P6) 30.0, P6 ok True, Paare 2 (38.6 mm3), P1i 0 ([]), Planerzeit 3.3 s
+  Zweig 4: geroutet True, Stufe R 3.0 x D, Laenge_Planer 192.4, R_Planer None, R_gebaut(P6) 24.0, P6 ok False, Paare 1 (24.0 mm3), P1i 0 ([]), Planerzeit 16.8 s
+  Zweig 5: geroutet False, Stufe R None x D, Laenge_Planer None, R_Planer None, R_gebaut(P6) 40.0, P6 ok True, Paare 4 (6381.8 mm3), P1i 1 ([2064.4]), Planerzeit None s
+  Zweig 6: geroutet False, Stufe R None x D, Laenge_Planer None, R_Planer None, R_gebaut(P6) 0.0, P6 ok False, Paare 11 (1182.3 mm3), P1i 1 ([26.8]), Planerzeit None s
