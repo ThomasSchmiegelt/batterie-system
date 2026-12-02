@@ -852,13 +852,19 @@
   "status": "vorgeschlagen (Opus vorläufig, Entscheidung Autor offen)"
  },
  "A_g7_lasche_vorlade_mm": {
-  "wert": [8.0, 1.5],
+  "wert": [
+   8.0,
+   1.5
+  ],
   "einheit": "mm (Breite, Dicke)",
   "herkunft": "Annahme Opus Nachtrag 1 zu S12 (Autor 2026-12-01 'ja', Opus delegiert): Cu-ETP-Lasche für kurze Vorladezweige, Querschnitt 12 mm² >= 2 x 4 mm² (Vorladekabel); Biegeradius nach ENT-212 (4,5 mm, sonst 3 mm, NICHT modelliert); Ergänzung S12b",
   "status": "vorgeschlagen (Opus delegiert, Freigabe offen)"
  },
  "A_g7_lasche_zweig40_mm": {
-  "wert": [10.0, 2.0],
+  "wert": [
+   10.0,
+   2.0
+  ],
   "einheit": "mm (Breite, Dicke)",
   "herkunft": "Annahme Opus Nachtrag 1 zu S12 (Autor 2026-12-01 'ja', Opus delegiert): Cu-ETP-Lasche für kurze 40-A-Zweige, Querschnitt 20 mm² >= 2 x 10 mm²; Ergänzung S12b",
   "status": "vorgeschlagen (Opus delegiert, Freigabe offen)"
@@ -870,10 +876,25 @@
   "status": "vorgeschlagen (Sonnet nach Opus-Vorgabe, Freigabe offen)"
  },
  "A_g7_kabel_biegefaktor_stufen": {
-  "wert": [5.0, 4.0, 3.0, 2.0],
-  "gerade_stufen": [1.0, 0.5, 0.0],
+  "wert": [
+   5.0,
+   4.0,
+   3.0,
+   2.0
+  ],
+  "gerade_stufen": [
+   1.0,
+   0.5,
+   0.0
+  ],
   "einheit": "x D (Kabelaußendurchmesser); gerade_stufen: x D gerades Stück hinter der Hülse",
   "herkunft": "Verfahrensparameter, Vorgabe V-005 Autor 2026-12-02, Annahme Opus VER-011 (ERWARTUNG_VER-011.md): Routenplaner probiert je Zweig erst den Radius bei vollem geraden Stück, dann das gerade Stück verkürzt; Untergrenze 2 x D. Kein Auslegungswert, Zielwert bleibt A_g7_kabel_biegefaktor",
+  "status": "vorgeschlagen (Opus)"
+ },
+ "A_g7_hv40_bolzenverlaengerung_mm": {
+  "wert": 15.0,
+  "einheit": "mm",
+  "herkunft": "Annahme Opus V-010 (Autor 2026-12-02, Skizzen V-007 bis V-010; Auftrag 2026-12-02_sonnet_s12d_abschluss): Bolzenverlängerung der HV40-Anschlussbolzen durch die Durchführung nach innen. Der Stapel (Kabelschuh, Mutter) rückt um diesen Betrag nach innen. Wert 15 mm von Sonnet gerechnet: Palmenunterkante lag bei x = Bolzenfuß 1543 + 12 = 1555 mm, Wanneninnenfläche x = 1567 mm (cad/teilmontage/ausgabe_s12c/p1i_LFP.json innen_mm), Ziel Kabelschuh und Hülse >= 3 mm vor der Innenfläche, also >= 1570 mm",
   "status": "vorgeschlagen (Opus)"
  }
 }

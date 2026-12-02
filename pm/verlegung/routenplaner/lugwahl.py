@@ -19,9 +19,18 @@ for z in open(dumpf, encoding="utf-8"):
     key = (r["k"], r["n"])
     if key in dump and dump[key]["flach"] and not r["flach"]: continue      # seitlicher/flacher Durchlauf hat Vorrang (V-002)
     dump[key] = r
+FEST = {}; fest_nicht = []                                               # VER-011 Lauf 2: feste Huelsenrichtungen aus Datei RP_LUGFEST (Format wie lugrichtung_S12.json), nur die uebrigen Enden waehlt der Planer
+if os.environ.get("RP_LUGFEST"):
+    FEST = {k_: v_ for k_, v_ in json.load(open(os.environ["RP_LUGFEST"], encoding="utf-8")).items() if not k_.startswith("_")}
+    for (n_, k_), r_ in list(dump.items()):
+        f_ = FEST.get(f"{n_}:{k_}")
+        if f_ is None: continue
+        c_ = [c for c in r_["cands"] if float(np.dot(c["u"], f_[:3])) > 0.98]
+        if c_: dump[(n_, k_)] = dict(r_, cands=c_)
+        else: fest_nicht.append(f"{n_}:{k_}")
 L = {k: float(np.linalg.norm(np.array(v["von"]["punkt"]) - np.array(v["nach"]["punkt"]))) for k, v in R.term.items()}
 folge = sorted(R.term, key=lambda k: -L[k] if reih == "laengste" else L[k])
-res = dict(reihenfolge=folge, variante=reih, voxel_mm=R.vox, kabel={}); ldir = {}; T0 = time.time()
+res = dict(reihenfolge=folge, variante=reih, voxel_mm=R.vox, kabel={}, lugfest=sorted(FEST), lugfest_nicht_moeglich=fest_nicht); ldir = {}; T0 = time.time()
 for k in folge:
     t0 = time.time(); t = R.term[k]; D = t["D"]; Rr = P.FAK * D; S0 = P.luftfeld(R, k, D, []); xs = np.arange(2 * D, D + Rr + 0.1, 1.0)
     xs_len = np.arange(2 * D, D + min(P.STUFEN_R) * D + 0.1, 1.0)               # VER-011: Freiheit der Achse bis zur mildesten Stufe (kleinster Radius); Rangfolge weiter nach 5 x D
@@ -43,13 +52,16 @@ for k in folge:
         lst.sort(key=lambda x: (not x[0], x[1], x[2], x[3])); rank[e] = lst
     ok = None; tries = 0; combos = sorted([(i + j, i, j) for i in range(len(rank["von"])) for j in range(len(rank["nach"]))]); stufen_vers = []
     paare = [(rank["von"][i], rank["nach"][j]) for _, i, j in combos if rank["von"][i][0] and rank["nach"][j][0]][:MAXTRY]
+    zs_ = [z_ for z_ in P.vorgabe_hoehen(k, P.HOEHE_MAX(R)) if z_ + D / 2 + 1.0 <= P.HOEHE_MAX(R)][:int(os.environ.get("RP_MAXZ", "9"))]      # nur Zweige mit Vorgabe
     for g_, f_ in P.stufen():                                            # VER-011: Stufe aussen, Paarungen innen; die erste Stufe mit gültigem Weg gilt
         letzter = None
         for a, b in paare:
             tries += 1
             t["von"]["punkt"], t["nach"]["punkt"] = a[4]["ende"], b[4]["ende"]
             d0, d1 = np.array(a[4]["u"]), np.array(b[4]["u"])
-            r_, S = P.plane_kabel(R, k, None, rand_liste=[0, 4], max_it=4, d0=d0, d1=d1, fak=f_, ger=g_); letzter = r_
+            for ze_ in zs_ or [None]:                                    # Wegvorgabe (V-008..V-010): erst die Hoehe der Skizze, dann die naechsten freien Hoehen (planer.vorgabe_hoehen)
+                r_, S = P.plane_kabel(R, k, None, rand_liste=[0, 4], max_it=4, d0=d0, d1=d1, fak=f_, ger=g_, ze=ze_); letzter = r_
+                if r_["ok"] or r_.get("grund") == "Anschluss blockiert": break
             if r_["ok"]: ok = (r_, a, b); break
         stufen_vers.append(dict(gerade_fak=g_, R_fak=f_, ok=ok is not None, grund=((letzter or {}).get("grund") or "keine Paarung mit freier Hülsenachse") if ok is None else None, paarungen=len(paare)))
         print(f"  Zweig {k} Stufe gerade {g_} x D, R {f_} x D:", "OK" if ok else stufen_vers[-1]["grund"], f"{time.time() - t0:.0f} s", flush=True)

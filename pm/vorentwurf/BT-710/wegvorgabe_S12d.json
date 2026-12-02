@@ -1,0 +1,13 @@
+{
+ "_hinweis": "KI-generiert (Claude Sonnet 5.5, 2026-12-02), Entwurf. Wegvorgabe des Autors fuer den Routenplaner S12d. Quelle: VORGABEN.md V-008, V-009, V-010 (Skizzen 2026-12-02_10-15-26 Draufsicht, _10-16-00 Seitenansicht). Kein Auslegungswert der Akten; die Hoehe ist die Vorgabe aus der Seitenansicht (V-009: 'z ca. 190 bis 205, Deckel innen ca. 240').",
+ "z_ebene_mm": 200.0,
+ "z_ersatzhoehen_schritt_mm": 5.0,
+ "korridor_radius_faktor_R": 0.6,
+ "korridor_radius_plus_D_faktor": 1.0,
+ "deckel_luft_mm_ueber": "D/2 + 1 (ERWARTUNG_VER-011 §1) wird vom Raster erzwungen",
+ "zweige": {
+  "5": {"quelle": "V-008/V-009, Skizze 10-15-26 (Medianlinie der Strichzuege in x-Bins von 40 mm, Spalte y_50)", "spur_xy": [[1600, 613], [1700, 603], [1800, 608], [1880, 610]]},
+  "6": {"quelle": "V-010 (wie Zweig 5, Annahme Opus)", "spur_xy": []},
+  "2": {"quelle": "V-010 (Annahme Opus: oben ueber die Geraete)", "spur_xy": []}
+ }
+}

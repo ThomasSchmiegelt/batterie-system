@@ -13,6 +13,34 @@ AG = json.load(open("/home/cae/hermes/batterie/cad/baukasten/annahmen_g5.json"))
 FAK = AG["A_g7_kabel_biegefaktor"]["wert"]; GER = AG["A_g7_kabel_gerade_nach_huelse"]["wert"][0]
 STUFEN_R = AG["A_g7_kabel_biegefaktor_stufen"]["wert"]; STUFEN_G = AG["A_g7_kabel_biegefaktor_stufen"]["gerade_stufen"]   # VER-011 (V-005): Verfahrensparameter, Stufen je Zweig der Reihe nach
 
+import os
+_VF = os.environ.get("RP_WEGVORGABE")
+VORG = json.load(open(_VF, encoding="utf-8")) if _VF and os.path.exists(_VF) else {}      # VER-011 Lauf 2 (V-008..V-010): Wegvorgabe senkrecht - waagerecht in der Kabelebene - senkrecht, je Zweig
+
+def vorgabe_hoehen(k, zmax):
+    """Kabelebenen nach Vorgabe: z_ebene, dann naechste freie Hoehen in Schritten (abwechselnd darueber/darunter), nur bis zmax (Deckelluft). Leer = Zweig ohne Vorgabe."""
+    if not VORG or str(k) not in VORG.get("zweige", {}): return []
+    z0, dz = VORG["z_ebene_mm"], VORG["z_ersatzhoehen_schritt_mm"]; out = [z0]
+    for i in range(1, 25):
+        for z in (z0 + i * dz, z0 - i * dz):
+            if 60.0 < z <= zmax: out.append(z)
+    return out
+
+def korridor_maske(R, pts, rad):
+    """Roehre (Radius rad mm) um den Streckenzug pts (mm) im Raster; True = erlaubt."""
+    m = np.zeros(R.shape, bool); P = [np.asarray(q, float) for q in pts]
+    for p0, p1 in zip(P, P[1:]):
+        lo, hi = np.minimum(p0, p1) - rad - R.vox, np.maximum(p0, p1) + rad + R.vox
+        a_, b_ = np.maximum(np.floor(R.idx(lo)).astype(int), 0), np.minimum(np.ceil(R.idx(hi)).astype(int) + 1, R.shape)
+        gx, gy, gz = np.meshgrid(*[np.arange(a_[i], b_[i]) for i in range(3)], indexing="ij"); Q = np.stack([gx, gy, gz], -1) * R.vox + R.o
+        ab = p1 - p0; L2 = float(ab @ ab) or 1.0; s_ = np.clip(((Q - p0) @ ab) / L2, 0, 1); dd = np.linalg.norm(Q - (p0 + s_[..., None] * ab), axis=-1)
+        sl = (slice(a_[0], b_[0]), slice(a_[1], b_[1]), slice(a_[2], b_[2])); m[sl] |= dd <= rad
+    return m
+
+def korridor_punkte(k, p0, a, b, p1, ze):
+    sp = [[x, y, ze] for x, y in VORG["zweige"][str(k)].get("spur_xy", [])]
+    return [p0, a, np.array([a[0], a[1], ze])] + [np.array(q, float) for q in sp] + [np.array([b[0], b[1], ze]), b, p1]
+
 def stufen():
     """Stufenfolge (gerade_fak, R_fak): erst der Radius bei vollem geraden Stück, dann das gerade Stück verkürzt (Auftrag VER-011)."""
     return [(g, f) for g in STUFEN_G for f in STUFEN_R]
@@ -166,12 +194,13 @@ def gerade_ok(R, k, D, p0, d0, p1, d1, ger=None):
     n = int(np.linalg.norm(p1 - p0)); Z = np.array([R.idx(p0 + (p1 - p0) * f) for f in np.linspace(0, 1, n * 2 + 2)])
     return float(ndi.map_coordinates(S, Z.T, order=1, mode="nearest").min()) >= -0.5 * R.vox, S
 
-def plane_kabel(R, k, Rad, rand_liste=RANDER, log=print, d0=None, d1=None, max_it=8, fak=None, ger=None):
+def plane_kabel(R, k, Rad, rand_liste=RANDER, log=print, d0=None, d1=None, max_it=8, fak=None, ger=None, ze=None):
     fak = FAK if fak is None else fak; ger = GER if ger is None else ger     # VER-011: Stufe (Radiusfaktor, gerades Stück) von aussen
     t = R.term[k]; D = t["D"]; Rr = fak * D; stf = dict(stufe_R_fak=fak, stufe_gerade_fak=ger)
     p0, p1 = np.array(t["von"]["punkt"]), np.array(t["nach"]["punkt"])
     d0 = np.array(t["von"]["richtung_innen"]) if d0 is None else d0; d1 = np.array(t["nach"]["richtung_innen"]) if d1 is None else d1
-    ok_g, Sg = gerade_ok(R, k, D, p0, d0, p1, d1, ger)
+    ok_g, Sg = (False, None) if ze is not None else gerade_ok(R, k, D, p0, d0, p1, d1, ger)        # mit Wegvorgabe keine Direktverbindung
+    if ze is not None: stf["kabelebene_z_mm"] = ze
     if not ok_g:                                                   # Vorprüfung Anschluss: Hülsenachse 2D .. D+R muss frei sein (Stummel + Tangente)
         S0 = luftfeld(R, k, D, [((p0, p0 + d0 * 2 * D), 1.0 * D), ((p1, p1 + d1 * 2 * D), 1.0 * D)])
         xs = np.arange(2 * D, D + Rr + 0.1, 1.0)
@@ -184,6 +213,8 @@ def plane_kabel(R, k, Rad, rand_liste=RANDER, log=print, d0=None, d1=None, max_i
     for it in range(max_it):
         a, b = p0 + d0 * Ls, p1 + d1 * Le
         S = luftfeld(R, k, D, [((p0, p0 + d0 * 2 * D), 1.0 * D), ((p1, p1 + d1 * 2 * D), 1.0 * D), ((a, a), 1.0 * D), ((b, b), 1.0 * D)], [(a, d0, p0), (b, d1, p1)], Rr)
+        if ze is not None:                                          # Wegvorgabe: nur die Roehre um senkrecht - waagerecht - senkrecht ist erlaubt
+            kp = korridor_punkte(k, p0, a, b, p1, ze); S = np.where(korridor_maske(R, kp, VORG["korridor_radius_faktor_R"] * Rr + VORG["korridor_radius_plus_D_faktor"] * D), S, np.float32(-1.0))
         ergebnis = None
         for m in rand_liste:
             st = {}; t0 = time.time()
@@ -230,12 +261,21 @@ def melde_centerline(R, k, poly, D, Rr):
     R.platziert.append((k, D, R.edt(m)))
 
 
+def HOEHE_MAX(R):
+    """Innenhoehe des Gehaeuses (Deckelunterseite) aus RP_INNEN-Datei oder Raster-Oberkante"""
+    pf = os.environ.get("RP_INNEN")
+    return json.load(open(pf))["innen_mm"][5] if pf and os.path.exists(pf) else R.o[2] + (R.shape[2] - 1) * R.vox
+
 def plane_stufen(R, k, log=print, **kw):
     """VER-011 (V-005): je Zweig die Stufen der Reihe nach (stufen()), die erste Stufe mit gültigem Weg gilt. Ohne Weg: Ergebnis der letzten Stufe, grund der letzten Stufe, Liste aller Stufen in stufen_versuche."""
     vers = []; r = S = None
     for g, f in stufen():
-        r, S = plane_kabel(R, k, None, fak=f, ger=g, **kw)
-        vers.append(dict(gerade_fak=g, R_fak=f, ok=r["ok"], grund=r.get("grund")))
+        zs = vorgabe_hoehen(k, R.o[2] + (R.shape[2] - 1) * R.vox) if VORG else []
+        zs = [z for z in zs if z + R.term[k]["D"] / 2 + 1.0 <= HOEHE_MAX(R)] if zs else []
+        for ze in (zs or [None]):                                    # Wegvorgabe: erst die Hoehe der Skizze, dann die naechste freie Hoehe
+            r, S = plane_kabel(R, k, None, fak=f, ger=g, ze=ze, **kw)
+            if r["ok"] or r.get("grund") == "Anschluss blockiert": break
+        vers.append(dict(gerade_fak=g, R_fak=f, ok=r["ok"], grund=r.get("grund"), kabelebene_z_mm=r.get("kabelebene_z_mm")))
         if r["ok"]: break
     r["stufen_versuche"] = vers
     return r, S

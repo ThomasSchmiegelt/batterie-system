@@ -1,0 +1,3129 @@
+{
+ "hinweis": "KI-generiert (Claude Sonnet 5.5, 2026-12-02), Entwurf. Fehlerliste BT-710 Stand S12c (VER-011, V-005: Schwere neu gewichtet, schwere_vorher). Erzeugt von cad/teilmontage/fehlerliste_c.py; Stand S12b gesichert in pm/regeln/BT-710_fehler_S12b.json.",
+ "stand": "S12c",
+ "fehler": [
+  {
+   "id": "F-S12-001",
+   "tor": "P1/VER-009",
+   "ort_mm": [
+    1737.5,
+    581.2,
+    141.0
+   ],
+   "teile": [
+    "HV_Zweig_1",
+    "Pyrosicherung.b",
+    "Vorladeschuetz.a"
+   ],
+   "grund": "Zweig OFFEN, kein Routenplaner-Weg: Routenplaner: kein Weg (keine gültige verrundete Bahn); Höhendefizit 0.0 mm, Gründe {'box:x1': 30, 'box:x1,zw': 12, 'box:x1,y0': 51, 'box:x1,y0,zw': 18}, 111 Versuche",
+   "schwere": "B",
+   "vorschlag": "Anschlusslage ändern (Hülsen nicht gegeneinander richten, Abgriffbolzen weiter vom Partner) oder Biegeradius/gerades Stück beim Autor klären; dann Routenplaner (lugwahl.py) neu",
+   "quelle": "ausgabe_mess/s12/lauf_LFP.log, rp2/lauf_*.log",
+   "status": "behoben S12b"
+  },
+  {
+   "id": "F-S12-002",
+   "tor": "P1/VER-009",
+   "ort_mm": [
+    1884.9,
+    632.0,
+    147.0
+   ],
+   "teile": [
+    "HV_Zweig_2",
+    "Vorladeschuetz.b",
+    "Vorladewiderstand.a"
+   ],
+   "grund": "Zweig OFFEN, kein Routenplaner-Weg: Routenplaner: kein Weg (Anschluss blockiert); Höhendefizit 0.0 mm, Gründe {'geraet:Schmelzsicherung': 8, 'box:zw': 8}, 16 Versuche",
+   "schwere": "B",
+   "vorschlag": "Anschlusslage ändern (Hülsen nicht gegeneinander richten, Abgriffbolzen weiter vom Partner) oder Biegeradius/gerades Stück beim Autor klären; dann Routenplaner (lugwahl.py) neu",
+   "quelle": "ausgabe_mess/s12/lauf_LFP.log, rp2/lauf_*.log",
+   "status": "behoben S12b"
+  },
+  {
+   "id": "F-S12-003",
+   "tor": "P1/VER-009",
+   "ort_mm": [
+    1734.5,
+    642.2,
+    129.7
+   ],
+   "teile": [
+    "HV_Zweig_3",
+    "Vorladewiderstand.b",
+    "Abgriff_plus"
+   ],
+   "grund": "Zweig OFFEN, kein Routenplaner-Weg: Routenplaner-Weg: Kabelschuh-Lage (Hülsenende/Richtung) passt nicht zum Anschluss des Planers; Höhendefizit 0.0 mm, Gründe {}, 0 Versuche (Direktlinie)",
+   "schwere": "B",
+   "vorschlag": "Anschlusslage ändern (Hülsen nicht gegeneinander richten, Abgriffbolzen weiter vom Partner) oder Biegeradius/gerades Stück beim Autor klären; dann Routenplaner (lugwahl.py) neu",
+   "quelle": "ausgabe_mess/s12/lauf_LFP.log, rp2/lauf_*.log",
+   "status": "behoben S12b"
+  },
+  {
+   "id": "F-S12-004",
+   "tor": "P1/VER-009",
+   "ort_mm": [
+    1620.8,
+    659.2,
+    178.0
+   ],
+   "teile": [
+    "HV_Zweig_4",
+    "Abgriff_plus",
+    "Schmelzsicherung.a"
+   ],
+   "grund": "Zweig OFFEN, kein Routenplaner-Weg: Routenplaner: kein Weg (Anschluss blockiert); Höhendefizit 0.0 mm, Gründe {'geraet:Pyrosicherung': 138, 'box:zf': 42}, 180 Versuche",
+   "schwere": "B",
+   "vorschlag": "Anschlusslage ändern (Hülsen nicht gegeneinander richten, Abgriffbolzen weiter vom Partner) oder Biegeradius/gerades Stück beim Autor klären; dann Routenplaner (lugwahl.py) neu",
+   "quelle": "ausgabe_mess/s12/lauf_LFP.log, rp2/lauf_*.log",
+   "status": "behoben S12b"
+  },
+  {
+   "id": "F-S12-005",
+   "tor": "P1/VER-009",
+   "ort_mm": [
+    1912.5,
+    680.8,
+    139.0
+   ],
+   "teile": [
+    "HV_Zweig_5",
+    "Schmelzsicherung.b",
+    "HV40.plus"
+   ],
+   "grund": "Zweig OFFEN, kein Routenplaner-Weg: Routenplaner: kein Weg (Anschluss blockiert); Höhendefizit 0.0 mm, Gründe {'box:y0': 43, 'box:y0,zf': 57, 'box:y0,zw,zf': 24, 'box:y0,zw': 12}, 136 Versuche",
+   "schwere": "B",
+   "vorschlag": "Anschlusslage ändern (Hülsen nicht gegeneinander richten, Abgriffbolzen weiter vom Partner) oder Biegeradius/gerades Stück beim Autor klären; dann Routenplaner (lugwahl.py) neu",
+   "quelle": "ausgabe_mess/s12/lauf_LFP.log, rp2/lauf_*.log",
+   "status": "behoben S12b"
+  },
+  {
+   "id": "F-S12-006",
+   "tor": "P1/VER-009",
+   "ort_mm": [
+    1627.2,
+    694.2,
+    178.0
+   ],
+   "teile": [
+    "HV_Zweig_6",
+    "Abgriff_minus",
+    "HV40.minus"
+   ],
+   "grund": "Zweig OFFEN, kein Routenplaner-Weg: Routenplaner: kein Weg (Anschluss blockiert); Höhendefizit 0.0 mm, Gründe {}, 0 Versuche (Direktlinie)",
+   "schwere": "B",
+   "vorschlag": "Anschlusslage ändern (Hülsen nicht gegeneinander richten, Abgriffbolzen weiter vom Partner) oder Biegeradius/gerades Stück beim Autor klären; dann Routenplaner (lugwahl.py) neu",
+   "quelle": "ausgabe_mess/s12/lauf_LFP.log, rp2/lauf_*.log",
+   "status": "behoben S12b"
+  },
+  {
+   "id": "F-S12-007",
+   "tor": "P1/VER-009",
+   "ort_mm": [
+    1661.8,
+    659.2,
+    182.3
+   ],
+   "teile": [
+    "HV_Zweig_3",
+    "Vorladewiderstand.b",
+    "Abgriff_plus"
+   ],
+   "grund": "Nicht erfüllbar wegen Regel R = 5xD (30 mm) und gerades Stück 1xD: Hülsenenden 35 mm auseinander bei 52 mm Höhenunterschied, beide Hülsen zeigen gegeneinander (rp2/wege_laengste.json: 8 Paarungen ohne Weg)",
+   "schwere": "B",
+   "vorschlag": "Rückfrage Autor: Abgriff_plus weiter weg (Partnerabstand 100 mm gilt zwischen Bolzen, nicht zwischen Hülsenenden) oder Kabelschuh-Richtung vom Partner weg",
+   "quelle": "ausgabe_mess/s12/rp2/lauf_laengste.log",
+   "status": "behoben S12b"
+  },
+  {
+   "id": "F-S12-008",
+   "tor": "P1",
+   "ort_mm": [
+    1566.7,
+    621.6,
+    194.8
+   ],
+   "teile": [
+    "Schaltbox_Wanne",
+    "Schrumpfschlauch_HV_Zweig_6_Abgriff_minus__HV40.minus_OFFEN_B_HV40"
+   ],
+   "grund": "Durchdringung 114.9 mm³ (Wanddurchführung/Wanne: vorläufige Lösung, siehe F-S12-WD)",
+   "schwere": "A",
+   "vorschlag": "OFFEN-Zweig neu verlegen bzw. Anschlusslage ändern; Wanddurchführung: Entscheidung Autor",
+   "quelle": "ausgabe_mess/s12/pruefung_LFP.txt, kollort.json",
+   "status": "offen",
+   "stand_S12b": "Durchdringung 114.9 mm³ (Wanddurchführung/Wanne: vorläufige Lösung, siehe F-S12-WD)",
+   "schwere_vorher": "B",
+   "stand_S12c": "107.1 mm³"
+  },
+  {
+   "id": "F-S12-009",
+   "tor": "P1",
+   "ort_mm": [
+    1837.4,
+    662.2,
+    147.5
+   ],
+   "teile": [
+    "HV_Zweig_2_Vorladeschuetz.b__Vorladewiderstand.a_OFFEN",
+    "Schmelzsicherung"
+   ],
+   "grund": "Durchdringung 828.4 mm³",
+   "schwere": "A",
+   "vorschlag": "OFFEN-Zweig neu verlegen bzw. Anschlusslage ändern; Wanddurchführung: Entscheidung Autor",
+   "quelle": "ausgabe_mess/s12/pruefung_LFP.txt, kollort.json",
+   "status": "behoben S12c",
+   "stand_S12b": "Durchdringung 828.4 mm³",
+   "schwere_vorher": "B",
+   "stand_S12c": "nicht mehr in der Kollisionsliste"
+  },
+  {
+   "id": "F-S12-010",
+   "tor": "P1",
+   "ort_mm": [
+    1804.5,
+    663.7,
+    139.7
+   ],
+   "teile": [
+    "HV_Zweig_2_Vorladeschuetz.b__Vorladewiderstand.a_OFFEN",
+    "Kabelschuh_HV_Zweig_4_Abgriff_plus__Schmelzsicherung.a_OFFEN_B_Schmelzsicherung"
+   ],
+   "grund": "Durchdringung 16.3 mm³",
+   "schwere": "A",
+   "vorschlag": "OFFEN-Zweig neu verlegen bzw. Anschlusslage ändern; Wanddurchführung: Entscheidung Autor",
+   "quelle": "ausgabe_mess/s12/pruefung_LFP.txt, kollort.json",
+   "status": "offen",
+   "stand_S12b": "Durchdringung 16.3 mm³",
+   "schwere_vorher": "B",
+   "stand_S12c": "21.4 mm³"
+  },
+  {
+   "id": "F-S12-011",
+   "tor": "P1",
+   "ort_mm": [
+    1665.6,
+    659.5,
+    176.5
+   ],
+   "teile": [
+    "HV_Zweig_3_Vorladewiderstand.b__Abgriff_plus_OFFEN",
+    "Schiene_Hauptschuetz_plus.b__HV250.plus"
+   ],
+   "grund": "Durchdringung 101.7 mm³",
+   "schwere": "A",
+   "vorschlag": "OFFEN-Zweig neu verlegen bzw. Anschlusslage ändern; Wanddurchführung: Entscheidung Autor",
+   "quelle": "ausgabe_mess/s12/pruefung_LFP.txt, kollort.json",
+   "status": "behoben S12b",
+   "schwere_vorher": "B"
+  },
+  {
+   "id": "F-S12-012",
+   "tor": "P1",
+   "ort_mm": [
+    1697.0,
+    661.7,
+    131.7
+   ],
+   "teile": [
+    "HV_Zweig_3_Vorladewiderstand.b__Abgriff_plus_OFFEN",
+    "Kabelschuh_HV_Zweig_3_Vorladewiderstand.b__Abgriff_plus_OFFEN_A_Vorladewiderstand"
+   ],
+   "grund": "Durchdringung 25.3 mm³",
+   "schwere": "A",
+   "vorschlag": "OFFEN-Zweig neu verlegen bzw. Anschlusslage ändern; Wanddurchführung: Entscheidung Autor",
+   "quelle": "ausgabe_mess/s12/pruefung_LFP.txt, kollort.json",
+   "status": "behoben S12b",
+   "schwere_vorher": "B"
+  },
+  {
+   "id": "F-S12-013",
+   "tor": "P1",
+   "ort_mm": [
+    1661.3,
+    659.3,
+    180.4
+   ],
+   "teile": [
+    "HV_Zweig_3_Vorladewiderstand.b__Abgriff_plus_OFFEN",
+    "Kabelschuh_HV_Zweig_3_Vorladewiderstand.b__Abgriff_plus_OFFEN_B_Abgriff_plus"
+   ],
+   "grund": "Durchdringung 25.3 mm³",
+   "schwere": "A",
+   "vorschlag": "OFFEN-Zweig neu verlegen bzw. Anschlusslage ändern; Wanddurchführung: Entscheidung Autor",
+   "quelle": "ausgabe_mess/s12/pruefung_LFP.txt, kollort.json",
+   "status": "behoben S12b",
+   "schwere_vorher": "B"
+  },
+  {
+   "id": "F-S12-014",
+   "tor": "P1",
+   "ort_mm": [
+    1664.4,
+    659.4,
+    178.3
+   ],
+   "teile": [
+    "HV_Zweig_3_Vorladewiderstand.b__Abgriff_plus_OFFEN",
+    "Schrumpfschlauch_Hauptschuetz_plus.b__HV250.plus"
+   ],
+   "grund": "Durchdringung 17.0 mm³",
+   "schwere": "A",
+   "vorschlag": "OFFEN-Zweig neu verlegen bzw. Anschlusslage ändern; Wanddurchführung: Entscheidung Autor",
+   "quelle": "ausgabe_mess/s12/pruefung_LFP.txt, kollort.json",
+   "status": "behoben S12b",
+   "schwere_vorher": "B"
+  },
+  {
+   "id": "F-S12-015",
+   "tor": "P1",
+   "ort_mm": [
+    1698.1,
+    571.0,
+    171.5
+   ],
+   "teile": [
+    "HV_Zweig_4_Abgriff_plus__Schmelzsicherung.a_OFFEN",
+    "Schiene_Pyrosicherung.b__Hauptschuetz_plus.a"
+   ],
+   "grund": "Durchdringung 311.8 mm³",
+   "schwere": "A",
+   "vorschlag": "OFFEN-Zweig neu verlegen bzw. Anschlusslage ändern; Wanddurchführung: Entscheidung Autor",
+   "quelle": "ausgabe_mess/s12/pruefung_LFP.txt, kollort.json",
+   "status": "behoben S12c",
+   "stand_S12b": "Durchdringung 311.8 mm³",
+   "schwere_vorher": "B",
+   "stand_S12c": "nicht mehr in der Kollisionsliste"
+  },
+  {
+   "id": "F-S12-016",
+   "tor": "P1",
+   "ort_mm": [
+    1774.3,
+    580.1,
+    155.0
+   ],
+   "teile": [
+    "HV_Zweig_4_Abgriff_plus__Schmelzsicherung.a_OFFEN",
+    "Pyrosicherung"
+   ],
+   "grund": "Durchdringung 2484.4 mm³",
+   "schwere": "A",
+   "vorschlag": "OFFEN-Zweig neu verlegen bzw. Anschlusslage ändern; Wanddurchführung: Entscheidung Autor",
+   "quelle": "ausgabe_mess/s12/pruefung_LFP.txt, kollort.json",
+   "status": "behoben S12c",
+   "stand_S12b": "Durchdringung 2484.4 mm³",
+   "schwere_vorher": "B",
+   "stand_S12c": "nicht mehr in der Kollisionsliste"
+  },
+  {
+   "id": "F-S12-017",
+   "tor": "P1",
+   "ort_mm": [
+    1563.5,
+    529.9,
+    137.4
+   ],
+   "teile": [
+    "HV_Zweig_5_Schmelzsicherung.b__HV40.plus_OFFEN",
+    "Wanddurchfuehrung_0_2"
+   ],
+   "grund": "Durchdringung 191.5 mm³ (Wanddurchführung/Wanne: vorläufige Lösung, siehe F-S12-WD)",
+   "schwere": "A",
+   "vorschlag": "OFFEN-Zweig neu verlegen bzw. Anschlusslage ändern; Wanddurchführung: Entscheidung Autor",
+   "quelle": "ausgabe_mess/s12/pruefung_LFP.txt, kollort.json",
+   "status": "behoben S12c",
+   "stand_S12b": "Durchdringung 150.8 mm³ (Wanddurchführung/Wanne: vorläufige Lösung, siehe F-S12-WD)",
+   "schwere_vorher": "B",
+   "stand_S12c": "nicht mehr in der Kollisionsliste"
+  },
+  {
+   "id": "F-S12-018",
+   "tor": "P1",
+   "ort_mm": [
+    1572.7,
+    541.3,
+    168.4
+   ],
+   "teile": [
+    "HV_Zweig_5_Schmelzsicherung.b__HV40.plus_OFFEN",
+    "Wanddurchfuehrung_2_0"
+   ],
+   "grund": "Durchdringung 78.0 mm³ (Wanddurchführung/Wanne: vorläufige Lösung, siehe F-S12-WD)",
+   "schwere": "A",
+   "vorschlag": "OFFEN-Zweig neu verlegen bzw. Anschlusslage ändern; Wanddurchführung: Entscheidung Autor",
+   "quelle": "ausgabe_mess/s12/pruefung_LFP.txt, kollort.json",
+   "status": "offen",
+   "stand_S12b": "Durchdringung 246.6 mm³ (Wanddurchführung/Wanne: vorläufige Lösung, siehe F-S12-WD)",
+   "schwere_vorher": "B",
+   "stand_S12c": "269.7 mm³"
+  },
+  {
+   "id": "F-S12-019",
+   "tor": "P1",
+   "ort_mm": [
+    1585.0,
+    659.0,
+    177.6
+   ],
+   "teile": [
+    "HV_Zweig_6_Abgriff_minus__HV40.minus_OFFEN",
+    "Schiene_Hauptschuetz_plus.b__HV250.plus"
+   ],
+   "grund": "Durchdringung 139.6 mm³",
+   "schwere": "A",
+   "vorschlag": "OFFEN-Zweig neu verlegen bzw. Anschlusslage ändern; Wanddurchführung: Entscheidung Autor",
+   "quelle": "ausgabe_mess/s12/pruefung_LFP.txt, kollort.json",
+   "status": "offen",
+   "stand_S12b": "Durchdringung 139.6 mm³",
+   "stand_S12c": "45.7 mm³"
+  },
+  {
+   "id": "F-S12-020",
+   "tor": "P1",
+   "ort_mm": [
+    1602.0,
+    688.6,
+    178.0
+   ],
+   "teile": [
+    "HV_Zweig_6_Abgriff_minus__HV40.minus_OFFEN",
+    "Schiene_Hauptschuetz_minus.b__HV250.minus"
+   ],
+   "grund": "Durchdringung 6.3 mm³",
+   "schwere": "A",
+   "vorschlag": "OFFEN-Zweig neu verlegen bzw. Anschlusslage ändern; Wanddurchführung: Entscheidung Autor",
+   "quelle": "ausgabe_mess/s12/pruefung_LFP.txt, kollort.json",
+   "status": "behoben S12c",
+   "stand_S12b": "Durchdringung 6.3 mm³",
+   "schwere_vorher": "B",
+   "stand_S12c": "nicht mehr in der Kollisionsliste"
+  },
+  {
+   "id": "F-S12-021",
+   "tor": "P1",
+   "ort_mm": [
+    1581.8,
+    653.4,
+    180.6
+   ],
+   "teile": [
+    "HV_Zweig_6_Abgriff_minus__HV40.minus_OFFEN",
+    "Wanddurchfuehrung_0_0"
+   ],
+   "grund": "Durchdringung 589.7 mm³ (Wanddurchführung/Wanne: vorläufige Lösung, siehe F-S12-WD)",
+   "schwere": "A",
+   "vorschlag": "OFFEN-Zweig neu verlegen bzw. Anschlusslage ändern; Wanddurchführung: Entscheidung Autor",
+   "quelle": "ausgabe_mess/s12/pruefung_LFP.txt, kollort.json",
+   "status": "offen",
+   "stand_S12b": "Durchdringung 589.7 mm³ (Wanddurchführung/Wanne: vorläufige Lösung, siehe F-S12-WD)",
+   "schwere_vorher": "B",
+   "stand_S12c": "348.7 mm³"
+  },
+  {
+   "id": "F-S12-022",
+   "tor": "P1",
+   "ort_mm": [
+    1574.4,
+    640.5,
+    180.1
+   ],
+   "teile": [
+    "HV_Zweig_6_Abgriff_minus__HV40.minus_OFFEN",
+    "Wanddurchfuehrung_0_3"
+   ],
+   "grund": "Durchdringung 174.1 mm³ (Wanddurchführung/Wanne: vorläufige Lösung, siehe F-S12-WD)",
+   "schwere": "A",
+   "vorschlag": "OFFEN-Zweig neu verlegen bzw. Anschlusslage ändern; Wanddurchführung: Entscheidung Autor",
+   "quelle": "ausgabe_mess/s12/pruefung_LFP.txt, kollort.json",
+   "status": "behoben S12c",
+   "stand_S12b": "Durchdringung 174.1 mm³ (Wanddurchführung/Wanne: vorläufige Lösung, siehe F-S12-WD)",
+   "schwere_vorher": "B",
+   "stand_S12c": "nicht mehr in der Kollisionsliste"
+  },
+  {
+   "id": "F-S12-023",
+   "tor": "P1",
+   "ort_mm": [
+    1623.0,
+    724.9,
+    183.0
+   ],
+   "teile": [
+    "HV_Zweig_6_Abgriff_minus__HV40.minus_OFFEN",
+    "Kabelschuh_HV_Zweig_6_Abgriff_minus__HV40.minus_OFFEN_A_Abgriff_minus"
+   ],
+   "grund": "Durchdringung 433.8 mm³",
+   "schwere": "A",
+   "vorschlag": "OFFEN-Zweig neu verlegen bzw. Anschlusslage ändern; Wanddurchführung: Entscheidung Autor",
+   "quelle": "ausgabe_mess/s12/pruefung_LFP.txt, kollort.json",
+   "status": "offen",
+   "stand_S12b": "Durchdringung 433.8 mm³",
+   "schwere_vorher": "B",
+   "stand_S12c": "78.7 mm³"
+  },
+  {
+   "id": "F-S12-024",
+   "tor": "P1",
+   "ort_mm": [
+    1564.7,
+    623.7,
+    177.6
+   ],
+   "teile": [
+    "HV_Zweig_6_Abgriff_minus__HV40.minus_OFFEN",
+    "Kabelschuh_HV_Zweig_6_Abgriff_minus__HV40.minus_OFFEN_B_HV40"
+   ],
+   "grund": "Durchdringung 111.0 mm³",
+   "schwere": "A",
+   "vorschlag": "OFFEN-Zweig neu verlegen bzw. Anschlusslage ändern; Wanddurchführung: Entscheidung Autor",
+   "quelle": "ausgabe_mess/s12/pruefung_LFP.txt, kollort.json",
+   "status": "offen",
+   "stand_S12b": "Durchdringung 111.0 mm³",
+   "schwere_vorher": "B",
+   "stand_S12c": "108.7 mm³"
+  },
+  {
+   "id": "F-S12-025",
+   "tor": "P1",
+   "ort_mm": [
+    1590.8,
+    668.0,
+    177.9
+   ],
+   "teile": [
+    "HV_Zweig_6_Abgriff_minus__HV40.minus_OFFEN",
+    "Schrumpfschlauch_Hauptschuetz_plus.b__HV250.plus"
+   ],
+   "grund": "Durchdringung 16.5 mm³",
+   "schwere": "A",
+   "vorschlag": "OFFEN-Zweig neu verlegen bzw. Anschlusslage ändern; Wanddurchführung: Entscheidung Autor",
+   "quelle": "ausgabe_mess/s12/pruefung_LFP.txt, kollort.json",
+   "status": "behoben S12c",
+   "stand_S12b": "Durchdringung 16.5 mm³",
+   "schwere_vorher": "B",
+   "stand_S12c": "nicht mehr in der Kollisionsliste"
+  },
+  {
+   "id": "F-S12-026",
+   "tor": "P1",
+   "ort_mm": [
+    1605.0,
+    693.8,
+    178.5
+   ],
+   "teile": [
+    "HV_Zweig_6_Abgriff_minus__HV40.minus_OFFEN",
+    "Schrumpfschlauch_Hauptschuetz_minus.b__HV250.minus"
+   ],
+   "grund": "Durchdringung 37.5 mm³",
+   "schwere": "A",
+   "vorschlag": "OFFEN-Zweig neu verlegen bzw. Anschlusslage ändern; Wanddurchführung: Entscheidung Autor",
+   "quelle": "ausgabe_mess/s12/pruefung_LFP.txt, kollort.json",
+   "status": "behoben S12c",
+   "stand_S12b": "Durchdringung 37.5 mm³",
+   "schwere_vorher": "B",
+   "stand_S12c": "nicht mehr in der Kollisionsliste"
+  },
+  {
+   "id": "F-S12-027",
+   "tor": "P1",
+   "ort_mm": [
+    1656.6,
+    659.2,
+    178.0
+   ],
+   "teile": [
+    "Schiene_Hauptschuetz_plus.b__HV250.plus",
+    "Schrumpfschlauch_HV_Zweig_3_Vorladewiderstand.b__Abgriff_plus_OFFEN_B_Abgriff_plus"
+   ],
+   "grund": "Durchdringung 3.3 mm³",
+   "schwere": "A",
+   "vorschlag": "OFFEN-Zweig neu verlegen bzw. Anschlusslage ändern; Wanddurchführung: Entscheidung Autor",
+   "quelle": "ausgabe_mess/s12/pruefung_LFP.txt, kollort.json",
+   "status": "behoben S12b",
+   "schwere_vorher": "B"
+  },
+  {
+   "id": "F-S12-028",
+   "tor": "P1",
+   "ort_mm": [
+    1627.2,
+    727.2,
+    177.9
+   ],
+   "teile": [
+    "Schiene_Shunt.b__Hauptschuetz_minus.a",
+    "Schrumpfschlauch_HV_Zweig_6_Abgriff_minus__HV40.minus_OFFEN_A_Abgriff_minus"
+   ],
+   "grund": "Durchdringung 3.9 mm³",
+   "schwere": "A",
+   "vorschlag": "OFFEN-Zweig neu verlegen bzw. Anschlusslage ändern; Wanddurchführung: Entscheidung Autor",
+   "quelle": "ausgabe_mess/s12/pruefung_LFP.txt, kollort.json",
+   "status": "behoben S12c",
+   "stand_S12b": "Durchdringung 3.9 mm³",
+   "schwere_vorher": "B",
+   "stand_S12c": "nicht mehr in der Kollisionsliste"
+  },
+  {
+   "id": "F-S12-029",
+   "tor": "P1",
+   "ort_mm": [
+    1620.8,
+    659.2,
+    178.2
+   ],
+   "teile": [
+    "Abgriffbolzen_Abgriff_plus",
+    "Schrumpfschlauch_Hauptschuetz_plus.b__HV250.plus"
+   ],
+   "grund": "Durchdringung 25.1 mm³",
+   "schwere": "A",
+   "vorschlag": "OFFEN-Zweig neu verlegen bzw. Anschlusslage ändern; Wanddurchführung: Entscheidung Autor",
+   "quelle": "ausgabe_mess/s12/pruefung_LFP.txt, kollort.json",
+   "status": "offen",
+   "stand_S12b": "Durchdringung 25.1 mm³",
+   "schwere_vorher": "B",
+   "stand_S12c": "25.1 mm³"
+  },
+  {
+   "id": "F-S12-030",
+   "tor": "P1",
+   "ort_mm": [
+    1627.2,
+    694.2,
+    178.2
+   ],
+   "teile": [
+    "Abgriffbolzen_Abgriff_minus",
+    "Schrumpfschlauch_Hauptschuetz_minus.b__HV250.minus"
+   ],
+   "grund": "Durchdringung 25.1 mm³",
+   "schwere": "A",
+   "vorschlag": "OFFEN-Zweig neu verlegen bzw. Anschlusslage ändern; Wanddurchführung: Entscheidung Autor",
+   "quelle": "ausgabe_mess/s12/pruefung_LFP.txt, kollort.json",
+   "status": "offen",
+   "stand_S12b": "Durchdringung 25.1 mm³",
+   "schwere_vorher": "B",
+   "stand_S12c": "25.1 mm³"
+  },
+  {
+   "id": "F-S12-031",
+   "tor": "P1",
+   "ort_mm": [
+    1577.4,
+    587.6,
+    120.0
+   ],
+   "teile": [
+    "Wanddurchfuehrung_0_2",
+    "Hauptschuetz_plus"
+   ],
+   "grund": "Durchdringung 31.9 mm³ (Wanddurchführung/Wanne: vorläufige Lösung, siehe F-S12-WD)",
+   "schwere": "A",
+   "vorschlag": "OFFEN-Zweig neu verlegen bzw. Anschlusslage ändern; Wanddurchführung: Entscheidung Autor",
+   "quelle": "ausgabe_mess/s12/pruefung_LFP.txt, kollort.json",
+   "status": "behoben S12c",
+   "stand_S12b": "Durchdringung 250.7 mm³ (Wanddurchführung/Wanne: vorläufige Lösung, siehe F-S12-WD)",
+   "schwere_vorher": "B",
+   "stand_S12c": "nicht mehr in der Kollisionsliste"
+  },
+  {
+   "id": "F-S12-032",
+   "tor": "P1",
+   "ort_mm": [
+    1578.2,
+    578.8,
+    117.8
+   ],
+   "teile": [
+    "Wanddurchfuehrung_0_2",
+    "Linsenkopf_132_M5_BT-711"
+   ],
+   "grund": "Durchdringung 31.9 mm³ (Wanddurchführung/Wanne: vorläufige Lösung, siehe F-S12-WD)",
+   "schwere": "A",
+   "vorschlag": "OFFEN-Zweig neu verlegen bzw. Anschlusslage ändern; Wanddurchführung: Entscheidung Autor",
+   "quelle": "ausgabe_mess/s12/pruefung_LFP.txt, kollort.json",
+   "status": "behoben S12c",
+   "stand_S12b": "Durchdringung 76.7 mm³ (Wanddurchführung/Wanne: vorläufige Lösung, siehe F-S12-WD)",
+   "schwere_vorher": "B",
+   "stand_S12c": "nicht mehr in der Kollisionsliste"
+  },
+  {
+   "id": "F-S12-033",
+   "tor": "P1",
+   "ort_mm": [
+    1569.5,
+    559.3,
+    116.3
+   ],
+   "teile": [
+    "Wanddurchfuehrung_0_2",
+    "Deckel"
+   ],
+   "grund": "Durchdringung 1916.6 mm³ (Wanddurchführung/Wanne: vorläufige Lösung, siehe F-S12-WD)",
+   "schwere": "A",
+   "vorschlag": "OFFEN-Zweig neu verlegen bzw. Anschlusslage ändern; Wanddurchführung: Entscheidung Autor",
+   "quelle": "ausgabe_mess/s12/pruefung_LFP.txt, kollort.json",
+   "status": "behoben S12b",
+   "schwere_vorher": "B"
+  },
+  {
+   "id": "F-S12-034",
+   "tor": "P1",
+   "ort_mm": [
+    1563.5,
+    621.6,
+    188.7
+   ],
+   "teile": [
+    "Wanddurchfuehrung_0_3",
+    "Schrumpfschlauch_HV_Zweig_6_Abgriff_minus__HV40.minus_OFFEN_B_HV40"
+   ],
+   "grund": "Durchdringung 190.9 mm³ (Wanddurchführung/Wanne: vorläufige Lösung, siehe F-S12-WD)",
+   "schwere": "A",
+   "vorschlag": "OFFEN-Zweig neu verlegen bzw. Anschlusslage ändern; Wanddurchführung: Entscheidung Autor",
+   "quelle": "ausgabe_mess/s12/pruefung_LFP.txt, kollort.json",
+   "status": "behoben S12c",
+   "stand_S12b": "Durchdringung 190.9 mm³ (Wanddurchführung/Wanne: vorläufige Lösung, siehe F-S12-WD)",
+   "schwere_vorher": "B",
+   "stand_S12c": "nicht mehr in der Kollisionsliste"
+  },
+  {
+   "id": "F-S12-035",
+   "tor": "P1",
+   "ort_mm": [
+    1563.2,
+    548.3,
+    130.0
+   ],
+   "teile": [
+    "Wanddurchfuehrung_2_0",
+    "Schrumpfschlauch_HV_Zweig_5_Schmelzsicherung.b__HV40.plus_OFFEN_B_HV40"
+   ],
+   "grund": "Durchdringung 34.2 mm³ (Wanddurchführung/Wanne: vorläufige Lösung, siehe F-S12-WD)",
+   "schwere": "A",
+   "vorschlag": "OFFEN-Zweig neu verlegen bzw. Anschlusslage ändern; Wanddurchführung: Entscheidung Autor",
+   "quelle": "ausgabe_mess/s12/pruefung_LFP.txt, kollort.json",
+   "status": "offen",
+   "stand_S12b": "Durchdringung 42.2 mm³ (Wanddurchführung/Wanne: vorläufige Lösung, siehe F-S12-WD)",
+   "schwere_vorher": "B",
+   "stand_S12c": "42.2 mm³"
+  },
+  {
+   "id": "F-S12-036",
+   "tor": "P1",
+   "ort_mm": [
+    1637.2,
+    659.2,
+    178.2
+   ],
+   "teile": [
+    "Kabelschuh_HV_Zweig_3_Vorladewiderstand.b__Abgriff_plus_OFFEN_B_Abgriff_plus",
+    "Schrumpfschlauch_Hauptschuetz_plus.b__HV250.plus"
+   ],
+   "grund": "Durchdringung 210.3 mm³",
+   "schwere": "A",
+   "vorschlag": "OFFEN-Zweig neu verlegen bzw. Anschlusslage ändern; Wanddurchführung: Entscheidung Autor",
+   "quelle": "ausgabe_mess/s12/pruefung_LFP.txt, kollort.json",
+   "status": "behoben S12b",
+   "schwere_vorher": "B"
+  },
+  {
+   "id": "F-S12-037",
+   "tor": "P1",
+   "ort_mm": [
+    1804.5,
+    664.0,
+    139.7
+   ],
+   "teile": [
+    "Kabelschuh_HV_Zweig_4_Abgriff_plus__Schmelzsicherung.a_OFFEN_B_Schmelzsicherung",
+    "Schrumpfschlauch_HV_Zweig_2_Vorladeschuetz.b__Vorladewiderstand.a_OFFEN_B_Vorladewiderstand"
+   ],
+   "grund": "Durchdringung 8.1 mm³",
+   "schwere": "A",
+   "vorschlag": "OFFEN-Zweig neu verlegen bzw. Anschlusslage ändern; Wanddurchführung: Entscheidung Autor",
+   "quelle": "ausgabe_mess/s12/pruefung_LFP.txt, kollort.json",
+   "status": "offen",
+   "stand_S12b": "Durchdringung 8.1 mm³",
+   "schwere_vorher": "B",
+   "stand_S12c": "6.1 mm³"
+  },
+  {
+   "id": "F-S12-038",
+   "tor": "P1",
+   "ort_mm": [
+    1627.2,
+    696.8,
+    178.2
+   ],
+   "teile": [
+    "Kabelschuh_HV_Zweig_6_Abgriff_minus__HV40.minus_OFFEN_A_Abgriff_minus",
+    "Schrumpfschlauch_Hauptschuetz_minus.b__HV250.minus"
+   ],
+   "grund": "Durchdringung 139.6 mm³",
+   "schwere": "A",
+   "vorschlag": "OFFEN-Zweig neu verlegen bzw. Anschlusslage ändern; Wanddurchführung: Entscheidung Autor",
+   "quelle": "ausgabe_mess/s12/pruefung_LFP.txt, kollort.json",
+   "status": "offen",
+   "stand_S12b": "Durchdringung 139.6 mm³",
+   "schwere_vorher": "B",
+   "stand_S12c": "186.8 mm³"
+  },
+  {
+   "id": "F-S12-039",
+   "tor": "P6",
+   "ort_mm": [
+    1696.5,
+    661.7,
+    129.7
+   ],
+   "teile": [
+    "HV_Zweig_3_Vorladewiderstand.b__Abgriff_plus_OFFEN"
+   ],
+   "grund": "Knick am Kabelschuh 57 Grad; Knick am Kabelschuh 57 Grad (R_min 0.0 mm, soll 30.0 mm)",
+   "schwere": "C",
+   "vorschlag": "Kabel: gerades Stück 1xD und Bogen R>=5xD ermöglichen (Direktlinie ersetzen); HV_Plus/HV_Minus: Eintritt in hv_leitung um 1xD anheben (schaltbox._layout)",
+   "quelle": "ausgabe_mess/s12/p6_p7_LFP.json",
+   "status": "behoben S12b",
+   "schwere_vorher": "B"
+  },
+  {
+   "id": "F-S12-040",
+   "tor": "P6",
+   "ort_mm": [
+    1627.2,
+    732.2,
+    183.3
+   ],
+   "teile": [
+    "HV_Zweig_6_Abgriff_minus__HV40.minus_OFFEN"
+   ],
+   "grund": "Knick am Kabelschuh 150 Grad; Knick am Kabelschuh 88 Grad (R_min 0.0 mm, soll 40.0 mm)",
+   "schwere": "C",
+   "vorschlag": "Kabel: gerades Stück 1xD und Bogen R>=5xD ermöglichen (Direktlinie ersetzen); HV_Plus/HV_Minus: Eintritt in hv_leitung um 1xD anheben (schaltbox._layout)",
+   "quelle": "ausgabe_mess/s12/p6_p7_LFP.json",
+   "status": "offen",
+   "stand_S12b": "Knick am Kabelschuh 150 Grad; Knick am Kabelschuh 88 Grad (R_min 0.0 mm, soll 40.0 mm)",
+   "schwere_vorher": "B",
+   "stand_S12c": "R_min 0.0 mm gegen 40.0 mm; Knick am Kabelschuh 71 Grad; Knick am Kabelschuh 87 Grad"
+  },
+  {
+   "id": "F-S12-041",
+   "tor": "P6",
+   "ort_mm": [
+    1994.5,
+    62.2,
+    155.0
+   ],
+   "teile": [
+    "HV_Plus"
+   ],
+   "grund": "gerades Stück hinter der Hülse 0.0 mm < 14.0 (R_min 70.0 mm, soll 70.0 mm)",
+   "schwere": "C",
+   "vorschlag": "Kabel: gerades Stück 1xD und Bogen R>=5xD ermöglichen (Direktlinie ersetzen); HV_Plus/HV_Minus: Eintritt in hv_leitung um 1xD anheben (schaltbox._layout)",
+   "quelle": "ausgabe_mess/s12/p6_p7_LFP.json",
+   "status": "offen",
+   "stand_S12b": "gerades Stück hinter der Hülse 0.0 mm < 14.0 (R_min 70.0 mm, soll 70.0 mm)",
+   "schwere_vorher": "B",
+   "stand_S12c": "R_min 70.0 mm gegen 70.0 mm; gerades Stück hinter der Hülse 0.0 mm < 14.0"
+  },
+  {
+   "id": "F-S12-042",
+   "tor": "P6",
+   "ort_mm": [
+    1994.5,
+    1367.8,
+    155.0
+   ],
+   "teile": [
+    "HV_Minus"
+   ],
+   "grund": "gerades Stück hinter der Hülse 0.0 mm < 14.0 (R_min 70.0 mm, soll 70.0 mm)",
+   "schwere": "C",
+   "vorschlag": "Kabel: gerades Stück 1xD und Bogen R>=5xD ermöglichen (Direktlinie ersetzen); HV_Plus/HV_Minus: Eintritt in hv_leitung um 1xD anheben (schaltbox._layout)",
+   "quelle": "ausgabe_mess/s12/p6_p7_LFP.json",
+   "status": "offen",
+   "stand_S12b": "gerades Stück hinter der Hülse 0.0 mm < 14.0 (R_min 70.0 mm, soll 70.0 mm)",
+   "schwere_vorher": "B",
+   "stand_S12c": "R_min 70.0 mm gegen 70.0 mm; gerades Stück hinter der Hülse 0.0 mm < 14.0"
+  },
+  {
+   "id": "F-S12-043",
+   "tor": "P2",
+   "ort_mm": null,
+   "teile": [
+    "Kabelschuh_HV_Zweig_2_Vorladeschuetz_b__Vorladewiderstand_a_OFFEN_B_Vorladewiderstand",
+    "Kabelschuh_HV_Zweig_4_Abgriff_plus__Schmelzsicherung_a_OFFEN_B_Schmelzsicherung"
+   ],
+   "grund": "Geräteklemmen / Schützpole / Sicherungen / Shunt: 32 Stellen unter 10 mm, kleinster Abstand 2.36 mm",
+   "schwere": "A",
+   "vorschlag": "Abstand >=10 mm herstellen (Teile versetzen) oder Isolierung/Kriechstrecke nachweisen; Entscheidung Autor",
+   "quelle": "entwicklung/luftstrecke3d_S12.json",
+   "status": "offen",
+   "stand_S12b": "Geräteklemmen / Schützpole / Sicherungen / Shunt: 35 Stellen unter 10 mm, kleinster Abstand 0.0 mm"
+  },
+  {
+   "id": "F-S12-044",
+   "tor": "P2",
+   "ort_mm": null,
+   "teile": [
+    "Mutter_100_M8_BT_440",
+    "Schaltbox_Wanne"
+   ],
+   "grund": "Sonstige: 8 Stellen unter 10 mm, kleinster Abstand 1.6 mm",
+   "schwere": "A",
+   "vorschlag": "Abstand >=10 mm herstellen (Teile versetzen) oder Isolierung/Kriechstrecke nachweisen; Entscheidung Autor",
+   "quelle": "entwicklung/luftstrecke3d_S12.json",
+   "status": "offen",
+   "stand_S12b": "Sonstige: 8 Stellen unter 10 mm, kleinster Abstand 1.6 mm"
+  },
+  {
+   "id": "F-S12-045",
+   "tor": "P2",
+   "ort_mm": null,
+   "teile": [
+    "Kabelschuh_HV_Zweig_5_Schmelzsicherung_b__HV40_plus_OFFEN_B_HV40",
+    "Schaltbox_Wanne"
+   ],
+   "grund": "Stecker (HV250, HV40): 14 Stellen unter 10 mm, kleinster Abstand 4.25 mm",
+   "schwere": "A",
+   "vorschlag": "Abstand >=10 mm herstellen (Teile versetzen) oder Isolierung/Kriechstrecke nachweisen; Entscheidung Autor",
+   "quelle": "entwicklung/luftstrecke3d_S12.json",
+   "status": "offen",
+   "stand_S12b": "Stecker (HV250, HV40): 15 Stellen unter 10 mm, kleinster Abstand 3.0 mm"
+  },
+  {
+   "id": "F-S12-046",
+   "tor": "P2",
+   "ort_mm": null,
+   "teile": [
+    "Schiene_HV_ein_plus__Pyrosicherung_a",
+    "Schaltbox_Deckel"
+   ],
+   "grund": "HV-Eingang / Durchführung: 4 Stellen unter 10 mm, kleinster Abstand 2.5 mm",
+   "schwere": "A",
+   "vorschlag": "Abstand >=10 mm herstellen (Teile versetzen) oder Isolierung/Kriechstrecke nachweisen; Entscheidung Autor",
+   "quelle": "entwicklung/luftstrecke3d_S12.json",
+   "status": "offen",
+   "stand_S12b": "HV-Eingang / Durchführung: 4 Stellen unter 10 mm, kleinster Abstand 2.5 mm"
+  },
+  {
+   "id": "F-S12-047",
+   "tor": "P2",
+   "ort_mm": null,
+   "teile": [
+    "HV_Zweig_2_Vorladeschuetz_b__Vorladewiderstand_a_OFFEN",
+    "Scheibe_Schmelzsicherung_a"
+   ],
+   "grund": "Kabel über blankem Bolzen anderen Potentials: 2 Stellen unter 10 mm, kleinster Abstand 8.03 mm",
+   "schwere": "A",
+   "vorschlag": "Abstand >=10 mm herstellen (Teile versetzen) oder Isolierung/Kriechstrecke nachweisen; Entscheidung Autor",
+   "quelle": "entwicklung/luftstrecke3d_S12.json",
+   "status": "offen",
+   "stand_S12b": "Kabel über blankem Bolzen anderen Potentials: 2 Stellen unter 10 mm, kleinster Abstand 8.03 mm"
+  },
+  {
+   "id": "F-S12-048",
+   "tor": "P1/NMC",
+   "ort_mm": [
+    1825.6,
+    68.5,
+    149.0
+   ],
+   "teile": [
+    "verbinder.hv_leitung",
+    "HV_Plus/HV_Minus (NMC)"
+   ],
+   "grund": "Montage NMC bricht technisch ab: Rohrzug Ecke 2 zu kurz für Radius 60 mm (Teilstück 75,5 mm, Layout-Eintritt x=285)",
+   "schwere": "B",
+   "vorschlag": "NMC-Layout (HV-Eingang) ändern oder Radius mit Autor klären",
+   "quelle": "ausgabe_mess/s12/lauf_NMC.log",
+   "status": "offen",
+   "stand_S12b": "Montage NMC bricht technisch ab: Rohrzug Ecke 2 zu kurz für Radius 60 mm (Teilstück 75,5 mm, Layout-Eintritt x=285)"
+  },
+  {
+   "id": "F-S12-049",
+   "tor": "P1/V-003",
+   "ort_mm": null,
+   "teile": [
+    "Wanddurchfuehrung_x0_2"
+   ],
+   "grund": "Überstand innen 14 mm (statt 20, 1 mm Luft zum Gerät), Kragen außen 6 mm; Entscheidung Autor offen (vorläufige Lösung Opus, benannter Punkt)",
+   "schwere": "B",
+   "vorschlag": "Alternative: Durchbruch verschieben (TORE_S12.md §Wanddurchführung); Entscheidung Autor",
+   "quelle": "ausgabe_mess/s12/lauf_LFP.log",
+   "status": "offen",
+   "stand_S12b": "Überstand innen 14 mm (statt 20, 1 mm Luft zum Gerät), Kragen außen 6 mm; Entscheidung Autor offen (vorläufige Lösung Opus, benannter Punkt)"
+  },
+  {
+   "id": "F-S12-050",
+   "tor": "P1/V-003",
+   "ort_mm": null,
+   "teile": [
+    "Wanddurchfuehrung_x0_3"
+   ],
+   "grund": "Überstand innen 14 mm (statt 20, 1 mm Luft zum Gerät), Kragen außen 6 mm; Entscheidung Autor offen (vorläufige Lösung Opus, benannter Punkt)",
+   "schwere": "B",
+   "vorschlag": "Alternative: Durchbruch verschieben (TORE_S12.md §Wanddurchführung); Entscheidung Autor",
+   "quelle": "ausgabe_mess/s12/lauf_LFP.log",
+   "status": "offen",
+   "stand_S12b": "Überstand innen 14 mm (statt 20, 1 mm Luft zum Gerät), Kragen außen 6 mm; Entscheidung Autor offen (vorläufige Lösung Opus, benannter Punkt)"
+  },
+  {
+   "id": "F-S12-051",
+   "tor": "P1/V-003",
+   "ort_mm": null,
+   "teile": [
+    "Wanddurchfuehrung_y0_0"
+   ],
+   "grund": "Überstand innen 12 mm (statt 20, 1 mm Luft zum Gerät), Kragen außen 8 mm; Entscheidung Autor offen (vorläufige Lösung Opus, benannter Punkt)",
+   "schwere": "B",
+   "vorschlag": "Alternative: Durchbruch verschieben (TORE_S12.md §Wanddurchführung); Entscheidung Autor",
+   "quelle": "ausgabe_mess/s12/lauf_LFP.log",
+   "status": "offen",
+   "stand_S12b": "Überstand innen 12 mm (statt 20, 1 mm Luft zum Gerät), Kragen außen 8 mm; Entscheidung Autor offen (vorläufige Lösung Opus, benannter Punkt)"
+  },
+  {
+   "id": "F-S12-052",
+   "tor": "P3/P5",
+   "ort_mm": null,
+   "teile": [
+    "pm/zerlegung/BT-710/baum.json",
+    "teile.json"
+   ],
+   "grund": "Seit Zerlegungslauf S10 (a80dd3c) fehlen in baum.json Muttern, Scheiben und Bolzen als Knoten art=normteil: nur 38 Normteile (24 Linsenkopf, 14 Kabelschuhe) statt 64 bei 7a2f236; teile.json führt sie weiter als CAD-Körper (20 Muttern, 16 Scheiben, 14 Bolzen)",
+   "schwere": "C",
+   "vorschlag": "Zuordnung in der Zerlegung prüfen, wenn stufe0 für S12 läuft (Opus-Vorgabe: nicht jetzt reparieren)",
+   "quelle": "Opus-Mitteilung 2026-12-01; pm/zerlegung/BT-710/baum.json, teile.json",
+   "status": "offen",
+   "stand_S12b": "Seit Zerlegungslauf S10 (a80dd3c) fehlen in baum.json Muttern, Scheiben und Bolzen als Knoten art=normteil: nur 38 Normteile (24 Linsenkopf, 14 Kabelschuhe) statt 64 bei 7a2f236; teile.json führt sie weiter als CAD-Körper (20 Muttern, 16 Scheiben, 14 Bolzen)",
+   "schwere_vorher": "B"
+  },
+  {
+   "id": "F-S12b-001",
+   "tor": "P1/VER-009",
+   "ort_mm": [
+    1884.9,
+    632.0,
+    147.0
+   ],
+   "teile": [
+    "HV_Zweig_2",
+    "Vorladeschuetz.b",
+    "Vorladewiderstand.a"
+   ],
+   "grund": "Zweig OFFEN, kein Routenplaner-Weg: Höhendefizit 0.0 mm, Gründe {'geraet:Schmelzsicherung': 16, 'box:zw': 8}, 24 Versuche",
+   "schwere": "B",
+   "vorschlag": "Anschlusslage ändern (Hülsen nicht gegeneinander richten, Abgriffbolzen weiter vom Partner) oder Biegeradius/gerades Stück beim Autor klären; dann Routenplaner (lugwahl.py) neu",
+   "quelle": "ausgabe_mess/s12/lauf_LFP.log, rp2/lauf_*.log",
+   "status": "offen",
+   "stand_S12b": "Zweig OFFEN, kein Routenplaner-Weg: Höhendefizit 0.0 mm, Gründe {'geraet:Schmelzsicherung': 16, 'box:zw': 8}, 24 Versuche",
+   "stand_S12c": "weiter OFFEN (siehe lauf.log)"
+  },
+  {
+   "id": "F-S12b-002",
+   "tor": "P1/VER-009",
+   "ort_mm": [
+    1620.8,
+    659.2,
+    178.0
+   ],
+   "teile": [
+    "HV_Zweig_4",
+    "Abgriff_plus",
+    "Schmelzsicherung.a"
+   ],
+   "grund": "Zweig OFFEN, kein Routenplaner-Weg: Höhendefizit 0.0 mm, Gründe {'geraet:Pyrosicherung': 138, 'box:zf': 71}, 209 Versuche",
+   "schwere": "B",
+   "vorschlag": "Anschlusslage ändern (Hülsen nicht gegeneinander richten, Abgriffbolzen weiter vom Partner) oder Biegeradius/gerades Stück beim Autor klären; dann Routenplaner (lugwahl.py) neu",
+   "quelle": "ausgabe_mess/s12/lauf_LFP.log, rp2/lauf_*.log",
+   "status": "behoben S12c",
+   "stand_S12b": "Zweig OFFEN, kein Routenplaner-Weg: Höhendefizit 0.0 mm, Gründe {'geraet:Pyrosicherung': 138, 'box:zf': 71}, 209 Versuche",
+   "stand_S12c": "geroutet (Routenplaner mit Stufen)"
+  },
+  {
+   "id": "F-S12b-003",
+   "tor": "P1/VER-009",
+   "ort_mm": [
+    1912.5,
+    680.8,
+    139.0
+   ],
+   "teile": [
+    "HV_Zweig_5",
+    "Schmelzsicherung.b",
+    "HV40.plus"
+   ],
+   "grund": "Zweig OFFEN, kein Routenplaner-Weg: Höhendefizit 0.0 mm, Gründe {'box:y0,zf': 48, 'box:y0,zw,zf': 24, 'box:y0': 24, 'box:y0,zw': 12}, 108 Versuche",
+   "schwere": "B",
+   "vorschlag": "Anschlusslage ändern (Hülsen nicht gegeneinander richten, Abgriffbolzen weiter vom Partner) oder Biegeradius/gerades Stück beim Autor klären; dann Routenplaner (lugwahl.py) neu",
+   "quelle": "ausgabe_mess/s12/lauf_LFP.log, rp2/lauf_*.log",
+   "status": "offen",
+   "stand_S12b": "Zweig OFFEN, kein Routenplaner-Weg: Höhendefizit 0.0 mm, Gründe {'box:y0,zf': 48, 'box:y0,zw,zf': 24, 'box:y0': 24, 'box:y0,zw': 12}, 108 Versuche",
+   "stand_S12c": "weiter OFFEN (siehe lauf.log)"
+  },
+  {
+   "id": "F-S12b-004",
+   "tor": "P1/VER-009",
+   "ort_mm": [
+    1627.2,
+    694.2,
+    178.0
+   ],
+   "teile": [
+    "HV_Zweig_6",
+    "Abgriff_minus",
+    "HV40.minus"
+   ],
+   "grund": "Zweig OFFEN, kein Routenplaner-Weg: Höhendefizit 0.0 mm, Gründe {}, 0 Versuche (Direktlinie)",
+   "schwere": "B",
+   "vorschlag": "Anschlusslage ändern (Hülsen nicht gegeneinander richten, Abgriffbolzen weiter vom Partner) oder Biegeradius/gerades Stück beim Autor klären; dann Routenplaner (lugwahl.py) neu",
+   "quelle": "ausgabe_mess/s12/lauf_LFP.log, rp2/lauf_*.log",
+   "status": "offen",
+   "stand_S12b": "Zweig OFFEN, kein Routenplaner-Weg: Höhendefizit 0.0 mm, Gründe {}, 0 Versuche (Direktlinie)",
+   "stand_S12c": "weiter OFFEN (siehe lauf.log)"
+  },
+  {
+   "id": "F-S12b-005",
+   "tor": "P1",
+   "ort_mm": [
+    1734.5,
+    655.2,
+    118.4
+   ],
+   "teile": [
+    "Schaltbox_Wanne",
+    "Lasche_Zweig_3_Vorladewiderstand.b__Abgriff_plus"
+   ],
+   "grund": "Durchdringung 46.1 mm³ (Wanddurchführung/Wanne: vorläufige Lösung, siehe F-S12-WD)",
+   "schwere": "A",
+   "vorschlag": "OFFEN-Zweig neu verlegen bzw. Anschlusslage ändern; Wanddurchführung: Entscheidung Autor",
+   "quelle": "ausgabe_mess/s12/pruefung_LFP.txt, kollort.json",
+   "status": "offen",
+   "stand_S12b": "Durchdringung 46.1 mm³ (Wanddurchführung/Wanne: vorläufige Lösung, siehe F-S12-WD)",
+   "schwere_vorher": "B",
+   "stand_S12c": "46.1 mm³"
+  },
+  {
+   "id": "F-S12b-007",
+   "tor": "P1",
+   "ort_mm": [
+    1825.1,
+    658.1,
+    161.2
+   ],
+   "teile": [
+    "HV_Zweig_2_Vorladeschuetz.b__Vorladewiderstand.a_OFFEN",
+    "Lasche_Zweig_1_Pyrosicherung.b__Vorladeschuetz.a"
+   ],
+   "grund": "Durchdringung 31.0 mm³",
+   "schwere": "A",
+   "vorschlag": "OFFEN-Zweig neu verlegen bzw. Anschlusslage ändern; Wanddurchführung: Entscheidung Autor",
+   "quelle": "ausgabe_mess/s12/pruefung_LFP.txt, kollort.json",
+   "status": "behoben S12c",
+   "stand_S12b": "Durchdringung 31.0 mm³",
+   "schwere_vorher": "B",
+   "stand_S12c": "nicht mehr in der Kollisionsliste"
+  },
+  {
+   "id": "F-S12b-014",
+   "tor": "P1",
+   "ort_mm": [
+    1933.0,
+    609.2,
+    147.3
+   ],
+   "teile": [
+    "HV_Zweig_5_Schmelzsicherung.b__HV40.plus_OFFEN",
+    "Vorladeschuetz"
+   ],
+   "grund": "Durchdringung 3474.9 mm³",
+   "schwere": "A",
+   "vorschlag": "OFFEN-Zweig neu verlegen bzw. Anschlusslage ändern; Wanddurchführung: Entscheidung Autor",
+   "quelle": "ausgabe_mess/s12/pruefung_LFP.txt, kollort.json",
+   "status": "offen",
+   "stand_S12b": "Durchdringung 3474.9 mm³",
+   "schwere_vorher": "B",
+   "stand_S12c": "4090.3 mm³"
+  },
+  {
+   "id": "F-S12b-024",
+   "tor": "P1",
+   "ort_mm": [
+    1632.0,
+    659.2,
+    181.0
+   ],
+   "teile": [
+    "Lasche_Zweig_3_Vorladewiderstand.b__Abgriff_plus",
+    "Kabelschuh_HV_Zweig_4_Abgriff_plus__Schmelzsicherung.a_OFFEN_A_Abgriff_plus"
+   ],
+   "grund": "Durchdringung 24.0 mm³",
+   "schwere": "A",
+   "vorschlag": "OFFEN-Zweig neu verlegen bzw. Anschlusslage ändern; Wanddurchführung: Entscheidung Autor",
+   "quelle": "ausgabe_mess/s12/pruefung_LFP.txt, kollort.json",
+   "status": "offen",
+   "stand_S12b": "Durchdringung 24.0 mm³",
+   "schwere_vorher": "B",
+   "stand_S12c": "24.0 mm³"
+  },
+  {
+   "id": "F-S12b-025",
+   "tor": "P1",
+   "ort_mm": [
+    1620.8,
+    659.2,
+    178.4
+   ],
+   "teile": [
+    "Lasche_Zweig_3_Vorladewiderstand.b__Abgriff_plus",
+    "Schrumpfschlauch_Hauptschuetz_plus.b__HV250.plus"
+   ],
+   "grund": "Durchdringung 129.8 mm³",
+   "schwere": "A",
+   "vorschlag": "OFFEN-Zweig neu verlegen bzw. Anschlusslage ändern; Wanddurchführung: Entscheidung Autor",
+   "quelle": "ausgabe_mess/s12/pruefung_LFP.txt, kollort.json",
+   "status": "offen",
+   "stand_S12b": "Durchdringung 129.8 mm³",
+   "schwere_vorher": "B",
+   "stand_S12c": "129.8 mm³"
+  },
+  {
+   "id": "F-S12b-032",
+   "tor": "P1",
+   "ort_mm": [
+    1933.0,
+    626.9,
+    127.5
+   ],
+   "teile": [
+    "Vorladeschuetz",
+    "Schrumpfschlauch_HV_Zweig_5_Schmelzsicherung.b__HV40.plus_OFFEN_A_Schmelzsicherung"
+   ],
+   "grund": "Durchdringung 133.3 mm³",
+   "schwere": "A",
+   "vorschlag": "OFFEN-Zweig neu verlegen bzw. Anschlusslage ändern; Wanddurchführung: Entscheidung Autor",
+   "quelle": "ausgabe_mess/s12/pruefung_LFP.txt, kollort.json",
+   "status": "offen",
+   "stand_S12b": "Durchdringung 133.3 mm³",
+   "schwere_vorher": "B",
+   "stand_S12c": "124.2 mm³"
+  },
+  {
+   "id": "F-S12b-L01",
+   "tor": "P1/Lasche",
+   "ort_mm": [
+    1825.1,
+    658.1,
+    161.2
+   ],
+   "teile": [
+    "Lasche_Zweig_1_Pyrosicherung_b__Vorladeschuetz_a",
+    "HV_Zweig_2_Vorladeschuetz_b__Vorladewiderstand_a_OFFEN"
+   ],
+   "grund": "Lasche durchdringt HV_Zweig_2_Vorladeschuetz_b__Vorladewiderstand_a_OFFEN: 31.0 mm³ (Prüflücke: Lasche und Schiene liegen in derselben Position, montage.py prüft nur zwischen Positionen; geprüft mit lasche_koll.py)",
+   "schwere": "A",
+   "vorschlag": "Laschenführung/Pad ändern (Pad-Kantenlänge, Ebene, Richtung) oder Abgangsrichtung vom Autor",
+   "quelle": "ausgabe_mess/s12b/lasche_koll.json",
+   "status": "offen",
+   "stand_S12b": "Durchdringung 31.0 mm³",
+   "schwere_vorher": "B"
+  },
+  {
+   "id": "F-S12b-L02",
+   "tor": "P1/Lasche",
+   "ort_mm": [
+    1734.5,
+    655.2,
+    162.0
+   ],
+   "teile": [
+    "Lasche_Zweig_1_Pyrosicherung_b__Vorladeschuetz_a",
+    "Lasche_Zweig_3_Vorladewiderstand_b__Abgriff_plus"
+   ],
+   "grund": "Lasche durchdringt Lasche_Zweig_3_Vorladewiderstand_b__Abgriff_plus: 18.0 mm³ (Prüflücke: Lasche und Schiene liegen in derselben Position, montage.py prüft nur zwischen Positionen; geprüft mit lasche_koll.py)",
+   "schwere": "A",
+   "vorschlag": "Laschenführung/Pad ändern (Pad-Kantenlänge, Ebene, Richtung) oder Abgangsrichtung vom Autor",
+   "quelle": "ausgabe_mess/s12b/lasche_koll.json",
+   "status": "behoben S12b",
+   "schwere_vorher": "B"
+  },
+  {
+   "id": "F-S12b-L03",
+   "tor": "P1/Lasche",
+   "ort_mm": [
+    1734.5,
+    655.2,
+    118.4
+   ],
+   "teile": [
+    "Lasche_Zweig_3_Vorladewiderstand_b__Abgriff_plus",
+    "Schaltbox_Wanne"
+   ],
+   "grund": "Lasche durchdringt Schaltbox_Wanne: 46.1 mm³ (Prüflücke: Lasche und Schiene liegen in derselben Position, montage.py prüft nur zwischen Positionen; geprüft mit lasche_koll.py)",
+   "schwere": "A",
+   "vorschlag": "Laschenführung/Pad ändern (Pad-Kantenlänge, Ebene, Richtung) oder Abgangsrichtung vom Autor",
+   "quelle": "ausgabe_mess/s12b/lasche_koll.json",
+   "status": "offen",
+   "stand_S12b": "Durchdringung 46.1 mm³ (Wanddurchführung/Wanne: vorläufige Lösung, siehe F-S12-WD)",
+   "schwere_vorher": "B"
+  },
+  {
+   "id": "F-S12b-L04",
+   "tor": "P1/Lasche",
+   "ort_mm": [
+    1734.5,
+    655.2,
+    162.0
+   ],
+   "teile": [
+    "Lasche_Zweig_3_Vorladewiderstand_b__Abgriff_plus",
+    "Lasche_Zweig_1_Pyrosicherung_b__Vorladeschuetz_a"
+   ],
+   "grund": "Lasche durchdringt Lasche_Zweig_1_Pyrosicherung_b__Vorladeschuetz_a: 18.0 mm³ (Prüflücke: Lasche und Schiene liegen in derselben Position, montage.py prüft nur zwischen Positionen; geprüft mit lasche_koll.py)",
+   "schwere": "A",
+   "vorschlag": "Laschenführung/Pad ändern (Pad-Kantenlänge, Ebene, Richtung) oder Abgangsrichtung vom Autor",
+   "quelle": "ausgabe_mess/s12b/lasche_koll.json",
+   "status": "behoben S12b",
+   "schwere_vorher": "B"
+  },
+  {
+   "id": "F-S12b-L05",
+   "tor": "P1/Lasche",
+   "ort_mm": [
+    1632.0,
+    659.2,
+    181.0
+   ],
+   "teile": [
+    "Lasche_Zweig_3_Vorladewiderstand_b__Abgriff_plus",
+    "Kabelschuh_HV_Zweig_4_Abgriff_plus__Schmelzsicherung_a_OFFEN_A_Abgriff_plus"
+   ],
+   "grund": "Lasche durchdringt Kabelschuh_HV_Zweig_4_Abgriff_plus__Schmelzsicherung_a_OFFEN_A_Abgriff_plus: 24.0 mm³ (Prüflücke: Lasche und Schiene liegen in derselben Position, montage.py prüft nur zwischen Positionen; geprüft mit lasche_koll.py)",
+   "schwere": "A",
+   "vorschlag": "Laschenführung/Pad ändern (Pad-Kantenlänge, Ebene, Richtung) oder Abgangsrichtung vom Autor",
+   "quelle": "ausgabe_mess/s12b/lasche_koll.json",
+   "status": "offen",
+   "stand_S12b": "Durchdringung 24.0 mm³",
+   "schwere_vorher": "B"
+  },
+  {
+   "id": "F-S12b-L06",
+   "tor": "P1/Lasche",
+   "ort_mm": [
+    1620.8,
+    659.2,
+    178.4
+   ],
+   "teile": [
+    "Lasche_Zweig_3_Vorladewiderstand_b__Abgriff_plus",
+    "Schrumpfschlauch_Hauptschuetz_plus_b__HV250_plus"
+   ],
+   "grund": "Lasche durchdringt Schrumpfschlauch_Hauptschuetz_plus_b__HV250_plus: 129.8 mm³ (Prüflücke: Lasche und Schiene liegen in derselben Position, montage.py prüft nur zwischen Positionen; geprüft mit lasche_koll.py)",
+   "schwere": "A",
+   "vorschlag": "Laschenführung/Pad ändern (Pad-Kantenlänge, Ebene, Richtung) oder Abgangsrichtung vom Autor",
+   "quelle": "ausgabe_mess/s12b/lasche_koll.json",
+   "status": "offen",
+   "stand_S12b": "Durchdringung 129.8 mm³",
+   "schwere_vorher": "B"
+  },
+  {
+   "id": "F-S12b-L07",
+   "tor": "P4/Lasche",
+   "ort_mm": null,
+   "teile": [
+    "Lasche_Zweig_1",
+    "Lasche_Zweig_3"
+   ],
+   "grund": "Biegeradien der Laschen (ENT-212: 4,5 mm, sonst 3 mm) und Schrumpfschlauch nicht modelliert: scharfe Knicke, Pad als Quadrat 24 x 24 mm breiter als der Streifen (Annahme)",
+   "schwere": "C",
+   "vorschlag": "Schienengenerator um Streifenbreite/-dicke je Schiene erweitern oder Laschen mit Verrundung nachrüsten; Pad-Maß beim Autor klären",
+   "quelle": "verbinder._laschen, A_g7_lasche_*",
+   "status": "behoben S12b"
+  },
+  {
+   "id": "F-S12b-L08",
+   "tor": "P1/Lasche",
+   "ort_mm": null,
+   "teile": [
+    "HV_Zweig_5"
+   ],
+   "grund": "Zweig 5 (HV40.plus > Schmelzsicherung.b, 378 mm Bolzenabstand, Routenplaner: 3 Paarungen ohne Weg) erfüllt Kriterium (a), wurde aber nicht zur Lasche: nicht kurz, Zug über das ganze Gehäuse",
+   "schwere": "A",
+   "vorschlag": "Rückfrage Opus: auch Lasche? (Code kann waagerechten HV40-Bolzen)",
+   "quelle": "TORE_S12b.md",
+   "status": "behoben S12b",
+   "schwere_vorher": "B"
+  },
+  {
+   "id": "F-S12b-L09",
+   "tor": "P1/Lasche",
+   "ort_mm": [
+    1825.1,
+    658.1,
+    161.2
+   ],
+   "teile": [
+    "Lasche_Zweig_1_Pyrosicherung_b__Vorladeschuetz_a",
+    "HV_Zweig_2_Vorladeschuetz_b__Vorladewiderstand_a_OFFEN"
+   ],
+   "grund": "Lasche durchdringt HV_Zweig_2_Vorladeschuetz_b__Vorladewiderstand_a_OFFEN: 31.0 mm³ (Prüflücke: Lasche und Schiene liegen in derselben Position, montage.py prüft nur zwischen Positionen; geprüft mit lasche_koll.py)",
+   "schwere": "A",
+   "vorschlag": "Laschenführung/Pad ändern (Pad-Kantenlänge, Ebene, Richtung) oder Abgangsrichtung vom Autor",
+   "quelle": "ausgabe_mess/s12b/lasche_koll.json",
+   "status": "neu S12b",
+   "schwere_vorher": "B"
+  },
+  {
+   "id": "F-S12b-L10",
+   "tor": "P1/Lasche",
+   "ort_mm": [
+    1734.5,
+    655.2,
+    162.0
+   ],
+   "teile": [
+    "Lasche_Zweig_1_Pyrosicherung_b__Vorladeschuetz_a",
+    "Lasche_Zweig_3_Vorladewiderstand_b__Abgriff_plus"
+   ],
+   "grund": "Lasche durchdringt Lasche_Zweig_3_Vorladewiderstand_b__Abgriff_plus: 18.0 mm³ (Prüflücke: Lasche und Schiene liegen in derselben Position, montage.py prüft nur zwischen Positionen; geprüft mit lasche_koll.py)",
+   "schwere": "A",
+   "vorschlag": "Laschenführung/Pad ändern (Pad-Kantenlänge, Ebene, Richtung) oder Abgangsrichtung vom Autor",
+   "quelle": "ausgabe_mess/s12b/lasche_koll.json",
+   "status": "neu S12b",
+   "schwere_vorher": "B"
+  },
+  {
+   "id": "F-S12b-L11",
+   "tor": "P1/Lasche",
+   "ort_mm": [
+    1734.5,
+    655.2,
+    118.4
+   ],
+   "teile": [
+    "Lasche_Zweig_3_Vorladewiderstand_b__Abgriff_plus",
+    "Schaltbox_Wanne"
+   ],
+   "grund": "Lasche durchdringt Schaltbox_Wanne: 46.1 mm³ (Prüflücke: Lasche und Schiene liegen in derselben Position, montage.py prüft nur zwischen Positionen; geprüft mit lasche_koll.py)",
+   "schwere": "A",
+   "vorschlag": "Laschenführung/Pad ändern (Pad-Kantenlänge, Ebene, Richtung) oder Abgangsrichtung vom Autor",
+   "quelle": "ausgabe_mess/s12b/lasche_koll.json",
+   "status": "neu S12b",
+   "schwere_vorher": "B"
+  },
+  {
+   "id": "F-S12b-L12",
+   "tor": "P1/Lasche",
+   "ort_mm": [
+    1734.5,
+    655.2,
+    162.0
+   ],
+   "teile": [
+    "Lasche_Zweig_3_Vorladewiderstand_b__Abgriff_plus",
+    "Lasche_Zweig_1_Pyrosicherung_b__Vorladeschuetz_a"
+   ],
+   "grund": "Lasche durchdringt Lasche_Zweig_1_Pyrosicherung_b__Vorladeschuetz_a: 18.0 mm³ (Prüflücke: Lasche und Schiene liegen in derselben Position, montage.py prüft nur zwischen Positionen; geprüft mit lasche_koll.py)",
+   "schwere": "A",
+   "vorschlag": "Laschenführung/Pad ändern (Pad-Kantenlänge, Ebene, Richtung) oder Abgangsrichtung vom Autor",
+   "quelle": "ausgabe_mess/s12b/lasche_koll.json",
+   "status": "neu S12b",
+   "schwere_vorher": "B"
+  },
+  {
+   "id": "F-S12b-L13",
+   "tor": "P1/Lasche",
+   "ort_mm": [
+    1632.0,
+    659.2,
+    181.0
+   ],
+   "teile": [
+    "Lasche_Zweig_3_Vorladewiderstand_b__Abgriff_plus",
+    "Kabelschuh_HV_Zweig_4_Abgriff_plus__Schmelzsicherung_a_OFFEN_A_Abgriff_plus"
+   ],
+   "grund": "Lasche durchdringt Kabelschuh_HV_Zweig_4_Abgriff_plus__Schmelzsicherung_a_OFFEN_A_Abgriff_plus: 24.0 mm³ (Prüflücke: Lasche und Schiene liegen in derselben Position, montage.py prüft nur zwischen Positionen; geprüft mit lasche_koll.py)",
+   "schwere": "A",
+   "vorschlag": "Laschenführung/Pad ändern (Pad-Kantenlänge, Ebene, Richtung) oder Abgangsrichtung vom Autor",
+   "quelle": "ausgabe_mess/s12b/lasche_koll.json",
+   "status": "neu S12b",
+   "schwere_vorher": "B"
+  },
+  {
+   "id": "F-S12b-L14",
+   "tor": "P1/Lasche",
+   "ort_mm": [
+    1620.8,
+    659.2,
+    178.4
+   ],
+   "teile": [
+    "Lasche_Zweig_3_Vorladewiderstand_b__Abgriff_plus",
+    "Schrumpfschlauch_Hauptschuetz_plus_b__HV250_plus"
+   ],
+   "grund": "Lasche durchdringt Schrumpfschlauch_Hauptschuetz_plus_b__HV250_plus: 129.8 mm³ (Prüflücke: Lasche und Schiene liegen in derselben Position, montage.py prüft nur zwischen Positionen; geprüft mit lasche_koll.py)",
+   "schwere": "A",
+   "vorschlag": "Laschenführung/Pad ändern (Pad-Kantenlänge, Ebene, Richtung) oder Abgangsrichtung vom Autor",
+   "quelle": "ausgabe_mess/s12b/lasche_koll.json",
+   "status": "neu S12b",
+   "schwere_vorher": "B"
+  },
+  {
+   "id": "F-S12b-L15",
+   "tor": "P2/Lasche",
+   "ort_mm": null,
+   "teile": [
+    "Lasche_Zweig_1_Pyrosicherung_b__Vorladeschuetz_a",
+    "Kabelschuh_HV_Zweig_2_Vorladeschuetz_b__Vorladewiderstand_a_OFFEN_A_Vorladeschuetz"
+   ],
+   "grund": "Teile verschiedener Potentiale berühren sich im Modell (Kurzschluss): ['plus', 'zwischen']; Lasche Zweig 1 (plus) am Vorladeschütz liegt am Kabelschuh Zweig 2 (zwischen)",
+   "schwere": "A",
+   "vorschlag": "Abstand zwischen Pad und Kabelschuh herstellen (Pad 24 x 24 mm zu groß neben dem Nachbarbolzen) oder Padkante klären; Entscheidung Autor",
+   "quelle": "entwicklung/luftstrecke3d_S12b.json",
+   "status": "neu S12b"
+  },
+  {
+   "id": "F-S12b-L16",
+   "tor": "P4/Lasche",
+   "ort_mm": null,
+   "teile": [
+    "Lasche_Zweig_1",
+    "Lasche_Zweig_3"
+   ],
+   "grund": "Biegeradien der Laschen (ENT-212: 4,5 mm, sonst 3 mm) und Schrumpfschlauch nicht modelliert: scharfe Knicke, Pad als Quadrat 24 x 24 mm breiter als der Streifen (Annahme)",
+   "schwere": "C",
+   "vorschlag": "Schienengenerator um Streifenbreite/-dicke je Schiene erweitern oder Laschen mit Verrundung nachrüsten; Pad-Maß beim Autor klären",
+   "quelle": "verbinder._laschen, A_g7_lasche_*",
+   "status": "neu S12b"
+  },
+  {
+   "id": "F-S12b-L17",
+   "tor": "P4/Lasche",
+   "ort_mm": null,
+   "teile": [
+    "pm/zerlegung/fertigbarkeit.py"
+   ],
+   "grund": "Fertigbarkeit P4 misst die Laschen nicht: fertigbarkeit.py bewertet nur ctx.verb['schienen'] (Teile '440.2/Schiene_'); Laschen stehen in ctx.verb['laschen']. Zählung A7/B7/C12 unverändert gegen S12",
+   "schwere": "B",
+   "vorschlag": "fertigbarkeit.py um Laschen erweitern (Biegeradius, Dicke, Lochrand)",
+   "quelle": "pm/zerlegung/BT-710/fertigbarkeit.json",
+   "status": "neu S12b"
+  },
+  {
+   "id": "F-S12b-L18",
+   "tor": "P1/Lasche",
+   "ort_mm": null,
+   "teile": [
+    "HV_Zweig_5"
+   ],
+   "grund": "Zweig 5 (HV40.plus > Schmelzsicherung.b, 378 mm Bolzenabstand, Routenplaner: 3 Paarungen ohne Weg) erfüllt Kriterium (a), wurde aber nicht zur Lasche: nicht kurz, Zug über das ganze Gehäuse",
+   "schwere": "A",
+   "vorschlag": "Rückfrage Opus: auch Lasche? (Code kann waagerechten HV40-Bolzen)",
+   "quelle": "TORE_S12b.md",
+   "status": "neu S12b",
+   "schwere_vorher": "B"
+  },
+  {
+   "id": "F-S12c-K01",
+   "tor": "P1",
+   "ort_mm": null,
+   "teile": [
+    "HV_Zweig_2_Vorladeschuetz_b__Vorladewiderstand_a",
+    "Kabelschuh_HV_Zweig_2_Vorladeschuetz_b__Vorladewiderstand_a_A_Vorladeschuetz"
+   ],
+   "grund": "Durchdringung 9.8 mm³ (neu in S12c)",
+   "schwere": "A",
+   "vorschlag": "Weg/Lage prüfen",
+   "quelle": "/home/cae/hermes/batterie/cad/teilmontage/ausgabe_s12c/ergebnis_LFP.json",
+   "status": "neu S12c"
+  },
+  {
+   "id": "F-S12c-K02",
+   "tor": "P1",
+   "ort_mm": null,
+   "teile": [
+    "HV_Zweig_2_Vorladeschuetz_b__Vorladewiderstand_a",
+    "Kabelschuh_HV_Zweig_2_Vorladeschuetz_b__Vorladewiderstand_a_B_Vorladewiderstand"
+   ],
+   "grund": "Durchdringung 9.8 mm³ (neu in S12c)",
+   "schwere": "A",
+   "vorschlag": "Weg/Lage prüfen",
+   "quelle": "/home/cae/hermes/batterie/cad/teilmontage/ausgabe_s12c/ergebnis_LFP.json",
+   "status": "neu S12c"
+  },
+  {
+   "id": "F-S12c-K03",
+   "tor": "P1",
+   "ort_mm": null,
+   "teile": [
+    "HV_Zweig_5_Schmelzsicherung_b__HV40_plus",
+    "Wanddurchfuehrung_0_1"
+   ],
+   "grund": "Durchdringung 150.8 mm³ (neu in S12c)",
+   "schwere": "A",
+   "vorschlag": "Weg/Lage prüfen",
+   "quelle": "/home/cae/hermes/batterie/cad/teilmontage/ausgabe_s12c/ergebnis_LFP.json",
+   "status": "neu S12c"
+  },
+  {
+   "id": "F-S12c-K04",
+   "tor": "P1",
+   "ort_mm": null,
+   "teile": [
+    "HV_Zweig_6_Abgriff_minus__HV40_minus",
+    "Wanddurchfuehrung_0_2"
+   ],
+   "grund": "Durchdringung 34.9 mm³ (neu in S12c)",
+   "schwere": "A",
+   "vorschlag": "Weg/Lage prüfen",
+   "quelle": "/home/cae/hermes/batterie/cad/teilmontage/ausgabe_s12c/ergebnis_LFP.json",
+   "status": "neu S12c"
+  },
+  {
+   "id": "F-S12c-K05",
+   "tor": "P1",
+   "ort_mm": null,
+   "teile": [
+    "Schiene_Hauptschuetz_minus_b__HV250_minus",
+    "Schrumpfschlauch_HV_Zweig_6_Abgriff_minus__HV40_minus_A_Abgriff_minus"
+   ],
+   "grund": "Durchdringung 3.9 mm³ (neu in S12c)",
+   "schwere": "A",
+   "vorschlag": "Weg/Lage prüfen",
+   "quelle": "/home/cae/hermes/batterie/cad/teilmontage/ausgabe_s12c/ergebnis_LFP.json",
+   "status": "neu S12c"
+  },
+  {
+   "id": "F-S12c-K06",
+   "tor": "P1",
+   "ort_mm": null,
+   "teile": [
+    "Schrumpfschlauch_HV_Zweig_6_Abgriff_minus__HV40_minus_A_Abgriff_minus",
+    "Wanddurchfuehrung_0_0"
+   ],
+   "grund": "Durchdringung 426.2 mm³ (neu in S12c)",
+   "schwere": "A",
+   "vorschlag": "Weg/Lage prüfen",
+   "quelle": "/home/cae/hermes/batterie/cad/teilmontage/ausgabe_s12c/ergebnis_LFP.json",
+   "status": "neu S12c"
+  },
+  {
+   "id": "F-S12c-K07",
+   "tor": "P1",
+   "ort_mm": null,
+   "teile": [
+    "Mutter_100_M8_BT_440",
+    "Wanddurchfuehrung_0_2"
+   ],
+   "grund": "Durchdringung 18.6 mm³ (neu in S12c)",
+   "schwere": "A",
+   "vorschlag": "Weg/Lage prüfen",
+   "quelle": "/home/cae/hermes/batterie/cad/teilmontage/ausgabe_s12c/ergebnis_LFP.json",
+   "status": "neu S12c"
+  },
+  {
+   "id": "F-S12c-K08",
+   "tor": "P1",
+   "ort_mm": null,
+   "teile": [
+    "Schrumpfschlauch_HV_Zweig_6_Abgriff_minus__HV40_minus_B_HV40",
+    "Wanddurchfuehrung_0_2"
+   ],
+   "grund": "Durchdringung 190.9 mm³ (neu in S12c)",
+   "schwere": "A",
+   "vorschlag": "Weg/Lage prüfen",
+   "quelle": "/home/cae/hermes/batterie/cad/teilmontage/ausgabe_s12c/ergebnis_LFP.json",
+   "status": "neu S12c"
+  },
+  {
+   "id": "F-S12c-K09",
+   "tor": "P1",
+   "ort_mm": null,
+   "teile": [
+    "Pyrosicherung",
+    "Wanddurchfuehrung_2_0"
+   ],
+   "grund": "Durchdringung 211.0 mm³ (neu in S12c)",
+   "schwere": "A",
+   "vorschlag": "Weg/Lage prüfen",
+   "quelle": "/home/cae/hermes/batterie/cad/teilmontage/ausgabe_s12c/ergebnis_LFP.json",
+   "status": "neu S12c"
+  },
+  {
+   "id": "F-S12c-K10",
+   "tor": "P1",
+   "ort_mm": null,
+   "teile": [
+    "Linsenkopf_140_M5_BT_713",
+    "Wanddurchfuehrung_2_0"
+   ],
+   "grund": "Durchdringung 59.2 mm³ (neu in S12c)",
+   "schwere": "A",
+   "vorschlag": "Weg/Lage prüfen",
+   "quelle": "/home/cae/hermes/batterie/cad/teilmontage/ausgabe_s12c/ergebnis_LFP.json",
+   "status": "neu S12c"
+  },
+  {
+   "id": "F-S12c-K11",
+   "tor": "P1",
+   "ort_mm": null,
+   "teile": [
+    "Linsenkopf_141_M5_BT_713",
+    "Wanddurchfuehrung_2_0"
+   ],
+   "grund": "Durchdringung 59.2 mm³ (neu in S12c)",
+   "schwere": "A",
+   "vorschlag": "Weg/Lage prüfen",
+   "quelle": "/home/cae/hermes/batterie/cad/teilmontage/ausgabe_s12c/ergebnis_LFP.json",
+   "status": "neu S12c"
+  },
+  {
+   "id": "F-S12c-B01",
+   "tor": "P6",
+   "ort_mm": [
+    1846.9,
+    651.5,
+    157.0
+   ],
+   "teile": [
+    "HV_Zweig_2_Vorladeschuetz.b__Vorladewiderstand.a_OFFEN"
+   ],
+   "grund": "Knick am Kabelschuh 29 Grad; Knick am Kabelschuh 29 Grad (R_min 0.0 mm, soll 30.0 mm)",
+   "schwere": "C",
+   "vorschlag": "Radius/gerades Stück ist weich (V-005), Zielwert 5 x D bleibt",
+   "quelle": "/home/cae/hermes/batterie/cad/teilmontage/ausgabe_s12c/p6_p7_LFP.json",
+   "status": "neu S12c"
+  },
+  {
+   "id": "F-S12c-B02",
+   "tor": "P6",
+   "ort_mm": [
+    1797.0,
+    642.8,
+    139.0
+   ],
+   "teile": [
+    "HV_Zweig_4_Abgriff_plus__Schmelzsicherung.a"
+   ],
+   "grund": "gerades Stück hinter der Hülse 8.0 mm < 8.0 (R_min 24.0 mm, soll 40.0 mm)",
+   "schwere": "C",
+   "vorschlag": "Radius/gerades Stück ist weich (V-005), Zielwert 5 x D bleibt",
+   "quelle": "/home/cae/hermes/batterie/cad/teilmontage/ausgabe_s12c/p6_p7_LFP.json",
+   "status": "neu S12c"
+  },
+  {
+   "id": "F-S12c-I01",
+   "tor": "P1i",
+   "ort_mm": [
+    1680.8,
+    518.2,
+    136.9
+   ],
+   "teile": [
+    "HV_Zweig_5_Schmelzsicherung.b__HV40.plus_OFFEN"
+   ],
+   "grund": "16826.9 mm³ außerhalb des Innenquaders der Wanne; Ursache (Deutung Sonnet): Kabel verläuft außerhalb des Innenraums",
+   "schwere": "A",
+   "vorschlag": "Opus/Autor: Ausnahme Stecker-Raum klären bzw. Teil in die Wanne legen",
+   "quelle": "/home/cae/hermes/batterie/cad/teilmontage/ausgabe_s12c/p1i_LFP.json",
+   "status": "neu S12c"
+  },
+  {
+   "id": "F-S12c-I02",
+   "tor": "P1i",
+   "ort_mm": [
+    1564.7,
+    628.3,
+    179.9
+   ],
+   "teile": [
+    "HV_Zweig_6_Abgriff_minus__HV40.minus_OFFEN"
+   ],
+   "grund": "527.4 mm³ außerhalb des Innenquaders der Wanne; Ursache (Deutung Sonnet): Kabel verläuft außerhalb des Innenraums",
+   "schwere": "A",
+   "vorschlag": "Opus/Autor: Ausnahme Stecker-Raum klären bzw. Teil in die Wanne legen",
+   "quelle": "/home/cae/hermes/batterie/cad/teilmontage/ausgabe_s12c/p1i_LFP.json",
+   "status": "neu S12c"
+  },
+  {
+   "id": "F-S12c-I03",
+   "tor": "P1i",
+   "ort_mm": [
+    1850.0,
+    548.8,
+    237.2
+   ],
+   "teile": [
+    "Schiene_HV_ein_plus__Pyrosicherung.a"
+   ],
+   "grund": "37.5 mm³ außerhalb des Innenquaders der Wanne; Ursache (Deutung Sonnet): Schiene tritt oben durch den Deckel, Durchführung deckt nur einen Teil der Höhe",
+   "schwere": "A",
+   "vorschlag": "Opus/Autor: Ausnahme Stecker-Raum klären bzw. Teil in die Wanne legen",
+   "quelle": "/home/cae/hermes/batterie/cad/teilmontage/ausgabe_s12c/p1i_LFP.json",
+   "status": "neu S12c"
+  },
+  {
+   "id": "F-S12c-I04",
+   "tor": "P1i",
+   "ort_mm": [
+    1556.5,
+    659.3,
+    155.6
+   ],
+   "teile": [
+    "Schiene_Hauptschuetz_plus.b__HV250.plus"
+   ],
+   "grund": "2918.6 mm³ außerhalb des Innenquaders der Wanne; Ursache (Deutung Sonnet): Schiene läuft durch die Wand zum HV250-Stecker vor der Wanne (V-003); der Raum zwischen Durchführung und Stecker ist nicht als Ausnahme definiert, Frage an Opus",
+   "schwere": "A",
+   "vorschlag": "Opus/Autor: Ausnahme Stecker-Raum klären bzw. Teil in die Wanne legen",
+   "quelle": "/home/cae/hermes/batterie/cad/teilmontage/ausgabe_s12c/p1i_LFP.json",
+   "status": "neu S12c"
+  },
+  {
+   "id": "F-S12c-I05",
+   "tor": "P1i",
+   "ort_mm": [
+    1750.0,
+    881.2,
+    237.2
+   ],
+   "teile": [
+    "Schiene_HV_ein_minus__Shunt.a"
+   ],
+   "grund": "37.5 mm³ außerhalb des Innenquaders der Wanne; Ursache (Deutung Sonnet): Schiene tritt oben durch den Deckel, Durchführung deckt nur einen Teil der Höhe",
+   "schwere": "A",
+   "vorschlag": "Opus/Autor: Ausnahme Stecker-Raum klären bzw. Teil in die Wanne legen",
+   "quelle": "/home/cae/hermes/batterie/cad/teilmontage/ausgabe_s12c/p1i_LFP.json",
+   "status": "neu S12c"
+  },
+  {
+   "id": "F-S12c-I06",
+   "tor": "P1i",
+   "ort_mm": [
+    1557.2,
+    694.2,
+    158.2
+   ],
+   "teile": [
+    "Schiene_Hauptschuetz_minus.b__HV250.minus"
+   ],
+   "grund": "3349.1 mm³ außerhalb des Innenquaders der Wanne; Ursache (Deutung Sonnet): Schiene läuft durch die Wand zum HV250-Stecker vor der Wanne (V-003); der Raum zwischen Durchführung und Stecker ist nicht als Ausnahme definiert, Frage an Opus",
+   "schwere": "A",
+   "vorschlag": "Opus/Autor: Ausnahme Stecker-Raum klären bzw. Teil in die Wanne legen",
+   "quelle": "/home/cae/hermes/batterie/cad/teilmontage/ausgabe_s12c/p1i_LFP.json",
+   "status": "neu S12c"
+  },
+  {
+   "id": "F-S12c-I07",
+   "tor": "P1i",
+   "ort_mm": [
+    1734.5,
+    655.2,
+    118.4
+   ],
+   "teile": [
+    "Lasche_Zweig_3_Vorladewiderstand.b__Abgriff_plus"
+   ],
+   "grund": "46.1 mm³ außerhalb des Innenquaders der Wanne; Ursache (Deutung Sonnet): Pad der Lasche reicht unter die Innenfläche des Wannenbodens",
+   "schwere": "A",
+   "vorschlag": "Opus/Autor: Ausnahme Stecker-Raum klären bzw. Teil in die Wanne legen",
+   "quelle": "/home/cae/hermes/batterie/cad/teilmontage/ausgabe_s12c/p1i_LFP.json",
+   "status": "neu S12c"
+  },
+  {
+   "id": "F-S12c-I08",
+   "tor": "P1i",
+   "ort_mm": [
+    1556.0,
+    595.2,
+    141.5
+   ],
+   "teile": [
+    "Kabelschuh_HV_Zweig_5_Schmelzsicherung.b__HV40.plus_OFFEN_B_HV40"
+   ],
+   "grund": "738.5 mm³ außerhalb des Innenquaders der Wanne; Ursache (Deutung Sonnet): Anschlusslage: Kabelschuh am HV40-Stecker sitzt an der Wand",
+   "schwere": "A",
+   "vorschlag": "Opus/Autor: Ausnahme Stecker-Raum klären bzw. Teil in die Wanne legen",
+   "quelle": "/home/cae/hermes/batterie/cad/teilmontage/ausgabe_s12c/p1i_LFP.json",
+   "status": "neu S12c"
+  },
+  {
+   "id": "F-S12c-I09",
+   "tor": "P1i",
+   "ort_mm": [
+    1556.0,
+    621.6,
+    147.6
+   ],
+   "teile": [
+    "Kabelschuh_HV_Zweig_6_Abgriff_minus__HV40.minus_OFFEN_B_HV40"
+   ],
+   "grund": "738.5 mm³ außerhalb des Innenquaders der Wanne; Ursache (Deutung Sonnet): Anschlusslage: Kabelschuh am HV40-Stecker sitzt an der Wand",
+   "schwere": "A",
+   "vorschlag": "Opus/Autor: Ausnahme Stecker-Raum klären bzw. Teil in die Wanne legen",
+   "quelle": "/home/cae/hermes/batterie/cad/teilmontage/ausgabe_s12c/p1i_LFP.json",
+   "status": "neu S12c"
+  }
+ ],
+ "fehler_alt_S12": [
+  {
+   "id": "F-S12-001",
+   "tor": "P1/VER-009",
+   "ort_mm": [
+    1737.5,
+    581.2,
+    141.0
+   ],
+   "teile": [
+    "HV_Zweig_1",
+    "Pyrosicherung.b",
+    "Vorladeschuetz.a"
+   ],
+   "grund": "Zweig OFFEN, kein Routenplaner-Weg: Routenplaner: kein Weg (keine gültige verrundete Bahn); Höhendefizit 0.0 mm, Gründe {'box:x1': 30, 'box:x1,zw': 12, 'box:x1,y0': 51, 'box:x1,y0,zw': 18}, 111 Versuche",
+   "schwere": "B",
+   "vorschlag": "Anschlusslage ändern (Hülsen nicht gegeneinander richten, Abgriffbolzen weiter vom Partner) oder Biegeradius/gerades Stück beim Autor klären; dann Routenplaner (lugwahl.py) neu",
+   "quelle": "ausgabe_mess/s12/lauf_LFP.log, rp2/lauf_*.log",
+   "status": "behoben S12b"
+  },
+  {
+   "id": "F-S12-002",
+   "tor": "P1/VER-009",
+   "ort_mm": [
+    1884.9,
+    632.0,
+    147.0
+   ],
+   "teile": [
+    "HV_Zweig_2",
+    "Vorladeschuetz.b",
+    "Vorladewiderstand.a"
+   ],
+   "grund": "Zweig OFFEN, kein Routenplaner-Weg: Routenplaner: kein Weg (Anschluss blockiert); Höhendefizit 0.0 mm, Gründe {'geraet:Schmelzsicherung': 8, 'box:zw': 8}, 16 Versuche",
+   "schwere": "B",
+   "vorschlag": "Anschlusslage ändern (Hülsen nicht gegeneinander richten, Abgriffbolzen weiter vom Partner) oder Biegeradius/gerades Stück beim Autor klären; dann Routenplaner (lugwahl.py) neu",
+   "quelle": "ausgabe_mess/s12/lauf_LFP.log, rp2/lauf_*.log",
+   "status": "behoben S12b"
+  },
+  {
+   "id": "F-S12-003",
+   "tor": "P1/VER-009",
+   "ort_mm": [
+    1734.5,
+    642.2,
+    129.7
+   ],
+   "teile": [
+    "HV_Zweig_3",
+    "Vorladewiderstand.b",
+    "Abgriff_plus"
+   ],
+   "grund": "Zweig OFFEN, kein Routenplaner-Weg: Routenplaner-Weg: Kabelschuh-Lage (Hülsenende/Richtung) passt nicht zum Anschluss des Planers; Höhendefizit 0.0 mm, Gründe {}, 0 Versuche (Direktlinie)",
+   "schwere": "B",
+   "vorschlag": "Anschlusslage ändern (Hülsen nicht gegeneinander richten, Abgriffbolzen weiter vom Partner) oder Biegeradius/gerades Stück beim Autor klären; dann Routenplaner (lugwahl.py) neu",
+   "quelle": "ausgabe_mess/s12/lauf_LFP.log, rp2/lauf_*.log",
+   "status": "behoben S12b"
+  },
+  {
+   "id": "F-S12-004",
+   "tor": "P1/VER-009",
+   "ort_mm": [
+    1620.8,
+    659.2,
+    178.0
+   ],
+   "teile": [
+    "HV_Zweig_4",
+    "Abgriff_plus",
+    "Schmelzsicherung.a"
+   ],
+   "grund": "Zweig OFFEN, kein Routenplaner-Weg: Routenplaner: kein Weg (Anschluss blockiert); Höhendefizit 0.0 mm, Gründe {'geraet:Pyrosicherung': 138, 'box:zf': 42}, 180 Versuche",
+   "schwere": "B",
+   "vorschlag": "Anschlusslage ändern (Hülsen nicht gegeneinander richten, Abgriffbolzen weiter vom Partner) oder Biegeradius/gerades Stück beim Autor klären; dann Routenplaner (lugwahl.py) neu",
+   "quelle": "ausgabe_mess/s12/lauf_LFP.log, rp2/lauf_*.log",
+   "status": "behoben S12b"
+  },
+  {
+   "id": "F-S12-005",
+   "tor": "P1/VER-009",
+   "ort_mm": [
+    1912.5,
+    680.8,
+    139.0
+   ],
+   "teile": [
+    "HV_Zweig_5",
+    "Schmelzsicherung.b",
+    "HV40.plus"
+   ],
+   "grund": "Zweig OFFEN, kein Routenplaner-Weg: Routenplaner: kein Weg (Anschluss blockiert); Höhendefizit 0.0 mm, Gründe {'box:y0': 43, 'box:y0,zf': 57, 'box:y0,zw,zf': 24, 'box:y0,zw': 12}, 136 Versuche",
+   "schwere": "B",
+   "vorschlag": "Anschlusslage ändern (Hülsen nicht gegeneinander richten, Abgriffbolzen weiter vom Partner) oder Biegeradius/gerades Stück beim Autor klären; dann Routenplaner (lugwahl.py) neu",
+   "quelle": "ausgabe_mess/s12/lauf_LFP.log, rp2/lauf_*.log",
+   "status": "behoben S12b"
+  },
+  {
+   "id": "F-S12-006",
+   "tor": "P1/VER-009",
+   "ort_mm": [
+    1627.2,
+    694.2,
+    178.0
+   ],
+   "teile": [
+    "HV_Zweig_6",
+    "Abgriff_minus",
+    "HV40.minus"
+   ],
+   "grund": "Zweig OFFEN, kein Routenplaner-Weg: Routenplaner: kein Weg (Anschluss blockiert); Höhendefizit 0.0 mm, Gründe {}, 0 Versuche (Direktlinie)",
+   "schwere": "B",
+   "vorschlag": "Anschlusslage ändern (Hülsen nicht gegeneinander richten, Abgriffbolzen weiter vom Partner) oder Biegeradius/gerades Stück beim Autor klären; dann Routenplaner (lugwahl.py) neu",
+   "quelle": "ausgabe_mess/s12/lauf_LFP.log, rp2/lauf_*.log",
+   "status": "behoben S12b"
+  },
+  {
+   "id": "F-S12-007",
+   "tor": "P1/VER-009",
+   "ort_mm": [
+    1661.8,
+    659.2,
+    182.3
+   ],
+   "teile": [
+    "HV_Zweig_3",
+    "Vorladewiderstand.b",
+    "Abgriff_plus"
+   ],
+   "grund": "Nicht erfüllbar wegen Regel R = 5xD (30 mm) und gerades Stück 1xD: Hülsenenden 35 mm auseinander bei 52 mm Höhenunterschied, beide Hülsen zeigen gegeneinander (rp2/wege_laengste.json: 8 Paarungen ohne Weg)",
+   "schwere": "B",
+   "vorschlag": "Rückfrage Autor: Abgriff_plus weiter weg (Partnerabstand 100 mm gilt zwischen Bolzen, nicht zwischen Hülsenenden) oder Kabelschuh-Richtung vom Partner weg",
+   "quelle": "ausgabe_mess/s12/rp2/lauf_laengste.log",
+   "status": "behoben S12b"
+  },
+  {
+   "id": "F-S12-008",
+   "tor": "P1",
+   "ort_mm": [
+    1566.7,
+    621.6,
+    194.8
+   ],
+   "teile": [
+    "Schaltbox_Wanne",
+    "Schrumpfschlauch_HV_Zweig_6_Abgriff_minus__HV40.minus_OFFEN_B_HV40"
+   ],
+   "grund": "Durchdringung 114.9 mm³ (Wanddurchführung/Wanne: vorläufige Lösung, siehe F-S12-WD)",
+   "schwere": "B",
+   "vorschlag": "OFFEN-Zweig neu verlegen bzw. Anschlusslage ändern; Wanddurchführung: Entscheidung Autor",
+   "quelle": "ausgabe_mess/s12/pruefung_LFP.txt, kollort.json",
+   "status": "offen",
+   "stand_S12b": "Durchdringung 114.9 mm³ (Wanddurchführung/Wanne: vorläufige Lösung, siehe F-S12-WD)"
+  },
+  {
+   "id": "F-S12-009",
+   "tor": "P1",
+   "ort_mm": [
+    1837.4,
+    662.2,
+    147.5
+   ],
+   "teile": [
+    "HV_Zweig_2_Vorladeschuetz.b__Vorladewiderstand.a_OFFEN",
+    "Schmelzsicherung"
+   ],
+   "grund": "Durchdringung 828.4 mm³",
+   "schwere": "B",
+   "vorschlag": "OFFEN-Zweig neu verlegen bzw. Anschlusslage ändern; Wanddurchführung: Entscheidung Autor",
+   "quelle": "ausgabe_mess/s12/pruefung_LFP.txt, kollort.json",
+   "status": "offen",
+   "stand_S12b": "Durchdringung 828.4 mm³"
+  },
+  {
+   "id": "F-S12-010",
+   "tor": "P1",
+   "ort_mm": [
+    1804.5,
+    663.7,
+    139.7
+   ],
+   "teile": [
+    "HV_Zweig_2_Vorladeschuetz.b__Vorladewiderstand.a_OFFEN",
+    "Kabelschuh_HV_Zweig_4_Abgriff_plus__Schmelzsicherung.a_OFFEN_B_Schmelzsicherung"
+   ],
+   "grund": "Durchdringung 16.3 mm³",
+   "schwere": "B",
+   "vorschlag": "OFFEN-Zweig neu verlegen bzw. Anschlusslage ändern; Wanddurchführung: Entscheidung Autor",
+   "quelle": "ausgabe_mess/s12/pruefung_LFP.txt, kollort.json",
+   "status": "offen",
+   "stand_S12b": "Durchdringung 16.3 mm³"
+  },
+  {
+   "id": "F-S12-011",
+   "tor": "P1",
+   "ort_mm": [
+    1665.6,
+    659.5,
+    176.5
+   ],
+   "teile": [
+    "HV_Zweig_3_Vorladewiderstand.b__Abgriff_plus_OFFEN",
+    "Schiene_Hauptschuetz_plus.b__HV250.plus"
+   ],
+   "grund": "Durchdringung 101.7 mm³",
+   "schwere": "B",
+   "vorschlag": "OFFEN-Zweig neu verlegen bzw. Anschlusslage ändern; Wanddurchführung: Entscheidung Autor",
+   "quelle": "ausgabe_mess/s12/pruefung_LFP.txt, kollort.json",
+   "status": "behoben S12b"
+  },
+  {
+   "id": "F-S12-012",
+   "tor": "P1",
+   "ort_mm": [
+    1697.0,
+    661.7,
+    131.7
+   ],
+   "teile": [
+    "HV_Zweig_3_Vorladewiderstand.b__Abgriff_plus_OFFEN",
+    "Kabelschuh_HV_Zweig_3_Vorladewiderstand.b__Abgriff_plus_OFFEN_A_Vorladewiderstand"
+   ],
+   "grund": "Durchdringung 25.3 mm³",
+   "schwere": "B",
+   "vorschlag": "OFFEN-Zweig neu verlegen bzw. Anschlusslage ändern; Wanddurchführung: Entscheidung Autor",
+   "quelle": "ausgabe_mess/s12/pruefung_LFP.txt, kollort.json",
+   "status": "behoben S12b"
+  },
+  {
+   "id": "F-S12-013",
+   "tor": "P1",
+   "ort_mm": [
+    1661.3,
+    659.3,
+    180.4
+   ],
+   "teile": [
+    "HV_Zweig_3_Vorladewiderstand.b__Abgriff_plus_OFFEN",
+    "Kabelschuh_HV_Zweig_3_Vorladewiderstand.b__Abgriff_plus_OFFEN_B_Abgriff_plus"
+   ],
+   "grund": "Durchdringung 25.3 mm³",
+   "schwere": "B",
+   "vorschlag": "OFFEN-Zweig neu verlegen bzw. Anschlusslage ändern; Wanddurchführung: Entscheidung Autor",
+   "quelle": "ausgabe_mess/s12/pruefung_LFP.txt, kollort.json",
+   "status": "behoben S12b"
+  },
+  {
+   "id": "F-S12-014",
+   "tor": "P1",
+   "ort_mm": [
+    1664.4,
+    659.4,
+    178.3
+   ],
+   "teile": [
+    "HV_Zweig_3_Vorladewiderstand.b__Abgriff_plus_OFFEN",
+    "Schrumpfschlauch_Hauptschuetz_plus.b__HV250.plus"
+   ],
+   "grund": "Durchdringung 17.0 mm³",
+   "schwere": "B",
+   "vorschlag": "OFFEN-Zweig neu verlegen bzw. Anschlusslage ändern; Wanddurchführung: Entscheidung Autor",
+   "quelle": "ausgabe_mess/s12/pruefung_LFP.txt, kollort.json",
+   "status": "behoben S12b"
+  },
+  {
+   "id": "F-S12-015",
+   "tor": "P1",
+   "ort_mm": [
+    1698.1,
+    571.0,
+    171.5
+   ],
+   "teile": [
+    "HV_Zweig_4_Abgriff_plus__Schmelzsicherung.a_OFFEN",
+    "Schiene_Pyrosicherung.b__Hauptschuetz_plus.a"
+   ],
+   "grund": "Durchdringung 311.8 mm³",
+   "schwere": "B",
+   "vorschlag": "OFFEN-Zweig neu verlegen bzw. Anschlusslage ändern; Wanddurchführung: Entscheidung Autor",
+   "quelle": "ausgabe_mess/s12/pruefung_LFP.txt, kollort.json",
+   "status": "offen",
+   "stand_S12b": "Durchdringung 311.8 mm³"
+  },
+  {
+   "id": "F-S12-016",
+   "tor": "P1",
+   "ort_mm": [
+    1774.3,
+    580.1,
+    155.0
+   ],
+   "teile": [
+    "HV_Zweig_4_Abgriff_plus__Schmelzsicherung.a_OFFEN",
+    "Pyrosicherung"
+   ],
+   "grund": "Durchdringung 2484.4 mm³",
+   "schwere": "B",
+   "vorschlag": "OFFEN-Zweig neu verlegen bzw. Anschlusslage ändern; Wanddurchführung: Entscheidung Autor",
+   "quelle": "ausgabe_mess/s12/pruefung_LFP.txt, kollort.json",
+   "status": "offen",
+   "stand_S12b": "Durchdringung 2484.4 mm³"
+  },
+  {
+   "id": "F-S12-017",
+   "tor": "P1",
+   "ort_mm": [
+    1563.5,
+    529.9,
+    137.4
+   ],
+   "teile": [
+    "HV_Zweig_5_Schmelzsicherung.b__HV40.plus_OFFEN",
+    "Wanddurchfuehrung_0_2"
+   ],
+   "grund": "Durchdringung 191.5 mm³ (Wanddurchführung/Wanne: vorläufige Lösung, siehe F-S12-WD)",
+   "schwere": "B",
+   "vorschlag": "OFFEN-Zweig neu verlegen bzw. Anschlusslage ändern; Wanddurchführung: Entscheidung Autor",
+   "quelle": "ausgabe_mess/s12/pruefung_LFP.txt, kollort.json",
+   "status": "offen",
+   "stand_S12b": "Durchdringung 150.8 mm³ (Wanddurchführung/Wanne: vorläufige Lösung, siehe F-S12-WD)"
+  },
+  {
+   "id": "F-S12-018",
+   "tor": "P1",
+   "ort_mm": [
+    1572.7,
+    541.3,
+    168.4
+   ],
+   "teile": [
+    "HV_Zweig_5_Schmelzsicherung.b__HV40.plus_OFFEN",
+    "Wanddurchfuehrung_2_0"
+   ],
+   "grund": "Durchdringung 78.0 mm³ (Wanddurchführung/Wanne: vorläufige Lösung, siehe F-S12-WD)",
+   "schwere": "B",
+   "vorschlag": "OFFEN-Zweig neu verlegen bzw. Anschlusslage ändern; Wanddurchführung: Entscheidung Autor",
+   "quelle": "ausgabe_mess/s12/pruefung_LFP.txt, kollort.json",
+   "status": "offen",
+   "stand_S12b": "Durchdringung 246.6 mm³ (Wanddurchführung/Wanne: vorläufige Lösung, siehe F-S12-WD)"
+  },
+  {
+   "id": "F-S12-019",
+   "tor": "P1",
+   "ort_mm": [
+    1585.0,
+    659.0,
+    177.6
+   ],
+   "teile": [
+    "HV_Zweig_6_Abgriff_minus__HV40.minus_OFFEN",
+    "Schiene_Hauptschuetz_plus.b__HV250.plus"
+   ],
+   "grund": "Durchdringung 139.6 mm³",
+   "schwere": "A",
+   "vorschlag": "OFFEN-Zweig neu verlegen bzw. Anschlusslage ändern; Wanddurchführung: Entscheidung Autor",
+   "quelle": "ausgabe_mess/s12/pruefung_LFP.txt, kollort.json",
+   "status": "offen",
+   "stand_S12b": "Durchdringung 139.6 mm³"
+  },
+  {
+   "id": "F-S12-020",
+   "tor": "P1",
+   "ort_mm": [
+    1602.0,
+    688.6,
+    178.0
+   ],
+   "teile": [
+    "HV_Zweig_6_Abgriff_minus__HV40.minus_OFFEN",
+    "Schiene_Hauptschuetz_minus.b__HV250.minus"
+   ],
+   "grund": "Durchdringung 6.3 mm³",
+   "schwere": "B",
+   "vorschlag": "OFFEN-Zweig neu verlegen bzw. Anschlusslage ändern; Wanddurchführung: Entscheidung Autor",
+   "quelle": "ausgabe_mess/s12/pruefung_LFP.txt, kollort.json",
+   "status": "offen",
+   "stand_S12b": "Durchdringung 6.3 mm³"
+  },
+  {
+   "id": "F-S12-021",
+   "tor": "P1",
+   "ort_mm": [
+    1581.8,
+    653.4,
+    180.6
+   ],
+   "teile": [
+    "HV_Zweig_6_Abgriff_minus__HV40.minus_OFFEN",
+    "Wanddurchfuehrung_0_0"
+   ],
+   "grund": "Durchdringung 589.7 mm³ (Wanddurchführung/Wanne: vorläufige Lösung, siehe F-S12-WD)",
+   "schwere": "B",
+   "vorschlag": "OFFEN-Zweig neu verlegen bzw. Anschlusslage ändern; Wanddurchführung: Entscheidung Autor",
+   "quelle": "ausgabe_mess/s12/pruefung_LFP.txt, kollort.json",
+   "status": "offen",
+   "stand_S12b": "Durchdringung 589.7 mm³ (Wanddurchführung/Wanne: vorläufige Lösung, siehe F-S12-WD)"
+  },
+  {
+   "id": "F-S12-022",
+   "tor": "P1",
+   "ort_mm": [
+    1574.4,
+    640.5,
+    180.1
+   ],
+   "teile": [
+    "HV_Zweig_6_Abgriff_minus__HV40.minus_OFFEN",
+    "Wanddurchfuehrung_0_3"
+   ],
+   "grund": "Durchdringung 174.1 mm³ (Wanddurchführung/Wanne: vorläufige Lösung, siehe F-S12-WD)",
+   "schwere": "B",
+   "vorschlag": "OFFEN-Zweig neu verlegen bzw. Anschlusslage ändern; Wanddurchführung: Entscheidung Autor",
+   "quelle": "ausgabe_mess/s12/pruefung_LFP.txt, kollort.json",
+   "status": "offen",
+   "stand_S12b": "Durchdringung 174.1 mm³ (Wanddurchführung/Wanne: vorläufige Lösung, siehe F-S12-WD)"
+  },
+  {
+   "id": "F-S12-023",
+   "tor": "P1",
+   "ort_mm": [
+    1623.0,
+    724.9,
+    183.0
+   ],
+   "teile": [
+    "HV_Zweig_6_Abgriff_minus__HV40.minus_OFFEN",
+    "Kabelschuh_HV_Zweig_6_Abgriff_minus__HV40.minus_OFFEN_A_Abgriff_minus"
+   ],
+   "grund": "Durchdringung 433.8 mm³",
+   "schwere": "B",
+   "vorschlag": "OFFEN-Zweig neu verlegen bzw. Anschlusslage ändern; Wanddurchführung: Entscheidung Autor",
+   "quelle": "ausgabe_mess/s12/pruefung_LFP.txt, kollort.json",
+   "status": "offen",
+   "stand_S12b": "Durchdringung 433.8 mm³"
+  },
+  {
+   "id": "F-S12-024",
+   "tor": "P1",
+   "ort_mm": [
+    1564.7,
+    623.7,
+    177.6
+   ],
+   "teile": [
+    "HV_Zweig_6_Abgriff_minus__HV40.minus_OFFEN",
+    "Kabelschuh_HV_Zweig_6_Abgriff_minus__HV40.minus_OFFEN_B_HV40"
+   ],
+   "grund": "Durchdringung 111.0 mm³",
+   "schwere": "B",
+   "vorschlag": "OFFEN-Zweig neu verlegen bzw. Anschlusslage ändern; Wanddurchführung: Entscheidung Autor",
+   "quelle": "ausgabe_mess/s12/pruefung_LFP.txt, kollort.json",
+   "status": "offen",
+   "stand_S12b": "Durchdringung 111.0 mm³"
+  },
+  {
+   "id": "F-S12-025",
+   "tor": "P1",
+   "ort_mm": [
+    1590.8,
+    668.0,
+    177.9
+   ],
+   "teile": [
+    "HV_Zweig_6_Abgriff_minus__HV40.minus_OFFEN",
+    "Schrumpfschlauch_Hauptschuetz_plus.b__HV250.plus"
+   ],
+   "grund": "Durchdringung 16.5 mm³",
+   "schwere": "B",
+   "vorschlag": "OFFEN-Zweig neu verlegen bzw. Anschlusslage ändern; Wanddurchführung: Entscheidung Autor",
+   "quelle": "ausgabe_mess/s12/pruefung_LFP.txt, kollort.json",
+   "status": "offen",
+   "stand_S12b": "Durchdringung 16.5 mm³"
+  },
+  {
+   "id": "F-S12-026",
+   "tor": "P1",
+   "ort_mm": [
+    1605.0,
+    693.8,
+    178.5
+   ],
+   "teile": [
+    "HV_Zweig_6_Abgriff_minus__HV40.minus_OFFEN",
+    "Schrumpfschlauch_Hauptschuetz_minus.b__HV250.minus"
+   ],
+   "grund": "Durchdringung 37.5 mm³",
+   "schwere": "B",
+   "vorschlag": "OFFEN-Zweig neu verlegen bzw. Anschlusslage ändern; Wanddurchführung: Entscheidung Autor",
+   "quelle": "ausgabe_mess/s12/pruefung_LFP.txt, kollort.json",
+   "status": "offen",
+   "stand_S12b": "Durchdringung 37.5 mm³"
+  },
+  {
+   "id": "F-S12-027",
+   "tor": "P1",
+   "ort_mm": [
+    1656.6,
+    659.2,
+    178.0
+   ],
+   "teile": [
+    "Schiene_Hauptschuetz_plus.b__HV250.plus",
+    "Schrumpfschlauch_HV_Zweig_3_Vorladewiderstand.b__Abgriff_plus_OFFEN_B_Abgriff_plus"
+   ],
+   "grund": "Durchdringung 3.3 mm³",
+   "schwere": "B",
+   "vorschlag": "OFFEN-Zweig neu verlegen bzw. Anschlusslage ändern; Wanddurchführung: Entscheidung Autor",
+   "quelle": "ausgabe_mess/s12/pruefung_LFP.txt, kollort.json",
+   "status": "behoben S12b"
+  },
+  {
+   "id": "F-S12-028",
+   "tor": "P1",
+   "ort_mm": [
+    1627.2,
+    727.2,
+    177.9
+   ],
+   "teile": [
+    "Schiene_Shunt.b__Hauptschuetz_minus.a",
+    "Schrumpfschlauch_HV_Zweig_6_Abgriff_minus__HV40.minus_OFFEN_A_Abgriff_minus"
+   ],
+   "grund": "Durchdringung 3.9 mm³",
+   "schwere": "B",
+   "vorschlag": "OFFEN-Zweig neu verlegen bzw. Anschlusslage ändern; Wanddurchführung: Entscheidung Autor",
+   "quelle": "ausgabe_mess/s12/pruefung_LFP.txt, kollort.json",
+   "status": "offen",
+   "stand_S12b": "Durchdringung 3.9 mm³"
+  },
+  {
+   "id": "F-S12-029",
+   "tor": "P1",
+   "ort_mm": [
+    1620.8,
+    659.2,
+    178.2
+   ],
+   "teile": [
+    "Abgriffbolzen_Abgriff_plus",
+    "Schrumpfschlauch_Hauptschuetz_plus.b__HV250.plus"
+   ],
+   "grund": "Durchdringung 25.1 mm³",
+   "schwere": "B",
+   "vorschlag": "OFFEN-Zweig neu verlegen bzw. Anschlusslage ändern; Wanddurchführung: Entscheidung Autor",
+   "quelle": "ausgabe_mess/s12/pruefung_LFP.txt, kollort.json",
+   "status": "offen",
+   "stand_S12b": "Durchdringung 25.1 mm³"
+  },
+  {
+   "id": "F-S12-030",
+   "tor": "P1",
+   "ort_mm": [
+    1627.2,
+    694.2,
+    178.2
+   ],
+   "teile": [
+    "Abgriffbolzen_Abgriff_minus",
+    "Schrumpfschlauch_Hauptschuetz_minus.b__HV250.minus"
+   ],
+   "grund": "Durchdringung 25.1 mm³",
+   "schwere": "B",
+   "vorschlag": "OFFEN-Zweig neu verlegen bzw. Anschlusslage ändern; Wanddurchführung: Entscheidung Autor",
+   "quelle": "ausgabe_mess/s12/pruefung_LFP.txt, kollort.json",
+   "status": "offen",
+   "stand_S12b": "Durchdringung 25.1 mm³"
+  },
+  {
+   "id": "F-S12-031",
+   "tor": "P1",
+   "ort_mm": [
+    1577.4,
+    587.6,
+    120.0
+   ],
+   "teile": [
+    "Wanddurchfuehrung_0_2",
+    "Hauptschuetz_plus"
+   ],
+   "grund": "Durchdringung 31.9 mm³ (Wanddurchführung/Wanne: vorläufige Lösung, siehe F-S12-WD)",
+   "schwere": "B",
+   "vorschlag": "OFFEN-Zweig neu verlegen bzw. Anschlusslage ändern; Wanddurchführung: Entscheidung Autor",
+   "quelle": "ausgabe_mess/s12/pruefung_LFP.txt, kollort.json",
+   "status": "offen",
+   "stand_S12b": "Durchdringung 250.7 mm³ (Wanddurchführung/Wanne: vorläufige Lösung, siehe F-S12-WD)"
+  },
+  {
+   "id": "F-S12-032",
+   "tor": "P1",
+   "ort_mm": [
+    1578.2,
+    578.8,
+    117.8
+   ],
+   "teile": [
+    "Wanddurchfuehrung_0_2",
+    "Linsenkopf_132_M5_BT-711"
+   ],
+   "grund": "Durchdringung 31.9 mm³ (Wanddurchführung/Wanne: vorläufige Lösung, siehe F-S12-WD)",
+   "schwere": "B",
+   "vorschlag": "OFFEN-Zweig neu verlegen bzw. Anschlusslage ändern; Wanddurchführung: Entscheidung Autor",
+   "quelle": "ausgabe_mess/s12/pruefung_LFP.txt, kollort.json",
+   "status": "offen",
+   "stand_S12b": "Durchdringung 76.7 mm³ (Wanddurchführung/Wanne: vorläufige Lösung, siehe F-S12-WD)"
+  },
+  {
+   "id": "F-S12-033",
+   "tor": "P1",
+   "ort_mm": [
+    1569.5,
+    559.3,
+    116.3
+   ],
+   "teile": [
+    "Wanddurchfuehrung_0_2",
+    "Deckel"
+   ],
+   "grund": "Durchdringung 1916.6 mm³ (Wanddurchführung/Wanne: vorläufige Lösung, siehe F-S12-WD)",
+   "schwere": "B",
+   "vorschlag": "OFFEN-Zweig neu verlegen bzw. Anschlusslage ändern; Wanddurchführung: Entscheidung Autor",
+   "quelle": "ausgabe_mess/s12/pruefung_LFP.txt, kollort.json",
+   "status": "behoben S12b"
+  },
+  {
+   "id": "F-S12-034",
+   "tor": "P1",
+   "ort_mm": [
+    1563.5,
+    621.6,
+    188.7
+   ],
+   "teile": [
+    "Wanddurchfuehrung_0_3",
+    "Schrumpfschlauch_HV_Zweig_6_Abgriff_minus__HV40.minus_OFFEN_B_HV40"
+   ],
+   "grund": "Durchdringung 190.9 mm³ (Wanddurchführung/Wanne: vorläufige Lösung, siehe F-S12-WD)",
+   "schwere": "B",
+   "vorschlag": "OFFEN-Zweig neu verlegen bzw. Anschlusslage ändern; Wanddurchführung: Entscheidung Autor",
+   "quelle": "ausgabe_mess/s12/pruefung_LFP.txt, kollort.json",
+   "status": "offen",
+   "stand_S12b": "Durchdringung 190.9 mm³ (Wanddurchführung/Wanne: vorläufige Lösung, siehe F-S12-WD)"
+  },
+  {
+   "id": "F-S12-035",
+   "tor": "P1",
+   "ort_mm": [
+    1563.2,
+    548.3,
+    130.0
+   ],
+   "teile": [
+    "Wanddurchfuehrung_2_0",
+    "Schrumpfschlauch_HV_Zweig_5_Schmelzsicherung.b__HV40.plus_OFFEN_B_HV40"
+   ],
+   "grund": "Durchdringung 34.2 mm³ (Wanddurchführung/Wanne: vorläufige Lösung, siehe F-S12-WD)",
+   "schwere": "B",
+   "vorschlag": "OFFEN-Zweig neu verlegen bzw. Anschlusslage ändern; Wanddurchführung: Entscheidung Autor",
+   "quelle": "ausgabe_mess/s12/pruefung_LFP.txt, kollort.json",
+   "status": "offen",
+   "stand_S12b": "Durchdringung 42.2 mm³ (Wanddurchführung/Wanne: vorläufige Lösung, siehe F-S12-WD)"
+  },
+  {
+   "id": "F-S12-036",
+   "tor": "P1",
+   "ort_mm": [
+    1637.2,
+    659.2,
+    178.2
+   ],
+   "teile": [
+    "Kabelschuh_HV_Zweig_3_Vorladewiderstand.b__Abgriff_plus_OFFEN_B_Abgriff_plus",
+    "Schrumpfschlauch_Hauptschuetz_plus.b__HV250.plus"
+   ],
+   "grund": "Durchdringung 210.3 mm³",
+   "schwere": "B",
+   "vorschlag": "OFFEN-Zweig neu verlegen bzw. Anschlusslage ändern; Wanddurchführung: Entscheidung Autor",
+   "quelle": "ausgabe_mess/s12/pruefung_LFP.txt, kollort.json",
+   "status": "behoben S12b"
+  },
+  {
+   "id": "F-S12-037",
+   "tor": "P1",
+   "ort_mm": [
+    1804.5,
+    664.0,
+    139.7
+   ],
+   "teile": [
+    "Kabelschuh_HV_Zweig_4_Abgriff_plus__Schmelzsicherung.a_OFFEN_B_Schmelzsicherung",
+    "Schrumpfschlauch_HV_Zweig_2_Vorladeschuetz.b__Vorladewiderstand.a_OFFEN_B_Vorladewiderstand"
+   ],
+   "grund": "Durchdringung 8.1 mm³",
+   "schwere": "B",
+   "vorschlag": "OFFEN-Zweig neu verlegen bzw. Anschlusslage ändern; Wanddurchführung: Entscheidung Autor",
+   "quelle": "ausgabe_mess/s12/pruefung_LFP.txt, kollort.json",
+   "status": "offen",
+   "stand_S12b": "Durchdringung 8.1 mm³"
+  },
+  {
+   "id": "F-S12-038",
+   "tor": "P1",
+   "ort_mm": [
+    1627.2,
+    696.8,
+    178.2
+   ],
+   "teile": [
+    "Kabelschuh_HV_Zweig_6_Abgriff_minus__HV40.minus_OFFEN_A_Abgriff_minus",
+    "Schrumpfschlauch_Hauptschuetz_minus.b__HV250.minus"
+   ],
+   "grund": "Durchdringung 139.6 mm³",
+   "schwere": "B",
+   "vorschlag": "OFFEN-Zweig neu verlegen bzw. Anschlusslage ändern; Wanddurchführung: Entscheidung Autor",
+   "quelle": "ausgabe_mess/s12/pruefung_LFP.txt, kollort.json",
+   "status": "offen",
+   "stand_S12b": "Durchdringung 139.6 mm³"
+  },
+  {
+   "id": "F-S12-039",
+   "tor": "P6",
+   "ort_mm": [
+    1696.5,
+    661.7,
+    129.7
+   ],
+   "teile": [
+    "HV_Zweig_3_Vorladewiderstand.b__Abgriff_plus_OFFEN"
+   ],
+   "grund": "Knick am Kabelschuh 57 Grad; Knick am Kabelschuh 57 Grad (R_min 0.0 mm, soll 30.0 mm)",
+   "schwere": "B",
+   "vorschlag": "Kabel: gerades Stück 1xD und Bogen R>=5xD ermöglichen (Direktlinie ersetzen); HV_Plus/HV_Minus: Eintritt in hv_leitung um 1xD anheben (schaltbox._layout)",
+   "quelle": "ausgabe_mess/s12/p6_p7_LFP.json",
+   "status": "behoben S12b"
+  },
+  {
+   "id": "F-S12-040",
+   "tor": "P6",
+   "ort_mm": [
+    1627.2,
+    732.2,
+    183.3
+   ],
+   "teile": [
+    "HV_Zweig_6_Abgriff_minus__HV40.minus_OFFEN"
+   ],
+   "grund": "Knick am Kabelschuh 150 Grad; Knick am Kabelschuh 88 Grad (R_min 0.0 mm, soll 40.0 mm)",
+   "schwere": "B",
+   "vorschlag": "Kabel: gerades Stück 1xD und Bogen R>=5xD ermöglichen (Direktlinie ersetzen); HV_Plus/HV_Minus: Eintritt in hv_leitung um 1xD anheben (schaltbox._layout)",
+   "quelle": "ausgabe_mess/s12/p6_p7_LFP.json",
+   "status": "offen",
+   "stand_S12b": "Knick am Kabelschuh 150 Grad; Knick am Kabelschuh 88 Grad (R_min 0.0 mm, soll 40.0 mm)"
+  },
+  {
+   "id": "F-S12-041",
+   "tor": "P6",
+   "ort_mm": [
+    1994.5,
+    62.2,
+    155.0
+   ],
+   "teile": [
+    "HV_Plus"
+   ],
+   "grund": "gerades Stück hinter der Hülse 0.0 mm < 14.0 (R_min 70.0 mm, soll 70.0 mm)",
+   "schwere": "B",
+   "vorschlag": "Kabel: gerades Stück 1xD und Bogen R>=5xD ermöglichen (Direktlinie ersetzen); HV_Plus/HV_Minus: Eintritt in hv_leitung um 1xD anheben (schaltbox._layout)",
+   "quelle": "ausgabe_mess/s12/p6_p7_LFP.json",
+   "status": "offen",
+   "stand_S12b": "gerades Stück hinter der Hülse 0.0 mm < 14.0 (R_min 70.0 mm, soll 70.0 mm)"
+  },
+  {
+   "id": "F-S12-042",
+   "tor": "P6",
+   "ort_mm": [
+    1994.5,
+    1367.8,
+    155.0
+   ],
+   "teile": [
+    "HV_Minus"
+   ],
+   "grund": "gerades Stück hinter der Hülse 0.0 mm < 14.0 (R_min 70.0 mm, soll 70.0 mm)",
+   "schwere": "B",
+   "vorschlag": "Kabel: gerades Stück 1xD und Bogen R>=5xD ermöglichen (Direktlinie ersetzen); HV_Plus/HV_Minus: Eintritt in hv_leitung um 1xD anheben (schaltbox._layout)",
+   "quelle": "ausgabe_mess/s12/p6_p7_LFP.json",
+   "status": "offen",
+   "stand_S12b": "gerades Stück hinter der Hülse 0.0 mm < 14.0 (R_min 70.0 mm, soll 70.0 mm)"
+  },
+  {
+   "id": "F-S12-043",
+   "tor": "P2",
+   "ort_mm": null,
+   "teile": [
+    "Kabelschuh_HV_Zweig_2_Vorladeschuetz_b__Vorladewiderstand_a_OFFEN_B_Vorladewiderstand",
+    "Kabelschuh_HV_Zweig_4_Abgriff_plus__Schmelzsicherung_a_OFFEN_B_Schmelzsicherung"
+   ],
+   "grund": "Geräteklemmen / Schützpole / Sicherungen / Shunt: 32 Stellen unter 10 mm, kleinster Abstand 2.36 mm",
+   "schwere": "A",
+   "vorschlag": "Abstand >=10 mm herstellen (Teile versetzen) oder Isolierung/Kriechstrecke nachweisen; Entscheidung Autor",
+   "quelle": "entwicklung/luftstrecke3d_S12.json",
+   "status": "offen",
+   "stand_S12b": "Geräteklemmen / Schützpole / Sicherungen / Shunt: 35 Stellen unter 10 mm, kleinster Abstand 0.0 mm"
+  },
+  {
+   "id": "F-S12-044",
+   "tor": "P2",
+   "ort_mm": null,
+   "teile": [
+    "Mutter_100_M8_BT_440",
+    "Schaltbox_Wanne"
+   ],
+   "grund": "Sonstige: 8 Stellen unter 10 mm, kleinster Abstand 1.6 mm",
+   "schwere": "A",
+   "vorschlag": "Abstand >=10 mm herstellen (Teile versetzen) oder Isolierung/Kriechstrecke nachweisen; Entscheidung Autor",
+   "quelle": "entwicklung/luftstrecke3d_S12.json",
+   "status": "offen",
+   "stand_S12b": "Sonstige: 8 Stellen unter 10 mm, kleinster Abstand 1.6 mm"
+  },
+  {
+   "id": "F-S12-045",
+   "tor": "P2",
+   "ort_mm": null,
+   "teile": [
+    "Kabelschuh_HV_Zweig_5_Schmelzsicherung_b__HV40_plus_OFFEN_B_HV40",
+    "Schaltbox_Wanne"
+   ],
+   "grund": "Stecker (HV250, HV40): 14 Stellen unter 10 mm, kleinster Abstand 4.25 mm",
+   "schwere": "A",
+   "vorschlag": "Abstand >=10 mm herstellen (Teile versetzen) oder Isolierung/Kriechstrecke nachweisen; Entscheidung Autor",
+   "quelle": "entwicklung/luftstrecke3d_S12.json",
+   "status": "offen",
+   "stand_S12b": "Stecker (HV250, HV40): 15 Stellen unter 10 mm, kleinster Abstand 3.0 mm"
+  },
+  {
+   "id": "F-S12-046",
+   "tor": "P2",
+   "ort_mm": null,
+   "teile": [
+    "Schiene_HV_ein_plus__Pyrosicherung_a",
+    "Schaltbox_Deckel"
+   ],
+   "grund": "HV-Eingang / Durchführung: 4 Stellen unter 10 mm, kleinster Abstand 2.5 mm",
+   "schwere": "A",
+   "vorschlag": "Abstand >=10 mm herstellen (Teile versetzen) oder Isolierung/Kriechstrecke nachweisen; Entscheidung Autor",
+   "quelle": "entwicklung/luftstrecke3d_S12.json",
+   "status": "offen",
+   "stand_S12b": "HV-Eingang / Durchführung: 4 Stellen unter 10 mm, kleinster Abstand 2.5 mm"
+  },
+  {
+   "id": "F-S12-047",
+   "tor": "P2",
+   "ort_mm": null,
+   "teile": [
+    "HV_Zweig_2_Vorladeschuetz_b__Vorladewiderstand_a_OFFEN",
+    "Scheibe_Schmelzsicherung_a"
+   ],
+   "grund": "Kabel über blankem Bolzen anderen Potentials: 2 Stellen unter 10 mm, kleinster Abstand 8.03 mm",
+   "schwere": "A",
+   "vorschlag": "Abstand >=10 mm herstellen (Teile versetzen) oder Isolierung/Kriechstrecke nachweisen; Entscheidung Autor",
+   "quelle": "entwicklung/luftstrecke3d_S12.json",
+   "status": "offen",
+   "stand_S12b": "Kabel über blankem Bolzen anderen Potentials: 2 Stellen unter 10 mm, kleinster Abstand 8.03 mm"
+  },
+  {
+   "id": "F-S12-048",
+   "tor": "P1/NMC",
+   "ort_mm": [
+    1825.6,
+    68.5,
+    149.0
+   ],
+   "teile": [
+    "verbinder.hv_leitung",
+    "HV_Plus/HV_Minus (NMC)"
+   ],
+   "grund": "Montage NMC bricht technisch ab: Rohrzug Ecke 2 zu kurz für Radius 60 mm (Teilstück 75,5 mm, Layout-Eintritt x=285)",
+   "schwere": "B",
+   "vorschlag": "NMC-Layout (HV-Eingang) ändern oder Radius mit Autor klären",
+   "quelle": "ausgabe_mess/s12/lauf_NMC.log",
+   "status": "offen",
+   "stand_S12b": "Montage NMC bricht technisch ab: Rohrzug Ecke 2 zu kurz für Radius 60 mm (Teilstück 75,5 mm, Layout-Eintritt x=285)"
+  },
+  {
+   "id": "F-S12-049",
+   "tor": "P1/V-003",
+   "ort_mm": null,
+   "teile": [
+    "Wanddurchfuehrung_x0_2"
+   ],
+   "grund": "Überstand innen 14 mm (statt 20, 1 mm Luft zum Gerät), Kragen außen 6 mm; Entscheidung Autor offen (vorläufige Lösung Opus, benannter Punkt)",
+   "schwere": "B",
+   "vorschlag": "Alternative: Durchbruch verschieben (TORE_S12.md §Wanddurchführung); Entscheidung Autor",
+   "quelle": "ausgabe_mess/s12/lauf_LFP.log",
+   "status": "offen",
+   "stand_S12b": "Überstand innen 14 mm (statt 20, 1 mm Luft zum Gerät), Kragen außen 6 mm; Entscheidung Autor offen (vorläufige Lösung Opus, benannter Punkt)"
+  },
+  {
+   "id": "F-S12-050",
+   "tor": "P1/V-003",
+   "ort_mm": null,
+   "teile": [
+    "Wanddurchfuehrung_x0_3"
+   ],
+   "grund": "Überstand innen 14 mm (statt 20, 1 mm Luft zum Gerät), Kragen außen 6 mm; Entscheidung Autor offen (vorläufige Lösung Opus, benannter Punkt)",
+   "schwere": "B",
+   "vorschlag": "Alternative: Durchbruch verschieben (TORE_S12.md §Wanddurchführung); Entscheidung Autor",
+   "quelle": "ausgabe_mess/s12/lauf_LFP.log",
+   "status": "offen",
+   "stand_S12b": "Überstand innen 14 mm (statt 20, 1 mm Luft zum Gerät), Kragen außen 6 mm; Entscheidung Autor offen (vorläufige Lösung Opus, benannter Punkt)"
+  },
+  {
+   "id": "F-S12-051",
+   "tor": "P1/V-003",
+   "ort_mm": null,
+   "teile": [
+    "Wanddurchfuehrung_y0_0"
+   ],
+   "grund": "Überstand innen 12 mm (statt 20, 1 mm Luft zum Gerät), Kragen außen 8 mm; Entscheidung Autor offen (vorläufige Lösung Opus, benannter Punkt)",
+   "schwere": "B",
+   "vorschlag": "Alternative: Durchbruch verschieben (TORE_S12.md §Wanddurchführung); Entscheidung Autor",
+   "quelle": "ausgabe_mess/s12/lauf_LFP.log",
+   "status": "offen",
+   "stand_S12b": "Überstand innen 12 mm (statt 20, 1 mm Luft zum Gerät), Kragen außen 8 mm; Entscheidung Autor offen (vorläufige Lösung Opus, benannter Punkt)"
+  },
+  {
+   "id": "F-S12-052",
+   "tor": "P3/P5",
+   "ort_mm": null,
+   "teile": [
+    "pm/zerlegung/BT-710/baum.json",
+    "teile.json"
+   ],
+   "grund": "Seit Zerlegungslauf S10 (a80dd3c) fehlen in baum.json Muttern, Scheiben und Bolzen als Knoten art=normteil: nur 38 Normteile (24 Linsenkopf, 14 Kabelschuhe) statt 64 bei 7a2f236; teile.json führt sie weiter als CAD-Körper (20 Muttern, 16 Scheiben, 14 Bolzen)",
+   "schwere": "B",
+   "vorschlag": "Zuordnung in der Zerlegung prüfen, wenn stufe0 für S12 läuft (Opus-Vorgabe: nicht jetzt reparieren)",
+   "quelle": "Opus-Mitteilung 2026-12-01; pm/zerlegung/BT-710/baum.json, teile.json",
+   "status": "offen",
+   "stand_S12b": "Seit Zerlegungslauf S10 (a80dd3c) fehlen in baum.json Muttern, Scheiben und Bolzen als Knoten art=normteil: nur 38 Normteile (24 Linsenkopf, 14 Kabelschuhe) statt 64 bei 7a2f236; teile.json führt sie weiter als CAD-Körper (20 Muttern, 16 Scheiben, 14 Bolzen)"
+  },
+  {
+   "id": "F-S12b-001",
+   "tor": "P1/VER-009",
+   "ort_mm": [
+    1884.9,
+    632.0,
+    147.0
+   ],
+   "teile": [
+    "HV_Zweig_2",
+    "Vorladeschuetz.b",
+    "Vorladewiderstand.a"
+   ],
+   "grund": "Zweig OFFEN, kein Routenplaner-Weg: Höhendefizit 0.0 mm, Gründe {'geraet:Schmelzsicherung': 16, 'box:zw': 8}, 24 Versuche",
+   "schwere": "B",
+   "vorschlag": "Anschlusslage ändern (Hülsen nicht gegeneinander richten, Abgriffbolzen weiter vom Partner) oder Biegeradius/gerades Stück beim Autor klären; dann Routenplaner (lugwahl.py) neu",
+   "quelle": "ausgabe_mess/s12/lauf_LFP.log, rp2/lauf_*.log",
+   "status": "neu S12b"
+  },
+  {
+   "id": "F-S12b-002",
+   "tor": "P1/VER-009",
+   "ort_mm": [
+    1620.8,
+    659.2,
+    178.0
+   ],
+   "teile": [
+    "HV_Zweig_4",
+    "Abgriff_plus",
+    "Schmelzsicherung.a"
+   ],
+   "grund": "Zweig OFFEN, kein Routenplaner-Weg: Höhendefizit 0.0 mm, Gründe {'geraet:Pyrosicherung': 138, 'box:zf': 71}, 209 Versuche",
+   "schwere": "B",
+   "vorschlag": "Anschlusslage ändern (Hülsen nicht gegeneinander richten, Abgriffbolzen weiter vom Partner) oder Biegeradius/gerades Stück beim Autor klären; dann Routenplaner (lugwahl.py) neu",
+   "quelle": "ausgabe_mess/s12/lauf_LFP.log, rp2/lauf_*.log",
+   "status": "neu S12b"
+  },
+  {
+   "id": "F-S12b-003",
+   "tor": "P1/VER-009",
+   "ort_mm": [
+    1912.5,
+    680.8,
+    139.0
+   ],
+   "teile": [
+    "HV_Zweig_5",
+    "Schmelzsicherung.b",
+    "HV40.plus"
+   ],
+   "grund": "Zweig OFFEN, kein Routenplaner-Weg: Höhendefizit 0.0 mm, Gründe {'box:y0,zf': 48, 'box:y0,zw,zf': 24, 'box:y0': 24, 'box:y0,zw': 12}, 108 Versuche",
+   "schwere": "B",
+   "vorschlag": "Anschlusslage ändern (Hülsen nicht gegeneinander richten, Abgriffbolzen weiter vom Partner) oder Biegeradius/gerades Stück beim Autor klären; dann Routenplaner (lugwahl.py) neu",
+   "quelle": "ausgabe_mess/s12/lauf_LFP.log, rp2/lauf_*.log",
+   "status": "neu S12b"
+  },
+  {
+   "id": "F-S12b-004",
+   "tor": "P1/VER-009",
+   "ort_mm": [
+    1627.2,
+    694.2,
+    178.0
+   ],
+   "teile": [
+    "HV_Zweig_6",
+    "Abgriff_minus",
+    "HV40.minus"
+   ],
+   "grund": "Zweig OFFEN, kein Routenplaner-Weg: Höhendefizit 0.0 mm, Gründe {}, 0 Versuche (Direktlinie)",
+   "schwere": "B",
+   "vorschlag": "Anschlusslage ändern (Hülsen nicht gegeneinander richten, Abgriffbolzen weiter vom Partner) oder Biegeradius/gerades Stück beim Autor klären; dann Routenplaner (lugwahl.py) neu",
+   "quelle": "ausgabe_mess/s12/lauf_LFP.log, rp2/lauf_*.log",
+   "status": "neu S12b"
+  },
+  {
+   "id": "F-S12b-005",
+   "tor": "P1",
+   "ort_mm": [
+    1734.5,
+    655.2,
+    118.4
+   ],
+   "teile": [
+    "Schaltbox_Wanne",
+    "Lasche_Zweig_3_Vorladewiderstand.b__Abgriff_plus"
+   ],
+   "grund": "Durchdringung 46.1 mm³ (Wanddurchführung/Wanne: vorläufige Lösung, siehe F-S12-WD)",
+   "schwere": "B",
+   "vorschlag": "OFFEN-Zweig neu verlegen bzw. Anschlusslage ändern; Wanddurchführung: Entscheidung Autor",
+   "quelle": "ausgabe_mess/s12/pruefung_LFP.txt, kollort.json",
+   "status": "neu S12b"
+  },
+  {
+   "id": "F-S12b-007",
+   "tor": "P1",
+   "ort_mm": [
+    1825.1,
+    658.1,
+    161.2
+   ],
+   "teile": [
+    "HV_Zweig_2_Vorladeschuetz.b__Vorladewiderstand.a_OFFEN",
+    "Lasche_Zweig_1_Pyrosicherung.b__Vorladeschuetz.a"
+   ],
+   "grund": "Durchdringung 31.0 mm³",
+   "schwere": "B",
+   "vorschlag": "OFFEN-Zweig neu verlegen bzw. Anschlusslage ändern; Wanddurchführung: Entscheidung Autor",
+   "quelle": "ausgabe_mess/s12/pruefung_LFP.txt, kollort.json",
+   "status": "neu S12b"
+  },
+  {
+   "id": "F-S12b-014",
+   "tor": "P1",
+   "ort_mm": [
+    1933.0,
+    609.2,
+    147.3
+   ],
+   "teile": [
+    "HV_Zweig_5_Schmelzsicherung.b__HV40.plus_OFFEN",
+    "Vorladeschuetz"
+   ],
+   "grund": "Durchdringung 3474.9 mm³",
+   "schwere": "B",
+   "vorschlag": "OFFEN-Zweig neu verlegen bzw. Anschlusslage ändern; Wanddurchführung: Entscheidung Autor",
+   "quelle": "ausgabe_mess/s12/pruefung_LFP.txt, kollort.json",
+   "status": "neu S12b"
+  },
+  {
+   "id": "F-S12b-024",
+   "tor": "P1",
+   "ort_mm": [
+    1632.0,
+    659.2,
+    181.0
+   ],
+   "teile": [
+    "Lasche_Zweig_3_Vorladewiderstand.b__Abgriff_plus",
+    "Kabelschuh_HV_Zweig_4_Abgriff_plus__Schmelzsicherung.a_OFFEN_A_Abgriff_plus"
+   ],
+   "grund": "Durchdringung 24.0 mm³",
+   "schwere": "B",
+   "vorschlag": "OFFEN-Zweig neu verlegen bzw. Anschlusslage ändern; Wanddurchführung: Entscheidung Autor",
+   "quelle": "ausgabe_mess/s12/pruefung_LFP.txt, kollort.json",
+   "status": "neu S12b"
+  },
+  {
+   "id": "F-S12b-025",
+   "tor": "P1",
+   "ort_mm": [
+    1620.8,
+    659.2,
+    178.4
+   ],
+   "teile": [
+    "Lasche_Zweig_3_Vorladewiderstand.b__Abgriff_plus",
+    "Schrumpfschlauch_Hauptschuetz_plus.b__HV250.plus"
+   ],
+   "grund": "Durchdringung 129.8 mm³",
+   "schwere": "B",
+   "vorschlag": "OFFEN-Zweig neu verlegen bzw. Anschlusslage ändern; Wanddurchführung: Entscheidung Autor",
+   "quelle": "ausgabe_mess/s12/pruefung_LFP.txt, kollort.json",
+   "status": "neu S12b"
+  },
+  {
+   "id": "F-S12b-032",
+   "tor": "P1",
+   "ort_mm": [
+    1933.0,
+    626.9,
+    127.5
+   ],
+   "teile": [
+    "Vorladeschuetz",
+    "Schrumpfschlauch_HV_Zweig_5_Schmelzsicherung.b__HV40.plus_OFFEN_A_Schmelzsicherung"
+   ],
+   "grund": "Durchdringung 133.3 mm³",
+   "schwere": "B",
+   "vorschlag": "OFFEN-Zweig neu verlegen bzw. Anschlusslage ändern; Wanddurchführung: Entscheidung Autor",
+   "quelle": "ausgabe_mess/s12/pruefung_LFP.txt, kollort.json",
+   "status": "neu S12b"
+  },
+  {
+   "id": "F-S12b-L01",
+   "tor": "P1/Lasche",
+   "ort_mm": [
+    1825.1,
+    658.1,
+    161.2
+   ],
+   "teile": [
+    "Lasche_Zweig_1_Pyrosicherung_b__Vorladeschuetz_a",
+    "HV_Zweig_2_Vorladeschuetz_b__Vorladewiderstand_a_OFFEN"
+   ],
+   "grund": "Lasche durchdringt HV_Zweig_2_Vorladeschuetz_b__Vorladewiderstand_a_OFFEN: 31.0 mm³ (Prüflücke: Lasche und Schiene liegen in derselben Position, montage.py prüft nur zwischen Positionen; geprüft mit lasche_koll.py)",
+   "schwere": "B",
+   "vorschlag": "Laschenführung/Pad ändern (Pad-Kantenlänge, Ebene, Richtung) oder Abgangsrichtung vom Autor",
+   "quelle": "ausgabe_mess/s12b/lasche_koll.json",
+   "status": "neu S12b"
+  },
+  {
+   "id": "F-S12b-L02",
+   "tor": "P1/Lasche",
+   "ort_mm": [
+    1734.5,
+    655.2,
+    162.0
+   ],
+   "teile": [
+    "Lasche_Zweig_1_Pyrosicherung_b__Vorladeschuetz_a",
+    "Lasche_Zweig_3_Vorladewiderstand_b__Abgriff_plus"
+   ],
+   "grund": "Lasche durchdringt Lasche_Zweig_3_Vorladewiderstand_b__Abgriff_plus: 18.0 mm³ (Prüflücke: Lasche und Schiene liegen in derselben Position, montage.py prüft nur zwischen Positionen; geprüft mit lasche_koll.py)",
+   "schwere": "B",
+   "vorschlag": "Laschenführung/Pad ändern (Pad-Kantenlänge, Ebene, Richtung) oder Abgangsrichtung vom Autor",
+   "quelle": "ausgabe_mess/s12b/lasche_koll.json",
+   "status": "neu S12b"
+  },
+  {
+   "id": "F-S12b-L03",
+   "tor": "P1/Lasche",
+   "ort_mm": [
+    1734.5,
+    655.2,
+    118.4
+   ],
+   "teile": [
+    "Lasche_Zweig_3_Vorladewiderstand_b__Abgriff_plus",
+    "Schaltbox_Wanne"
+   ],
+   "grund": "Lasche durchdringt Schaltbox_Wanne: 46.1 mm³ (Prüflücke: Lasche und Schiene liegen in derselben Position, montage.py prüft nur zwischen Positionen; geprüft mit lasche_koll.py)",
+   "schwere": "B",
+   "vorschlag": "Laschenführung/Pad ändern (Pad-Kantenlänge, Ebene, Richtung) oder Abgangsrichtung vom Autor",
+   "quelle": "ausgabe_mess/s12b/lasche_koll.json",
+   "status": "neu S12b"
+  },
+  {
+   "id": "F-S12b-L04",
+   "tor": "P1/Lasche",
+   "ort_mm": [
+    1734.5,
+    655.2,
+    162.0
+   ],
+   "teile": [
+    "Lasche_Zweig_3_Vorladewiderstand_b__Abgriff_plus",
+    "Lasche_Zweig_1_Pyrosicherung_b__Vorladeschuetz_a"
+   ],
+   "grund": "Lasche durchdringt Lasche_Zweig_1_Pyrosicherung_b__Vorladeschuetz_a: 18.0 mm³ (Prüflücke: Lasche und Schiene liegen in derselben Position, montage.py prüft nur zwischen Positionen; geprüft mit lasche_koll.py)",
+   "schwere": "B",
+   "vorschlag": "Laschenführung/Pad ändern (Pad-Kantenlänge, Ebene, Richtung) oder Abgangsrichtung vom Autor",
+   "quelle": "ausgabe_mess/s12b/lasche_koll.json",
+   "status": "neu S12b"
+  },
+  {
+   "id": "F-S12b-L05",
+   "tor": "P1/Lasche",
+   "ort_mm": [
+    1632.0,
+    659.2,
+    181.0
+   ],
+   "teile": [
+    "Lasche_Zweig_3_Vorladewiderstand_b__Abgriff_plus",
+    "Kabelschuh_HV_Zweig_4_Abgriff_plus__Schmelzsicherung_a_OFFEN_A_Abgriff_plus"
+   ],
+   "grund": "Lasche durchdringt Kabelschuh_HV_Zweig_4_Abgriff_plus__Schmelzsicherung_a_OFFEN_A_Abgriff_plus: 24.0 mm³ (Prüflücke: Lasche und Schiene liegen in derselben Position, montage.py prüft nur zwischen Positionen; geprüft mit lasche_koll.py)",
+   "schwere": "B",
+   "vorschlag": "Laschenführung/Pad ändern (Pad-Kantenlänge, Ebene, Richtung) oder Abgangsrichtung vom Autor",
+   "quelle": "ausgabe_mess/s12b/lasche_koll.json",
+   "status": "neu S12b"
+  },
+  {
+   "id": "F-S12b-L06",
+   "tor": "P1/Lasche",
+   "ort_mm": [
+    1620.8,
+    659.2,
+    178.4
+   ],
+   "teile": [
+    "Lasche_Zweig_3_Vorladewiderstand_b__Abgriff_plus",
+    "Schrumpfschlauch_Hauptschuetz_plus_b__HV250_plus"
+   ],
+   "grund": "Lasche durchdringt Schrumpfschlauch_Hauptschuetz_plus_b__HV250_plus: 129.8 mm³ (Prüflücke: Lasche und Schiene liegen in derselben Position, montage.py prüft nur zwischen Positionen; geprüft mit lasche_koll.py)",
+   "schwere": "B",
+   "vorschlag": "Laschenführung/Pad ändern (Pad-Kantenlänge, Ebene, Richtung) oder Abgangsrichtung vom Autor",
+   "quelle": "ausgabe_mess/s12b/lasche_koll.json",
+   "status": "neu S12b"
+  },
+  {
+   "id": "F-S12b-L07",
+   "tor": "P4/Lasche",
+   "ort_mm": null,
+   "teile": [
+    "Lasche_Zweig_1",
+    "Lasche_Zweig_3"
+   ],
+   "grund": "Biegeradien der Laschen (ENT-212: 4,5 mm, sonst 3 mm) und Schrumpfschlauch nicht modelliert: scharfe Knicke, Pad als Quadrat 24 x 24 mm breiter als der Streifen (Annahme)",
+   "schwere": "C",
+   "vorschlag": "Schienengenerator um Streifenbreite/-dicke je Schiene erweitern oder Laschen mit Verrundung nachrüsten; Pad-Maß beim Autor klären",
+   "quelle": "verbinder._laschen, A_g7_lasche_*",
+   "status": "neu S12b"
+  },
+  {
+   "id": "F-S12b-L08",
+   "tor": "P1/Lasche",
+   "ort_mm": null,
+   "teile": [
+    "HV_Zweig_5"
+   ],
+   "grund": "Zweig 5 (HV40.plus > Schmelzsicherung.b, 378 mm Bolzenabstand, Routenplaner: 3 Paarungen ohne Weg) erfüllt Kriterium (a), wurde aber nicht zur Lasche: nicht kurz, Zug über das ganze Gehäuse",
+   "schwere": "B",
+   "vorschlag": "Rückfrage Opus: auch Lasche? (Code kann waagerechten HV40-Bolzen)",
+   "quelle": "TORE_S12b.md",
+   "status": "neu S12b"
+  }
+ ]
+}

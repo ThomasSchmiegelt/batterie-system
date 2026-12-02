@@ -57,3 +57,63 @@ Planer (lugwahl, 4 Zweige, 12 Stufen) 19,8 s: `ausgabe_s12c_plan/lauf_planer.log
 
 ---
 *KI-generiert (Claude Sonnet 5.5, 2026-12-02), Entwurf, nicht freigegeben. Zahlen mit Fundstelle in den genannten Dateien.*
+
+---
+# Lauf 2 (S12d, 2026-12-02): Vorgaben V-007 bis V-010
+> **KI-generiert** (Claude Sonnet 5.5, 2026-12-02). **VER-011 Lauf 2** · MEE.4 / SUP.10 · gegen `cad/teilmontage/ERWARTUNG_VER-011.md`, Abschnitt Nachtrag Lauf 2. Auftrag: `auftraege/2026-12-02_sonnet_s12d_abschluss.md`, Fortschritt `.fortschritt.md`. Entwurf, nicht freigegeben. Zahlen aus `cad/teilmontage/ausgabe_s12d/` (Montage), `ausgabe_s12d_plan/` (Planer), Vergleich `cad/teilmontage/vergleich_s12d.txt`.
+
+## L2.1 Urteil
+**FAIL** (Abbruchbedingung Zweig 5/6 erreicht, Rückfrage an Opus/Autor).
+| Kriterium PASS | Ergebnis | Fundstelle |
+|---|---|---|
+| Zweig 5 und 6 geroutet | **nicht erfüllt.** Beide OFFEN, Grund „Dump unvollständig (1 Enden)“: an HV40.plus und HV40.minus gibt es mit Hülse +z keine kollisionsfreie Drehlage | `ausgabe_s12d_plan/wege_stufen.json`, `ausgabe_s12d_vor/lauf.log` Zeilen „OFFEN Kabelschuh an HV40.plus/minus“ |
+| Kein Kabel/Kabelschuh mit P1i-Treffer | **nicht erfüllt.** Platzhalter Zweig 5 (2064,4 mm³, Ort 1619,2/596,9/240,5) und Kabelschuh HV40 Zweig 6 (26,8 mm³, Ort 1571,0/636,4/117,8) | `ausgabe_s12d/p1i_LFP.json` |
+| Kabelkörper-Kollisionen ≤ 11 | **erfüllt:** 8 Paare mit Kabelkörper (S12c 11) | `vergleich_s12d.txt` |
+Zweig 2 und 4 geroutet. Die FAIL-Bedingung „Kollisionen nehmen zu“ ist nicht eingetreten (siehe L2.3).
+
+## L2.2 Grund Zweig 5/6 (Abbruchbedingung, mit Ort)
+- Die HV40-Bolzen (x = 1543, y 601 und 622, z 142) liegen mit der Verlängerung (15 mm, `A_g7_hv40_bolzenverlaengerung_mm`, Palmenunterkante dann x = 1570, 3 mm hinter der Innenfläche 1567) **unmittelbar vor dem Gerät Hauptschuetz_plus**: Gerätekörper x 1573,8 … 1672,2, y 555,8 … 641,8, z 119,0 … 161,5 (Messung am Pack `ausgabe_s12d_vor/pack_LFP.FCStd`). Zwischen Wanneninnenfläche und Gerät bleiben 6,8 mm.
+- Der Kabelschuh mit Hülse +z (Brückenhöhe Lb = 18 mm über der Bolzenachse, also z ≈ 158 … 160) schneidet das Gerät: 20,4 mm³ (Kabelschuh HV40 Zweig 5 gegen Hauptschuetz_plus, `ausgabe_s12d/ergebnis_LFP.json`, Feld `kollisionen`). Die Mutter M8 (x 1572 … 1578,8, z 134 … 149) läge im Gerät; diese Paarung prüft die Montage nicht (Normteile gegen Geräte), das ist Deutung Sonnet aus den Bounding-Boxen.
+- Mit der Vorgabe (HV40.plus/minus +z) und der Bolzenverlängerung von 15 mm ist die Anordnung also nicht erfüllbar. Mögliche Auswege (nicht umgesetzt, jeweils Auslegungsänderung, Entscheidung Opus/Autor): Hauptschuetz_plus nach +x rücken; Brückenhöhe Lb des Kabelschuhs an HV40 auf mindestens 21 mm (Gerätekörper 161,5 minus Bolzenachse 142 plus 2 mm Palme plus Luft) und Mutter/Scheibe aus dem Gerätebereich; HV40-Bolzen höher als z 142 (Stecker HV40 verschieben).
+- Der Planer selbst wurde für 5 und 6 nicht ausgeschöpft: Die Wegvorgabe wirkt nur dort, wo beide Enden Kabelschuhlagen haben (Zweig 2 getestet).
+
+## L2.3 Tabelle je Zweig (S12b, S12c, S12d)
+Quelle: `cad/teilmontage/vergleich_s12d.txt` (Skript `vergleich_s12d.py`, liest `ausgabe_s12b_vor`, `ausgabe_s12c`, `ausgabe_s12d`).
+| Zweig | S12b geroutet | S12c geroutet, Stufe, R_min, Paare (mm³), P1i | S12d geroutet, Stufe, R_min, Paare (mm³), P1i |
+|---|---|---|---|
+| 2 | n/a (Platzhalter), R_min 0,0, 4 (47,1) | nein, 0,0, 4 (47,1), 0 | **ja**, 5 x D (R 30,0 mm), R_min 30,0, 2 (38,6), 0 |
+| 4 | n/a, 0,0, 9 (881,3) | ja, 3 x D, 24,0, 3 (51,5), 0 | ja, 3 x D, 24,0, 1 (24,0), 0 |
+| 5 | n/a, 40,0 (Platzhalter), 5 (4677,2) | nein, 5 (4677,2), 2 | **nein** (HV40.plus), 4 (6381,8), 1 (Platzhalter 2064,4) |
+| 6 | n/a, 0,0, 12 (1957,8) | nein, 0,0, 10 (1531,6), 2 | **nein** (HV40.minus), 11 (1182,3), 1 (Kabelschuh 26,8) |
+Gesamt (Paare): alle 35 → 28 → **22**; mit Kabelkörper 19 → 11 → **8**; mit Kabelkörper, Kabelschuh oder Schlauch 28 → 20 → **18**; P1i-Treffer gesamt 9 → **7** (Schienen HV250 2918,6/3349,1 → 478,8/504,9 mm³).
+**Neue Kabelkollisionen S12c → S12d** (aus den Paarlisten): Lasche_Zweig_1 gegen Kabelschuh Zweig 2 (29,6 mm³) und gegen Schrumpfschlauch Zweig 2 (9,0 mm³); Kabelschuh Zweig 6 HV40 gegen Wanne (21,3 mm³) und gegen Deckel (5,5 mm³, Verlängerung/Brücke); Zweig 5 Platzhalter gegen Schiene HV_ein_plus (161,7 mm³, Platzhalter). Entfallen: Zweig-2-Platzhalter mit Zweig 4, Zweig 5 mit Wanddurchführungen u. a.
+
+## L2.4 Was geändert wurde
+- `cad/baukasten/lugrichtung_S12d.json` (feste Richtungen, Abweichung siehe L2.5), `pm/verlegung/routenplaner/lugwahl.py` (`RP_LUGFEST`, Meldung `lugfest_nicht_moeglich`), `planer.py` (Wegvorgabe: Röhre um senkrecht–waagerecht–senkrecht, Höhenleiter ±5 mm, `RP_WEGVORGABE`), Daten `pm/vorentwurf/BT-710/wegvorgabe_S12d.json` (Höhe 200 aus V-009, Zweig-5-Spur aus Skizze 10-15-26, Röhrenradius 0,6 x R + D als Methodenparameter).
+- `annahmen_g5.json`: `A_g7_hv40_bolzenverlaengerung_mm` = 15 mm (Herkunft V-010, Status vorgeschlagen (Opus)); `verbinder.py`: Stapel der HV40-Bolzen um 15 mm nach innen, Bolzenverlängerung als Teil, Bohrung in der Wanne (Spiel 0,25 mm wie `A_g7_durchfuehrung_mm[2]`; Isolierbuchse und Kriechstrecke nicht modelliert, offen).
+- `montage.py`: P1i-Ausnahme für Schienen zusätzlich im Hüllquader des Steckers HV250 (Kabel und Kabelschuhe nur Durchführung). Wirkt auch auf spätere Läufe der Profile S12b/S12c; die abgelegten Ergebnisse dieser Läufe sind unverändert.
+- `tore_teil.sh`: Profile `S12d0` (Vorlauf) und `S12d`; `s12d_schleife.sh`, `s12d_gesamt.sh`; Fehlerliste `fehlerliste_d.py` → `pm/regeln/BT-710_fehler.json` (Stand S12d; Stand S12c gesichert als `pm/regeln/BT-710_fehler_S12c.json`): 97 Einträge, Schwere A 46, B 7, C 6.
+- Bild `cad/teilmontage/bild_s12d.png` (`bild_s12d.py`, Zielband Innenraum beschriftet, Lesehilfe), STL `pm/vorentwurf/BT-710/schaltbox_S12d/`, Antwortbilder `antwort_S12d.png` in den Skizzenordnern 2026-12-02_10-13-33, _10-15-26, _10-16-00.
+
+## L2.5 Abweichungen und Methodenentscheidungen (Opus prüfen)
+1. **Abgriff_minus:6 → [0,0,1] nicht ausgeführt.** Der Abgriffbolzen steht senkrecht (Bolzenachse z, `rp/terminals.json`, zone.achse_richtung [0,0,1]); die Hülse des Ringkabelschuhs liegt in der Ebene senkrecht zur Bolzenachse, +z ist ausgeschlossen. Es gilt die waagerechte Richtung aus S12 [0,1,0], das Kabel steigt hinter der Hülse im Bogen auf. Gleiches gilt für Zweig 4 (Abgriff_plus), dort frei gewählt.
+2. **Zweig 2:** beide Hülsen +z waren möglich (Dump `ausgabe_s12d_vor/lugdump.jsonl`), Schmelzsicherung.b:5 +z ebenfalls.
+3. **Kabelebene nicht bei z = 200.** Zweig 2 liegt waagerecht bei z ≈ 221 bis 222 (Mittellinie, `wege_stufen.json` poly), nicht bei 200: Die Hülsenenden liegen bei z 168 und 185, dazu kommt der Bogen R = 30 mm mit Tangente 30 mm, die Ecke muss deshalb ≥ 215 liegen. Die geforderte Höhe war damit nicht einhaltbar, der Planer nahm die freie Höhe innerhalb der Röhre (Deckelluft: Kabeloberkante etwa 225 gegen Deckelinnenseite 237, Soll ≥ D/2 + 1 = 4 mm, erfüllt). Das Feld `kabelebene_z_mm` = 200 im Planer ist die Vorgabehöhe, nicht die gebaute; die gebaute steht hier.
+4. **Wegvorgabe über Röhre statt Kostenabschlag** (Planer schneidet den Suchraum auf die Röhre, `RP_WEGVORGABE`). Für Zweig 5 und 6 nicht erprobt (L2.2).
+5. Zweig 4 trägt keine Wegvorgabe (Auftrag nennt nur 5, 6, 2).
+
+## L2.6 Laufzeiten
+Vorlauf S12d0 59 s, Raster ca. 55 s, Planer 21,5 s (`ausgabe_s12d_plan/lauf_planer.log`), Montage S12d 48,3 s (Feld `sekunden` in `ausgabe_s12d/ergebnis_LFP.json`). Alle CPU, losgelöst mit `systemd-run --user --scope` (Einheiten `hermes-batterie-s12d-*`). Der erste Schleifenlauf ohne wirksame Wegvorgabe liegt als `ausgabe_s12d_v1_ohne_wegvorgabe` und `ausgabe_s12d_plan_v1_ohne_wegvorgabe`.
+
+## L2.7 Offen
+1. **An Opus/Autor (Rückfrage nach BAT-DOC-30 §3):** HV40-Anschluss vor Hauptschuetz_plus (L2.2): welcher Ausweg (Gerät rücken, Brückenhöhe Lb am HV40, HV40-Bolzenhöhe)?
+2. P1i-Rest an den Schienen zum HV250: 478,8 und 504,9 mm³ im Bereich x 1558 … 1564 (zwischen Stecker-Hüllquader, x ≤ 1558, und Wanddurchführungsrahmen, beginnt bei x 1564, `Wanddurchfuehrung_0_0`); Deutung Sonnet aus den Bounding-Boxen. Entscheidung, ob der Wandbereich ebenfalls ausgenommen wird.
+3. Lasche 3 (46,1 mm³, P1i und gegen Wanne) und HV_ein (2 x 37,5 mm³) unverändert.
+4. Isolierbuchse und Kriechstrecke der HV40-Bolzenbohrung durch die Wanne nicht modelliert.
+5. Prüfung durch Opus: Stichprobe `p1i_LFP.json`, `ergebnis_LFP.json`, `p6_p7_LFP.json` S12c gegen S12d, die drei Antwortbilder gegen die Skizzen (Draufsicht gesehen: Zweig 2 und 4 plausibel, roter Platzhalter Zweig 5 liegt auf dem Deckel).
+
+## L2.8 Zeile für `docs/08_ki_einsatz_protokoll.md`
+| 2026-12-02 | claude-sonnet-5-5 (sonnet-umsetzer), MEE.4/SUP.10, auftraege/2026-12-02_sonnet_s12d_abschluss.md | VER-011 Lauf 2: S12d nach V-007…V-010 (feste Hülsenrichtungen, Wegvorgabe, HV40-Bolzenverlängerung, P1i-Ausnahme HV250) | cad/teilmontage/VER-011_ERGEBNIS.md (Lauf 2) | offen (Opus: Rohdaten S12c gegen S12d, Antwortbilder) | FAIL: Zweig 2 und 4 geroutet, 5 und 6 OFFEN (HV40 vor Hauptschuetz_plus, 6,8 mm Platz), P1i 9 → 7, Kabelpaare 11 → 8 |
+
+---
+*KI-generiert (Claude Sonnet 5.5, 2026-12-02), Entwurf, nicht freigegeben.*

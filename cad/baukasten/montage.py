@@ -152,6 +152,8 @@ try:
     inn_ = P_.makeBox(xi1 - xi0, yi1 - yi0, zi1 - zi0, V_(xi0, yi0, zi0)); ib_ = inn_.BoundBox
     ausn_ = [t.shape.BoundBox for t in alle if t.name.startswith(("Durchfuehrung_", "Wanddurchfuehrung_"))]
     ausn_ = [P_.makeBox(b.XLength, b.YLength, b.ZLength, V_(b.XMin, b.YMin, b.ZMin)) for b in ausn_]
+    hv250_ = [t.shape.BoundBox for t in alle if t.name.replace(" ", "_") == "HV250"]           # S12d (Entscheidung Opus): Hüllquader des Steckergehäuses HV250, nur für Schienen ausgenommen
+    hv250_ = [P_.makeBox(b.XLength, b.YLength, b.ZLength, V_(b.XMin, b.YMin, b.ZMin)) for b in hv250_]
     leiter_ = [(t.name, t.shape) for t in alle if t.name.startswith(("Schiene_", "HV_Zweig_", "Lasche_Zweig_", "Kabelschuh_HV_Zweig_"))]
     if os.environ.get("G5_TEST_P1I") == "1":                       # Prüffall: Testleiter ragt 20 mm über die Innenfläche der +y-Wand hinaus
         xm_, zm_ = (xi0 + xi1) / 2, (zi0 + zi1) / 2
@@ -161,7 +163,7 @@ try:
         if bb_.XMin >= ib_.XMin - 1e-6 and bb_.XMax <= ib_.XMax + 1e-6 and bb_.YMin >= ib_.YMin - 1e-6 and bb_.YMax <= ib_.YMax + 1e-6 and bb_.ZMin >= ib_.ZMin - 1e-6 and bb_.ZMax <= ib_.ZMax + 1e-6: continue
         ue_ = sh_.cut(inn_)
         if not nm_.startswith(("HV_Zweig_", "Lasche_Zweig_", "TEST_P1I")):      # Kabelkörper und Laschen haben keine Durchführung (sie bleiben im Gehäuse, V-005); die Rahmen entstehen für jeden Leiter, der die Wand kreuzt, und würden sonst alles freistellen
-            for ax_ in ausn_:
+            for ax_ in ausn_ + (hv250_ if nm_.startswith("Schiene_") else []):
                 if ue_.Volume > 0 and ue_.BoundBox.intersect(ax_.BoundBox): ue_ = ue_.cut(ax_)
         if ue_.Volume >= P1I_MM3:
             sol_ = [x_ for x_ in ue_.Solids if x_.Volume > 0]; vs_ = sum(x_.Volume for x_ in sol_); c_ = V_(sum(x_.CenterOfMass.x * x_.Volume for x_ in sol_) / vs_, sum(x_.CenterOfMass.y * x_.Volume for x_ in sol_) / vs_, sum(x_.CenterOfMass.z * x_.Volume for x_ in sol_) / vs_); ort_ = [round(c_.x, 1), round(c_.y, 1), round(c_.z, 1)]

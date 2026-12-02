@@ -1,0 +1,15 @@
+## S12b (ausgabe_s12b_vor): Paare gesamt 35, Paare mit Kabelkoerper 19, mit Kabelkoerper/Kabelschuh/Schlauch 28, Fehler 56, P1i None
+  Zweig 2: geroutet n/a, Stufe R None x D / gerade None x D, z_Ebene None, R_min(P6) 0.0, Paare 4 (47.1 mm3), P1i 0 ([])
+  Zweig 4: geroutet n/a, Stufe R None x D / gerade None x D, z_Ebene None, R_min(P6) 0.0, Paare 9 (881.3 mm3), P1i 0 ([])
+  Zweig 5: geroutet n/a, Stufe R None x D / gerade None x D, z_Ebene None, R_min(P6) 40.0, Paare 5 (4677.2 mm3), P1i 0 ([])
+  Zweig 6: geroutet n/a, Stufe R None x D / gerade None x D, z_Ebene None, R_min(P6) 0.0, Paare 12 (1957.8 mm3), P1i 0 ([])
+## S12c (ausgabe_s12c): Paare gesamt 28, Paare mit Kabelkoerper 11, mit Kabelkoerper/Kabelschuh/Schlauch 20, Fehler 58, P1i 9
+  Zweig 2: geroutet False, Stufe R None x D / gerade None x D, z_Ebene None, R_min(P6) 0.0, Paare 4 (47.1 mm3), P1i 0 ([])
+  Zweig 4: geroutet True, Stufe R 3.0 x D / gerade 1.0 x D, z_Ebene None, R_min(P6) 24.0, Paare 3 (51.5 mm3), P1i 0 ([])
+  Zweig 5: geroutet False, Stufe R None x D / gerade None x D, z_Ebene None, R_min(P6) 40.0, Paare 5 (4677.2 mm3), P1i 2 ([16826.9, 738.5])
+  Zweig 6: geroutet False, Stufe R None x D / gerade None x D, z_Ebene None, R_min(P6) 0.0, Paare 10 (1531.6 mm3), P1i 2 ([527.4, 738.5])
+## S12d (ausgabe_s12d): Paare gesamt 22, Paare mit Kabelkoerper 8, mit Kabelkoerper/Kabelschuh/Schlauch 18, Fehler 48, P1i 7
+  Zweig 2: geroutet True, Stufe R 5.0 x D / gerade 1.0 x D, z_Ebene 200.0, R_min(P6) 30.0, Paare 2 (38.6 mm3), P1i 0 ([])
+  Zweig 4: geroutet True, Stufe R 3.0 x D / gerade 1.0 x D, z_Ebene None, R_min(P6) 24.0, Paare 1 (24.0 mm3), P1i 0 ([])
+  Zweig 5: geroutet False, Stufe R None x D / gerade None x D, z_Ebene None, R_min(P6) 40.0, Paare 4 (6381.8 mm3), P1i 1 ([2064.4])
+  Zweig 6: geroutet False, Stufe R None x D / gerade None x D, z_Ebene None, R_min(P6) 0.0, Paare 11 (1182.3 mm3), P1i 1 ([26.8])

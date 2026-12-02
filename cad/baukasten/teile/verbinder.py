@@ -508,6 +508,12 @@ def stromschiene(ctx, pos):
     # Bolzenverlängerung (nur der Bolzen, nicht der Gerätekörper): Länge = Schiene + Kabelschuhe + Scheibe + Mutter + 2 Gewindegänge; dazu die Scheibe
     hb = a("A_e2d_schuetz_bolzen_h_mm"); bd = a("A_g54_mutter_mm")[0]; nutm_ = a("A_g54_mutter_mm")[2]; sd_, sdi = a("A_g7_scheibe_mm"); ueb = a("A_g7_bolzen_ueberstand_mm")
     for n, b in _stapel(ctx).items():
+        if n.startswith("HV40") and b.get("ext"):                      # S12d (V-010): Bolzenverlängerung durch die Durchführung nach innen, wie die der Schaltbox-Geräte (nur der Bolzen, ohne Scheibe)
+            P, d_ = b["pos"], b["dv"]; lz = b["ende"] + nutm_ + ueb
+            if lz > hb:
+                teile.append(Teil("Bolzenverlaengerung_" + n, Part.makeCylinder(bd / 2, lz - hb, P + d_ * hb, d_), "Stahl"))
+                ctx.schneide(Part.makeCylinder(bd / 2 + a("A_g7_durchfuehrung_mm")[2], lz - hb + 1.0, P + d_ * (hb - 1.0), d_), ["BT-710"], "wanddurchfuehrung")      # Bohrung in der Wannenwand (Spiel wie A_g7_durchfuehrung_mm[2]); Isolierbuchse/Kriechstrecke nicht modelliert, offen
+            continue
         if n.startswith(("HV250", "HV40", "NV")): continue            # Steckerbolzen behalten die Datenblattlänge (Opus 2026-12-01)
         P, d_ = b["pos"], b["dv"]; lz = b["ende"] + nutm_ + ueb
         if b.get("abgriff"):                                           # Einpressbolzen auf der Schiene (Kaufteil A_g7_abgriffbolzen_mm), Länge aus dem Stapel
@@ -609,6 +615,9 @@ def _stapel(ctx):
         b["innen"] = e + (t / 2 if b["rail"] else -t / 2)
         if n.startswith("Abgriff"): b["innen"] = 0.0; b["abgriff"] = True; b["rail"] = False          # Einpressbolzen auf der Schiene: Kabelschuh liegt flach auf der Schienenoberseite (Opus 2026-12-01, ENT-216)
         b["ende"] = b["innen"] + len(b["lugs"]) * tl + (0.0 if n.startswith(("HV250", "HV40", "NV")) else a("A_g7_scheibe_mm")[1])      # Scheibe zwischen Stapel und Mutter (nicht an Steckerbolzen, Datenblattlänge)
+        b["ext"] = 0.0
+        if n.startswith("HV40") and os.environ.get("G5_HV40_EXT", "1") != "0":                    # S12d (V-010, Annahme Opus): Bolzenverlängerung nach innen, der Stapel rückt um die Länge von der Gerätefläche weg
+            b["ext"] = a("A_g7_hv40_bolzenverlaengerung_mm"); b["innen"] += b["ext"]; b["ende"] += b["ext"]
     _verb(ctx)["stapel"] = st
     return st
 
@@ -629,6 +638,7 @@ def _lug(ctx, n, idx, u, rc, s_over=None):
     Lb = Lb0 + (nl - 1 - idx) * (tl + 1.0)
     dd_ = 2 * rc + 2.0; s_ = (0.0, dd_, -dd_)[idx % 3] if s_over is None else s_over
     xb = a("A_g54_schiene_pad_abstand_mm") + a(f"A_e2d_schiene_cu_{VAR}_mm")[1] / 2 + rc + 0.5
+    xb += b.get("ext", 0.0)                                              # S12d: HV40-Bolzenverlängerung, die Hülsenachse rückt mit dem Stapel
     if b.get("abgriff"): xb = dc - tl / 2 + rc + 0.3                      # Abgriff: Hülsenachse flach über der Palme (Unterkante 0,3 mm über der Palmenunterseite), Hülse waagerecht in Richtung u
     zl, zr = min(-pw / 2, s_ - rc), max(pw / 2, s_ + rc)
     pal = quader(dc - tl / 2, -pw / 2, zl, dc + tl / 2, Lb, zr).cut(Part.makeCylinder(bo, tl + 2, V(dc - tl / 2 - 1, 0, 0), V(1, 0, 0)))

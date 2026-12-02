@@ -1,0 +1,10 @@
+{
+ "_hinweis": "KI-generiert (Claude Sonnet 5.5, 2026-12-02), Entwurf. Feste Huelsenrichtungen S12d nach VORGABEN.md V-007 bis V-010 (Auftrag 2026-12-02_sonnet_s12d_abschluss). Abgriff_minus:6 [0,0,1] ist mit dem Ringkabelschuh am senkrechten Abgriffbolzen (Bolzenachse z) geometrisch nicht moeglich, dort bleibt die waagerechte Richtung aus S12 (lugrichtung_S12.json), das Kabel steigt hinter der Huelse im Bogen auf. Schmelzsicherung.a:4 unveraendert aus S12.",
+ "Schmelzsicherung.a:4": [0.0, -1.0, 0.0],
+ "Abgriff_minus:6": [0.0, 1.0, 0.0],
+ "Schmelzsicherung.b:5": [0.0, 0.0, 1.0],
+ "HV40.plus:5": [0.0, 0.0, 1.0],
+ "HV40.minus:6": [0.0, 0.0, 1.0],
+ "Vorladeschuetz.b:2": [0.0, 0.0, 1.0],
+ "Vorladewiderstand.a:2": [0.0, 0.0, 1.0]
+}
