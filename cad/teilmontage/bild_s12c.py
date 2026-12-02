@@ -27,7 +27,7 @@ for a_, (i, j, ti) in zip(ax, ((0, 1, "Draufsicht (x-y)"), (0, 2, "Seitenansicht
         else: pts = [T[k]["von"]["punkt"], T[k]["nach"]["punkt"]]
         a_.plot([p[i] for p in pts], [p[j] for p in pts], "-" if v["ok"] else "--", color=c, lw=3.5, zorder=3, solid_capstyle="round")
         mid = pts[len(pts) // 2] if v["ok"] else [(pts[0][q] + pts[1][q]) / 2 for q in range(3)]
-        a_.annotate(f"Zweig {k}: {lab}" + (f", R_min {rmin[k]:g} mm" if k in rmin and rmin[k] is not None else ""), (mid[i], mid[j]), fontsize=8.5, color="black", xytext=(4, 6), textcoords="offset points", zorder=5, bbox=dict(fc="white", ec=c, alpha=0.85, pad=1.5))
+        a_.annotate(f"Zweig {k}: {lab}" + (f", R_min {rmin[k]:g} mm" if v["ok"] and k in rmin and rmin[k] is not None else ""), (mid[i], mid[j]), fontsize=8.5, color="black", xytext=(4, 6), textcoords="offset points", zorder=5, bbox=dict(fc="white", ec=c, alpha=0.85, pad=1.5))
     for e in I["p1i"]:
         if e["name"] == "TEST_P1I_Leiter": continue
         a_.plot(e["ort_mm"][i], e["ort_mm"][j], "kx", ms=10, mew=2.5, zorder=6)

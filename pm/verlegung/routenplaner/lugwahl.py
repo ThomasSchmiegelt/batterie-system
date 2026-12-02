@@ -61,7 +61,7 @@ for k in folge:
         res["kabel"][str(k)] = dict(r_, potential=t["potential"], versuche_paarungen=tries, stufen_versuche=stufen_vers, sekunden=round(time.time() - t0, 1))
     else:
         best = {e: (rank[e][0]) for e in rank}                           # kein Weg: beste Achsenfreiheit trotzdem als Lage, Kabel bleibt OFFEN
-        for e in rank: ldir[f"{ends[e][0]}:{k}"] = list(best[e][4]["u"]) + [best[e][4]["so"]]
+        pass                                                              # VER-011: OFFEN-Zweig schreibt keine Lage (die Vorgabe der besten Drehlage verschob die Kabelschuhe gegenüber dem Dump und erzeugte neue Kollisionen mit Nachbarzweigen)
         gesperrt = [f"{ends[e][0]} (beste Drehlage: Luft {rank[e][0][5]:+.1f} mm gegen Sperrgrenze)" for e in rank if not any(x[0] for x in rank[e])]   # Enden ohne freie Hülsenachse
         pre_ = ("Anschluss blockiert, keine Drehlage mit freier Hülsenachse bis 1 x D + 2 x D: " + "; ".join(gesperrt) + " -> Abgangsrichtung klären; ") if gesperrt else ""
         res["kabel"][str(k)] = dict(ok=False, grund=pre_ + f"kein Weg auf allen Stufen ({len(stufen_vers)} Stufen, {tries} Versuche; letzte Stufe: {stufen_vers[-1]['grund'] if stufen_vers else 'keine Paarung mit freier Hülsenachse'}; frei: von {sum(1 for x in rank['von'] if x[0])}, nach {sum(1 for x in rank['nach'] if x[0])})", stufen_versuche=stufen_vers, potential=t["potential"], sekunden=round(time.time() - t0, 1))

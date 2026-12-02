@@ -13,3 +13,8 @@ KI-generiert (Claude Sonnet 5.5, 2026-12-02), Entwurf. Auftrag: `auftraege/2026-
 | 09:42 | Lauf S12c Iteration 1 (`ausgabe_s12c`): Zweige 4 (3xD) und 5 (2xD) geroutet, 2 und 6 Anschluss blockiert; K5 kollidiert mit Wanddurchfuehrung_2_0, weil Raster aus Pack mit Platzhalter-Durchbruch | erledigt |
 | 09:44 | Iteration 2 (`s12c_schleife.sh`, Raster aus Pack Iteration 1) nach `ausgabe_s12c_it2_*_raster_wanne`: instabil, K5 jetzt Anschluss blockiert (Raster hängt von Durchführungsrahmen der Vorlaufpacks ab) | verworfen, aufbewahrt |
 | 09:48 | raster.py RP_INNEN: Wanne als Innenquader, Durchführungsrahmen kein Hindernis (Methodenänderung, Folge von V-005); montage.py schreibt innen_mm; Gesamtlauf `s12c_gesamt.sh` neu (Ergebnis `ausgabe_s12c`, Planer `ausgabe_s12c_plan`) | läuft |
+| 09:55 | Gesamtlauf mit Innenquader: K4 geroutet (3xD), K2/K5/K6 Anschluss blockiert (HV40-Hülsenende liegt 3,5 mm in der Wand); P1i-Regel geschärft (Kabelkörper und Laschen ohne Durchführungs-Ausnahme); S12b-Prüffall erneut erkannt (2000 mm³). Fund: lugdir für OFFEN-Zweige verschob Kabelschuhe (neue Kollision) | Ergebnis verworfen, aufbewahrt als `*_lugdir_best_verworfen` |
+| 09:58 | lugwahl.py: OFFEN-Zweig schreibt keine Lage; Endlauf `s12c_final.sh` (Raster, Planer, Montage) | läuft |
+| 09:58 | Endlauf `ausgabe_s12c` (Planer 19,8 s, Montage 51 s): Zweig 4 geroutet (3xD), 2/5/6 OFFEN Anschluss blockiert; P1i 9 Treffer; Kabelpaare 28 -> 20 | erledigt |
+| 10:00 | fehlerliste_c.py (Schwere neu, schwere_vorher), Bild `bild_s12c.png` gesehen, ERGEBNIS, Folienbaustein, docs/08-Zeile | erledigt |
+| 10:01 | Zwischenstände committet auf wip/umordnung-BT-710; Rückgabe an Opus | erledigt |

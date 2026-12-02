@@ -1,0 +1,133 @@
+{
+ "p1i": [
+  {
+   "name": "HV_Zweig_5_Schmelzsicherung.b__HV40.plus_OFFEN",
+   "mm3": 16826.9,
+   "ort_mm": [
+    1680.8,
+    518.2,
+    136.9
+   ],
+   "schwere": "A",
+   "kabel": true
+  },
+  {
+   "name": "HV_Zweig_6_Abgriff_minus__HV40.minus_OFFEN",
+   "mm3": 352.6,
+   "ort_mm": [
+    1564.8,
+    625.9,
+    179.6
+   ],
+   "schwere": "A",
+   "kabel": true
+  },
+  {
+   "name": "Schiene_HV_ein_plus__Pyrosicherung.a",
+   "mm3": 37.5,
+   "ort_mm": [
+    1850.0,
+    548.8,
+    237.2
+   ],
+   "schwere": "A",
+   "kabel": false
+  },
+  {
+   "name": "Schiene_Hauptschuetz_plus.b__HV250.plus",
+   "mm3": 3397.4,
+   "ort_mm": [
+    1557.1,
+    659.3,
+    158.5
+   ],
+   "schwere": "A",
+   "kabel": false
+  },
+  {
+   "name": "Schiene_HV_ein_minus__Shunt.a",
+   "mm3": 37.5,
+   "ort_mm": [
+    1750.0,
+    881.2,
+    237.2
+   ],
+   "schwere": "A",
+   "kabel": false
+  },
+  {
+   "name": "Schiene_Hauptschuetz_minus.b__HV250.minus",
+   "mm3": 3349.1,
+   "ort_mm": [
+    1557.2,
+    694.2,
+    158.2
+   ],
+   "schwere": "A",
+   "kabel": false
+  },
+  {
+   "name": "Lasche_Zweig_3_Vorladewiderstand.b__Abgriff_plus",
+   "mm3": 46.1,
+   "ort_mm": [
+    1734.5,
+    655.2,
+    118.4
+   ],
+   "schwere": "A",
+   "kabel": false
+  },
+  {
+   "name": "Kabelschuh_HV_Zweig_5_Schmelzsicherung.b__HV40.plus_OFFEN_B_HV40",
+   "mm3": 738.5,
+   "ort_mm": [
+    1556.0,
+    595.2,
+    141.5
+   ],
+   "schwere": "A",
+   "kabel": true
+  },
+  {
+   "name": "Kabelschuh_HV_Zweig_6_Abgriff_minus__HV40.minus_OFFEN_B_HV40",
+   "mm3": 738.5,
+   "ort_mm": [
+    1556.0,
+    621.6,
+    147.6
+   ],
+   "schwere": "A",
+   "kabel": true
+  },
+  {
+   "name": "TEST_P1I_Leiter",
+   "mm3": 2000.0,
+   "ort_mm": [
+    1791.5,
+    897.2,
+    183.0
+   ],
+   "schwere": "A",
+   "kabel": false
+  }
+ ],
+ "pruefall": {
+  "erkannt": true,
+  "mm3": 2000.0,
+  "soll_mm3": 2000,
+  "ort_mm": [
+   1791.5,
+   897.2,
+   183.0
+  ]
+ },
+ "schwelle_mm3": 1.0,
+ "innen_mm": [
+  1567.0,
+  542.75,
+  119.0,
+  2006.0,
+  887.25,
+  237.0
+ ]
+}
