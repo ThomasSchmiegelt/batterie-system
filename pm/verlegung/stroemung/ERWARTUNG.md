@@ -31,5 +31,8 @@ KI-generiert (Claude Opus 5.5, 2026-12-02). Ebene **MEE.4**.
   - Ein Kabel liegt außerhalb.
   - Ein in S12d gerouteter Zweig geht verloren.
 
+## Zusatz Vergleich (Autor 2026-12-02, statistische Methoden)
+OMPL-Wege (VER-012) gehen mit 10–20 Wiederholungen je Kabel in den Vergleich ein: Streuung von Länge und R_min, bester Lauf. Das Strömungsverfahren ist deterministisch, es reicht 1 Lauf.
+
 ## Neu verifizieren
 Bei jeder Änderung an Raster, Anordnung, Trassen oder Hülsenrichtungen.

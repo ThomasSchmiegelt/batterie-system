@@ -67,4 +67,5 @@ Projektplan mit kritischem Pfad: `pm/plan/plan_batterie.py` → `plan_batterie.j
 - **VER-013 Strömungsverfahren mit Trassen** (Idee des Autors, Zustimmung „genau. machen wir so.“): Start nach VER-012 (OMPL). Erwartung in `pm/verlegung/stroemung/ERWARTUNG.md`. Danach Vergleich A* (S12d), OMPL (S12e) und Strömung (S12f).
   - Trassen-Skizze des Autors erbeten, sonst Annahme Opus.
   - Animierte Stromlinien mit FluidX3D wären ein Kandidat für das Video.
+- **VER-014 Monte-Carlo-Toleranz der Luftstrecken** (Autor „ja mach“): nach dem Vergleich auf dem Gewinner-Stand. Streuwerte liegen dem Autor zur Freigabe vor (`pm/verlegung/toleranz/ERWARTUNG.md`). Danach Versuchsplanung (DoE) über die Verfahrensparameter.
 - **Danach:** Video fortsetzen (Auftrag `auftraege/2026-12-02_sonnet_video_kicad_routings.md` mit Nachtrag).
