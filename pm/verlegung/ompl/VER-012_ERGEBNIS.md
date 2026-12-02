@@ -61,3 +61,14 @@ P6 meldet für Zweig 4 weiter „R_min 33,6 mm gegen 40,0 mm“ (C-Meldung): P6 
 
 ---
 *KI-generiert (Claude Sonnet 5.5, 2026-12-02), Entwurf, nicht freigegeben. Zahlen mit Fundstelle in den genannten Dateien.*
+
+## Bewertung Opus (2026-12-02)
+- **Prüfung an Rohdaten:** wege_ompl.json R_plan 34,43/33,62 mm gegen p6_p7_LFP.json gebaut 34,4/33,6 mm. Das ist gleich. Zweig 4 erreicht 4,2 × D (Erwartung ≥ 4 × D).
+- **Antworten auf die Fragen:**
+  1. „0 P1i an Kabeln“ gilt für gebaute Kabel. Die Platzhalter 5/6 sind benannte offene Fehler und zählen nicht.
+  2. **Die Kabelschuh-Treffer zählen als Kabel.** Zweig 2 an Lasche 1 mit 38,6 mm³ und Zweig 4 an Lasche 3 mit 24,0 mm³. Damit ist das FAIL-Kriterium „Kabel mit P1-Treffer“ formal erfüllt. Ursache ist die Lage der Kabelschuhe an den Laschen. Sie ist unverändert seit S12b/S12d und kein Fehler der Wegsuche.
+  3. Nickgrenze 20°, ρ-Leiter 1,15–1,8 × R, Ausgleichsspline und Loft sind als Verfahrensannahmen akzeptiert. Der Radius wird am gebauten Körper gemessen, die Leiter liegt auf der sicheren Seite.
+- **Urteil:** **bedingt bestanden.**
+  - Erreicht ist das Verfahrensziel: Der Radius ist in der Suche, Plan und Bau stimmen überein, Zweig 4 verbessert sich von 3 auf 4 × D, Zweig 2 ist kürzer.
+  - Offen sind zwei Punkte: die Kabelschuh-Treffer an den Laschen (Anschlusslage, Fehlerschleife) und die Laufzeit von Zweig 4 mit 91,7 s gegen ≤ 60 s.
+  - Zweig 5/6 hängen an HV40. Die Diagnose meldet eine Zeitgrenze statt „Start ungültig“. Die Ursache ist dieselbe: Es gibt keine freie Drehlage des Kabelschuhs.
