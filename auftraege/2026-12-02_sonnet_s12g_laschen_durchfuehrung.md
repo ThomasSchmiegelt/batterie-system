@@ -25,6 +25,9 @@
   - Mehr als 120 min: Stand sichern und melden.
 - **Prüfregel Opus:** Rohdaten (pruefung_LFP.txt, p1i_LFP.json, p6_p7_LFP.json) gegen die Erwartung, Antwortbilder gegen die Skizzen.
 
+## Nachtrag Opus nach VER-013
+OMPL wird mit Auswahl aus 10 Läufen gerechnet (`OMPL_SEED` 101–110, Zeitgrenze 30 s je Lauf). Genommen wird der kürzeste gültige Weg mit der höchsten Radiusstufe, das gilt für alle gerouteten Zweige (1, 2, 3, 4). Dokumentiert werden die Auswahl und die Streuung. Für Kabel den Schalter `paralleltransport` des Lofts einschalten, wenn er Verdrillung verhindert.
+
 ## Auftragstext
 1. **V-011:**
    - Schalter `G5_LASCHEN` für S12g leer, also keine Laschen.

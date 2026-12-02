@@ -56,3 +56,13 @@
 
 ---
 *KI-generiert (Claude Sonnet 5.5, 2026-12-02), Entwurf, nicht freigegeben. Zahlen mit Fundstelle in den genannten Dateien.*
+
+## Bewertung Opus (2026-12-02)
+- **Prüfung an Rohdaten:** vergleich_verfahren.json, Werte für S12d/S12e/S12f stichprobenartig gelesen. Die OMPL-Streuung von Zweig 4 aus den 10 Einzeldateien `seed_*/wege_ompl.json` liegt bei 203–500 mm Länge. Das stimmt mit dem Bericht überein.
+- **Urteil VER-013: FAIL.** Neue P1-Treffer zwischen Kabelkörper und eigenem Kabelschuh (Zweig 4 mit 82 mm³), dazu ein Radius unter Soll (Zweig 2 mit 29,4 statt 30 mm, Zweig 4 mit 24,6 mm). Ursache ist die Glättung an der Mündung der Hülse, nicht das Potentialfeld.
+- **Was das Verfahren zeigt:** Es hält den größten Abstand zu blanken Teilen anderen Potentials. Bei Zweig 4 liegt der Körperabstand bei 12,2 mm, mit A* und OMPL bei etwa 1 mm. Die Idee des Autors bringt also genau das, wofür eine Strömung steht: Die Wege laufen mittig durch die Spalte.
+- **Was die Streuung zeigt (statistische Methode, Autor):** OMPL mit 12 s ist nicht ausgereift. Der gebaute S12e-Weg mit 194 mm war ein günstiger Ausreißer, im Mittel liegen die Läufe bei 400 mm. Ohne Mehrfachläufe wäre das nicht aufgefallen.
+- **Wahl Opus:**
+  1. Für S12g gilt **OMPL mit Auswahl aus 10 Läufen**: Zufallsstartwerte 101–110, je Lauf 30 s. Genommen wird der kürzeste gültige Weg mit der höchsten erreichten Radiusstufe. Damit ist das Ergebnis reproduzierbar, und der günstige Rand ist nicht mehr Zufall.
+  2. Das Strömungsverfahren wird nicht verworfen. Es kommt als **OPT** in `pm/optimierungen.md`: Die Stromlinie dient OMPL als Startlösung bzw. Korridor. Das verbindet den Abstand der Strömung mit dem Radius von OMPL.
+  3. Die Trassen haben die Wege in diesem Fall verlängert. Sie sind nur dann sinnvoll, wenn der Autor Trassen vorgibt.

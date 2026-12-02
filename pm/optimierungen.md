@@ -24,3 +24,11 @@
 | OPT-014 | Platine BT-311 mit weniger Lagen oder kleinerer Fläche (E3c: 4 Lagen 160 x 100 mm, Bauhöhe 9,3 mm gegen Platz 200 x 150 mm) | 4 Lagen, ENT-188..190 | + Fertigung günstiger, mehr Platz im Pack | 0 Kriechstrecke 10 mm bleibt | 0 | C | ENT-188, ENT-189, ENT-190 |
 | OPT-015 | Mehrheitsentscheid 2oo3 mit Notlauf ≥ 10 s statt 1oo2 (KR2 K3, Rang 2) | 1oo2, gestuft, Hardwarepfad (KR2 K1) | − dritter Messkanal | 0 bis − (2oo3 gegen 1oo2 im Nachweis) | + weniger Liegenbleiber durch Fehlmessung | B | KR2 |
 | OPT-016 | Schaltbox-Dichtung mit Nut im verbreiterten Flansch statt Flachdichtung ohne Nut (VER-005) | Flachdichtung EPDM 3 × 3, Eckradius 10, ohne Nut (ENT-214) | − breiterer Flansch, aufwändigeres Gussteil | + definierte Verpressung, IP67 sicherer (Einschätzung, ungerechnet) | 0 | C | ENT-214, VER-005 |
+
+## OPT-017 (2026-12-02) Stromlinie als Startlösung für OMPL (Kabelverlegung BT-710)
+- **Idee:** Das Potentialfeld (VER-013, Idee des Autors) liefert den Weg mit dem größten Abstand. OMPL (VER-012) hält den Biegeradius ein. Die Stromlinie als Startlösung bzw. Korridor für OMPL verbindet beides.
+- **Kosten:** gering, ein Sonnet-Auftrag, die Bausteine sind vorhanden.
+- **Sicherheit:** + Abstand zu blanken Teilen anderen Potentials steigt (Zweig 4: Körperabstand 12 statt 1 mm).
+- **Effizienz:** + weniger Streuung bei OMPL, kürzere Planerzeit erwartet.
+- **Status:** vorgemerkt, nicht umgesetzt (erst konservativ).
+
