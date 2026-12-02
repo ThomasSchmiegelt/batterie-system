@@ -57,3 +57,12 @@ Die Länge „Planer“ ist die Länge der Mittellinie des gewählten Laufs. Zwe
 
 ---
 *KI-generiert (Claude Sonnet 5.5, 2026-12-02), Entwurf, nicht freigegeben. Zahlen mit Fundstelle in den genannten Dateien.*
+
+## Bewertung Opus (2026-12-02)
+- **Prüfung an Rohdaten:** wege_ompl.json kabel 1–4 (R 34,11/30,0/34,06/33,41 mm, Längen 282,6/174,0/345,9/196,1 mm) und p1i_LFP.json (6 Treffer, HV_ein 5486,6/5861,6 mm³) gelesen. Das stimmt. Das Antwortbild 14-09-01 zeigt die Schleife von Zweig 3 und die Laschen nicht mehr.
+- **Urteil Lauf 1: FAIL.** Die Ursache ist überwiegend eine Regel von Opus, nicht der Bau. „Höchste Radiusstufe vor Länge“ ergibt für Zweig 3 eine Vollschleife, und deren Schrumpfschlauch macht die neuen Paare.
+- **Entscheidungen Opus für Lauf 2:**
+  1. **Auswahlregel neu:** Genommen wird der kürzeste gültige Weg mit R ≥ 4 × D. Ein Weg mit 5 × D wird nur genommen, wenn er höchstens 20 % länger ist als der kürzeste. Schleifen mit mehr als 270° Gesamtdrehung werden verworfen.
+  2. **P1i am Außenpad der Durchführung:** Das Anschlusspad ist absichtlich außen, als Anschluss des Pack-Kabels. Ausgenommen werden das Stück in der Durchführung und das Außenpad bis zum Kragen, wie die Ausnahme HV250. Alles andere zählt weiter.
+  3. Die Zeitgrenze von 30 s je Lauf genügt, alle 10 Läufe waren erfolgreich.
+  4. Die niedrigere Box kommt als OPT in `pm/optimierungen.md`. Sie wird nicht umgesetzt (erst konservativ).

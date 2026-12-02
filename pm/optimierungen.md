@@ -32,3 +32,8 @@
 - **Effizienz:** + weniger Streuung bei OMPL, kürzere Planerzeit erwartet.
 - **Status:** vorgemerkt, nicht umgesetzt (erst konservativ).
 
+## OPT-018 (2026-12-02) Schaltbox niedriger, weil HV_ein durch die Wand statt über den Rand geht (S12g)
+- **Idee (Hinweis Sonnet, VER-015):** Seit die Schiene HV_ein waagerecht durch die Längswand läuft, braucht der Eingang die Höhe über dem Rand nicht mehr. Die Box-Innenhöhe könnte sinken, Grenze sind Kabelebene (V-009) und Geräte.
+- **Kosten:** − Material bzw. Masse. **Sicherheit:** neutral, Luft zum Deckel ist zu prüfen. **Effizienz:** + Packhöhe bzw. Bauraum.
+- **Status:** vorgemerkt, nicht umgesetzt.
+
