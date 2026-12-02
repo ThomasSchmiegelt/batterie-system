@@ -1,6 +1,6 @@
 #!/bin/bash
 # KI-generiert (Claude Sonnet 5.5), Entwurf. VER-010: Teilmontage Schaltbox + P1 P2 P6 P7 (P1/P6/P7 laufen in montage.py mit, P2 per luftstrecke3d).
-# Profil TEIL_PROFIL=S12b (Standard) oder S12; G5_ALTPLANER=1 schaltet den alten Planer ein.
+# Profil TEIL_PROFIL=S12b (Standard), S12, S12c0 (VER-011 Vorlauf, lugdump) oder S12c (VER-011, Wege aus Routenplaner mit Stufen); G5_ALTPLANER=1 schaltet den alten Planer ein.
 # Aufruf: tore_teil.sh [--ohne-cache] [--voll] ; Ausgabeordner: TEIL_AUS (Default cad/teilmontage/ausgabe). --voll (P3-P5) ist nicht umgesetzt (siehe VER-010_ERGEBNIS.md).
 cd /home/cae/hermes/batterie; source umgebung.sh >/dev/null 2>&1
 A=${TEIL_AUS:-cad/teilmontage/ausgabe}; mkdir -p $A; L=$A/lauf.log; rm -f $A/fertig
@@ -9,6 +9,8 @@ for x in "$@"; do case $x in --ohne-cache) export TEIL_OHNE_CACHE=1;; --voll) ec
 S=$(date +%s)
 case ${TEIL_PROFIL:-S12b} in
   S12b) export G5_AUSGABE=$A G5_ROUTER=0 G5_RP=0 G5_STEP=0 G5_ZWEIG_ORDER=1,2,3,4,5,6 G5_RP_LUFT=1 G5_LUGDIR=${G5_LUGDIR:-cad/baukasten/lugrichtung_S12.json} G5_LASCHEN=1,3 PACK_VARIANTE=LFP ;;   # wie cad/baukasten/ausgabe_mess/s12b/lauf.sh
+  S12c0) export G5_AUSGABE=$A G5_ROUTER=0 G5_RP=0 G5_STEP=0 G5_ZWEIG_ORDER=1,2,3,4,5,6 G5_RP_LUFT=1 G5_LUGDIR=${G5_LUGDIR:-cad/baukasten/lugrichtung_S12.json} G5_LASCHEN=1,3 PACK_VARIANTE=LFP G5_LUGDUMP=$A/lugdump.jsonl; rm -f $A/lugdump.jsonl ;;   # VER-011 Vorlauf: wie S12b, schreibt zusaetzlich die Drehlagen (lugdump) fuer lugwahl.py; Pack dient als Rasterquelle
+  S12c)  export G5_AUSGABE=$A G5_ROUTER=0 G5_RP=1 G5_STEP=0 G5_ZWEIG_ORDER=1,2,3,4,5,6 G5_RP_LUFT=1 G5_LUGDIR=${G5_LUGDIR:-cad/teilmontage/ausgabe_s12c_vor/lugdir_stufen.json} G5_RP_WEGE=${G5_RP_WEGE:-cad/teilmontage/ausgabe_s12c_vor/wege_stufen.json} G5_LASCHEN=1,3 PACK_VARIANTE=LFP ;;   # VER-011: S12b mit Kabelwegen des gestuften Routenplaners (wege_stufen.json), Lugrichtung aus lugwahl.py
   S12)  export G5_AUSGABE=$A G5_ROUTER=0 G5_STEP=0 G5_ZWEIG_ORDER=1,2,3,4,5,6 G5_RP_LUFT=1 G5_LUGDIR=${G5_LUGDIR:-cad/baukasten/lugrichtung_S12.json} G5_RP_WEGE=cad/baukasten/ausgabe_mess/s12/rp/wege_laengste.json PACK_VARIANTE=LFP ;;
 esac
 echo "== montage $(date +%T)" > $L

@@ -12,7 +12,7 @@ L = {k: float(np.linalg.norm(np.array(v["von"]["punkt"]) - np.array(v["nach"]["p
 reihenfolge = sorted(R.term, key=lambda k: -L[k] if reih == "laengste" else L[k])
 res = dict(reihenfolge=reihenfolge, variante=reih, voxel_mm=R.vox, felder_s=round(t_feld, 2), kabel={})
 for k in reihenfolge:
-    t0 = time.time(); r, S = P.plane_kabel(R, k, None); r["sekunden"] = round(time.time() - t0, 2); r["huelsenrichtung_geaendert"] = []
+    t0 = time.time(); r, S = P.plane_stufen(R, k); r["sekunden"] = round(time.time() - t0, 2); r["huelsenrichtung_geaendert"] = []
     if not r["ok"] and FREI:                # Variante a': Hülsenrichtung am Abgriff (waagerechte Hülse, z ca. 183 mm) frei drehbar, 8 Richtungen, beste zuerst
         tm = R.term[k]; Z = {"von": np.array(tm["von"]["punkt"]), "nach": np.array(tm["nach"]["punkt"])}
         frei = [e for e in ("von", "nach") if ALLE or (abs(tm[e]["richtung_innen"][2]) < 0.1 and abs(Z[e][2] - 183.5) < 3.0)]   # "alle": auch Geräteanschlüsse seitlich drehbar (V-002), nur Zusatzvariante
@@ -21,7 +21,7 @@ for k in reihenfolge:
             cand = sorted([np.array([math.cos(math.radians(a)), math.sin(math.radians(a)), 0.0]) for a in range(0, 360, 45)], key=lambda d: -(d @ ziel))
             for d in cand:
                 kw = {"d0": d} if e == "von" else {"d1": d}
-                r2, S = P.plane_kabel(R, k, None, rand_liste=[0, 4], max_it=6, **kw); r["sekunden"] = round(time.time() - t0, 2)
+                r2, S = P.plane_stufen(R, k, rand_liste=[0, 4], max_it=6, **kw); r["sekunden"] = round(time.time() - t0, 2)
                 if r2["ok"]: r = dict(r2, sekunden=r["sekunden"], huelsenrichtung_geaendert=[e]); break
             if r["ok"]: break
     if r["ok"]:

@@ -143,6 +143,39 @@ try:
         for n_, d_ in p7: fehler.append(f"P7 Wandspalt: Leiter {n_} liegt mit {d_} mm an der Wanne (Soll >= {SPIEL} mm, Durchbruch mit Durchführung fehlt)")
 except BaseException as ex_:
     fehler.append(f"P7 nicht berechenbar: {ex_!r}")
+# ---------------------------------------------------------------- Tor P1i "im Gehäuse" (V-005, VER-011): jeder Leiter liegt im Innenquader der Wanne (S["innen"]); Volumen außerhalb ab P1I_MM3 = Fehler Schwere A mit Ort (Schwerpunkt des Überstands).
+# Ausgenommen: bei Schienen und Kabelschuhen das Volumen innerhalb der Wanddurchführungen (Rahmen Durchfuehrung_* / Wanddurchfuehrung_*, Hüllquader der Rahmenkörper, siehe A_g7_durchfuehrung_mm); Kabelkörper und Laschen ohne Ausnahme. Prüffall G5_TEST_P1I=1: Testleiter 10 x 10 mm, 20 mm durch die +y-Seitenwand geschoben.
+P1I_MM3 = 1.0; p1i = []; p1i_test = None
+try:
+    from teile.schaltbox import _layout as _lay_
+    xi0, yi0, zi0, xi1, yi1, zi1 = _lay_(ctx)["innen"]; P_ = K.Part; V_ = K.FreeCAD.Vector
+    inn_ = P_.makeBox(xi1 - xi0, yi1 - yi0, zi1 - zi0, V_(xi0, yi0, zi0)); ib_ = inn_.BoundBox
+    ausn_ = [t.shape.BoundBox for t in alle if t.name.startswith(("Durchfuehrung_", "Wanddurchfuehrung_"))]
+    ausn_ = [P_.makeBox(b.XLength, b.YLength, b.ZLength, V_(b.XMin, b.YMin, b.ZMin)) for b in ausn_]
+    leiter_ = [(t.name, t.shape) for t in alle if t.name.startswith(("Schiene_", "HV_Zweig_", "Lasche_Zweig_", "Kabelschuh_HV_Zweig_"))]
+    if os.environ.get("G5_TEST_P1I") == "1":                       # Prüffall: Testleiter ragt 20 mm über die Innenfläche der +y-Wand hinaus
+        xm_, zm_ = (xi0 + xi1) / 2, (zi0 + zi1) / 2
+        leiter_.append(("TEST_P1I_Leiter", P_.makeBox(10, 30 + 20, 10, V_(xm_, yi1 - 30, zm_))))
+    for nm_, sh_ in leiter_:
+        bb_ = sh_.BoundBox
+        if bb_.XMin >= ib_.XMin - 1e-6 and bb_.XMax <= ib_.XMax + 1e-6 and bb_.YMin >= ib_.YMin - 1e-6 and bb_.YMax <= ib_.YMax + 1e-6 and bb_.ZMin >= ib_.ZMin - 1e-6 and bb_.ZMax <= ib_.ZMax + 1e-6: continue
+        ue_ = sh_.cut(inn_)
+        if not nm_.startswith(("HV_Zweig_", "Lasche_Zweig_", "TEST_P1I")):      # Kabelkörper und Laschen haben keine Durchführung (sie bleiben im Gehäuse, V-005); die Rahmen entstehen für jeden Leiter, der die Wand kreuzt, und würden sonst alles freistellen
+            for ax_ in ausn_:
+                if ue_.Volume > 0 and ue_.BoundBox.intersect(ax_.BoundBox): ue_ = ue_.cut(ax_)
+        if ue_.Volume >= P1I_MM3:
+            sol_ = [x_ for x_ in ue_.Solids if x_.Volume > 0]; vs_ = sum(x_.Volume for x_ in sol_); c_ = V_(sum(x_.CenterOfMass.x * x_.Volume for x_ in sol_) / vs_, sum(x_.CenterOfMass.y * x_.Volume for x_ in sol_) / vs_, sum(x_.CenterOfMass.z * x_.Volume for x_ in sol_) / vs_); ort_ = [round(c_.x, 1), round(c_.y, 1), round(c_.z, 1)]
+            p1i.append(dict(name=nm_, mm3=round(ue_.Volume, 1), ort_mm=ort_, schwere="A", kabel=nm_.startswith(("HV_Zweig_", "Kabelschuh_HV_Zweig_"))))
+    for e_ in p1i:
+        if e_["name"] == "TEST_P1I_Leiter": continue
+        fehler.append(f"P1i im Gehäuse: Leiter {e_['name']} liegt mit {e_['mm3']} mm³ außerhalb des Innenraums der Wanne, Ort (Schwerpunkt des Überstands) {e_['ort_mm']} (Schwere A)")
+    if os.environ.get("G5_TEST_P1I") == "1":
+        tt_ = [e_ for e_ in p1i if e_["name"] == "TEST_P1I_Leiter"]
+        p1i_test = dict(erkannt=bool(tt_), mm3=tt_[0]["mm3"] if tt_ else None, soll_mm3=10 * 10 * 20, ort_mm=tt_[0]["ort_mm"] if tt_ else None)
+        print("P1i PRUEFFALL", p1i_test, flush=True)
+except BaseException as ex_:
+    fehler.append(f"P1i nicht berechenbar: {ex_!r}")
+(OUT / f"p1i_{VAR}.json").write_text(json.dumps(dict(p1i=p1i, pruefall=p1i_test, schwelle_mm3=P1I_MM3, innen_mm=[round(x_, 3) for x_ in (xi0, yi0, zi0, xi1, yi1, zi1)] if "xi0" in dir() else None), ensure_ascii=False, indent=1), encoding="utf-8")
 (OUT / f"p6_p7_{VAR}.json").write_text(json.dumps(dict(p6=p6, p7=p7), ensure_ascii=False, indent=1, default=str), encoding="utf-8")
 
 # ---------------------------------------------------------------- Höhen

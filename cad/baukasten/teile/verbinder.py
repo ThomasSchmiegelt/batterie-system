@@ -1055,6 +1055,7 @@ def _zweige(ctx):
                         if not (ma_ and mb_): ma_, mb_ = _passt(LAs_, p1_, w_["d1"]), _passt(LBs_, p0_, w_["d0"]); w_ = dict(w_, poly=list(reversed(w_["poly"])), d0=w_["d1"], d1=w_["d0"])
                         if ma_ and mb_:
                             import sys as _sys; _sys.path.insert(0, str(ROOT / "pm/verlegung/kabel")); import kabel as KB
+                            if w_.get("R") is not None: R = float(w_["R"])                 # VER-011: Radius aus dem Weg (Stufe des Planers), nicht neu mit 5 x D gerechnet; P6 liest ihn aus res_k["bogen"]
                             ppl_ = [tuple(q_) for q_ in w_["poly"]]
                             sh_, rad_, inf_ = KB.kabel(ppl_, D, R, dict(hu=1.0, rc=r, dir_start=tuple(-x_ for x_ in w_["d0"]), dir_ende=tuple(-x_ for x_ in w_["d1"])), "kreis")
                             if sh_ is not None:

@@ -11,6 +11,11 @@ RANDER = [0, 2, 4, 6, 9, 12]
 LUFT_BLANK, LUFT_KOERPER = 10.0, 1.0           # ERWARTUNG §1
 AG = json.load(open("/home/cae/hermes/batterie/cad/baukasten/annahmen_g5.json"))
 FAK = AG["A_g7_kabel_biegefaktor"]["wert"]; GER = AG["A_g7_kabel_gerade_nach_huelse"]["wert"][0]
+STUFEN_R = AG["A_g7_kabel_biegefaktor_stufen"]["wert"]; STUFEN_G = AG["A_g7_kabel_biegefaktor_stufen"]["gerade_stufen"]   # VER-011 (V-005): Verfahrensparameter, Stufen je Zweig der Reihe nach
+
+def stufen():
+    """Stufenfolge (gerade_fak, R_fak): erst der Radius bei vollem geraden Stück, dann das gerade Stück verkürzt (Auftrag VER-011)."""
+    return [(g, f) for g in STUFEN_G for f in STUFEN_R]
 
 class Raum:
     def __init__(self, npz, term):
@@ -152,27 +157,29 @@ def verrundet(poly, Rad, schritt=1.0):
     for a, b in zip(pts, pts[1:]): s_.append(s_[-1] + np.linalg.norm(b - a))
     return pts, s_
 
-def gerade_ok(R, k, D, p0, d0, p1, d1):
+def gerade_ok(R, k, D, p0, d0, p1, d1, ger=None):
     """Direktverbindung, wenn beide Hülsenachsen (innerhalb ~3 Grad) auf der Verbindungslinie liegen und diese frei ist"""
     u = (p1 - p0) / np.linalg.norm(p1 - p0)
     if u @ d0 < 0.998 or u @ (-d1) < 0.998: return False, None
-    S = luftfeld(R, k, D, [((p0, p0 + u * GER * D), 1.0 * D), ((p1 - u * GER * D, p1), 1.0 * D)])
+    ger = GER if ger is None else ger
+    S = luftfeld(R, k, D, [((p0, p0 + u * ger * D), 1.0 * D), ((p1 - u * ger * D, p1), 1.0 * D)])
     n = int(np.linalg.norm(p1 - p0)); Z = np.array([R.idx(p0 + (p1 - p0) * f) for f in np.linspace(0, 1, n * 2 + 2)])
     return float(ndi.map_coordinates(S, Z.T, order=1, mode="nearest").min()) >= -0.5 * R.vox, S
 
-def plane_kabel(R, k, Rad, rand_liste=RANDER, log=print, d0=None, d1=None, max_it=8):
-    t = R.term[k]; D = t["D"]; Rr = FAK * D
+def plane_kabel(R, k, Rad, rand_liste=RANDER, log=print, d0=None, d1=None, max_it=8, fak=None, ger=None):
+    fak = FAK if fak is None else fak; ger = GER if ger is None else ger     # VER-011: Stufe (Radiusfaktor, gerades Stück) von aussen
+    t = R.term[k]; D = t["D"]; Rr = fak * D; stf = dict(stufe_R_fak=fak, stufe_gerade_fak=ger)
     p0, p1 = np.array(t["von"]["punkt"]), np.array(t["nach"]["punkt"])
     d0 = np.array(t["von"]["richtung_innen"]) if d0 is None else d0; d1 = np.array(t["nach"]["richtung_innen"]) if d1 is None else d1
-    ok_g, Sg = gerade_ok(R, k, D, p0, d0, p1, d1)
+    ok_g, Sg = gerade_ok(R, k, D, p0, d0, p1, d1, ger)
     if not ok_g:                                                   # Vorprüfung Anschluss: Hülsenachse 2D .. D+R muss frei sein (Stummel + Tangente)
         S0 = luftfeld(R, k, D, [((p0, p0 + d0 * 2 * D), 1.0 * D), ((p1, p1 + d1 * 2 * D), 1.0 * D)])
         xs = np.arange(2 * D, D + Rr + 0.1, 1.0)
         for nm_, p_, d_ in (("von", p0, d0), ("nach", p1, d1)):
             v_ = ndi.map_coordinates(S0, np.array([R.idx(p_ + d_ * x) for x in xs]).T, order=1, mode="nearest"); i_ = int(np.argmin(v_))
-            if v_[i_] < -0.5 * R.vox: return dict(ok=False, grund="Anschluss blockiert", anschluss=nm_, ort_mm=[round(float(x), 1) for x in p_ + d_ * xs[i_]], ueberschuss_mm=round(float(v_[i_]), 1), versuche=[]), S0
-    if ok_g: return dict(ok=True, rand=0, poly=[list(map(float, p0)), list(map(float, p1))], D=D, R=Rr, versuche=[dict(art="Direktverbindung")], stub=[0, 0], pfad_zellen=0, d0=list(map(float, d0)), d1=list(map(float, d1))), Sg
-    Ls, Le = GER * D, GER * D                                       # Stummel: 1xD gerade, wird nach der Ecke am Stummelende nachgeführt (Tangente)
+            if v_[i_] < -0.5 * R.vox: return dict(ok=False, grund="Anschluss blockiert", anschluss=nm_, ort_mm=[round(float(x), 1) for x in p_ + d_ * xs[i_]], ueberschuss_mm=round(float(v_[i_]), 1), versuche=[], **stf), S0
+    if ok_g: return dict(ok=True, rand=0, poly=[list(map(float, p0)), list(map(float, p1))], D=D, R=Rr, versuche=[dict(art="Direktverbindung")], stub=[0, 0], pfad_zellen=0, d0=list(map(float, d0)), d1=list(map(float, d1)), **stf), Sg
+    Ls, Le = ger * D, ger * D                                       # Stummel: 1xD gerade, wird nach der Ecke am Stummelende nachgeführt (Tangente)
     versuche = []
     for it in range(max_it):
         a, b = p0 + d0 * Ls, p1 + d1 * Le
@@ -193,14 +200,14 @@ def plane_kabel(R, k, Rad, rand_liste=RANDER, log=print, d0=None, d1=None, max_i
                 smin = float(ndi.map_coordinates(S, Z.T, order=1, mode="nearest").min()) if len(Z) else 0
                 versuche[-1]["S_min_verrundet"] = round(smin, 2)
                 if smin >= -0.5 * R.vox:
-                    return dict(ok=True, rand=m, poly=[list(map(float, q)) for q in poly], D=D, R=Rr, versuche=versuche, stub=[Ls, Le], pfad_zellen=len(pf), d0=list(map(float, d0)), d1=list(map(float, d1))), S
+                    return dict(ok=True, rand=m, poly=[list(map(float, q)) for q in poly], D=D, R=Rr, versuche=versuche, stub=[Ls, Le], pfad_zellen=len(pf), d0=list(map(float, d0)), d1=list(map(float, d1)), **stf), S
         if ergebnis:
             _, poly, th, tt, L, fehl = ergebnis
-            nLs = GER * D + tt[1]; nLe = GER * D + tt[-2]
+            nLs = ger * D + tt[1]; nLe = ger * D + tt[-2]
             if abs(nLs - Ls) < 0.3 and abs(nLe - Le) < 0.3: break
             Ls, Le = nLs, nLe
         else: break
-    return dict(ok=False, versuche=versuche, grund="keine gültige verrundete Bahn"), S
+    return dict(ok=False, versuche=versuche, grund="keine gültige verrundete Bahn", **stf), S
 
 def reparatur_z(R, S, poly, m, Rr):
     """wie reparatur, aber mit Sichtlinienprüfung in Zellkoordinaten"""
@@ -221,3 +228,14 @@ def melde_centerline(R, k, poly, D, Rr):
         i = np.round(R.idx(q)).astype(int)
         if (i >= 0).all() and (i < R.shape).all(): m[tuple(i)] = True
     R.platziert.append((k, D, R.edt(m)))
+
+
+def plane_stufen(R, k, log=print, **kw):
+    """VER-011 (V-005): je Zweig die Stufen der Reihe nach (stufen()), die erste Stufe mit gültigem Weg gilt. Ohne Weg: Ergebnis der letzten Stufe, grund der letzten Stufe, Liste aller Stufen in stufen_versuche."""
+    vers = []; r = S = None
+    for g, f in stufen():
+        r, S = plane_kabel(R, k, None, fak=f, ger=g, **kw)
+        vers.append(dict(gerade_fak=g, R_fak=f, ok=r["ok"], grund=r.get("grund")))
+        if r["ok"]: break
+    r["stufen_versuche"] = vers
+    return r, S

@@ -868,5 +868,12 @@
   "einheit": "x d (Bolzen M8)",
   "herkunft": "Annahme Opus Nachtrag 1 zu S12: Lochrand >= 1,5 x d; daraus Padkante 2 x 1,5 x 8 = 24 mm (Pad breiter als der Streifen, sonst Rundloch 8,5 mm im 8-mm-Streifen unmöglich); Pad-Verbreiterung ist Annahme Sonnet, Opus prüft",
   "status": "vorgeschlagen (Sonnet nach Opus-Vorgabe, Freigabe offen)"
+ },
+ "A_g7_kabel_biegefaktor_stufen": {
+  "wert": [5.0, 4.0, 3.0, 2.0],
+  "gerade_stufen": [1.0, 0.5, 0.0],
+  "einheit": "x D (Kabelaußendurchmesser); gerade_stufen: x D gerades Stück hinter der Hülse",
+  "herkunft": "Verfahrensparameter, Vorgabe V-005 Autor 2026-12-02, Annahme Opus VER-011 (ERWARTUNG_VER-011.md): Routenplaner probiert je Zweig erst den Radius bei vollem geraden Stück, dann das gerade Stück verkürzt; Untergrenze 2 x D. Kein Auslegungswert, Zielwert bleibt A_g7_kabel_biegefaktor",
+  "status": "vorgeschlagen (Opus)"
  }
 }

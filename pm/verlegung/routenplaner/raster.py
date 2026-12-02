@@ -11,6 +11,7 @@ import FreeCAD, Part
 FC = os.environ["RP_FCSTD"]; VOX = float(os.environ.get("RP_VOX", "2.0")); OUT = os.environ["RP_OUT"]
 TIEFER = float(os.environ.get("RP_DECKEL_TIEFER", "0"))          # Test "nicht erfuellbar": Deckel-Unterseite um x mm nach unten
 ZUS = os.environ.get("RP_ZUSATZ", "")
+INNEN = os.environ.get("RP_INNEN")                              # VER-011: Pfad zu p1i_LFP.json (innen_mm); gesetzt = Wanne als Innenquader rastern
 ROOT = "/home/cae/hermes/batterie"
 san = lambda s: re.sub(r"[^0-9A-Za-z_]", "_", s)
 mod = json.load(open(f"{ROOT}/pm/zerlegung/BT-710/umordnung/modell.json", encoding="utf-8"))
@@ -94,10 +95,14 @@ for o in obj:
     if g == "kabel": continue
     if not BLEIB(o.Shape.BoundBox): continue
     if g in ("lug", "schlauch"): continue
+    if INNEN and (o.Label == "Schaltbox_Wanne" or o.Label.startswith(("Wanddurchfuehrung_", "Durchfuehrung_"))): continue    # VER-011: Wanne als geschlossener Innenquader, Durchführungsrahmen sind Folge der Kabel, kein Hindernis
     sh = o.Shape
     if TIEFER and o.Label == "Schaltbox_Deckel":
         sh = sh.copy(); sh.translate(FreeCAD.Vector(0, 0, -TIEFER))
     raster(sh, occ)
+if INNEN:      # VER-011 (V-005): Wannenwand als Flaechen des Innenquaders (Innenmass aus p1i_LFP.json der Montage, innen_mm), unabhaengig von Wanddurchbruechen
+    xa, ya, za, xb, yb, zb = json.load(open(INNEN, encoding="utf-8"))["innen_mm"]
+    raster(Part.makeBox(xb - xa, yb - ya, zb - za, FreeCAD.Vector(xa, ya, za)), occ)
 for t in teile:
     if t["g"] in ("lug", "schlauch"):
         m = lug.setdefault(t["kab"], np.zeros((nx, ny, nz), bool)); raster(t["shape"], m)
