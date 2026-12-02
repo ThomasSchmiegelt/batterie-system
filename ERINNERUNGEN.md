@@ -4,6 +4,12 @@ KI-generiert (Claude Opus).
 
 
 
+## 2026-12-02 abends 2: Kabelverlegung BT-710, Lauf 4 (S12g3) – Zweig 3 ohne Schleife (PI, qwen3.8)
+- **Auftrag Autor:** „Kannst du die Kabelverlegung in der Schaltbox weiterführen“ → Zweig 3 aus Lauf 3b (`ausgabe_s12g3b_streu/`, 30 Läufe, alle Hülsenpaarungen) auswählen, bauen, vergleichen. Erwartung: Abschnitt „Lauf 4“ in `cad/teilmontage/ERWARTUNG_VER-015.md` (dort korrigiert: R5 Seed 103 hat offiziell 290,5° Drehung, nicht 244,7°).
+- **Neu:** `pm/verlegung/ompl/auswahl_g3b.py` (Merge S12g2 + 3b), `ausgabe_s12g3_plan/` (wege/lugdir/auswahl.md), Profil `S12g3` in `tore_teil.sh`, `ausgabe_s12g3/` (Bau, 162 s).
+- **Ergebnis (Vorschlag PASS, Freigabe nur Autor/Opus):** Z3 = R4 Seed 101, 202,7 mm, 259,8°, R 24,7 mm (4×D, benannter Fehler C gegen Soll 30 mm wie Z4), keine Schleife. Fehler 48 → 43, Kollisionen 25 → 19 (6 Z3-Schlauch-Artefakte weg, der Schlauch Z3 A ist bei diesem Weg gültig; Ursache im Werkzeug nicht repariert, Grundsatz 4). P1i 4 (identisch S12g2), P2 60 (identisch), Z5/Z6 OFFEN (HV40-Lage, Autor). Details und Prüfung für Opus: `cad/teilmontage/VER-015_ERGEBNIS.md` Abschnitt „Lauf 4“.
+- **Offen für Opus/Autor:** (a) Z3 mit 4×D statt 5×D – P6-Soll 30 mm oder Regeländerung; (b) Z5/Z6 (HV40) weiter Autor; (c) Lauf-4-Ergebnis an Rohdaten prüfen (Stichprobe in VER-015 §Lauf 4).
+
 ## 2026-12-02 abends: Recherche Requirements und Mechanical SPICE (PI, qwen3.8)
 - **Auftrag:** Recherche zu Requirements (REQ-Ebenen für M2) und Mechanical SPICE (MEE.1–5) nur auf vorhandener Quellenlage (kein Web außer zwei Seiten, die schon in urls.txt standen).
 - **Neu:** `forschung/aspice/RECHERCHE_REQ_MECH.md` (0.1, Entwurf): SYS.1/SYS.2 voll (Zweck, BPs, Notes), Definition 17-00/17-54, Prüfbarkeit im Anforderungstext (GL 2.3.3.1), Strukturierungs- und Rückverfolgbarkeitsregeln (GL TAC/SYS.2/HWE.1), MEE.1–5 aus der 2.0-Präsentation, v2.1 aus Process Fellows (Sekundär). Abschnitt 3 = Deutung für M2 (Anforderungsebenen REQ-S/REQ-P/REQ-H/REQ-M, Spalte „Kriterium“ im Anforderungstext, manuelle Rückverfolgbarkeit erlaubt, MEE.3 nicht anwendbar – keine Muster).
