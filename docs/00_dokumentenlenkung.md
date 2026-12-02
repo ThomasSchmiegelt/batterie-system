@@ -45,7 +45,7 @@ Dokumentkopf (Nummer, Version, Status, Ersteller, Prüfer), Hinweis „KI-generi
 | BAT-DOC-14 | ../praesentation/STORYBOARD.md | Unternehmenspräsentation: Folienplan, Bausteine je Vorgang |
 | BAT-DOC-15 | 15_foerdermoeglichkeiten.md | Recherche staatliche Förderung (KI/Open Source, Batterie, Wasserstoff), privat und KMU, Voraussetzungen |
 | BAT-DOC-16 | 16_ergebnisbilder.md | Ergebnisbilder mit Lesehilfe, erzeugt von pm/plan/bilder.py |
-| BAT-DOC-17 | ../bericht/bericht.tex (PDF: ../bericht/bericht.pdf) | Projektbericht Batteriesystem BT-000, Fassung 0.4 (DE, Stand 2026-11-18), Zwischenstand, Entwurf (KI-generiert) |
+| BAT-DOC-17 | ../bericht/bericht.tex (PDF: ../bericht/bericht.pdf) | Projektbericht Batteriesystem BT-000, Fassung 1.3 (DE, Stand 2026-12-02), Entwurf (KI-generiert), Freigabe Autor offen; Fassung 1.2 war „abgeschlossen mit Mängeln“ (Autor 2026-11-23) |
 | BAT-DOC-18 | 18_kosten.md | Herstellkosten |
 | BAT-DOC-19 | 19_freigaberunde.md | Freigaberunde (erzeugt von pm.py freigabe) |
 | BAT-DOC-20 | 20_regelwerke_vergleich.md | Regelwerke EU/UN, USA, DoD, China im Vergleich |
@@ -55,13 +55,14 @@ Dokumentkopf (Nummer, Version, Status, Ersteller, Prüfer), Hinweis „KI-generi
 | BAT-DOC-24 | 24_gefahrenanalyse_hara.md | Gefahrenanalyse und Risikobewertung (HARA) ISO 26262-3, Sicherheitsziele, FSR (Entwurf) |
 | BAT-PM-OPT | ../pm/optimierungen.md | Optimierungsliste (erst konservativ, Bewertung Kosten/Sicherheit/Effizienz) |
 | BAT-KR-00 | ../pm/kreativ/METHODE.md | Kreativmethoden mit Paarvergleich (Werkzeug pm/kreativ) |
-| BAT-DOC-25 | 25_loesungen_aus_kreativmethoden.md | Lösungen aus Kreativsitzungen und Opus-Abwägung, mit Zuschreibung und verworfenen Alternativen |
+| BAT-DOC-25 | 25_loesungen_aus_kreativmethoden.md | Lösungen aus Kreativsitzungen und Opus-Abwägung, mit Zuschreibung und verworfenen Alternativen (Version 0.2, 2026-12-02: L-13 bis L-16) |
 | BAT-DOC-26 | 26_modelltest_kolibri.md | Modelltest Kolibri 1: Einsatz, Monitoring, Bewertung |
 | BAT-DOC-26b | ../bericht/Bericht_Modelltest_Kolibri-1_Qwen-3.8.md | Neutraler Bericht Modelltest Kolibri 1 und Qwen 3.8 27B, v2.0 (ohne Personen- und Projektdaten), PDF daneben |
 | BAT-DOC-27 | 27_prozess_aspice.md | Prozesshandbuch nach Automotive SPICE 4.1: Zuschnitt, Zuordnung, Lücken, Maßnahmen, neuer Ablauf (Entwurf) |
 | BAT-DOC-27a | 27a_aspice_nachweise.md | ASPICE-Nachweise: Waisen, Befunde, Änderungen, Baselines, Kennzahlen (erzeugt von pm/aspice/nachweise.py) |
 | BAT-DOC-28 | 28_qs_kriterien.md | QS-Kriterien Q1–Q9 für die unabhängige Stichprobenprüfung (Agent qs-pruefer, Berichte pm/qs/QS-NNN.md) |
 | BAT-DOC-29 | 29_ki_werkzeuge.md | KI-Werkzeuge und Konfiguration: Modell-ID, Einstellungen, Prüfregel, Änderungen (Aufträge in auftraege/) |
+| BAT-DOC-30 | 30_konstruktionsverfahren.md | Konstruktionsverfahren: Regelkatalog vor dem CAD, Vorentwurf durch den Autor, Prüftore P1 bis P7 und P1i, fertig mit benanntem Fehler, nur Geändertes bauen (Version 0.4, 2026-12-02; Entwurf) |
 
 ---
 *KI-generiert (Claude Opus, 2026-11-11). Status Entwurf. Freigabe nur durch den Autor.*

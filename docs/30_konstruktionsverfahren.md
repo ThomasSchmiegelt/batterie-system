@@ -1,4 +1,4 @@
-| Dok.-Nr. | BAT-DOC-30 | Version | 0.3 | Status | Entwurf |
+| Dok.-Nr. | BAT-DOC-30 | Version | 0.4 | Status | Entwurf |
 |---|---|---|---|---|---|
 | Titel | Konstruktionsverfahren: Regeln vor dem CAD, Prüftore bei jeder Montage, Vorentwurf durch den Konstrukteur | Ersteller | Claude Opus 5.5 (KI) | Prüfer | – (Autor) |
 
@@ -77,6 +77,16 @@ Der KiCad-Weg ist frei und schon installiert, und er liefert die Machbarkeitsant
 | P3 | Befestigung: jede Berührung begründet, jede Schraube mit Gegenstück | Zerlegung `pruefe.py` P4 | 0 offen |
 | P4 | Fertigbarkeit der Einzelteile | `pm/zerlegung/fertigbarkeit.py` | kein C ohne OPT- oder Akten-Verweis |
 | P5 | Masse, Stückliste | Montage plus Zerlegung P3 | ±2 % |
+
+**Nachtrag Version 0.4 (2026-12-02, Sonnet, nach `pm/zerlegung/BT-710/TORE_S12b.md` und `cad/teilmontage/ERWARTUNG_VER-011.md`):**
+
+| Tor | Prüfung | Skript | Kriterium |
+|---|---|---|---|
+| P6 | Biegeradius und gerades Stück hinter der Hülse | `cad/baukasten/montage.py` (`p6_p7_<V>.json`) | R ≥ 5×D, gerade ≥ 1×D; Schienen R innen ≥ 3 mm. Seit V-005 (2026-12-02) Schwere C, Stufen 5 → 4 → 3 → 2 × D (Annahme `A_g7_kabel_biegefaktor_stufen`) |
+| P7 | Abstand Leiter zur Wanne | `cad/baukasten/montage.py` | ≥ 0,25 mm |
+| **P1i** (neu) | Leiter im Wanneninnenraum („im Gehäuse“, B-BAT-064) | `cad/baukasten/montage.py` (`p1i_<V>.json`, Prüffall `G5_TEST_P1I=1`) | Überstand < 1 mm³, Schwere A; Ausnahme: Durchführung, bei Schienen auch das Steckergehäuse HV250 |
+
+**Profile der Teilmontage** (`cad/teilmontage/tore_teil.sh`): `S12b` (Zweige 1 und 3 als Lasche), `S12c` (gestufter Biegeradius, P1i; VER-011 Lauf 1) und `S12d` (feste Hülsenrichtungen, Wegvorgabe, Bolzenverlängerung HV40; VER-011 Lauf 2). Stand: Lauf 2 FAIL, Zweig 5 und 6 offen (Rückfrage an den Autor nach §1 Schritt M); Quelle `cad/teilmontage/VER-011_ERGEBNIS.md`.
 
 Ziel ist ein Aufruf `bash cad/baukasten/tore.sh <BT>`, der P1 bis P5 nacheinander ausführt und einen Bericht schreibt. Bis dahin werden die Tore einzeln aufgerufen. Gerechnet wird über `systemd-run`, die Messläufe schreiben nach `cad/baukasten/ausgabe_mess/`.
 

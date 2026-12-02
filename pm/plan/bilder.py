@@ -7,6 +7,8 @@ VORGANG = {"vergleich_lfp_nmc": "C0", "varianten_lfp_nmc": "C0b", "g1_anordnung"
 bilder = sorted(p for t in ("sim", "cad") for p in glob.glob(os.path.join(R, t, "**", "*.png"), recursive=True))
 # Filmeinzelbilder (_film, lauf_film) sind Zwischendateien fuer mp4, keine Ergebnisbilder (Opus-Auftrag 2026-11-23)
 bilder = [p for p in bilder if not any(x in p.split(os.sep) for x in ("_film", "lauf_film"))]
+# Teilmontage: Zwischenläufe ausgabe*/ sind Messläufe der Prüftore, nur die Ergebnisbilder bild_s12*.png gelten (Sonnet 2026-12-02)
+bilder = [p for p in bilder if not ("cad/teilmontage/ausgabe" in p.replace(os.sep, "/"))]
 # K0-R (2026-11-17): Workbench-Renderings render_*.png / verlauf_*.mp4 sind Vorstufe, ersetzt durch cycles_*; nicht mehr gezeigt (Dateien bleiben)
 bilder = [p for p in bilder if not (os.path.basename(p).startswith("render_") and "k0_zelle" in p)]
 
@@ -44,8 +46,9 @@ for p in bilder:
     if rel == "sim/mechanik/l1_leichtbau": erg = os.path.join(ordner, "ergebnis.json")   # L1 (Sonnet 2026-11-24)
     if rel == "sim/elektrik/e3c_bms_platine": erg = os.path.join(ordner, "ergebnis_platine.json")   # E3c (Sonnet 2026-11-24)
     if rel == "sim/mechanik/sv1_stecker_verschraubung": erg = os.path.join(ordner, "ergebnis.json")   # SV1 (Sonnet 2026-11-24)
+    if rel == "cad/teilmontage": erg = os.path.join(ordner, "ausgabe_s12c" if "s12c" in name else "ausgabe_s12d", "ergebnis_LFP.json")   # VER-011 S12d (Sonnet 2026-12-02)
     quelle = os.path.relpath(erg, R) if os.path.exists(erg) else "ergebnis.json fehlt"
-    vorg = "G5" if rel.startswith("cad/baukasten") else "G4" if rel.startswith("cad/pack") else VORGANG.get(os.path.basename(ordner), "unbekannt")
+    vorg = "VER-011 (Schaltbox BT-710)" if rel == "cad/teilmontage" else "G5" if rel.startswith("cad/baukasten") else "G4" if rel.startswith("cad/pack") else VORGANG.get(os.path.basename(ordner), "unbekannt")
     if os.path.basename(ordner) == "bilder" and os.path.basename(os.path.dirname(ordner)) in VORGANG: vorg = VORGANG[os.path.basename(os.path.dirname(ordner))]
     out.append(f"### {name}\n\n![{name}]({os.path.relpath(p, os.path.join(R, 'docs'))})\n")
     out.append(f"**Lesehilfe:** {lh if lh else 'Lesehilfe fehlt'}\n")

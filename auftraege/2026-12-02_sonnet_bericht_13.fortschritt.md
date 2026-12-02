@@ -1,0 +1,13 @@
+# Fortschritt Bericht 1.3 (Sonnet), Start 2026-12-02 11:34
+- [x] Quellen lesen
+- [x] Kapitel ASPICE
+- [x] Kapitel Konstruktionsverfahren
+- [x] Kapitel Schaltbox S5-S12d
+- [x] Integrationsgrenzen ergaenzen
+- [x] Fehlerkapitel B-BAT ab 1.2
+- [x] Kopf/Zusammenfassung/Offene Punkte/Versionsgeschichte 1.3
+- [x] docs 16, 25, 30, 00
+- [x] Skripte pruefe/wissensnetz/nachweise
+- [x] Kompilieren, Seiten ansehen
+- [x] docs/08, Folienbaustein, Commit
+- Ende 11:43, 129 Seiten, 0 LaTeX-Fehler, 0 undefinierte Referenzen. Offen: Opus-Pruefung.

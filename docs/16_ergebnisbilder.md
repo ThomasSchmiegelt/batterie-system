@@ -2,9 +2,102 @@
 |---|---|---|---|---|---|
 | Titel | Ergebnisbilder mit Lesehilfe | Ersteller | Claude Sonnet (KI), Auftrag Opus | Prüfer | – (Opus offen) |
 
-> **KI-generiert.** Entwurf, nicht vom Menschen freigegeben. **Erzeugt von `pm/plan/bilder.py`, nicht von Hand bearbeiten.** Stand: 2026-11-24.
+> **KI-generiert.** Entwurf, nicht vom Menschen freigegeben. **Erzeugt von `pm/plan/bilder.py`, nicht von Hand bearbeiten.** Stand: 2026-12-02.
 
 Alle Bilder unter `sim/` und `cad/` mit Lesehilfe für Nicht-Fachleute, Quelle und Vorgang. Zielbänder und Grenzen sind in den Bildern beschriftet; Annahmen sind als solche benannt.
+
+
+## cad/baukasten/ausgabe_mess/s11/bilder
+
+### S10_14-02-33.png
+
+![S10_14-02-33.png](../cad/baukasten/ausgabe_mess/s11/bilder/S10_14-02-33.png)
+
+**Lesehilfe:** Lesehilfe fehlt
+
+- Quelle: `ergebnis.json fehlt`
+- Vorgang: G5
+
+### S10_14-13-45.png
+
+![S10_14-13-45.png](../cad/baukasten/ausgabe_mess/s11/bilder/S10_14-13-45.png)
+
+**Lesehilfe:** Lesehilfe fehlt
+
+- Quelle: `ergebnis.json fehlt`
+- Vorgang: G5
+
+### S10_14-14-58.png
+
+![S10_14-14-58.png](../cad/baukasten/ausgabe_mess/s11/bilder/S10_14-14-58.png)
+
+**Lesehilfe:** Lesehilfe fehlt
+
+- Quelle: `ergebnis.json fehlt`
+- Vorgang: G5
+
+### S10_ansicht.png
+
+![S10_ansicht.png](../cad/baukasten/ausgabe_mess/s11/bilder/S10_ansicht.png)
+
+**Lesehilfe:** Lesehilfe fehlt
+
+- Quelle: `ergebnis.json fehlt`
+- Vorgang: G5
+
+### S11_14-02-33.png
+
+![S11_14-02-33.png](../cad/baukasten/ausgabe_mess/s11/bilder/S11_14-02-33.png)
+
+**Lesehilfe:** Lesehilfe fehlt
+
+- Quelle: `ergebnis.json fehlt`
+- Vorgang: G5
+
+### S11_14-13-45.png
+
+![S11_14-13-45.png](../cad/baukasten/ausgabe_mess/s11/bilder/S11_14-13-45.png)
+
+**Lesehilfe:** Lesehilfe fehlt
+
+- Quelle: `ergebnis.json fehlt`
+- Vorgang: G5
+
+### S11_14-14-58.png
+
+![S11_14-14-58.png](../cad/baukasten/ausgabe_mess/s11/bilder/S11_14-14-58.png)
+
+**Lesehilfe:** Lesehilfe fehlt
+
+- Quelle: `ergebnis.json fehlt`
+- Vorgang: G5
+
+### vergleich_14-02-33.png
+
+![vergleich_14-02-33.png](../cad/baukasten/ausgabe_mess/s11/bilder/vergleich_14-02-33.png)
+
+**Lesehilfe:** Lesehilfe fehlt
+
+- Quelle: `ergebnis.json fehlt`
+- Vorgang: G5
+
+### vergleich_14-13-45.png
+
+![vergleich_14-13-45.png](../cad/baukasten/ausgabe_mess/s11/bilder/vergleich_14-13-45.png)
+
+**Lesehilfe:** Lesehilfe fehlt
+
+- Quelle: `ergebnis.json fehlt`
+- Vorgang: G5
+
+### vergleich_14-14-58.png
+
+![vergleich_14-14-58.png](../cad/baukasten/ausgabe_mess/s11/bilder/vergleich_14-14-58.png)
+
+**Lesehilfe:** Lesehilfe fehlt
+
+- Quelle: `ergebnis.json fehlt`
+- Vorgang: G5
 
 
 ## cad/baukasten/bilder
@@ -461,6 +554,27 @@ Alle Bilder unter `sim/` und `cad/` mit Lesehilfe für Nicht-Fachleute, Quelle u
 
 - Quelle: `cad/pack/entwurf/ergebnis.json`; Lesehilfe: `cad/pack/entwurf/pack_lesehilfe.md`
 - Vorgang: G4
+
+
+## cad/teilmontage
+
+### bild_s12c.png
+
+![bild_s12c.png](../cad/teilmontage/bild_s12c.png)
+
+**Lesehilfe:** Kabelwege der Schaltbox im Stand S12c (VER-011 Lauf 1), oben Draufsicht, unten Seitenansicht. Die grüne Fläche ist das Zielband: der Innenraum der Wanne, in dem alle Leiter liegen müssen (Vorgabe V-005 des Autors). Jede Linie ist die Mittellinie eines Kabels vor dem Verrunden; die Farbe zeigt, mit welchem Biegeradius das Kabel noch verlegbar war (grün 5 × Kabeldurchmesser, gelb 4 × oder 3 ×, orange 2 ×). Rot gestrichelt heißt: kein Weg gefunden (gestrichelt ist die Luftlinie der Anschlüsse). Ein schwarzes Kreuz markiert ein Leiterteil, das aus dem Innenraum ragt (Tor P1i). In S12c ist nur Zweig 4 verlegt.
+
+- Quelle: `cad/teilmontage/ausgabe_s12c/ergebnis_LFP.json`; Lesehilfe: `cad/teilmontage/bilder_lesehilfe.md`
+- Vorgang: VER-011 (Schaltbox BT-710)
+
+### bild_s12d.png
+
+![bild_s12d.png](../cad/teilmontage/bild_s12d.png)
+
+**Lesehilfe:** Wie `bild_s12c.png`, Stand S12d (VER-011 Lauf 2): Zweig 2 und 4 sind verlegt, Zweig 5 und 6 bleiben offen, weil der HV40 nur 6,8 mm vor dem Hauptschütz plus liegt. Die gebaute Kabelebene von Zweig 2 liegt bei etwa 221 bis 222 mm, nicht bei der vorgegebenen Höhe 200 mm.
+
+- Quelle: `cad/teilmontage/ausgabe_s12d/ergebnis_LFP.json`; Lesehilfe: `cad/teilmontage/bilder_lesehilfe.md`
+- Vorgang: VER-011 (Schaltbox BT-710)
 
 
 ## cad/zelle/entwurf/detail
@@ -1418,6 +1532,18 @@ Alle Bilder unter `sim/` und `cad/` mit Lesehilfe für Nicht-Fachleute, Quelle u
 
 - Quelle: `sim/elektrik/e3d_fmeda/ergebnis.json`; Lesehilfe: `sim/elektrik/e3d_fmeda/lesehilfe.md`
 - Vorgang: E3d
+
+
+## sim/elektrik/w1_kolibri_waechter
+
+### offen.png
+
+![offen.png](../sim/elektrik/w1_kolibri_waechter/offen.png)
+
+**Lesehilfe:** Lesehilfe fehlt
+
+- Quelle: `ergebnis.json fehlt`
+- Vorgang: unbekannt
 
 
 ## sim/geometrie/g1_anordnung
@@ -2888,6 +3014,26 @@ Alle Bilder unter `sim/` und `cad/` mit Lesehilfe für Nicht-Fachleute, Quelle u
 
 ## Fehlerliste
 
+- cad/baukasten/ausgabe_mess/s11/bilder/S10_14-02-33.png
+- cad/baukasten/ausgabe_mess/s11/bilder/S10_14-02-33.png (Quelle ergebnis.json fehlt)
+- cad/baukasten/ausgabe_mess/s11/bilder/S10_14-13-45.png
+- cad/baukasten/ausgabe_mess/s11/bilder/S10_14-13-45.png (Quelle ergebnis.json fehlt)
+- cad/baukasten/ausgabe_mess/s11/bilder/S10_14-14-58.png
+- cad/baukasten/ausgabe_mess/s11/bilder/S10_14-14-58.png (Quelle ergebnis.json fehlt)
+- cad/baukasten/ausgabe_mess/s11/bilder/S10_ansicht.png
+- cad/baukasten/ausgabe_mess/s11/bilder/S10_ansicht.png (Quelle ergebnis.json fehlt)
+- cad/baukasten/ausgabe_mess/s11/bilder/S11_14-02-33.png
+- cad/baukasten/ausgabe_mess/s11/bilder/S11_14-02-33.png (Quelle ergebnis.json fehlt)
+- cad/baukasten/ausgabe_mess/s11/bilder/S11_14-13-45.png
+- cad/baukasten/ausgabe_mess/s11/bilder/S11_14-13-45.png (Quelle ergebnis.json fehlt)
+- cad/baukasten/ausgabe_mess/s11/bilder/S11_14-14-58.png
+- cad/baukasten/ausgabe_mess/s11/bilder/S11_14-14-58.png (Quelle ergebnis.json fehlt)
+- cad/baukasten/ausgabe_mess/s11/bilder/vergleich_14-02-33.png
+- cad/baukasten/ausgabe_mess/s11/bilder/vergleich_14-02-33.png (Quelle ergebnis.json fehlt)
+- cad/baukasten/ausgabe_mess/s11/bilder/vergleich_14-13-45.png
+- cad/baukasten/ausgabe_mess/s11/bilder/vergleich_14-13-45.png (Quelle ergebnis.json fehlt)
+- cad/baukasten/ausgabe_mess/s11/bilder/vergleich_14-14-58.png
+- cad/baukasten/ausgabe_mess/s11/bilder/vergleich_14-14-58.png (Quelle ergebnis.json fehlt)
 - cad/baukasten/bilder/g5_LFP_bruecke.png
 - cad/baukasten/bilder/g5_LFP_draufsicht.png
 - cad/baukasten/bilder/g5_LFP_kabelplan.png
@@ -2972,6 +3118,8 @@ Alle Bilder unter `sim/` und `cad/` mit Lesehilfe für Nicht-Fachleute, Quelle u
 - sim/elektrik/e2_elektronik/kabelplan_NMC.png
 - sim/elektrik/e2_elektronik/schaltbild_LFP.png
 - sim/elektrik/e2_elektronik/schaltbild_NMC.png
+- sim/elektrik/w1_kolibri_waechter/offen.png
+- sim/elektrik/w1_kolibri_waechter/offen.png (Quelle ergebnis.json fehlt)
 - sim/kuehlung/k2_kuehlplatte/platte_NMC.png
 - sim/kuehlung/k3_gesamt/film/f000.png
 - sim/kuehlung/k3_gesamt/film/f001.png

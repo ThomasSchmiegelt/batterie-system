@@ -1,5 +1,5 @@
 {
- "erzeugt": "2026-11-30 14:54",
+ "erzeugt": "2026-12-02 11:42",
  "kennzahlen": {
   "REQ im Lastenheft (eindeutig)": {
    "wert": 36,
@@ -10,23 +10,23 @@
    "quelle": "docs/06_verifikationsplan.md, Zeilen `| REQ-`"
   },
   "AEN-Zeilen": {
-   "wert": 24,
+   "wert": 25,
    "quelle": "docs/09_aenderungen.md, Zeilen `| AEN-`"
   },
   "Zeilen KI-Protokoll": {
-   "wert": 193,
+   "wert": 215,
    "quelle": "docs/08_ki_einsatz_protokoll.md, Zeilen `| 20..-`"
   },
   "ENT gesamt": {
-   "wert": 211,
+   "wert": 216,
    "quelle": "pm/entscheidungen/ENT-*.md, Feld status"
   },
   "B-BAT gesamt": {
-   "wert": 60,
+   "wert": 64,
    "quelle": "BEFUNDE.md, Überschriften `## B-BAT-`"
   },
   "BL-Tags": {
-   "wert": 1,
+   "wert": 2,
    "quelle": "git tag -l 'BL-*'"
   }
  },
@@ -137,10 +137,17 @@
   "B-BAT-057",
   "B-BAT-058",
   "B-BAT-059",
-  "B-BAT-060"
+  "B-BAT-060",
+  "B-BAT-061",
+  "B-BAT-062",
+  "B-BAT-063",
+  "B-BAT-064"
  ],
  "bbat_ohne_status": [],
- "bbat_offen": [],
+ "bbat_offen": [
+  "B-BAT-061",
+  "B-BAT-062"
+ ],
  "aen_spalten": [
   "Nr",
   "Datum",
@@ -157,9 +164,10 @@
   "Umsetzung bestätigt"
  ],
  "ent_status": {
-  "entschieden": 174,
+  "entschieden": 177,
   "ersetzt": 5,
-  "vorgeschlagen": 32
+  "vorgeschlagen": 33,
+  "abgelehnt": 1
  },
  "ent_status_roh": {
   "entschieden (Autor, Regel aus Moltbot 2026-11-11)": 1,
@@ -169,13 +177,15 @@
   "ersetzt durch ENT-154": 1,
   "ersetzt durch ENT-155": 1,
   "ersetzt durch ENT-144": 1,
-  "entschieden (Opus, delegiert durch Autor 2026-11-23)": 55,
-  "vorgeschlagen": 30,
+  "entschieden (Opus, delegiert durch Autor 2026-11-23)": 58,
+  "vorgeschlagen": 31,
   "ersetzt (durch ENT-192)": 1,
   "entschieden (Opus, delegiert durch Autor 2026-11-24)": 3,
-  "vorgeschlagen (Opus, delegiert durch Autor 2026-11-23)": 2
+  "vorgeschlagen (Opus, delegiert durch Autor 2026-11-23)": 2,
+  "abgelehnt": 1
  },
  "tags_BL": [
-  "BL-2026-11-30-aspice"
+  "BL-2026-11-30-aspice",
+  "BL-2026-12-02-s12d"
  ]
 }

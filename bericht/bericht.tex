@@ -1,4 +1,4 @@
-%% KI-generiert (Claude Opus/Sonnet), Status abgeschlossen mit Mängeln (Autor 2026-11-23). BAT-DOC-17, Version 1.2.
+%% KI-generiert (Claude Opus/Sonnet), Status Entwurf (Fassung 1.3), Freigabe Autor offen. BAT-DOC-17, Version 1.3. (Fassung 1.2: abgeschlossen mit Mängeln, Autor 2026-11-23.)
 %% Praeambel und Makros \bild, \lesehilfe, \kasten nach ~/hermes/fusion/bericht/projektbericht/projektbericht.tex
 \documentclass[10pt,a4paper]{article}
 \usepackage[utf8]{inputenc}\usepackage[T1]{fontenc}\usepackage[german]{babel}
@@ -12,7 +12,7 @@
 \DeclareUnicodeCharacter{03A9}{\ensuremath{\Omega}}
 \DeclareUnicodeCharacter{0394}{\ensuremath{\Delta}}
 \DeclareUnicodeCharacter{221D}{\ensuremath{\propto}}
-\hypersetup{pdfauthor={Thomas Schmiegelt},pdftitle={Projektbericht Batteriesystem BT-000, Fassung 1.2 (KI-generiert, abgeschlossen mit Mängeln, nicht freigegeben)}}
+\hypersetup{pdfauthor={Thomas Schmiegelt},pdftitle={Projektbericht Batteriesystem BT-000, Fassung 1.3 (KI-generiert, Entwurf, Freigabe Autor offen)}}
 \emergencystretch=3em
 \urlstyle{tt}
 \newcommand{\bild}[3]{\begin{figure}[H]\centering\includegraphics[width=#2\linewidth]{bilder/#1}\caption[]{#3}\end{figure}}
@@ -27,11 +27,11 @@
 \newcommand{\tquelle}[1]{\par\smallskip{\raggedright\footnotesize Quelle: #1\par}\smallskip}
 \newcommand{\annahme}{\textit{(Annahme)}}
 \pagestyle{fancy}\fancyhf{}
-\fancyhead[L]{\small BAT-DOC-17 \textbar{} Version 1.2 \textbar{} abgeschlossen mit Mängeln}
+\fancyhead[L]{\small BAT-DOC-17 \textbar{} Version 1.3 \textbar{} Entwurf}
 \fancyhead[R]{\small Projektbericht Batteriesystem BT-000}
-\fancyfoot[L]{\footnotesize\textbf{KI-generiert} (Claude Opus/Sonnet), Status abgeschlossen mit Mängeln (Autor 2026-11-23), Schleife 1.}
+\fancyfoot[L]{\footnotesize\textbf{KI-generiert} (Claude Opus/Sonnet), Entwurf (Fassung 1.3), Freigabe Autor offen.}
 \fancyfoot[R]{\small Thomas Schmiegelt \textbar{} Seite \thepage}
-\fancypagestyle{plain}{\fancyhf{}\fancyhead[L]{\small BAT-DOC-17 \textbar{} Version 1.2 \textbar{} abgeschlossen mit Mängeln}\fancyhead[R]{\small Projektbericht Batteriesystem BT-000}\fancyfoot[L]{\footnotesize\textbf{KI-generiert} (Claude Opus/Sonnet), Status abgeschlossen mit Mängeln (Autor 2026-11-23), Schleife 1.}\fancyfoot[R]{\small Thomas Schmiegelt \textbar{} Seite \thepage}}   % Vorgabe Autor 2026-11-23: Name auf jeder Seite
+\fancypagestyle{plain}{\fancyhf{}\fancyhead[L]{\small BAT-DOC-17 \textbar{} Version 1.3 \textbar{} Entwurf}\fancyhead[R]{\small Projektbericht Batteriesystem BT-000}\fancyfoot[L]{\footnotesize\textbf{KI-generiert} (Claude Opus/Sonnet), Entwurf (Fassung 1.3), Freigabe Autor offen.}\fancyfoot[R]{\small Thomas Schmiegelt \textbar{} Seite \thepage}}   % Vorgabe Autor 2026-11-23: Name auf jeder Seite
 \renewcommand{\headrulewidth}{0.3pt}
 \setlength{\parindent}{0pt}\setlength{\parskip}{0.5em}
 
@@ -42,23 +42,22 @@
 \thispagestyle{fancy}
 \begin{center}{\LARGE\textbf{Projektbericht Batteriesystem BT-000}}\\[4pt]
 {\large Zwei Zellvarianten (LFP-Blade und NMC-4680) bei gleicher Spezifikation, entworfen und nachgerechnet mit KI-Agenten}\\[2pt]
-{\large Abschlussbericht, Fassung 1.2 (Deutsch), Stand 2026-11-23}\end{center}
+{\large Projektbericht, Fassung 1.3 (Deutsch), Stand 2026-12-02}\end{center}
 
 \begin{center}\small
 \begin{tabularx}{\linewidth}{|l|X|l|X|}\hline
-\textbf{Dok.-Nr.} & BAT-DOC-17 & \textbf{Version} & 1.2\\\hline
-\textbf{Status} & abgeschlossen mit Mängeln (Autor 2026-11-23) & \textbf{Datum} & 2026-11-23\\\hline
+\textbf{Dok.-Nr.} & BAT-DOC-17 & \textbf{Version} & 1.3\\\hline
+\textbf{Status} & Entwurf (Fassung 1.3), Freigabe Autor offen & \textbf{Datum} & 2026-12-02\\\hline
 \textbf{Ersteller} & Claude Opus/Sonnet (KI) & \textbf{Prüfer} & Claude Opus (Vorgaben und Deutung); Zahlen gegen Ergebnisdateien geprüft (KI, Sonnet); Mensch (Freigabe) offen\\\hline
-\textbf{Autor / Auftraggeber} & Thomas Schmiegelt & \textbf{Vorgang} & B1-e (Fassung 1.2)\\\hline
+\textbf{Autor / Auftraggeber} & Thomas Schmiegelt & \textbf{Vorgang} & B1-f (Fassung 1.3)\\\hline
 \end{tabularx}\end{center}
 
-\kigen{Dieses Dokument ist von KI-Agenten erstellt (Claude Sonnet nach Gliederung von Claude Opus) und vom Autor am 2026-11-23 als „abgeschlossen mit Mängeln“ eingestuft
-(Schleife 1 abgeschlossen, Mängel offen, nicht freigegeben). Alle Zahlen stammen aus Ergebnisdateien, Entscheidungsakten (ENT) und Befunden (B-BAT) des Projekts; die
+\kigen{Dieses Dokument ist von KI-Agenten erstellt (Claude Sonnet nach Gliederung von Claude Opus) (Fassung 1.2 hatte der Autor am 2026-11-23 als „abgeschlossen mit Mängeln“ eingestuft; Fassung 1.3 ist ein Entwurf der Schleife 2, nicht freigegeben, Auftrag \path{auftraege/2026-12-02_sonnet_bericht_13.md}). Alle Zahlen stammen aus Ergebnisdateien, Entscheidungsakten (ENT) und Befunden (B-BAT) des Projekts; die
 Fundstelle steht als Fußnote oder in Klammern. Keine Zahl ist in diesem Bericht neu gerechnet. Annahmen sind als
 \textit{Annahme} gekennzeichnet. „Freigegeben“ setzt nur der Mensch.}
 
 \kasten{Testprojekt.}{Das Batteriesystem ist ein Testprojekt für den gewerblichen Einsatz von KI-Agenten, kein Produkt.
-Der Bericht beschreibt den Stand vom 2026-11-23 (Fassung 1.2). Der Hauptteil zeigt den Endstand G5.9; überholte Zwischenstände stehen im Anhang~\ref{anh:entw} (Entwicklungsgang). Was sich gegenüber den früheren Fassungen geändert hat, steht in der Versionsgeschichte unten. Der Bericht ist der Abschlussbericht des Projektstands (Status „geprüft (KI)“, nicht „freigegeben“): Fahrzeug-Crash (X2 mit Struktur), das Zellmodell C3 und die Überarbeitung der
+Der Bericht beschreibt den Stand vom 2026-11-23 (Fassung 1.2) und seit Fassung 1.3 zusätzlich den Prozess und die Schaltbox bis zum 2026-12-02 (Kapitel~\ref{k:aspice}, \ref{k:verfahren}, \ref{k:schaltbox}). Der Hauptteil zeigt den Endstand G5.9; überholte Zwischenstände stehen im Anhang~\ref{anh:entw} (Entwicklungsgang). Was sich gegenüber den früheren Fassungen geändert hat, steht in der Versionsgeschichte unten. Der Bericht ist der Abschlussbericht des Projektstands (Status „geprüft (KI)“, nicht „freigegeben“): Fahrzeug-Crash (X2 mit Struktur), das Zellmodell C3 und die Überarbeitung der
 Elektronik-Konstruktion fehlen. Beim Lesen gilt: Was „vorgeschlagen“ heißt, hat der Autor noch nicht entschieden.}
 
 \subsection*{Versionsgeschichte}
@@ -73,7 +72,8 @@ Elektronik-Konstruktion fehlen. Beim Lesen gilt: Was „vorgeschlagen“ heißt,
 0.6 & 2026-11-22 & Thermik des Gesamtsystems K3/K4, Crash G5 (X3) mit Fehlerbeispiel LFP\_a (89 S.)\\
 1.0 & 2026-11-23 & alle X3-Fälle (a, a2, Zellfließgrenze, NMC, Quetschung b) mit Modellprüfung und Wächter; optimierte Kühlplatte K5 (freigegeben); Kapitel „Analyse möglicher Verbesserungen“ und „Lehren für die nächste Konstruktionsschleife“; Fehlerliste bis B-BAT-043; Stückliste und Kosten G5.9 (111 S.)\\
 1.1 & 2026-11-23 & nur Gliederung, keine neuen Rechnungen: Anforderungsübersicht, Endstand G5.9 im Hauptteil, überholte Zwischenstände im Anhang A (Entwicklungsgang), Kernaussage-Kasten je Ergebniskapitel, Abkürzungsverzeichnis, Versionsgeschichte, Bildunterschriften der G5-Bilder auf die Maße des Endstands (aus \path{cad/baukasten/ausgabe/ergebnis_*.json}) gesetzt\\
-1.2 & 2026-11-23 & Einarbeitung des PI-Gutachtens (\path{bericht/pi_gutachten_1.1.md}) nach Entscheidung Opus: maßgebliche Masse (Stückliste), NMC-Verlust 364,5\,W mit Tabelle der früheren Stände, Packhöhe 130\,mm als Annahme ohne Aktenbeleg, Auslegungsband $\Delta p$, Gesamtbeurteilung; REQ-P16 und REQ-P05 auf „offen“ geschärft; REQ-P03 war in der Zwischenfassung als „erfüllt (Auslegung)“ eingestuft und steht wieder auf „offen“ (zu großzügig)\\\bottomrule
+1.2 & 2026-11-23 & Einarbeitung des PI-Gutachtens (\path{bericht/pi_gutachten_1.1.md}) nach Entscheidung Opus: maßgebliche Masse (Stückliste), NMC-Verlust 364,5\,W mit Tabelle der früheren Stände, Packhöhe 130\,mm als Annahme ohne Aktenbeleg, Auslegungsband $\Delta p$, Gesamtbeurteilung; REQ-P16 und REQ-P05 auf „offen“ geschärft; REQ-P03 war in der Zwischenfassung als „erfüllt (Auslegung)“ eingestuft und steht wieder auf „offen“ (zu großzügig)\\
+1.3 & 2026-12-02 & Schleife 2: Kapitel Prozess nach Automotive SPICE 4.1, Konstruktionsverfahren BAT-DOC-30, Schaltbox BT-710 (Stände S5 bis S12d, Vorgaben des Autors aus Skizzen, VER-009 bis VER-011), Abschnitt Integrationsgrenzen der KI bei Geometrie (Schaltbox), Fehlerliste bis B-BAT-064 (Zeilen 37 bis 47), Offene Punkte nachgeführt; keine bestehende Rechnung geändert (129 S.)\\\bottomrule
 \end{tabularx}\end{center}
 \tquelle{\path{git log} (Dateien \path{bericht/bericht.tex}, Commits 2026-11-18 und 2026-11-21); \path{docs/08_ki_einsatz_protokoll.md} (Seitenzahlen und Daten der Zeilen „Bericht 0.1“ bis „1.0“). Das Datum 0.5 ist das Commit-Datum.}
 
@@ -146,9 +146,10 @@ derselben Spezifikation parallel entwickelt: ein \textbf{LFP-Blade-Pack} (prisma
 \item \textbf{Kosten (alles Schätzung).} Stand G5.9: Teilsumme LFP 6\,567 € je Pack (88,8 €/kWh), NMC 8\,747 € (117,8 €/kWh); 3 bzw.\ 2 Positionen sind offen, die Werte sind Untergrenzen (Zwischenstand E2D: 5\,935 bzw.\ 8\,149 €, Anhang~\ref{k:sl-alt}). Verifiziert ist nur der Marktpreis 97 USD/kWh (W29), die Pack-Preise selbst sind Annahmen. REQ-P16 hat keinen Zielwert.\quelle{\path{pm/kosten/ergebnis_LFP.json}, \path{ergebnis_NMC.json} (\texttt{summe\_eur\_pack}, \texttt{summe\_eur\_je\_kWh}, \texttt{positionen\_offen\_gesamt}); \path{docs/18_kosten.md}}
 \item \textbf{Crash G5 (X3).} Alle sieben Fälle sind gerechnet (Kapitel~\ref{k:x3}). Pfahl 5\,kJ: Zellblock-Vorderseite 6,7\,mm (LFP) bzw.\ 8,3\,mm (NMC) eingedrückt, bei 20\,kJ 16,1\,mm (LFP); die Vorgabe „Zellen unverformt“ (Annahme Opus) ist damit verfehlt. Quetschung (b): Rahmen 0,4\,mm bei 100\,kN und 2,9\,mm bei 693\,kN, aber nur bis 5\,ms ausgewertet.\quelle{\path{sim/mechanik/x3_crash_g5/ergebnis.json}; \path{BEFUNDE.md} B-BAT-040, -042}
 \item \textbf{Seitencrash (X1, X1b/X2; Zwischenstand, durch X3 überholt, Anhang~\ref{k:crash}).} Quasistatisch (CalculiX) erreicht die Rahmeninnenwand die Zellen nach 1\,mm Pfahlweg bei 29 bis 31\,kN und 18 bis 20\,J; dynamisch (OpenCourant) nehmen Knautschprofile bis zur Zellberührung nur 416 bis 568\,J auf (8 bis 11\,\% der angenommenen 5\,kJ). Empfehlung Opus: keine Knautschzone im Pack, der Schweller trägt; offen ist eine Studie zu Querträgerabstand bzw. Innenwand. Ausschnittmodell ohne Fahrzeug, Pfahl, 100\,kN und 5\,kJ sind Annahmen.\quelle{\path{sim/mechanik/x1_seitencrash/ERGEBNIS.md}; \path{sim/mechanik/x1b_knautschzone/ergebnis_oc.json}; \path{BEFUNDE.md} B-BAT-030, -031}
+\item \textbf{Neu in Fassung 1.3 (Schleife 2).} Der Ablauf ist an Automotive SPICE 4.1 ausgerichtet (Kapitel~\ref{k:aspice}); offen sind M1 bis M3 und die erste Stichprobe der QS-Rolle. Das Konstruktionsverfahren BAT-DOC-30 mit den Prüftoren P1 bis P7 und neu P1i (Kapitel~\ref{k:verfahren}) ist an der Schaltbox BT-710 erprobt (Kapitel~\ref{k:schaltbox}). \textbf{Endstand S12d:} Zweige 2 und 4 sind verlegt, Zweige 5 und 6 bleiben OFFEN, weil der HV40 nur 6,8\,mm vor dem Hauptschütz plus liegt; VER-011 Lauf 2 ist FAIL, die Entscheidung des Autors ist offen. Die Integrationsgrenzen der KI bei Geometrie stehen in Kapitel~\ref{k:integration}, Abschnitt 8.\quelle{\path{cad/teilmontage/VER-011_ERGEBNIS.md} Lauf 2; \path{docs/27a_aspice_nachweise.md}}
 \item \textbf{Stand der Akten:} 159 Akten, davon 43 „vorgeschlagen“ (Stand 2026-11-23, Zählung Opus).\quelle{\path{pm/entscheidungen/ENT-*.md} (159 Dateien); \path{docs/04_entscheidungen.md}}
 \item \textbf{Lehre für KI im Engineering.} Die erste Chemie-Empfehlung hielt nicht: Sie beruhte auf einer unbelegten
-  Annahme und wurde erst durch Messwerte aus einer Zerlegungsstudie korrigiert. Kapitel~\ref{k:fehler} listet 36 Fehler und Korrekturen
+  Annahme und wurde erst durch Messwerte aus einer Zerlegungsstudie korrigiert. Kapitel~\ref{k:fehler} listet 47 Fehler und Korrekturen
   und ihre Entdeckung; die meisten fand erst die Gegenprüfung am Rohwert oder die Rechnung selbst. Neu in 0.3: Opus-Erwartungen, die physikalisch nicht erreichbar oder zu streng waren (Elektronik, Kosten). Neu in 0.4: Die Rechnung widerlegt eine Freigabe des Autors (Anhang~\ref{k:crash}). Neu in 1.0: drei weitere Erwartungsfehler von Opus (Kühlmittelaufwärmung, 120 Kanäle, Rahmensteifigkeit) und eine Maschine ohne Abbruchkriterium; Kapitel~\ref{k:lehren} leitet daraus Regeln ab.
 \item \textbf{Verbesserungen und Lehren.} Kapitel~\ref{k:verbesserung} bewertet sieben mögliche Produktverbesserungen nach Nutzen und Aufwand; Kapitel~\ref{k:lehren} nennt elf Regeln für die nächste Konstruktionsschleife.
 \end{itemize}
@@ -971,9 +972,31 @@ Dieses Kapitel ist der Kern für die Frage „KI im Engineering“: Wer machte w
  & Rechnung (Sonnet, \texttt{verteiler.py}) brach bei verfehlter Erwartung ab; Opus fand die Ursache & zwei parallele Mäander mit Verteilerrohr Ø 25\,mm, ENT-158 überarbeitet, freigegeben (B-BAT-043)\\
 36 & K4-Skript \texttt{k4\_elmer.py}: \texttt{V\_GEGEN} wurde im Parallelzweig nie abgefragt, die obere Platte lief immer gegensinnig; erster V4p-Lauf lieferte die Zahlen von V4 & Skript (Sonnet, K5)
  & Sonnet beim Vergleich der Zahlen mit V4 & Lauf verworfen, Skript korrigiert, neu gerechnet: V4p LFP 9,6\,K, NMC 2,6\,K (B-BAT-043)\\
+37 & Bericht 1.1: zwei Massen ohne Angabe, welche gilt; REQ-P16 und REQ-P03 zu großzügig als „erfüllt“ (P03 hatte Opus so gesetzt) & Sonnet und Opus (Bericht)
+ & PI als unabhängiger Gutachter ohne Werkzeuge: 8 berechtigte Schwächen & eingearbeitet in Fassung 1.2 (B-BAT-044)\\
+38 & REQ-P13 mit „$\ge$ 500\,$\Omega$/V“ aus dem Gedächtnis angenommen; UN R100 nennt 100\,$\Omega$/V für DC-Busse & Opus
+ & Opus bei der Recherche W35, vor der Verwendung & Kriterium auf 100\,$\Omega$/V (DC) korrigiert (B-BAT-046)\\
+39 & PyBaMM-LFP-Parametersatz entnimmt 48,6 statt 92,4\,Ah ($-47$\,\%) & Parametersatz bildet die Projektzelle nicht ab
+ & Sonnet im Werkzeugtest QN1, Deutung Opus & alle LFP-Ergebnisse aus PyBaMM mit Glaubwürdigkeit 0; REQ-P05 LFP blockiert (B-BAT-049)\\
+40 & KR2-Konzept K4 (Warnung 2\,s) verletzt die Festforderung FTTI 1\,s & Opus beim Bau des Kastens (übersehen); Sonnet hielt den Hinweis für einen Lesefehler
+ & PI im Kopfstandtest & Konzepte künftig per Skript gegen die Festforderung prüfen (B-BAT-056)\\
+41 & Sekundärschutz in \path{cmu_skidl.py} misst die Summe statt jeder Zelle; Überladung einer Zelle würde nicht unabhängig erkannt & Opus (Erwartung ERW-E3 unscharf)
+ & Sonnet in der FMEDA E3d & 3 $\times$ 6-Zellen-Überspannungsschutz, FSR-12 (B-BAT-055)\\
+42 & Datei \path{pack_e2d.py} war kurz leer & Sonnet (Skriptfehler E3c)
+ & Sonnet selbst (Wiederherstellung); Diff von Opus gelesen & aus git und Protokoll rekonstruiert; Sicherung vor Änderungen an geteilten CAD-Dateien (B-BAT-057)\\
+43 & Massenziel REQ-P07 unerreichbar (Zellanteil 88/83\,\%); „Serie 75 bis 80\,\%“ aus dem Gedächtnis genannt & Startwerte (Annahme); Opus mit der Gedächtnisangabe
+ & Opus vor der Entscheidung, mit W51 & Autor setzt LFP $\le$ 600, NMC $\le$ 450\,kg (AEN-022); beide Ziele verfehlt (B-BAT-058)\\
+44 & Schaltbox-CAD: 47 Durchdringungen; BMS-Platinenmasse 0,40\,kg gegen 66,6\,g & Schaltbox-Generatoren, gebaut für Bauraum und Masse, nicht für die Montage (Urheber nicht ausgewiesen)
+ & Zerlegung BT-710 Stufe 0 & Befund offen; \texttt{montage.py} prüft nicht innerhalb einer Position (B-BAT-061)\\
+45 & Schaltbox: Schienen mit 0\,mm Abstand an der Aluminiumwanne, Geräte und Stecker ohne Befestigung, Kabelschuhe ohne Klemmung & Schaltbox-Generatoren; die Regel „verschraubt“ war nur für die CMU umgesetzt (Deutung Opus)
+ & Zerlegung: jede Berührung muss begründet sein & an den Autor gemeldet; Befund offen (B-BAT-062)\\
+46 & Sich kreuzende HV-Schienen als „Modellfehler“ eingestuft; es ist ein Konstruktionsfehler (Kurzschluss) & Einstufung in B-BAT-061 (Urheber nicht ausgewiesen)
+ & Nachbesserung der Schienen (VER-005) & Höhenstaffelung verworfen; Hauptpfad Schiene, Zweige Kabel (Autor, B-BAT-063)\\
+47 & Kein Tor prüft, ob Leiter im Gehäuse bleiben & Toranlage (Opus, Sonnet)
+ & Vorgabe des Autors V-005 & Tor P1i, Biegeradius weich (B-BAT-064; Abschnitt~\ref{k:integration-schaltbox})\\
 \bottomrule
 \end{longtable}
-Die Zeilen 1 bis 7 sind inhaltliche Fehler im Entwurf, die Zeilen 8 bis 11 Werkzeug- und Erwartungsfehler. Neu in Fassung 1.0: Zeilen 33 bis 36 (Maschine ohne Abbruchkriterium, zwei weitere Erwartungsfehler von Opus, ein Skriptfehler von Sonnet; Quelle B-BAT-042, -043). Neu in Fassung 0.6: Zeilen 29 bis 32 (Erwartungs-, Modell-, Kriterien- und Skriptfehler in K3/K4 und X3; Quelle B-BAT-038 bis -040). Neu in Fassung 0.4: Zeilen 24 bis 28 (Erwartungsfehler X1 und X1b, Methode und Werkzeug, eine widerlegte Freigabe; Quelle B-BAT-030, -031). Neu in Fassung 0.3: Zeilen 18 bis 23 (Erwartungs- und Vorgabefehler von Opus in E2 und KO1, ein Abstimmungsfehler E1 gegen Akte). Neu in Fassung 0.2: Zeilen 12 und 15 Fehler in Erwartung und Vorgabe (Opus), 13 und 14 Fehler in Methode und Modell (Sonnet), 16 Recherchewerkzeug, 17 Ablauf. Das Muster: \emph{Die Prüfroutine fand formale Fehler (Wortlaut), die inhaltlichen Fehler (falsche Spalte,
+Die Zeilen 1 bis 7 sind inhaltliche Fehler im Entwurf, die Zeilen 8 bis 11 Werkzeug- und Erwartungsfehler. Neu in Fassung 1.3: Zeilen 37 bis 47 (Befunde B-BAT-044 bis -064: Gutachten, Normwert aus dem Gedächtnis, Zellmodell, Konzeptprüfung, FMEDA, Skriptfehler, Massenziel, Schaltbox-CAD, Prüflücken; Quelle \path{BEFUNDE.md}). Neu in Fassung 1.0: Zeilen 33 bis 36 (Maschine ohne Abbruchkriterium, zwei weitere Erwartungsfehler von Opus, ein Skriptfehler von Sonnet; Quelle B-BAT-042, -043). Neu in Fassung 0.6: Zeilen 29 bis 32 (Erwartungs-, Modell-, Kriterien- und Skriptfehler in K3/K4 und X3; Quelle B-BAT-038 bis -040). Neu in Fassung 0.4: Zeilen 24 bis 28 (Erwartungsfehler X1 und X1b, Methode und Werkzeug, eine widerlegte Freigabe; Quelle B-BAT-030, -031). Neu in Fassung 0.3: Zeilen 18 bis 23 (Erwartungs- und Vorgabefehler von Opus in E2 und KO1, ein Abstimmungsfehler E1 gegen Akte). Neu in Fassung 0.2: Zeilen 12 und 15 Fehler in Erwartung und Vorgabe (Opus), 13 und 14 Fehler in Methode und Modell (Sonnet), 16 Recherchewerkzeug, 17 Ablauf. Das Muster: \emph{Die Prüfroutine fand formale Fehler (Wortlaut), die inhaltlichen Fehler (falsche Spalte,
 unplausibler Wert, falsche Ableitung, zu große Masse) fand erst die Gegenlesung durch Opus am Rohtext, am Zielband bzw. die Rechnung.} Fehler im Werkzeug gehen nach \texttt{BEFUNDE.md}; das Modell wird nicht geändert, damit eine Zahl passt.\quelle{\path{BEFUNDE.md} B-BAT-002 bis B-BAT-016; \path{sim/kuehlung/k1_schnellladen/DEUTUNG.md}; \path{sim/elektrik/e1_querschnitte/ERGEBNIS.md}; \path{cad/pack/ERGEBNIS.md}; \path{AGENTS.md}, Grundsatz 4}
 
 \subsection*{Ein gültig aussehender, aber ungültiger Lauf: X3 LFP\_a (B-BAT-039, -040)}
@@ -1053,6 +1076,200 @@ ENT-131, 145, 146 & Trennstecker in der Reihenmitte, Mäander-Verschaltung, Ausg
 \end{longtable}
 
 %======================================================================
+%======================================================================
+\section{Prozess nach Automotive SPICE 4.1}\label{k:aspice}
+\kigen{Kapitel neu in Fassung 1.3, KI-generiert (Claude Sonnet nach dem Prozesshandbuch von Claude Opus), Prüfung Opus offen. Entwurf, nicht freigegeben. Testprojekt, kein Assessment: Die Einstufungen sind Selbsteinschätzungen von Opus.}
+\begriffe{\textbf{ASPICE:} Automotive SPICE, Referenzmodell für Entwicklungsprozesse im Fahrzeugbau (hier Prozessbewertungsmodell 4.1). \textbf{SYS, HWE, MEE:} Prozessgruppen System, Elektronik, Mechanik (MEE nicht Teil des Modells, Annahme). \textbf{SUP, MAN, SPL:} Unterstützung, Management, Release. \textbf{VER-NNN:} Verifikationsmaßnahme mit Kennung. \textbf{Baseline:} festgeschriebener Stand, hier ein Git-Tag.}
+\textbf{Vorgabe des Autors (2026-11-30):} „ich möchte, das der ablauf an automotive spice ausgerichtet wird.“\quelle{\path{docs/27_prozess_aspice.md}, Kopf} Der bestehende Kern des Ablaufs (Akten, Erwartung vor jeder Rechnung, Zitatprüfung, Freigabe nur durch den Menschen) bleibt; neu ist, dass jede Arbeit einem Prozess zugeordnet ist und ihre Nachweise im Ablauf entstehen.\quelle{\path{docs/27_prozess_aspice.md} Abschnitt 1}
+
+\subsection*{Zuschnitt}
+Grundlage ist der empfohlene VDA-Zuschnitt (Basis, Plug-ins, Ergänzungen). Das Ziel ist bewusst niedrig: Zielstufe 1 für fast alle Prozesse, Stufe 2 für MAN.3, SUP.8 und SYS.2, weil Stufe 3 einen Standardprozess über Projekte hinweg verlangt, den es in einem Einzelprojekt nicht gibt.\quelle{\path{docs/27_prozess_aspice.md} Abschnitt 2}
+\begin{center}\small\setlength{\tabcolsep}{4pt}
+\begin{tabularx}{\linewidth}{@{}p{3.3cm}X@{}}\toprule
+\textbf{Bereich} & \textbf{Prozesse im Projekt}\\\midrule
+Basis & MAN.3, SUP.1, SUP.8, SUP.9, SUP.10\\
+System & SYS.1 bis SYS.5\\
+Elektronik & HWE.1 bis HWE.4 (nur CMU- und BMS-Platinen)\\
+Mechanik & MEE.1 bis MEE.5 (Gehäuse, Kühlplatte, Zellträger; \annahme)\\
+Ergänzung & VAL.1 (als Analyse), MAN.5, MAN.6, SPL.2, REU.2\\
+nicht im Zuschnitt & SWE.1 bis SWE.6 (keine BMS-Software), MLE.1 bis MLE.4 und SUP.11 (kein ML im Produkt), ACQ.4, PIM.3\\\bottomrule
+\end{tabularx}\end{center}
+\tquelle{\path{docs/27_prozess_aspice.md} Abschnitt 2, Tabelle Zuschnitt.}
+
+\subsection*{Neue Regeln im Ablauf}
+\begin{itemize}[nosep]
+\item \textbf{Ebene nennen und Auftrag als Datei.} Jede Arbeit nennt ihren Prozess; jeder Auftrag an Sonnet, Haiku, PI oder Kolibri liegt vorher als Datei in \path{auftraege/}. Prompts sind Konfigurationselemente. Die Modelle stehen mit exakter ID in \path{docs/29_ki_werkzeuge.md}.\quelle{\path{CLAUDE.md}, Abschnitt Prozess nach Automotive SPICE; \path{docs/29_ki_werkzeuge.md}}
+\item \textbf{Verifikation mit Kennung.} Jede neue \path{ERWARTUNG.md} trägt VER-NNN, Ebene, Pass/Fail-Kriterium und die Regel, wann neu verifiziert wird. Beispiel aus Kapitel~\ref{k:schaltbox}: VER-011 (Ebene MEE.4).\quelle{\path{cad/teilmontage/ERWARTUNG_VER-011.md}}
+\item \textbf{Befund zu Änderung.} Neue Befunde tragen \texttt{Status:}, neue Zeilen in \path{docs/09} tragen Auslöser, Genehmigung und Bestätigung.
+\item \textbf{Unabhängige QS.} Der Agent \path{qs-pruefer} (frische Instanz ohne Arbeitsauftrag am Prüfobjekt) prüft Stichproben nach den Kriterien Q1 bis Q9 und berichtet \emph{direkt an den Autor}, nicht an Opus. Je Schleife und vor jedem Release gilt: mindestens 3 Akten (davon 1 delegiert freigegeben), 2 Rechnungen, 2 Dokumente, 2 KI-Aufträge.\quelle{\path{docs/28_qs_kriterien.md} Abschnitte 1 und 2; \path{docs/27_prozess_aspice.md} Maßnahme M5} Grenze: derselbe Modellhersteller, also organisatorisch nicht unabhängig.\quelle{\path{docs/27_prozess_aspice.md} Maßnahme M5}
+\item \textbf{Baseline und Release.} Git-Tag \texttt{BL-JJJJ-MM-TT-<Anlass>} bei jeder Freigaberunde, Abgabe und Schleifenende; Abgaben heißen \texttt{REL-NN}. Freigeben darf nur der Autor.\quelle{\path{CLAUDE.md}, Punkt 6 des ASPICE-Abschnitts}
+\end{itemize}
+
+\subsection*{Nachweise (erzeugt von \path{pm/aspice/nachweise.py}, Lauf 2026-12-02 11:35)}
+\begin{center}\small\setlength{\tabcolsep}{4pt}
+\begin{tabularx}{\linewidth}{@{}Xp{2.0cm}@{}}\toprule
+\textbf{Größe} & \textbf{Wert}\\\midrule
+Befunde B-BAT gesamt, davon mit \texttt{Status:}-Zeile & 64, 64\\
+davon Status offen & 2\\
+Änderungen (AEN-Zeilen in \path{docs/09}) & 25\\
+Baselines (Tags \texttt{BL-*}), letzter Tag & 2, \texttt{BL-2026-12-02-s12d}\\
+Zeilen im KI-Protokoll \path{docs/08} & 215\\
+Akten ENT entschieden / vorgeschlagen / ersetzt / abgelehnt (von 216) & 177 / 33 / 5 / 1\\
+Zeilen in \path{docs/06} mit Bewertung „nachgewiesen“ (von 32) & 18 (56\,\%)\\
+Zeilen offen / verfehlt / blockiert / rechnerisch erfüllt & 9 / 3 / 1 / 1\\
+REQ im Lastenheft ohne Zeile in \path{docs/06} (von 36) & 6\\
+ERWARTUNG-Ordner ohne VER-ID (von 25) & 25\\\bottomrule
+\end{tabularx}\end{center}
+\tquelle{\path{docs/27a_aspice_nachweise.md} Abschnitte 1 bis 5, \path{pm/aspice/nachweise.json}. Die Datei wurde für diese Fassung neu erzeugt.}
+
+\subsection*{Lücken, ehrlich benannt}
+\begin{itemize}[nosep]
+\item \textbf{M1 bis M3 sind offen} (Stakeholdergruppen, Trennung der Anforderungsebenen REQ-S/P/H/M mit Verifikationsspalte, Architektursicht Betriebszustände): Sie stehen im Handbuch als „nächste Schleife“ und im Übergabestand als offen.\quelle{\path{docs/27_prozess_aspice.md} Abschnitt 4; \path{ERINNERUNGEN.md}, Eintrag 2026-11-30}
+\item \textbf{Die erste QS-Stichprobe ist noch nicht gelaufen.} Das Verzeichnis \path{pm/qs/} enthält keine Datei \path{QS-NNN.md}; \path{ERINNERUNGEN.md} führt die erste Stichprobe als offen. Alle Aussagen in diesem Bericht, dass Opus an Rohdaten geprüft habe, sind deshalb noch nicht durch die QS-Rolle gegengelesen.
+\item \textbf{VER-IDs fehlen in den 25 älteren ERWARTUNG-Dateien} (Nachtrag nächste Schleife, M4). Neue Erwartungen tragen sie.
+\item \textbf{Sechs Anforderungen ohne Zeile im Verifikationsplan} (REQ-D15, REQ-P17 bis P21), zwei Zeilen im Plan ohne Anforderung (REQ-G01, REQ-G02).
+\item \textbf{Ziele zu den Kennzahlen} (M9) sind noch nicht gesetzt: offen (Opus).
+\item \textbf{Mechanik-Prozesse MEE.1 bis MEE.5} sind eine Annahme; die Prozessnamen sind nur über Sekundärquellen belegt.
+\end{itemize}
+\kigen{Kapitel KI-generiert (Sonnet), Prüfung Opus offen, nicht freigegeben.}
+
+%======================================================================
+\section{Konstruktionsverfahren BAT-DOC-30}\label{k:verfahren}
+\kigen{Kapitel neu in Fassung 1.3, KI-generiert (Sonnet nach \path{docs/30_konstruktionsverfahren.md} von Opus), Prüfung Opus offen. Entwurf.}
+\textbf{Anlass.} Die Stände S1 bis S7 der Schaltbox zeigten, dass Regeln, die erst nachträglich dazukommen, eine Fehlerschleife nach der anderen erzeugen.\quelle{\path{docs/30_konstruktionsverfahren.md}, Kopf; \path{pm/zerlegung/BT-710/entwicklung/STAENDE.md}} Der Autor ordnete deshalb am 2026-12-01 ein festes Verfahren an.
+
+\subsection*{Ablauf je Baugruppe}
+\begin{enumerate}[nosep]
+\item \textbf{R, Regelkatalog} (Opus): \path{pm/regeln/<BT>.md}, jede Regel mit Wert, Quelle oder „Annahme“ und Prüfmethode; eine Regel ohne Prüfmethode gilt als Lücke. Der Autor sieht den Katalog vor dem CAD.
+\item \textbf{V, Vorentwurf durch den Autor.} Er zeichnet im Browser direkt auf dem 3D-Modell (Werkzeug \emph{sketch-to-prompt}); die KI erhält den Text und die 3D-Punkte jeder Linie. Alternativ ein Routing-Vorschlag mit KiCad und Freerouting „in der Luft“.\quelle{\path{docs/30_konstruktionsverfahren.md} Abschnitte 3 und 4}
+\item \textbf{M, Machbarkeit} (Maschine): Ergebnis ist „erfüllbar“ oder „nicht erfüllbar wegen Regel X“. Im zweiten Fall geht eine Rückfrage mit der verletzten Regel und den Optionen an den Autor; es wird nicht blind weitergesucht.
+\item \textbf{C, CAD} (Sonnet) nach Vorentwurf und Regeln.
+\item \textbf{P, Prüftore bei jeder Montage.}
+\end{enumerate}
+\textbf{Die Prüftore} (Skripte und Kriterien aus \path{docs/30} §5 und \path{pm/zerlegung/BT-710/TORE_S12b.md}):
+\begin{center}\small\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}lXX@{}}\toprule
+\textbf{Tor} & \textbf{Prüfung} & \textbf{Kriterium}\\\midrule
+P1 & Kollision (Durchdringung) & 0\\
+P1i (neu 2026-12-02) & Leiter außerhalb des Wanneninnenraums & Überstand $<$ 1\,mm³, Schwere A\\
+P2 & 3D-Luftstrecke und Kriechstrecke, nur HV-Teile & 0 Paare unter 10\,mm (W53)\\
+P3 & Befestigung, jede Berührung begründet & 0 offen\\
+P4 & Fertigbarkeit der Einzelteile & kein C ohne Verweis\\
+P5 & Masse gegen Stückliste & $\pm 2$\,\%\\
+P6 & Biegeradius und gerades Stück hinter der Hülse & R $\ge$ 5$\times$D, gerade $\ge$ 1$\times$D\\
+P7 & Abstand Leiter zur Wanne & $\ge$ 0,25\,mm\\\bottomrule
+\end{tabularx}\end{center}
+\tquelle{\path{docs/30_konstruktionsverfahren.md} §5 (P1 bis P5); \path{pm/zerlegung/BT-710/TORE_S12b.md} Abschnitt 2 (P6, P7); \path{cad/teilmontage/ERWARTUNG_VER-011.md} (P1i).}
+\emph{Auffälligkeit:} Die Vorgabe V-005 spricht von „Zugänglichkeit (P3/P5)“; in \path{docs/30} und \path{TORE_S12b.md} ist P3 die Befestigung und P5 die Masse. Eine Zugänglichkeitsprüfung gibt es als Tor nicht (offene Frage, Abschnitt~\ref{k:schaltbox-offen}).
+
+\subsection*{Zwei Grundsätze des Autors}
+\textbf{Fertig mit benanntem Fehler (2026-12-01).} „prinzipiell ist ein fehler in ordnung so lange er auch benannt wird. auch das kann mit loops geregelt werden. bevor wir nichts haben, mit einem fehler fertigstellen und benennen.“\quelle{\path{docs/30_konstruktionsverfahren.md} §6} Folge: Jeder Lauf geht bis zum Ende; Unlösbares bekommt im CAD die Kennung \texttt{\_OFFEN} und steht mit Ort, Tor und Grund in der Fehlerliste \path{pm/regeln/BT-710_fehler.json}. Abbruch nur bei technischem Defekt oder einer neuen Auslegungsfrage an den Autor. Kollisionen, Luftstrecke und Biegeradius sind kein Abbruchgrund. Stand der Liste S12d: 97 Einträge, davon 59 offen (Schwere A 46, B 7, C 6).\quelle{\path{pm/regeln/BT-710_fehler.json}, Felder \texttt{status} und \texttt{schwere} (von mir ausgezählt: \texttt{offen} 32 plus \texttt{neu S12b} 10 plus \texttt{neu S12d} 17); \path{cad/teilmontage/VER-011_ERGEBNIS.md} L2.4}
+
+\textbf{Nur Geändertes bauen (2026-12-01).} „meiner meinung nach muss nicht immer alles neu gebaut werden sondern nur die entsprechende komponente.“\quelle{\path{docs/30_konstruktionsverfahren.md} §7} Anlass war ein Schaltbox-Stand, der etwa 90\,min brauchte, weil jede Änderung das ganze Pack zweimal neu aufbaute (Angabe in \path{docs/30} §7). Umsetzung als Bauteil-Cache und Teilmontage (VER-010, VER-010b); der Schlüssel eines Cache-Eintrags ist die Prüfsumme seiner Eingänge. Gemessen (Profil S12b, LFP, ein Lauf je Messwert): ohne Cache 66\,s, warm 26\,s, nach Änderung am Kabel 57\,s; Ergebnis gleich der Vollmontage (Paarlisten, P6, P7, P2).\quelle{\path{cad/teilmontage/VER-010_ERGEBNIS.md} Abschnitt 10, „Pass/Fail nach Nachtrag“} Vorher (VER-010, Profil S12) lag ein kalter Lauf oder eine Änderung am Kabel bei 759 bis 766\,s, weil 661 von 702\,s der Montage im Kabelgenerator lagen; das war die verfehlte Erwartung, die den Umbau auslöste.\quelle{\path{cad/teilmontage/VER-010_ERGEBNIS.md} Abschnitte 1 und 2} Einschränkung: Der Cache-Schlüssel nimmt eine Formsignatur statt des vollständigen BREP-Textes; ein vollständiger Neubau ohne Cache bleibt bei Freigabe, Abgabe und Schleifenende Pflicht. P3 bis P5 laufen in der Teilmontage nicht mit.
+
+\kigen{Kapitel KI-generiert (Sonnet), Prüfung Opus offen, nicht freigegeben.}
+
+%======================================================================
+\section{Schaltbox BT-710: Entwicklung von S5 bis S12d}\label{k:schaltbox}
+\kigen{Kapitel neu in Fassung 1.3, KI-generiert (Sonnet), Prüfung Opus offen. Entwurf. Zuschreibung: Zitate in „“ stammen wörtlich vom Autor (\path{pm/vorentwurf/BT-710/VORGABEN.md}); alles andere sind Befunde und Vorschläge der KI. Zahlen stammen aus den genannten Dateien; fehlt eine Angabe, steht sie nicht im Bericht.}
+\begriffe{\textbf{Schaltbox BT-710:} Gehäuse mit Schützen, Sicherungen, Shunt und BMS (Wanne aus Aluminium mit Deckel). \textbf{Zweig:} Abgang vom Hauptstrompfad, hier sechs Leitungen (Zweig 1 bis 6). \textbf{Abgriff:} Bolzen auf der Hauptschiene, an dem ein Zweigkabel endet. \textbf{Hülse:} Kragen des Kabelschuhs, aus dem das Kabel austritt. \textbf{OFFEN:} Zweig ohne Lösung, im CAD als Platzhalterlinie, mit Grund in der Fehlerliste. \textbf{S5 bis S12d:} Konstruktionsstände, Tabelle~\ref{t:staende}.}
+
+\subsection*{Stände und Gründe des Wechsels}
+Die Hauptschienen sind seit der Entscheidung des Autors vom 2026-11-30 Schienen, die Zweige Kabel (B-BAT-063: „Hauptpfad Schiene, Zweige Kabel“). Die Kette der Stände zeigt, was jeweils nicht reichte; verworfene Stände bleiben erhalten (Vorgabe des Autors vom 2026-11-30).\quelle{\path{BEFUNDE.md} B-BAT-063; \path{pm/zerlegung/BT-710/entwicklung/STAENDE.md}, Kopf}
+\begin{longtable}{@{}p{1.2cm}p{5.6cm}p{8.8cm}@{}}\caption{Konstruktionsstände der Schaltbox (Auszug)}\label{t:staende}\\\toprule
+\textbf{Stand} & \textbf{Inhalt} & \textbf{Grund für den nächsten Schritt}\\\midrule\endfirsthead
+\textbf{Stand} & \textbf{Inhalt} & \textbf{Grund für den nächsten Schritt}\\\midrule\endhead
+S5 & 6 Schienen, 0 Kreuzungen, Kabel 1410\,mm Luftlinie & Zweig 3: Widerstand-Pad zeigt nur 24\,mm vor der Schiene, kein Kabelweg\\
+S7 & S5 mit 90°-Winkelkabelschuh & Zweig 5 Höhendefizit 2,5\,mm; Messlauf zeigt falsche Bolzenverlängerung und Kollisionen Schiene/Kabelschuh\\
+S9 & Vorladewiderstand 10\,mm in x & Zweig 3: Hülsenenden 52\,mm $<$ 2R = 60\,mm\\
+S10 & Abgriffbolzen auf den Hauptschienen (V-001) & Kabelabgang am Schützbolzen war blockiert; Router verlegte K1 bis K5\\
+S11 & Abgang seitlich (V-002), Wanddurchbrüche (V-003), gerades Stück hinter der Hülse (V-004) & 34 Kollisionen, Zweige 2 bis 6 OFFEN (S10: 2 OFFEN): seitliche Abgänge finden weniger freie Bahnen; Durchführungen kollidieren mit dem Hauptschütz plus\\
+S12 & Anschlusszone 40\,mm, Luftregel, Wandkragen & 31 Kollisionen, alle 6 Zweige OFFEN, P6 FAIL; Anschlusslage aus dem Generator lässt dem Planer keinen Weg\\
+S12b & Zweige 1 und 3 als Kupferlasche (Autor „ja“, 2026-12-01) & Zweige 2, 4, 5, 6 OFFEN; Laschen ohne Biegeradius\\
+S12c & gestufter Biegeradius, Tor P1i (VER-011 Lauf 1) & Zweig 4 geroutet, 2, 5, 6 OFFEN (Anschluss blockiert)\\
+S12d & feste Hülsenrichtungen, Wegvorgabe, Bolzenverlängerung HV40 (V-007 bis V-010; Lauf 2) & Zweige 2 und 4 geroutet, 5 und 6 OFFEN: HV40 vor Hauptschütz plus\\
+\bottomrule
+\end{longtable}
+\tquelle{\path{pm/zerlegung/BT-710/entwicklung/STAENDE.md} (S5 bis S12b); \path{cad/teilmontage/VER-011_ERGEBNIS.md} (S12c, S12d). Zwischenstände S6, S8 und die verworfenen V1 bis V3 stehen in der Quelle.}
+
+\subsection*{Vorgaben des Autors aus Skizzen (sketch-to-prompt)}
+Der Autor zeichnete im Browser auf dem 3D-Modell und schrieb einen kurzen Text. Die Deutung der Skizze durch die KI (Opus) steht in der Spalte rechts; sie kann falsch sein, und die Antwort in den Bildern ist die Umsetzung durch die KI, nicht eine Vorgabe.
+\begin{longtable}{@{}p{1.25cm}p{4.9cm}p{5.2cm}p{3.9cm}@{}}\toprule
+\textbf{Nr} & \textbf{Autor (wörtlich)} & \textbf{Deutung durch die KI (Opus)} & \textbf{Umsetzung}\\\midrule\endhead
+V-001 & „das grüne kabebraucht einen separaten anschluss“ & eigener Abgriffbolzen auf der Schiene statt gemeinsamer Gerätebolzen & Abgriffbolzen in S10 (ENT-216)\\
+V-002 & „auch hier die grünen kabel müssten seitlich gehen. die busbaren passen eigentlich“ & Kabel verlassen den Kabelschuh waagerecht zur Seite; Schienen bleiben & Nachtrag 4, ab S11\\
+V-003 & „auch müssen öffnungen in die wanne für die kabel“ & Durchbrüche mit Isolierdurchführung, Kriechstrecke 20\,mm & Nachtrag 5, ab S11\\
+V-004 & „die kabel haben einen knick“ & Radius am Abgriff kleiner als 5$\times$D; Radius muss überall gelten, hinter der Hülse ein gerades Stück & Nachtrag 6, ab S11\\
+V-005 & „wichtig ist momentan, Kabel bleiben im gehäuse und kollidieren nicht. biegeradien und zugänglichkeit sind ersteinmal nicht so wichtig.“ & Rangfolge: erst im Gehäuse und kollisionsfrei (Schwere A), Biegeradius und Zugang weich (Schwere C) & VER-011, Tor P1i\\
+V-006 & „Diese Leitung etwas verlegen“ & Zweigkabel am HV40 anders ausrichten & \emph{verworfen} (Autor: „dann vergess die Meldungen“, Skizze lag auf dem alten Modell S10)\\
+V-007 & „polschuh vertikal stellen“ & Kabelschuh an der Schmelzsicherung um die Bolzenachse drehen, Hülse nach oben (+z) & feste Hülsenrichtung (S12d)\\
+V-008 & „Leitung über die Koponennten legen“ & Zweig 5 auf kürzestem Weg in der Kabelebene über den Geräten & Wegvorgabe, S12d\\
+V-009 & „Leitung über die Koponennten legen hier die seitenansicht“ & senkrecht auf, waagerecht knapp unter dem Deckel (z $\approx$ 200\,mm), senkrecht ab & Wegvorgabe; Zweig 5 blieb OFFEN\\
+V-010 & „ne ich möchte ein ergebniss und das abschließen, verbesserung danach“ & Opus legt die restlichen Abgänge fest (Zweig 6 wie 5, Zweig 2 oben, HV40-Bolzenverlängerung als Annahme, P1i-Regel) & Auftrag S12d-Abschluss\\
+\bottomrule
+\end{longtable}
+\tquelle{\path{pm/vorentwurf/BT-710/VORGABEN.md}, Spalten „Text des Autors“, „Deutung Opus“, „Umsetzung“ (Deutung hier gekürzt). Der Text der V-001 bis V-010 steht dort wörtlich, einschließlich der Tippfehler.}
+
+\subsubsection*{V-002 (Abgang seitlich): Skizze, Stand vorher (S10), Stand nachher (S11)}
+\bild{v002_vergleich.png}{1.0}{V-002: Skizze des Autors (links), Modell S10 (Mitte), Modell S11 (rechts). Quelle: \path{pm/vorentwurf/BT-710/vergleich/vergleich_14-02-33.png}; Skizze \path{skizzen/2026-12-01_14-02-33/sketch.png}.}
+\lesehilfe{Links hat der Autor die Stelle mit der blauen Linie eingekreist (Kabel an den Schienen). Mitte und rechts zeigt dasselbe Gerät im Modell der KI. Rot ist Plus, blau Minus, gelb dazwischen, magenta eine Kollision, die Wanne ist halbtransparent. Der Abgang ist rechts anders als in der Mitte; ob er der Skizze entspricht, ist eine Urteilsfrage und hier nicht bewertet. Ein Zielband gibt es in diesem Bild nicht, es ist ein Vergleichsbild.}
+
+\subsubsection*{V-004 (Knick am Kabelschuh)}
+\bild{v004_vergleich.png}{1.0}{V-004: Skizze des Autors (links), S10 vorher (Mitte), S11 nachher (rechts). Quelle: \path{pm/vorentwurf/BT-710/vergleich/vergleich_14-14-58.png}.}
+\lesehilfe{Der Autor hat den Knick am Kabelschuh rot eingekreist. In der Mitte (Modell S10) ist der Knick zu sehen; für S11 ist laut Umsetzung ein gerades Stück hinter der Hülse vorgesehen (rechts). Magenta markiert Überschneidungen von Körpern. Es ist ein Vergleichsbild ohne Zielband; die Prüfung des Biegeradius am fertigen Körper leistet erst das Tor P6, das es zum Zeitpunkt der Skizze nicht gab (Abschnitt~\ref{k:integration-schaltbox}).}
+
+\subsubsection*{V-008 und V-009 (Leitung über die Komponenten)}
+\bild{v008_skizze_antwort.png}{1.0}{V-008: Skizze des Autors, Draufsicht (links), Antwortbild S12d (rechts). Quelle: \path{pm/vorentwurf/BT-710/skizzen/2026-12-02_10-15-26/sketch.png} und \path{antwort_S12d.png}.}
+\lesehilfe{Links ist die Draufsicht auf die offene Schaltbox mit den vom Autor gezogenen Linien über die Geräte. Rechts ist das Modell S12d von oben. Eine Leitung im Sinn der Skizze (Zweig 5 über die Geräte) gibt es dort \emph{nicht}: Zweig 5 ist OFFEN (VER-011 Lauf 2, Abschnitt L2.1); die Linien im Bild sind geroutete Zweige oder Platzhalter. Zielband gibt es in diesem Vergleichsbild nicht; das beschriftete Zielband zeigt Abb.~\ref{f:s12d}.}
+\bild{v009_skizze_antwort.png}{1.0}{V-009: Skizze des Autors, Seitenansicht (links), Antwortbild S12d (rechts). Quelle: \path{pm/vorentwurf/BT-710/skizzen/2026-12-02_10-16-00/sketch.png} und \path{antwort_S12d.png}.}
+\lesehilfe{Links ist die Seitenansicht, in der der Autor die Leitung senkrecht auf, waagerecht knapp unter dem Deckel und wieder senkrecht ab gezeichnet hat. Das Antwortbild rechts ist die Seitenansicht des Modells S12d mit undurchsichtiger Wand: Der Innenraum ist darin nicht zu sehen. Das Bild belegt daher nicht, dass die Vorgabe erfüllt ist. Es ist eine Grenze des Vergleichsbildes, nicht ein Ergebnis; maßgeblich ist Abb.~\ref{f:s12d}.}
+
+\subsection*{Routenplaner VER-009 und Teilmontage VER-010}
+\textbf{Routenplaner (VER-009, Pilot, Stand S10).} Ein 3D-Voxelraster (2\,mm), ein Abstandsfeld, ein eigener A*-Suchalgorithmus, Sichtlinienglättung und Verrundung mit R = 5$\times$D verlegt die Kabel. Ergebnis: 3 von 6 Kabeln verlegt, bei freier Hülsenrichtung am Abgriff; Laufzeit je erfolgreichem Kabel 2,6 bis 5,8\,s, Gesamtzeit 82 bis 292\,s je Variante wegen der Fehlversuche. Die verlegten Kabel bestanden P6, P2 und die Kollisionsprüfung. Die Erwartung 6 von 6 war verfehlt; die Ursache lag nicht im Algorithmus, sondern in vier der zwölf Kabelanschlüsse von S10, deren Hülsenachse in den ersten 40 bis 48\,mm in die Sperrzone läuft.\quelle{\path{pm/verlegung/routenplaner/VER-009_ERGEBNIS.md}, Abschnitte 1, 3 und 4} Mit den exakten Kabelenden des Generators im Stand S12 verlegte der Planer 0 von 6.\quelle{\path{pm/zerlegung/BT-710/entwicklung/STAENDE.md}, Zeile S12}
+
+\textbf{Teilmontage (VER-010).} Nur die Schaltbox mit Umgebung wird gebaut, mit Bauteil-Cache (Abschnitt~\ref{k:verfahren}). Die Erwartung „150 Körper statt mehrerer tausend, daher Minuten“ war verfehlt; die Kosten steckten im Kabelgenerator (661 von 702\,s), nicht in der Körperzahl. Nach dem Umbau (VER-010b): 66\,s ohne Cache, 26\,s warm, 57\,s bei Änderung am Kabel.\quelle{\path{cad/teilmontage/VER-010_ERGEBNIS.md} Abschnitte 1, 2 und 10}
+
+\subsection*{V-005: Rangfolge „im Gehäuse und kollisionsfrei zuerst“}
+Am 2026-12-02 setzte der Autor die Rangfolge der Regeln neu: „wichtig ist momentan, Kabel bleiben im gehäuse und kollidieren nicht. biegeradien und zugänglichkeit sind ersteinmal nicht so wichtig.“ Die KI setzte um (VER-011): Jeder Leiter liegt vollständig im Innenraum der Wanne, Kollision (P1) und Luftstrecke (P2) behalten Schwere A. Der Biegeradius wird weich: Der Planer versucht 5, 4, 3, 2$\times$D und für das gerade Stück 1, 0,5, 0$\times$D; jeder unterschrittene Radius bleibt als Fehler mit Schwere C stehen. Die Stufenfolge ist ein Verfahrensparameter, kein Auslegungswert (Status vorgeschlagen). Neu ist das Tor P1i.\quelle{\path{cad/teilmontage/ERWARTUNG_VER-011.md}, Vorgabe und Methode}
+
+\subsection*{VER-011: Lauf 1 und Lauf 2, Vergleich S12b, S12c, S12d}
+\textbf{Erwartung (Opus, vor dem Lauf):} Zweige 2/4/5/6 finden einen Weg, mindestens 3 von 4; P1i findet 0 bis 3 Leiter außerhalb; Kollisionen der Kabel sinken oder bleiben gleich. Für Lauf 2 kamen hinzu: Zweig 5 und 6 geroutet, P1i von 9 auf höchstens 3, Kabelkörper-Kollisionen höchstens 11.\quelle{\path{cad/teilmontage/ERWARTUNG_VER-011.md}}
+\begin{center}\small\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}Xccc@{}}\toprule
+\textbf{Größe} & \textbf{S12b} & \textbf{S12c} & \textbf{S12d}\\\midrule
+Zweige geroutet (von 4: Zweig 2, 4, 5, 6) & 0 (Platzhalter) & 1 (Zweig 4) & 2 (Zweig 2 und 4)\\
+Kollisionspaare insgesamt & 35 & 28 & 22\\
+Paare mit Kabelkörper & 19 & 11 & 8\\
+Paare mit Kabelkörper, Kabelschuh oder Schlauch & 28 & 20 & 18\\
+P1i-Treffer & nicht vorhanden & 9 & 7\\
+Biegefaktor Zweig 4 (R$_{\min}$) & -- & 3$\times$D (24,0\,mm) & 3$\times$D (24,0\,mm)\\
+Biegefaktor Zweig 2 & -- & -- (OFFEN) & 5$\times$D (30,0\,mm)\\\bottomrule
+\end{tabularx}\end{center}
+\tquelle{\path{cad/teilmontage/vergleich_s12d.txt} (Skript \path{vergleich_s12d.py}, liest \path{ausgabe_s12b_vor}, \path{ausgabe_s12c}, \path{ausgabe_s12d}); \path{cad/teilmontage/VER-011_ERGEBNIS.md} Abschnitt 3 und L2.3. In S12b gab es kein Tor P1i; die Zweige trugen Platzhalterlinien.}
+\bild{s12c_bild.png}{0.85}{Kabelwege der Schaltbox, Stand S12c (Lauf 1). Quelle: \path{cad/teilmontage/bild_s12c.png}, Daten \path{cad/teilmontage/ausgabe_s12c_plan/wege_stufen.json}.}
+\lesehilfe{Siehe Abb.~\ref{f:s12d}; dasselbe Bild für den Stand davor: Nur Zweig 4 (gelb) ist geroutet.}
+\begin{figure}[H]\centering\includegraphics[width=0.85\linewidth]{bilder/s12d_bild.png}\caption[]{Kabelwege der Schaltbox, Stand S12d (Lauf 2): 2 von 4 Zweigen geroutet, 7 P1i-Treffer. Zielband: Innenraum der Wanne (grüne Fläche, alle Leiter müssen darin liegen, V-005). Quelle: \path{cad/teilmontage/bild_s12d.png}, Daten \path{ausgabe_s12d_plan/wege_stufen.json}, \path{ausgabe_s12d/p1i_LFP.json}.}\label{f:s12d}\end{figure}
+\lesehilfe{Oben ist die Draufsicht, unten die Seitenansicht der Schaltbox. Die grüne Fläche ist das Zielband, der Innenraum der Wanne; was im Bild herausragt, verletzt die Vorgabe „im Gehäuse“. Jede Linie ist die Mittellinie eines Kabels vor dem Verrunden. Die Farbe zeigt, mit welchem Biegeradius das Kabel noch verlegbar war: grün 5$\times$ Kabeldurchmesser, gelb 4$\times$ oder 3$\times$, orange 2$\times$, rot gestrichelt: kein Weg gefunden (gestrichelt ist die Luftlinie zwischen den Anschlüssen). Ein schwarzes Kreuz markiert ein Leiterteil, das aus dem grünen Innenraum ragt. Zweig 5 und Zweig 6 sind rot, also offen. Die gebaute Kabelebene von Zweig 2 liegt bei etwa z = 221 bis 222\,mm, nicht bei der vorgegebenen Höhe 200\,mm (VER-011 L2.5 Nr. 3).}
+
+\textbf{Urteil nach dem Pass/Fail der Erwartung.}
+\begin{itemize}[nosep]
+\item \textbf{Lauf 1 (S12c): PASS mit zwei Vorbehalten.} Tor P1i umgesetzt und im Prüffall nachgewiesen (Testleiter 10 $\times$ 10\,mm, 20\,mm durch die Wand: 2000\,mm³ gemessen, Soll 2000\,mm³). Jeder Zweig geroutet oder OFFEN mit Grund. \emph{Verfehlt:} nur 1 von 4 Zweigen geroutet statt mindestens 3; P1i fand 9 Leiter statt 0 bis 3.\quelle{\path{cad/teilmontage/VER-011_ERGEBNIS.md} Abschnitte 1 und 2; \path{cad/teilmontage/P1i_pruefall_nachweis.json}}
+\item \textbf{Lauf 2 (S12d): FAIL.} Zweig 5 und 6 bleiben OFFEN (Erwartung: geroutet); P1i-Treffer an Zweig 5 (Platzhalter, 2064,4\,mm³) und Zweig 6 (Kabelschuh, 26,8\,mm³). Erfüllt: Kabelkörper-Kollisionen 8, Erwartung höchstens 11. Die FAIL-Bedingung „Kollisionen nehmen zu“ trat nicht ein.\quelle{\path{cad/teilmontage/VER-011_ERGEBNIS.md}, Lauf 2, L2.1 und L2.3}
+\end{itemize}
+\textbf{Endstand und Grund.} An HV40 plus und minus (Bolzen bei x = 1543, y 601 und 622, z 142) liegt der verlängerte Bolzen mit dem Kabelschuh \emph{unmittelbar vor dem Hauptschütz plus}: Zwischen der Innenfläche der Wanne und dem Gerät bleiben 6,8\,mm. Der Kabelschuh mit Hülse nach oben schneidet das Gerät (20,4\,mm³); die Mutter M8 läge im Gerät (Deutung der KI aus den Hüllquadern). Mit der Vorgabe (Hülse HV40 nach +z) und der Bolzenverlängerung von 15\,mm (Annahme) ist die Anordnung nicht erfüllbar. Die Auswege sind jeweils eine Auslegungsänderung: Hauptschütz plus nach +x rücken (etwa 25\,mm, Vorschlag Opus), die Brückenhöhe des Kabelschuhs am HV40 auf mindestens 21\,mm vergrößern oder den HV40 anders setzen. \textbf{Die Entscheidung des Autors ist offen} (Rückfrage nach BAT-DOC-30 §3).\quelle{\path{cad/teilmontage/VER-011_ERGEBNIS.md} L2.2 und L2.7 Nr. 1; \path{ERINNERUNGEN.md}, Eintrag 2026-12-02}
+
+\textbf{Abweichungen und Annahmen der KI in Lauf 2} (zur Prüfung durch Opus): Die Vorgabe, die Hülse am Abgriff Minus nach +z zu stellen, wurde nicht ausgeführt, weil der Abgriffbolzen senkrecht steht und die Hülse in der Ebene senkrecht dazu liegt. Die Kabelebene von Zweig 2 liegt bei 221 bis 222 statt 200\,mm. Die Wegvorgabe wurde nur für Zweig 2 erprobt. Isolierbuchse und Kriechstrecke der HV40-Bolzenbohrung durch die Wanne sind nicht modelliert.\quelle{\path{cad/teilmontage/VER-011_ERGEBNIS.md} L2.5 und L2.7}
+
+\subsection*{Offene Punkte der Schaltbox}\label{k:schaltbox-offen}
+\begin{itemize}[nosep]
+\item \textbf{Entscheidung des Autors:} Lösung für HV40 vor Hauptschütz plus (siehe oben).
+\item P1i-Rest an den Schienen zum HV250 (478,8 und 504,9\,mm³, Wandbereich x 1558 bis 1564); ob der Wandbereich ebenfalls ausgenommen wird, entscheidet Opus.
+\item Lasche 3 (46,1\,mm³) und zwei Schienen HV\_ein (je 37,5\,mm³) unverändert.
+\item Bezeichnung der Tore: V-005 meint mit „Zugänglichkeit (P3/P5)“ Tore, die dort Befestigung und Masse heißen; ein Zugänglichkeitstor fehlt.
+\item B-BAT-061 (Durchdringungen, BMS-Platinenmasse 0,40\,kg gegen 66,6\,g) und B-BAT-062 (Befestigung und HV-Isolation fehlen im CAD) stehen im Status „offen“.\quelle{\path{BEFUNDE.md} B-BAT-061, -062; \path{docs/27a_aspice_nachweise.md} Abschnitt 2 (2 offene Befunde)}
+\end{itemize}
+\kigen{Kapitel KI-generiert (Sonnet), Prüfung Opus offen, nicht freigegeben.}
+
 \section{Geometrische Integration durch KI: Grenzen, Fehler, Unsicherheiten}\label{k:integration}
 \kigen{Kapitel KI-generiert (Sonnet), Prüfung Opus offen. Entwurf, nicht vom Menschen freigegeben. Alle Zahlen stammen aus den genannten Dateien; fehlt eine Angabe, steht „nicht protokolliert“. Das Kapitel fasst rückwirkend zusammen, was in den Kapiteln \ref{k:pack}, \ref{k:e2} und \ref{k:fehler} verstreut steht.}
 Leser sind Fachleute der Packaging- und Geometrie-Integration. Das Kapitel zeigt nüchtern, wo die KI in diesem Projekt Fehler gemacht hat, wie sie gefunden wurden und wo noch Unsicherheit bleibt.
@@ -1145,6 +1362,26 @@ Größte Massenabweichungen CAD gegen Stückliste im Endlauf: Stromschiene +282\
 \item Stand eines Modells immer am Datum des Laufs prüfen, nicht an der Erinnerung des Agenten (NMC-Modell, Abb. 43 bis 49).
 \item Vorgaben des Leiters (Mitte hinten, Schlaufe) können Scheinkonflikte erzeugen; der Agent soll sie melden, der Leiter korrigiert die Vorgabe (BA-77).
 \end{enumerate}
+
+\subsection*{8. Schaltbox BT-710, Schleife 2: Grenzen der KI bei Geometrie}\label{k:integration-schaltbox}
+\kigen{Abschnitt neu in Fassung 1.3 auf Vorgabe des Autors (Integrationsgrenzen der KI bei Geometrie gesondert berichten), KI-generiert (Sonnet), Prüfung Opus offen. Fehler, Abweichungen und Unsicherheiten der KI, jeweils mit Fundstelle. Entwicklung der Stände: Kapitel~\ref{k:schaltbox}.}
+\begin{longtable}{@{}p{0.5cm}p{4.2cm}p{4.0cm}p{3.6cm}p{3.2cm}@{}}\toprule
+\textbf{Nr} & \textbf{Fehler, Abweichung, Unsicherheit} & \textbf{Wie sichtbar geworden} & \textbf{Folge} & \textbf{Fundstelle}\\\midrule\endhead
+1 & \textbf{Falsche Kabelenden im Routenplaner (Scheinerfolg).} \texttt{terminals.json} entnahm die Richtung der Endfläche des OFFEN-Direktlinien-Körpers, nicht der Hülsenachse; Kabel K3 galt als verlegt (1 von 6) & Sonnet am 2026-12-01 bei der Prüfung mit exakten Enden & mit den richtigen Enden 0 von 6; der frühere Erfolg wurde nicht verwendet & \path{pm/zerlegung/BT-710/TORE_S12.md} Zeile 19; \path{auftraege/2026-12-01_sonnet_S12_BT-710.fortschritt.md} (18:31)\\
+2 & \textbf{Leiter in der Wand (V-003).} Leiter zu den Steckern gingen ohne Öffnung durch die Vorderwand; die Kollisionsprüfung meldete das nicht (Prüflücke) & Skizze des Autors „auch müssen öffnungen in die wanne für die kabel“ & Durchbrüche und Durchführungen, Nachtrag 5 (S11) & \path{pm/vorentwurf/BT-710/VORGABEN.md} V-003\\
+3 & \textbf{Knick am Kabelschuh (V-004).} Der Radius lag unter 5$\times$D, ein Kabelende wirkte abgeschnitten; es gab kein Tor, das den Biegeradius am fertigen Körper misst & Skizze des Autors „die kabel haben einen knick“ & gerades Stück hinter der Hülse (Nachtrag 6); später Tor P6 & \path{pm/vorentwurf/BT-710/VORGABEN.md} V-004; \path{TORE_S12b.md} (P6)\\
+4 & \textbf{Kein Tor „im Gehäuse“.} P7 misst nur den Spalt Leiter zur Wanne; ein Leiter ganz außerhalb der Wanne wird von keinem Tor gemeldet & Vorgabe V-005 des Autors; Befund Opus & Tor P1i, Prüffall erkannt (2000\,mm³), 9 Treffer in der Fehlerschleife & \path{BEFUNDE.md} B-BAT-064; \path{cad/teilmontage/VER-011_ERGEBNIS.md} Abschnitt 1\\
+5 & \textbf{Erwartung VER-011 verfehlt.} Erwartet: mindestens 3 von 4 Zweigen geroutet; erreicht: 1 (S12c), nach Lauf 2 zwei von vier; Lauf 2 FAIL & Rechnung gegen die Erwartung (Opus-Erwartung, Sonnet-Ergebnis) & Zweig 5 und 6 OFFEN, Rückfrage an den Autor & \path{cad/teilmontage/ERWARTUNG_VER-011.md}; \path{VER-011_ERGEBNIS.md} Abschnitt 2 und L2.1\\
+6 & \textbf{Erwartung VER-009 verfehlt:} „Kabelebene über den Geräten frei“, 6 von 6; erreicht 3 von 6 & Rechnung (Sonnet) & vier der zwölf Anschlüsse von S10 regelwidrig & \path{pm/verlegung/routenplaner/VER-009_ERGEBNIS.md} Abschnitte 1, 7\\
+7 & \textbf{Erwartung VER-010 verfehlt:} „ca.\ 150 Körper, daher Minuten“; Kosten lagen im Kabelgenerator & Messung (Sonnet) & Umbau auf Zweig-Cache (VER-010b) & \path{cad/teilmontage/VER-010_ERGEBNIS.md} Abschnitt 1\\
+8 & \textbf{Vorgabe nicht ausführbar:} Hülse am Abgriff Minus nach +z (V-009/V-010); der Bolzen steht senkrecht & Sonnet in Lauf 2 & waagerechte Richtung aus S12 beibehalten; Kabelebene Zweig 2 bei 221 bis 222 statt 200\,mm & \path{VER-011_ERGEBNIS.md} L2.5 Nr. 1 und 3\\
+9 & \textbf{Antwortbild belegt die Vorgabe nicht} (V-009, Seitenansicht mit undurchsichtiger Wand) & Ansicht des Bildes & maßgeblich ist das Bild mit Zielband (Abb.~\ref{f:s12d}) & \path{pm/vorentwurf/BT-710/skizzen/2026-12-02_10-16-00/antwort_S12d.png}\\
+10 & \textbf{Sicherheitsrelevant, nicht modelliert:} Isolierbuchse und Kriechstrecke der HV40-Bolzenbohrung durch die Wanne; Bolzenverlängerung 15\,mm ist eine Annahme & Sonnet, offener Punkt & Konstruktionslücke & \path{VER-011_ERGEBNIS.md} L2.4, L2.7 Nr. 4\\
+\bottomrule
+\end{longtable}
+\textbf{Unsicherheiten der Deutung.} Welche P1i-Treffer „Anschlusslage“ sind und welche echte Fehler, ist eine Zuordnung der KI aus den Hüllquadern (Sonnet), von Opus noch nicht bestätigt. Gleiches gilt für die Aussage, die Mutter M8 am HV40 liege im Gerät: Die Montage prüft Normteile gegen Geräte nicht.\quelle{\path{cad/teilmontage/VER-011_ERGEBNIS.md} Abschnitt 2 und L2.2} Die erste Iteration mit einem Raster, das Durchführungsrahmen als Hindernis nimmt, ließ Zweig 5 3,4\,mm vor der Innenfläche in der Wand verlaufen; sie wurde verworfen und aufbewahrt.\quelle{\path{VER-011_ERGEBNIS.md} Abschnitt 5 Nr. 1}
+\textbf{Lehre.} Drei der Lücken (Zeilen 2, 3, 4) wurden erst durch Skizzen des Autors sichtbar, nicht durch die vorhandenen Tore. Kollisionsfreiheit war nur die untere Grenze (Abschnitt 7, Lehre 4); die Tore P1i und P6 wurden deshalb nach den Skizzen ergänzt.
+
 \tquelle{\path{BEFUNDE.md} B-BAT-025 bis -036; \path{docs/08_ki_einsatz_protokoll.md}; \path{ERINNERUNGEN.md}; \path{cad/baukasten/ausgabe/pruefung_LFP.txt}, \path{pruefung_NMC.txt}, \path{lauf_g5.log}, \path{PI_BERICHT_G5.md}; \path{forschung/datenblaetter_eingearbeitet.md}; \path{docs/13_stueckliste_LFP.md}, \path{_NMC.md}.}
 \kigen{Kapitel KI-generiert (Sonnet), Prüfung Opus offen, nicht freigegeben.}
 
@@ -1200,6 +1437,9 @@ Zuschreibung: Vorgaben des Autors sind als Vorgabe benannt; Befunde und Fehler d
 
 \section{Offene Punkte und nächste Schritte}\label{k:offen}
 \begin{itemize}[nosep]
+\item \textbf{Neu in 1.3, Entscheidung des Autors:} Schaltbox: HV40 liegt 6,8\,mm vor dem Hauptschütz plus; Auswege Hauptschütz plus nach +x rücken, Brückenhöhe am HV40 vergrößern oder HV40 anders setzen (Kapitel~\ref{k:schaltbox}). Zweige 5 und 6 bleiben bis dahin OFFEN; VER-011 Lauf 2 ist FAIL.\quelle{\path{cad/teilmontage/VER-011_ERGEBNIS.md} L2.7}
+\item \textbf{Neu in 1.3, Prozess:} M1 bis M3 (Anforderungsebenen, Stakeholder, Betriebszustände), VER-IDs in 25 älteren ERWARTUNG-Dateien, Ziele zu den Kennzahlen (M9) und die \emph{erste QS-Stichprobe} (kein \path{pm/qs/QS-NNN.md}) sind offen.\quelle{\path{docs/27_prozess_aspice.md} Abschnitt 4; \path{docs/27a_aspice_nachweise.md}}
+\item \textbf{Neu in 1.3, Schaltbox-Befunde:} B-BAT-061 (Durchdringungen, Platinenmasse) und B-BAT-062 (Befestigung, HV-Isolation fehlen im CAD) stehen offen; Isolierbuchse und Kriechstrecke der HV40-Bolzenbohrung sind nicht modelliert; kein Tor für Zugänglichkeit; P1i-Reste an den HV250-Schienen (478,8 und 504,9\,mm³) und Lasche 3 (46,1\,mm³).
 \item \textbf{Freigaben:} 43 Akten im Status „vorgeschlagen“: ENT-104 bis 106 (Kühlkanäle), ENT-110 bis 143 (Elektronik, 34 Akten) und ENT-145 bis 150 (Verschaltung, LFP-Länge 2050\,mm, Trennbrücke). Die Zellakten ENT-014 bis ENT-080 sind entschieden.\quelle{\path{docs/04_entscheidungen.md}}
 \item \textbf{Polmaße und Fahnen-Lesart:} Polgrößen sind Annahmen; die Bedeutung der Fahnenmaße in W20 Abb. 5A (LFP 27,1/9 und 20,5/7\,mm; 4680 2,5/5 und 7,5/2,5\,mm) ist offen. Isolierrand und Klebeband sind nicht modelliert.
 \item \textbf{Kühlplatte K5:} Die optimierte Platte (zwei parallele Mäander, Verteilerrohr Ø 25\,mm, ENT-158/159) ist freigegeben; $\Delta T$ 7,6\,K gegen das Ziel 5\,K. Offen: Definition des Ziels (zwischen Zellen oder im Block), Verteilerrohr im CAD (Platzbedarf, Kollision), Pumpe für den dreifachen Durchfluss (Auslegungsband $\Delta p$ 0,17 bis etwa 0,57\,bar, Herleitung Opus), $\zeta$ und Impuls im 1D-Netz sind Annahmen.\quelle{\path{sim/kuehlung/k5_parallel/ERGEBNIS.md}; \path{BEFUNDE.md} B-BAT-043}
