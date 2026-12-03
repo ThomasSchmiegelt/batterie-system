@@ -330,7 +330,8 @@ def einbild(f):
     if t < 165: band(im, t)
     else: im = s7(im, t - 165)
     d = ImageDraw.Draw(im, "RGBA"); n = "Thomas Schmiegelt"; fw = d.textlength(n, font=F(30))
-    d.text(((W - fw) / 2, H - 52), n, font=F(30), fill=(255, 255, 255, 255), stroke_width=2, stroke_fill=(0, 0, 0, 180))
+    # 2026-12-03 PI/qwen: Name unten rechts statt unten mittig, damit er das Agentenband (x 6-668, y 596-700, t<165 s) nicht ueberdeckt (Vorgabe Autor, ERINNERUNGEN 2026-11-25). Abstand zu "KI-generiert" (x 1130, y 696): 10 px horizontal, kein Ueberlappen.
+    d.text((W - 160 - fw, H - 52), n, font=F(30), fill=(255, 255, 255, 255), stroke_width=2, stroke_fill=(0, 0, 0, 180))
     d.text((W - 150, H - 24), "KI-generiert", font=F(16), fill=(230, 200, 120, 255))
     im.save(p)
 

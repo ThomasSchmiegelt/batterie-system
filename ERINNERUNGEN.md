@@ -4,6 +4,13 @@ KI-generiert (Claude Opus).
 
 
 
+## 2026-12-03: Video v4 – Autorname vom Agentenband abgerückt (PI, qwen3.8)
+- **Auftrag Autor:** „weitermachen mit der Gestaltung des Videos“ → offener Punkt aus ERINNERUNGEN 2026-11-25: „Autorname im Video vom Agentenband abrücken“.
+- **Problem (geometrisch nachgewiesen):** Name „Thomas Schmiegelt“ (30 px) lag unten mittig (x ≈ 490–790, y 668–698) und überdeckte bei t < 165 s den Agentenband (x 6–668, y 596–700).
+- **Änderung:** `video/erzeuge_video_elektronik.py` `einbild()`: Name jetzt unten rechts (rechte Kante x = 1120, y 668), in allen Frames gleiche Position; 10 px Abstand zum „KI-generiert“-Eck (x 1130, y 696). 4275 Frames neu (CPU/Pillow, ~3 min mit Pool 6), `video/elektronik_nachverfolgung.mp4` neu encodiert (171 s, 1280×720, 25 fps). Zwei Frames (2589, 2608) aus dem abgebrochenen ersten Lauf waren korrumpiert und wurden nachregeneriert (erkannt an ffmpeg-Decoderfehlern, mit `Image.verify` bestätigt).
+- **Prüfung (PI, ohne Sichtprüfung):** Diff 173 Frames alt/neu: Änderung nur in der Fußzeile (Box 490–1120, y 660–710), sonst pixelidentisch; `pruefe_video_v4.py einsatz`: 0 Überlappungen in 715 Bildern; `graph`: 192/192 Markierungen 0,000 px vom Renderer (max.-Wert = bekannter Mehrdeutigkeits-Artefakt gleichfarbiger Nachbarn, Opus-Vermerk 2026-11-29 gilt). 8 Standbilder für Sichtprüfung: `/tmp/frames_pruefung/pruefung_{12,37,65,100,125,152,168,170}.png`.
+- **Offen:** (a) Sichtprüfung von Opus/Autor an den 8 Standbildern (qwen kann keine Bilder lesen); (b) Backup `bilder_v4_alt_20261203_0932` (1,6 GB, / nur 21 GB frei) nach Freigabe löschen; (c) LinkedIn-Stichprobe Opus (docs/08 Zeile vom 29.11.) weiter offen.
+
 ## 2026-12-02 abends 2: Kabelverlegung BT-710, Lauf 4 (S12g3) – Zweig 3 ohne Schleife (PI, qwen3.8)
 - **Auftrag Autor:** „Kannst du die Kabelverlegung in der Schaltbox weiterführen“ → Zweig 3 aus Lauf 3b (`ausgabe_s12g3b_streu/`, 30 Läufe, alle Hülsenpaarungen) auswählen, bauen, vergleichen. Erwartung: Abschnitt „Lauf 4“ in `cad/teilmontage/ERWARTUNG_VER-015.md` (dort korrigiert: R5 Seed 103 hat offiziell 290,5° Drehung, nicht 244,7°).
 - **Neu:** `pm/verlegung/ompl/auswahl_g3b.py` (Merge S12g2 + 3b), `ausgabe_s12g3_plan/` (wege/lugdir/auswahl.md), Profil `S12g3` in `tore_teil.sh`, `ausgabe_s12g3/` (Bau, 162 s).
