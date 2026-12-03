@@ -4,6 +4,12 @@ KI-generiert (Claude Opus).
 
 
 
+## 2026-12-03: pi-Trunkierung „Response was truncated before completion“ – Ursache und Fix (PI, qwen3.8)
+- **Symptom:** pi meldet wiederholt „Response was truncated before completion“ (stopReason `length`).
+- **Ursache (nachgewiesen):** pi liest `~/.pi/agent/models.json` **einmal beim Session-Start** und nimmt dann `model.maxTokens` pro Anfrage. Die betroffene Session startete **08:27**, also *vor* der Erhöhung; dadurch lief *jede* Trunkierung auf exakt `out=16000` (alte Grenze). Eine Änderung von `models.json` wirkt sich in einer **laufenden** Session nicht aus.
+- **Fix:** `maxTokens` in `models.json` für `qwen3.8:27b-mtp-q4_K_M-ctx100k` auf **65536** gesetzt (Backup `models.json.vor_maxtokens`; Modell hat nativ 262k Kontext, 100k window). **Neue pi-Session starten** → Wert wird eingelesen, Trunkierung weg.
+- **Ergänzend:** Antworten bewusst kürzer halten / große Schreibvorgänge splitten (einige 16000er-Antworten waren sehr lange Ausgabedumps). `PI_REASONING_LEVEL` ist schon `low`.
+
 ## 2026-12-03: W56 – DC/DC (800 V → 12 V/48 V) und OBC (AC → 800 V), Stand der Technik (PI, qwen3.8)
 - **Auftrag:** `auftraege/2026-12-03_pi_w56_dc_dc_obc.md` (SUP.1): Stand der Technik für beide Geräte, nur offene Quellen, keine Aktenwerte (REQ-P03 720–880 V, REQ-P06 ≥60 kW, REQ-P07 ≤1500 kg als Bezugsrahmen).
 - **Ergebnis:** `forschung/ergebnis/W56.md` – 39 Kennwertzeilen mit wörtlichen Belegen (Wikipedia Charging Station / DC-DC / Taycan / ID.4 / Lucid Air / IEC 62196 / ISO 15118, MDPI APM-Review 1753, MDPI OBC 6445, MDPI OBC-Fehler 1107, MDPI DC-DC-Topologien 1569, TU Delft 400/800 V). Prüfung `pruefe.py`: **39 Belege bestätigt, 0 Fehler** (`ergebnis/W56.pruefung.txt`); Paket `pakete/W56.md`; WISSEN.md + themen_wissen.tsv ergänzt.
