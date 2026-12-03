@@ -1,5 +1,5 @@
 {
-  "hinweis": "KI-generiert (Claude Opus, 2026-11-11, erweitert 2026-11-16, Vorschlag ENT-004). Bauteilbaum des Batteriesystems. Reihenfolge = Entstehung im Abschlussvideo. Merkmale bekommen Werte erst über Entscheidungen (pm/entscheidungen/ENT-*.md). Feld stueckliste: Positionen in pm/bauteile/stueckliste.json. Feld art: K Kaufteil, E Eigenteil, S Schnittstelle Fahrzeug, D Detail eines Kaufteils (nur CAD/Video). | 2026-11-16 Opus: Feld \"varianten\" (fehlt = alle), BT-250 Zellhalter (NMC), BT-100 durchmesser/hoehe (ENT-012). | 2026-11-17 Opus: Innenaufbau BT-111…116, 121, 122, 131, 132; BT-140 lage (ENT-031). | 2026-11-18 Opus: BT-260 Verguss (NMC), BT-361 FPC-Halter, BT-440 Pol-Anschlusslaschen, BT-721 Trennbrücke, BT-722 Servicedeckel (LFP), BT-720 bauform (SL2, B-BAT-028). | 2026-11-19 Opus (Auftrag Autor): Kühlkreis BT-661…665 unter BT-660. | 2026-11-24 Opus (Auftrag Autor „elektronik weiter detaillieren“): BT-311, BT-321…325, BT-715; BT-712 schalter/pulsenergie_J (E3, HARA BAT-DOC-24). | 2026-11-24 Opus: BT-323 filter_R_Ohm/filter_C_nF, BT-321 kriechstrecke_daisy_mm (ERW-E3 N1). | 2026-11-24 Opus: BT-321 waermeabfuhr (KR1, Autor). | 2026-11-24 Opus: BT-321 pad_dicke_mm, pad_lambda_W_mK, vias_je_widerstandspaar (E3b).",
+  "hinweis": "KI-generiert (Claude Opus, 2026-11-11, erweitert 2026-11-16, Vorschlag ENT-004). Bauteilbaum des Batteriesystems. Reihenfolge = Entstehung im Abschlussvideo. Merkmale bekommen Werte erst über Entscheidungen (pm/entscheidungen/ENT-*.md). Feld stueckliste: Positionen in pm/bauteile/stueckliste.json. Feld art: K Kaufteil, E Eigenteil, S Schnittstelle Fahrzeug, D Detail eines Kaufteils (nur CAD/Video). | 2026-11-16 Opus: Feld \"varianten\" (fehlt = alle), BT-250 Zellhalter (NMC), BT-100 durchmesser/hoehe (ENT-012). | 2026-11-17 Opus: Innenaufbau BT-111…116, 121, 122, 131, 132; BT-140 lage (ENT-031). | 2026-11-18 Opus: BT-260 Verguss (NMC), BT-361 FPC-Halter, BT-440 Pol-Anschlusslaschen, BT-721 Trennbrücke, BT-722 Servicedeckel (LFP), BT-720 bauform (SL2, B-BAT-028). | 2026-11-19 Opus (Auftrag Autor): Kühlkreis BT-661…665 unter BT-660. | 2026-11-24 Opus (Auftrag Autor „elektronik weiter detaillieren“): BT-311, BT-321…325, BT-715; BT-712 schalter/pulsenergie_J (E3, HARA BAT-DOC-24). | 2026-11-24 Opus: BT-323 filter_R_Ohm/filter_C_nF, BT-321 kriechstrecke_daisy_mm (ERW-E3 N1). | 2026-11-24 Opus: BT-321 waermeabfuhr (KR1, Autor). | 2026-11-24 Opus: BT-321 pad_dicke_mm, pad_lambda_W_mK, vias_je_widerstandspaar (E3b). | 2026-12-03 PI/qwen (Auftrag Autor W56, ENT-217/218): BT-790 DC/DC (APM), BT-791 OBC unter BT-700 (Kaufteile, Stueckliste offen).",
   "bauteile": [
     {
       "id": "BT-000",
@@ -1446,6 +1446,47 @@
         "700.11"
       ],
       "merkmale": {}
+    },
+    {
+      "id": "BT-790",
+      "name": "DC/DC (APM) 800 V -> 12 V/48 V",
+      "eltern": "BT-700",
+      "rolle": "spannt 800 V HV auf 12 V/48 V NV ab (Bordnetz, Zauberzeug); galvanisch getrennt (ISO 6469-3); Design laut ENT-217",
+      "anforderungen": [
+        "REQ-P01",
+        "REQ-P03",
+        "REQ-P04",
+        "REQ-P17"
+      ],
+      "art": "K",
+      "stueckliste": [],
+      "merkmale": {
+        "leistung_kW": null,
+        "nv_ausgaenge_V": null,
+        "topologie": null,
+        "isolation_kV": null,
+        "effizienz_min_pct": null,
+        "lebensdauer_h": null
+      }
+    },
+    {
+      "id": "BT-791",
+      "name": "OBC (AC -> 800 V)",
+      "eltern": "BT-700",
+      "rolle": "laedt das 800-V-Pack ueber AC (Typ-2/IEC 62196); einseitig in Phase 1, auf V2G/V2L vorbereitet; Design laut ENT-218",
+      "anforderungen": [
+        "REQ-P03",
+        "REQ-P05",
+        "REQ-P17"
+      ],
+      "art": "K",
+      "stueckliste": [],
+      "merkmale": {
+        "leistung_kW": null,
+        "topologie": null,
+        "anzahlphasen": null,
+        "bidirektional": null
+      }
     }
   ]
 }

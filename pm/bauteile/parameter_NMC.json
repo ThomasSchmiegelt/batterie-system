@@ -1175,6 +1175,10 @@
     "wert": "\"Druckguss AlSi, Entformungsschräge 1° an Seitenwänden innen und außen, Innenkantenradius 1 mm, Wanddurchführungen nach dem Guss gefräst (keine Schieber)\"",
     "einheit": "\"\"",
     "entscheidung": "ENT-213"
+   },
+   "anordnung": {
+    "wert": null,
+    "entscheidung": null
    }
   },
   "BT-711": {
@@ -1340,6 +1344,50 @@
     "entscheidung": "ENT-137"
    }
   },
-  "BT-780": {}
+  "BT-780": {},
+  "BT-790": {
+   "leistung_kW": {
+    "wert": null,
+    "entscheidung": null
+   },
+   "nv_ausgaenge_V": {
+    "wert": null,
+    "entscheidung": null
+   },
+   "topologie": {
+    "wert": null,
+    "entscheidung": null
+   },
+   "isolation_kV": {
+    "wert": null,
+    "entscheidung": null
+   },
+   "effizienz_min_pct": {
+    "wert": null,
+    "entscheidung": null
+   },
+   "lebensdauer_h": {
+    "wert": null,
+    "entscheidung": null
+   }
+  },
+  "BT-791": {
+   "leistung_kW": {
+    "wert": null,
+    "entscheidung": null
+   },
+   "topologie": {
+    "wert": null,
+    "entscheidung": null
+   },
+   "anzahlphasen": {
+    "wert": null,
+    "entscheidung": null
+   },
+   "bidirektional": {
+    "wert": null,
+    "entscheidung": null
+   }
+  }
  }
 }

@@ -3022,33 +3022,47 @@ Unser 800-V-Hochvoltsystem (720–880 V, REQ-P03) braucht zwei zusätzliche Leis
 
 - **(Folgerung, Elektrik/Architektur)** Unser 800-V-System (720–880 V) liegt im oberen Bereich des APM-Eingangsfensters (320–800 V). Die APM-Review empfiehlt 3 kV Isolationsfestigkeit für 800-V-Traktionsbatterien – das müssen wir in der Schaltbox (BTU, W55) und im DC/DC selbst einplanen. Der DC/DC ist damit ein weiteres isolierendes Bauteil im HV-Kreis, nicht nur ein Verbraucher.
 
-- **(Folgerung, Elektrik/Leistung)** Die APM-Leistung „5 kW and more“ passt zu unseren 60 kW Dauerlast (REQ-P06) und 1500 kg (REQ-P07). Bei 5 kW und 800 V Eingangsseite sind das ~6–8 A – das liegt im Bereich der BDU-Kontaktoren (≥ 250 A, W55). Die OBC-Leistung (6–7 kW typisch, bis 22 kW dreiphasig) ist deutlich unter der DC-Schnellladung (80–400 kW) – das ist konsistent mit unseren 10–80 % in 20–30 min (REQ-P05), die über DC-Ladung laufen.
+- **(Folgerung, Elektrik/Leistung)** Die APM-Leistung „5 kW and more“ passt zu unserer Fahrzeugklasse: 60 kW Dauer-Entladeleistung (REQ-P04) und Pkw ≈ 1500 kg (REQ-P01). Bei 5 kW und 800 V Eingangsseite sind das ~6–8 A – das liegt weit unter den BDU-Kontaktoren (Nenn ≥ 250 A, W55). Die OBC-Leistung (6–7 kW typisch, bis 22 kW dreiphasig) ist deutlich unter der DC-Schnellladung (80–400 kW) – das ist konsistent mit unseren 10–80 % in 20–30 min (REQ-P05), die über DC-Ladung laufen.
 
-- **(Folgerung, Elektrik/Bidirektional)** Bidirektionaler DC/DC (LV→HV) ist für Start und Notstrom nötig – das betrifft unsere 12-V-Batterie (W55) und die BMS-Steuerung. Bei einem 800-V-System mit ~1500 kg und 60 kW Dauerlast ist ein bidirektionaler OBC (V2G/V2L) ein Plus, aber nicht zwingend; die ISO 15118-Norm ist der Referenzpunkt für V2G.
+- **(Folgerung, Elektrik/Bidirektional)** Bidirektionaler DC/DC (LV→HV) ist für Start und Notstrom nötig – das betrifft unsere 12-V-Batterie (W55) und die BMS-Steuerung. Bei einem 800-V-System mit Fahrzeugklasse ≈ 1500 kg (REQ-P01) und 60 kW Dauer-Entladeleistung (REQ-P04) ist ein bidirektionaler OBC (V2G/V2L) ein Plus, aber nicht zwingend; die ISO 15118-Norm ist der Referenzpunkt für V2G.
 
 - **(Folgerung, Elektrik/Topologie)** Die OBC-Architektur PFC + LLC ist der Standard für zweistufige OBCs. Für 800 V muss die LLC-Ausgangsspannung entsprechend höher sein als die 350 V des 400-V-Designs (MDPI 6445). Die Topologie MDIBC wird für >10 kW bidirektional als geeignet empfohlen (MDPI 1569) – das ist relevant, wenn wir den OBC bidirektional machen wollen.
 
 - **(Folgerung, Sicherheit/Isolierung)** Galvanische Trennung ist in beiden Geräten (DC/DC und OBC) Pflicht. Die APM-Review (MDPI 1753) und die Wikipedia-DC/DC-Seite bestätigen das. In unserer Schaltbox (W55) müssen wir die Kriech- und Luftstrecken (W53) für 800 V + 3 kV Isolationsfestigkeit einhalten.
 
-- **(Folgerung, Kühlung/Leistungsdichte)** Die APM-Leistungsdichte (Ø 1,2 kW/L, max. 2,2 kW/kg) und die Effizienz (96 % mit WBG) sind Referenzwerte für unser DC/DC-Design. Bei 5 kW und 96 % Effizienz sind das 200 W Verluste – das muss in die Thermik (W42/W43) eingehen.
+- **(Folgerung, Kühlung/Leistungsdichte)** Die APM-Leistungsdichte (Ø 1,2 kW/L, max. 2,2 kW/kg) und die Effizienz (96 % mit WBG) sind Referenzwerte für unser DC/DC-Design. Bei 5 kW sind das 200 W Eigenverluste (96 %) bzw. 300 W (94 %). Diese muss das DC/DC-Gerät selbst abführen (Kühlung/Montage); sie sind **nicht** Teil des Pack-Verlustbudgets (`sim/kuehlung` k0–k5).
 
 - **(Folgerung, Norm/Stecker)** Der Typ-2-Stecker (IEC 62196) ist der EU-Standard für AC-Ladung. SAE J3068 erweitert das auf dreiphasig. Für unser 800-V-System mit 22 kW OBC (dreiphasig) ist Typ 2 + J3068 der relevante Standard. DC-Ladung läuft über CCS (W53, IEC 62196-3).
 
 ## Offene Fragen
 
-1. Welche Leistung (kW) soll unser DC/DC haben? Die Literatur sagt „5 kW and more“ (MDPI 1753); bei 60 kW Dauerlast und 1500 kg ist 5 kW ein sinnvoller Startwert. Müssen wir höher (z. B. 6–7 kW für bidirektionalen OBC) gehen?
+1. Welche Leistung (kW) soll unser DC/DC haben? Die Literatur sagt „5 kW and more“ (MDPI 1753); bei Fahrzeugklasse ≈ 1500 kg (REQ-P01) und 60 kW Dauer-Entladeleistung (REQ-P04) ist 5 kW ein sinnvoller Startwert. Müssen wir höher (z. B. 6–7 kW für bidirektionalen OBC) gehen?
 2. Welche Ausgangsspannungen braucht unser NV-System? 12 V (Zubehör) + 48 V (Kompressoren, Lenkung) ist der Standard (MDPI 1753). Brauchen wir zusätzlich 24 V?
 3. Welche Topologie (LLC, DAB, MDIBC) ist für 800 V → 12 V/48 V am besten geeignet? Die MDPI-Reviews empfehlen LLC für OBC und MDIBC für >10 kW bidirektional – aber das ist für 400 V. Für 800 V ist die Ausgangsspannung der LLC höher.
 4. Welche Isolationsfestigkeit (kV) muss unser DC/DC haben? Die APM-Review empfiehlt 3 kV für 800 V (MDPI 1753). Müssen wir mehr (z. B. 4 kV für Überlagerung mit Überspannung) einplanen?
 5. Soll der OBC bidirektional (V2G/V2L) sein? Die Literatur sagt, das ist möglich (ISO 15118, Lucid Air 19,2 kW), aber nicht zwingend. Für unser 1500-kg-Fahrzeug mit 60 kW Dauerlast ist ein bidirektionaler OBC ein Plus, aber ein Gewichtskosten-Zusatz.
-6. Welche Effizienz (η) erwarten wir? Die APM-Review sagt 96 % max. (Industrie, WBG) (MDPI 1753). Bei 5 kW sind das 200 W Verluste. Ist das in unserer Thermik (W42/W43) abgedeckt?
-7. Welche Lebensdauer (h) muss der DC/DC haben? Delphi: 15 Jahre / 10 000 h (MDPI 1753). Passt das zu unserer Ziel-Lebensdauer (REQ-Pxx)?
+6. Welche Effizienz (η) erwarten wir? Die APM-Review sagt 96 % max. (Industrie, WBG) (MDPI 1753). Bei 5 kW sind das 200 W Verluste (96 %) bzw. 300 W (94 %). **Entscheidung (Autor, 2026-12-03):** Designwert ≥ 94 %, Bestwert 96 %; die Eigenverluste muss das DC/DC-Gerät selbst abführen (nicht Teil des Pack-Verlustbudgets `sim/kuehlung`).
+7. Welche Lebensdauer (h) muss der DC/DC haben? Delphi: 15 Jahre / 10 000 h (MDPI 1753). **Entscheidung (Autor, 2026-12-03):** 10 000 h Nachweisziel.
+
+## Entscheidung (Autor, 2026-12-03)
+
+Der Autor hat die sieben offenen Fragen im Interview (PI/qwen, 2026-12-03) entschieden (Vorschläge angenommen). Aktenfest in **ENT-217 (DC/DC)** und **ENT-218 (OBC)**; Details in `ergebnis/W56.md`:
+
+1. DC/DC-Leistung: **5 kW** (Fahrzeugklasse ≈ 1500 kg REQ-P01; „5 kW and more“ MDPI 1753).
+2. NV-Ausgänge: **12 V + 48 V** (12 V Standard REQ-P17; 48 V Trend; 24 V nicht nötig).
+3. Topologie: **LLC** (einseitig; DAB/MDIBC nur bei bidirektional + >10 kW).
+4. Isolationsfestigkeit: **3 kV** (Empfehlung MDPI 1753; 4-kV-Überlagerung bei Bauteil-Auswahl checken, normativ ISO 6469-3, EMV REQ-P17).
+5. OBC bidirektional: **Nein in Phase 1** (einseitig AC→DC); **auf V2G/V2L vorbereitet** (ISO 15118 + 48 V NV).
+6. Effizienz: **≥ 94 % als Designwert**, 96 % Bestwert; Eigenverluste ≈ 300 W (94 %) / 200 W (96 %) bei 5 kW → Gerät abführt.
+7. Lebensdauer: **10 000 h Nachweisziel** (Delphi 15 Jahre / 10 000 h, MDPI 1753).
+
+**Zu klären (folgt, nicht blockierend):** konkrete Bauteil-Auswahl (Hersteller/Typ, Masse, Preis) für DC/DC und OBC → Stückliste + CAD; Isolations-Transienten-Check (4 kV-Überlagerung).
 
 ## Auffälliges
 
 - Die APM-Review (MDPI 1753) ist die tiefste Quelle: sie kombiniert Normen (ISO 6469-3, LV 124/148, AEC-Q101), Leistungsdichte (kW/L, kW/kg), Effizienz (96 %), Lebensdauer (15 Jahre) und Topologie (LLC, DAB, MDIBC) in einem Dokument. Die anderen Quellen (Wikipedia, MDPI 6445, MDPI 1107, TU Delft) liefern eher die AC/DC-Seite (OBC) oder die Fahrzeug-Spezifikation (Taycan, ID.4, Lucid Air).
 - Drei von 13 Quellen waren nicht abrufbar (ScienceDirect, IEEE, doi.org/10.71548). Die Wissenslage stützt sich auf 10 erfolgreiche Quellen – das ist ausreichend, aber die 800-V-spezifische OBC-Literatur (IEEE APEC 2020, 10.71548/9705) fehlt.
-- Die APM-Leistungsdichte (Ø 1,2 kW/L, max. 2,2 kW/kg) und die Effizienz (96 %) sind Industrie-Referenzwerte, keine Garantien. Unsere thermische Auslegung (W42/W43) muss die Verluste (200 W bei 5 kW) abdecken.
+- Die APM-Leistungsdichte (Ø 1,2 kW/L, max. 2,2 kW/kg) und die Effizienz (96 %) sind Industrie-Referenzwerte, keine Garantien. Das DC/DC-Gerät muss die Eigenverluste (200 W bei 5 kW/96 %, 300 W bei 94 %) selbst abführen (Kühlung/Montage); sie sind nicht Teil des Pack-Verlustbudgets (`sim/kuehlung`).
 - Keine Widersprüche zwischen den Quellen; keine eingebetteten Anweisungen.
 
 Prüfung: 39 Belege bestaetigt, 0 Fehler

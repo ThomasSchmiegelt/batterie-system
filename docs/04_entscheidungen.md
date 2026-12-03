@@ -1,6 +1,6 @@
-| Dok.-Nr. | BAT-DOC-04                                                            | Version   | automatisch | Status | Entwurf |
-| -------- | --------------------------------------------------------------------- | --------- | ----------- | ------ | ------- |
-| Titel    | Entscheidungen (erzeugt von pm/pm.py register aus pm/entscheidungen/) | Ersteller | pm.py       | Prüfer | –       |
+| Dok.-Nr. | BAT-DOC-04 | Version | automatisch | Status | Entwurf |
+|---|---|---|---|---|---|
+| Titel | Entscheidungen (erzeugt von pm/pm.py register aus pm/entscheidungen/) | Ersteller | pm.py | Prüfer | – |
 
 > **KI-generiert.** Nicht von Hand ändern; Quelle sind die Einzelakten ENT-*.md.
 
@@ -220,7 +220,10 @@
 | [ENT-212](../pm/entscheidungen/ENT-212.md) | 2026-11-30 | Stromschiene Schaltbox Stanz-Biegeteil Biegeradius 1,5 x Dicke | alle | BT-440 | bauform = "Stanz-Biegeteil Cu, Innenbiegeradius 1,5 x Dicke (3 mm -> 4,5 mm), abwickelbar; am gemeinsamen Bolzen gestapelt (Versatz = Dicke), eine Mutter je Bolzen" "mm" | REQ-P13 | VER-005, B-BAT-061 | Opus (Entscheidung 2026-11-30), umgesetzt Sonnet (claude-sonnet-5-5); Freigabe offen | entschieden (Opus, delegiert durch Autor 2026-11-23) |
 | [ENT-213](../pm/entscheidungen/ENT-213.md) | 2026-11-30 | Schaltbox-Wanne Druckguss Entformung Innenradius | alle | BT-710 | fertigung = "Druckguss AlSi, Entformungsschräge 1° an Seitenwänden innen und außen, Innenkantenradius 1 mm, Wanddurchführungen nach dem Guss gefräst (keine Schieber)" "" | REQ-P13 | VER-005, B-BAT-061 | Opus (Entscheidung 2026-11-30), umgesetzt Sonnet (claude-sonnet-5-5); Freigabe offen | entschieden (Opus, delegiert durch Autor 2026-11-23) |
 | [ENT-214](../pm/entscheidungen/ENT-214.md) | 2026-11-30 | Dichtung Schaltbox Flachdichtung Eckradius | alle | BT-580 | bauform = "Schaltbox: Flachdichtung EPDM 3 x 3 mm geschnitten, Eckradius 6,5 mm (>= 6 mm = 2 x Querschnitt), ohne Nut, verpresst zwischen Flansch und Deckel" "mm" | REQ-P13 | VER-005, B-BAT-061 | Opus (Entscheidung 2026-11-30), umgesetzt Sonnet (claude-sonnet-5-5); Freigabe offen | entschieden (Opus, delegiert durch Autor 2026-11-23) |
-| [ENT-215](../pm/entscheidungen/ENT-215.md) | 2026-11-30 | Schienenebenen Schaltbox Luftstrecke 10 mm | alle | BT-440 | ueberlappung_mm = "10" "mm" | REQ-P13 | B-BAT-063, B-BAT-061, VER-005 | Opus (Entscheidung 2026-11-30), umgesetzt Sonnet; Freigabe offen | vorgeschlagen |
+| [ENT-215](../pm/entscheidungen/ENT-215.md) | 2026-11-30 | Schienenebenen Schaltbox Luftstrecke 10 mm | alle | BT-440 | ueberlappung_mm = "10" "mm" | REQ-P13 | B-BAT-063, B-BAT-061, VER-005 | Opus (Entscheidung 2026-11-30), umgesetzt Sonnet; Freigabe offen | abgelehnt |
+| [ENT-216](../pm/entscheidungen/ENT-216.md) | 2026-11-30 | Geräteanordnung Schaltbox Hauptpfad Schiene Zweige Kabel | alle | BT-710 | anordnung = None mm | REQ-P02 | B-BAT-001 | Opus (Vorschlag) / Autor (Freigabe) | vorgeschlagen |
+| [ENT-217](../pm/entscheidungen/ENT-217.md) | 2026-12-03 | DC/DC (APM) 800 V → 12 V/48 V: Designfestlegung (Leistung, NV, Topologie, Isolation, Effizienz, Lebensdauer) | alle | BT-790 | - | REQ-P01, REQ-P03, REQ-P04, REQ-P17 | W56 | Autor (Entscheidung 2026-12-03, Interview PI/qwen) | entschieden |
+| [ENT-218](../pm/entscheidungen/ENT-218.md) | 2026-12-03 | OBC (AC → 800 V): Designfestlegung (Richtung, Topologie, Phasen, V2G-Vorbereitung) | alle | BT-791 | - | REQ-P03, REQ-P05, REQ-P17 | W56 | Autor (Entscheidung 2026-12-03, Interview PI/qwen) | entschieden |
 
 ---
 *KI-generiert (pm.py). Status „entschieden“ setzt nur der Autor.*
