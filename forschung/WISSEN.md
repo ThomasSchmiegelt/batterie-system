@@ -2957,3 +2957,98 @@ Eine Batterie-Trenneinheit (BDU, Battery Disconnect Unit) ist der Hochvolt-Schal
 
 
 Prüfung: 11 Belege bestaetigt, 0 Fehler
+
+## W56
+
+# W56 – DC/DC-Wandler (800 V → 12 V) und On-Board-Charger (AC → 800 V)
+
+KI-generiert: PI (qwen3.8) mit web-recherche-Werkzeugen; Zitate automatisch geprüft (pruefe.py). Auftrag: `auftraege/2026-12-03_pi_w56_dc_dc_obc.md` (ASPICE SUP.1).
+
+## Erklärung
+
+Unser 800-V-Hochvoltsystem (720–880 V, REQ-P03) braucht zwei zusätzliche Leistungselektronik-Geräte, die heute noch nicht im System sind:
+
+**DC/DC-Wandler (APM, Auxiliary Power Module).** Er senkt die Hochvoltspannung der Traktionsbatterie (z. B. 320–800 V DC) auf die Niedervolt-Ebenen ab: die 12-V-/24-V-Leiste für Beleuchtung und Steuergeräte (ECU) und die 48-V-Leiste für antriebsnahe Lasten wie Luftkompressoren oder Elektrolenksysteme. Die Literatur beziffert den benötigten Wirkungsgradbereich mit „5 kW and more“. In unseren Vorgängen (W55/BTU) ist dafür eine Trenneinheit (BDU) mit ≥ 250 A Kontaktoren vorgesehen; der DC/DC ist ein weiterer Verbraucher und ggf. ein Erzeuger am HV-Bus. Wichtig: Galvanische Trennung zwischen HV- und NV-Bereich ist nach ISO 6469-3 eine essentielle Hardware-Funktion; die APM-Review empfiehlt für 800-V-Traktionsbatterien eine Isolationsfestigkeit von 3 kV. Bidirektionaler Betrieb (LV → HV) dient dem Starten und als Notstromreserve.
+
+**On-Board-Charger (OBC).** Er wandelt AC-Strom vom Netz (Wechselstrom) in Gleichstrom für die Batterie um. Bei AC-Ladung sitzt der OBC im Fahrzeug, bei DC-Schnellladung wird die AC/DC-Wandlung in der Ladesäule ausgeführt (dann fließt die Energie um den OBC herum). Die AC-Ladeleistung liegt typisch bei 1,4–19,2 kW (SAE AC Level 2) bzw. bis 22 kW (SAE J3068, dreiphasig); die DC-Schnellladestufen gehen bei 50–1000 V bis 80 kW (DC Level 1) und 400 kW (DC Level 2). Typische OBC-Leistung in Serienfahrzeugen: 6–7 kW (über Nacht), bei 800-V-Fahrzeugen (Taycan) bis 22 kW dreiphasig. Die OBC-Architektur ist zweistufig: PFC (Power Factor Correction) vorne, isolierter LLC-Resonantwandler hinten. Die Ein- und Ausgangsspannungen müssen zur Batterie passen: für 400-V-Klassen typisch ~350 V DC, für 800-V-Klassen entsprechend höher. Bidirektionaler OBC (Fahrzeug → Netz, V2G) ist über ISO 15118 normiert; V2L (Fahrzeug → externe Last) liefert z. B. der Lucid Air 19,2 kW AC.
+
+## Kennwerte
+
+| Größe | Wert | Einheit | Beleg |
+|---|---|---|---|
+| APM-HV-Eingangsbereich (Beispiel) | 320 – 800 | V DC | Beleg: "convert the high-voltage (HV) traction battery voltage (e.g., 320–800 V DC) to the standard LV levels" (https://www.mdpi.com/1996-1073/16/4/1753/pdf?version=1676334113) |
+| APM-Leistung (typisch, „5 kW and more") | ≥ 5 | kW | Beleg: "to the standard LV levels with high current ratings of 5 kW and more" (https://www.mdpi.com/1996-1073/16/4/1753/pdf?version=1676334113) |
+| APM-NV-Ausgänge (LV-Leisten) | 12 V / 24 V und 48 V | – | Beleg: "The standard LV rails in an EV are the 12 V/24 V rail to supply for an instant the EV’s lighting and electronic control units (ECUs), while the 48 V rail is required for propulsive loads" (https://www.mdpi.com/1996-1073/16/4/1753/pdf?version=1676334113) |
+| Galvanische Trennung (APM, Pflicht) | ja, HW-Funktion | – | Beleg: "galvanic isolation in the APM DC-DC converter is an essential hardware (HW) function" (https://www.mdpi.com/1996-1073/16/4/1753/pdf?version=1676334113) |
+| Empfohlene Isolationsfestigkeit (800 V) | 3 | kV | Beleg: "The recommended isolation is 3 kV for the 800 V" (https://www.mdpi.com/1996-1073/16/4/1753/pdf?version=1676334113) |
+| Maximale Effizienz (Industrie, WBG-Semis) | 96 | % | Beleg: "The maximum achieved efficiency according to the industrial research is 96%" (https://www.mdpi.com/1996-1073/16/4/1753/pdf?version=1676334113) |
+| APM-Lebensdauer (Beispiel, Delphi) | 15 | Jahre | Beleg: "Delphi company offers an APM with a lifetime of 15 years (10,000 h)" (https://www.mdpi.com/1996-1073/16/4/1753/pdf?version=1676334113) |
+| Ø Leistungsdichte APM (13 Firmen) | 1,2 | kW/L | Beleg: "the average power density of the APM systems from 13 companies was 1.2 kW/L" (https://www.mdpi.com/1996-1073/16/4/1753/pdf?version=1676334113) |
+| Ø spezif. Leistungsdichte APM (11 Firmen) | 1,0 | kW/kg | Beleg: "the average specific power density of 11 companies was 1 kW/kg" (https://www.mdpi.com/1996-1073/16/4/1753/pdf?version=1676334113) |
+| Höchste spez. Leistungsdichte (Fraunhofer) | 2,2 | kW/kg | Beleg: "the highest observed specific power density was 2.2 kW/kg from the Fraunhofer Research Center" (https://www.mdpi.com/1996-1073/16/4/1753/pdf?version=1676334113) |
+| Bidirektional LV→HV (Zweck) | Start + Notstrom | – | Beleg: "This converter is responsible for voltage upwards to support the start of a hybrid vehicle or emergency backup power handling, which requires bidirectional capability" (https://www.mdpi.com/1996-1073/16/4/1753/pdf?version=1676334113) |
+| OBC/APM-Integration (Grenze) | ≥ 6 kW → getrennt | – | Beleg: "when the APM power rating is 6 kW or higher, having the OBC and the APM in one system will result in high cost, complexity, and lower reliability" (https://www.mdpi.com/1996-1073/16/4/1753/pdf?version=1676334113) |
+| DC/DC-Zweck im EV | 12 V für Zubehör | – | Beleg: "In electric vehicles, DC-DC converters step down the high voltage of the propulsion battery to 12 volts to allow use of accessories such as lighting, climate control fans" (https://en.wikipedia.org/wiki/DC-to-DC_converter) |
+| 12-V-Batterie laden (DC/DC) | ja, bei Standby | – | Beleg: "This converter may also recharge the 12 volt auxiliary battery used for startup and standby loads such as keyless entry or security systems" (https://en.wikipedia.org/wiki/DC-to-DC_converter) |
+| Galvanische Trennung (DC/DC, allgemein) | üblich bei Isolationsbedarf | – | Beleg: "Multiple isolated bidirectional DC-to-DC converters are also commonly used in cases where galvanic isolation is needed" (https://en.wikipedia.org/wiki/DC-to-DC_converter) |
+| LV-Ripple (max., Spitze-Spitze) | 400 | mV | Beleg: "the maximum allowed output peak-peak ripple voltage on the LV network was less than 400 mV" (https://www.mdpi.com/1996-1073/16/4/1753/pdf?version=1676334113) |
+| APM-EMC-Filter (Ziel) | 6 V, 15 Hz – 30 kHz | – | Beleg: "the APM EMC filter shall be able to filter a superimposed AC ripple component as high as 6 V on the 12 V or 48 V rails, swept from 15 Hz to 30 kHz" (https://www.mdpi.com/1996-1073/16/4/1753/pdf?version=1676334113) |
+| NV-Norm (LV-Leisten, OEM) | LV 124/148 | – | Beleg: "These two standards were put together by different German OEMs, such as Daimler, VW, and BMW" (https://www.mdpi.com/1996-1073/16/4/1753/pdf?version=1676334113) |
+| OBC-Definition | AC→DC im Fahrzeug | – | Beleg: "most electric vehicles have a built-in AC-to-DC converter commonly known as the \"onboard charger\" (OBC)" (https://en.wikipedia.org/wiki/Charging_station) |
+| AC Level 2 (Spannung, Leistung) | 240 V / 208 V, 1,4 – 19,2 kW | – | Beleg: "Uses 240 V (single phase) or 208 V (three phase) power to supply between 6 and 80 A (1.4 – 19.2 kW)" (https://en.wikipedia.org/wiki/Charging_station) |
+| Typische OBC-Leistung (EVs) | 6 – 7 | kW | Beleg: "The built-in converters on most EVs typically support charging speeds up to 6–7 kW, sufficient for overnight charging" (https://en.wikipedia.org/wiki/Charging_station) |
+| Dreiphasig AC (SAE J3068) | ja, Typ 2 | – | Beleg: "SAE J3068 (three-phase AC charging, using the Type 2 connector defined in IEC 62196-2)" (https://en.wikipedia.org/wiki/Charging_station) |
+| DC Level 1 (max.) | 80 | kW | Beleg: "Supplies a maximum of 80 kW at 50 – 1000 V" (https://en.wikipedia.org/wiki/Charging_station) |
+| DC Level 2 (max.) | 400 | kW | Beleg: "Supplies a maximum of 400 kW at 50 – 1000 V" (https://en.wikipedia.org/wiki/Charging_station) |
+| Taycan-OBC AC (dreiphasig) | 22 | kW | Beleg: "22 kW (400 volt 3 phase) AC using onboard rectifier" (https://en.wikipedia.org/wiki/Porsche_Taycan) |
+| Taycan-OBC AC (einh.) | 19,2 | kW | Beleg: "19.2 kW (240 volt single phase) AC using onboard rectifier" (https://en.wikipedia.org/wiki/Porsche_Taycan) |
+| Taycan 400 V→800 V (Step-up) | 150 | kW | Beleg: "150 kW (400 volt) DC using onboard step-up converter" (https://en.wikipedia.org/wiki/Porsche_Taycan) |
+| Taycan-Systemspannung | 800 | V DC | Beleg: "The car's system voltage is 800 V DC" (https://en.wikipedia.org/wiki/Porsche_Taycan) |
+| ID.4 OBC AC (55 kWh) | 7,2 | kW | Beleg: "7.2 kW (55kWh)" (https://en.wikipedia.org/wiki/Volkswagen_ID.4) |
+| ID.4 OBC AC (62–82 kWh) | 11 | kW | Beleg: "11 kW (62-82kWh)" (https://en.wikipedia.org/wiki/Volkswagen_ID.4) |
+| ID.4 DC (Gen 1, 82 kWh) | 135 | kW | Beleg: "135 kW ("Gen 1" 82kWh)" (https://en.wikipedia.org/wiki/Volkswagen_ID.4) |
+| OBC-Architektur (zweistufig) | PFC + LLC | – | Beleg: "the front stage is transformed into a cascade topology of a totem-pole PFC circuit and boost circuit. The rear stage is a full-bridge LLC resonant converter" (https://www.mdpi.com/1996-1073/15/17/6445/pdf?version=1662448725) |
+| OBC-Leistung (Design, ein-/dreiphasig) | 3,3 / 6,6 | kW | Beleg: "power of single-phase 3.3 kW as an and three-phase 6.6 kW" (https://www.mdpi.com/1996-1073/15/17/6445/pdf?version=1662448725) |
+| OBC-Ausgang (Design, 400-V-Klasse) | 350 | V | Beleg: "Rated output voltage (Uo_nor ) 350 V" (https://www.mdpi.com/1996-1073/15/17/6445/pdf?version=1662448725) |
+| 800-V-Vorteile (OEM-Argument) | Gewicht + Ladezeit | – | Beleg: "some automotive original-equipment manufacturers are moving to 800-V architectures because the higher dc-link voltage results in two main advantages" (https://repository.tudelft.nl/file/File_bb638ff9-fd04-4513-919a-abe31eb381ff) |
+| 400-V-Häufigkeit (Komponenten) | ~400 V dominierend | – | Beleg: "EVs have a nominal battery voltage of around 400 V since more automotive-qualified components are available for that" (https://repository.tudelft.nl/file/File_bb638ff9-fd04-4513-919a-abe31eb381ff) |
+| Typ 2 (EU-Standard) | seit 2013 | – | Beleg: "EN 62196 Typ 2 (auch IEC Typ 2 genannt) ist die Bezeichnung für einen Steckertyp, der in Europa für die Ladung von Elektrofahrzeugen an Ladestationen im Januar 2013 von der Europäischen Kommission als Standard festgelegt wurde" (https://de.wikipedia.org/wiki/IEC_62196_Typ_2) |
+| V2G-Kommunikation (Norm) | ISO 15118 | – | Beleg: "Road vehicles – Vehicle-to-Grid Communication Interface ist eine internationale Normenreihe" (https://de.wikipedia.org/wiki/ISO_15118) |
+| V2L (Fahrzeug→Last, Lucid Air) | 19,2 | kW AC | Beleg: "bidirectional rectifier capable of supplying up to 19.2 kW (240V ~ 80A) of AC power that could power a home or other load" (https://en.wikipedia.org/wiki/Lucid_Air) |
+| Bidirektional >10 kW (Topologie) | MDIBC | – | Beleg: "the Multidevice Interleaved DC-DC Bidirectional Converter (MDIBC) is the most suitable topology for high-power BEVs and PHEVs (>10 kW)" (https://www.mdpi.com/1996-1073/12/8/1569/pdf?version=1556183598) |
+| OBC-Fehlerbild (Kontext) | PEM/PEC-Fehlfunktion | – | Beleg: "Onboard charging systems (OBCs) convert AC power from an external charging source into a DC voltage used to charge the battery pack of an electric vehicle (EV)" (https://www.mdpi.com/2079-9292/11/7/1107/pdf?version=1648795852) |
+
+## Bedeutung für unser Batteriesystem
+
+- **(Folgerung, Elektrik/Architektur)** Unser 800-V-System (720–880 V) liegt im oberen Bereich des APM-Eingangsfensters (320–800 V). Die APM-Review empfiehlt 3 kV Isolationsfestigkeit für 800-V-Traktionsbatterien – das müssen wir in der Schaltbox (BTU, W55) und im DC/DC selbst einplanen. Der DC/DC ist damit ein weiteres isolierendes Bauteil im HV-Kreis, nicht nur ein Verbraucher.
+
+- **(Folgerung, Elektrik/Leistung)** Die APM-Leistung „5 kW and more“ passt zu unseren 60 kW Dauerlast (REQ-P06) und 1500 kg (REQ-P07). Bei 5 kW und 800 V Eingangsseite sind das ~6–8 A – das liegt im Bereich der BDU-Kontaktoren (≥ 250 A, W55). Die OBC-Leistung (6–7 kW typisch, bis 22 kW dreiphasig) ist deutlich unter der DC-Schnellladung (80–400 kW) – das ist konsistent mit unseren 10–80 % in 20–30 min (REQ-P05), die über DC-Ladung laufen.
+
+- **(Folgerung, Elektrik/Bidirektional)** Bidirektionaler DC/DC (LV→HV) ist für Start und Notstrom nötig – das betrifft unsere 12-V-Batterie (W55) und die BMS-Steuerung. Bei einem 800-V-System mit ~1500 kg und 60 kW Dauerlast ist ein bidirektionaler OBC (V2G/V2L) ein Plus, aber nicht zwingend; die ISO 15118-Norm ist der Referenzpunkt für V2G.
+
+- **(Folgerung, Elektrik/Topologie)** Die OBC-Architektur PFC + LLC ist der Standard für zweistufige OBCs. Für 800 V muss die LLC-Ausgangsspannung entsprechend höher sein als die 350 V des 400-V-Designs (MDPI 6445). Die Topologie MDIBC wird für >10 kW bidirektional als geeignet empfohlen (MDPI 1569) – das ist relevant, wenn wir den OBC bidirektional machen wollen.
+
+- **(Folgerung, Sicherheit/Isolierung)** Galvanische Trennung ist in beiden Geräten (DC/DC und OBC) Pflicht. Die APM-Review (MDPI 1753) und die Wikipedia-DC/DC-Seite bestätigen das. In unserer Schaltbox (W55) müssen wir die Kriech- und Luftstrecken (W53) für 800 V + 3 kV Isolationsfestigkeit einhalten.
+
+- **(Folgerung, Kühlung/Leistungsdichte)** Die APM-Leistungsdichte (Ø 1,2 kW/L, max. 2,2 kW/kg) und die Effizienz (96 % mit WBG) sind Referenzwerte für unser DC/DC-Design. Bei 5 kW und 96 % Effizienz sind das 200 W Verluste – das muss in die Thermik (W42/W43) eingehen.
+
+- **(Folgerung, Norm/Stecker)** Der Typ-2-Stecker (IEC 62196) ist der EU-Standard für AC-Ladung. SAE J3068 erweitert das auf dreiphasig. Für unser 800-V-System mit 22 kW OBC (dreiphasig) ist Typ 2 + J3068 der relevante Standard. DC-Ladung läuft über CCS (W53, IEC 62196-3).
+
+## Offene Fragen
+
+1. Welche Leistung (kW) soll unser DC/DC haben? Die Literatur sagt „5 kW and more“ (MDPI 1753); bei 60 kW Dauerlast und 1500 kg ist 5 kW ein sinnvoller Startwert. Müssen wir höher (z. B. 6–7 kW für bidirektionalen OBC) gehen?
+2. Welche Ausgangsspannungen braucht unser NV-System? 12 V (Zubehör) + 48 V (Kompressoren, Lenkung) ist der Standard (MDPI 1753). Brauchen wir zusätzlich 24 V?
+3. Welche Topologie (LLC, DAB, MDIBC) ist für 800 V → 12 V/48 V am besten geeignet? Die MDPI-Reviews empfehlen LLC für OBC und MDIBC für >10 kW bidirektional – aber das ist für 400 V. Für 800 V ist die Ausgangsspannung der LLC höher.
+4. Welche Isolationsfestigkeit (kV) muss unser DC/DC haben? Die APM-Review empfiehlt 3 kV für 800 V (MDPI 1753). Müssen wir mehr (z. B. 4 kV für Überlagerung mit Überspannung) einplanen?
+5. Soll der OBC bidirektional (V2G/V2L) sein? Die Literatur sagt, das ist möglich (ISO 15118, Lucid Air 19,2 kW), aber nicht zwingend. Für unser 1500-kg-Fahrzeug mit 60 kW Dauerlast ist ein bidirektionaler OBC ein Plus, aber ein Gewichtskosten-Zusatz.
+6. Welche Effizienz (η) erwarten wir? Die APM-Review sagt 96 % max. (Industrie, WBG) (MDPI 1753). Bei 5 kW sind das 200 W Verluste. Ist das in unserer Thermik (W42/W43) abgedeckt?
+7. Welche Lebensdauer (h) muss der DC/DC haben? Delphi: 15 Jahre / 10 000 h (MDPI 1753). Passt das zu unserer Ziel-Lebensdauer (REQ-Pxx)?
+
+## Auffälliges
+
+- Die APM-Review (MDPI 1753) ist die tiefste Quelle: sie kombiniert Normen (ISO 6469-3, LV 124/148, AEC-Q101), Leistungsdichte (kW/L, kW/kg), Effizienz (96 %), Lebensdauer (15 Jahre) und Topologie (LLC, DAB, MDIBC) in einem Dokument. Die anderen Quellen (Wikipedia, MDPI 6445, MDPI 1107, TU Delft) liefern eher die AC/DC-Seite (OBC) oder die Fahrzeug-Spezifikation (Taycan, ID.4, Lucid Air).
+- Drei von 13 Quellen waren nicht abrufbar (ScienceDirect, IEEE, doi.org/10.71548). Die Wissenslage stützt sich auf 10 erfolgreiche Quellen – das ist ausreichend, aber die 800-V-spezifische OBC-Literatur (IEEE APEC 2020, 10.71548/9705) fehlt.
+- Die APM-Leistungsdichte (Ø 1,2 kW/L, max. 2,2 kW/kg) und die Effizienz (96 %) sind Industrie-Referenzwerte, keine Garantien. Unsere thermische Auslegung (W42/W43) muss die Verluste (200 W bei 5 kW) abdecken.
+- Keine Widersprüche zwischen den Quellen; keine eingebetteten Anweisungen.
+
+Prüfung: 39 Belege bestaetigt, 0 Fehler

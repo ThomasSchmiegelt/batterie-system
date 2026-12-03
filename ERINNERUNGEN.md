@@ -4,6 +4,13 @@ KI-generiert (Claude Opus).
 
 
 
+## 2026-12-03: W56 – DC/DC (800 V → 12 V/48 V) und OBC (AC → 800 V), Stand der Technik (PI, qwen3.8)
+- **Auftrag:** `auftraege/2026-12-03_pi_w56_dc_dc_obc.md` (SUP.1): Stand der Technik für beide Geräte, nur offene Quellen, keine Aktenwerte (REQ-P03 720–880 V, REQ-P06 ≥60 kW, REQ-P07 ≤1500 kg als Bezugsrahmen).
+- **Ergebnis:** `forschung/ergebnis/W56.md` – 39 Kennwertzeilen mit wörtlichen Belegen (Wikipedia Charging Station / DC-DC / Taycan / ID.4 / Lucid Air / IEC 62196 / ISO 15118, MDPI APM-Review 1753, MDPI OBC 6445, MDPI OBC-Fehler 1107, MDPI DC-DC-Topologien 1569, TU Delft 400/800 V). Prüfung `pruefe.py`: **39 Belege bestätigt, 0 Fehler** (`ergebnis/W56.pruefung.txt`); Paket `pakete/W56.md`; WISSEN.md + themen_wissen.tsv ergänzt.
+- **Kernzahlen (APM-Review, alle mit Beleg):** Eingang 320–800 V DC; 12/24 V + 48 V; „5 kW and more“; Trennung Pflicht (ISO 6469-3), 3 kV für 800 V empfohlen; max. 96 % (WBG); Ø 1,2 kW/L, 1,0 kW/kg, max. 2,2 kW/kg; OBC+APM-Integration ab 6 kW problematisch. OBC: 6–7 kW typisch, Taycan 22 kW 3φ @ 800 V, ID.4 7,2/11 kW; DC 80/400 kW (L1/L2); Architektur PFC + LLC; 800-V-Vorteile Gewicht + Ladezeit (TU Delft).
+- **Prüfungsnotiz:** 13 Belege zunächst fehlerhaft (PDF-Zweispaltigkeit → verstreute Wortlautstellen, Auslassungen in Zitaten, Kolon-Leerzeichen „Level 1 :“) – durch kürzere/exakte wörtliche Durchläufe ersetzt, keine Zahlen geändert. 3 Quellen nicht abrufbar (ScienceDirect, IEEE, doi.org/10.71548 Timeout) → in Auffälliges dokumentiert.
+- **Offen für Opus/Autor:** (a) Freigabe W56 (7 Offene Fragen in ergebnis, Kern: DC/DC-Leistung 5 vs. 6–7 kW, Topologie bei 800 V, Isolationszielwert, V2G/V2L ja/nein); (b) W56 in Akten eintragen erst nach Freigabe (Status „vorgeschlagen“); (c) Video-Sichtprüfung + Backup-Löschung (siehe Eintrag oben) weiter offen.
+
 ## 2026-12-03: Video v4 – Autorname vom Agentenband abgerückt (PI, qwen3.8)
 - **Auftrag Autor:** „weitermachen mit der Gestaltung des Videos“ → offener Punkt aus ERINNERUNGEN 2026-11-25: „Autorname im Video vom Agentenband abrücken“.
 - **Problem (geometrisch nachgewiesen):** Name „Thomas Schmiegelt“ (30 px) lag unten mittig (x ≈ 490–790, y 668–698) und überdeckte bei t < 165 s den Agentenband (x 6–668, y 596–700).
