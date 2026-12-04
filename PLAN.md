@@ -69,5 +69,6 @@ Projektplan mit kritischem Pfad: `pm/plan/plan_batterie.py` → `plan_batterie.j
   - Animierte Stromlinien mit FluidX3D wären ein Kandidat für das Video.
 - **VER-015 S12g** (Autor „ja“): Zweig 1/3 als Kabel statt Laschen (V-011), HV_ein durch Wanddurchführungen (V-012). Start nach VER-013, Auftrag `auftraege/2026-12-02_sonnet_s12g_laschen_durchfuehrung.md`.
 - **VER-017 S13** (Autor 2026-12-04): OBC/DC/DC neben die Schaltbox (V-013), HV40 verschieben (V-014), Modelle und Schaltpläne zum Ansehen (V-015). Auftrag `auftraege/2026-12-04_sonnet_s13_wandler_hv40.md`.
+- **VER-018 S14** (Autor 2026-12-04): Sicherung je Gerät (V-018), Schaltbox + OBC + DC/DC unter einer Haube, kompakt, Leitungen modelliert (V-019). Auftrag `auftraege/2026-12-04_sonnet_s14_haube_kabel.md`.
 - **VER-014 Monte-Carlo-Toleranz der Luftstrecken** (Autor „ja mach“): nach dem Vergleich auf dem Gewinner-Stand. Streuwerte liegen dem Autor zur Freigabe vor (`pm/verlegung/toleranz/ERWARTUNG.md`). Danach Versuchsplanung (DoE) über die Verfahrensparameter.
 - **Danach:** Video fortsetzen (Auftrag `auftraege/2026-12-02_sonnet_video_kicad_routings.md` mit Nachtrag).
