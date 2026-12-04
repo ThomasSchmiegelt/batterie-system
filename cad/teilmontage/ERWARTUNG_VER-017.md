@@ -35,3 +35,12 @@ KI-generiert (Claude Opus 5.5, 2026-12-04). Ebenen **MEE.4** (Einbau), **HWE.1/H
 
 ## Neu verifizieren
 Bei Typwahl (Datenblattmaße ersetzen die Annahme), bei einer Änderung an der Schaltbox-Anordnung, an BT-430 oder am Kühlkreis.
+
+## Nachtrag S13b (V-016, Autor 2026-12-04)
+- **Einbauort neu:** DC/DC in Bereich 1 (x 1631–1989, y 946–1393), OBC in Bereich 2 (x 1611–2011, y 72–510), im Pack neben der Schaltbox. Befestigung per Konsole auf dem Packrahmen bzw. Boden mit M6 (Annahme Opus, Akte).
+- **Erwartung:**
+  - Beide Grundflächen passen (240 × 180 bzw. 300 × 200 mm). Die Höhe muss unter dem Packdeckel liegen, Luft ≥ 5 mm.
+  - HV_Plus und HV_Minus (BT-430) müssen um die Geräte herumgeführt werden: OMPL mit allen Hülsenpaarungen, Radiusstufen wie die Zweige.
+  - Paare ≤ 12 und P1i ≤ 2 wie in S13. Keine Treffer an den Geräten.
+  - B-BAT-068 entfällt.
+- **FAIL bzw. Abbruch:** Ein Gerät passt in der Höhe nicht unter den Deckel, oder BT-430 findet keinen Weg. Dann Ort und Regel melden, nicht verschieben.
