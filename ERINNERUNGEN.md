@@ -2,6 +2,19 @@
 
 KI-generiert (Claude Opus).
 
+
+## 2026-12-04 abends: PAUSE (Autor schaltet ab) – Opus
+- **Stand:**
+  - BT-710 S13b gebaut und geprüft: OBC/DC/DC auf dem Batteriedeckel, Befestigung offen, abgelöst durch den Grundrahmen in S14.
+  - Viewer mit Bauteilbaum fertig (sketch-to-prompt 822384d), Gesamtbatterie als Baum `batterie_gesamt_S13b`, LinkedIn-Bilder in `praesentation/linkedin/2026-12_batterie_baum/` (stufe_2 verdeckt die Zellen, neu rendern).
+- **S14 (VER-018) halb fertig**, Commit d11b0fe:
+  - Regelkatalog, Akten ENT-236..253, Machbarkeit V1 (Haube x 827..2033, y 452..973)
+  - Weiter mit: Abschnitt „Weiter mit“ in `auftraege/2026-12-04_sonnet_s14_haube_kabel.fortschritt.md`
+- **Offene Befunde an Opus vor dem Weiterbau:**
+  - (1) Die zweite Sicherung passt nicht regelkonform in die Schaltbox. Vorschlag: Sicherungen in die Haube neben die Box verlegen, Rückfrage beim Autor.
+  - (2) Die Erwartung „Haube < Summe der Einzelflächen“ ist nicht erfüllbar. Opus korrigiert sie auf „< gemeinsame Hülle S13b (686790 mm²)“.
+- **Weiter:** `bash rechnen/start.sh` (Warteschlange) und den Sonnet-Agenten mit dem S14-Auftrag fortsetzen. Viewer: Dienst skizze-bt710 aus `/mnt/chaostotal/KI_Werkstatt/cae_projekte/hermes/sketch-to-prompt` neu starten (`systemd-run --user --unit=skizze-bt710 --working-directory=<pfad> python3 -m sketch_to_prompt.server pm/vorentwurf/BT-710 --out pm/vorentwurf/BT-710/skizzen` mit absoluten Pfaden).
+
 ## 2026-12-04: VER-017 S13b (Sonnet): Geräte in Bereich 1/2 auf dem Deckel
 - **Erledigt:** Profil S13b (`G5_S13B`), Lage `A_s13b_lage`, Trasse allgemein, ohne Dopplerblech 12 Paare/P1i 2 (gleich S13), BT-430 braucht keine Neuführung (Abstand ≥ 12,57 mm). STL `pm/vorentwurf/BT-710/schaltbox_S13b/` mit `0_batterie.stl`, Antwortbild in der Skizze 19-55-50.
 - **Wichtig:** Dopplerblech unter dem Deckel kollidiert mit der oberen Kühlplatte (B-BAT-070), B-BAT-068 bleibt offen. ENT-235 steht auf „entschieden (Autor …, freigegeben)“.
