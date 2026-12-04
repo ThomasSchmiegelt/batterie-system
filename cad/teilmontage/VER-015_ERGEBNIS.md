@@ -110,3 +110,14 @@ Entscheidung Opus: Schalter `OMPL_ALLE_PAARE=1` (alle zulässigen Hülsenpaarung
 - Fehlerliste neu geschrieben (`pm/regeln/BT-710_fehler.json`, 93 Einträge; offen 29).
 - **Urteil Lauf 3b nach VER-015: FAIL.** Zweig 1+3 geroutet: ja. Schiene <= 237: ja. P1i <= 3 ohne HV_ein: Treffer HV_ein 0, aber Gesamtzahl 4 (Rest HV250/Z5/Z6, nicht Z1-4). Alle Paare <= 18: NEIN (20, Verbesserung von 25 auf 20; die Restpaare liegen überwiegend bei Zweig 5/6 und HV250-Schläuchen, nicht bei Z1-4). Kein Zweig verloren, keine Zunahme gegenüber S12g2.
 - Offene Fragen an Opus: (a) Zählung ohne die Zweige 5/6 (OFFEN, beim Autor)? Ohne sie wären Z1-4 praktisch kollisionsfrei (3 Paare). (b) HV250-Schläuche (Hauptschütz plus/minus) als eigene Prüfung.
+
+## Bewertung Opus Lauf 3b (2026-12-04)
+- **Prüfung an Rohdaten:** auswahl.md (3×D, Zufallsstartwert 101, 92,3 mm, 127°, Abstand 94,9/41,0/12,4 mm), vergleich_s12g.txt (S12g3: 20 Paare, P1i 4 mit 3074,9 mm³) und p1i_LFP.json (4 Einträge) gelesen. Das stimmt. Im Antwortbild 14-07-59 ist die Schleife weg.
+- **Urteil VER-015: FAIL** nach Wortlaut (Paare 20 > 18, P1i 4 > 3). Was übrig bleibt, gehört aber nicht mehr zu V-011/V-012:
+  - P1i HV40/Z5 und Kabelschuh Z6 → Lagefrage HV40 beim Autor
+  - HV250-Schläuche → eigener Befund
+  - Für Zweig 1 bis 4 bleiben 3 Paare.
+- **V-011 und V-012 sind umgesetzt.** Schleife, Laschen und der HV_ein über dem Rand sind beseitigt.
+- **Benannte C-Fehler:** Z3 R 18 mm = 3×D und Z4 R 33,4 mm (Soll jeweils 40 mm). Das Soll bleibt.
+- **Werkzeugbefund:** Die erste erfolgreiche Hülsenpaarung zu nehmen, war der Grund für die Schleifen. Künftig für alle Zweige `OMPL_ALLE_PAARE=1` verwenden (Verfahrensannahme Opus).
+- **Stand für den Autor:** S12g3 ist der neue Referenzstand BT-710.
