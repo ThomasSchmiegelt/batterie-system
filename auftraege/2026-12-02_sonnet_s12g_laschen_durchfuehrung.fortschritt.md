@@ -14,3 +14,4 @@ KI-generiert (Claude Sonnet 5.5, 2026-12-02), Entwurf.
 | 15:45 | Zwischenstand committet (kein Push), Rückgabe an Opus | erledigt |
 | 15:55 | Lauf 2 (S12g2): Auswahl Regel 2, P1i-Ausnahme Pad aussen, Bau 86 s, Vergleich, Bild gesehen; FAIL (Paare 25, P1i 4, Z3 Drehung nicht erfuellbar) | erledigt |
 | 15:52 | Lauf 3 (nur Z3): 30 Planerlaeufe Stufen 5/4/3, Huelse frei, Auswahl: keine Loesung <= 270 Grad (426-677); kein Bau; Befund Paarung +x/+z immer gleich | erledigt, FAIL |
+| 17:35 | Lauf 3b: OMPL_ALLE_PAARE, 30 Laeufe, Z3 92,3 mm 127 Grad (3xD), Bau S12g3, Vergleich, Bild gesehen, Fehlerliste; Paare 20 (FAIL) | erledigt |

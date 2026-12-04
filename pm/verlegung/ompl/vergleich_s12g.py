@@ -3,7 +3,7 @@
 Aufruf: .venv/bin/python vergleich_s12g.py > vergleich_s12g.txt"""
 import json
 B = "/home/cae/hermes/batterie/cad/teilmontage/"
-orte = dict(S12e=("ausgabe_s12e", "ausgabe_s12e_plan/wege_ompl.json"), S12g=("ausgabe_s12g", "ausgabe_s12g_plan/wege_ompl.json"), S12g2=("ausgabe_s12g2", "ausgabe_s12g2_plan/wege_ompl.json"))
+orte = dict(S12e=("ausgabe_s12e", "ausgabe_s12e_plan/wege_ompl.json"), S12g=("ausgabe_s12g", "ausgabe_s12g_plan/wege_ompl.json"), S12g2=("ausgabe_s12g2", "ausgabe_s12g2_plan/wege_ompl.json"), S12g3=("ausgabe_s12g3", "ausgabe_s12g3_plan/wege_ompl.json"))
 KAB = ("HV_Zweig_", "Kabelschuh_HV_Zweig_", "Schrumpfschlauch_HV_Zweig_", "Lasche_Zweig_")
 for v, (o, wf) in orte.items():
     e = json.load(open(f"{B}{o}/ergebnis_LFP.json")); kol = e["kollisionen"]; p1i = json.load(open(f"{B}{o}/p1i_LFP.json"))["p1i"]

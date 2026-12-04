@@ -1537,25 +1537,11 @@
    "grund": "Durchdringung 21.3 mm³ (neu in S12g)",
    "schwere": "A",
    "vorschlag": "Weg/Lage prüfen",
-   "quelle": "/home/cae/hermes/batterie/cad/teilmontage/ausgabe_s12g/ergebnis_LFP.json",
+   "quelle": "/home/cae/hermes/batterie/cad/teilmontage/ausgabe_s12g3/ergebnis_LFP.json",
    "status": "neu S12g"
   },
   {
    "id": "F-S12g-K02",
-   "tor": "P1",
-   "ort_mm": null,
-   "teile": [
-    "Schaltbox_Wanne",
-    "Schrumpfschlauch_HV_Zweig_3_Vorladewiderstand_b__Abgriff_plus_A_Vorladewiderstand"
-   ],
-   "grund": "Durchdringung -1 mm³ (neu in S12g)",
-   "schwere": "A",
-   "vorschlag": "Weg/Lage prüfen",
-   "quelle": "/home/cae/hermes/batterie/cad/teilmontage/ausgabe_s12g/ergebnis_LFP.json",
-   "status": "neu S12g"
-  },
-  {
-   "id": "F-S12g-K03",
    "tor": "P1",
    "ort_mm": null,
    "teile": [
@@ -1565,25 +1551,11 @@
    "grund": "Durchdringung 36.3 mm³ (neu in S12g)",
    "schwere": "A",
    "vorschlag": "Weg/Lage prüfen",
-   "quelle": "/home/cae/hermes/batterie/cad/teilmontage/ausgabe_s12g/ergebnis_LFP.json",
+   "quelle": "/home/cae/hermes/batterie/cad/teilmontage/ausgabe_s12g3/ergebnis_LFP.json",
    "status": "neu S12g"
   },
   {
-   "id": "F-S12g-K04",
-   "tor": "P1",
-   "ort_mm": null,
-   "teile": [
-    "HV_Zweig_3_Vorladewiderstand_b__Abgriff_plus",
-    "Schrumpfschlauch_HV_Zweig_3_Vorladewiderstand_b__Abgriff_plus_A_Vorladewiderstand"
-   ],
-   "grund": "Durchdringung -1 mm³ (neu in S12g)",
-   "schwere": "A",
-   "vorschlag": "Weg/Lage prüfen",
-   "quelle": "/home/cae/hermes/batterie/cad/teilmontage/ausgabe_s12g/ergebnis_LFP.json",
-   "status": "neu S12g"
-  },
-  {
-   "id": "F-S12g-K05",
+   "id": "F-S12g-K03",
    "tor": "P1",
    "ort_mm": null,
    "teile": [
@@ -1593,11 +1565,11 @@
    "grund": "Durchdringung 161.7 mm³ (neu in S12g)",
    "schwere": "A",
    "vorschlag": "Weg/Lage prüfen",
-   "quelle": "/home/cae/hermes/batterie/cad/teilmontage/ausgabe_s12g/ergebnis_LFP.json",
+   "quelle": "/home/cae/hermes/batterie/cad/teilmontage/ausgabe_s12g3/ergebnis_LFP.json",
    "status": "neu S12g"
   },
   {
-   "id": "F-S12g-K06",
+   "id": "F-S12g-K04",
    "tor": "P1",
    "ort_mm": null,
    "teile": [
@@ -1607,11 +1579,11 @@
    "grund": "Durchdringung 206.7 mm³ (neu in S12g)",
    "schwere": "A",
    "vorschlag": "Weg/Lage prüfen",
-   "quelle": "/home/cae/hermes/batterie/cad/teilmontage/ausgabe_s12g/ergebnis_LFP.json",
+   "quelle": "/home/cae/hermes/batterie/cad/teilmontage/ausgabe_s12g3/ergebnis_LFP.json",
    "status": "neu S12g"
   },
   {
-   "id": "F-S12g-K07",
+   "id": "F-S12g-K05",
    "tor": "P1",
    "ort_mm": null,
    "teile": [
@@ -1621,11 +1593,11 @@
    "grund": "Durchdringung 3.6 mm³ (neu in S12g)",
    "schwere": "A",
    "vorschlag": "Weg/Lage prüfen",
-   "quelle": "/home/cae/hermes/batterie/cad/teilmontage/ausgabe_s12g/ergebnis_LFP.json",
+   "quelle": "/home/cae/hermes/batterie/cad/teilmontage/ausgabe_s12g3/ergebnis_LFP.json",
    "status": "neu S12g"
   },
   {
-   "id": "F-S12g-K08",
+   "id": "F-S12g-K06",
    "tor": "P1",
    "ort_mm": null,
    "teile": [
@@ -1635,11 +1607,11 @@
    "grund": "Durchdringung 434.0 mm³ (neu in S12g)",
    "schwere": "A",
    "vorschlag": "Weg/Lage prüfen",
-   "quelle": "/home/cae/hermes/batterie/cad/teilmontage/ausgabe_s12g/ergebnis_LFP.json",
+   "quelle": "/home/cae/hermes/batterie/cad/teilmontage/ausgabe_s12g3/ergebnis_LFP.json",
    "status": "neu S12g"
   },
   {
-   "id": "F-S12g-K09",
+   "id": "F-S12g-K07",
    "tor": "P1",
    "ort_mm": null,
    "teile": [
@@ -1649,39 +1621,11 @@
    "grund": "Durchdringung 20.4 mm³ (neu in S12g)",
    "schwere": "A",
    "vorschlag": "Weg/Lage prüfen",
-   "quelle": "/home/cae/hermes/batterie/cad/teilmontage/ausgabe_s12g/ergebnis_LFP.json",
+   "quelle": "/home/cae/hermes/batterie/cad/teilmontage/ausgabe_s12g3/ergebnis_LFP.json",
    "status": "neu S12g"
   },
   {
-   "id": "F-S12g-K10",
-   "tor": "P1",
-   "ort_mm": null,
-   "teile": [
-    "Kabelschuh_HV_Zweig_2_Vorladeschuetz_b__Vorladewiderstand_a_B_Vorladewiderstand",
-    "Schrumpfschlauch_HV_Zweig_3_Vorladewiderstand_b__Abgriff_plus_A_Vorladewiderstand"
-   ],
-   "grund": "Durchdringung -1 mm³ (neu in S12g)",
-   "schwere": "A",
-   "vorschlag": "Weg/Lage prüfen",
-   "quelle": "/home/cae/hermes/batterie/cad/teilmontage/ausgabe_s12g/ergebnis_LFP.json",
-   "status": "neu S12g"
-  },
-  {
-   "id": "F-S12g-K11",
-   "tor": "P1",
-   "ort_mm": null,
-   "teile": [
-    "Kabelschuh_HV_Zweig_3_Vorladewiderstand_b__Abgriff_plus_A_Vorladewiderstand",
-    "Schrumpfschlauch_HV_Zweig_3_Vorladewiderstand_b__Abgriff_plus_A_Vorladewiderstand"
-   ],
-   "grund": "Durchdringung -1 mm³ (neu in S12g)",
-   "schwere": "A",
-   "vorschlag": "Weg/Lage prüfen",
-   "quelle": "/home/cae/hermes/batterie/cad/teilmontage/ausgabe_s12g/ergebnis_LFP.json",
-   "status": "neu S12g"
-  },
-  {
-   "id": "F-S12g-K12",
+   "id": "F-S12g-K08",
    "tor": "P1",
    "ort_mm": null,
    "teile": [
@@ -1691,7 +1635,7 @@
    "grund": "Durchdringung 5.5 mm³ (neu in S12g)",
    "schwere": "A",
    "vorschlag": "Weg/Lage prüfen",
-   "quelle": "/home/cae/hermes/batterie/cad/teilmontage/ausgabe_s12g/ergebnis_LFP.json",
+   "quelle": "/home/cae/hermes/batterie/cad/teilmontage/ausgabe_s12g3/ergebnis_LFP.json",
    "status": "neu S12g"
   },
   {
@@ -1704,7 +1648,7 @@
    "grund": " (R_min 33.4 mm, soll 40.0 mm)",
    "schwere": "C",
    "vorschlag": "Radius/gerades Stück ist weich (V-005), Zielwert 5 x D bleibt",
-   "quelle": "/home/cae/hermes/batterie/cad/teilmontage/ausgabe_s12g/p6_p7_LFP.json",
+   "quelle": "/home/cae/hermes/batterie/cad/teilmontage/ausgabe_s12g3/p6_p7_LFP.json",
    "status": "neu S12g"
   },
   {
@@ -1721,28 +1665,11 @@
    "grund": "2064.4 mm³ außerhalb des Innenquaders der Wanne; Ursache (Deutung Sonnet): Kabel verläuft außerhalb des Innenraums",
    "schwere": "A",
    "vorschlag": "Opus/Autor: Ausnahme Stecker-Raum klären bzw. Teil in die Wanne legen",
-   "quelle": "/home/cae/hermes/batterie/cad/teilmontage/ausgabe_s12g/p1i_LFP.json",
+   "quelle": "/home/cae/hermes/batterie/cad/teilmontage/ausgabe_s12g3/p1i_LFP.json",
    "status": "neu S12g"
   },
   {
    "id": "F-S12g-I02",
-   "tor": "P1i",
-   "ort_mm": [
-    1850.0,
-    518.6,
-    199.2
-   ],
-   "teile": [
-    "Schiene_HV_ein_plus__Pyrosicherung.a"
-   ],
-   "grund": "5486.6 mm³ außerhalb des Innenquaders der Wanne; Ursache (Deutung Sonnet): Anschlusspad der HV_ein-Schiene liegt in S12g bewusst außerhalb der Wanne (V-012, Kabelschuh außen); nur der Teil innerhalb des Rahmens der Wanddurchführung ist von P1i ausgenommen, Regelfrage an Opus (Anschlussfahne außen)",
-   "schwere": "A",
-   "vorschlag": "Opus/Autor: Ausnahme Stecker-Raum klären bzw. Teil in die Wanne legen",
-   "quelle": "/home/cae/hermes/batterie/cad/teilmontage/ausgabe_s12g/p1i_LFP.json",
-   "status": "neu S12g"
-  },
-  {
-   "id": "F-S12g-I03",
    "tor": "P1i",
    "ort_mm": [
     1560.9,
@@ -1755,28 +1682,11 @@
    "grund": "478.8 mm³ außerhalb des Innenquaders der Wanne; Ursache (Deutung Sonnet): Schiene läuft durch die Wand zum HV250-Stecker vor der Wanne (V-003); der Raum zwischen Durchführung und Stecker ist nicht als Ausnahme definiert, Frage an Opus",
    "schwere": "A",
    "vorschlag": "Opus/Autor: Ausnahme Stecker-Raum klären bzw. Teil in die Wanne legen",
-   "quelle": "/home/cae/hermes/batterie/cad/teilmontage/ausgabe_s12g/p1i_LFP.json",
+   "quelle": "/home/cae/hermes/batterie/cad/teilmontage/ausgabe_s12g3/p1i_LFP.json",
    "status": "neu S12g"
   },
   {
-   "id": "F-S12g-I04",
-   "tor": "P1i",
-   "ort_mm": [
-    1750.0,
-    910.2,
-    197.8
-   ],
-   "teile": [
-    "Schiene_HV_ein_minus__Shunt.a"
-   ],
-   "grund": "5861.6 mm³ außerhalb des Innenquaders der Wanne; Ursache (Deutung Sonnet): Anschlusspad der HV_ein-Schiene liegt in S12g bewusst außerhalb der Wanne (V-012, Kabelschuh außen); nur der Teil innerhalb des Rahmens der Wanddurchführung ist von P1i ausgenommen, Regelfrage an Opus (Anschlussfahne außen)",
-   "schwere": "A",
-   "vorschlag": "Opus/Autor: Ausnahme Stecker-Raum klären bzw. Teil in die Wanne legen",
-   "quelle": "/home/cae/hermes/batterie/cad/teilmontage/ausgabe_s12g/p1i_LFP.json",
-   "status": "neu S12g"
-  },
-  {
-   "id": "F-S12g-I05",
+   "id": "F-S12g-I03",
    "tor": "P1i",
    "ort_mm": [
     1560.8,
@@ -1789,11 +1699,11 @@
    "grund": "504.9 mm³ außerhalb des Innenquaders der Wanne; Ursache (Deutung Sonnet): Schiene läuft durch die Wand zum HV250-Stecker vor der Wanne (V-003); der Raum zwischen Durchführung und Stecker ist nicht als Ausnahme definiert, Frage an Opus",
    "schwere": "A",
    "vorschlag": "Opus/Autor: Ausnahme Stecker-Raum klären bzw. Teil in die Wanne legen",
-   "quelle": "/home/cae/hermes/batterie/cad/teilmontage/ausgabe_s12g/p1i_LFP.json",
+   "quelle": "/home/cae/hermes/batterie/cad/teilmontage/ausgabe_s12g3/p1i_LFP.json",
    "status": "neu S12g"
   },
   {
-   "id": "F-S12g-I06",
+   "id": "F-S12g-I04",
    "tor": "P1i",
    "ort_mm": [
     1571.0,
@@ -1806,7 +1716,7 @@
    "grund": "26.8 mm³ außerhalb des Innenquaders der Wanne; Ursache (Deutung Sonnet): Anschlusslage: Kabelschuh am HV40-Stecker sitzt an der Wand",
    "schwere": "A",
    "vorschlag": "Opus/Autor: Ausnahme Stecker-Raum klären bzw. Teil in die Wanne legen",
-   "quelle": "/home/cae/hermes/batterie/cad/teilmontage/ausgabe_s12g/p1i_LFP.json",
+   "quelle": "/home/cae/hermes/batterie/cad/teilmontage/ausgabe_s12g3/p1i_LFP.json",
    "status": "neu S12g"
   }
  ],
