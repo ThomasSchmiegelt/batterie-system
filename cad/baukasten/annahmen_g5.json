@@ -1023,5 +1023,142 @@
   "einheit": "-",
   "herkunft": "VORGABE V-014, Akte ENT-235 (BT-730 hv40_versatz_y_mm 130,6): Kopie der anordnung.json (Stand S10) mit Steckerreihenfolge HV250, HV40, NV und start_y_mm 101,0 (HV250 und Box bleiben, HV40 +130 mm in y, NV +50 mm). Gilt nur im Profil S13 (G5_ANORDNUNG_S13=1); A_g7_anordnung_datei bleibt.",
   "status": "vorgeschlagen (Sonnet, VER-017)"
+ },
+ "A_s13b_bereiche_mm": {
+  "wert": {
+   "BT-790": [
+    1631,
+    946,
+    1989,
+    1393
+   ],
+   "BT-791": [
+    1611,
+    72,
+    2011,
+    510
+   ]
+  },
+  "einheit": "mm",
+  "herkunft": "VORGABE V-016 (Skizze 2026-12-04_19-55-50), Zuordnung Opus: DC/DC Bereich 1 (x0,y0,x1,y1), OBC Bereich 2. Gerätekörper liegt ganz im Bereich.",
+  "status": "VORGABE Autor, Zuordnung Opus"
+ },
+ "A_s13b_lage": {
+  "wert": {
+   "BT-790": {
+    "x": 1790.0,
+    "y": 1050.0,
+    "dreh": 270.0
+   },
+   "BT-791": {
+    "x": 1616.0,
+    "y": 150.0,
+    "dreh": 270.0
+   }
+  },
+  "einheit": "mm / Grad",
+  "herkunft": "Annahme Sonnet VER-017 Nachtrag S13b (V-016 mit Korrektur des Autors 2026-12-04: Geräte AUF dem Deckel in den Bereichen 1 und 2; Opus prüft): Minimalecke x, y des Hüllquaders und Drehung. Wahl: Geräte stehen neben der erhöhten Pack-Leitung BT-430 (HV_Minus x ≈ 1750, HV_Plus x ≈ 1850, Rohrmitte z ≈ 225) mit ≥ 10 mm Abstand (A_g6_schienen_luftstrecke_mm), Gerätekörper im Bereich; HV-Anschluss zeigt nach -x (zur Schaltbox-Seite). Drehung 270 Grad. Die Konsole des OBC ragt 10 mm über den Bereichsrand (x 1601 < 1611), weil der Bereich 224 mm frei bis zur Leitung hat, die Konsole 230 mm braucht.",
+  "status": "vorgeschlagen (Sonnet, VER-017 S13b)"
+ },
+ "A_s13b_anschluesse": {
+  "wert": {
+   "BT-790": [
+    [
+     "HV_IN",
+     "hv",
+     "-y",
+     25.0
+    ],
+    [
+     "NV_12V",
+     "nv",
+     "+y",
+     -70.0
+    ],
+    [
+     "NV_48V",
+     "nv",
+     "+y",
+     0.0
+    ],
+    [
+     "SIGNAL",
+     "sig",
+     "+y",
+     70.0
+    ],
+    [
+     "KUEHL_1",
+     "stutzen",
+     "+x",
+     -30.0
+    ],
+    [
+     "KUEHL_2",
+     "stutzen",
+     "+x",
+     30.0
+    ]
+   ],
+   "BT-791": [
+    [
+     "HV_IN",
+     "hv",
+     "-y",
+     0.0
+    ],
+    [
+     "AC_IN",
+     "ac",
+     "+y",
+     -100.0
+    ],
+    [
+     "SIGNAL",
+     "sig",
+     "+y",
+     -30.0
+    ],
+    [
+     "KUEHL_1",
+     "stutzen",
+     "+y",
+     70.0
+    ],
+    [
+     "KUEHL_2",
+     "stutzen",
+     "+y",
+     110.0
+    ]
+   ]
+  },
+  "einheit": "-",
+  "herkunft": "Annahme Sonnet VER-017 Nachtrag S13b (V-016 mit Korrektur des Autors 2026-12-04: Geräte AUF dem Deckel in den Bereichen 1 und 2; Opus prüft): gleiche Anschlussflächen wie A_s13_anschluesse; mit Drehung 270 Grad zeigt HV_IN nach -x (Westen), NV/SIGNAL/AC/Kühlung nach +x bzw. -y (Osten/Süden).",
+  "status": "vorgeschlagen (Sonnet, VER-017 S13b)"
+ },
+ "A_s13b_doppler_mm": {
+  "wert": [
+   3.0,
+   0.0
+  ],
+  "einheit": "mm",
+  "herkunft": "Annahme Opus (Korrektur Autor 2026-12-04, B-BAT-068): Dopplerblech Dicke 3 mm unter dem Deckel; zweiter Wert: Überstand des Blechs über die Konsolenfläche je Seite in mm (Annahme Sonnet: 0, Blech deckt die Konsolenfläche; Opus prüft).",
+  "status": "vorgeschlagen (Opus-Annahme, Sonnet Zahl 15)"
+ },
+ "A_s13b_einpressmutter_mm": {
+  "wert": [
+   10.0,
+   5.0
+  ],
+  "einheit": "mm",
+  "herkunft": "Annahme Sonnet VER-017 Nachtrag S13b (V-016 mit Korrektur des Autors 2026-12-04: Geräte AUF dem Deckel in den Bereichen 1 und 2; Opus prüft): Einpressmutter M6 (selbstklinchend) im Dopplerblech: Bunddurchmesser 10 mm, Höhe 5 mm unter dem Blech nach unten. Kein Datenblatt, Hüllmaß.",
+  "status": "vorgeschlagen (Sonnet, VER-017 S13b)"
+ },
+ "A_s13b_bt430_abstand_mm": {
+  "wert": 10.0,
+  "einheit": "mm",
+  "herkunft": "Annahme Sonnet VER-017 Nachtrag S13b (V-016 mit Korrektur des Autors 2026-12-04: Geräte AUF dem Deckel in den Bereichen 1 und 2; Opus prüft): Mindestabstand Konsole/Gerät zur Pack-Leitung BT-430 = A_g6_schienen_luftstrecke_mm (wie P2).",
+  "status": "vorgeschlagen (Sonnet, VER-017 S13b)"
  }
 }

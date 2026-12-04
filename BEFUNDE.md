@@ -534,3 +534,10 @@ Status: offen
 - **Befund 1:** Die Schienenzüge in `anordnung*.json` (Boxkoordinaten) enden an einer festen Stelle. Weicht der Pad-Punkt der Klemme um mehr als 0,05 mm ab (hier durch `start_y_mm` der Steckerreihe, 0,05 bis 0,7 mm), hängt `pfad()` in `cad/baukasten/teile/verbinder.py` ein Zwischenstück an, die Schiene wird 11 mm länger (1544 statt 1555 mm), die Wandöffnung wächst von 9,5 auf 50 mm und zwei Schienen durchdringen den HV250-Stecker (je 187,4 mm³). Es gibt keine Meldung dazu, nur Kollisionen. Lösung in VER-017: `start_y_mm` 101,0 (HV250 exakt wie S12g3).
 - **Befund 2:** `normteile.schrumpfschlauch` bricht bei neuen Wegen von Zweig 5/6 mit `OCCError TopoDS::Face` bei `removeSplitter()` ab (in jedem der vier Seeds). Die Änderung in `normteile.py` (try und Schnitt mit 0,01 mm Toleranz) hält den Bau am Laufen, ein ungültiger Schlauch bleibt (Zweig 5 Ende A).
 - **Vorschlag:** Prüftor für „Pad ≠ Polylinienende“ mit Meldung; Schlauchgenerator klären (Opus).
+
+## B-BAT-070 (2026-12-04, Sonnet, VER-017 S13b): Dopplerblech unter dem Deckel trifft die obere Kühlplatte
+Status: offen
+- **Anlass:** Korrektur des Autors zu S13b: Geräte auf dem Deckel, Befestigung per Dopplerblech 3 mm unter dem 2-mm-Deckel mit Einpressmuttern M6 (Annahme Opus, ENT-226/234, B-BAT-068).
+- **Befund:** Die obere Kühlplatte liegt bei z 109–115 mm direkt unter dem Deckel (Unterkante 115 mm). Dopplerblech, 8 Einpressmuttern und 8 verlängerte Schrauben treffen sie: 18 Kollisionspaare, Dopplerblech DC/DC 86469 mm³, OBC 120793 mm³ (Quelle `cad/teilmontage/ergebnis_s13b/vergleich_s13_s13b.json`). Ohne Dopplerblech hat S13b 12 Paare und keine Treffer an den Geräten. B-BAT-068 bleibt damit offen.
+- **Vorschlag:** Kühlplatte lokal mit Taschen versehen oder die Verstärkung auf die Deckeloberseite legen (OPT-019); Entscheidung Opus/Autor.
+

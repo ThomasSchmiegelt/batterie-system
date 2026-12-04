@@ -107,6 +107,33 @@ Den Kühlkreis (BT-660) gibt es in diesem Teilaufbau nur als Stutzen und Schlauc
 ## 9 Zuschreibung und Neu verifizieren
 Die Auswahl der Gerätemaße, Methodenwahl und Deutung gehören Opus (Annahmen in den Akten); Skripte, Rechnungen, Bilder und dieser Entwurf stammen von Sonnet. Neu verifizieren bei Typwahl (Datenblattmaße), bei Änderung der Schaltbox-Anordnung, an BT-430 oder am Kühlkreis (ERWARTUNG VER-017).
 
+## 10 S13b (V-016, Nachtrag der ERWARTUNG, mit Korrektur des Autors: Geräte AUF dem Deckel in den Bereichen 1 und 2)
+Frühere Fassung dieses Abschnitts (Geräte im Pack unter dem Deckel, Abbruch wegen 1 mm Luft) ist überholt: Der Autor hat korrigiert, die Geräte stehen auf dem Deckel. Die Machbarkeitszahlen zum Packinnenraum stehen weiter in `cad/teilmontage/ergebnis_s13/machbarkeit_s13b.json` (Bereiche liegen über Zellstapeln, freie Innenhöhe 104,0 mm), sie sind für S13b nicht mehr maßgebend.
+
+**Urteil S13b: PASS für Platz und BT-430, aber FAIL für die vom Autor/Opus vorgegebene Befestigung (Dopplerblech unter dem Deckel).** Ohne das Dopplerblech erfüllt S13b alle Punkte (12 Paare, P1i 2, keine Treffer an den Geräten); mit dem Dopplerblech kommen 18 Paare dazu, alle gegen die obere Kühlplatte.
+
+| Kriterium (ERWARTUNG Nachtrag S13b mit Korrektur) | Ergebnis | Fundstelle |
+|---|---|---|
+| Beide Grundflächen passen in die Bereiche | **ja**: DC/DC Körper x 1790–1970, y 1050–1290 (Bereich 1: x 1631–1989, y 946–1393), OBC Körper x 1616–1816, y 150–450 (Bereich 2: x 1611–2011, y 72–510), Drehung 270 Grad (HV-Anschluss nach −x). Überstände über den Bereich: OBC-Konsole 10 mm (x 1601), NV-Stecker des DC/DC 6 mm (x 1995 gegen 1989) | `cad/teilmontage/ergebnis_s13b/ohne_doppler_bbox_s13.json` (`teile.DCDC_Geraet`, `Konsole_OBC`, `Stecker_DCDC_NV_12V`) |
+| Höhe über Deckel gegen Bauraum | Geräteoberkante z = 220,0 mm (Deck 117 + Konsole 3 + Gerät 100). Packhöhe max. unverändert 244,8 mm, 24,8 mm Reserve. Parameter: `pm/startwerte.json` `fahrzeug_tabelle.H` = 0,13 m gilt für den Packkörper (Deckel Oberkante 117 mm); für die Aufbauten über dem Deckel gibt es keinen Parameter (Schaltbox bis 237 mm steht schon darüber). **Annahme (Sonnet, Opus prüft):** Obergrenze = bisherige Packhöhe 244,8 mm | `ergebnis_s13b/vergleich_s13_s13b.json` (`hoehe_max_mm`), `pm/startwerte.json` |
+| Was liegt heute in den Bereichen außer BT-430 | Auf dem Deckel nur HV_Minus (Bereich 1) bzw. HV_Plus (Bereich 2) mit Kabelschuh, Clip und die Deckelschrauben am Rand; unter dem Deckel die Zellstapel (Zellen 24 bzw. 27, `machbarkeit_s13b.json`) | `cad/teilmontage/ergebnis_s13/machbarkeit_s13b.json` |
+| BT-430 nur neu führen, wenn Kollision mit Konsole/Durchführung | **nicht nötig**: BT-430 liegt erhöht (Rohrmitte z ≈ 225, Unterkante ≈ 218 mm), die Geräte enden bei z 220 und stehen neben der Leitung; kleinster Abstand Gerät/Konsole/Stecker/Freigang zu BT-430 DC/DC 12,57 mm (Steckfreigang HV_IN zu Clip_Minus_01), OBC 16,46 mm (Steckfreigang AC_IN zu HV_Plus); Soll 10 mm (`A_s13b_bt430_abstand_mm`). Kein OMPL für BT-430 gerechnet | `ergebnis_s13b/platz_s13b.json` |
+| Paare ≤ 12, P1i ≤ 2, keine Treffer an den Geräten | **ohne Dopplerblech ja**: 12 Paare (9 > 0), P1i 2, 0 Paare an den Geräten (gleich S13). **Mit Dopplerblech nein**: 30 Paare (27 > 0), 18 Paare an den Geräten | `ergebnis_s13b/vergleich_s13_s13b.json` |
+| B-BAT-068 entfällt | **nein, noch offen**: die Verstärkung unter dem Deckel (Dopplerblech 3 mm, Einpressmuttern M6) passt nicht hin: unter dem Deckel (Unterkante z = 115 mm) liegt die obere Kühlplatte (z 109–115 mm). Dopplerblech, 8 Einpressmuttern und 8 Sechskantschrauben treffen sie (Dopplerblech DC/DC 86469 mm³, OBC 120793 mm³; Muttern 46–100 mm³; Schrauben 28–61 mm³) | `ergebnis_s13b/mit_doppler_pruefung_LFP.txt`, `vergleich_s13_s13b.json` (`paare_an_geraeten_liste`) |
+
+**Vergleich S13 gegen S13b** (`ergebnis_s13b/vergleich_s13_s13b.json`, gleiche Prüfungen): S13 12 Paare, P1i 2, P2 57 Verletzungen, Masse 644,378 kg; S13b ohne Doppler 12 / 2 / 57 / 645,759 kg; S13b mit Doppler 30 / 2 / 57 / 646,851 kg. Die HV-Trasse (Freiraum) läuft jetzt auf x ≈ 1414 mm am HV250 vorbei und in y bis zu den Geräten (OBC y ≈ 300, DC/DC y ≈ 1145), unter der erhöhten BT-430 hindurch (`bbox_s13.json`, `Freiraum_HV_Trasse_HV40_zu_OBC_DCDC`: x 1395–1725, y 281–1164, z 125,5–189).
+
+**Fehlerliste S13b (zusätzlich zu Abschnitt 5):**
+| Nr. | Fehler / Lücke | Vorschlag |
+|---|---|---|
+| S1 | Dopplerblech unter dem Deckel kollidiert mit der oberen Kühlplatte (Befund B-BAT-070). Auch jede Schraube durch den 2-mm-Deckel (Länge > 1,8 mm) trifft sie | Opus/Autor: Kühlplatte lokal ausschneiden (Taschen für Muttern) oder Verstärkung auf der Deckeloberseite (Konsole als Träger quer über den Rahmen, OPT-019) |
+| S2 | Die Lage in den Bereichen ist meine Wahl (`A_s13b_lage`), nicht von der Skizze festgelegt; OBC-Konsole 10 mm und NV-Stecker 6 mm ragen über den Bereichsrand | Opus bestätigt oder verschiebt |
+| S3 | Trasse ist Freiraum, kein Kabel; sie kreuzt BT-430 nur darunter (Abstand ≈ 29 mm Unterkante BT-430 zu Oberkante Trasse z 189) | wie Abschnitt 5 Nr. 7 |
+| S4 | Antwortbild und Iso zeigen die Batterie nur als Hülle und Zellblöcke (8 Blöcke aus 250 Zellen, `0_batterie.stl`), Deckel transparent | – |
+| S5 | Der Anschlussplan bleibt unverändert, die Netze ändern sich nicht (nur die Lage der Geräte) | – |
+
+**Dateien S13b:** CAD `cad/baukasten/teile/wandler.py` (Schalter `G5_S13B`, `G5_S13B_DOPPLER`), `cad/teilmontage/{tore_teil.sh (Profil S13b),s13b_bau.sh,s13b_export.sh,platz_s13b.py,machbarkeit_s13b.py}`, Annahmen `A_s13b_*` in `cad/baukasten/annahmen_g5.json`; Ergebnisse `cad/teilmontage/ergebnis_s13b/`; STL `pm/vorentwurf/BT-710/schaltbox_S13b/` (mit Dopplerblech, enthält `0_batterie.stl`) und `schaltbox_S13b_ohne_doppler/`; Bilder `pm/vorentwurf/BT-710/skizzen/2026-12-04_19-55-50/antwort_S13b.png` (Kamera der Skizze, Draufsicht) und `schaltbox_S13b/S13b_iso.png`. Rechendauer: Bau je Profil ca. 2 min, STL-Export ca. 1 min, CPU.
+
 ---
 *KI-generiert (Claude Sonnet 5.5, 2026-12-04). Entwurf, nicht freigegeben, Prüfer Opus offen, Freigabe nur der Autor. Dok.-Nr. VER-017 (Ergebnis), Version 0.1.*
 

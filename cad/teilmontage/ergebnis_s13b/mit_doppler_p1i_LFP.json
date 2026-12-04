@@ -1,0 +1,36 @@
+{
+ "p1i": [
+  {
+   "name": "Schiene_Hauptschuetz_plus.b__HV250.plus",
+   "mm3": 478.8,
+   "ort_mm": [
+    1560.9,
+    659.3,
+    176.2
+   ],
+   "schwere": "A",
+   "kabel": false
+  },
+  {
+   "name": "Schiene_Hauptschuetz_minus.b__HV250.minus",
+   "mm3": 504.9,
+   "ort_mm": [
+    1560.8,
+    694.2,
+    175.8
+   ],
+   "schwere": "A",
+   "kabel": false
+  }
+ ],
+ "pruefall": null,
+ "schwelle_mm3": 1.0,
+ "innen_mm": [
+  1567.0,
+  542.75,
+  119.0,
+  2006.0,
+  887.25,
+  237.0
+ ]
+}

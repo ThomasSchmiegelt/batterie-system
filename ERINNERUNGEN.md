@@ -2,6 +2,11 @@
 
 KI-generiert (Claude Opus).
 
+## 2026-12-04: VER-017 S13b (Sonnet): Geräte in Bereich 1/2 auf dem Deckel
+- **Erledigt:** Profil S13b (`G5_S13B`), Lage `A_s13b_lage`, Trasse allgemein, ohne Dopplerblech 12 Paare/P1i 2 (gleich S13), BT-430 braucht keine Neuführung (Abstand ≥ 12,57 mm). STL `pm/vorentwurf/BT-710/schaltbox_S13b/` mit `0_batterie.stl`, Antwortbild in der Skizze 19-55-50.
+- **Wichtig:** Dopplerblech unter dem Deckel kollidiert mit der oberen Kühlplatte (B-BAT-070), B-BAT-068 bleibt offen. ENT-235 steht auf „entschieden (Autor …, freigegeben)“.
+- **Offen:** Opus prüft; Entscheidung Verstärkung (Kühlplatte-Tasche oder Deckeloberseite, OPT-019).
+
 ## 2026-12-04: VER-017 S13 (Sonnet): Wandler neben der Schaltbox, HV40 versetzt
 - **Erledigt:** OBC/DC/DC als Teile `wandler.dcdc/obc/hv40_zuleitung`, Akten ENT-219..235 (vorgeschlagen), Profil S13/S13v, Zweig 5/6 verlegt (Stufe 4 x D), Paare 20 -> 12, P1i 4 -> 2, Hülse 3,0 mm, drei Schaltbilder mit ERC 0 Fehler. Ergebnis `cad/teilmontage/VER-017_ERGEBNIS.md`.
 - **Wichtig:** Die Steckerreihe (`start_y_mm` 101,0 in `anordnung_S13.json`) muss HV250 auf 0,0 mm genau halten, sonst hängt der Schienenzug ein Zwischenstück an (B-BAT-069). Schlauchgenerator bricht bei Kabel 5/6 ab, Notlösung in `normteile.py` (B-BAT-069). Deckel 2 mm trägt kein M6 (B-BAT-068).

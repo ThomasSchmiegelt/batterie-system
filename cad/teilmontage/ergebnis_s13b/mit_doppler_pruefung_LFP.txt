@@ -1,0 +1,56 @@
+G5 Montage LFP: 1474 Teile, 646.85 kg, L×B×H 2373×1430×245 mm, Stufen {'F': 29, 'K': 21, 'H': 4}
+54 Fehler
+700.1 schaltbox.gehaeuse: Masse CAD 1.922 kg gegen Stückliste 1.369 kg (+40.4 %)
+700.1b schaltbox.deckel: Masse CAD 0.937 kg gegen Stückliste 0.598 kg (+56.7 %)
+400.2 verbinder.zellverbinder_lfp: Masse CAD 1.180 kg gegen Stückliste 1.921 kg (-38.6 %)
+400.3 verbinder.hv_leitung: Masse CAD 0.549 kg gegen Stückliste 0.475 kg (+15.7 %)
+400.4 verbinder.schaltbox_leitung: Masse CAD 0.113 kg gegen Stückliste 0.100 kg (+13.3 %)
+440.1 verbinder.pol_lasche: Masse CAD 0.016 kg gegen Stückliste 0.057 kg (-72.4 %)
+440.2 verbinder.stromschiene: Masse CAD 1.075 kg gegen Stückliste 0.613 kg (+75.5 %)
+720.2 verbinder.trennbruecke: Masse CAD 0.052 kg gegen Stückliste 0.078 kg (-32.8 %)
+300.3 elektronik.ntc: Masse CAD 0.000 kg gegen Stückliste 0.000 kg (+44.9 %)
+360.3 elektronik.fpc_detail: Masse CAD 0.035 kg gegen Stückliste 0.022 kg (+54.3 %)
+580.1 normteile.dichtung: Masse CAD 0.021 kg gegen Stückliste 0.018 kg (+14.6 %)
+590.1 normteile.schraube: Masse CAD 0.581 kg gegen Stückliste 0.125 kg (+364.0 %)
+590.2 normteile.kabelschuh: Masse CAD 0.623 kg gegen Stückliste 0.283 kg (+120.2 %)
+590.3 normteile.clip: Masse CAD 0.004 kg gegen Stückliste 0.007 kg (-50.1 %)
+590.4 normteile.schrumpfschlauch: Masse CAD 0.015 kg gegen Stückliste 0.022 kg (-30.4 %)
+Kollision Schaltbox_Wanne ↔ Schrumpfschlauch_HV_Zweig_5_Schmelzsicherung.b__HV40.plus_A_Schmelzsicherung: -1 mm³
+Kollision HV_Zweig_1_Pyrosicherung.b__Vorladeschuetz.a ↔ Schrumpfschlauch_HV_Zweig_1_Pyrosicherung.b__Vorladeschuetz.a_B_Vorladeschuetz: 36.3 mm³
+Kollision HV_Zweig_5_Schmelzsicherung.b__HV40.plus ↔ Kabelschuh_HV_Zweig_5_Schmelzsicherung.b__HV40.plus_A_Schmelzsicherung: 1.3 mm³
+Kollision HV_Zweig_5_Schmelzsicherung.b__HV40.plus ↔ Schrumpfschlauch_HV_Zweig_5_Schmelzsicherung.b__HV40.plus_A_Schmelzsicherung: -1 mm³
+Kollision HV_Zweig_5_Schmelzsicherung.b__HV40.plus ↔ Schrumpfschlauch_HV_Zweig_5_Schmelzsicherung.b__HV40.plus_B_HV40: 992.4 mm³
+Kollision Schiene_Hauptschuetz_plus.b__HV250.plus ↔ Schrumpfschlauch_HV_Zweig_3_Vorladewiderstand.b__Abgriff_plus_B_Abgriff_plus: 3.6 mm³
+Kollision Schiene_Shunt.b__Hauptschuetz_minus.a ↔ Schrumpfschlauch_HV_Zweig_6_Abgriff_minus__HV40.minus_A_Abgriff_minus: 3.9 mm³
+Kollision Abgriffbolzen_Abgriff_plus ↔ Schrumpfschlauch_Hauptschuetz_plus.b__HV250.plus: 25.1 mm³
+Kollision Abgriffbolzen_Abgriff_minus ↔ Schrumpfschlauch_Hauptschuetz_minus.b__HV250.minus: 25.1 mm³
+Kollision Dopplerblech_DCDC ↔ Kuehlplatte_oben: 86469.4 mm³
+Kollision Einpressmutter_DCDC_0 ↔ Kuehlplatte_oben: 91.7 mm³
+Kollision Einpressmutter_DCDC_1 ↔ Kuehlplatte_oben: 46.4 mm³
+Kollision Einpressmutter_DCDC_2 ↔ Kuehlplatte_oben: 93.8 mm³
+Kollision Einpressmutter_DCDC_3 ↔ Kuehlplatte_oben: 100.2 mm³
+Kollision Dopplerblech_OBC ↔ Kuehlplatte_oben: 120793.4 mm³
+Kollision Einpressmutter_OBC_0 ↔ Kuehlplatte_oben: 79.7 mm³
+Kollision Einpressmutter_OBC_1 ↔ Kuehlplatte_oben: 79.7 mm³
+Kollision Einpressmutter_OBC_2 ↔ Kuehlplatte_oben: 98.6 mm³
+Kollision Einpressmutter_OBC_3 ↔ Kuehlplatte_oben: 98.6 mm³
+Kollision Sechskant_156_M6_BT-790 ↔ Kuehlplatte_oben: 61.4 mm³
+Kollision Sechskant_157_M6_BT-790 ↔ Kuehlplatte_oben: 28.3 mm³
+Kollision Sechskant_158_M6_BT-790 ↔ Kuehlplatte_oben: 58.7 mm³
+Kollision Sechskant_159_M6_BT-790 ↔ Kuehlplatte_oben: 30.5 mm³
+Kollision Sechskant_160_M6_BT-791 ↔ Kuehlplatte_oben: 28.3 mm³
+Kollision Sechskant_161_M6_BT-791 ↔ Kuehlplatte_oben: 28.3 mm³
+Kollision Sechskant_162_M6_BT-791 ↔ Kuehlplatte_oben: 53.6 mm³
+Kollision Sechskant_163_M6_BT-791 ↔ Kuehlplatte_oben: 53.6 mm³
+Kollision Kabelschuh_HV_Zweig_3_Vorladewiderstand.b__Abgriff_plus_B_Abgriff_plus ↔ Schrumpfschlauch_Hauptschuetz_plus.b__HV250.plus: 210.3 mm³
+Kollision Kabelschuh_HV_Zweig_5_Schmelzsicherung.b__HV40.plus_A_Schmelzsicherung ↔ Schrumpfschlauch_HV_Zweig_5_Schmelzsicherung.b__HV40.plus_A_Schmelzsicherung: -1 mm³
+Kollision Kabelschuh_HV_Zweig_6_Abgriff_minus__HV40.minus_A_Abgriff_minus ↔ Schrumpfschlauch_Hauptschuetz_minus.b__HV250.minus: 139.6 mm³
+P6 Biegeradius Kabel HV_Zweig_3_Vorladewiderstand.b__Abgriff_plus: R_min 18.0 mm gegen 30.0 mm
+P6 Biegeradius Kabel HV_Zweig_4_Abgriff_plus__Schmelzsicherung.a: R_min 33.4 mm gegen 40.0 mm
+P6 Biegeradius Kabel HV_Zweig_5_Schmelzsicherung.b__HV40.plus: R_min 32.7 mm gegen 40.0 mm
+P6 Biegeradius Kabel HV_Zweig_6_Abgriff_minus__HV40.minus: R_min 32.9 mm gegen 40.0 mm
+P6 Biegeradius Kabel HV_Plus: R_min 70.0 mm gegen 70.0 mm; gerades Stück hinter der Hülse 0.0 mm < 14.0 (1994.5, 62.2, 155.0)
+P6 Biegeradius Kabel HV_Minus: R_min 70.0 mm gegen 70.0 mm; gerades Stück hinter der Hülse 0.0 mm < 14.0 (1994.5, 1367.8, 155.0)
+P7 Wandspalt: Leiter HV_Zweig_5_Schmelzsicherung.b__HV40.plus liegt mit 0.0 mm an der Wanne (Soll >= 0.25 mm, Durchbruch mit Durchführung fehlt)
+P1i im Gehäuse: Leiter Schiene_Hauptschuetz_plus.b__HV250.plus liegt mit 478.8 mm³ außerhalb des Innenraums der Wanne, Ort (Schwerpunkt des Überstands) [1560.9, 659.3, 176.2] (Schwere A)
+P1i im Gehäuse: Leiter Schiene_Hauptschuetz_minus.b__HV250.minus liegt mit 504.9 mm³ außerhalb des Innenraums der Wanne, Ort (Schwerpunkt des Überstands) [1560.8, 694.2, 175.8] (Schwere A)

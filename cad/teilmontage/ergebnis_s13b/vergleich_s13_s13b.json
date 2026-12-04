@@ -1,0 +1,132 @@
+{
+ "S13": {
+  "quelle": "cad/teilmontage/ausgabe_s13/",
+  "p1_paare_gesamt": 12,
+  "p1_paare_positiv": 9,
+  "paare_an_geraeten": 0,
+  "paare_an_geraeten_liste": [],
+  "p1i": 2,
+  "fehler_gesamt": 36,
+  "p2_verletzungen": 57,
+  "masse_kg": 644.378,
+  "hoehe_max_mm": 244.8,
+  "teile": 1464
+ },
+ "S13b_mit_Doppler": {
+  "quelle": "cad/teilmontage/ausgabe_s13b/",
+  "p1_paare_gesamt": 30,
+  "p1_paare_positiv": 27,
+  "paare_an_geraeten": 18,
+  "paare_an_geraeten_liste": [
+   [
+    "Dopplerblech_DCDC",
+    "Kuehlplatte_oben",
+    86469.4
+   ],
+   [
+    "Einpressmutter_DCDC_0",
+    "Kuehlplatte_oben",
+    91.7
+   ],
+   [
+    "Einpressmutter_DCDC_1",
+    "Kuehlplatte_oben",
+    46.4
+   ],
+   [
+    "Einpressmutter_DCDC_2",
+    "Kuehlplatte_oben",
+    93.8
+   ],
+   [
+    "Einpressmutter_DCDC_3",
+    "Kuehlplatte_oben",
+    100.2
+   ],
+   [
+    "Dopplerblech_OBC",
+    "Kuehlplatte_oben",
+    120793.4
+   ],
+   [
+    "Einpressmutter_OBC_0",
+    "Kuehlplatte_oben",
+    79.7
+   ],
+   [
+    "Einpressmutter_OBC_1",
+    "Kuehlplatte_oben",
+    79.7
+   ],
+   [
+    "Einpressmutter_OBC_2",
+    "Kuehlplatte_oben",
+    98.6
+   ],
+   [
+    "Einpressmutter_OBC_3",
+    "Kuehlplatte_oben",
+    98.6
+   ],
+   [
+    "Sechskant_156_M6_BT-790",
+    "Kuehlplatte_oben",
+    61.4
+   ],
+   [
+    "Sechskant_157_M6_BT-790",
+    "Kuehlplatte_oben",
+    28.3
+   ],
+   [
+    "Sechskant_158_M6_BT-790",
+    "Kuehlplatte_oben",
+    58.7
+   ],
+   [
+    "Sechskant_159_M6_BT-790",
+    "Kuehlplatte_oben",
+    30.5
+   ],
+   [
+    "Sechskant_160_M6_BT-791",
+    "Kuehlplatte_oben",
+    28.3
+   ],
+   [
+    "Sechskant_161_M6_BT-791",
+    "Kuehlplatte_oben",
+    28.3
+   ],
+   [
+    "Sechskant_162_M6_BT-791",
+    "Kuehlplatte_oben",
+    53.6
+   ],
+   [
+    "Sechskant_163_M6_BT-791",
+    "Kuehlplatte_oben",
+    53.6
+   ]
+  ],
+  "p1i": 2,
+  "fehler_gesamt": 54,
+  "p2_verletzungen": 57,
+  "masse_kg": 646.851,
+  "hoehe_max_mm": 244.8,
+  "teile": 1474
+ },
+ "S13b_ohne_Doppler": {
+  "quelle": "cad/teilmontage/ausgabe_s13b_ohne_doppler/",
+  "p1_paare_gesamt": 12,
+  "p1_paare_positiv": 9,
+  "paare_an_geraeten": 0,
+  "paare_an_geraeten_liste": [],
+  "p1i": 2,
+  "fehler_gesamt": 36,
+  "p2_verletzungen": 57,
+  "masse_kg": 645.759,
+  "hoehe_max_mm": 244.8,
+  "teile": 1464
+ }
+}

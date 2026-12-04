@@ -37,3 +37,8 @@
 - **Kosten:** − Material bzw. Masse. **Sicherheit:** neutral, Luft zum Deckel ist zu prüfen. **Effizienz:** + Packhöhe bzw. Bauraum.
 - **Status:** vorgemerkt, nicht umgesetzt.
 
+
+## OPT-019 (2026-12-04) Leichtere Befestigung der Wandler als Dopplerblech mit Einpressmuttern (S13b)
+- **Idee:** Statt Dopplerblech 3 mm unter dem 2-mm-Deckel je Gerät (Annahme Opus, ENT-226/234): Konsole als Träger quer über den Deckelrahmen (Rahmen BT-560 trägt), oder Deckel lokal auf 3–4 mm prägen, oder Gerät mit Klemmleiste auf dem Rahmenprofil. Die Konsole würde gleichzeitig das Dopplerblech ersetzen.
+- **Kosten:** − ein Blech und vier Muttern je Gerät. **Sicherheit:** Last geht in den Rahmen statt ins Blech (+); die Kühlplatte unter dem Deckel (z 109–115 mm) bleibt unberührt. **Effizienz:** + Masse, + Bauhöhe unter dem Deckel.
+- **Status:** vorgemerkt, nicht umgesetzt (erst konservativ).

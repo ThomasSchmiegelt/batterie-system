@@ -9,14 +9,17 @@ Aufbau je Gerät (Gerätesystem: Ursprung Mitte der Standfläche auf der Konsole
     Kühlstutzen als Rohr (A_g5_anschluss_mm) mit Schlauchfreigang (A_g5_schlauch_mm, A_g5_kuehlmodul_abstand_mm)
 HV40-Zuleitung: Gegenstecker mit Steckfreigang am HV40 der Schaltbox, daran Freiraum-Trasse (Quader, Querschnitt 2 x Leiterdurchmesser + Luftstrecke) zu den HV-Steckfreigängen beider Geräte.
 Die Trasse ist ein Freiraum, kein Kabel (Entscheidung Sonnet nach Machbarkeit, im Ergebnis benannt): Kabelverlegung mit OMPL für 2 Kabel ohne Datenblatt der Geräte ist nicht begründet."""
-import math
+import math, os
 from kern import teil, p, a, VAR, Teil, quader, zylinder, rohr, bohrungen, setze, einbau, FreeCAD, Part, V
+
+S13B = os.environ.get("G5_S13B") == "1"      # Profil S13b: Geräte in den Bereichen 1/2 auf dem Deckel (V-016), Dopplerblech mit Einpressmuttern
 
 
 def _geraet_system(ctx, bt):
     """Placement des Gerätesystems und Maße. z0 = Oberkante Deckel, Gerät steht auf der Konsole."""
     L, B, H = p(bt, "laenge_mm"), p(bt, "breite_mm"), p(bt, "hoehe_mm")
     x0, y0, dr = p(bt, "lage_x_mm"), p(bt, "lage_y_mm"), p(bt, "drehung_grad")
+    if S13B: lg = a("A_s13b_lage")[bt]; x0, y0, dr = lg["x"], lg["y"], lg["dreh"]      # S13b (V-016): Lage in den Bereichen 1/2 aus Annahme A_s13b_lage
     ue, tk = a("A_s13_konsole_mm")
     if dr % 90.0 != 0.0: raise SystemExit(f"Drehung {dr} Grad bei {bt} nicht Vielfaches von 90 (Lage-Akte gilt für Hüllquader achsparallel)")
     quer = int(round(dr / 90.0)) % 2 == 1
@@ -58,10 +61,19 @@ def _gerat(ctx, bt, kurz):
     for x, y in pts:                                           # M6 in den Deckel BT-520 (Schaft schneidet den Deckel, wie bei den Steckern der Schaltbox)
         w = pl_k.multVec(V(x, y, tk))
         ctx.schrauben.append(dict(typ="Sechskant", d=sd, l=tk + min(a("A_e2d_stecker_schraube_einzug_mm"), ctx.dec - 0.2), placement=FreeCAD.Placement(w, pl_k.Rotation), bt=bt, **{"in": ["BT-520"]}))
+    if S13B and os.environ.get("G5_S13B_DOPPLER", "1") == "1":      # Dopplerblech unter dem Deckel (G5_S13B_DOPPLER=0: ohne, nur zum Vergleich) mit Einpressmuttern M6 (Annahme Opus, B-BAT-068); Schraube reicht durch Deckel und Blech
+        td, dueb = a("A_s13b_doppler_mm"); dmu, hmu = a("A_s13b_einpressmutter_mm"); zo = -ctx.dec
+        dp = quader(-L / 2 - ue - dueb, -B / 2 - ue - dueb, zo - td, L / 2 + ue + dueb, B / 2 + ue + dueb, zo)
+        dp = bohrungen(dp, [(x, y, zo - td - 1) for x, y in pts], loch / 2, td + 2)
+        teile.append(Teil(f"Dopplerblech_{kurz}", setze(dp, pl_k), "Al"))
+        for i, (x, y) in enumerate(pts):
+            mu = zylinder(dmu / 2, hmu, x, y, zo - hmu, "z").cut(zylinder(loch / 2, hmu + 2, x, y, zo - hmu - 1, "z"))
+            teile.append(Teil(f"Einpressmutter_{kurz}_{i}", setze(mu, pl_k), "Stahl"))
+        for sc in ctx.schrauben[-len(pts):]: sc["l"] = tk + ctx.dec + td
     # Gehäuse
     teile.append(Teil(f"{kurz}_Geraet", setze(quader(-L / 2, -B / 2, 0, L / 2, B / 2, H), pl), "Al", masse_kg=p(bt, "masse_kg")))
     # Anschlüsse
-    stecker_typ = a("A_s13_stecker_typ"); ports = a("A_s13_anschluesse")[bt]
+    stecker_typ = a("A_s13_stecker_typ"); ports = a("A_s13b_anschluesse" if S13B else "A_s13_anschluesse")[bt]
     for name, art, flaeche, tang in ports:
         pf = pl.multiply(_anschlussrahmen(g, flaeche, tang, H / 2))
         if art == "stutzen":
@@ -120,6 +132,21 @@ def hv40_zuleitung(ctx, pos):
     D = a(f"A_e2_hv_aussendurchmesser_{VAR}_mm"); s_ = 2 * D + a("A_g6_schienen_luftstrecke_mm")
     x_start = front.x - tg - greif                                 # Ende des Steckfreigangs
     z_h = pl.Base.z + (fd + sh) / 2; y_h = front.y
+    if S13B:      # S13b: Geräte weit weg (Bereiche 1/2), HV-Anschlüsse zeigen nach -x: Trasse seitlich am HV250 vorbei, in y bis zur Höhe des Anschlusses, dann in +x zum Steckfreigang. Freiraum, kein Kabel, kreuzt BT-430 darunter (Rohr z >= 218)
+        sl250 = a("A_e2_hv250_mm")[0]; x_pass = min(x_start, S["stecker"]["HV250"].Base.x - sl250 / 2 - greif - s_ / 2)
+        def seg(xa, ya, za, xb, yb, zb):
+            return quader(min(xa, xb) - s_ / 2, min(ya, yb) - s_ / 2, min(za, zb) - s_ / 2, max(xa, xb) + s_ / 2, max(ya, yb) + s_ / 2, max(za, zb) + s_ / 2)
+        tr = None; info = {}
+        for bt in ("BT-790", "BT-791"):
+            b_, e_, n_ = _port_welt(ctx, bt, "HV_IN")
+            if abs(n_.x + 1.0) > 1e-6: raise SystemExit(f"HV-Anschluss {bt} zeigt nicht nach -x: {n_} (Trassenlogik S13b gilt für -x)")
+            z_g = b_.z; pts_ = [(x_start, y_h, z_h), (x_pass, y_h, z_h), (x_pass, y_h, z_g), (x_pass, e_.y, z_g), (e_.x - s_ / 2, e_.y, z_g)]      # Ende s/2 vor dem Steckfreigang: die Quader ragen s/2 über den Endpunkt, so berühren sie ihn nur
+            for q0, q1 in zip(pts_[:-1], pts_[1:]):
+                sg = seg(*q0, *q1); tr = sg if tr is None else tr.fuse(sg)
+            info[bt] = dict(punkte=[list(q) for q in pts_])
+        teile.append(Teil("Freiraum_HV_Trasse_HV40_zu_OBC_DCDC", tr.removeSplitter(), "Kunststoff"))
+        ctx.schaltbox["wandler_trasse"] = dict(querschnitt_mm=s_, hv40_front=[front.x, front.y], x_start=x_start, y_h=y_h, z_h=z_h, x_pass=x_pass, wege=info)
+        return teile
     b_d, e_d, n_d = _port_welt(ctx, "BT-790", "HV_IN"); b_o, e_o, n_o = _port_welt(ctx, "BT-791", "HV_IN")
     if abs(n_d.y + 1.0) > 1e-6 or abs(n_o.y + 1.0) > 1e-6: raise SystemExit(f"HV-Anschlüsse von DC/DC/OBC zeigen nicht nach -y: {n_d} {n_o} (Trassenlogik gilt für -y)")
     x_d, x_o = b_d.x, b_o.x; z_g = b_d.z; y_f = e_d.y                # y_f: Ende der HV-Steckfreigänge der Geräte (kleinstes y)

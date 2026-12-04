@@ -1,0 +1,26 @@
+{
+ "DCDC": {
+  "BT-430": [
+   12.57,
+   "Steckfreigang_DCDC_HV_IN",
+   "Clip_Minus_01"
+  ],
+  "Schaltbox_Wanne": [
+   61.64,
+   "Schlauchfreigang_DCDC_KUEHL_2",
+   "Schaltbox_Wanne"
+  ]
+ },
+ "OBC": {
+  "BT-430": [
+   16.46,
+   "Steckfreigang_OBC_AC_IN",
+   "HV_Plus"
+  ],
+  "Schaltbox_Wanne": [
+   77.75,
+   "Konsole_OBC",
+   "Schaltbox_Wanne"
+  ]
+ }
+}
