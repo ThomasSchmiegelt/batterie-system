@@ -150,3 +150,15 @@ Frühere Fassung dieses Abschnitts (Geräte im Pack unter dem Deckel, Abbruch we
   - P2 hat weiterhin 57 Verletzungen.
 - **Annahmen Opus:** Die Annahmen `A_s13_*` und Zufallsstartwert 104 (die wenigsten Paare) bleiben „vorgeschlagen“. HV40 +130,6 mm (ENT-235) geht dem Autor zur Freigabe vor.
 - **Anschlussplan:** OBC und DC/DC hängen gemeinsam an einer 40-A-Sicherung. Getrennte Absicherung je Gerät kommt als Frage an den Autor.
+
+## Bewertung Opus S13b (2026-12-04)
+- **Prüfung an Rohdaten:**
+  - platz_s13b.json: Abstand zu BT-430 12,57 mm (DC/DC) bzw. 16,46 mm (OBC), Soll 10 mm.
+  - vergleich_s13_s13b.json: ohne Doppler 12 Paare, 0 an den Geräten; mit Doppler 30 Paare, 18 an den Geräten.
+  - Bild S13b_iso.png angesehen, die Batterie ist mit dargestellt.
+  - Alles stimmt mit dem Bericht überein.
+- **Urteil:** Lage und BT-430 PASS. Befestigung FAIL (B-BAT-070): Die Kühlplatte liegt ohne Spalt unter dem Deckel, also passt nichts unter den Deckel.
+- **Bewertung Opus:** Ein Dopplerblech unter dem Deckel ist ausgeschlossen. Taschen in der Kühlplatte kommen nicht in Frage, weil das die Kühlung betrifft (erst konservativ). Übrig bleiben zwei Lösungen, die nur auf der Oberseite arbeiten. Die Rückfrage geht an den Autor (BAT-DOC-30 §3):
+  - (a) Konsole als Brücke auf den Packrahmen. Die Last geht in den Flansch, der Deckel trägt nicht. Empfehlung Opus.
+  - (b) Verstärkungsblech auf der Deckeloberseite, verklebt bzw. mit Senknieten vernietet, M6 als Einpressbolzen von oben. Nichts darf unter den Deckel ragen.
+- **Arbeitsstand für Export und Bilder:** S13b ohne Doppler, Befestigung als benannter Fehler.
