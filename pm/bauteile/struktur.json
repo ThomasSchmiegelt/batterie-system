@@ -1270,7 +1270,10 @@
       ],
       "merkmale": {
         "art": null,
-        "nennstrom_A": null
+        "nennstrom_A": null,
+        "nennstrom_dcdc_A": null,
+        "nennstrom_obc_A": null,
+        "nennspannung_V": null
       }
     },
     {
@@ -1503,6 +1506,75 @@
         "lage_y_mm": null,
         "drehung_grad": null,
         "befestigung": null
+      }
+    },
+    {
+      "id": "BT-792",
+      "name": "Haube Leistungseinheit",
+      "eltern": "BT-700",
+      "rolle": "ein gemeinsames Gehaeuse ueber Schaltbox, OBC und DC/DC (V-019, VER-018); IP-dicht, Wanddurchfuehrungen V-003",
+      "anforderungen": [
+        "REQ-P01",
+        "REQ-P03",
+        "REQ-P04",
+        "REQ-P13",
+        "REQ-P17"
+      ],
+      "art": "K",
+      "stueckliste": [],
+      "merkmale": {
+        "wand_mm": null,
+        "hoehe_mm": null,
+        "laenge_mm": null,
+        "breite_mm": null,
+        "lage_x_mm": null,
+        "lage_y_mm": null,
+        "dichtung": null,
+        "abstand_innen_mm": null
+      }
+    },
+    {
+      "id": "BT-793",
+      "name": "Grundrahmen Leistungseinheit",
+      "eltern": "BT-700",
+      "rolle": "traegt Schaltbox, OBC, DC/DC und Haube; auf den Packrahmen-Flansch geschraubt, nichts unter dem Batteriedeckel (V-019, B-BAT-068/070)",
+      "anforderungen": [
+        "REQ-P01",
+        "REQ-P03",
+        "REQ-P04",
+        "REQ-P13",
+        "REQ-P17"
+      ],
+      "art": "K",
+      "stueckliste": [],
+      "merkmale": {
+        "dicke_mm": null,
+        "rand_mm": null,
+        "befestigung": null,
+        "schraube_gewinde_mm": null,
+        "auflage": null
+      }
+    },
+    {
+      "id": "BT-794",
+      "name": "Leitungssatz Leistungseinheit",
+      "eltern": "BT-700",
+      "rolle": "HV-Leitungen Schaltbox zu OBC und DC/DC (je 2-polig, je Gerät eine Sicherung, V-018), NV 12/48 V und AC zur Haubenwand, als Koerper (V-019)",
+      "anforderungen": [
+        "REQ-P01",
+        "REQ-P03",
+        "REQ-P04",
+        "REQ-P13",
+        "REQ-P17"
+      ],
+      "art": "K",
+      "stueckliste": [],
+      "merkmale": {
+        "querschnitt_hv_dcdc_mm2": null,
+        "querschnitt_hv_obc_mm2": null,
+        "aussen_hv_dcdc_mm": null,
+        "aussen_hv_obc_mm": null,
+        "biegefaktor": null
       }
     }
   ]

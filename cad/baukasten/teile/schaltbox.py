@@ -229,6 +229,7 @@ def gehaeuse(ctx, pos):
 def deckel(ctx, pos):
     """Schaltbox-Deckel BT-710 (2 Teile laut SL3: Deckel und Druckausgleich-Kappe): Al A_e2d_box_deckel_mm auf der Dichtung,
     Kontur = Flansch, Bohrungen M5 wie der Flansch, Bohrung A_e2d_box_druckausgleich_d_mm in der Mitte mit Schutzkappe."""
+    if os.environ.get("G5_S14") == "1": return []                    # VER-018 (S14): Das Deckelblech der Schaltbox entfaellt, das Dach der Haube BT-792 sitzt auf der Boxdichtung (ERWARTUNG VER-018 §2)
     S = _layout(ctx); x0, y0, z0, x1, y1, zw = S["box"]; fl, fd = S["flansch"]; dk = S["deckel"]; dg_h = S["dichtung"][1]
     r = a("A_g5_box_eckradius_mm"); zl = zw + dg_h
     s = quader_r(x0 - fl, y0 - fl, zl, x1 + fl, y1 + fl, zl + dk, r + fl, "z")

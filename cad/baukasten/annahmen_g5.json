@@ -1160,5 +1160,90 @@
   "einheit": "mm",
   "herkunft": "Annahme Sonnet VER-017 Nachtrag S13b (V-016 mit Korrektur des Autors 2026-12-04: Geräte AUF dem Deckel in den Bereichen 1 und 2; Opus prüft): Mindestabstand Konsole/Gerät zur Pack-Leitung BT-430 = A_g6_schienen_luftstrecke_mm (wie P2).",
   "status": "vorgeschlagen (Sonnet, VER-017 S13b)"
+ },
+ "A_s14_lage": {
+  "wert": {
+   "BT-790": {
+    "x": 910.0,
+    "y": 480.0,
+    "dreh": 90.0
+   },
+   "BT-791": {
+    "x": 1100.0,
+    "y": 660.0,
+    "dreh": 0.0
+   }
+  },
+  "einheit": "mm / Grad",
+  "herkunft": "Annahme Sonnet VER-018 (Auftrag 2026-12-04_sonnet_s14_haube_kabel, Detailmass fuer das Huellmodell, nicht in ERWARTUNG_VER-018 festgelegt; Opus prueft): Lage der Geraete (linke untere Ecke des achsparallelen Huellquaders, Drehung) = Variante V1 der Machbarkeit (cad/teilmontage/ergebnis_s14/machbarkeit_suche.json): DC/DC Mitte (1000, 600) k=1, OBC Mitte (1250, 760) k=0.",
+  "status": "vorgeschlagen (Sonnet, VER-018)"
+ },
+ "A_s14_leitungen": {
+  "wert": {
+   "nv12": [
+    14.0,
+    50.0
+   ],
+   "nv48": [
+    9.0,
+    16.0
+   ],
+   "ac": [
+    8.0,
+    10.0
+   ],
+   "sig": [
+    5.0,
+    0.5
+   ]
+  },
+  "einheit": "mm / mm2",
+  "herkunft": "Annahme Sonnet VER-018 (Auftrag 2026-12-04_sonnet_s14_haube_kabel, Detailmass fuer das Huellmodell, nicht in ERWARTUNG_VER-018 festgelegt; Opus prueft): Aussen-Durchmesser und Querschnitt je Leitungsart: NV 12 V und 48 V mit angenommener Leistungsaufteilung 2 kW / 3 kW (nicht festgelegt, offene Frage), Stromdichte 4 A/mm2 Kurzzeit; AC 7,2 kW einphasig 32 A: 10 mm2 wie HV-Zweig; Signal Kleinleiter. Biegeradius 5 x Aussen-Durchmesser (A_g7_kabel_biegefaktor).",
+  "status": "vorgeschlagen (Sonnet, VER-018)"
+ },
+ "A_s14_grundrahmen": {
+  "wert": {
+   "loch_rand_mm": 10.0,
+   "fuss_x1_mm": 2048.0,
+   "schraube_einschraub_mm": 12.0
+  },
+  "einheit": "mm",
+  "herkunft": "Annahme Sonnet VER-018 (Auftrag 2026-12-04_sonnet_s14_haube_kabel, Detailmass fuer das Huellmodell, nicht in ERWARTUNG_VER-018 festgelegt; Opus prueft): Grundrahmen: Spiel der Aussparung um Schaltbox und Steckerzone 10 mm (Luftstrecke), hinterer Fuss bis x 2048 (Packende 2050), Einschraubtiefe M6 im Rahmen 12 mm.",
+  "status": "vorgeschlagen (Sonnet, VER-018)"
+ },
+ "A_s14_sicherungsblock": {
+  "wert": {
+   "x0": 1350.0,
+   "y0": 490.0,
+   "drehung_grad": 0.0
+  },
+  "einheit": "mm / Grad",
+  "herkunft": "Annahme Sonnet VER-018 (Auftrag 2026-12-04_sonnet_s14_haube_kabel, Detailmass fuer das Huellmodell, nicht in ERWARTUNG_VER-018 festgelegt; Opus prueft): Platzhalter-Block mit den zwei Geraetesicherungen (je Halter A_e2d_schmelz_halter_mm 40 x 40 x 95, liegend, Achse x) ausserhalb der Schaltbox, weil in der Schaltbox kein regelkonformer Platz fuer die zweite Sicherung ist (Abweichung von V-018, Rueckfrage Opus). Ecke vorn-unten des Blocks.",
+  "status": "vorgeschlagen (Sonnet, VER-018)"
+ },
+ "A_s14_durchfuehrung_mm": {
+  "wert": {
+   "spiel": 3.0,
+   "bt430": {
+    "plus": [
+     1850.0,
+     225.0
+    ],
+    "minus": [
+     1750.0,
+     225.0
+    ],
+    "d": 14.0
+   }
+  },
+  "einheit": "mm",
+  "herkunft": "Annahme Sonnet VER-018 (Auftrag 2026-12-04_sonnet_s14_haube_kabel, Detailmass fuer das Huellmodell, nicht in ERWARTUNG_VER-018 festgelegt; Opus prueft): Wanddurchfuehrung als Loch in der Haubenwand: radiales Spiel 3 mm um die Leitung; BT-430 liegt bei Plus x 1850, z 225 (Wand y klein) und Minus x 1750, z 225 (Wand y gross), Mass aus Schnitt cad/teilmontage/ergebnis_s14/bt430_schnitt.json.",
+  "status": "vorgeschlagen (Sonnet, VER-018)"
+ },
+ "A_s14_wege_datei": {
+  "wert": "cad/baukasten/s14_wege.json",
+  "einheit": "-",
+  "herkunft": "Annahme Sonnet VER-018 (Auftrag 2026-12-04_sonnet_s14_haube_kabel, Detailmass fuer das Huellmodell, nicht in ERWARTUNG_VER-018 festgelegt; Opus prueft): Wegpunkte der Leitungen (erzeugt von cad/teilmontage/wege_s14.py aus Lage und Anschluessen).",
+  "status": "vorgeschlagen (Sonnet, VER-018)"
  }
 }

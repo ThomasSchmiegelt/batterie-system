@@ -12,6 +12,7 @@ Die Trasse ist ein Freiraum, kein Kabel (Entscheidung Sonnet nach Machbarkeit, i
 import math, os
 from kern import teil, p, a, VAR, Teil, quader, zylinder, rohr, bohrungen, setze, einbau, FreeCAD, Part, V
 
+S14 = os.environ.get("G5_S14") == "1"        # Profil S14 (VER-018): Geraete auf dem Grundrahmen BT-793 unter der gemeinsamen Haube BT-792, kein Dopplerblech, Lage aus A_s14_lage
 S13B = os.environ.get("G5_S13B") == "1"      # Profil S13b: Geräte in den Bereichen 1/2 auf dem Deckel (V-016), Dopplerblech mit Einpressmuttern
 
 
@@ -20,12 +21,13 @@ def _geraet_system(ctx, bt):
     L, B, H = p(bt, "laenge_mm"), p(bt, "breite_mm"), p(bt, "hoehe_mm")
     x0, y0, dr = p(bt, "lage_x_mm"), p(bt, "lage_y_mm"), p(bt, "drehung_grad")
     if S13B: lg = a("A_s13b_lage")[bt]; x0, y0, dr = lg["x"], lg["y"], lg["dreh"]      # S13b (V-016): Lage in den Bereichen 1/2 aus Annahme A_s13b_lage
+    if S14: lg = a("A_s14_lage")[bt]; x0, y0, dr = lg["x"], lg["y"], lg["dreh"]        # S14 (VER-018): Lage aus Machbarkeit (ergebnis_s14/machbarkeit_suche.json)
     ue, tk = a("A_s13_konsole_mm")
     if dr % 90.0 != 0.0: raise SystemExit(f"Drehung {dr} Grad bei {bt} nicht Vielfaches von 90 (Lage-Akte gilt für Hüllquader achsparallel)")
     quer = int(round(dr / 90.0)) % 2 == 1
     ex, ey = (B, L) if quer else (L, B)                       # Ausdehnung des Hüllquaders in Welt-x und -y
     cx, cy = x0 + ex / 2, y0 + ey / 2
-    z0 = ctx.z_deckel_o
+    z0 = ctx.z_deckel_o + (p("BT-793", "dicke_mm") if S14 else 0.0)      # S14: Konsole steht auf dem Grundrahmen (Dicke aus Akte)
     return dict(L=L, B=B, H=H, ue=ue, tk=tk, pl=einbau(cx, cy, z0 + tk, (0, 0, 1), dr), pl_k=einbau(cx, cy, z0, (0, 0, 1), dr), z0=z0, ex=ex, ey=ey, cx=cx, cy=cy)
 
 
@@ -58,10 +60,11 @@ def _gerat(ctx, bt, kurz):
     pts = [(sx * (L / 2 + ue / 2), sy * (B / 2 + ue / 2)) for sx in (-1, 1) for sy in (-1, 1)]
     kons = bohrungen(kons, [(x, y, -1) for x, y in pts], loch / 2, tk + 2)
     teile.append(Teil(f"Konsole_{kurz}", setze(kons, pl_k), "Al"))
-    for x, y in pts:                                           # M6 in den Deckel BT-520 (Schaft schneidet den Deckel, wie bei den Steckern der Schaltbox)
+    for x, y in pts:                                           # M6 in den Deckel BT-520 (Schaft schneidet den Deckel, wie bei den Steckern der Schaltbox); S14: M6 in den Grundrahmen BT-793
         w = pl_k.multVec(V(x, y, tk))
+        if S14: ctx.schrauben.append(dict(typ="Sechskant", d=sd, l=tk + p("BT-793", "dicke_mm") - 0.2, placement=FreeCAD.Placement(w, pl_k.Rotation), bt=bt, **{"in": ["BT-793"]})); continue
         ctx.schrauben.append(dict(typ="Sechskant", d=sd, l=tk + min(a("A_e2d_stecker_schraube_einzug_mm"), ctx.dec - 0.2), placement=FreeCAD.Placement(w, pl_k.Rotation), bt=bt, **{"in": ["BT-520"]}))
-    if S13B and os.environ.get("G5_S13B_DOPPLER", "1") == "1":      # Dopplerblech unter dem Deckel (G5_S13B_DOPPLER=0: ohne, nur zum Vergleich) mit Einpressmuttern M6 (Annahme Opus, B-BAT-068); Schraube reicht durch Deckel und Blech
+    if S13B and not S14 and os.environ.get("G5_S13B_DOPPLER", "1") == "1":      # Dopplerblech unter dem Deckel (G5_S13B_DOPPLER=0: ohne, nur zum Vergleich) mit Einpressmuttern M6 (Annahme Opus, B-BAT-068); Schraube reicht durch Deckel und Blech
         td, dueb = a("A_s13b_doppler_mm"); dmu, hmu = a("A_s13b_einpressmutter_mm"); zo = -ctx.dec
         dp = quader(-L / 2 - ue - dueb, -B / 2 - ue - dueb, zo - td, L / 2 + ue + dueb, B / 2 + ue + dueb, zo)
         dp = bohrungen(dp, [(x, y, zo - td - 1) for x, y in pts], loch / 2, td + 2)
