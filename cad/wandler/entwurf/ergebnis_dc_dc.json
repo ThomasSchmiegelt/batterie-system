@@ -1,0 +1,19 @@
+{
+ "hinweis": "KI-generiert, ENTWURF, nicht freigegeben. HÜLLMODELL (Maße = ANNAHME, Kaufteil, kein Typ). Ersatz durch Datenblatt-Maße bei Typwahl. Erzeugt von cad/wandler/wandler.py",
+ "beschreibung": "DC/DC (BT-790) 800 V -> 12/48 V, 5 kW, LLC isoliert (ENT-217)",
+ "quelle": "ENT-217/ENT-218, W56; Maße = Annahme",
+ "masse_annahme_mm": {
+  "L": 160.0,
+  "B": 130.0,
+  "H": 55.0,
+  "flansch": 6.0
+ },
+ "bbox_mm": [
+  180.0,
+  150.0,
+  61.0
+ ],
+ "volumen_L": 1.353,
+ "stueck": 6,
+ "gueltig": true
+}

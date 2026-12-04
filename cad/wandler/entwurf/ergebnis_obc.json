@@ -1,0 +1,19 @@
+{
+ "hinweis": "KI-generiert, ENTWURF, nicht freigegeben. HÜLLMODELL (Maße = ANNAHME, Kaufteil, kein Typ). Ersatz durch Datenblatt-Maße bei Typwahl. Erzeugt von cad/wandler/wandler.py",
+ "beschreibung": "OBC (BT-791) AC 230 V -> 800 V, einphasig, PFC + LLC (ENT-218)",
+ "quelle": "ENT-217/ENT-218, W56; Maße = Annahme",
+ "masse_annahme_mm": {
+  "L": 250.0,
+  "B": 200.0,
+  "H": 80.0,
+  "flansch": 8.0
+ },
+ "bbox_mm": [
+  270.0,
+  220.0,
+  88.0
+ ],
+ "volumen_L": 4.579,
+ "stueck": 7,
+ "gueltig": true
+}
