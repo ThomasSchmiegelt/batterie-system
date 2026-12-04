@@ -1,0 +1,4 @@
+# Fortschritt Viewer-Baum (KI-generiert, Sonnet 5.5, 2026-12-04)
+- Teil A fertig 20:0x: sketch-to-prompt Commit 822384d (server.py, static/index.html, README.md). Test Port 8766/8767 mit Playwright: Baum, Dreifachzustand, Prompt-Äste OK; flaches Modell OK. skizze-bt710 neu gestartet (Port 8765).
+- Teil B (export_baum.py, Bilder, GIF): offen, wartet auf Abschnitt "S13b" in cad/teilmontage/VER-017_ERGEBNIS.md (Stand: nicht vorhanden).
+- 2026-12-04 20:2x Teil B fertig: pm/vorentwurf/export_baum.{py,sh} (Quelle cad/teilmontage/ausgabe_s13b_ohne_doppler), Baum pm/vorentwurf/BT-710/batterie_gesamt_S13b/ (196 STL, 17 MB, 1464 Teile, 0 ohne Zuordnung; Zuordnung über BT_NNN-Gruppen im CAD), Bilder + GIF in praesentation/linkedin/2026-12_batterie_baum/, Viewer-Commit 2 (Farbe je Hauptast, Start eingeklappt), Folienbaustein praesentation/bausteine/Viewer_Baum.md. Offen: docs/08-Zeile (Vorschlag in Rückgabe), Opus-Prüfung.
