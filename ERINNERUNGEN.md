@@ -4,6 +4,12 @@ KI-generiert (Claude Opus).
 
 
 
+## 2026-12-04: Gesamtauswertung aller Dokumente + Obsidian-Graphen (PI, qwen3.8)
+- **Auftrag Autor:** „alle Dokumente auswerten, es darf aber keine Datei gelöscht werden“ + „diese Dokumente in einem Wissensgraphen darstellen, vielleicht Obsidian“.
+- **Erledigt:** (a) Gesamtauswertung als `AUSWERTUNG_2026-12-04.md` (Repo-Root, v0.1 Entwurf): Landkarte aller Bereiche, Kernzahlen mit Fundstellen (Energie 73,9/74,3 kWh; Masse 626,8/486,4 kg verfehlt; Kosten 88,8/117,8 €/kWh; Spreizung LFP 9,6 K verfehlt; Crash 17–178 J verfehlt; 20/14/5/3 Verifikation; 218/218 Akten; 86 zitierte Recherchen), Stärken, Risiken, offene Punkte top 9, Fazit. (b) Obsidian-Vault `wissen/` genutzt (existiert schon, 1.077 Notizen, Farben je Typ): neue Notiz `wissen/AUSWERTUNG_2026-12-04.md` mit Wikilinks zu 20+ vorhandenen Knoten (Dokumente, REQ, Befunde, Vorgänge, Bauteil, W56, Bericht, Start). (c) Fehlende Zielnoten nachgelegt (beide jünger als die letzte Vault-Erzeugung 2026-12-02, beide neu, nicht ersetzt): `wissen/Recherche/W56.md`, `wissen/Befund/B-BAT-065.md`; alle Verweis-Ziele geprüft (0 fehlend).
+- **Keine Datei gelöscht oder ersetzt**, nur 4 neue Dateien (1 Dokument, 3 Vault-Notizen). HTML-Graph-Alternative: `pm/plan/wissensnetz.html` (im Browser, filterbar).
+- **Offen:** (a) Registrierung der Auswertung in `docs/00_dokumentenlenkung.md` (BAT-DOC-AW1 Vorschlag) + Freigabe Opus/Autor; (b) `wissensnetz.py` so ergänzen, dass die 3 manuellen Vault-Notizen bei der nächsten Erzeugung überleben (sonst verschwinden sie beim Leeren von `wissen/`); (c) Beobachtung qwen3.8: keine Auffälligkeiten in dieser Sitzung.
+
 ## 2026-12-03: pi-Trunkierung „Response was truncated before completion“ – Ursache und Fix (PI, qwen3.8)
 - **Symptom:** pi meldet wiederholt „Response was truncated before completion“ (stopReason `length`).
 - **Ursache (nachgewiesen):** pi liest `~/.pi/agent/models.json` **einmal beim Session-Start** und nimmt dann `model.maxTokens` pro Anfrage. Die betroffene Session startete **08:27**, also *vor* der Erhöhung; dadurch lief *jede* Trunkierung auf exakt `out=16000` (alte Grenze). Eine Änderung von `models.json` wirkt sich in einer **laufenden** Session nicht aus.
