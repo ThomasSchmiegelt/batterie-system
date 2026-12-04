@@ -1180,6 +1180,10 @@
    "steckfreigang_mm": {
     "wert": null,
     "entscheidung": null
+   },
+   "hv40_versatz_y_mm": {
+    "wert": null,
+    "entscheidung": null
    }
   },
   "BT-740": {
@@ -1251,6 +1255,38 @@
    "lebensdauer_h": {
     "wert": null,
     "entscheidung": null
+   },
+   "laenge_mm": {
+    "wert": null,
+    "entscheidung": null
+   },
+   "breite_mm": {
+    "wert": null,
+    "entscheidung": null
+   },
+   "hoehe_mm": {
+    "wert": null,
+    "entscheidung": null
+   },
+   "masse_kg": {
+    "wert": null,
+    "entscheidung": null
+   },
+   "lage_x_mm": {
+    "wert": null,
+    "entscheidung": null
+   },
+   "lage_y_mm": {
+    "wert": null,
+    "entscheidung": null
+   },
+   "drehung_grad": {
+    "wert": null,
+    "entscheidung": null
+   },
+   "befestigung": {
+    "wert": null,
+    "entscheidung": null
    }
   },
   "BT-791": {
@@ -1267,6 +1303,38 @@
     "entscheidung": null
    },
    "bidirektional": {
+    "wert": null,
+    "entscheidung": null
+   },
+   "laenge_mm": {
+    "wert": null,
+    "entscheidung": null
+   },
+   "breite_mm": {
+    "wert": null,
+    "entscheidung": null
+   },
+   "hoehe_mm": {
+    "wert": null,
+    "entscheidung": null
+   },
+   "masse_kg": {
+    "wert": null,
+    "entscheidung": null
+   },
+   "lage_x_mm": {
+    "wert": null,
+    "entscheidung": null
+   },
+   "lage_y_mm": {
+    "wert": null,
+    "entscheidung": null
+   },
+   "drehung_grad": {
+    "wert": null,
+    "entscheidung": null
+   },
+   "befestigung": {
     "wert": null,
     "entscheidung": null
    }

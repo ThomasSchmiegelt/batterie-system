@@ -1362,7 +1362,8 @@
       "merkmale": {
         "anzahl": null,
         "nennstrom_A": null,
-        "steckfreigang_mm": null
+        "steckfreigang_mm": null,
+        "hv40_versatz_y_mm": null
       }
     },
     {
@@ -1466,7 +1467,15 @@
         "topologie": null,
         "isolation_kV": null,
         "effizienz_min_pct": null,
-        "lebensdauer_h": null
+        "lebensdauer_h": null,
+        "laenge_mm": null,
+        "breite_mm": null,
+        "hoehe_mm": null,
+        "masse_kg": null,
+        "lage_x_mm": null,
+        "lage_y_mm": null,
+        "drehung_grad": null,
+        "befestigung": null
       }
     },
     {
@@ -1485,7 +1494,15 @@
         "leistung_kW": null,
         "topologie": null,
         "anzahlphasen": null,
-        "bidirektional": null
+        "bidirektional": null,
+        "laenge_mm": null,
+        "breite_mm": null,
+        "hoehe_mm": null,
+        "masse_kg": null,
+        "lage_x_mm": null,
+        "lage_y_mm": null,
+        "drehung_grad": null,
+        "befestigung": null
       }
     }
   ]
