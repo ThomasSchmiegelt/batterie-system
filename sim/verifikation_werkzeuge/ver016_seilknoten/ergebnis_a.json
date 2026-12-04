@@ -1,0 +1,50 @@
+{
+ "delta_theo_m": 0.00013541666666666663,
+ "quelle": "ERWARTUNG.md Fall A (Lehrbuch, ebene Spannung)",
+ "C3D8": [
+  {
+   "netz": "16x4x8",
+   "u_y_m": -4.32465e-05,
+   "abweichung_prozent": -68.06412307692308,
+   "dauer_s": 0.0569307804107666,
+   "fehler": 0
+  },
+  {
+   "netz": "40x8x16",
+   "u_y_m": -0.000104296,
+   "abweichung_prozent": -22.981415384615364,
+   "dauer_s": 0.8481788635253906,
+   "fehler": 0
+  },
+  {
+   "netz": "80x8x16",
+   "u_y_m": -0.000139771,
+   "abweichung_prozent": 3.215507692307708,
+   "dauer_s": 1.7373485565185547,
+   "fehler": 0
+  }
+ ],
+ "S4": [
+  {
+   "netz": "10",
+   "u_y_m": -0.000148155,
+   "abweichung_prozent": 9.406769230769253,
+   "dauer_s": 0.012361764907836914,
+   "fehler": 0
+  },
+  {
+   "netz": "20",
+   "u_y_m": -0.000149629,
+   "abweichung_prozent": 10.495261538461566,
+   "dauer_s": 0.018756866455078125,
+   "fehler": 0
+  },
+  {
+   "netz": "40",
+   "u_y_m": -0.000150008,
+   "abweichung_prozent": 10.775138461538493,
+   "dauer_s": 0.03316354751586914,
+   "fehler": 0
+  }
+ ]
+}

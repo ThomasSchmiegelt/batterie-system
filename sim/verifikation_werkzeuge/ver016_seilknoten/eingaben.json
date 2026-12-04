@@ -1,0 +1,30 @@
+{
+  "_kommentar": "VER-016: alle Eingaben. Kein .get-Default im Code (AGENTS.md, Rechenfehler-Regel 2). Fall A = aktiver; B/C blockiert (B-BAT-066).",
+  "allgemein": {
+    "E":  {"wert": 2.1e11, "einheit": "Pa",  "quelle": "Stahl, Verifikationsskala (Annahme)"},
+    "nu": {"wert": 0.3,    "einheit": "-",   "quelle": "Stahl, Verifikationsskala (Annahme)"}
+  },
+  "fall_a_streifenbalken": {
+    "L": {"wert": 5.0,     "einheit": "m",   "quelle": "Annahme (Verifikationsskala)"},
+    "b": {"wert": 1.0,     "einheit": "m",   "quelle": "Annahme (Breite, b >> h -> ebene Spannung)"},
+    "h": {"wert": 0.1,     "einheit": "m",   "quelle": "Annahme (Dicke)"},
+    "F": {"wert": 1000.0,  "einheit": "N",   "quelle": "Annahme (Punktlast, Mitte)"},
+    "netze_C3D8": {"wert": [[4,1,2],[8,2,4],[16,4,8]], "einheit": "-", "quelle": "Netzstudie (Annahme)"},
+    "netze_S4R":  {"wert": [10, 20, 40],     "einheit": "-", "quelle": "Netzstudie (Annahme)"}
+  },
+  "fall_b_capstan": {
+    "_status": "blockiert (B-BAT-066: Reibung inaktiv in ccx-Build 2023-07-29)",
+    "mu":  {"wert": 0.3,   "einheit": "-",   "quelle": "Annahme (Stahl/Stahl 0.3-0.6, PI-Recherche ausstehend)"},
+    "T1":  {"wert": 1.0,   "einheit": "N",   "quelle": "Annahme"},
+    "theta_pi": {"wert": 1.0, "einheit": "-", "quelle": "Halbkreis (Annahme)"},
+    "netz": {"wert": [8,16,32], "einheit": "-", "quelle": "Umlaufsegmente (Annahme)"}
+  },
+  "fall_c_knoten": {
+    "_status": "blockiert (B-BAT-066: Reibung inaktiv in ccx-Build 2023-07-29)",
+    "R":  {"wert": 1.0,    "einheit": "m",   "quelle": "Annahme (Verifikationsskala)"},
+    "F":  {"wert": 2000.0, "einheit": "N",   "quelle": "Annahme"},
+    "mu": {"wert": 0.5,    "einheit": "-",   "quelle": "Annahme (Seil auf Seil)"},
+    "grenze_durchrutschen": {"wert": 0.2, "einheit": "m", "quelle": "Kriterium, s. ERWARTUNG (Annahme)"},
+    "netz": {"wert": [24,48,96], "einheit": "-", "quelle": "Schlaufensegmente (Annahme)"}
+  }
+}
