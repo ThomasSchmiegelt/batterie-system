@@ -109,3 +109,17 @@ Die Auswahl der Gerätemaße, Methodenwahl und Deutung gehören Opus (Annahmen i
 
 ---
 *KI-generiert (Claude Sonnet 5.5, 2026-12-04). Entwurf, nicht freigegeben, Prüfer Opus offen, Freigabe nur der Autor. Dok.-Nr. VER-017 (Ergebnis), Version 0.1.*
+
+## Bewertung Opus (2026-12-04)
+- **Prüfung an Rohdaten:**
+  - p1i_LFP.json: 2 Einträge, nur die HV250-Schienen.
+  - pruefung_LFP.txt: 12 Kollisionszeilen, keine davon an OBC, DC/DC oder deren Steckern.
+  - ERC-Berichte: 0 Fehler, 90/96/46 Warnungen.
+  - Bilder angesehen: S13_iso.png und anschlussplan_pack.png (lesbar).
+  - Alles stimmt mit dem Bericht überein.
+- **Urteil: PASS** nach den 5 Punkten, mit 15 benannten Fehlern. Die wichtigsten:
+  - **B-BAT-068:** Die Geräte stehen auf dem Deckel mit 2 mm, der trägt kein M6. Konsole oder Querträger nötig, Rückfrage an den Autor.
+  - Zweig 5: Der Kabelkörper durchdringt den Schlauch (992 mm³), und der Abstand zur Wanne ist 0 mm.
+  - P2 hat weiterhin 57 Verletzungen.
+- **Annahmen Opus:** Die Annahmen `A_s13_*` und Zufallsstartwert 104 (die wenigsten Paare) bleiben „vorgeschlagen“. HV40 +130,6 mm (ENT-235) geht dem Autor zur Freigabe vor.
+- **Anschlussplan:** OBC und DC/DC hängen gemeinsam an einer 40-A-Sicherung. Getrennte Absicherung je Gerät kommt als Frage an den Autor.

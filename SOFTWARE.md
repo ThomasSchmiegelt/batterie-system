@@ -18,7 +18,7 @@ KI-generiert (Claude Opus). Jeder Eintrag wurde auf diesem Rechner aufgerufen.
 | Recherche Wissen | Skill `web-recherche` (Wikipedia, OSTI, OpenAlex, arXiv) | 0.1.0 | `~/.hermes/skills/cae/web-recherche/` | aus Fusion, 29 Belege 0 Fehler |
 | Lokaler Agent | PI + ollama `qwen-gross` (27B, 64k) | – | `~/.npm-global/bin/pi` | aus Fusion und Moltbot |
 | Festigkeit, Seitencrash quasistatisch | CalculiX | 2.21 | `ccx` (`~/.local/bin/ccx`) | Version ✓ (2026-11-12) |
-| Skizze am 3D-Modell → Prompt (Pre/Post) | Sketch-to-Prompt (eigenes Projekt, MIT) | – | `python3 -m sketch_to_prompt.server <ordner>` in `~/sketch-to-prompt` | aus Fusion |
+| Skizze am 3D-Modell → Prompt (Pre/Post) | Sketch-to-Prompt (eigenes Projekt, MIT) | – | `python3 -m sketch_to_prompt.server <ordner>` in `/mnt/chaostotal/KI_Werkstatt/cae_projekte/hermes/sketch-to-prompt` (Autor 2026-12-04) | aus Fusion |
 | Wissensgraph (Notizen aus dem Wissensnetz) | Obsidian (kostenlos auch gewerblich laut obsidian.md/license, Stand 20.02.2025; nicht quelloffen) | – | **nicht installiert**; Vault = Projektordner, Notizen unter `wissen/` | – |
 | Unternehmenspräsentation (.pptx, PDF) | python-pptx (MIT) + LibreOffice (System, Umwandlung in PDF) | – | python-pptx 1.0.2 installiert in .venv (2026-11-23, Vorgang B5); `soffice --headless --convert-to pdf` | LibreOffice vorhanden |
 | Dynamische Crash-Rechnung X2 (explizit) | OpenCourant latest-20261011 (AGPLv3, intern genutzt, nicht weitergegeben) | latest-20261011 | `source /home/cae/cae_projekte/werkzeuge/opencourant/umgebung.sh`, dann `starter_linux64_gf -i <_0000.rad> -np 1` und `engine_linux64_gf -i <_0001.rad>` (nur CPU, `OMP_NUM_THREADS`); Rauchtest TWISBEAM bestanden (Referenz ref.extract identisch) | nur Nutzerverzeichnis, ohne sudo |
