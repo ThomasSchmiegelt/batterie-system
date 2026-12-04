@@ -7,7 +7,7 @@ ROOT = Path(__file__).resolve().parents[2]
 os.environ.setdefault("G5_AUSGABE", "cad/teilmontage/ausgabe")
 os.environ.setdefault("G5_STEP", "0")
 ALLE = "zelle,schaltbox,verbinder,elektronik,kaufteile,normteile,gehaeuse,kuehlung"   # Standard: alle Module (Kosten steckt in schaltbox_leitung, Rest ca. 40 s); TEIL_NUR=... verkleinert
-os.environ["G5_NUR"] = os.environ.get("TEIL_NUR", ALLE)
+os.environ["G5_NUR"] = os.environ.get("TEIL_NUR", ALLE + (",wandler" if os.environ.get("G5_WANDLER") == "1" else ""))      # VER-017: Modul wandler nur im Profil S13
 print("TEILMONTAGE G5_NUR =", os.environ["G5_NUR"], "AUSGABE =", os.environ["G5_AUSGABE"], "OHNE_CACHE =", os.environ.get("TEIL_OHNE_CACHE", "0"), flush=True)
 sys.path.insert(0, str(ROOT / "cad/baukasten")); sys.path.insert(0, str(Path(__file__).resolve().parent))
 import importlib, kern as K, cache, FreeCAD, Part

@@ -17,7 +17,7 @@ import kern as K
 from kern import VAR, ROOT
 import importlib
 
-MODULFOLGE = ["zelle", "schaltbox", "verbinder", "elektronik", "kaufteile", "normteile", "gehaeuse", "kuehlung"]   # Gehäuse/Kühlung zuletzt: lesen Lagen, die andere Module in ctx ablegen
+MODULFOLGE = ["zelle", "schaltbox", "verbinder", "elektronik", "kaufteile", "wandler", "normteile", "gehaeuse", "kuehlung"]   # Gehäuse/Kühlung zuletzt: lesen Lagen, die andere Module in ctx ablegen
 KOLL_MM3 = 1.0          # Schnittvolumen unter 1 mm³ = Kontakt, kein Fehler
 MASSE_TOL = 0.03        # ERW-G5
 OUT = ROOT / os.environ.get("G5_AUSGABE", "cad/baukasten/ausgabe"); (OUT / "step").mkdir(parents=True, exist_ok=True)
@@ -28,6 +28,10 @@ SL = json.load(open(ROOT / f"pm/bauteile/stueckliste_{VAR}.json", encoding="utf-
 if str(SL.get("version")) < "0.3":
     raise SystemExit(f"Stückliste {VAR} ist Version {SL.get('version')}, montage.py braucht SL3 (≥ 0.3)")
 POS = SL["positionen"]
+if os.environ.get("G5_WANDLER") == "1":      # VER-017 (S13): OBC/DC-DC auf der oberen Ebene; die Stückliste hat für BT-790/791 noch keine Position (Opus), deshalb Hilfspositionen nur in diesem Profil, ohne Stückzahl- und Massenprüfung
+    POS = list(POS) + [dict(pos="790.1", bt="BT-790", benennung="DC/DC-Wandler (Hüllmodell S13)", geometrie=dict(generator="wandler.dcdc")),
+                       dict(pos="791.1", bt="BT-791", benennung="OBC (Hüllmodell S13)", geometrie=dict(generator="wandler.obc")),
+                       dict(pos="S13.1", bt="BT-730", benennung="HV40-Gegenstecker und Zuleitungs-Freiraum zu OBC/DC-DC (S13)", geometrie=dict(generator="wandler.hv40_zuleitung"))]
 mk = f"menge_{VAR}"
 
 for m in MODULFOLGE:                       # Module laden → Generatoren melden sich in K.REGISTRY an

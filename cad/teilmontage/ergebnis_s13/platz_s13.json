@@ -1,0 +1,43 @@
+{
+ "geraete": {
+  "DCDC": {
+   "huellquader_mm": [
+    1255.0,
+    925.0,
+    120.0,
+    1495.0,
+    1105.0,
+    220.0
+   ],
+   "min_abstand_hv_bt430_mm": [
+    1000000000.0,
+    null
+   ],
+   "abstand_schaltbox_wanne_mm": [
+    62.29,
+    "Schaltbox_Wanne"
+   ]
+  },
+  "OBC": {
+   "huellquader_mm": [
+    905.0,
+    925.0,
+    120.0,
+    1205.0,
+    1125.0,
+    220.0
+   ],
+   "min_abstand_hv_bt430_mm": [
+    1000000000.0,
+    null
+   ],
+   "abstand_schaltbox_wanne_mm": [
+    1000000000.0,
+    null
+   ]
+  }
+ },
+ "hv40": {
+  "wanne_innen_x0_mm": 1567.0
+ }
+}

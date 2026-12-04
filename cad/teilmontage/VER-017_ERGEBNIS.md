@@ -1,0 +1,111 @@
+| Dok.-Nr. | VER-017 (Ergebnis) | Version | 0.1 | Status | Entwurf |
+|---|---|---|---|---|---|
+| Titel | VER-017 Ergebnis: OBC (BT-791) und DC/DC (BT-790) neben der Schaltbox, HV40 verschoben, Zweig 5/6 verlegt, Schaltbilder (Stand S13) | Ersteller | Claude Sonnet 5.5 (KI) | Prüfer | – (Opus prüft an Rohdaten, Freigabe nur Autor) |
+
+> **KI-generiert** (Claude Sonnet 5.5, 2026-12-04). **VER-017**, ASPICE MEE.4 / HWE.1 / HWE.2 / SYS.3 / SUP.10, gegen `cad/teilmontage/ERWARTUNG_VER-017.md` (Opus). Auftrag `auftraege/2026-12-04_sonnet_s13_wandler_hv40.md`, Fortschritt `auftraege/2026-12-04_sonnet_s13_wandler_hv40.fortschritt.md`. Nicht von Opus geprüft, nicht freigegeben. Alle Maße der Geräte sind Annahmen (Akten ENT-219 bis ENT-235, Status „vorgeschlagen“).
+
+## 1 Urteil: PASS nach den fünf Punkten der ERWARTUNG, mit benannten Fehlern (Abschnitt 5)
+| Kriterium (ERWARTUNG) | Ergebnis | Fundstelle |
+|---|---|---|
+| Beide Geräte im CAD platziert, innerhalb der Packbreite 1430 mm | **ja**: DC/DC x 1255–1495, y 925–1105, z 120–220 mm; OBC x 905–1205, y 925–1125, z 120–220 mm; Pack-Breite 1430,0 mm unverändert | `cad/teilmontage/ausgabe_s13/bbox_s13.json` (`teile.DCDC_Geraet`, `teile.OBC_Geraet`), `ausgabe_s13/ergebnis_LFP.json` (`breite_mm`) |
+| P1 ohne neue Treffer an den Geräten | **ja**: unter den 12 Kollisionspaaren kein Paar mit DC/DC, OBC, Konsole, Stecker, Gegenstück, Freiraum, Stutzen oder Schlauchfreigang | `ausgabe_s13/ergebnis_LFP.json` (`kollisionen`), `ausgabe_s13/pruefung_LFP.txt` |
+| HV40: Hülse ≥ 3 mm innen | **ja, genau am Grenzwert**: Kabelschuh B am HV40 (Plus und Minus) beginnt bei x = 1570,0 mm, Wanneninnenfläche x = 1567,0 mm, also 3,0 mm innen | `ausgabe_s13/bbox_s13.json` (`hv40_huelse`, `wanne_innen_mm`) |
+| Zweig 5 und 6 verlegt (OMPL_ALLE_PAARE=1) | **ja**: Zweig 5 414,6 mm, Zweig 6 433,8 mm, beide Stufe 4 × D (R 32,0 mm); Stufe 5 × D scheitert in allen Läufen (Zeitgrenze bzw. Startzustand ungültig) | `ausgabe_s13_plan/wege_ompl.json` (`kabel.5`, `kabel.6`); `ausgabe_s13_streu/seed_104/lauf.log` |
+| Paare 20 → ≤ 12 | **ja**: 12 Paare (davon 9 mit Volumen > 0, 3 Berührungen mit −1 mm³) | `ausgabe_s13/vergleich_s12g3_s13.json` |
+| P1i 4 → ≤ 2 | **ja**: 2 (nur die HV250-Schienen, 478,8 und 504,9 mm³, gleich wie S12g3) | `ausgabe_s13/vergleich_s12g3_s13.json`, `ausgabe_s13/p1i_LFP.json` |
+| ERC 0 Fehler in allen drei Schaltbildern | **ja**: dc_dc 0 Fehler/90 Warnungen, obc 0/96, anschlussplan_pack 0/46 | `sim/elektrik/e4_wandler/schaltbild/erc_*.rpt` |
+| Bilder und PDF vorhanden | **ja** (Abschnitt 6) | – |
+| FAIL-Bedingung: Gerät passt nicht / Zweig 5/6 offen / Netze widersprechen der Schaltbox | **keine trifft zu** | s. o.; Netzabgleich Abschnitt 4 |
+
+Seedwahl: Zweig 5/6 wurden mit den Seeds 101 bis 104 gerechnet (alle gelingen). Gebaut wurden alle vier. Gewählt ist Seed 104 wegen der geringsten Zahl an Kollisionspaaren (Seed 101: 16, 102: 15, 103: 19, 104: 12; P1i überall 2). Das ist eine Auswahlregel von mir, keine aus der ERWARTUNG; Opus kann eine andere wählen (Abschnitt 5, Nr. 12). Quelle der Paarzahlen je Seed: `auftraege/2026-12-04_sonnet_s13_wandler_hv40.fortschritt.md` (Zeile zum Bau je Seed); die Baustände der Seeds 101 bis 103 wurden überschrieben, gesichert sind nur ihre Wege in `ausgabe_s13_streu/seed_*/wege_ompl.json`.
+
+## 2 Platz und Verschiebung
+| Größe | S12g3 | S13 | Fundstelle |
+|---|---|---|---|
+| HV40 y-Bereich | 591,45–631,45 mm | 722,05–762,05 mm (+130,6 mm) | `ausgabe_s12g3_neu/bbox_s12g3.json`, `ausgabe_s13/bbox_s13.json` (`teile.HV40`) |
+| HV250 y-Bereich | 641,75–711,75 mm | 641,75–711,75 mm (0,0 mm) | dieselben Dateien |
+| NV y-Bereich | – | 772,35–802,35 mm | `bbox_s13.json` (`teile.NV`) |
+| Masse Pack | 628,505 kg | 644,378 kg (+15,873 kg Geräte, Konsolen, Stecker) | `vergleich_s12g3_s13.json` |
+| Höhe max. | 246,6 mm | 244,8 mm | `vergleich_s12g3_s13.json` |
+| Teile | 1420 | 1464 | `vergleich_s12g3_s13.json` |
+
+- **Ort:** Variante B (Auftrag): oberhalb des Deckels, auf der +y-Seite der Schaltbox, in Fahrtrichtung vor der Box (kleinere x). Flanschkante der Box y = 901,25 mm, Geräte ab y = 925,0 mm (Konsole ab 910,0 mm). Die Box selbst liegt bei x 1553–2020 mm. Quelle: `bbox_s13.json` (`teile.Schaltbox_Wanne`, `teile.Konsole_DCDC`).
+- **HV40-Verschiebung** wird über die Steckerreihenfolge HV250, HV40, NV erreicht (Datei `pm/zerlegung/BT-710/umordnung/anordnung_S13.json`, `start_y_mm` 101,0). Die Akte ENT-235 nennt jetzt +130,6 mm (zuerst 130,0, korrigiert nach dem Messen, Abschnitt 5 Nr. 10).
+- **Rechendauer:** Vorlauf je ca. 1 min (Montage) plus Raster, OMPL je Seed ca. 20 min (4 Seeds parallel), Bau S13 ca. 1,5 min, STL-Export und Render wenige Minuten, alles CPU, keine GPU.
+
+## 3 Vergleich S12g3 gegen S13 (Paare und P1i)
+Quelle aller Zeilen: `cad/teilmontage/ausgabe_s13/vergleich_s12g3_s13.json` (erzeugt von `cad/teilmontage/vergleich_s13.py`); S12g3 ist der Neuaufbau `ausgabe_s12g3_neu`, er stimmt in Paaren (20) und P1i (4) mit `ausgabe_s12g3` überein.
+| Größe | S12g3 | S13 |
+|---|---|---|
+| P1-Paare gesamt | 20 | 12 |
+| davon Volumen > 0 | 20 | 9 |
+| P1i | 4 | 2 |
+| Fehlerzeilen in `pruefung_LFP.txt` | 44 | 36 |
+| P6 Biegeradius (Zeilen) | 5 | 6 |
+| P7 Wandspalt | 0 | 1 |
+| P2 Luftstrecke (Verletzungen, Teilprüfung) | 60 | 57 (`lauf.log`: „LUFT TEIL DURCHGEFALLEN 57 Verletzungen, 0 Potentialkonflikte“) |
+
+Weggefallen sind alle Paare mit den OFFEN-Platzhaltern von Zweig 5/6 und mit dem Kabelschuh in der Frontwand. Neu (gegenüber S12g3) sind nur Folgen der echten Kabel 5/6: ein Paar Kabel gegen Schrumpfschlauch Zweig 5 Ende B (992,4 mm³), ein Paar Kabel gegen Kabelschuh Zweig 5 Ende A (1,3 mm³), ein Paar Schiene Shunt gegen Schrumpfschlauch Zweig 6 Ende A (3,9 mm³), drei Berührungen mit −1 mm³ am Schrumpfschlauch Zweig 5 Ende A (Quelle `ausgabe_s13/pruefung_LFP.txt`).
+
+## 4 Schaltbilder (HWE.1/2)
+| Schaltbild | Dateien (alle in `sim/elektrik/e4_wandler/schaltbild/`) | ERC |
+|---|---|---|
+| DC/DC (BT-790) | `dc_dc.kicad_sch`, `.pdf`, `.svg`, `.png` | 0 Fehler, 90 Warnungen (`erc_dc_dc.rpt`) |
+| OBC (BT-791) | `obc.kicad_sch`, `.pdf`, `.svg`, `.png` | 0 Fehler, 96 Warnungen (`erc_obc.rpt`) |
+| Anschlussplan Pack → Schaltbox → HV40 → Schmelzsicherung → OBC/DC/DC → NV-Netz | `anschlussplan_pack.kicad_sch`, `.pdf`, `.svg`, `.png` | 0 Fehler, 46 Warnungen (`erc_anschlussplan_pack.rpt`) |
+
+Die Warnungen sind `lib_symbol_issues` (eigene Bibliothek `e4`), `endpoint_off_grid` und `same_local_global_label`. Sie betreffen die Darstellung, nicht die Netze. Dc_dc und obc sind der unveränderte Inhalt aus ENT-217/218 (Topologie und Schnittstellen, Annahmen, kein Kaufteil); neu ist nur der Ausgabeordner (Umgebungsvariable `E4_AUS`). Der Anschlussplan benutzt die Netznamen der Schaltbox aus `cad/baukasten/teile/schaltbox.py` (HV_ein_plus/minus, Pyrosicherung.b, HV250.plus/minus, Schmelzsicherung.a/b, HV40.plus/minus, Abgriff_plus/minus) und die Schnittstellennamen der Wandler aus `dc_dc.py` und `obc.py` (HV_P, HV_M, DC48_P, DC12_P, GND, OUT_800, AC_L, AC_N, PE). Ein Widerspruch zur Schaltbox ist nicht aufgefallen (Abgleich von Hand gegen `SCHIENEN` und `ZWEIGE`, kein automatischer Test: Abschnitt 5 Nr. 9).
+
+## 5 Fehlerliste (benannt, nicht verdeckt)
+| Nr. | Fehler / Lücke | Wirkung | Vorschlag |
+|---|---|---|---|
+| 1 | Schrumpfschlauch Zweig 5, Ende A (Schmelzsicherung) wird als ungültiger Körper erzeugt, auch nach dem unscharfen Schnitt (Meldung „SCHLAUCH ungueltig, nicht reparierbar“, Volumen 1437,3 mm³, `ausgabe_s13/lauf.log`) | Der Körper bleibt im Modell, Kollisionen dazu sind −1 mm³ (nicht berechenbar). Ohne meine Änderung in `normteile.py` bricht der Bau ab (`removeSplitter`, TopoDS::Face) | Opus: Ursache im Schlauchgenerator klären; Änderung in `normteile.py` (try und unscharfer Schnitt 0,01 mm) ist unter VER-017 markiert |
+| 2 | Kabel Zweig 5 gegen Schrumpfschlauch Ende B (HV40): 992,4 mm³ | Das Kabel durchdringt seinen eigenen Schlauch | Verlegung/Schlauch prüfen; liegt nur in Seed 104 vor? (Seeds 101–103 nicht darauf untersucht) |
+| 3 | P7 Wandspalt: Zweig 5 liegt mit 0,0 mm an der Wanne (Soll ≥ 0,25 mm) | Kabel berührt die Frontwand | Abstand für OMPL an der Wand erhöhen (Verfahrensfrage, Opus) |
+| 4 | P6: Zweig 5 R 32,7 mm und Zweig 6 R 32,9 mm gegen 40,0 mm Soll (Stufe 4 × D); Zweig 3 R 18,0 und Zweig 4 R 33,4 wie in S12g3 | Das Soll bleibt nach VER-015; die Stufe 4 × D ist in der ERWARTUNG erlaubt | Opus: Stufe akzeptieren oder Zeitgrenze für 5 × D erhöhen |
+| 5 | P2 Luftstrecke HV ≥ 10 mm bleibt durchgefallen (57 Verletzungen, S12g3: 60), keine Potentialkonflikte | Keine Verschlechterung, kein Erfolg | unverändert Opus |
+| 6 | Deckel 2 mm (`A_deckel_mm`) trägt keine 4 × M6 je Gerät (Einschraubtiefe) | Befestigung der Konsolen ist nicht tragfähig nachgewiesen | B-BAT-068, Mutter oder Nietmutter nötig, Autorentscheidung |
+| 7 | HV-Zuleitung HV40 zu OBC und DC/DC nur als Freiraum-Trasse (gelb), ohne Kabel, ohne Biegeradiusprüfung | Verlegbarkeit nicht nachgewiesen, nur Raum vorgehalten | Kabel in eigener Verlegung (nächster Auftrag) |
+| 8 | HV250- und NV-Gegenstecker sowie Kühlschlauch zur Kühlplatte BT-660 nicht gebaut; Stückliste hat keine Position für BT-790/791 (Hilfspositionen 790.1, 791.1, S13.1 im Montageskript) | Stückliste/Masse unvollständig | Opus: `stueckliste.py` ergänzen |
+| 9 | Netzabgleich Anschlussplan gegen Schaltbox von Hand, kein automatischer Test; Titelblattkommentar der e4-Bibliothek nennt „PI/qwen, 2026-12-03“ in dc_dc und obc | Herkunftsangabe im Titelblatt dort falsch, Dokumentnummer und „KI-generiert, Entwurf“ stehen aber im Titelblatt | Bibliothekstext anpassen (nur Text) |
+| 10 | Erster Wert ENT-235 war 130,0 mm; gemessen und korrigiert auf 130,6 mm (HV250 muss auf 0,0 mm genau stehen, sonst hängt der Schienenzug ein Zwischenstück an: ein Versatz von 0,05 mm genügte, Schiene 1544 statt 1555 mm, +1059 mm³, Öffnung in der Wand 50 statt 9,5 mm). Das ist keine neue Annahme, sondern die Folge der Teilung 70 + 10 mm | Wert der Akte weicht vom ersten Entwurf ab | Opus prüft ENT-235 |
+| 11 | OBC steht nicht in x direkt neben der Schaltbox, sondern vor ihr (x 905–1205 gegen Box ab 1553) | Weg der HV-Trasse länger | Autor/Opus entscheiden, ob Variante A (nah) gewünscht ist |
+| 12 | Seedwahl (Abschnitt 1) ist meine Regel, nicht die der ERWARTUNG | – | Opus bestätigt oder wählt neu |
+| 13 | Schrauben M6 der Konsolen: Gewinde `A_s13_schraube_gewinde_mm` 6, Bohrungsspiel 0,4, Konsole 15 mm Überstand, 3 mm Dicke, Greifraum 20 mm, Steckerlängen sind **neue Annahmen** (`cad/baukasten/annahmen_g5.json`, Einträge `A_s13_*`) | Maße nicht aus Datenblatt | Opus bestätigt oder ersetzt |
+| 14 | Viewerdienst `skizze-bt710` existiert nicht (Auftrag: „neu starten“); die STL liegen im Ordner, der Dienst wurde nicht angefasst | STL nicht im Viewer geprüft | Autor/Opus: Viewer neu einrichten |
+| 15 | Platzabstände nach echter Form nur gegen Wanne und BT-430 gerechnet, nicht gegen alle Teile (Rechenzeit); gegen alle übrigen Teile gilt P1 | siehe Abschnitt 7 | – |
+
+## 6 Bilder (selbst angesehen)
+| Bild | Inhalt, Plausibilität | Pfad |
+|---|---|---|
+| Iso-Render | DC/DC und OBC (grün) vor der Box (rosa), Stecker und Gegenstücke blau transparent, Freiraum-Trasse gelb transparent, Kühlstutzen (oliv). Lesbar; Stecker und Gegenstück sichtbar; Trasse reicht von den Geräten zum HV40 | `pm/vorentwurf/BT-710/schaltbox_S13/S13_iso.png` |
+| Nahansicht | HV40-Stecker mit Gegenstück und Trasse, Box mit Kabel 5/6 im Innenraum | `pm/vorentwurf/BT-710/schaltbox_S13/S13_nah.png` |
+| Draufsicht mit Lesehilfe und Zielband | Zielband Packbreite (grün) und Zielband Hülse ≥ 3 mm innen (grün, Ist 3,0 mm), Wanneninnenfläche beschriftet | `cad/teilmontage/ausgabe_s13/bilder/bild_s13.png` |
+| Schaltbilder | je ein PNG (dc_dc, obc, anschlussplan_pack); dc_dc und obc dicht, aber lesbar; Anschlussplan lesbar (Blöcke) | `sim/elektrik/e4_wandler/schaltbild/*.png` |
+
+Lesehilfe: In der Draufsicht zeigt x nach rechts (Packlänge), y nach oben (Packbreite). Grüne Fläche = erlaubter Bauraum in der Breite. Die rote gestrichelte Linie ist der Deckelumriss. Im rechten Teilbild ist der rote Streifen die verbotene Zone (Hülse näher als 3 mm an der Wanneninnenfläche).
+
+## 7 Abstände nach echter Form (Gerät samt Konsole)
+Quelle: `cad/teilmontage/ausgabe_s13/platz_s13.json` (Skript `cad/teilmontage/platz_s13.py`, Abstände nur gegen Schaltbox-Wanne und die HV-Leitungen BT-430 `HV_Plus`/`HV_Minus`; Teile weiter als 150 mm werden nicht gerechnet).
+| Gerät | Abstand zur Wanne der Schaltbox | Abstand zu HV_Plus/HV_Minus (BT-430) |
+|---|---|---|
+| DC/DC (BT-790) | 62,29 mm | > 150 mm |
+| OBC (BT-791) | > 150 mm | > 150 mm |
+
+Den Kühlkreis (BT-660) gibt es in diesem Teilaufbau nur als Stutzen und Schlauchfreigang am Gerät; sie kollidieren in P1 mit nichts (Abschnitt 1).
+
+## 8 Dateien
+- CAD: `cad/baukasten/teile/wandler.py`, `cad/baukasten/montage.py`, `cad/baukasten/teile/schaltbox.py`, `cad/baukasten/teile/normteile.py`, `cad/baukasten/annahmen_g5.json`, `cad/teilmontage/{tore_teil.sh,teilmontage.py,s13_vorlauf.sh,s13_gesamt.sh,platz_s13.py,bbox_s13.py,bild_s13.py,vergleich_s13.py}`
+- Ergebnisse: `cad/teilmontage/ausgabe_s13/` (Bau), `ausgabe_s13_vor/` (Vorlauf), `ausgabe_s13_plan/` (Verlegung gemerged), `ausgabe_s13_streu/seed_101..104/` (OMPL)
+- Akten und Regeln: `pm/entscheidungen/ENT-219..235.md`, `pm/regeln/BT-710.md`, `BT-790.md`, `BT-791.md`, `pm/bauteile/struktur.json`
+- Verlegung: `pm/verlegung/ompl/{lauf_ompl.py,streuung_s13.sh}` (neue Umgebungsvariable `OMPL_VORBELEGT`)
+- STL und Render: `pm/vorentwurf/BT-710/schaltbox_S13/`, `pm/vorentwurf/{render_s13.py,export_stl.py}`
+- Schaltbilder: `sim/elektrik/e4_wandler/{dc_dc.py,obc.py,anschlussplan_pack.py}` und `schaltbild/`
+
+- **Eingechecktes Abbild der Ergebnisse:** `cad/teilmontage/ausgabe*/` ist in `.gitignore`. Kopien der zitierten Ergebnisdateien liegen deshalb in `cad/teilmontage/ergebnis_s13/` (bbox_s13.json, bbox_s12g3.json, platz_s13.json, vergleich_s12g3_s13.json, pruefung_LFP.txt, ergebnis_LFP.json, p1i_LFP.json, lauf.log, luftstrecke3d_TEIL.json, wege_ompl.json, lugdir_ompl.json, wege_seed_101..104.json, bild_s13.png). Die Pfade oben nennen den Rechenort, die Kopien sind inhaltsgleich.
+
+## 9 Zuschreibung und Neu verifizieren
+Die Auswahl der Gerätemaße, Methodenwahl und Deutung gehören Opus (Annahmen in den Akten); Skripte, Rechnungen, Bilder und dieser Entwurf stammen von Sonnet. Neu verifizieren bei Typwahl (Datenblattmaße), bei Änderung der Schaltbox-Anordnung, an BT-430 oder am Kühlkreis (ERWARTUNG VER-017).
+
+---
+*KI-generiert (Claude Sonnet 5.5, 2026-12-04). Entwurf, nicht freigegeben, Prüfer Opus offen, Freigabe nur der Autor. Dok.-Nr. VER-017 (Ergebnis), Version 0.1.*

@@ -522,3 +522,15 @@ Status: offen
 - **Befund 3, keine Positionierung:** Es gibt keine Lage im Pack und keinen Einbau in eine Teilmontage. Die Geräte stehen einzeln im Ursprung.
 - **Befund 4, Verfahren:** Die Maße stehen im Code als Annahme. Es gibt keine Akte, keine Merkmale für Maß und Lage in `struktur.json` (BT-790/791 haben nur elektrische Merkmale) und keinen Regelkatalog `pm/regeln/BT-790.md`. Das verstößt gegen CLAUDE.md („kein Maß im Code ohne Akte“) und BAT-DOC-30 §1–3. Der Ausgangspunkt fehlte also schon vor dem Werkzeug.
 - **Folge:** Neu aufsetzen nach BAT-DOC-30. Zuerst entscheidet der Autor über den Einbauort (im Pack, an der Schaltbox oder außerhalb im Fahrzeug), danach kommen Merkmale, Regelkatalog und Akten mit Annahmemaßen, dann das CAD. Die alten Dateien bleiben als verworfener Stand erhalten (Konstruktionsstände).
+
+## B-BAT-068 (2026-12-04, Sonnet, VER-017): Deckel 2 mm trägt keine Konsolenschrauben M6 für DC/DC und OBC
+Status: offen
+- **Anlass:** Die Konsolen von BT-790/791 liegen auf dem Deckel (`A_deckel_mm` = 2 mm). Je Gerät sind 4 × M6 vorgesehen (Akten ENT-226, ENT-234, Regelkatalog `pm/regeln/BT-790.md` und `BT-791.md`, Zeile 13).
+- **Befund:** Die Einschraubtiefe in 2 mm Blech ist nicht tragfähig (M6 braucht Mutter oder Nietmutter und eine Lastverteilung). Das CAD modelliert Konsole, Bohrungen und Sechskantschrauben, aber keine Mutter und keinen Nachweis (Quelle `cad/baukasten/teile/wandler.py`, `cad/teilmontage/VER-017_ERGEBNIS.md` Fehlerliste Nr. 6).
+- **Folge/Vorschlag:** Autor oder Opus entscheiden über Nietmutter oder Gegenplatte und über die Last (Masse DC/DC 5,0 kg, OBC 7,2 kg, beide Annahmen).
+
+## B-BAT-069 (2026-12-04, Sonnet, VER-017): Schienenzug der Schaltbox verlangt exakte Steckerlage, Schrumpfschlauch-Generator bricht bei Kabel 5/6 ab
+Status: offen
+- **Befund 1:** Die Schienenzüge in `anordnung*.json` (Boxkoordinaten) enden an einer festen Stelle. Weicht der Pad-Punkt der Klemme um mehr als 0,05 mm ab (hier durch `start_y_mm` der Steckerreihe, 0,05 bis 0,7 mm), hängt `pfad()` in `cad/baukasten/teile/verbinder.py` ein Zwischenstück an, die Schiene wird 11 mm länger (1544 statt 1555 mm), die Wandöffnung wächst von 9,5 auf 50 mm und zwei Schienen durchdringen den HV250-Stecker (je 187,4 mm³). Es gibt keine Meldung dazu, nur Kollisionen. Lösung in VER-017: `start_y_mm` 101,0 (HV250 exakt wie S12g3).
+- **Befund 2:** `normteile.schrumpfschlauch` bricht bei neuen Wegen von Zweig 5/6 mit `OCCError TopoDS::Face` bei `removeSplitter()` ab (in jedem der vier Seeds). Die Änderung in `normteile.py` (try und Schnitt mit 0,01 mm Toleranz) hält den Bau am Laufen, ein ungültiger Schlauch bleibt (Zweig 5 Ende A).
+- **Vorschlag:** Prüftor für „Pad ≠ Polylinienende“ mit Meldung; Schlauchgenerator klären (Opus).

@@ -3,11 +3,11 @@
 Quelle: ENT-218, W56 (einphasig, PFC ~400 V Bus, LLC 2:1, einseitig AC->DC, V2G/V2L vorbereitet).
 Annahmen: Topologie und Schaltungswerte sind Auslegungsannahmen (Kaufteil, kein Typ gewählt).
 Ausgabe: .kicad_sch + PDF + PNG. Prüfung: kicad-cli sch erc (0 Fehler) + Kollisions-Check."""
-import sys, pathlib, itertools
+import os, sys, pathlib, itertools
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from kicad_schaltbild import Sym, Blatt, U
 
-OUT = pathlib.Path("/home/cae/cae_projekte/batterie/e4")
+OUT = pathlib.Path(os.environ.get("E4_AUS", "/home/cae/cae_projekte/batterie/e4"))      # VER-017: Ausgabeordner per E4_AUS (Standard wie bisher)
 b = Blatt("OBC AC 230 V -> 800 V DC (PFC + LLC, BT-791)", "obc.kicad_sch", 0, "A3")
 
 def S(name, pins, kind, prefix): return Sym(name, pins, kind, prefix)

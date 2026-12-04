@@ -58,6 +58,8 @@ SCHUETZE = ("Hauptschuetz_plus", "Hauptschuetz_minus")
 
 def _anordnung():
     """Lagen, Drehungen, Steckerreihenfolge und Schienenzüge aus A_g7_anordnung_datei (Ergebnis von pm/zerlegung/BT-710/umordnung/anordnung.py)."""
+    if os.environ.get("G5_ANORDNUNG_S13") == "1":      # VER-017 (V-014, ENT-235): HV40 hinter den Stecker NV, sonst unverändert; Profile ohne den Schalter lesen weiter A_g7_anordnung_datei
+        return json.load(open(ROOT / a("A_s13_anordnung_datei"), encoding="utf-8"))
     return json.load(open(ROOT / a("A_g7_anordnung_datei"), encoding="utf-8"))
 
 

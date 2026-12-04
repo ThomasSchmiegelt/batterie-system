@@ -1,3 +1,12 @@
 # Fortschritt S13 (Sonnet, KI-generiert, Entwurf)
 - 2026-12-04 17:36 Start; Auftrag, ERWARTUNG VER-017, VER-015 Lauf 3b, V-013..015, B-BAT-067 gelesen.
 - 17:50 Platzwahl: B (+y-Seite, Hüllkörper geprüft), HV40 Reihenfolge HV250,HV40,NV (+130 mm y). Merkmale in struktur.json ergänzt.
+- 17:48 Vorlauf S13v gestartet (systemd-run hermes-batterie-s13-vorlauf, ca. 4 min), wandler.py/Akten/Annahmen A_s13_* angelegt
+- 17:50 OMPL Zweig 5/6 Seed 101 gestartet (streuung_s13.sh; lauf_ompl.py um OMPL_VORBELEGT erweitert)
+- 18:10 Zweig 5/6 Seed 101 ok (R 4xD, 414,6/427,2 mm, Drehung 181/372 Grad); Seeds 102-105 laufen (hermes-batterie-s13-ompl10x); S13-Plan aus Seed 101 gemerged
+- 18:21 HV250 verschob sich in S13 um 0,7 mm (start_y 100,4 falsch, Teilabstand 10,7): start_y 101,1; Vorlauf/OMPL/Bau neu; alter Lauf in ausgabe_s13_streu_alt (Eigen-Zwischenstand)
+- 18:23 Vorlauf neu: HV250 +0,1 mm, HV40 +130,7 mm (Soll ENT-235 130,0; Abweichung 0,7 mm, Teilabstand-Rundung), NV 772,5. OMPL Seeds 101-104 neu gestartet (omplB10x), ca. 15 min
+- 18:43 Seeds 101-104 alle ok (Zweig 5/6 R 4xD; Gesamtlaenge 831,3/845,5/842,1/848,4); Seed 101 gemerged, Bau S13 gestartet
+- 19:03 URSACHE Schienenende HV250 (Schiene 1544 statt 1555, +1059 mm3): Pad-y der Schiene wich 0,05..0,7 mm von der Polylinie der Anordnung ab, pfad() haengt ein Zwischenstueck an. Loesung start_y_mm 101,0 (HV250 exakt wie S12g3), HV40 +130,6 (ENT-235 auf 130,6 korrigiert). Vorlauf + OMPL Seeds neu, Bau danach.
+- 19:05 Vorlauf 3 ok (Wanddurchbruch 9,5 wieder wie S12g3); OMPL Seeds 101-104 (omplC) gestartet, ca. 15 min
+- 19:47 Bau S13 je Seed (Plan Zweig 5/6): Seed 101 Paare 16 (9..10 positiv) P1i 2; Seed 102 15/9/2; Seed 103 19/8/2; Seed 104 12/9/2 (gewaehlt, ausgabe_s13 = Seed 104). Hülse HV40 3,0 mm innen (bbox_s13.json). ERGEBNIS VER-017 geschrieben; offen: platz_s13.json (Rechnung langsam), Folienbaustein, B-BAT-068, docs/08, Commit.

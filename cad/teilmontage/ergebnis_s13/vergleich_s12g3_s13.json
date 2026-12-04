@@ -1,0 +1,60 @@
+{
+ "S12g3": {
+  "quelle": "cad/teilmontage/ausgabe_s12g3_neu/",
+  "p1_paare_gesamt": 20,
+  "p1_paare_positiv": 20,
+  "p1_paare_beruehrung_minus1": 0,
+  "p1i": 4,
+  "p1i_mm3": [
+   [
+    "HV_Zweig_5_Schmelzsicherung.b__HV40.plus_OFFEN",
+    2064.4
+   ],
+   [
+    "Schiene_Hauptschuetz_plus.b__HV250.plus",
+    478.8
+   ],
+   [
+    "Schiene_Hauptschuetz_minus.b__HV250.minus",
+    504.9
+   ],
+   [
+    "Kabelschuh_HV_Zweig_6_Abgriff_minus__HV40.minus_OFFEN_B_HV40",
+    26.8
+   ]
+  ],
+  "fehler_gesamt": 44,
+  "p6": 5,
+  "p7": 0,
+  "masse_kg": 628.505,
+  "laenge_mm": 2373.0,
+  "breite_mm": 1430.0,
+  "hoehe_max_mm": 246.6,
+  "teile": 1420
+ },
+ "S13": {
+  "quelle": "cad/teilmontage/ausgabe_s13/",
+  "p1_paare_gesamt": 12,
+  "p1_paare_positiv": 9,
+  "p1_paare_beruehrung_minus1": 3,
+  "p1i": 2,
+  "p1i_mm3": [
+   [
+    "Schiene_Hauptschuetz_plus.b__HV250.plus",
+    478.8
+   ],
+   [
+    "Schiene_Hauptschuetz_minus.b__HV250.minus",
+    504.9
+   ]
+  ],
+  "fehler_gesamt": 36,
+  "p6": 6,
+  "p7": 1,
+  "masse_kg": 644.378,
+  "laenge_mm": 2373.0,
+  "breite_mm": 1430.0,
+  "hoehe_max_mm": 244.8,
+  "teile": 1464
+ }
+}

@@ -1,0 +1,282 @@
+ERC report (2026-12-04T17:53:09, Encoding UTF8)
+Report includes: Errors, Warnings, Exclusions
+
+***** Sheet /
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(50.00 mm, 110.00 mm): Horizontale Verbindung, Länge 14.92 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(50.00 mm, 119.92 mm): Vertikale Verbindung, Länge 9.92 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(50.00 mm, 119.92 mm): Symbol C1 Pin 1 [1, Passiv, Linie]
+[lib_symbol_issues]: Die aktuelle Konfiguration enthält nicht die Symbolbibliothek "e4"
+    ; warning
+    @(50.00 mm, 125.00 mm): Symbol C1 [C]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(64.92 mm, 110.00 mm): Symbol L1 Pin 1 [1, Passiv, Linie]
+[lib_symbol_issues]: Die aktuelle Konfiguration enthält nicht die Symbolbibliothek "e4"
+    ; warning
+    @(70.00 mm, 110.00 mm): Symbol L1 [Lh]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(75.08 mm, 84.92 mm): Horizontale Verbindung, Länge 24.92 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(75.08 mm, 110.00 mm): Vertikale Verbindung, Länge 25.08 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(100.00 mm, 84.92 mm): Symbol Q1 Pin 1 [D, Passiv, Linie]
+[lib_symbol_issues]: Die aktuelle Konfiguration enthält nicht die Symbolbibliothek "e4"
+    ; warning
+    @(100.00 mm, 90.00 mm): Symbol Q1 [Q]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(100.00 mm, 95.08 mm): Vertikale Verbindung, Länge 34.92 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(100.00 mm, 130.00 mm): Horizontale Verbindung, Länge 29.92 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(100.00 mm, 130.00 mm): Vertikale Verbindung, Länge 34.92 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(100.00 mm, 164.92 mm): Symbol Q2 Pin 1 [D, Passiv, Linie]
+[lib_symbol_issues]: Die aktuelle Konfiguration enthält nicht die Symbolbibliothek "e4"
+    ; warning
+    @(100.00 mm, 170.00 mm): Symbol Q2 [Q]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(100.00 mm, 175.08 mm): Vertikale Verbindung, Länge 4.92 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(100.00 mm, 180.00 mm): Horizontale Verbindung, Länge 79.92 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(129.92 mm, 130.00 mm): Symbol L4 Pin 1 [1, Passiv, Linie]
+[lib_symbol_issues]: Die aktuelle Konfiguration enthält nicht die Symbolbibliothek "e4"
+    ; warning
+    @(135.00 mm, 130.00 mm): Symbol L4 [Lh]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(140.08 mm, 130.00 mm): Horizontale Verbindung, Länge 9.92 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(150.00 mm, 123.65 mm): Horizontale Verbindung, Länge 29.92 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(150.00 mm, 130.00 mm): Vertikale Verbindung, Länge 6.35 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(155.00 mm, 124.92 mm): Symbol C2 Pin 1 [1, Passiv, Linie]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(155.00 mm, 124.92 mm): Vertikale Verbindung, Länge 1.27 mm
+[lib_symbol_issues]: Die aktuelle Konfiguration enthält nicht die Symbolbibliothek "e4"
+    ; warning
+    @(155.00 mm, 130.00 mm): Symbol C2 [C]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(155.00 mm, 135.08 mm): Vertikale Verbindung, Länge 44.92 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(179.92 mm, 123.65 mm): Symbol T1 Pin 1 [W1, Passiv, Linie]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(179.92 mm, 136.35 mm): Vertikale Verbindung, Länge 43.65 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(185.00 mm, 90.00 mm): Horizontale Verbindung, Länge 24.46 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(185.00 mm, 123.65 mm): Vertikale Verbindung, Länge 33.65 mm
+[lib_symbol_issues]: Die aktuelle Konfiguration enthält nicht die Symbolbibliothek "e4"
+    ; warning
+    @(185.00 mm, 130.00 mm): Symbol T1 [T]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(185.00 mm, 136.35 mm): Horizontale Verbindung, Länge 2.00 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(187.00 mm, 110.00 mm): Horizontale Verbindung, Länge 22.46 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(187.00 mm, 136.35 mm): Vertikale Verbindung, Länge 26.35 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(190.08 mm, 123.65 mm): Horizontale Verbindung, Länge 4.92 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(190.08 mm, 136.35 mm): Horizontale Verbindung, Länge 1.92 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(192.00 mm, 136.35 mm): Vertikale Verbindung, Länge 58.65 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(192.00 mm, 195.00 mm): Horizontale Verbindung, Länge 17.46 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(195.00 mm, 123.65 mm): Vertikale Verbindung, Länge 51.35 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(195.00 mm, 175.00 mm): Horizontale Verbindung, Länge 14.46 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(209.46 mm, 90.00 mm): Symbol D1 Pin 1 [A, Passiv, Linie]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(209.46 mm, 110.00 mm): Symbol D2 Pin 1 [A, Passiv, Linie]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(209.46 mm, 175.00 mm): Symbol D3 Pin 1 [A, Passiv, Linie]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(209.46 mm, 195.00 mm): Symbol D4 Pin 1 [A, Passiv, Linie]
+[lib_symbol_issues]: Die aktuelle Konfiguration enthält nicht die Symbolbibliothek "e4"
+    ; warning
+    @(212.00 mm, 90.00 mm): Symbol D1 [Dh]
+[lib_symbol_issues]: Die aktuelle Konfiguration enthält nicht die Symbolbibliothek "e4"
+    ; warning
+    @(212.00 mm, 110.00 mm): Symbol D2 [Dh]
+[lib_symbol_issues]: Die aktuelle Konfiguration enthält nicht die Symbolbibliothek "e4"
+    ; warning
+    @(212.00 mm, 175.00 mm): Symbol D3 [Dh]
+[lib_symbol_issues]: Die aktuelle Konfiguration enthält nicht die Symbolbibliothek "e4"
+    ; warning
+    @(212.00 mm, 195.00 mm): Symbol D4 [Dh]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(214.54 mm, 90.00 mm): Horizontale Verbindung, Länge 10.46 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(214.54 mm, 110.00 mm): Horizontale Verbindung, Länge 10.46 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(214.54 mm, 175.00 mm): Horizontale Verbindung, Länge 10.46 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(214.54 mm, 195.00 mm): Horizontale Verbindung, Länge 10.46 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(225.00 mm, 90.00 mm): Vertikale Verbindung, Länge 10.00 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(225.00 mm, 100.00 mm): Horizontale Verbindung, Länge 9.92 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(225.00 mm, 110.00 mm): Vertikale Verbindung, Länge 10.00 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(225.00 mm, 175.00 mm): Vertikale Verbindung, Länge 10.00 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(225.00 mm, 185.00 mm): Horizontale Verbindung, Länge 9.92 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(225.00 mm, 195.00 mm): Vertikale Verbindung, Länge 10.00 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(234.92 mm, 100.00 mm): Symbol L2 Pin 1 [1, Passiv, Linie]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(234.92 mm, 185.00 mm): Symbol L3 Pin 1 [1, Passiv, Linie]
+[lib_symbol_issues]: Die aktuelle Konfiguration enthält nicht die Symbolbibliothek "e4"
+    ; warning
+    @(240.00 mm, 100.00 mm): Symbol L2 [Lh]
+[lib_symbol_issues]: Die aktuelle Konfiguration enthält nicht die Symbolbibliothek "e4"
+    ; warning
+    @(240.00 mm, 185.00 mm): Symbol L3 [Lh]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(245.00 mm, 100.00 mm): Horizontale Verbindung, Länge 3.00 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(245.00 mm, 106.92 mm): Symbol C3 Pin 1 [1, Passiv, Linie]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(245.00 mm, 106.92 mm): Vertikale Verbindung, Länge 6.92 mm
+[lib_symbol_issues]: Die aktuelle Konfiguration enthält nicht die Symbolbibliothek "e4"
+    ; warning
+    @(245.00 mm, 112.00 mm): Symbol C3 [C]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(245.00 mm, 185.00 mm): Horizontale Verbindung, Länge 3.00 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(245.00 mm, 191.92 mm): Vertikale Verbindung, Länge 6.92 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(245.00 mm, 191.92 mm): Symbol C4 Pin 1 [1, Passiv, Linie]
+[lib_symbol_issues]: Die aktuelle Konfiguration enthält nicht die Symbolbibliothek "e4"
+    ; warning
+    @(245.00 mm, 197.00 mm): Symbol C4 [C]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(245.08 mm, 100.00 mm): Horizontale Verbindung, Länge 2.92 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(245.08 mm, 185.00 mm): Horizontale Verbindung, Länge 2.92 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(258.00 mm, 100.00 mm): Horizontale Verbindung, Länge 10.00 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(258.00 mm, 109.92 mm): Symbol TVS1 Pin 1 [A, Passiv, Linie]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(258.00 mm, 109.92 mm): Vertikale Verbindung, Länge 9.92 mm
+[lib_symbol_issues]: Die aktuelle Konfiguration enthält nicht die Symbolbibliothek "e4"
+    ; warning
+    @(258.00 mm, 115.00 mm): Symbol TVS1 [Tv]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(258.00 mm, 185.00 mm): Horizontale Verbindung, Länge 10.00 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(258.00 mm, 194.92 mm): Vertikale Verbindung, Länge 9.92 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(258.00 mm, 194.92 mm): Symbol TVS2 Pin 1 [A, Passiv, Linie]
+[lib_symbol_issues]: Die aktuelle Konfiguration enthält nicht die Symbolbibliothek "e4"
+    ; warning
+    @(258.00 mm, 200.00 mm): Symbol TVS2 [Tv]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(322.38 mm, 82.54 mm): Symbol U1 Pin 1 [FB, Passiv, Linie]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(324.92 mm, 120.00 mm): Symbol IC1 Pin 1 [A, Passiv, Linie]
+[lib_symbol_issues]: Die aktuelle Konfiguration enthält nicht die Symbolbibliothek "e4"
+    ; warning
+    @(330.00 mm, 80.00 mm): Symbol U1 [U1]
+[lib_symbol_issues]: Die aktuelle Konfiguration enthält nicht die Symbolbibliothek "e4"
+    ; warning
+    @(330.00 mm, 120.00 mm): Symbol IC1 [OC]
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(342.38 mm, 194.92 mm): Globaler Bezeichner "TEMP"
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(342.38 mm, 205.08 mm): Symbol U3 Pin 1 [SNS_HV, Passiv, Linie]
+[lib_symbol_issues]: Die aktuelle Konfiguration enthält nicht die Symbolbibliothek "e4"
+    ; warning
+    @(350.00 mm, 200.00 mm): Symbol U3 [U3]
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(357.62 mm, 202.54 mm): Globaler Bezeichner "FLT"
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(362.38 mm, 82.54 mm): Symbol U2 Pin 1 [IN_H, Passiv, Linie]
+[lib_symbol_issues]: Die aktuelle Konfiguration enthält nicht die Symbolbibliothek "e4"
+    ; warning
+    @(370.00 mm, 80.00 mm): Symbol U2 [U2]
+
+ ** ERC messages: 90  Errors 0  Warnings 90
+
+ ** Ignored checks:
+    - Global label only appears once in the schematic
+    - Four connection points are joined together
+    - SPICE model issue
+    - Assigned footprint doesn't match footprint filters

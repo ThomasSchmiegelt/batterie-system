@@ -108,7 +108,13 @@ def schrumpfschlauch(ctx, pos):
         for (nm, pal, bar), E_, d_ in ((z["lugs"][0], z["ende_a"], z["dir_a"]), (z["lugs"][1], z["ende_b"], z["dir_b"])):
             t1 = Part.makeCylinder(z["rc"] + dd, ub, E_ - d_ * ub, d_).fuse(Part.makeCylinder(z["r"] + dd, Ls - ub, E_, d_))
             sl_ = t1.cut(bar).cut(z["shape"]) if os.environ.get("G5_SCHLAUCH_SEQ") == "1" else t1.cut(Part.makeCompound([bar, z["shape"]]))      # VER-015: Hülse und Kabel stoßen an der Ebene E_ aneinander; als ein Compound im cut() entstand ein unorientierbarer Körper (Zweig 1/3 S12g). Gleiche Geometrie, nacheinander geschnitten.
-            sl_ = sl_.removeSplitter()
+            try: sl_ = sl_.removeSplitter()
+            except Exception: pass      # VER-017: bei ungueltigem Koerper (Zweig 5/6 S13) nicht abbrechen, Pruefung unten
+            if os.environ.get("G5_SCHLAUCH_SEQ") == "1" and not sl_.isValid():
+                try:      # VER-017: erst unscharfer Schnitt (Toleranz 0,01 mm) statt Reparatur; gleiche Geometrie, nur Boolesche Toleranz
+                    t2_ = t1.cut(bar, 0.01).cut(z["shape"], 0.01)
+                    if t2_.isValid() and abs(t2_.Volume - t1.cut(bar).Volume) < 0.02 * max(t2_.Volume, 1.0): sl_ = t2_
+                except Exception: pass
             if os.environ.get("G5_SCHLAUCH_SEQ") == "1" and not sl_.isValid():      # VER-015: Reparatur mit Toleranz 1e-4 mm, nur wenn danach gültig und Volumen unverändert
                 t_ = sl_.copy(); v0_ = sl_.Volume; t_.fix(1e-4, 1e-4, 1e-4)
                 if t_.isValid() and abs(t_.Volume - v0_) < 0.01 * v0_: sl_ = t_

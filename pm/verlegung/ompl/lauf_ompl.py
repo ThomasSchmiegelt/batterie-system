@@ -84,8 +84,16 @@ def mask_melden(k, D, voll):
         if (i >= 0).all() and (i < R.shape).all(): m[tuple(i)] = True
     R.platziert.append((k, D, R.edt(m)))
 
+VORBELEGT = {}
+if os.environ.get("OMPL_VORBELEGT"):      # VER-017: bereits gewaehlte Wege (wege_ompl.json eines frueheren Laufs, z. B. S12g3 Zweig 1-4) gelten als belegt und werden nicht neu geplant; Schalter, Standard aus
+    VORBELEGT = {int(k_): v_ for k_, v_ in json.load(open(os.environ["OMPL_VORBELEGT"], encoding="utf-8"))["kabel"].items() if v_.get("ok") and int(k_) in R.term}
+    print("VORBELEGT", sorted(VORBELEGT), flush=True)
+
 def durchgang(folge, name):
     R.platziert = []; res = {}; ldir = {}; T0 = time.time()
+    for k_, w_ in VORBELEGT.items():
+        if NUR and k_ in NUR: continue
+        mask_melden(k_, w_["D"], np.array(w_["poly"], float))
     for k in folge:
         if NUR and k not in NUR: continue
         t0 = time.time(); t = R.term[k]; D = t["D"]; S0 = P.luftfeld(R, k, D, []); Rr = P.FAK * D

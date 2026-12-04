@@ -2,6 +2,11 @@
 
 KI-generiert (Claude Opus).
 
+## 2026-12-04: VER-017 S13 (Sonnet): Wandler neben der Schaltbox, HV40 versetzt
+- **Erledigt:** OBC/DC/DC als Teile `wandler.dcdc/obc/hv40_zuleitung`, Akten ENT-219..235 (vorgeschlagen), Profil S13/S13v, Zweig 5/6 verlegt (Stufe 4 x D), Paare 20 -> 12, P1i 4 -> 2, Hülse 3,0 mm, drei Schaltbilder mit ERC 0 Fehler. Ergebnis `cad/teilmontage/VER-017_ERGEBNIS.md`.
+- **Wichtig:** Die Steckerreihe (`start_y_mm` 101,0 in `anordnung_S13.json`) muss HV250 auf 0,0 mm genau halten, sonst hängt der Schienenzug ein Zwischenstück an (B-BAT-069). Schlauchgenerator bricht bei Kabel 5/6 ab, Notlösung in `normteile.py` (B-BAT-069). Deckel 2 mm trägt kein M6 (B-BAT-068).
+- **Offen:** Opus prüft; Seedwahl 104; Kabel HV40 zu OBC/DC/DC nur als Freiraum; Stückliste BT-790/791.
+
 
 
 ## 2026-12-04: VER-016 Biegung + Reibkontakt (PI, qwen3.8)

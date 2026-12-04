@@ -896,5 +896,132 @@
   "einheit": "mm",
   "herkunft": "Annahme Opus V-010 (Autor 2026-12-02, Skizzen V-007 bis V-010; Auftrag 2026-12-02_sonnet_s12d_abschluss): Bolzenverlängerung der HV40-Anschlussbolzen durch die Durchführung nach innen. Der Stapel (Kabelschuh, Mutter) rückt um diesen Betrag nach innen. Wert 15 mm von Sonnet gerechnet: Palmenunterkante lag bei x = Bolzenfuß 1543 + 12 = 1555 mm, Wanneninnenfläche x = 1567 mm (cad/teilmontage/ausgabe_s12c/p1i_LFP.json innen_mm), Ziel Kabelschuh und Hülse >= 3 mm vor der Innenfläche, also >= 1570 mm",
   "status": "vorgeschlagen (Opus)"
+ },
+ "A_s13_konsole_mm": {
+  "wert": [
+   15.0,
+   3.0
+  ],
+  "einheit": "mm",
+  "herkunft": "Annahme Sonnet VER-017 (Auftrag 2026-12-04_sonnet_s13_wandler_hv40, Detailmaß für das Hüllmodell, nicht in ERWARTUNG_VER-017 festgelegt; Opus prüft): Konsole = Aluminiumplatte unter dem Gerät, Überstand je Seite 15 mm (Platz für M6-Sechskantkopf, 10 mm Schlüsselweite, ISO 4017 Tabelle A_g54_iso4017_mm), Dicke 3 mm (konservativ gegenüber Deckel A_deckel_mm 2 mm). Reihenfolge [Überstand, Dicke].",
+  "status": "vorgeschlagen (Sonnet, VER-017)"
+ },
+ "A_s13_schraube_gewinde_mm": {
+  "wert": 6.0,
+  "einheit": "mm",
+  "herkunft": "ERWARTUNG_VER-017 (Opus): Befestigung 4 x M6 je Gerät auf einer Konsole",
+  "status": "vorgeschlagen (Opus, VER-017)"
+ },
+ "A_s13_bohrung_spiel_mm": {
+  "wert": 0.4,
+  "einheit": "mm",
+  "herkunft": "Annahme Sonnet VER-017 (Auftrag 2026-12-04_sonnet_s13_wandler_hv40, Detailmaß für das Hüllmodell, nicht in ERWARTUNG_VER-017 festgelegt; Opus prüft): Durchgangsloch = Gewinde + 0,4 mm (mittlere Passung, Annahme)",
+  "status": "vorgeschlagen (Sonnet, VER-017)"
+ },
+ "A_s13_stecker_geraet_anteil": {
+  "wert": 0.5,
+  "einheit": "-",
+  "herkunft": "Annahme Sonnet VER-017 (Auftrag 2026-12-04_sonnet_s13_wandler_hv40, Detailmaß für das Hüllmodell, nicht in ERWARTUNG_VER-017 festgelegt; Opus prüft): Gerätedose ragt mit 50 % der gesteckten Gesamttiefe (A_e2_hv40_mm bzw. A_e2_nv_mm, Maß 1) aus dem Gehäuse, das Gegenstück trägt die anderen 50 %",
+  "status": "vorgeschlagen (Sonnet, VER-017)"
+ },
+ "A_s13_greifraum_mm": {
+  "wert": 20.0,
+  "einheit": "mm",
+  "herkunft": "BAT-DOC-30 §2 Pflichtgruppe 1 (Stecker- und Werkzeugfreiraum >= 20 mm, dort selbst als Annahme markiert); hier als Steckfreigang hinter dem Gegenstück und als seitliche Zugabe (halb je Seite)",
+  "status": "vorgeschlagen (Opus, BAT-DOC-30)"
+ },
+ "A_s13_stecker_typ": {
+  "wert": {
+   "hv": "A_e2_hv40_mm",
+   "ac": "A_e2_hv40_mm",
+   "nv": "A_e2_nv_mm",
+   "sig": "A_e2_nv_mm"
+  },
+  "einheit": "-",
+  "herkunft": "Annahme Sonnet VER-017 (Auftrag 2026-12-04_sonnet_s13_wandler_hv40, Detailmaß für das Hüllmodell, nicht in ERWARTUNG_VER-017 festgelegt; Opus prüft): Steckermaße (Tiefe, Breite, Höhe) je Anschlussart aus vorhandenen Annahmen: HV und AC wie der 2-polige HV40 (50 x 40 x 40), NV und Signal wie der NV-Stecker (50 x 30 x 40). Keine Datenblätter.",
+  "status": "vorgeschlagen (Sonnet, VER-017)"
+ },
+ "A_s13_anschluesse": {
+  "wert": {
+   "BT-790": [
+    [
+     "HV_IN",
+     "hv",
+     "-y",
+     25.0
+    ],
+    [
+     "NV_12V",
+     "nv",
+     "+y",
+     -70.0
+    ],
+    [
+     "NV_48V",
+     "nv",
+     "+y",
+     0.0
+    ],
+    [
+     "SIGNAL",
+     "sig",
+     "+y",
+     70.0
+    ],
+    [
+     "KUEHL_1",
+     "stutzen",
+     "+x",
+     -30.0
+    ],
+    [
+     "KUEHL_2",
+     "stutzen",
+     "+x",
+     30.0
+    ]
+   ],
+   "BT-791": [
+    [
+     "HV_IN",
+     "hv",
+     "-y",
+     0.0
+    ],
+    [
+     "AC_IN",
+     "ac",
+     "+y",
+     -100.0
+    ],
+    [
+     "SIGNAL",
+     "sig",
+     "+y",
+     -30.0
+    ],
+    [
+     "KUEHL_1",
+     "stutzen",
+     "+y",
+     70.0
+    ],
+    [
+     "KUEHL_2",
+     "stutzen",
+     "+y",
+     110.0
+    ]
+   ]
+  },
+  "einheit": "mm",
+  "herkunft": "Annahme Sonnet VER-017 (Auftrag 2026-12-04_sonnet_s13_wandler_hv40, Detailmaß für das Hüllmodell, nicht in ERWARTUNG_VER-017 festgelegt; Opus prüft): Anschlüsse je Gerät [Name, Art, Gehäusefläche im Gerätesystem (x entlang Länge, y entlang Breite), Lage entlang der Fläche von der Flächenmitte]. ERWARTUNG: HV-Eingang je 2-polig vom HV40-Abgang, NV-Ausgänge 12 V und 48 V (DC/DC), AC-Eingang (OBC), Signal je 1, Kühlung je 2 Stutzen. HV an der -y-Fläche (zur HV40-Seite, zur Trasse), NV/AC/Signal an der +y-Fläche (Seite zur Packwand, frei zugänglich), Stutzen DC/DC an +x (zur Kühlseite hinten), Stutzen OBC an +y (+x liegt 20 mm vor dem DC/DC). Positionen so, dass keine zwei Steckfreigänge einander berühren.",
+  "status": "vorgeschlagen (Sonnet, VER-017)"
+ },
+ "A_s13_anordnung_datei": {
+  "wert": "pm/zerlegung/BT-710/umordnung/anordnung_S13.json",
+  "einheit": "-",
+  "herkunft": "VORGABE V-014, Akte ENT-235 (BT-730 hv40_versatz_y_mm 130,6): Kopie der anordnung.json (Stand S10) mit Steckerreihenfolge HV250, HV40, NV und start_y_mm 101,0 (HV250 und Box bleiben, HV40 +130 mm in y, NV +50 mm). Gilt nur im Profil S13 (G5_ANORDNUNG_S13=1); A_g7_anordnung_datei bleibt.",
+  "status": "vorgeschlagen (Sonnet, VER-017)"
  }
 }

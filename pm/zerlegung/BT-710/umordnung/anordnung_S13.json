@@ -1,0 +1,651 @@
+{
+ "hinweis": "KI-generiert (Claude Sonnet 5.5), Entwurf. Stand S10 = S9 mit Abgriffbolzen auf den Hauptschienen (Opus 2026-12-01): Zweige 3, 4, 6 enden am Abgriff statt am Schützbolzen. S13 (VER-017, Sonnet): Steckerreihenfolge HV250, HV40, NV mit start_y_mm 101,0 (V-014, ENT-235); sonst unverändert gegenüber anordnung.json.",
+ "datum": "2026-12-01 (S10)",
+ "quelle_lauf": "anordnung_S9.json + abgriff.py",
+ "stecker_plus_y": "min",
+ "box_aussen_mm": [
+  443.0,
+  348.5
+ ],
+ "box_aussen_heute_mm": [
+  443.0,
+  348.5
+ ],
+ "geraete": {
+  "Hauptschuetz_plus": {
+   "mitte_mm": [
+    55.0,
+    58.0
+   ],
+   "drehung_k": 0,
+   "drehung_grad": 0,
+   "befestigung": {
+    "seite": "-x",
+    "y_lokal_mm": [
+     -20.0,
+     20.0
+    ],
+    "schrauben_welt_mm": [
+     [
+      13.25,
+      38.0
+     ],
+     [
+      13.25,
+      78.0
+     ]
+    ]
+   }
+  },
+  "Hauptschuetz_minus": {
+   "mitte_mm": [
+    178.0,
+    171.0
+   ],
+   "drehung_k": 2,
+   "drehung_grad": 180,
+   "befestigung": {
+    "seite": "-x",
+    "y_lokal_mm": [
+     -20.0,
+     20.0
+    ],
+    "schrauben_welt_mm": [
+     [
+      219.75,
+      191.0
+     ],
+     [
+      219.75,
+      151.0
+     ]
+    ]
+   }
+  },
+  "Vorladeschuetz": {
+   "mitte_mm": [
+    340.0,
+    55.0
+   ],
+   "drehung_k": 1,
+   "drehung_grad": 90,
+   "befestigung": {
+    "seite": "-x",
+    "y_lokal_mm": [
+     -20.0,
+     20.0
+    ],
+    "schrauben_welt_mm": [
+     [
+      360.0,
+      14.2
+     ],
+     [
+      320.0,
+      14.2
+     ]
+    ]
+   }
+  },
+  "Vorladewiderstand": {
+   "mitte_mm": [
+    180.0,
+    87.0
+   ],
+   "drehung_k": 1,
+   "drehung_grad": 90,
+   "befestigung": {
+    "seite": "-x",
+    "y_lokal_mm": [
+     -14.995000000000001,
+     14.995000000000001
+    ],
+    "schrauben_welt_mm": [
+     [
+      195.0,
+      68.02
+     ],
+     [
+      165.0,
+      68.02
+     ]
+    ]
+   }
+  },
+  "Pyrosicherung": {
+   "mitte_mm": [
+    210.0,
+    40.5
+   ],
+   "drehung_k": 1,
+   "drehung_grad": 90,
+   "befestigung": {
+    "seite": "-x",
+    "y_lokal_mm": [
+     -20.0,
+     20.0
+    ],
+    "schrauben_welt_mm": [
+     [
+      230.0,
+      14.0
+     ],
+     [
+      190.0,
+      14.0
+     ]
+    ]
+   }
+  },
+  "Schmelzsicherung": {
+   "mitte_mm": [
+    300.0,
+    140.0
+   ],
+   "drehung_k": 3,
+   "drehung_grad": 270,
+   "befestigung": {
+    "seite": "-x",
+    "y_lokal_mm": [
+     -20.0,
+     20.0
+    ],
+    "schrauben_welt_mm": [
+     [
+      280.0,
+      164.5
+     ],
+     [
+      320.0,
+      164.5
+     ]
+    ]
+   }
+  },
+  "Shunt": {
+   "mitte_mm": [
+    105.0,
+    266.0
+   ],
+   "drehung_k": 1,
+   "drehung_grad": 90,
+   "befestigung": {
+    "seite": "-x",
+    "y_lokal_mm": [
+     -20.0,
+     20.0
+    ],
+    "schrauben_welt_mm": [
+     [
+      125.0,
+      219.9
+     ],
+     [
+      85.0,
+      219.9
+     ]
+    ]
+   }
+  },
+  "BMS_Platine": {
+   "mitte_mm": [
+    326.0,
+    255.0
+   ],
+   "drehung_k": 1,
+   "drehung_grad": 90,
+   "befestigung": {
+    "seite": "Abstandsbolzen",
+    "hinweis": "vier Schrauben an den Abstandsbolzen der Platine, keine Lasche"
+   }
+  },
+  "Isolationswaechter": {
+   "mitte_mm": [
+    405.0,
+    140.0
+   ],
+   "drehung_k": 0,
+   "drehung_grad": 0,
+   "befestigung": {
+    "seite": "-x",
+    "y_lokal_mm": [
+     -20.0,
+     20.0
+    ],
+    "schrauben_welt_mm": [
+     [
+      380.5,
+      120.0
+     ],
+     [
+      380.5,
+      160.0
+     ]
+    ]
+   }
+  },
+  "Gassensor": {
+   "mitte_mm": [
+    265.0,
+    90.0
+   ],
+   "drehung_k": 3,
+   "drehung_grad": 270,
+   "befestigung": {
+    "seite": "-x",
+    "y_lokal_mm": [
+     -9.5,
+     9.5
+    ],
+    "schrauben_welt_mm": [
+     [
+      255.5,
+      112.0
+     ],
+     [
+      274.5,
+      112.0
+     ]
+    ]
+   }
+  }
+ },
+ "stecker": {
+  "reihenfolge": [
+   "HV250",
+   "HV40",
+   "NV"
+  ],
+  "start_y_mm": 101.0
+ },
+ "hv_eingang_x_mm": {
+  "plus": 285,
+  "minus": 185
+ },
+ "lasche": {
+  "versatz_mm_LFP": {
+   "Hauptschuetz_plus.a": [
+    -0.0,
+    -4.75
+   ],
+   "Hauptschuetz_plus.b": [
+    0.0,
+    4.75
+   ],
+   "Hauptschuetz_minus.a": [
+    -0.0,
+    4.75
+   ],
+   "Hauptschuetz_minus.b": [
+    0.0,
+    -4.75
+   ]
+  },
+  "formel": "o = (Luftstrecke + Schienenbreite - Polabstand) / 2 je Pol nach außen (Annahme ENT-neu, ERWARTUNG §6)"
+ },
+ "schienen": [
+  {
+   "nr": 1,
+   "name": "HV_ein_plus>Pyrosicherung.a",
+   "von": "HV_ein_plus",
+   "nach": "Pyrosicherung.a",
+   "potential": "plus",
+   "polylinie_mm": [
+    [
+     285.0,
+     8.0
+    ],
+    [
+     285.0,
+     40.5
+    ],
+    [
+     261.0,
+     40.5
+    ]
+   ],
+   "laenge_mm": 56.5
+  },
+  {
+   "nr": 2,
+   "name": "Pyrosicherung.b>Hauptschuetz_plus.a",
+   "von": "Pyrosicherung.b",
+   "nach": "Hauptschuetz_plus.a",
+   "potential": "plus",
+   "polylinie_mm": [
+    [
+     159.0,
+     40.5
+    ],
+    [
+     105.75,
+     40.5
+    ]
+   ],
+   "laenge_mm": 53.2
+  },
+  {
+   "nr": 3,
+   "name": "Hauptschuetz_plus.b>HV250.plus",
+   "von": "Hauptschuetz_plus.b",
+   "nach": "HV250.plus",
+   "potential": "plus",
+   "polylinie_mm": [
+    [
+     105.75,
+     75.5
+    ],
+    [
+     125.75,
+     75.5
+    ],
+    [
+     125.75,
+     118.5
+    ],
+    [
+     -8.5,
+     118.5
+    ]
+   ],
+   "laenge_mm": 197.2
+  },
+  {
+   "nr": 4,
+   "name": "HV_ein_minus>Shunt.a",
+   "von": "HV_ein_minus",
+   "nach": "Shunt.a",
+   "potential": "minus",
+   "polylinie_mm": [
+    [
+     185.0,
+     340.5
+    ],
+    [
+     185.0,
+     266.0
+    ],
+    [
+     161.5,
+     266.0
+    ],
+    [
+     136.5,
+     266.0
+    ]
+   ],
+   "laenge_mm": 123.0
+  },
+  {
+   "nr": 5,
+   "name": "Shunt.b>Hauptschuetz_minus.a",
+   "von": "Shunt.b",
+   "nach": "Hauptschuetz_minus.a",
+   "potential": "minus",
+   "polylinie_mm": [
+    [
+     73.5,
+     266.0
+    ],
+    [
+     98.5,
+     266.0
+    ],
+    [
+     50.0,
+     266.0
+    ],
+    [
+     50.0,
+     188.5
+    ],
+    [
+     127.25,
+     188.5
+    ]
+   ],
+   "laenge_mm": 228.2
+  },
+  {
+   "nr": 6,
+   "name": "Hauptschuetz_minus.b>HV250.minus",
+   "von": "Hauptschuetz_minus.b",
+   "nach": "HV250.minus",
+   "potential": "minus",
+   "polylinie_mm": [
+    [
+     127.25,
+     153.5
+    ],
+    [
+     -8.5,
+     153.5
+    ]
+   ],
+   "laenge_mm": 135.8
+  }
+ ],
+ "kabel": [
+  {
+   "nr": 1,
+   "von": "Pyrosicherung.b",
+   "nach": "Vorladeschuetz.a",
+   "potential": "plus",
+   "luftlinie_manhattan_mm": 238.4
+  },
+  {
+   "nr": 2,
+   "von": "Vorladeschuetz.b",
+   "nach": "Vorladewiderstand.a",
+   "potential": "zwischen",
+   "luftlinie_manhattan_mm": 139.5
+  },
+  {
+   "nr": 3,
+   "von": "Vorladewiderstand.b",
+   "nach": "Hauptschuetz_plus.b",
+   "potential": "plus",
+   "luftlinie_manhattan_mm": 108.0
+  },
+  {
+   "nr": 4,
+   "von": "Hauptschuetz_plus.b",
+   "nach": "Schmelzsicherung.a",
+   "potential": "plus",
+   "luftlinie_manhattan_mm": 229.5
+  },
+  {
+   "nr": 5,
+   "von": "Schmelzsicherung.b",
+   "nach": "HV40.plus",
+   "potential": "plus",
+   "luftlinie_manhattan_mm": 448.9
+  },
+  {
+   "nr": 6,
+   "von": "Hauptschuetz_minus.b",
+   "nach": "HV40.minus",
+   "potential": "minus",
+   "luftlinie_manhattan_mm": 240.1
+  }
+ ],
+ "kennzahlen": {
+  "kreuzungen": 0,
+  "kreuzungspaare": [],
+  "konflikte_unter_10mm": 0,
+  "ebenen_modell": 1,
+  "schienenlaenge_mm": 794.0,
+  "schienenlaenge_heute_hauptpfad_mm": 1186.8,
+  "kabel_luftlinie_mm": 1404.5,
+  "min_grundrissabstand_mm": 10.0,
+  "flaeche_aussen_mm2": 154385.5,
+  "flaeche_heute_mm2": 154385.5,
+  "regelverletzungen": [],
+  "zulaessig": true
+ },
+ "zustand": {
+  "L": 443.0,
+  "B": 348.5,
+  "pos": {
+   "Pyrosicherung": [
+    210.0,
+    40.5
+   ],
+   "Hauptschuetz_plus": [
+    55.0,
+    58.0
+   ],
+   "Hauptschuetz_minus": [
+    178.0,
+    171.0
+   ],
+   "Shunt": [
+    105.0,
+    266.0
+   ],
+   "BMS_Platine": [
+    326.0,
+    255.0
+   ],
+   "Schmelzsicherung": [
+    300.0,
+    140.0
+   ],
+   "Vorladeschuetz": [
+    340.0,
+    55.0
+   ],
+   "Vorladewiderstand": [
+    180.0,
+    87.0
+   ],
+   "Isolationswaechter": [
+    405.0,
+    140.0
+   ],
+   "Gassensor": [
+    265.0,
+    90.0
+   ]
+  },
+  "rot": {
+   "Pyrosicherung": 1,
+   "Hauptschuetz_plus": 0,
+   "Hauptschuetz_minus": 2,
+   "Shunt": 1,
+   "BMS_Platine": 1,
+   "Schmelzsicherung": 3,
+   "Vorladeschuetz": 1,
+   "Vorladewiderstand": 1,
+   "Isolationswaechter": 0,
+   "Gassensor": 3
+  },
+  "stecker": [
+   "HV40",
+   "HV250",
+   "NV"
+  ],
+  "ys": 50.4,
+  "hv_x": {
+   "plus": 285,
+   "minus": 185
+  }
+ },
+ "abgriffe": {
+  "Abgriff_plus": {
+   "schiene": 3,
+   "mitte_mm": [
+    55.75,
+    118.5
+   ],
+   "ersetzt": "Hauptschuetz_plus.b",
+   "partner": [
+    "Vorladewiderstand.b",
+    "Schmelzsicherung.a"
+   ],
+   "kandidaten": [
+    [
+     55.75,
+     118.5
+    ],
+    [
+     50.75,
+     118.5
+    ],
+    [
+     45.75,
+     118.5
+    ],
+    [
+     40.75,
+     118.5
+    ],
+    [
+     35.75,
+     118.5
+    ],
+    [
+     30.75,
+     118.5
+    ],
+    [
+     25.75,
+     118.5
+    ],
+    [
+     20.75,
+     118.5
+    ]
+   ]
+  },
+  "Abgriff_minus": {
+   "schiene": 6,
+   "mitte_mm": [
+    62.25,
+    153.5
+   ],
+   "ersetzt": "Hauptschuetz_minus.b",
+   "partner": [
+    "HV40.minus"
+   ],
+   "kandidaten": [
+    [
+     62.25,
+     153.5
+    ],
+    [
+     67.25,
+     153.5
+    ],
+    [
+     72.25,
+     153.5
+    ],
+    [
+     77.25,
+     153.5
+    ],
+    [
+     82.25,
+     153.5
+    ],
+    [
+     87.25,
+     153.5
+    ],
+    [
+     92.25,
+     153.5
+    ],
+    [
+     97.25,
+     153.5
+    ],
+    [
+     102.25,
+     153.5
+    ]
+   ]
+  }
+ }
+}
