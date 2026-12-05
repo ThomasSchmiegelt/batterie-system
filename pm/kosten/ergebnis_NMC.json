@@ -6,17 +6,17 @@
  ],
  "eur_je_stufe": {
   "verifiziert": 0.0,
-  "abgeleitet": 15.54,
-  "Schätzung": 8731.441056589772
+  "abgeleitet": 24.58,
+  "Schätzung": 8770.845056589771
  },
  "anteil_je_stufe_pct": {
   "verifiziert": 0.0,
-  "abgeleitet": 0.17766129707452058,
-  "Schätzung": 99.82233870292545
+  "abgeleitet": 0.27946346926785526,
+  "Schätzung": 99.72053653073212
  },
- "anteil_schaetzung_an_summe_pct": 99.82233870292545,
+ "anteil_schaetzung_an_summe_pct": 99.72053653073212,
  "anteil_verifiziert_an_summe_pct": 0.0,
- "anteil_abgeleitet_an_summe_pct": 0.17766129707452058,
+ "anteil_abgeleitet_an_summe_pct": 0.27946346926785526,
  "beleg_packpreis": {
   "usd_je_kWh": 97,
   "herkunft": "W29 forschung/ergebnis/W29.md (BNEF 2024, BEV)",
@@ -27,16 +27,16 @@
  "variante": "NMC",
  "energie_kWh": 74.27,
  "quelle_energie": "pm/bauteile/stueckliste_NMC.json summen.energie_kWh",
- "positionen_offen_gesamt": 2,
+ "positionen_offen_gesamt": 8,
  "summe_vollstaendig": false,
- "material_kauf_summe_eur": 8412.732778717977,
+ "material_kauf_summe_eur": 8456.772778717976,
  "fertigung": {
-  "eur_pack": 334.24827787179765,
-  "anteil_an_teilsumme_pct": 3.8212987510700347,
-  "eur_je_kWh": 4.500448066134343
+  "eur_pack": 338.6522778717976,
+  "anteil_an_teilsumme_pct": 3.8503230451389046,
+  "eur_je_kWh": 4.559745225148749
  },
- "summe_eur_pack": 8746.981056589775,
- "summe_eur_je_kWh": 117.77273537888482,
+ "summe_eur_pack": 8795.425056589773,
+ "summe_eur_je_kWh": 118.42500412804327,
  "zellkosten_eur": 5570.25,
  "je_baugruppe": {
   "BT-100": {
@@ -44,7 +44,7 @@
    "positionen": 1,
    "positionen_offen": 0,
    "offen_liste": [],
-   "anteil_an_teilsumme_pct": 63.68197168786025,
+   "anteil_an_teilsumme_pct": 63.33122008499881,
    "eur_je_kWh": 75.0
   },
   "BT-200": {
@@ -54,7 +54,7 @@
    "offen_liste": [
     "BT-210 (Masse offen)"
    ],
-   "anteil_an_teilsumme_pct": 4.392230548053627,
+   "anteil_an_teilsumme_pct": 4.368038742052111,
    "eur_je_kWh": 5.172850060589741
   },
   "BT-300": {
@@ -62,7 +62,7 @@
    "positionen": 8,
    "positionen_offen": 0,
    "offen_liste": [],
-   "anteil_an_teilsumme_pct": 7.555548931247515,
+   "anteil_an_teilsumme_pct": 7.513933999613131,
    "eur_je_kWh": 8.898376649220296
   },
   "BT-400": {
@@ -70,7 +70,7 @@
    "positionen": 7,
    "positionen_offen": 0,
    "offen_liste": [],
-   "anteil_an_teilsumme_pct": 1.4255542817992486,
+   "anteil_an_teilsumme_pct": 1.417702523506369,
    "eur_je_kWh": 1.678914271985791
   },
   "BT-500": {
@@ -78,7 +78,7 @@
    "positionen": 12,
    "positionen_offen": 0,
    "offen_liste": [],
-   "anteil_an_teilsumme_pct": 5.899262804636486,
+   "anteil_an_teilsumme_pct": 5.866770470784618,
    "eur_je_kWh": 6.947723172209507
   },
   "BT-600": {
@@ -88,55 +88,62 @@
    "offen_liste": [
     "BT-650 (Volumen offen)"
    ],
-   "anteil_an_teilsumme_pct": 9.000312163782493,
+   "anteil_an_teilsumme_pct": 8.950739673577988,
    "eur_je_kWh": 10.599913827925137
   },
   "BT-700": {
-   "eur_pack": 369.456808,
-   "positionen": 12,
-   "positionen_offen": 0,
-   "offen_liste": [],
-   "anteil_an_teilsumme_pct": 4.223820831550329,
-   "eur_je_kWh": 4.9745093308199815
+   "eur_pack": 413.496808,
+   "positionen": 19,
+   "positionen_offen": 6,
+   "offen_liste": [
+    "BT-790 (kein Eintrag in eingaben.json)",
+    "BT-791 (kein Eintrag in eingaben.json)",
+    "BT-792 (kein Eintrag in eingaben.json)",
+    "BT-792 (kein Eintrag in eingaben.json)",
+    "BT-793 (kein Eintrag in eingaben.json)",
+    "BT-794 (kein Eintrag in eingaben.json)"
+   ],
+   "anteil_an_teilsumme_pct": 4.701271460328082,
+   "eur_je_kWh": 5.567480920964051
   }
  },
  "empfindlichkeit": {
   "zellpreis_x0.8": {
-   "summe_eur_pack": 7632.931056589774,
-   "aenderung_pct": -12.736394337572063
+   "summe_eur_pack": 7681.3750565897735,
+   "aenderung_pct": -12.666244016999753
   },
   "zellpreis_x1.2": {
-   "summe_eur_pack": 9861.031056589773,
-   "aenderung_pct": 12.73639433757202
+   "summe_eur_pack": 9909.475056589774,
+   "aenderung_pct": 12.666244016999775
   }
  },
  "pruefung_erwartung": {
-  "zellanteil_pct": 63.68197168786025,
+  "zellanteil_pct": 63.33122008499881,
   "zellanteil_im_band": false,
   "zellanteil_verfehlt_schwelle": false,
   "groesste_nichtzellpositionen_pct": [
    {
-    "pct": 6.36,
+    "pct": 6.32,
     "bt": "BT-610",
     "pos": "600.1"
    },
    {
-    "pct": 2.88,
+    "pct": 2.87,
     "bt": "BT-230",
     "pos": "200.3"
    },
    {
-    "pct": 2.82,
+    "pct": 2.8,
     "bt": "BT-360",
     "pos": "300.6"
    },
    {
-    "pct": 2.23,
+    "pct": 2.22,
     "bt": "BT-320",
     "pos": "300.2"
    },
    {
-    "pct": 1.55,
+    "pct": 1.54,
     "bt": "BT-550",
     "pos": "500.5"
    }
@@ -144,7 +151,7 @@
   "nichtzellposition_ueber_10pct": false,
   "summe_im_band": true,
   "eur_kwh_im_band": true,
-  "abstand_beleg_eur_kwh": 28.532735378884823,
+  "abstand_beleg_eur_kwh": 29.185004128043275,
   "beleg_eur_kwh": 89.24
  },
  "pruefung_ko2": {
@@ -159,10 +166,10 @@
    106.72,
    125.28
   ],
-  "abweichung_pack_pct": 1.7090820533694817,
-  "abweichung_eur_kwh_pct": 1.5282201542110574,
+  "abweichung_pack_pct": 2.2723843789508535,
+  "abweichung_eur_kwh_pct": 2.09052080003731,
   "summe_im_band": true,
-  "anteil_verifiziert_abgeleitet_pct": 0.17766129707452058,
+  "anteil_verifiziert_abgeleitet_pct": 0.27946346926785526,
   "anteil_verifiziert_abgeleitet_unter_grenze": true,
   "offene_ohne_grund": [],
   "herkunft": "pm/kosten/ERWARTUNG.md Nachtrag 2 (ERW-KO2): verfehlt, wenn eine Variante ausserhalb +-8 % liegt"
@@ -1111,6 +1118,36 @@
    ]
   },
   {
+   "pos": "700.4b",
+   "bt": "BT-713",
+   "preis_schluessel": "BT-713",
+   "baugruppe": "BT-700",
+   "benennung": "Gerätesicherungen DC/DC 16 A + OBC 20 A, 1000 V DC (Sicherungsblock unter Haube, S14)",
+   "menge": 2,
+   "masse_ges_kg": 0.2,
+   "masse_quelle": "Annahme (LFP-Stand S14 Rev. 2, NMC offen)",
+   "eur_je": 44.04,
+   "einheit": "€/Satz",
+   "eur_ges": 44.04,
+   "status": "bepreist",
+   "grund_offen": null,
+   "herkunft": "ERW-KO2 Punkt 3: Pyro 35 (Schätzung) + Schmelzsicherung 9,04 (abgeleitet) = 44,04 (Schlüssel BT-713)",
+   "preis_status": "Schätzung (Annahme Opus, ERW-KO2)",
+   "preis_stufe": "Schätzung",
+   "teile": [
+    {
+     "name": "Pyrosicherung",
+     "wert": 35,
+     "status": "Schätzung (Annahme Opus, ERW-KO2)"
+    },
+    {
+     "name": "Schmelzsicherung (Eaton EKC14-40)",
+     "wert": 9.04,
+     "status": "abgeleitet aus Distributorpreis"
+    }
+   ]
+  },
+  {
    "pos": "700.5",
    "bt": "BT-720",
    "preis_schluessel": "BT-720",
@@ -1241,6 +1278,120 @@
    "herkunft": "ERW-KO1 Annahme (Schlüssel BT-780)",
    "preis_status": "Schätzung (Annahme Opus, ERW-KO1)",
    "preis_stufe": "Schätzung",
+   "teile": null
+  },
+  {
+   "pos": "790.1",
+   "bt": "BT-790",
+   "preis_schluessel": "BT-790",
+   "baugruppe": "BT-700",
+   "benennung": "DC/DC-Wandler (APM) 5 kW, 800 V → 12 V/48 V inkl. Konsole/Stecker (Pos. 1)",
+   "menge": 1,
+   "masse_ges_kg": 6.1853,
+   "masse_quelle": "Annahme (LFP-Stand S14 Rev. 2, NMC offen)",
+   "eur_je": null,
+   "einheit": null,
+   "eur_ges": null,
+   "status": "offen",
+   "grund_offen": "kein Eintrag in eingaben.json",
+   "herkunft": "pm/kosten/eingaben.json",
+   "preis_status": "offen (kein Eintrag in eingaben.json)",
+   "preis_stufe": "offen",
+   "teile": null
+  },
+  {
+   "pos": "791.1",
+   "bt": "BT-791",
+   "preis_schluessel": "BT-791",
+   "baugruppe": "BT-700",
+   "benennung": "On-Board-Charger (OBC) 7,2 kW AC → 800 V inkl. Konsole/Stecker (Pos. 2)",
+   "menge": 1,
+   "masse_ges_kg": 8.4523,
+   "masse_quelle": "Annahme (LFP-Stand S14 Rev. 2, NMC offen)",
+   "eur_je": null,
+   "einheit": null,
+   "eur_ges": null,
+   "status": "offen",
+   "grund_offen": "kein Eintrag in eingaben.json",
+   "herkunft": "pm/kosten/eingaben.json",
+   "preis_status": "offen (kein Eintrag in eingaben.json)",
+   "preis_stufe": "offen",
+   "teile": null
+  },
+  {
+   "pos": "792.1",
+   "bt": "BT-792",
+   "preis_schluessel": "BT-792",
+   "baugruppe": "BT-700",
+   "benennung": "Gemeinsame Haube Leistungseinheit quer (675 × 1420 mm, Al 3 mm) mit EPDM-Dichtung",
+   "menge": 2,
+   "masse_ges_kg": 11.7598,
+   "masse_quelle": "Annahme (LFP-Stand S14 Rev. 2, NMC offen)",
+   "eur_je": null,
+   "einheit": null,
+   "eur_ges": null,
+   "status": "offen",
+   "grund_offen": "kein Eintrag in eingaben.json",
+   "herkunft": "pm/kosten/eingaben.json",
+   "preis_status": "offen (kein Eintrag in eingaben.json)",
+   "preis_stufe": "offen",
+   "teile": null
+  },
+  {
+   "pos": "792.2",
+   "bt": "BT-792",
+   "preis_schluessel": "BT-792",
+   "baugruppe": "BT-700",
+   "benennung": "Fahrzeugstecker an Haubenwand (-x: NV 12 V, NV 48 V, AC, 2× Signal mit Gegenstücken)",
+   "menge": 15,
+   "masse_ges_kg": 0.8343,
+   "masse_quelle": "Annahme (LFP-Stand S14 Rev. 2, NMC offen)",
+   "eur_je": null,
+   "einheit": null,
+   "eur_ges": null,
+   "status": "offen",
+   "grund_offen": "kein Eintrag in eingaben.json",
+   "herkunft": "pm/kosten/eingaben.json",
+   "preis_status": "offen (kein Eintrag in eingaben.json)",
+   "preis_stufe": "offen",
+   "teile": null
+  },
+  {
+   "pos": "793.1",
+   "bt": "BT-793",
+   "preis_schluessel": "BT-793",
+   "baugruppe": "BT-700",
+   "benennung": "Grundrahmen Leistungseinheit (Al 3 mm, 3-seitig auf Packrahmen-Flansch BT-540)",
+   "menge": 1,
+   "masse_ges_kg": 5.8748,
+   "masse_quelle": "Annahme (LFP-Stand S14 Rev. 2, NMC offen)",
+   "eur_je": null,
+   "einheit": null,
+   "eur_ges": null,
+   "status": "offen",
+   "grund_offen": "kein Eintrag in eingaben.json",
+   "herkunft": "pm/kosten/eingaben.json",
+   "preis_status": "offen (kein Eintrag in eingaben.json)",
+   "preis_stufe": "offen",
+   "teile": null
+  },
+  {
+   "pos": "794.1",
+   "bt": "BT-794",
+   "preis_schluessel": "BT-794",
+   "baugruppe": "BT-700",
+   "benennung": "Leitungssatz Leistungseinheit unter Haube (6× HV 10 mm², NV 12/48 V, AC, 2× Signal)",
+   "menge": 11,
+   "masse_ges_kg": "offen",
+   "masse_quelle": "offen (keine CAD-Geometrie, keine Akte)",
+   "eur_je": null,
+   "einheit": null,
+   "eur_ges": null,
+   "status": "offen",
+   "grund_offen": "kein Eintrag in eingaben.json",
+   "herkunft": "pm/kosten/eingaben.json",
+   "preis_status": "offen (kein Eintrag in eingaben.json)",
+   "preis_stufe": "offen",
    "teile": null
   }
  ]

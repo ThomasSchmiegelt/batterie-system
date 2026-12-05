@@ -3,6 +3,15 @@
 KI-generiert (Claude Opus / Gemini 4 Neon).
 
 
+## 2026-12-05 (nachmittags 2): Stückliste SL3.2, Bericht v1.4, Fraunhofer-IEM-Vorbereitung (9.12.) und Video-v1.4-Skripte
+- **Erledigt:**
+  - **Stückliste SL3.2 (`783b5b8`):** 7 neue S14-Rev.-2-Positionen (`700.4b`, `790.1`, `791.1`, `792.1`, `792.2`, `793.1`, `794.1`) in `struktur.json`, `stueckliste_v3.py`, `stueckliste_{LFP,NMC}.json` und `docs/13_stueckliste*.md` (je 63 Pos.; LFP 660,08 kg, NMC 519,67 kg; `pm.py pruefe` 253/0; `kosten.py` & `stueckliste_tex.py` 0,0000 % Abweichung).
+  - **Bericht Fassung 1.4 (`bericht/bericht.pdf`, 134 S.):** Neues Kapitel 22 (S13–S14 Rev. 2, W56, VER-016, SL3.2 mit 4 neuen Bildern + Lesehilfen), aktualisierte Software-Liste und Anhang D mit SL3.2-Stücklisten; `pdflatex` 0 Fehler, Seiten 91–92 gesichtet.
+  - **Fraunhofer IEM 9.12. (`/home/cae/cae_projekte/hermes/buch/vorbereitung_iem_0912/GESPRAECH.md`):** Auf Stand 5.12. aktualisiert (neuer Block 3G zu S13/S14 Rev. 2 Live-Skizze, VER-016 Löser-Falle, Modellwechsel; Spickzettel & Checkliste aktualisiert; `\n`-Formatfehler behoben).
+  - **Video v1.4 vorbereitet:** Skripte `video/{erzeuge_video_schaltbox.py,szenen_schaltbox.py,export_teile_7b.py,daten_7b.py,szenen_7b.py,erzeuge_video_7b.py,erzeuge_video_v14.sh}` auf Stand S14 Rev. 2 + SL3.2 + KiCad-Steuergeräte (`steuer` + `bms.step`) ohne alte Routings (`S5/S10/S11`) umgestellt.
+- **Offen:** Ausführung von `bash video/erzeuge_video_v14.sh` (~3–5 min) nach Freigabe durch Autor; Freigabe Bericht v1.4.
+
+
 ## 2026-12-05 (nachmittags): VER-018 S14 Rev. 2 nach Skizze `2026-12-05_12-44-46` (Pos. 1/2/3 quer)
 - **Vorgabe Autor (`sketch-to-prompt`):** Längshaube verworfen; DC/DC auf Pos. 1 (rot), OBC auf Pos. 2 (grün), gemeinsame Haube Pos. 3 quer über das Packheck.
 - **Erledigt:** `ERWARTUNG_VER-018.md` Nachtrag 2, `ENT-237..240/244` (`vorgeschlagen`, `pm.py pruefe` 253/0), `annahmen_g5.json`, `haube.py`, `gehaeuse.py`, `s14_wege.json` umgestellt und neu gebaut.

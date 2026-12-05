@@ -1,4 +1,4 @@
-%% KI-generiert (Claude Opus/Sonnet), Status Entwurf (Fassung 1.3), Freigabe Autor offen. BAT-DOC-17, Version 1.3. (Fassung 1.2: abgeschlossen mit Mängeln, Autor 2026-11-23.)
+%% KI-generiert (Claude Opus/Sonnet, ergänzt Gemini 4 Neon 2026-12-05), Status Entwurf (Fassung 1.4), Freigabe Autor offen. BAT-DOC-17, Version 1.4. (Fassung 1.2: abgeschlossen mit Mängeln, Autor 2026-11-23.)
 %% Praeambel und Makros \bild, \lesehilfe, \kasten nach ~/hermes/fusion/bericht/projektbericht/projektbericht.tex
 \documentclass[10pt,a4paper]{article}
 \usepackage[utf8]{inputenc}\usepackage[T1]{fontenc}\usepackage[german]{babel}
@@ -12,7 +12,7 @@
 \DeclareUnicodeCharacter{03A9}{\ensuremath{\Omega}}
 \DeclareUnicodeCharacter{0394}{\ensuremath{\Delta}}
 \DeclareUnicodeCharacter{221D}{\ensuremath{\propto}}
-\hypersetup{pdfauthor={Thomas Schmiegelt},pdftitle={Projektbericht Batteriesystem BT-000, Fassung 1.3 (KI-generiert, Entwurf, Freigabe Autor offen)}}
+\hypersetup{pdfauthor={Thomas Schmiegelt},pdftitle={Projektbericht Batteriesystem BT-000, Fassung 1.4 (KI-generiert, Entwurf, Freigabe Autor offen)}}
 \emergencystretch=3em
 \urlstyle{tt}
 \newcommand{\bild}[3]{\begin{figure}[H]\centering\includegraphics[width=#2\linewidth]{bilder/#1}\caption[]{#3}\end{figure}}
@@ -27,11 +27,11 @@
 \newcommand{\tquelle}[1]{\par\smallskip{\raggedright\footnotesize Quelle: #1\par}\smallskip}
 \newcommand{\annahme}{\textit{(Annahme)}}
 \pagestyle{fancy}\fancyhf{}
-\fancyhead[L]{\small BAT-DOC-17 \textbar{} Version 1.3 \textbar{} Entwurf}
+\fancyhead[L]{\small BAT-DOC-17 \textbar{} Version 1.4 \textbar{} Entwurf}
 \fancyhead[R]{\small Projektbericht Batteriesystem BT-000}
-\fancyfoot[L]{\footnotesize\textbf{KI-generiert} (Claude Opus/Sonnet), Entwurf (Fassung 1.3), Freigabe Autor offen.}
+\fancyfoot[L]{\footnotesize\textbf{KI-generiert} (Opus/Sonnet/Gemini), Entwurf v1.4, Freigabe offen.}
 \fancyfoot[R]{\small Thomas Schmiegelt \textbar{} Seite \thepage}
-\fancypagestyle{plain}{\fancyhf{}\fancyhead[L]{\small BAT-DOC-17 \textbar{} Version 1.3 \textbar{} Entwurf}\fancyhead[R]{\small Projektbericht Batteriesystem BT-000}\fancyfoot[L]{\footnotesize\textbf{KI-generiert} (Claude Opus/Sonnet), Entwurf (Fassung 1.3), Freigabe Autor offen.}\fancyfoot[R]{\small Thomas Schmiegelt \textbar{} Seite \thepage}}   % Vorgabe Autor 2026-11-23: Name auf jeder Seite
+\fancypagestyle{plain}{\fancyhf{}\fancyhead[L]{\small BAT-DOC-17 \textbar{} Version 1.4 \textbar{} Entwurf}\fancyhead[R]{\small Projektbericht Batteriesystem BT-000}\fancyfoot[L]{\footnotesize\textbf{KI-generiert} (Opus/Sonnet/Gemini), Entwurf v1.4, Freigabe offen.}\fancyfoot[R]{\small Thomas Schmiegelt \textbar{} Seite \thepage}}   % Vorgabe Autor 2026-11-23: Name auf jeder Seite
 \renewcommand{\headrulewidth}{0.3pt}
 \setlength{\parindent}{0pt}\setlength{\parskip}{0.5em}
 
@@ -42,7 +42,7 @@
 \thispagestyle{fancy}
 \begin{center}{\LARGE\textbf{Projektbericht Batteriesystem BT-000}}\\[4pt]
 {\large Zwei Zellvarianten (LFP-Blade und NMC-4680) bei gleicher Spezifikation, entworfen und nachgerechnet mit KI-Agenten}\\[2pt]
-{\large Projektbericht, Fassung 1.3 (Deutsch), Stand 2026-12-02}\end{center}
+{\large Projektbericht, Fassung 1.4 (Deutsch), Stand 2026-12-05}\end{center}
 
 \begin{center}\small
 \begin{tabularx}{\linewidth}{|l|X|l|X|}\hline
@@ -1271,6 +1271,60 @@ Biegefaktor Zweig 2 & -- & -- (OFFEN) & 5$\times$D (30,0\,mm)\\\bottomrule
 \end{itemize}
 \kigen{Kapitel KI-generiert (Sonnet), Prüfung Opus offen, nicht freigegeben.}
 
+\section{Leistungseinheit S13 bis S14 Rev.~2: Wandler, Querhaube, Leitungssatz und Werkzeug-Verifikation (2026-12-03 bis 2026-12-05)}\label{k:s14}
+\kigen{Kapitel KI-generiert (Gemini 4 Neon auf Basis von Vorarbeiten Claude Opus/Sonnet und lokaler PI-Prüfung, 2026-12-05), Entwurf (Fassung 1.4). S14 Rev.~2 sowie Akten ENT-236 bis ENT-253 wurden am 2026-12-05 vom Autor freigegeben (Baseline \texttt{BL-2026-12-05-s14-rev2}).}
+
+\kernaussage{Zwischen dem 3.\ und 5.\ Dezember 2026 wurde die offene Lagefrage am HV40 gelöst (S13: alle 6 Schaltbox-Zweige als OMPL-Kabel verlegt), DC/DC-Wandler (5\,kW) und OBC (7,2\,kW) als Hüllmodelle ergänzt und schließlich nach Autorskizze unter einer gemeinsamen Querhaube BT-792 (\,675 $\times$ 1420\,mm) mit 3-seitiger Flanschverschraubung, zwei Gerätesicherungen (16\,A / 20\,A), 11 modellierten Leitungen und 0 neuen realen Kollisionen integriert. Parallel deckte die CalculiX-Verifikation VER-016 fünf Löser-Baustellen (davon vier still bei \texttt{rc=0}) auf.}
+
+\subsection*{1. Recherche W56: DC/DC (BT-790) und OBC (BT-791)}
+Das lokale Sprachmodell PI (\texttt{qwen3.8:27b}, offline, ohne Werkzeuge) recherchierte den Stand der Technik zu DC/DC-Wandlern (800\,V $\rightarrow$ 12\,V/48\,V) und On-Board-Chargern (AC $\rightarrow$ 800\,V): 39 Kennwertzeilen wurden mit 39/39 wörtlich bestätigten Zitaten geprüft (\path{forschung/ergebnis/W56.md}, \path{W56.pruefung.txt}). Auf Basis dieser Befunde entschied der Autor am 2026-12-03 \texttt{ENT-217} (DC/DC 5\,kW, 12\,V+48\,V, LLC, 3\,kV galvanische Trennung, $\geq$94\,\%, 10\,000\,h) und \texttt{ENT-218} (OBC 7,2\,kW, PFC+LLC, einseitig AC$\rightarrow$DC in Phase~1, V2G/V2L-vorbereitet). Die Einkaufsspezifikation liegt in \path{pm/bauteile/bauteilauswahl_dc_dc_obc.md}; konkrete Lieferantentypen sind noch offen.
+
+\subsection*{2. VER-017 (S13 und S13b): HV40 versetzt, alle 6 Schaltbox-Zweige verlegt}
+In S13 wurde der Stecker HV40 um 130,6\,mm in $+y$ verschoben (\texttt{ENT-235}, V-014, freigegeben Autor 2026-12-04). Dadurch konnten Zweig~5 (414,6\,mm) und Zweig~6 (433,8\,mm) erstmals vollständig per OMPL-Routenplaner als echte Kabel verlegt werden; die Kollisionspaare sanken von 20 auf 12, die Gehäusedurchdringungen P1i von 4 auf 2 (\path{cad/teilmontage/VER-017_ERGEBNIS.md}). Die geplante Gerätebefestigung mit einem 3-mm-Dopplerblech unter dem 2-mm-Batteriedeckel (B-BAT-068) scheiterte in S13b an der unmittelbar darunter liegenden oberen Kühlplatte (B-BAT-070: Kollisionspaare stiegen von 12 auf 30).
+
+\subsection*{3. VER-018 (S14 Rev.~1 $\rightarrow$ Rev.~2): Gemeinsame Querhaube, zwei Sicherungen, 11 Leitungen}
+Als konstruktive Antwort auf B-BAT-068/070 und V-018/V-019 entstand eine gemeinsame Haube (\texttt{BT-792}) auf einem Grundrahmen (\texttt{BT-793}) über Schaltbox, DC/DC und OBC, ohne Eingriff unter den Batteriedeckel.
+\begin{itemize}[nosep]
+\item \textbf{Sicherungsblock (Abweichung V-018, B-BAT-071):} Eine zweite Gerätesicherung (40 $\times$ 95 $\times$ 40\,mm, 10\,mm Luftstrecke) passte nicht regelkonform in die Schaltbox (443 $\times$ 348,5\,mm). Beide Gerätesicherungen (\texttt{F2a} 16\,A DC/DC, \texttt{F2b} 20\,A OBC, 1000\,V DC, \texttt{ENT-251..253}) sitzen daher als eigener Block neben der Schaltbox unter der gemeinsamen Haube (vom Autor am 2026-12-05 freigegeben).
+\item \textbf{Von Rev.~1 längs zu Rev.~2 quer (Skizze \texttt{2026-12-05\_12-44-46}):} Die automatische Flächensuche (Rev.~1) lieferte eine Längshaube (1218 $\times$ 521\,mm = 634\,578\,mm², $-$7,6\,\% gegen die gemeinsame S13b-Hülle 686\,790\,mm²), die jedoch rund 800\,mm frei in die Packmitte auskragte. Per Skizze im 3D-Viewer \texttt{sketch-to-prompt} gab der Autor die Querausrichtung vor: \textbf{Pos.~1} DC/DC (\texttt{x = 1560..1800, y = 175..355}, 36,7\,mm zu \texttt{HV\_Plus}), \textbf{Pos.~2} OBC (\texttt{x = 1415..1715, y = 1065..1265}, 21,7\,mm zu \texttt{HV\_Minus}) und \textbf{Pos.~3} Querhaube (\texttt{x = 1370..2045, y = 5..1425}, 675 $\times$ 1420\,mm = 958\,500\,mm²).
+\item \textbf{Vorteile der Querausrichtung (Rev.~2):} Baulänge in $x$ um 44,6\,\% verkürzt; der Grundrahmen \texttt{BT-793} (Al 3\,mm) liegt auf \textbf{drei Seiten} direkt auf dem Packrahmen-Flansch \texttt{BT-540} (hinten, links, rechts, \texttt{ENT-244}); beide Pack-HV-Leitungen \texttt{BT-430} ($z_{\max} = 238{,}3$\,mm $<$ Dach innen 240,0\,mm) liegen vollständig geschützt unter der Haube; alle fünf Fahrzeugstecker sitzen an der $-x$-Vorderwand, sodass die Packbreite exakt 1430,0\,mm bleibt.
+\end{itemize}
+
+\begin{table}[H]\centering\footnotesize\setlength{\tabcolsep}{3.5pt}
+\begin{tabularx}{\linewidth}{@{}l r r r >{\raggedright\arraybackslash}X@{}}\toprule
+Kennzahl & S13b o.\,Doppler & S14 Rev.~1 längs & S14 Rev.~2 quer & Quelle\\\midrule
+Teile CAD gesamt & 1464 & 1466 & \textbf{1466} & \pfad{ergebnis_s14/ergebnis_LFP.json}\\
+Masse CAD [kg] & 645,76 & 655,04 & \textbf{661,02} & \pfad{ergebnis_s14/ergebnis_LFP.json}\\
+L$\times$B$\times$H [mm] & 2373$\times$1430$\times$244,8 & 2373$\times$1430$\times$243,0 & \textbf{2373$\times$1430$\times$243,0} & \pfad{ergebnis_s14/bbox_s14.json}\\
+Haube [mm] (Fläche) & 686\,790\,mm² & 1218$\times$521 (634\,578) & \textbf{675$\times$1420 (958\,500)} & \pfad{ergebnis_s14/bbox_s14.json}\\
+Kollisionen P1 & 12 (Alt) & 13 (\textbf{0 real neu}) & \textbf{13 (0 real neu)} & \pfad{ergebnis_s14/pruefung_LFP.txt}\\
+P1i / P2 3D & 2 / 57 & 2 / 57 & \textbf{2 / 57} (ident.) & \pfad{p1i_LFP.json}, \pfad{luftstrecke3d_TEIL.json}\\
+Anschlussplan ERC & 0 F.\,(1 Sich.) & 0 F.\,(2 Sich.) & \textbf{0 F.\,(2 Sich.)} & \pfad{erc_anschlussplan_pack.rpt}\\
+Baum-Export & 1464 / 0 & 1466 / 0 & \textbf{1466 / 0} & \pfad{batterie_gesamt_S14/baum_manifest.json}\\\bottomrule
+\end{tabularx}
+\caption{Vergleich S13b (ohne Doppler), S14 Rev.~1 längs und S14 Rev.~2 quer (freigegeben 2026-12-05). Die 13.~P1-Meldung ist das bekannte ungültige Volumen $-1$\,mm³ an Schrumpfschlauch Zweig~5 (B-BAT-069).}
+\end{table}
+
+\bild{s14_bild_draufsicht.png}{0.96}{Draufsicht S14 Rev.~2 (Pos.~1 DC/DC, Pos.~2 OBC, Pos.~3 Querhaube 675 $\times$ 1420\,mm) mit Vergleich zu S13b und S14 Rev.~1 (\pfad{cad/teilmontage/ergebnis_s14/bild_s14.png}).}
+\lesehilfe{Links liegt das gesamte Packheck innerhalb der festen Packbreite 0 bis 1430\,mm (rot gestrichelt) unter der Querhaube (rot durchgezogen); alle externen Stecker (blau) verlassen die Haube nach vorn ($-x$). Rechts zeigt der Vergleich den Wechsel von der 1218\,mm langen Längshaube (Rev.~1) zur 675\,mm kurzen, dreiseitig auf dem Rahmen verschraubten Querhaube (Rev.~2).}
+
+\bild{s14_antwort_skizze.png}{0.88}{3D-Antwortbild S14 Rev.~2 aus exakt derselben Kamera wie die Autorskizze \texttt{2026-12-05\_12-44-46} (\pfad{cad/teilmontage/ergebnis_s14/antwort_S14_rev2.png}).}
+\lesehilfe{Draufsicht auf das gebaute Modell mit transparenter Querhaube: oben links DC/DC (Pos.~1), mittig Schaltbox BT-710, unten links OBC (Pos.~2), rechts der freie Batteriedeckel. Beide Pack-HV-Leitungen liegen sauber neben den Wandlern innerhalb der Haube.}
+
+\bild{s14_iso.png}{0.88}{Iso-Darstellung S14 Rev.~2 mit transparenter Haube, Grundrahmen, Sicherungsblock und 11 modellierten Leitungen (\pfad{cad/teilmontage/ergebnis_s14/S14_iso.png}).}
+\lesehilfe{Räumliche Ansicht des Packhecks: Der Grundrahmen (rosa) trägt DC/DC, OBC und Sicherungsblock (grün) sowie die verlegten HV-, NV-, AC- und Signalleitungen unter der durchsichtigen Haube.}
+
+\bild{s14_anschlussplan.png}{0.95}{Aktualisierter Anschlussplan v0.2 (KiCad, ERC 0 Fehler) mit zwei Gerätesicherungen \texttt{F2a} (16\,A DC/DC) und \texttt{F2b} (20\,A OBC) (\pfad{sim/elektrik/e4_wandler/schaltbild/anschlussplan_pack.png}).}
+\lesehilfe{Blockschaltbild vom Zellpack (links) über Schaltbox BT-710 und HV40 zu den beiden getrennten Gerätesicherungen F2a/F2b und weiter zu DC/DC (12/48\,V) und OBC (AC Typ~2).}
+
+\textbf{Benannte offene Punkte S14 Rev.~2 (Schwere C / Folgeaufgaben):} 6 von 11 Leitungen unter der Haube unterschreiten den Ziel-Biegeradius $5 \times D$ (\texttt{HV40\_Stamm\_B} 29,9/40, \texttt{HV\_DCDC\_1} 31,6/40, \texttt{HV\_OBC\_2} 21,6/40, \texttt{DCDC\_NV\_12V} 16,0/70, \texttt{DCDC\_NV\_48V} 43,0/45, \texttt{OBC\_SIGNAL} 18,0/25\,mm); Selektivitätsrechnung F2a/F2b gegen F2 (40\,A), Statik des 3-mm-Grundrahmens, Kabeldichte \texttt{Cu\_Isolierung} und Lieferantentypen für DC/DC/OBC bleiben offen (\path{cad/teilmontage/VER-018_ERGEBNIS.md} §7/§8). Eine unabhängige SUP.1-Zweitprüfung von \path{VER-018_ERGEBNIS.md} durch das lokale Modell PI (\texttt{qwen3.8}, ohne Werkzeuge) bestand ohne Zahlenwiderspruch (\path{cad/teilmontage/ergebnis_s14/pi_zweitpruefung_ver018.md}).
+
+\subsection*{4. Werkzeug-Verifikation VER-016 (CalculiX) und Stückliste SL3.2}
+\begin{itemize}[nosep]
+\item \textbf{CalculiX-Verifikation VER-016 (B-BAT-066, 2026-12-04):} Fall~A (Streifenbalken, ebene Spannung, Theorie $\delta = 1{,}3542\cdot 10^{-4}$\,m) bestand mit Netzkonvergenz (C3D8 $+3{,}2$\,\%, S4 $+10{,}8$\,\%). Fälle~B/C (Capstan/Seilknoten mit Reibkontakt) sind blockiert: im installierten ccx-Build (2023-07-29) wirkt \texttt{*FRICTION} nicht, und vier von fünf identifizierten Eingabe-/Element-Fallen liefern still falsche Ergebnisse bei \texttt{rc=0} (\path{sim/verifikation_werkzeuge/ver016_seilknoten/ERGEBNIS.md}).
+\item \textbf{Stückliste SL3.2 (2026-12-05):} Die sieben neuen S14-Positionen (\texttt{700.4b}, \texttt{790.1}, \texttt{791.1}, \texttt{792.1}, \texttt{792.2}, \texttt{793.1}, \texttt{794.1}) wurden in \path{pm/bauteile/struktur.json}, \path{stueckliste_v3.py}, \path{stueckliste_LFP.json} und \path{stueckliste_NMC.json} aufgenommen (je 63 Positionen; LFP 660,08\,kg, NMC 519,67\,kg als Annahme LFP-Stand S14; \texttt{pm.py pruefe}: 253 Entscheidungen, 0 Fehler; Anhang~\ref{anh:sl}).
+\end{itemize}
+
 \section{Geometrische Integration durch KI: Grenzen, Fehler, Unsicherheiten}\label{k:integration}
 \kigen{Kapitel KI-generiert (Sonnet), Prüfung Opus offen. Entwurf, nicht vom Menschen freigegeben. Alle Zahlen stammen aus den genannten Dateien; fehlt eine Angabe, steht „nicht protokolliert“. Das Kapitel fasst rückwirkend zusammen, was in den Kapiteln \ref{k:pack}, \ref{k:e2} und \ref{k:fehler} verstreut steht.}
 Leser sind Fachleute der Packaging- und Geometrie-Integration. Das Kapitel zeigt nüchtern, wo die KI in diesem Projekt Fehler gemacht hat, wie sie gefunden wurden und wo noch Unsicherheit bleibt.
@@ -1768,16 +1822,15 @@ Recherche-Themen (\path{forschung/themen_wissen.tsv}); die Texte selbst liegen n
 Lizenzliste: \path{docs/10_lizenzen_und_quellen.md}.
 
 \section{Software}
-Versionen laut \path{SOFTWARE.md} (Stand 2026-11-11): FreeCAD 1.1.4 (AppImage, headless); Blender 4.0.2 (Render, Cycles auf der CPU); ElmerFEM 26.2; gmsh 4.12.1 (System) bzw. 4.15.2 (Python);
-OpenCourant latest-20261011 (AGPLv3, nur intern); PyBaMM 26.10.1.1; ParaView (System); CalculiX 2.21; pdflatex (System). Lokaler Agent: PI mit ollama \texttt{qwen-gross} (27B, 64k), ohne Werkzeuge. Python-Umgebung \texttt{.venv}
-(\path{requirements.txt}).
+Versionen laut \path{SOFTWARE.md} (Stand 2026-12-05): FreeCAD 1.1.4 (AppImage, headless); Blender 4.0.2 (Render, Workbench/EEVEE/Cycles); KiCad 9 (Flatpak); ElmerFEM 26.2; gmsh 4.12.1 (System) bzw.\ 4.15.2 (Python);
+OpenCourant latest-20261011 (AGPLv3, nur intern); PyBaMM 26.10.1.1; ParaView (System); CalculiX 2.21 (Build 2023-07-29, Einschränkungen siehe B-BAT-066); pdflatex (System); 3D-Skizzen-Viewer \texttt{sketch-to-prompt} (mit Bauteilbaum). KI-Agenten: Claude Opus/Sonnet/Haiku (Anthropic) sowie seit 2026-12-05 Antigravity/Gemini 4 Neon mit Subagenten (\texttt{umsetzer}/\texttt{helfer}/\texttt{research}); lokaler Agent PI mit ollama \texttt{qwen3.8:27b-mtp-q4\_K\_M-ctx100k} (AEN-024, offline, ohne Werkzeuge für Recherche und SUP.1-Zweitprüfung). Python-Umgebung \texttt{.venv} (\path{requirements.txt}).
 
 \vfill
-\kigen{Dokument BAT-DOC-17, Version 1.2, Status abgeschlossen mit Mängeln (Autor 2026-11-23: Schleife 1 abgeschlossen, Mängel offen), Ersteller Claude Opus/Sonnet. Nicht freigegeben. Fassung EN folgt.}
+\kigen{Dokument BAT-DOC-17, Version 1.4, Status Entwurf (Stand 2026-12-05; Fassung 1.2 abgeschlossen mit Mängeln am 2026-11-23), Ersteller Claude Opus/Sonnet und Gemini 4 Neon. Nicht freigegeben. Fassung EN folgt.}
 
 \clearpage
-\section{Stücklisten (LFP und NMC, Stand G5.9)}\label{anh:sl}
-\textit{KI-generiert (Claude Sonnet, 2026-11-23), Entwurf.} Stückliste je Variante nach Baugruppe, mit Zwischensummen. Menge, Masse und Werkstoff aus \path{pm/bauteile/stueckliste_<V>.json}, Preise aus \path{pm/kosten/ergebnis_<V>.json} (Annahmen; Position 600.2b enthalten). „Quelle“: CAD (Maß aus dem Baukasten-CAD), Akte (Masse aus Entscheidungsakte), Annahme.
+\section{Stücklisten (LFP und NMC, Stand SL3.2 / S14 Rev.~2, 2026-12-05)}\label{anh:sl}
+\textit{KI-generiert (\path{bericht/stueckliste_tex.py}, Stand 2026-12-05), Entwurf.} Stückliste je Variante nach Baugruppe (63 Positionen inkl.\ DC/DC, OBC, Querhaube, Grundrahmen, Leitungssatz und Gerätesicherungen S14 Rev.~2), mit Zwischensummen. Menge, Masse und Werkstoff aus \path{pm/bauteile/stueckliste_<V>.json}, Preise aus \path{pm/kosten/ergebnis_<V>.json} (Annahmen; neue Positionen BT-790..794 preislich noch offen). „Quelle“: CAD (Maß aus dem Baukasten-CAD), Akte (Masse aus Entscheidungsakte), Annahme.
 \subsection*{Stückliste LFP (250 Zellen)}
 \input{stueckliste_LFP.tex}
 \clearpage
