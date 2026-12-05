@@ -99,29 +99,42 @@ do_zusammen() {
     return 1
   fi
   python3 video/pip_vorbereiten_v2.py
+  python3 video/re_overlay_v2.py
+  local HUD="$D/v2_hud"
   local FONT="/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
 
+  # Alle 9 ASPICE-RE-HUD-Ebenen (S0..S8) + KiCad-3D-PiP (34..40 s) + Crash X3 PiP (57..64 s) + Kühlung V4p PiP (70..78 s) + Name unten mittig.
   ffmpeg -y -hide_banner -loglevel warning \
-    -framerate 25 -i "$F/%04d.png" \
-    -framerate 25 -start_number 200 -i "$STEUER/%04d.png" \
+    -thread_queue_size 64 -framerate 25 -i "$F/%04d.png" \
+    -thread_queue_size 64 -framerate 25 -start_number 200 -i "$STEUER/%04d.png" \
     -loop 1 -t 10 -i "$PIP/pip_crash_x3.png" \
     -loop 1 -t 10 -i "$PIP/pip_kuehlung_v4p.png" \
+    -i "$HUD/hud_s0.png" \
+    -i "$HUD/hud_s1.png" \
+    -i "$HUD/hud_s2.png" \
+    -i "$HUD/hud_s3.png" \
+    -i "$HUD/hud_s4.png" \
+    -i "$HUD/hud_s5.png" \
+    -i "$HUD/hud_s6.png" \
+    -i "$HUD/hud_s7.png" \
+    -i "$HUD/hud_s8.png" \
     -filter_complex "
       [1:v]trim=0:6,setpts=PTS-STARTPTS,scale=560:-1,pad=580:ih+44:10:34:color=0x161a22@0.90,drawbox=x=0:y=0:w=iw:h=ih:color=0xdce2ec@0.85:t=2,drawtext=fontfile=${FONT}:text='KiCad · BT-310 / BT-320':fontcolor=white:fontsize=20:x=14:y=8,format=rgba,fade=t=in:st=0:d=0.4:alpha=1,fade=t=out:st=5.6:d=0.4:alpha=1,setpts=PTS+34/TB[kicad];
       [2:v]trim=0:7,setpts=PTS-STARTPTS,format=rgba,fade=t=in:st=0:d=0.4:alpha=1,fade=t=out:st=6.6:d=0.4:alpha=1,setpts=PTS+57/TB[x3];
       [3:v]trim=0:8,setpts=PTS-STARTPTS,format=rgba,fade=t=in:st=0:d=0.4:alpha=1,fade=t=out:st=7.6:d=0.4:alpha=1,setpts=PTS+70/TB[v4p];
-      [0:v][kicad]overlay=x=W-w-36:y=36:eof_action=pass:shortest=0[v1];
-      [v1][x3]overlay=x=W-w-36:y=36:eof_action=pass:shortest=0[v2];
-      [v2][v4p]overlay=x=W-w-36:y=36:eof_action=pass:shortest=0[v3];
-      [v3]drawtext=fontfile=${FONT}:text='BT-000 · S14 Rev. 2':fontcolor=white:fontsize=28:box=1:boxcolor=0x161a22@0.65:boxborderw=10:x=36:y=36:enable='between(t,0.3,5.5)+between(t,98.5,125.7)',
-          drawtext=fontfile=${FONT}:text='BT-100':fontcolor=white:fontsize=28:box=1:boxcolor=0x161a22@0.65:boxborderw=10:x=36:y=36:enable='between(t,6.2,17.8)',
-          drawtext=fontfile=${FONT}:text='BT-200':fontcolor=white:fontsize=28:box=1:boxcolor=0x161a22@0.65:boxborderw=10:x=36:y=36:enable='between(t,18.2,27.8)',
-          drawtext=fontfile=${FONT}:text='BT-300':fontcolor=white:fontsize=28:box=1:boxcolor=0x161a22@0.65:boxborderw=10:x=36:y=36:enable='between(t,28.2,41.8)',
-          drawtext=fontfile=${FONT}:text='BT-400':fontcolor=white:fontsize=28:box=1:boxcolor=0x161a22@0.65:boxborderw=10:x=36:y=36:enable='between(t,42.2,51.8)',
-          drawtext=fontfile=${FONT}:text='BT-500':fontcolor=white:fontsize=28:box=1:boxcolor=0x161a22@0.65:boxborderw=10:x=36:y=36:enable='between(t,52.2,65.8)',
-          drawtext=fontfile=${FONT}:text='BT-600':fontcolor=white:fontsize=28:box=1:boxcolor=0x161a22@0.65:boxborderw=10:x=36:y=36:enable='between(t,66.2,79.8)',
-          drawtext=fontfile=${FONT}:text='BT-710..794 · S14 Rev. 2':fontcolor=white:fontsize=28:box=1:boxcolor=0x161a22@0.65:boxborderw=10:x=36:y=36:enable='between(t,80.2,97.8)',
-          drawtext=fontfile=${FONT}:text='Thomas Schmiegelt':fontcolor=white:fontsize=38:borderw=3:bordercolor=black@0.75:x=(w-text_w)/2:y=h-66[vout]
+      [0:v][kicad]overlay=x=W-w-36:y=28:eof_action=pass:shortest=0[p1];
+      [p1][x3]overlay=x=W-w-36:y=28:eof_action=pass:shortest=0[p2];
+      [p2][v4p]overlay=x=W-w-36:y=28:eof_action=pass:shortest=0[p3];
+      [p3][4:v]overlay=0:0:enable='between(t,0.2,5.8)'[h0];
+      [h0][5:v]overlay=0:0:enable='between(t,6.0,17.9)'[h1];
+      [h1][6:v]overlay=0:0:enable='between(t,18.0,27.9)'[h2];
+      [h2][7:v]overlay=0:0:enable='between(t,28.0,41.9)'[h3];
+      [h3][8:v]overlay=0:0:enable='between(t,42.0,51.9)'[h4];
+      [h4][9:v]overlay=0:0:enable='between(t,52.0,65.9)'[h5];
+      [h5][10:v]overlay=0:0:enable='between(t,66.0,79.9)'[h6];
+      [h6][11:v]overlay=0:0:enable='between(t,80.0,97.9)'[h7];
+      [h7][12:v]overlay=0:0:enable='between(t,98.0,126.0)'[h8];
+      [h8]drawtext=fontfile=${FONT}:text='Thomas Schmiegelt':fontcolor=white:fontsize=38:borderw=3:bordercolor=black@0.75:x=(w-text_w)/2:y=h-66[vout]
     " \
     -map "[vout]" -frames:v "$NF" -c:v libx264 -preset medium -crf 18 -pix_fmt yuv420p -movflags +faststart -r 25 \
     video/abschluss_v2.tmp.mp4

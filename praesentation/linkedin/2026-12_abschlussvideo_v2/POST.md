@@ -26,7 +26,7 @@ Wie das Video entstanden ist (kein einziger Klick in einer 3D-Animations-GUI):
 - Vollständig geskriptetes Full-HD-Raytracing (1920 × 1080, 25 fps, 3 150 Einzelbilder) in Blender Cycles CUDA auf einer einzelnen RTX 3090
 - Praxis-Detail am Rande: Im ersten Test steckten 2,37 Millionen Dreiecke allein in den 250 Zellen. Nach einer gezielten Netz-Optimierung auf 84 000 Dreiecke (bei feiner Einzelzelle) lief das komplette Full-HD-Raytracing mit 1,3 Sekunden pro Bild in rund einer Stunde durch – abbrechbar und neustartsicher auf Einzelbildebene.
 
-Im Bild steht bewusst nur mein Name und das jeweilige Bauteilkürzel. Jede Abmessung, jede Leitung und jedes Simulationsergebnis dahinter hängt über unseren Wissensgraphen direkt an Anforderungen und Entscheidungsakten.
+Im Bild läuft zu jeder Baugruppe die echte ASPICE-Rückverfolgbarkeit mit (SYS.2 → SYS.3 → CAD → SYS.5: REQ → ENT → BT → VER) und im Schlussbild die vollständige, ungeschönte Anforderungs-Statusmatrix (inkl. offener und abweichender Punkte in Gelb und Rot). Jede Abmessung, jede Leitung und jedes Simulationsergebnis dahinter hängt über unseren Wissensgraphen direkt an Anforderungen und Entscheidungsakten.
 
 Mich interessiert eure Perspektive aus der Praxis: Wo bringen automatisch erzeugte 3D-Aufbau- und Explosionsvideos im Engineering den größten Nutzen – in Design-Reviews, für Kunden und Management oder in der Montageplanung?
 
