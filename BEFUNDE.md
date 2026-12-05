@@ -541,3 +541,12 @@ Status: offen
 - **Befund:** Die obere Kühlplatte liegt bei z 109–115 mm direkt unter dem Deckel (Unterkante 115 mm). Dopplerblech, 8 Einpressmuttern und 8 verlängerte Schrauben treffen sie: 18 Kollisionspaare, Dopplerblech DC/DC 86469 mm³, OBC 120793 mm³ (Quelle `cad/teilmontage/ergebnis_s13b/vergleich_s13_s13b.json`). Ohne Dopplerblech hat S13b 12 Paare und keine Treffer an den Geräten. B-BAT-068 bleibt damit offen.
 - **Vorschlag:** Kühlplatte lokal mit Taschen versehen oder die Verstärkung auf die Deckeloberseite legen (OPT-019); Entscheidung Opus/Autor.
 
+
+
+## B-BAT-071 (2026-12-05, Orchestrator Gemini 4 Neon, VER-018 S14): Zweite Sicherung passt nicht in Schaltbox BT-710; Fehler in ENT-244 (`ersetzt: ENT-226`); hartcodierte Pfade `/home/cae/hermes/batterie`
+- **Status:** offen (Abweichung V-018 zur Freigabe Autor; ENT-244 und Pfad-Skripte behoben)
+- **Fundstellen:** `auftraege/2026-12-04_sonnet_s14_haube_kabel.fortschritt.md`, `cad/teilmontage/VER-018_ERGEBNIS.md`, `pm/entscheidungen/ENT-244.md`, `umgebung.sh`, `werkzeuge/kicad-cli.sh`, `pm/zerlegung/luftstrecke3d.py`, `pm/vorentwurf/export_baum.{sh,py}`, `cad/teilmontage/{tore_teil.sh,machbarkeit_s14.py,bild_s14_mach.py}`
+- **Befund:**
+  1. **Schaltbox-Platzmangel (V-018):** Eine zweite Gerätesicherung (40 × 95 × 40 mm, 10 mm Teilabstand) passt nicht regelkonform in die Schaltbox BT-710 (443 × 348,5 mm, durch BMS-Platine und Schienen belegt). S14 führt daher beide Gerätesicherungen (16 A DC/DC, 20 A OBC) als eigenen Block unter der gemeinsamen Haube BT-792 neben der Schaltbox (Abweichung von V-018, Entscheidung Autor offen).
+  2. **Aktenfehler ENT-244:** `ENT-244` (`BT-793/befestigung`) trug `ersetzt: ENT-226` (`BT-790/befestigung`), wodurch `kern.py` das Merkmal `BT-790/befestigung` ausblendete und `wandler.dcdc` abbrach. Korrigiert auf `ersetzt: null` (`pm.py pruefe` 253/0).
+  3. **Hartcodierte Pfade:** Mehrere Skripte enthielten `/home/cae/hermes/batterie` statt dynamischer Pfadermittlung, was nach Umzug nach `/home/cae/cae_projekte/hermes/batterie` bei `bild_s14_mach.py`, `kicad-cli.sh`, `luftstrecke3d.py` und `export_baum.py` zu Abbrüchen führte; auf dynamische Projektpfade umgestellt.

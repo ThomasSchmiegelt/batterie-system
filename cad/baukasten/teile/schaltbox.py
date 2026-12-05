@@ -220,8 +220,9 @@ def gehaeuse(ctx, pos):
     for k in (() if os.environ.get("G5_HV_EIN_DURCH") == "1" else ("HV_ein_plus", "HV_ein_minus")):      # S12g (V-012): Kabel geht nicht mehr durch die Wand, Rundbohrung entfällt (Schienendurchführung entsteht in verbinder.stromschiene)
         x, y, z, d = S["klemmen"][k]
         s = s.cut(zylinder(rhv + a("A_g5_hv_eingang_abstand_mm") / 2, 3 * wd, x, y - 1.5 * wd, z, "y"))
-    for x, y in pts:
-        ctx.schrauben.append(dict(typ="Linsenkopf", d=sk, l=fd + S["dichtung"][1] + S["deckel"] + sk, placement=einbau(x, y, S["z_deckel_o"]), bt="BT-710")) if hasattr(ctx, "schrauben") else None
+    if os.environ.get("G5_S14") != "1":      # S14 (VER-018): Deckel der Schaltbox entfaellt (Dach der Haube sitzt auf der Boxdichtung), daher keine M5-Deckelschrauben
+        for x, y in pts:
+            ctx.schrauben.append(dict(typ="Linsenkopf", d=sk, l=fd + S["dichtung"][1] + S["deckel"] + sk, placement=einbau(x, y, S["z_deckel_o"]), bt="BT-710")) if hasattr(ctx, "schrauben") else None
     return [Teil("Schaltbox_Wanne", s, "Al")]
 
 

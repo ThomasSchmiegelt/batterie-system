@@ -1,6 +1,22 @@
 # ERINNERUNGEN – Batteriesystem (Übergabe, neuestes oben)
 
-KI-generiert (Claude Opus).
+KI-generiert (Claude Opus / Gemini 4 Neon).
+
+
+## 2026-12-05: VER-018 S14 fertiggebaut und geprüft (Gemini 4 Neon + Subagent `umsetzer`/`flash` + PI `qwen3.8`)
+- **Erledigt:**
+  - `ERWARTUNG_VER-018.md` um Nachtrag 1 ergänzt (Zielband `< 686 790 mm²` gemeinsame Hülle S13b, Sicherungsblock unter Haube als Abweichung zu V-018, „Was ich weglasse“).
+  - Akten `ENT-237` (`laenge_mm = 1218`), `ENT-239` (`lage_x_mm = 827`), `ENT-244` (`ersetzt: null` statt `ENT-226`, B-BAT-071) aktualisiert; `pm.py pruefe` **253 Entscheidungen, 0 Fehler**; `BT-710_haube.md` R23/R24 ergänzt.
+  - CAD-Profil `S14` umgesetzt (`montage.py`, `gehaeuse.py`, `teilmontage.py`, `tore_teil.sh`) und 33 neue Kollisionen aus Lauf 1 vollständig bereinigt (`schaltbox.py` keine M5-Deckelschrauben bei `G5_S14`, `wandler.py` Konsolenüberstand nur ±y, `s14_wege.json` `HV_OBC_1/2` horizontal an Steckfreigang). Hartcodierte `/home/cae/hermes/batterie`-Pfade in `umgebung.sh`, `kicad-cli.sh`, `luftstrecke3d.py`, `tore_teil.sh`, `export_baum.{sh,py}`, `machbarkeit_s14.py`, `bild_s14_mach.py` dynamisiert (B-BAT-071).
+  - **S14-Rohdaten (`cad/teilmontage/ergebnis_s14/`):** 1466 Teile, 655,04 kg, **H = 243,0 mm** ≤ 244,8 mm, **Grundfläche 634 578 mm²** (`1218 × 521 mm`, **−7,6 %** gegen S13b-Hülle 686 790 mm²), **P1 = 13** (12 Altbestand + 1 `-1 mm³` B-BAT-069 → **0 neue reale Kollisionen**), **P1i = 2**, **P2 = 57** (beide identisch S13b).
+  - **Exporte & Bilder (alle 4 PNGs gesichtet):** STL `pm/vorentwurf/BT-710/schaltbox_S14/` (10 Gruppen inkl. `0_batterie.stl` und transparenter Haube in `9_deckel.stl`), Baum `pm/vorentwurf/BT-710/batterie_gesamt_S14/` (1466 Blätter, 0 ohne Zuordnung), `machbarkeit_s14.png`, `bild_s14.png`, `S14_iso.png`.
+  - **Anschlussplan v0.2 (`sim/elektrik/e4_wandler/schaltbild/anschlussplan_pack.*`):** 2 Gerätesicherungen `F2a` (16 A DC/DC) und `F2b` (20 A OBC), **KiCad-ERC 0 Fehler**.
+  - **Ergebnis & Zweitprüfung:** `cad/teilmontage/VER-018_ERGEBNIS.md`, Folienbaustein `praesentation/bausteine/VER-018.md`, `B-BAT-071`, `docs/08`. Lokale Zweitprüfung durch **PI (`qwen3.8`, `--no-tools --offline`, 0 Cloud-Tokens)** in `ergebnis_s14/pi_zweitpruefung_ver018.md`: **Bestanden** (P7-Altbestand nachgetragen).
+- **Offen (Autor):**
+  - Freigabe der **Abweichung V-018** (Sicherungsblock neben der Schaltbox unter der gemeinsamen Haube, da Schaltbox voll; B-BAT-071) und Akten `ENT-236..253`.
+  - 4 HV-Leitungen unter `5×D = 40 mm` (15,6–22,4 mm, Schwere C) – belassen oder per OMPL nachführen?
+  - Selektivitätsrechnung F2a/F2b/F2, Statik Grundrahmen BT-793, Stücklistenpositionen BT-790..794.
+  - Weiter laut `PLAN.md`: `VER-014` Monte-Carlo-Toleranz der Luftstrecken, `stufe_2` LinkedIn-Bild neu rendern, Video fortsetzen, ggf. `docs/29_ki_werkzeuge.md` um Antigravity/Gemini ergänzen.
 
 
 ## 2026-12-04 abends: PAUSE (Autor schaltet ab) – Opus

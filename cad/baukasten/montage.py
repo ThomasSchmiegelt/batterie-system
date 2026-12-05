@@ -17,7 +17,7 @@ import kern as K
 from kern import VAR, ROOT
 import importlib
 
-MODULFOLGE = ["zelle", "schaltbox", "verbinder", "elektronik", "kaufteile", "wandler", "normteile", "gehaeuse", "kuehlung"]   # Gehäuse/Kühlung zuletzt: lesen Lagen, die andere Module in ctx ablegen
+MODULFOLGE = ["zelle", "schaltbox", "verbinder", "elektronik", "kaufteile", "wandler", "haube", "normteile", "gehaeuse", "kuehlung"]   # Gehäuse/Kühlung zuletzt: lesen Lagen, die andere Module in ctx ablegen
 KOLL_MM3 = 1.0          # Schnittvolumen unter 1 mm³ = Kontakt, kein Fehler
 MASSE_TOL = 0.03        # ERW-G5
 OUT = ROOT / os.environ.get("G5_AUSGABE", "cad/baukasten/ausgabe"); (OUT / "step").mkdir(parents=True, exist_ok=True)
@@ -30,8 +30,16 @@ if str(SL.get("version")) < "0.3":
 POS = SL["positionen"]
 if os.environ.get("G5_WANDLER") == "1":      # VER-017 (S13): OBC/DC-DC auf der oberen Ebene; die Stückliste hat für BT-790/791 noch keine Position (Opus), deshalb Hilfspositionen nur in diesem Profil, ohne Stückzahl- und Massenprüfung
     POS = list(POS) + [dict(pos="790.1", bt="BT-790", benennung="DC/DC-Wandler (Hüllmodell S13)", geometrie=dict(generator="wandler.dcdc")),
-                       dict(pos="791.1", bt="BT-791", benennung="OBC (Hüllmodell S13)", geometrie=dict(generator="wandler.obc")),
-                       dict(pos="S13.1", bt="BT-730", benennung="HV40-Gegenstecker und Zuleitungs-Freiraum zu OBC/DC-DC (S13)", geometrie=dict(generator="wandler.hv40_zuleitung"))]
+                       dict(pos="791.1", bt="BT-791", benennung="OBC (Hüllmodell S13)", geometrie=dict(generator="wandler.obc"))]
+    if os.environ.get("G5_S14") == "1":      # VER-018 (S14): Haube, Grundrahmen, Fahrzeugstecker, HV40-Gegenstecker, Gerätesicherungen, modellierte Leitungen (ersetzt S13.1 Freiraum)
+        POS += [dict(pos="793.1", bt="BT-793", benennung="Grundrahmen Haube (S14)", geometrie=dict(generator="haube.grundrahmen")),
+                dict(pos="792.1", bt="BT-792", benennung="Gemeinsame Haube mit Dichtung (S14)", geometrie=dict(generator="haube.haube")),
+                dict(pos="792.2", bt="BT-792", benennung="Fahrzeugstecker an der Haubenwand (S14)", geometrie=dict(generator="haube.fahrzeugstecker")),
+                dict(pos="S14.1", bt="BT-730", benennung="HV40-Gegenstecker mit Steckfreigang (S14)", geometrie=dict(generator="haube.hv40_gegenstueck")),
+                dict(pos="S14.2", bt="BT-713", benennung="Gerätesicherungen DC/DC 16 A + OBC 20 A Platzhalterblock (S14)", geometrie=dict(generator="haube.sicherungen")),
+                dict(pos="794.1", bt="BT-794", benennung="Leitungssatz unter der Haube (S14)", geometrie=dict(generator="haube.leitungen"))]
+    else:
+        POS += [dict(pos="S13.1", bt="BT-730", benennung="HV40-Gegenstecker und Zuleitungs-Freiraum zu OBC/DC-DC (S13)", geometrie=dict(generator="wandler.hv40_zuleitung"))]
 mk = f"menge_{VAR}"
 
 for m in MODULFOLGE:                       # Module laden → Generatoren melden sich in K.REGISTRY an

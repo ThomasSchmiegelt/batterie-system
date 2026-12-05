@@ -2,7 +2,7 @@
 # KI-generiert (Claude Sonnet 5.5), Entwurf. VER-010: Teilmontage Schaltbox + P1 P2 P6 P7 (P1/P6/P7 laufen in montage.py mit, P2 per luftstrecke3d).
 # Profil TEIL_PROFIL=S12b (Standard), S12d0/S12d (VER-011 Lauf 2), S12e (VER-012, OMPL; Vorlauf = S12d0), S12f (VER-013, Stroemung mit Trassen; Vorlauf = S12d0), S13v/S13 (VER-017, OBC/DC-DC, HV40 verschoben), S12g0/S12g/S12g2 (VER-015, V-011 Zweig 1/3 als Kabel, V-012 HV_ein durch Wanddurchfuehrung; OMPL Best-of-10; Vorlauf = S12g0), S12, S12c0 (VER-011 Vorlauf, lugdump) oder S12c (VER-011, Wege aus Routenplaner mit Stufen); G5_ALTPLANER=1 schaltet den alten Planer ein.
 # Aufruf: tore_teil.sh [--ohne-cache] [--voll] ; Ausgabeordner: TEIL_AUS (Default cad/teilmontage/ausgabe). --voll (P3-P5) ist nicht umgesetzt (siehe VER-010_ERGEBNIS.md).
-cd /home/cae/hermes/batterie; source umgebung.sh >/dev/null 2>&1
+cd "$(cd "$(dirname "${BASH_SOURCE[0]}")/../.." && pwd)"; source umgebung.sh >/dev/null 2>&1
 A=${TEIL_AUS:-cad/teilmontage/ausgabe}; mkdir -p $A; L=$A/lauf.log; rm -f $A/fertig
 for x in "$@"; do case $x in --ohne-cache) export TEIL_OHNE_CACHE=1;; --voll) echo "--voll nicht umgesetzt";; esac; done
 [ "$TEIL_OHNE_CACHE" = "1" ] || export G5_KOLL_ALT=cad/cache/p1_${TEIL_PROFIL:-S12b}.json     # P1 nur fuer geaenderte Paare
@@ -23,6 +23,7 @@ case ${TEIL_PROFIL:-S12b} in
   S13v)  export G5_AUSGABE=$A G5_ROUTER=0 G5_RP=0 G5_STEP=0 G5_ZWEIG_ORDER=1,2,3,4,5,6 G5_RP_LUFT=1 G5_LUGDIR=${G5_LUGDIR:-cad/baukasten/lugrichtung_S12g.json} G5_LASCHEN= G5_HV_EIN_DURCH=1 G5_ANORDNUNG_S13=1 G5_WANDLER=1 PACK_VARIANTE=LFP G5_LUGDUMP=$A/lugdump.jsonl; rm -f $A/lugdump.jsonl ;;   # VER-017 Vorlauf: wie S12g0, aber HV40 verschoben (anordnung_S13.json, V-014) und mit Wandler-Hüllmodellen; schreibt lugdump; Pack = Rasterquelle
   S13)  export G5_AUSGABE=$A G5_ROUTER=0 G5_RP=1 G5_STEP=0 G5_ZWEIG_ORDER=1,2,3,4,5,6 G5_RP_LUFT=1 G5_LUGDIR=${G5_LUGDIR:-cad/teilmontage/ausgabe_s13_plan/lugdir_ompl.json} G5_RP_WEGE=${G5_RP_WEGE:-cad/teilmontage/ausgabe_s13_plan/wege_ompl.json} G5_LASCHEN= G5_HV_EIN_DURCH=1 G5_KABEL_PARALLEL=1 G5_P1_GUELTIG=1 G5_P1I_PAD_AUSSEN=1 G5_SCHLAUCH_SEQ=1 G5_ANORDNUNG_S13=1 G5_WANDLER=1 PACK_VARIANTE=LFP ;;   # VER-017: Referenzstand S12g3 mit HV40 verschoben (ENT-235), Zweig 5/6 aus dem Planer (ausgabe_s13_plan), OBC/DC-DC als Hüllmodelle (ENT-219..234)
   S13b)  export G5_AUSGABE=$A G5_ROUTER=0 G5_RP=1 G5_STEP=0 G5_ZWEIG_ORDER=1,2,3,4,5,6 G5_RP_LUFT=1 G5_LUGDIR=${G5_LUGDIR:-cad/teilmontage/ausgabe_s13_plan/lugdir_ompl.json} G5_RP_WEGE=${G5_RP_WEGE:-cad/teilmontage/ausgabe_s13_plan/wege_ompl.json} G5_LASCHEN= G5_HV_EIN_DURCH=1 G5_KABEL_PARALLEL=1 G5_P1_GUELTIG=1 G5_P1I_PAD_AUSSEN=1 G5_SCHLAUCH_SEQ=1 G5_ANORDNUNG_S13=1 G5_WANDLER=1 G5_S13B=1 PACK_VARIANTE=LFP ;;   # VER-017: Referenzstand S12g3 mit HV40 verschoben (ENT-235), Zweig 5/6 aus dem Planer (ausgabe_s13_plan), OBC/DC-DC als Hüllmodelle (ENT-219..234)   # VER-017 Nachtrag S13b (V-016): wie S13, Geräte in den Bereichen 1/2 (A_s13b_lage), Dopplerblech; Zweig-5/6-Wege unveraendert aus ausgabe_s13_plan
+  S14)  export G5_AUSGABE=$A G5_ROUTER=0 G5_RP=1 G5_STEP=0 G5_ZWEIG_ORDER=1,2,3,4,5,6 G5_RP_LUFT=1 G5_LUGDIR=${G5_LUGDIR:-cad/teilmontage/ausgabe_s13_plan/lugdir_ompl.json} G5_RP_WEGE=${G5_RP_WEGE:-cad/teilmontage/ausgabe_s13_plan/wege_ompl.json} G5_LASCHEN= G5_HV_EIN_DURCH=1 G5_KABEL_PARALLEL=1 G5_P1_GUELTIG=1 G5_P1I_PAD_AUSSEN=1 G5_SCHLAUCH_SEQ=1 G5_ANORDNUNG_S13=1 G5_WANDLER=1 G5_S13B=1 G5_S14=1 PACK_VARIANTE=LFP ;;   # VER-018 (V-018/V-019): wie S13b + gemeinsame Haube BT-792, Grundrahmen BT-793, Geraetesicherungen BT-713, Leitungen BT-794; S13b bleibt unveraendert
   S12)  export G5_AUSGABE=$A G5_ROUTER=0 G5_STEP=0 G5_ZWEIG_ORDER=1,2,3,4,5,6 G5_RP_LUFT=1 G5_LUGDIR=${G5_LUGDIR:-cad/baukasten/lugrichtung_S12.json} G5_RP_WEGE=cad/baukasten/ausgabe_mess/s12/rp/wege_laengste.json PACK_VARIANTE=LFP ;;
 esac
 echo "== montage $(date +%T)" > $L
@@ -30,6 +31,6 @@ $FREECAD_APPIMAGE freecadcmd cad/teilmontage/teilmontage.py >> $L 2>&1
 echo "montage_s $(( $(date +%s)-S ))" >> $L; M=$(date +%s)
 [ "$G5_ANORDNUNG_S13" = "1" ] && LUFT_AN_SUFF=_S13
 echo "== P2 luftstrecke3d $(date +%T)" >> $L
-LUFT_FCSTD=$PWD/$A/pack_LFP.FCStd LUFT_AUS=$PWD/$A LUFT_KENNUNG=TEIL LUFT_ANORDNUNG=pm/zerlegung/BT-710/umordnung/anordnung${LUFT_AN_SUFF}.json $FREECAD_APPIMAGE freecadcmd pm/zerlegung/luftstrecke3d.py >> $L 2>&1
+LUFT_FCSTD=$PWD/$A/pack_LFP.FCStd LUFT_AUS=$PWD/$A LUFT_KENNUNG=TEIL LUFT_MODELL=$PWD/pm/zerlegung/BT-710/umordnung/modell.json LUFT_ANORDNUNG=pm/zerlegung/BT-710/umordnung/anordnung${LUFT_AN_SUFF}.json $FREECAD_APPIMAGE freecadcmd pm/zerlegung/luftstrecke3d.py >> $L 2>&1
 echo "p2_s $(( $(date +%s)-M ))" >> $L
 echo "gesamt_s $(( $(date +%s)-S ))" >> $L; touch $A/fertig

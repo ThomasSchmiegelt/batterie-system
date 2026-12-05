@@ -55,9 +55,13 @@ def _gerat(ctx, bt, kurz):
     g = _geraet_system(ctx, bt); pl, pl_k = g["pl"], g["pl_k"]; L, B, H, ue, tk = g["L"], g["B"], g["H"], g["ue"], g["tk"]
     sd = a("A_s13_schraube_gewinde_mm"); loch = sd + a("A_s13_bohrung_spiel_mm"); greif = a("A_s13_greifraum_mm"); anteil = a("A_s13_stecker_geraet_anteil")
     teile = []
-    # Konsole mit 4 Löchern M6
-    kons = quader(-L / 2 - ue, -B / 2 - ue, 0, L / 2 + ue, B / 2 + ue, tk)
-    pts = [(sx * (L / 2 + ue / 2), sy * (B / 2 + ue / 2)) for sx in (-1, 1) for sy in (-1, 1)]
+    # Konsole mit 4 Löchern M6 (S14: Überstand nur an den freien ±y-Weltkanten, nicht in den 10-mm-Spalt zwischen DC/DC und OBC)
+    quer = abs(g["ex"] - B) < 1e-3 and abs(g["ey"] - L) < 1e-3
+    uex, uey = ((ue, 0.0) if quer else (0.0, ue)) if S14 else (ue, ue)
+    kons = quader(-L / 2 - uex, -B / 2 - uey, 0, L / 2 + uex, B / 2 + uey, tk)
+    px_ = (L / 2 + ue / 2) if uex > 0 else (L / 2 - ue)
+    py_ = (B / 2 + ue / 2) if uey > 0 else (B / 2 - ue)
+    pts = [(sx * px_, sy * py_) for sx in (-1, 1) for sy in (-1, 1)]
     kons = bohrungen(kons, [(x, y, -1) for x, y in pts], loch / 2, tk + 2)
     teile.append(Teil(f"Konsole_{kurz}", setze(kons, pl_k), "Al"))
     for x, y in pts:                                           # M6 in den Deckel BT-520 (Schaft schneidet den Deckel, wie bei den Steckern der Schaltbox); S14: M6 in den Grundrahmen BT-793

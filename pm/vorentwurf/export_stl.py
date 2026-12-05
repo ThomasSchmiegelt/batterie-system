@@ -6,7 +6,7 @@ import os, re, FreeCAD, Mesh, MeshPart, Part
 src = os.environ.get("FCSTD", "cad/baukasten/ausgabe/pack_LFP.FCStd")
 muster = re.compile(os.environ.get("MUSTER", r"BT-71|Schaltbox|[Ss]chuetz|Pyro|Shunt|Schmelz|Vorlade|BMS|Isolation|Gassensor|HV250|HV40|Schiene|Kabel|Abgriff|^HV_(Plus|Minus)$"))   # VER-015: Pack-Kabel HV_Plus/HV_Minus (BT-430) mit exportieren, sonst haengt Kabelschuh_*_Zelle (Label passt auf Kabel) ohne Kabel frei im Raum (Nebenbefund gruenes Teil)
 ziel = os.environ.get("ZIEL", "pm/vorentwurf/BT-710/modell"); os.makedirs(ziel, exist_ok=True)
-GRUPPEN = [("a_wandler_freiraum", r"^(Steckfreigang|Schlauchfreigang|Freiraum)"), ("b_wandler_stecker", r"^(Stecker_|Gegenstueck)"), ("c_wandler_geraete", r"^(DCDC_Geraet|OBC_Geraet|Konsole|Stutzen)"), ("6_offen_zweige", r"OFFEN"), ("7_laschen", r"^Lasche"), ("1_wanne", r"Wanne|Gehaeuse"), ("9_deckel", r"Deckel|Dichtung"), ("3_schienen", r"Schiene"), ("4_kabel", r"Kabel|Zweig|^HV_(Plus|Minus)$"),
+GRUPPEN = [("a_wandler_freiraum", r"^(Steckfreigang|Schlauchfreigang|Freiraum)"), ("b_wandler_stecker", r"^(Stecker_|Gegenstueck)"), ("c_wandler_geraete", r"^(DCDC_Geraet|OBC_Geraet|Konsole|Stutzen|Sicherung_)"), ("6_offen_zweige", r"OFFEN"), ("7_laschen", r"^Lasche"), ("1_wanne", r"Wanne|Gehaeuse|Grundrahmen"), ("9_deckel", r"Deckel|Dichtung|^Haube$"), ("3_schienen", r"Schiene"), ("4_kabel", r"Kabel|Zweig|^HV_(Plus|Minus)$"),
            ("5_normteile", r"Schraube|Mutter|Scheibe|Bolzen|Linsenkopf|Kabelschuh|Schrumpf"), ("2_geraete", r".")]
 doc = FreeCAD.openDocument(src); teile = {}
 for o in doc.Objects:

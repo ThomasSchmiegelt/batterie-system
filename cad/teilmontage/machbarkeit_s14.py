@@ -5,7 +5,8 @@
  BT-430 Sperrflaechen (Draufsicht): HV_Plus x 1836.7-2007.8, y 48.9-470.8; HV_Minus x 1736.7-2007.8, y 959.2-1381.1 (ohne_doppler_*: Dump deck_s13b.json)
 Ausgabe: cad/teilmontage/ergebnis_s14/machbarkeit_s14.json  und  machbarkeit_s14.png (Grundflaechen)."""
 import json, itertools, math, sys
-R = "/home/cae/hermes/batterie/"
+from pathlib import Path
+R = str(Path(__file__).resolve().parents[2]) + "/"
 A = {}
 for f in ("annahmen", "annahmen_g5", "annahmen_datenblatt"): A.update(json.load(open(R + f"cad/baukasten/{f}.json")))
 v = lambda k: A[k]["wert"]

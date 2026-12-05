@@ -10,11 +10,13 @@ Potential (plus/minus/zwischen) aus modell.json (Verbindungen = Stromlaufplan); 
 
 < 10 mm über blanken Bolzen/Mutter/Scheibe anderen Potentials. Ausgabe luftstrecke3d_<Kennung>.json und .png (Draufsicht, Seitenansicht)."""
 import json, os, re, itertools
+from pathlib import Path
 import FreeCAD, Part
 
 GRENZE, KRIECH, KONTAKT = 10.0, 20.0, 0.6
+_ROOT = Path(__file__).resolve().parents[2]
 FCSTD = os.environ["LUFT_FCSTD"]; AUS = os.environ["LUFT_AUS"]; KENN = os.environ.get("LUFT_KENNUNG", "X")
-MODELL = os.environ.get("LUFT_MODELL", "/home/cae/hermes/batterie/pm/zerlegung/BT-710/umordnung/modell.json")
+MODELL = os.environ.get("LUFT_MODELL", str(_ROOT / "pm/zerlegung/BT-710/umordnung/modell.json"))
 ANORD = os.environ.get("LUFT_ANORDNUNG", "")
 san = lambda s: re.sub(r"[^0-9A-Za-z_]", "_", s)
 
@@ -105,7 +107,7 @@ umgebung = [t for t in teile if t["g"] in ("box", "befschr")]
 
 verletzt, notizen, minima = [], [], []
 ZONE = os.environ.get("LUFT_ZONE", "0") == "1"; zone_aus = []                 # Schalter: Anschlusszone (VER-009b, Annahme A_g7_anschlusszone_mm)
-ZONE_R = json.load(open("/home/cae/hermes/batterie/cad/baukasten/annahmen_g5.json", encoding="utf-8"))["A_g7_anschlusszone_mm"]["wert"]
+ZONE_R = json.load(open(_ROOT / "cad/baukasten/annahmen_g5.json", encoding="utf-8"))["A_g7_anschlusszone_mm"]["wert"]
 def gerat_von(n):
     """Gerät/Stecker aus dem Teilenamen (Bolzen_<Gerät>_i, Kabelschuh ..._A_<Gerät>, Bolzenverlaengerung_/Scheibe_/Mutter_<Klemme>); None bei Schienen/Kabeln"""
     m = re.match(r"(?:Bolzen_|Bolzenverlaengerung_|Abgriffbolzen_|Scheibe_|Mutter_\d+_M8_BT_440_)?(.*)", n); r_ = m.group(1)

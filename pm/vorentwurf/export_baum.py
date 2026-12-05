@@ -6,11 +6,12 @@ Gleiche Teile (Label ohne Ziffern, >= 3 Stueck im selben Ast) werden zu einer ST
 Dopplerblech wird nicht dargestellt (Auftrag Opus 2026-12-04).
 KI-generiert (Claude Sonnet 5.5, 2026-12-04), Entwurf."""
 import os, re, json, FreeCAD, Mesh, MeshPart
+from pathlib import Path
 
 src = os.environ["FCSTD"]; ziel = os.environ["ZIEL"]
 defl = float(os.environ.get("DEFL", "0.5")); ang = float(os.environ.get("ANG", "0.5"))
 os.makedirs(ziel, exist_ok=True)
-struktur = json.load(open("/home/cae/hermes/batterie/pm/bauteile/struktur.json"))["bauteile"]
+struktur = json.load(open(Path(__file__).resolve().parents[2] / "pm/bauteile/struktur.json"))["bauteile"]
 B = {b["id"]: b for b in struktur}
 san = lambda s: re.sub(r"[^A-Za-z0-9_.-]+", "_", s.replace("ä", "ae").replace("ö", "oe").replace("ü", "ue").replace("Ä", "Ae").replace("Ö", "Oe").replace("Ü", "Ue").replace("ß", "ss")).strip("_")
 

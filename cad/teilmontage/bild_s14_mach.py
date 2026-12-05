@@ -1,11 +1,13 @@
 # KI-generiert (Claude Sonnet 5.5, 2026-12-04), Entwurf. VER-018 S14: Grundflaechenvergleich S13b gegen die Varianten der Machbarkeit (Draufsicht, nur Huellrechtecke).
 import json, sys
-sys.path.insert(0, "/home/cae/hermes/batterie/cad/teilmontage")
+from pathlib import Path
+_ROOT = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(_ROOT / "cad/teilmontage"))
 import matplotlib; matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 from matplotlib.patches import Rectangle
 import machbarkeit_s14 as M
-R = "/home/cae/hermes/batterie/cad/teilmontage/ergebnis_s14/"
+R = str(_ROOT / "cad/teilmontage/ergebnis_s14") + "/"
 d = json.load(open(R + "deck_s13b.json")); res = json.load(open(R + "machbarkeit_suche.json"))
 def bb(pred):
     v = [b for k, b in d.items() if pred(k)]; return (min(b[0] for b in v), min(b[1] for b in v), max(b[3] for b in v), max(b[4] for b in v))
@@ -34,6 +36,6 @@ zeichne(ax, "S13b (Stand): Geraete getrennt in Bereich 1/2\nSumme der Einzelhuel
 for nm, r, c in (("DC/DC", dc, "#4caf70"), ("OBC", ob, "#3d85c6")): ax.add_patch(Rectangle(r[:2], r[2] - r[0], r[3] - r[1], fc=c, ec="k", alpha=.6, zorder=4)); ax.text((r[0] + r[2]) / 2, (r[1] + r[3]) / 2, nm + " (mit Anschluessen)", ha="center", fontsize=9, zorder=9)
 for i, v in enumerate(res[:3]):
     h = v["haube"]; ax = [axs[0, 1], axs[1, 0], axs[1, 1]][i]
-    zeichne(ax, "Variante V%d: Huelle %d mm2 (%.0f x %.0f), HV-Weg (Manhattan) %s mm\nDC/DC k=%d, OBC k=%d" % (i + 1, v["flaeche_mm2"], h[2] - h[0], h[3] - h[1], v["hv_weg_manhattan_mm"], v["k_dcdc"], v["k_obc"]), h, ("BT-790", v["dcdc"][0], v["dcdc"][1], v["k_dcdc"]), ("BT-791", v["obc"][0], v["obc"][1], v["k_obc"]))
-fig.suptitle("VER-018 S14 Machbarkeit: Grundflaeche der Haube (rot) gegen S13b. Gelb = Stecker, Gegenstueck, Steckfreigang bzw. Stutzen mit Schlauchfreigang\nKI-generiert (Claude Sonnet 5.5, 2026-12-04), Entwurf. Lesehilfe: Ziel ist die kleinste Huelle; S13b-Referenz = bbox der drei Gruppen, Quelle ergebnis_s14/deck_s13b.json", fontsize=11)
+    zeichne(ax, "Variante V%d: Huelle %d mm2 (%.0f x %.0f), Ziel < %d mm2 (%+.1f %%)\nHV-Weg (2D-Raster, R23/R24) %s mm, DC/DC k=%d, OBC k=%d" % (i + 1, v["flaeche_mm2"], h[2] - h[0], h[3] - h[1], S13B["huelle"], (v["flaeche_mm2"] / S13B["huelle"] - 1.0) * 100.0, v["hv_weg_mm"], v["k_dcdc"], v["k_obc"]), h, ("BT-790", v["dcdc"][0], v["dcdc"][1], v["k_dcdc"]), ("BT-791", v["obc"][0], v["obc"][1], v["k_obc"]))
+fig.suptitle("VER-018 S14 Machbarkeit (mit 26-mm-Kabelkorridor R23/R24): Haube (rot) vs. Zielband < gemeinsame Huelle S13b (%d mm2)\nKI-generiert (2026-12-05), Entwurf. Lesehilfe: Rot = Haubenaussenkante, Gelb = Stecker-/Schlauchfreigang; alle V1-V3 unterbieten die S13b-Huelle (Quelle machbarkeit_suche.json, deck_s13b.json)." % S13B["huelle"], fontsize=10.5)
 fig.tight_layout(rect=(0, 0, 1, 0.94)); fig.savefig(R + "machbarkeit_s14.png", dpi=90)

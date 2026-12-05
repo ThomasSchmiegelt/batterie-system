@@ -7,7 +7,7 @@ Pads und Zellen innen · Deckel. Seitenrahmen: 3-Kammer-Strangpressprofil, Kamme
 Energie ab; Seitenkraft geht über die waagerechten Stege in den Schweller). Befestigung: Stahlhülsen senkrecht durch den Rahmen,
 weil die Breite 1430 mm fest ist (kein Außenflansch).
 """
-import math
+import math, os
 from kern import teil, p, a, Teil, einbau, quader, quader_r, zylinder, rohr, bohrungen, profil_extrudiert, rechteck, VAR, Part, V
 
 
@@ -152,7 +152,12 @@ def einbau_aussen(ctx):
     ctx.einbau["BT-780"] = [einbau(o["typschild_x_mm"], B - r - o["typschild_rand_mm"], ctx.z_deckel_o)]
     ctx.deckelschrauben = _deckelschrauben(ctx)
     d = a("A_g5_deckelschraube_mm")[0]
+    s14_y = None
+    if os.environ.get("G5_S14") == "1":
+        y0_ = p("BT-792", "lage_y_mm")
+        s14_y = (y0_, y0_ + p("BT-792", "breite_mm"))
     for x, y in ctx.deckelschrauben:
-        ctx.schrauben.append(dict(typ="Linsenkopf", d=d - 0.4, l=ctx.dec + a("A_seitenrahmen_wand_mm") + d, placement=einbau(x, y, ctx.z_deckel_o), bt="BT-520"))
+        if not (s14_y and x > ctx.L - ctx.rand and s14_y[0] < y < s14_y[1]):
+            ctx.schrauben.append(dict(typ="Linsenkopf", d=d - 0.4, l=ctx.dec + a("A_seitenrahmen_wand_mm") + d, placement=einbau(x, y, ctx.z_deckel_o), bt="BT-520"))
         ctx.schneide(zylinder(d / 2, a("A_seitenrahmen_wand_mm") + d + 1, x, y, ctx.z_deckel_u - a("A_seitenrahmen_wand_mm") - d), ["BT-540"], "gewinde_deckel")   # Gewindebohrung M6 im Rahmen (Kerndurchmesser vereinfacht = d)
     ctx.einbau_aussen_fertig = True

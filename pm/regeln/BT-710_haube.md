@@ -31,6 +31,8 @@ Eine gemeinsame Haube über Schaltbox BT-710, OBC BT-791 und DC/DC BT-790. Die H
 | 20 | Dichtung | Haube zu Grundrahmen umlaufend, Schnur wie Schaltbox | 3 × 3 mm | `A_e2d_box_dichtung_mm` | P1 |
 | 21 | Dach | Das eigene Deckelblech der Schaltbox entfällt, das Dach der Haube sitzt auf der Boxdichtung (Haube dicht, V-003) | Annahme Opus (ERWARTUNG VER-018 §2) | ERWARTUNG VER-018 | Fehlerliste: Druckausgleich der Haube offen |
 | 22 | Wanddurchführung | NV 12 V/48 V, AC, Signal, Schläuche, BT-430 und HV250/NV der Schaltbox gehen durch die Haubenwand mit Durchführung | V-003 | `docs`-Regel V-003 (`VORGABEN.md`) | Bild, Fehlerliste (als Hüllkörper, ohne Verschraubung) |
+| 23 | Leitung | Leitungskorridor zwischen Gerätekörper und Schaltbox/Steckerzone: 2 × HV-Kabel-Ø + Luftstrecke | 26 mm (2 × 8 + 10 mm) | `A_g7_kabel_zweig40_aussen_mm`, `A_g6_schienen_luftstrecke_mm`, `machbarkeit_s14.py` | Machbarkeit |
+| 24 | Leitung | 2D-HV-Kabelweg-Prüfung (Raster 10 mm, Hindernisse um halbe Korridorbreite aufgeweitet) von Westkante Steckerzone zu HV-Eingang DC/DC und OBC | Weg vorhanden | `machbarkeit_s14.py`, `ergebnis_s14/machbarkeit_suche.json` | Machbarkeit |
 
 ## Machbarkeitsrückfragen (BAT-DOC-30 §3)
 - Packhöhe: Schaltbox 120 mm hoch auf Deckel 117 mm (Oberkante 237 mm), Dichtung 3 mm, Dach 3 mm ergeben 243 mm. Eine Grundplatte unter der Schaltbox (dicker als 1,8 mm) überschreitet 244,8 mm. Die Schaltbox steht deshalb weiter auf dem Deckel (wie S13b), die Geräte auf dem Grundrahmen (ersetzt die Konsole).

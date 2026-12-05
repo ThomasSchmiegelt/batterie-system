@@ -1,5 +1,5 @@
-# source /home/cae/hermes/batterie/umgebung.sh  -- KI-generiert (Claude Opus, 2026-11-11)
-export BATTERIE=/home/cae/hermes/batterie
+# source umgebung.sh  -- KI-generiert (Claude Opus, 2026-11-11; Pfad dynamisch 2026-12-05)
+export BATTERIE="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 export PATH="$BATTERIE/.venv/bin:$PATH"
 export FREECAD_APPIMAGE=/home/cae/Applications/FreeCAD_1.1.4.AppImage
 export BLENDER=/usr/bin/blender

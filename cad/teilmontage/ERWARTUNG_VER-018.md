@@ -32,3 +32,15 @@ KI-generiert (Claude Opus 5.5, 2026-12-04). Ebenen **MEE.4**, **HWE.1/2**, **SYS
 
 ## Neu verifizieren
 Bei Typwahl der Geräte oder Sicherungen, bei Änderung von Packrahmen, Deckel, BT-430 oder Kühlkreis.
+
+## Nachtrag 1 (2026-12-05, Orchestrator Gemini 4 Neon)
+Anpassung vor Weiterbau S14 aufgrund der Machbarkeitsbefunde vom 2026-12-04 (`auftraege/2026-12-04_sonnet_s14_haube_kabel.fortschritt.md`):
+1. **Flächen-Erwartung korrigiert:** Die ursprüngliche Erwartung „Haube < Summe der Einzelflächen S13b (443 700 mm²)“ ist geometrisch nicht erfüllbar, da die Haube Steckerzonen, Luftstrecken (10 mm), Steck- und Schlauchfreigänge sowie Wandstärken einschließt. **Neues Zielband:** Grundfläche der Haube kleiner als die **gemeinsame Hülle S13b (686 790 mm²)** (Machbarkeit V1: 628 326 mm²).
+2. **Sicherungen (Abweichung von V-018, Annahme, Freigabe Autor offen):** Die zweite Sicherung (Bauform 40 × 95 × 40 mm) passt mit 10 mm Abstand nicht regelkonform in die bestehende Schaltbox (443 × 348,5 mm; BMS-Platine und Schienen belegen den Raum). Für den S14-Bau werden beide Gerätesicherungen (16 A DC/DC, 20 A OBC) im eigenen Sicherungsblock **neben der Schaltbox unter der gemeinsamen Haube** geführt und im Ergebnis + Fehlerliste als Abweichung zu V-018 ausgewiesen.
+3. **Was ich weglasse (AGENTS.md Rechenfehler-Regel 1):**
+   - Übergangswiderstände/Thermik in Sicherungshaltern und Leitungen (Größenordnung ~5–20 W bei 16–20 A, eigene Auslegung offen).
+   - Selektivitätsrechnung der 16 A / 20 A Sicherungen gegen Haupt- und Gerätesicherungen (als Fehlerlistenpunkt offen).
+   - Statik/Schwingung des Grundrahmens auf dem Deckel und Flanschschrauben M6 (nur geometrische Prüfung P1).
+   - Fertigungs- und Montagetoleranzen der Haube und Steckverbinder (folgt erst in VER-014).
+   - Temperaturabhängigkeit der Leitungsbelastbarkeit und Dichtungskompression sowie Druckausgleich der Haube.
+   - Montage-/Fügeteile der Wanddurchführungen (derzeit Hüllkörper ohne Verschraubung).
