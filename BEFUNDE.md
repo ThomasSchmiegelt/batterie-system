@@ -544,7 +544,7 @@ Status: offen
 
 
 ## B-BAT-071 (2026-12-05, Orchestrator Gemini 4 Neon, VER-018 S14): Zweite Sicherung passt nicht in Schaltbox BT-710; Fehler in ENT-244 (`ersetzt: ENT-226`); hartcodierte Pfade `/home/cae/hermes/batterie`
-- **Status:** offen (Abweichung V-018 zur Freigabe Autor; ENT-244 und Pfad-Skripte behoben)
+- **Status:** geschlossen (Abweichung V-018 durch Autor 2026-12-05 freigegeben; ENT-244 und Pfad-Skripte behoben)
 - **Fundstellen:** `auftraege/2026-12-04_sonnet_s14_haube_kabel.fortschritt.md`, `cad/teilmontage/VER-018_ERGEBNIS.md`, `pm/entscheidungen/ENT-244.md`, `umgebung.sh`, `werkzeuge/kicad-cli.sh`, `pm/zerlegung/luftstrecke3d.py`, `pm/vorentwurf/export_baum.{sh,py}`, `cad/teilmontage/{tore_teil.sh,machbarkeit_s14.py,bild_s14_mach.py}`
 - **Befund:**
   1. **Schaltbox-Platzmangel (V-018):** Eine zweite Gerätesicherung (40 × 95 × 40 mm, 10 mm Teilabstand) passt nicht regelkonform in die Schaltbox BT-710 (443 × 348,5 mm, durch BMS-Platine und Schienen belegt). S14 führt daher beide Gerätesicherungen (16 A DC/DC, 20 A OBC) als eigenen Block unter der gemeinsamen Haube BT-792 neben der Schaltbox (Abweichung von V-018, Entscheidung Autor offen).

@@ -1,6 +1,6 @@
-| Dok.-Nr. | VER-018-ERG | Version | 0.1 | Status | Entwurf |
+| Dok.-Nr. | VER-018-ERG | Version | 0.1 | Status | freigegeben (Autor 2026-12-05) |
 |---|---|---|---|---|---|
-| Titel | Ergebnis S14: Leistungseinheit unter einer Haube (Schaltbox + OBC + DC/DC), Sicherung je Gerät, modellierte Leitungen | Ersteller | Claude Sonnet 5.5 (Teil 1, 2026-12-04) + Gemini 4 Neon / `umsetzer` (Teil 2, 2026-12-05), KI-generiert | Prüfer | Orchestrator Rohdaten + PI lokal `qwen3.8` SUP.1 (`pi_zweitpruefung_ver018.md`, bestanden); Freigabe Autor offen |
+| Titel | Ergebnis S14: Leistungseinheit unter einer Haube (Schaltbox + OBC + DC/DC), Sicherung je Gerät, modellierte Leitungen | Ersteller | Claude Sonnet 5.5 (Teil 1, 2026-12-04) + Gemini 4 Neon / `umsetzer` (Teil 2, 2026-12-05), KI-generiert | Prüfer | Orchestrator Rohdaten + PI lokal `qwen3.8` SUP.1 (`pi_zweitpruefung_ver018.md`, bestanden); Freigabe Autor 2026-12-05 |
 
 > **KI-generiert** (2026-12-05), Entwurf, nicht vom Menschen freigegeben. Verifikation zu `cad/teilmontage/ERWARTUNG_VER-018.md` (inkl. Nachtrag 1 vom 2026-12-05). Ebenen **MEE.4**, **HWE.1/2**, **SYS.3**, **SUP.10**. Aufträge: `auftraege/2026-12-04_sonnet_s14_haube_kabel.md` und `auftraege/2026-12-05_umsetzer_s14_fortsetzung.md`.
 
@@ -67,8 +67,8 @@ Hinweis: Die im ersten Lauf aufgetretenen 33 neuen P1-Kollisionen (26× Schaltbo
 - Bauteilbaum für Viewer: `pm/vorentwurf/BT-710/batterie_gesamt_S14/` (1466 Blätter, 0 ohne Zuordnung).
 
 ## 7. Benannte Fehler und offene Punkte (Freigabe Autor)
-1. **Abweichung V-018 (offen, Autor):** Beide Gerätesicherungen sitzen als Sicherungsblock neben der Schaltbox unter der Haube (kein regelkonformer Platz in Schaltbox 443 × 348,5 mm, B-BAT-071).
-2. **Biegeradius 4 HV-Leitungen (Schwere C):** `HV40_Stamm_B` (20,9 mm), `HV_DCDC_1` (20,0 mm), `HV_OBC_1` (22,4 mm), `HV_OBC_2` (15,6 mm) unter `5×D = 40 mm` (bei Hand-Wegpunkten; OMPL-Nachführung oder Regelstufe 2–3×D offen).
+1. **Abweichung V-018 (freigegeben, Autor 2026-12-05):** Beide Gerätesicherungen sitzen als Sicherungsblock neben der Schaltbox unter der Haube (kein regelkonformer Platz in Schaltbox 443 × 348,5 mm, B-BAT-071 geschlossen).
+2. **Biegeradius 4 HV-Leitungen (Schwere C, als S14-Stand akzeptiert, Autor 2026-12-05):** `HV40_Stamm_B` (20,9 mm), `HV_DCDC_1` (20,0 mm), `HV_OBC_1` (22,4 mm), `HV_OBC_2` (15,6 mm) unter `5×D = 40 mm` (bei Hand-Wegpunkten).
 3. **Selektivitätsrechnung und Typwahl** für `F2a` (16 A), `F2b` (20 A) sowie Entfall/Ersatz von `F2` (40 A) in der Schaltbox offen.
 4. **Statik Grundrahmen (`BT-793`, 3 mm Al) und Flanschschrauben M6** nicht gerechnet (nur Geometrie P1; Auskragung bis ~800 mm); Druckausgleich und Verschraubung der Hauben-Wanddurchführungen offen.
 5. **Stückliste:** `BT-790/791/792/793/794` noch nicht in `stueckliste_*.json` eingetragen (`700.1b schaltbox.deckel` meldet Soll 2 vs. Ist 0, da der Schaltboxdeckel bei `G5_S14=1` gewollt entfällt).

@@ -12,9 +12,8 @@ KI-generiert (Claude Opus / Gemini 4 Neon).
   - **Exporte & Bilder (alle 4 PNGs gesichtet):** STL `pm/vorentwurf/BT-710/schaltbox_S14/` (10 Gruppen inkl. `0_batterie.stl` und transparenter Haube in `9_deckel.stl`), Baum `pm/vorentwurf/BT-710/batterie_gesamt_S14/` (1466 Blätter, 0 ohne Zuordnung), `machbarkeit_s14.png`, `bild_s14.png`, `S14_iso.png`.
   - **Anschlussplan v0.2 (`sim/elektrik/e4_wandler/schaltbild/anschlussplan_pack.*`):** 2 Gerätesicherungen `F2a` (16 A DC/DC) und `F2b` (20 A OBC), **KiCad-ERC 0 Fehler**.
   - **Ergebnis & Zweitprüfung:** `cad/teilmontage/VER-018_ERGEBNIS.md`, Folienbaustein `praesentation/bausteine/VER-018.md`, `B-BAT-071`, `docs/08`. Lokale Zweitprüfung durch **PI (`qwen3.8`, `--no-tools --offline`, 0 Cloud-Tokens)** in `ergebnis_s14/pi_zweitpruefung_ver018.md`: **Bestanden** (P7-Altbestand nachgetragen).
-- **Offen (Autor):**
-  - Freigabe der **Abweichung V-018** (Sicherungsblock neben der Schaltbox unter der gemeinsamen Haube, da Schaltbox voll; B-BAT-071) und Akten `ENT-236..253`.
-  - 4 HV-Leitungen unter `5×D = 40 mm` (15,6–22,4 mm, Schwere C) – belassen oder per OMPL nachführen?
+- **Freigabe Autor (2026-12-05):** Abweichung V-018 (Sicherungsblock unter Haube, B-BAT-071 geschlossen), 4 HV-Biegeradien (Schwere C) als S14-Stand akzeptiert, Akten `ENT-236..253` auf `entschieden (Autor 2026-12-05, freigegeben)` gesetzt, `VER-018_ERGEBNIS.md` freigegeben, Baseline `BL-2026-12-05-s14`.
+- **Nächste offene Punkte:**
   - Selektivitätsrechnung F2a/F2b/F2, Statik Grundrahmen BT-793, Stücklistenpositionen BT-790..794.
   - Weiter laut `PLAN.md`: `VER-014` Monte-Carlo-Toleranz der Luftstrecken, `stufe_2` LinkedIn-Bild neu rendern, Video fortsetzen, ggf. `docs/29_ki_werkzeuge.md` um Antigravity/Gemini ergänzen.
 
