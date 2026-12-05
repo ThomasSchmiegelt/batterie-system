@@ -1,0 +1,37 @@
+{
+  "hinweis": "KI-generiert (Gemini 4 Neon, 2026-12-05), Rohdaten VER-020a (E5 DC/DC & E6 OBC KiCad-Platinen)",
+  "E5_DCDC": {
+    "datei": "/mnt/chaostotal/KI_Werkstatt/cae_projekte/hermes/batterie/sim/elektrik/e5_e6_wandler_platinen/ausgabe/e5_dcdc.kicad_pcb",
+    "L_mm": 210.0,
+    "B_mm": 150.0,
+    "lagen": 4,
+    "teile": 27,
+    "sperrzone_mm": 10.0,
+    "kupferabstand_gemessen_mm": 11.4,
+    "gehaeuse_innen_mm": [
+      232.0,
+      172.0
+    ],
+    "randspiel_mm": [
+      11.0,
+      11.0
+    ]
+  },
+  "E6_OBC": {
+    "datei": "/mnt/chaostotal/KI_Werkstatt/cae_projekte/hermes/batterie/sim/elektrik/e5_e6_wandler_platinen/ausgabe/e6_obc.kicad_pcb",
+    "L_mm": 270.0,
+    "B_mm": 170.0,
+    "lagen": 4,
+    "teile": 40,
+    "sperrzone_mm": 10.0,
+    "kupferabstand_gemessen_mm": 11.4,
+    "gehaeuse_innen_mm": [
+      292.0,
+      192.0
+    ],
+    "randspiel_mm": [
+      11.0,
+      11.0
+    ]
+  }
+}

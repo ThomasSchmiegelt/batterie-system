@@ -1,0 +1,780 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-05T20:16:26",
+    "ignored_checks": [
+        {
+            "description": "Footprint has no courtyard defined",
+            "key": "missing_courtyard"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "key": "track_not_centered_on_via"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        },
+        {
+            "description": "Footprint doesn't match symbol's footprint filters",
+            "key": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads",
+            "key": "footprint_type_mismatch"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning"
+    ],
+    "kicad_version": "10.0.8",
+    "schematic_parity": [],
+    "source": "e5_dcdc.kicad_pcb",
+    "unconnected_items": [
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Durchsteckpad 2 [HV_P] von L1",
+                    "pos": {
+                        "x": 30.0,
+                        "y": 34.4
+                    },
+                    "uuid": "56695fc9-e1b7-4c50-84eb-79239215cf70"
+                },
+                {
+                    "description": "Leiterbahn [HV_P] auf F.Cu, Länge 122,0000 mm",
+                    "pos": {
+                        "x": 30.0,
+                        "y": 38.0
+                    },
+                    "uuid": "ca9b0a26-4a6d-4dfc-9efe-17e8cbd58a98"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Durchsteckpad 1 [DC48_P] von D1",
+                    "pos": {
+                        "x": 45.0,
+                        "y": 94.0
+                    },
+                    "uuid": "143fc2bf-ad75-4ba8-993f-4636f2883432"
+                },
+                {
+                    "description": "Leiterbahn [DC48_P] auf F.Cu, Länge 29,0000 mm",
+                    "pos": {
+                        "x": 45.0,
+                        "y": 106.0
+                    },
+                    "uuid": "5d8447f9-d229-4cff-ab06-6c36f97bcffc"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Durchsteckpad 2 [DC48_P] von D2",
+                    "pos": {
+                        "x": 77.45,
+                        "y": 94.0
+                    },
+                    "uuid": "289820f6-a8d0-4c26-9b35-4ea0917b0e09"
+                },
+                {
+                    "description": "Pad 5 [DC48_P] von T1 auf F.Cu",
+                    "pos": {
+                        "x": 85.0,
+                        "y": 77.1
+                    },
+                    "uuid": "dc16d2e8-bd23-498d-b49c-4958785e00dc"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Durchsteckpad 3 [GND_NV] von D3",
+                    "pos": {
+                        "x": 118.9,
+                        "y": 94.0
+                    },
+                    "uuid": "ae6f9b24-d385-46d7-b143-2c115b4b9c8f"
+                },
+                {
+                    "description": "Pad 8 [GND_NV] von T1 auf F.Cu",
+                    "pos": {
+                        "x": 125.0,
+                        "y": 77.1
+                    },
+                    "uuid": "bab1f76d-55be-446d-b952-22b42e125fd0"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 8 [GND_NV] von T1 auf F.Cu",
+                    "pos": {
+                        "x": 125.0,
+                        "y": 77.1
+                    },
+                    "uuid": "bab1f76d-55be-446d-b952-22b42e125fd0"
+                },
+                {
+                    "description": "Pad 7 [GND_NV] von T1 auf F.Cu",
+                    "pos": {
+                        "x": 111.666666,
+                        "y": 77.1
+                    },
+                    "uuid": "7af625a8-582a-485e-8743-db12b3fc377c"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Durchsteckpad 3 [GND_NV] von D4",
+                    "pos": {
+                        "x": 145.9,
+                        "y": 94.0
+                    },
+                    "uuid": "aa163207-f4cd-4cd9-aab1-d13706b00bb2"
+                },
+                {
+                    "description": "Pad 4 [GND_NV] von IC1 auf F.Cu",
+                    "pos": {
+                        "x": 169.0,
+                        "y": 76.8
+                    },
+                    "uuid": "dfb7bfcf-5cbf-4d96-a37d-ad5c51493b7b"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 6 [DC12_P] von T1 auf F.Cu",
+                    "pos": {
+                        "x": 98.333334,
+                        "y": 77.1
+                    },
+                    "uuid": "a07fd592-55bb-4cf4-9ab0-663e7e871678"
+                },
+                {
+                    "description": "Durchsteckpad 1 [DC12_P] von D3",
+                    "pos": {
+                        "x": 108.0,
+                        "y": 94.0
+                    },
+                    "uuid": "1f038b91-c10d-4d09-af52-c85ca9441ff0"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Leiterbahn [DC12_P] auf F.Cu, Länge 28,0000 mm",
+                    "pos": {
+                        "x": 108.0,
+                        "y": 106.0
+                    },
+                    "uuid": "eb487a91-42b2-40d6-8464-b29e526a4c5b"
+                },
+                {
+                    "description": "Durchsteckpad 1 [DC12_P] von D3",
+                    "pos": {
+                        "x": 108.0,
+                        "y": 94.0
+                    },
+                    "uuid": "1f038b91-c10d-4d09-af52-c85ca9441ff0"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Durchsteckpad 3 [SW] von Q1",
+                    "pos": {
+                        "x": 72.9,
+                        "y": 46.0
+                    },
+                    "uuid": "003bbd7f-a486-4bbd-a7a5-dfafb484828a"
+                },
+                {
+                    "description": "Pad 1 [SW] von T1 auf F.Cu",
+                    "pos": {
+                        "x": 85.0,
+                        "y": 62.9
+                    },
+                    "uuid": "f5a5cff5-156b-4d5d-9e39-bd5527befedf"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [SW] von T1 auf F.Cu",
+                    "pos": {
+                        "x": 85.0,
+                        "y": 62.9
+                    },
+                    "uuid": "f5a5cff5-156b-4d5d-9e39-bd5527befedf"
+                },
+                {
+                    "description": "Durchsteckpad 2 [SW] von Q2",
+                    "pos": {
+                        "x": 97.45,
+                        "y": 46.0
+                    },
+                    "uuid": "acba5e36-1314-4c13-9943-eaad57139cf6"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Durchsteckpad 2 [SW] von Q2",
+                    "pos": {
+                        "x": 97.45,
+                        "y": 46.0
+                    },
+                    "uuid": "acba5e36-1314-4c13-9943-eaad57139cf6"
+                },
+                {
+                    "description": "Durchsteckpad 1 [SW] von L4",
+                    "pos": {
+                        "x": 140.0,
+                        "y": 24.0
+                    },
+                    "uuid": "60bb4637-a3b2-497f-b484-c3321c60fe26"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Durchsteckpad 3 [N_X] von Q3",
+                    "pos": {
+                        "x": 132.9,
+                        "y": 46.0
+                    },
+                    "uuid": "5ecd6733-d654-49e9-8889-38aa449f8295"
+                },
+                {
+                    "description": "Pad 2 [N_X] von T1 auf F.Cu",
+                    "pos": {
+                        "x": 98.333334,
+                        "y": 62.9
+                    },
+                    "uuid": "763cd963-eb7f-409a-b6f4-0add7198be7e"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Durchsteckpad 2 [N_X] von L4",
+                    "pos": {
+                        "x": 140.0,
+                        "y": 32.4
+                    },
+                    "uuid": "cc06564b-70b5-4d67-b328-a539bc1a09ae"
+                },
+                {
+                    "description": "Durchsteckpad 3 [N_X] von Q3",
+                    "pos": {
+                        "x": 132.9,
+                        "y": 46.0
+                    },
+                    "uuid": "5ecd6733-d654-49e9-8889-38aa449f8295"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Durchsteckpad 2 [N_X] von Q4",
+                    "pos": {
+                        "x": 157.45,
+                        "y": 46.0
+                    },
+                    "uuid": "0638cde2-1baf-485e-9f48-0e9ede5aae56"
+                },
+                {
+                    "description": "Durchsteckpad 2 [N_X] von L4",
+                    "pos": {
+                        "x": 140.0,
+                        "y": 32.4
+                    },
+                    "uuid": "cc06564b-70b5-4d67-b328-a539bc1a09ae"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Durchsteckpad 2 [N_X] von Q4",
+                    "pos": {
+                        "x": 157.45,
+                        "y": 46.0
+                    },
+                    "uuid": "0638cde2-1baf-485e-9f48-0e9ede5aae56"
+                },
+                {
+                    "description": "Durchsteckpad 1 [N_X] von C2",
+                    "pos": {
+                        "x": 176.0,
+                        "y": 24.0
+                    },
+                    "uuid": "8d356989-0be1-4498-b073-3c2bc133c87a"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 3 [HV_M] von T1 auf F.Cu",
+                    "pos": {
+                        "x": 111.666666,
+                        "y": 62.9
+                    },
+                    "uuid": "415b2168-e26f-4151-a020-38fac9fb48e9"
+                },
+                {
+                    "description": "Pad 4 [HV_M] von T1 auf F.Cu",
+                    "pos": {
+                        "x": 125.0,
+                        "y": 62.9
+                    },
+                    "uuid": "438039de-4851-4a50-a6eb-cf027bfd4584"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 3 [HV_M] von T1 auf F.Cu",
+                    "pos": {
+                        "x": 111.666666,
+                        "y": 62.9
+                    },
+                    "uuid": "415b2168-e26f-4151-a020-38fac9fb48e9"
+                },
+                {
+                    "description": "Durchsteckpad 3 [HV_M] von Q2",
+                    "pos": {
+                        "x": 102.9,
+                        "y": 46.0
+                    },
+                    "uuid": "5b75fc74-b1f2-45dd-943c-e13e35e15cee"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [HV_M] von IC1 auf F.Cu",
+                    "pos": {
+                        "x": 169.0,
+                        "y": 63.2
+                    },
+                    "uuid": "cdac9b00-f89e-464d-a43f-bba97ab32ed2"
+                },
+                {
+                    "description": "Durchsteckpad 3 [HV_M] von Q4",
+                    "pos": {
+                        "x": 162.9,
+                        "y": 46.0
+                    },
+                    "uuid": "4840694b-49b3-4f66-b827-fe2c4089707c"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Durchsteckpad 1 [DRV_L] von Q2",
+                    "pos": {
+                        "x": 92.0,
+                        "y": 46.0
+                    },
+                    "uuid": "59b553da-6ff1-45d8-b826-ad5307405b80"
+                },
+                {
+                    "description": "Durchsteckpad 1 [DRV_L] von Q4",
+                    "pos": {
+                        "x": 152.0,
+                        "y": 46.0
+                    },
+                    "uuid": "e50b8e9b-384d-4c69-a73c-8fa5864c6fe7"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Durchsteckpad 1 [DRV_H] von Q3",
+                    "pos": {
+                        "x": 122.0,
+                        "y": 46.0
+                    },
+                    "uuid": "967f84b4-5c71-41da-929a-58ba2784177d"
+                },
+                {
+                    "description": "Durchsteckpad 1 [DRV_H] von Q1",
+                    "pos": {
+                        "x": 62.0,
+                        "y": 46.0
+                    },
+                    "uuid": "2315a5a9-9927-4cd0-b577-974d9306354a"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [DRV_H] von IC1 auf F.Cu",
+                    "pos": {
+                        "x": 161.0,
+                        "y": 63.2
+                    },
+                    "uuid": "cfeb1ce3-e1cc-40a7-bdcd-28fd47021f08"
+                },
+                {
+                    "description": "Durchsteckpad 1 [DRV_H] von Q3",
+                    "pos": {
+                        "x": 122.0,
+                        "y": 46.0
+                    },
+                    "uuid": "967f84b4-5c71-41da-929a-58ba2784177d"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        }
+    ],
+    "violations": [
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Leiterbahn [HV_P] auf F.Cu, Länge 122,0000 mm",
+                    "pos": {
+                        "x": 30.0,
+                        "y": 38.0
+                    },
+                    "uuid": "ca9b0a26-4a6d-4dfc-9efe-17e8cbd58a98"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Leiterbahn [DC48_P] auf F.Cu, Länge 29,0000 mm",
+                    "pos": {
+                        "x": 45.0,
+                        "y": 106.0
+                    },
+                    "uuid": "5d8447f9-d229-4cff-ab06-6c36f97bcffc"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Leiterbahn [DC12_P] auf F.Cu, Länge 28,0000 mm",
+                    "pos": {
+                        "x": 108.0,
+                        "y": 106.0
+                    },
+                    "uuid": "eb487a91-42b2-40d6-8464-b29e526a4c5b"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Die aktuelle Konfiguration enthält die Footprint-Bibliothek \"E5E6\" nicht",
+            "items": [
+                {
+                    "description": "Footprint T1",
+                    "pos": {
+                        "x": 105.0,
+                        "y": 70.0
+                    },
+                    "uuid": "1bf66132-4560-46c8-af47-f150c7ae2a50"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Die aktuelle Konfiguration enthält die Footprint-Bibliothek \"E5E6\" nicht",
+            "items": [
+                {
+                    "description": "Footprint IC1",
+                    "pos": {
+                        "x": 165.0,
+                        "y": 70.0
+                    },
+                    "uuid": "8a322cf5-603e-4d89-8acf-7acd7d83e337"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Platinen-Text \"HV 800V / NV 10mm ISOLATION (IEC 60664-1 3000m)\" auf F.Silkscreen",
+                    "pos": {
+                        "x": 105.0,
+                        "y": 70.0
+                    },
+                    "uuid": "be0d5905-f491-4fc5-b212-07074a503997"
+                },
+                {
+                    "description": "Rechteck von T1 auf F.Silkscreen",
+                    "pos": {
+                        "x": 82.0,
+                        "y": 58.0
+                    },
+                    "uuid": "d4f1e012-1e42-4843-91a7-ac0d2c01d6f4"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Referenzfeld von T1",
+                    "pos": {
+                        "x": 105.0,
+                        "y": 70.0
+                    },
+                    "uuid": "82426e78-b0c7-4da0-aace-5317ec4467ed"
+                },
+                {
+                    "description": "Platinen-Text \"HV 800V / NV 10mm ISOLATION (IEC 60664-1 3000m)\" auf F.Silkscreen",
+                    "pos": {
+                        "x": 105.0,
+                        "y": 70.0
+                    },
+                    "uuid": "be0d5905-f491-4fc5-b212-07074a503997"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Rechteck von T1 auf F.Silkscreen",
+                    "pos": {
+                        "x": 82.0,
+                        "y": 58.0
+                    },
+                    "uuid": "d4f1e012-1e42-4843-91a7-ac0d2c01d6f4"
+                },
+                {
+                    "description": "Rechteck auf F.Silkscreen",
+                    "pos": {
+                        "x": 2.0,
+                        "y": 65.0
+                    },
+                    "uuid": "d6f738f1-0e5a-4ee3-ae75-04dc1d466351"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Rechteck von IC1 auf F.Silkscreen",
+                    "pos": {
+                        "x": 158.0,
+                        "y": 63.0
+                    },
+                    "uuid": "d0f45a42-4773-4e6f-bc1b-ecaa4d23fe4e"
+                },
+                {
+                    "description": "Rechteck auf F.Silkscreen",
+                    "pos": {
+                        "x": 2.0,
+                        "y": 65.0
+                    },
+                    "uuid": "d6f738f1-0e5a-4ee3-ae75-04dc1d466351"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Rechteck von IC1 auf F.Silkscreen",
+                    "pos": {
+                        "x": 158.0,
+                        "y": 63.0
+                    },
+                    "uuid": "d0f45a42-4773-4e6f-bc1b-ecaa4d23fe4e"
+                },
+                {
+                    "description": "Pad 1 [DRV_H] von IC1 auf F.Cu",
+                    "pos": {
+                        "x": 161.0,
+                        "y": 63.2
+                    },
+                    "uuid": "cfeb1ce3-e1cc-40a7-bdcd-28fd47021f08"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Rechteck von IC1 auf F.Silkscreen",
+                    "pos": {
+                        "x": 158.0,
+                        "y": 63.0
+                    },
+                    "uuid": "d0f45a42-4773-4e6f-bc1b-ecaa4d23fe4e"
+                },
+                {
+                    "description": "Pad 2 [HV_M] von IC1 auf F.Cu",
+                    "pos": {
+                        "x": 169.0,
+                        "y": 63.2
+                    },
+                    "uuid": "cdac9b00-f89e-464d-a43f-bba97ab32ed2"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Rechteck von IC1 auf F.Silkscreen",
+                    "pos": {
+                        "x": 158.0,
+                        "y": 63.0
+                    },
+                    "uuid": "d0f45a42-4773-4e6f-bc1b-ecaa4d23fe4e"
+                },
+                {
+                    "description": "Pad 3 [FB] von IC1 auf F.Cu",
+                    "pos": {
+                        "x": 161.0,
+                        "y": 76.8
+                    },
+                    "uuid": "489c17cb-dc12-48c7-9f9f-92106359a973"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Rechteck von IC1 auf F.Silkscreen",
+                    "pos": {
+                        "x": 158.0,
+                        "y": 63.0
+                    },
+                    "uuid": "d0f45a42-4773-4e6f-bc1b-ecaa4d23fe4e"
+                },
+                {
+                    "description": "Pad 4 [GND_NV] von IC1 auf F.Cu",
+                    "pos": {
+                        "x": 169.0,
+                        "y": 76.8
+                    },
+                    "uuid": "dfb7bfcf-5cbf-4d96-a37d-ad5c51493b7b"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        }
+    ]
+}

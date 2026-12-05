@@ -1,0 +1,75 @@
+{
+  "hinweis": "KI-generiert (Gemini 4 Neon, 2026-12-05), Rohdaten K6 / VER-020b",
+  "eingaben": {
+    "k_Al_W_mK": 160.0,
+    "h_cool_W_m2K": 2500.0,
+    "T_cool_C": 45.0,
+    "TIM_d_mm": 1.0,
+    "TIM_k_W_mK": 3.0,
+    "T_limit_case_C": 105.0
+  },
+  "verifikation_1d": {
+    "T_top_analytisch_C": 54.5,
+    "T_top_elmer_C": 54.5,
+    "T_bot_analytisch_C": 53.0,
+    "T_bot_elmer_C": 53.0,
+    "abweichung_dT_pct": 0.0,
+    "pass": true
+  },
+  "DCDC_BT790_300W": {
+    "P_verlust_W": 300.0,
+    "T_boden_max_stufen_C": [
+      58.24,
+      57.26,
+      56.4
+    ],
+    "T_boden_max_fein_C": 56.4,
+    "netz_abw_dT_pct": 7.54,
+    "q_max_W_m2": 48951.0,
+    "dT_TIM_K": 16.32,
+    "T_case_max_C": 72.72,
+    "ziel_ok": true,
+    "knoten_stufen": [
+      1900,
+      10878,
+      49567
+    ],
+    "elemente_stufen": [
+      1296,
+      8640,
+      41472
+    ]
+  },
+  "OBC_BT791_11kW_580W": {
+    "P_verlust_W": 580.0,
+    "T_boden_max_stufen_C": [
+      65.57,
+      64.31,
+      63.53
+    ],
+    "T_boden_max_fein_C": 63.53,
+    "netz_abw_dT_pct": 4.2,
+    "q_max_W_m2": 90625.0,
+    "dT_TIM_K": 30.21,
+    "T_case_max_C": 93.74,
+    "ziel_ok": true,
+    "knoten_stufen": [
+      2604,
+      15006,
+      68607
+    ],
+    "elemente_stufen": [
+      1800,
+      12000,
+      57600
+    ]
+  },
+  "OBC_BT791_22kW_1160W": {
+    "P_verlust_W": 1160.0,
+    "T_boden_max_fein_C": 82.07,
+    "q_max_W_m2": 181250.0,
+    "dT_TIM_K": 60.42,
+    "T_case_max_C": 142.48,
+    "ziel_ok": false
+  }
+}
