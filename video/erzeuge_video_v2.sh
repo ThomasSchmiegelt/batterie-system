@@ -124,7 +124,8 @@ do_zusammen() {
           drawtext=fontfile=${FONT}:text='Thomas Schmiegelt':fontcolor=white:fontsize=38:borderw=3:bordercolor=black@0.75:x=(w-text_w)/2:y=h-66[vout]
     " \
     -map "[vout]" -frames:v "$NF" -c:v libx264 -preset medium -crf 18 -pix_fmt yuv420p -movflags +faststart -r 25 \
-    video/abschluss_v2.mp4.tmp && mv video/abschluss_v2.mp4.tmp video/abschluss_v2.mp4
+    video/abschluss_v2.tmp.mp4
+  mv video/abschluss_v2.tmp.mp4 video/abschluss_v2.mp4
   echo "VIDEO_V2_OK: video/abschluss_v2.mp4" | tee -a "$LOG"
   ffprobe -v error -show_entries format=duration,size -show_entries stream=width,height,r_frame_rate -of default=noprint_wrappers=1 video/abschluss_v2.mp4
 }
