@@ -3,6 +3,13 @@
 KI-generiert (Claude Opus / Gemini 4 Neon).
 
 
+## 2026-12-05 (nachmittags): VER-018 S14 Rev. 2 nach Skizze `2026-12-05_12-44-46` (Pos. 1/2/3 quer)
+- **Vorgabe Autor (`sketch-to-prompt`):** Längshaube verworfen; DC/DC auf Pos. 1 (rot), OBC auf Pos. 2 (grün), gemeinsame Haube Pos. 3 quer über das Packheck.
+- **Erledigt:** `ERWARTUNG_VER-018.md` Nachtrag 2, `ENT-237..240/244` (`vorgeschlagen`, `pm.py pruefe` 253/0), `annahmen_g5.json`, `haube.py`, `gehaeuse.py`, `s14_wege.json` umgestellt und neu gebaut.
+- **Ergebnis (Rohdaten geprüft, `VER-018_ERGEBNIS.md` §8):** 1466 Teile, 661,02 kg, `L × B × H = 2373 × 1430 × 243,0 mm` (Packbreite exakt 1430 mm, Höhe ≤ 244,8 mm), Haube `675 × 1420 mm` (958 500 mm², 3-seitig direkt auf Packrahmen `BT-540`, `BT-430` komplett innen, alle 5 Fahrzeugstecker auf `-x`-Vorderwand), **P1 = 13 (0 neue reale Kollisionen)**, **P1i = 2**, **P2 = 57**, Baum-Export `batterie_gesamt_S14/` **1466/0**. Antwortbild `skizzen/2026-12-05_12-44-46/antwort_S14_rev2.png`, `bild_s14.png`, `S14_iso.png` erzeugt; Dienst `skizze-bt710` läuft auf `http://127.0.0.1:8765/` mit den neuen S14-Rev.-2-STLs.
+- **Offen (Autor):** Sichtprüfung S14 Rev. 2 im Viewer (`http://127.0.0.1:8765/`) und Freigabe `ENT-237..240/244`.
+
+
 ## 2026-12-05: VER-018 S14 fertiggebaut und geprüft (Gemini 4 Neon + Subagent `umsetzer`/`flash` + PI `qwen3.8`)
 - **Erledigt:**
   - `ERWARTUNG_VER-018.md` um Nachtrag 1 ergänzt (Zielband `< 686 790 mm²` gemeinsame Hülle S13b, Sicherungsblock unter Haube als Abweichung zu V-018, „Was ich weglasse“).

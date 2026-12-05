@@ -3,7 +3,7 @@
  "variante": "LFP",
  "stueckliste_version": "0.3",
  "teile": 1466,
- "masse_kg": 655.041,
+ "masse_kg": 661.015,
  "laenge_mm": 2373.0,
  "breite_mm": 1430.0,
  "hoehe_max_mm": 243.0,
@@ -77,7 +77,7 @@
    "ist": 249,
    "masse_cad_kg": 1.1796,
    "masse_sl_kg": 1.92097,
-   "sekunden": 3.6
+   "sekunden": 3.8
   },
   {
    "pos": "400.3",
@@ -99,7 +99,7 @@
    "ist": 6,
    "masse_cad_kg": 0.1133,
    "masse_sl_kg": 0.1,
-   "sekunden": 1.6,
+   "sekunden": 1.5,
    "hinweis": "Stückzahl aus CAD (Normteile), Stückliste übernimmt sie"
   },
   {
@@ -353,7 +353,7 @@
    "stufe": "K",
    "soll": null,
    "ist": 18,
-   "masse_cad_kg": 6.1707,
+   "masse_cad_kg": 6.1853,
    "masse_sl_kg": null,
    "sekunden": 0.0
   },
@@ -375,9 +375,9 @@
    "stufe": "K",
    "soll": null,
    "ist": 1,
-   "masse_cad_kg": 3.2835,
+   "masse_cad_kg": 5.8748,
    "masse_sl_kg": null,
-   "sekunden": 0.0
+   "sekunden": 0.1
   },
   {
    "pos": "792.1",
@@ -386,7 +386,7 @@
    "stufe": "K",
    "soll": null,
    "ist": 2,
-   "masse_cad_kg": 8.4488,
+   "masse_cad_kg": 11.7598,
    "masse_sl_kg": null,
    "sekunden": 0.0
   },
@@ -453,7 +453,7 @@
    "stufe": "F",
    "soll": 84,
    "ist": 138,
-   "masse_cad_kg": 0.5158,
+   "masse_cad_kg": 0.5732,
    "masse_sl_kg": 0.125139,
    "sekunden": 0.1,
    "hinweis": "Stückzahl aus CAD (Normteile), Stückliste übernimmt sie"
@@ -491,7 +491,7 @@
    "ist": 16,
    "masse_cad_kg": 0.0151,
    "masse_sl_kg": 0.021709,
-   "sekunden": 12.1,
+   "sekunden": 11.3,
    "hinweis": "Stückzahl aus CAD (Normteile), Stückliste übernimmt sie"
   },
   {
@@ -580,7 +580,7 @@
    "ist": 2,
    "masse_cad_kg": 47.4453,
    "masse_sl_kg": 47.4453,
-   "sekunden": 3.1
+   "sekunden": 2.8
   },
   {
    "pos": "600.2",
@@ -602,7 +602,7 @@
    "ist": 2,
    "masse_cad_kg": 0.4931,
    "masse_sl_kg": 0.4931,
-   "sekunden": 0.4
+   "sekunden": 0.3
   },
   {
    "pos": "600.3",
@@ -657,7 +657,7 @@
    "ist": 8,
    "masse_cad_kg": 0.3503,
    "masse_sl_kg": 0.3503,
-   "sekunden": 0.4,
+   "sekunden": 0.3,
    "hinweis": "Stückzahl aus CAD (Normteile), Stückliste übernimmt sie"
   },
   {
@@ -752,7 +752,7 @@
   "300.3 elektronik.ntc: Masse CAD 0.000 kg gegen Stückliste 0.000 kg (+44.9 %)",
   "360.3 elektronik.fpc_detail: Masse CAD 0.035 kg gegen Stückliste 0.022 kg (+54.3 %)",
   "580.1 normteile.dichtung: Masse CAD 0.021 kg gegen Stückliste 0.018 kg (+14.6 %)",
-  "590.1 normteile.schraube: Masse CAD 0.516 kg gegen Stückliste 0.125 kg (+312.2 %)",
+  "590.1 normteile.schraube: Masse CAD 0.573 kg gegen Stückliste 0.125 kg (+358.1 %)",
   "590.2 normteile.kabelschuh: Masse CAD 0.623 kg gegen Stückliste 0.283 kg (+120.2 %)",
   "590.3 normteile.clip: Masse CAD 0.004 kg gegen Stückliste 0.007 kg (-50.1 %)",
   "590.4 normteile.schrumpfschlauch: Masse CAD 0.015 kg gegen Stückliste 0.022 kg (-30.4 %)",
@@ -1360,7 +1360,7 @@
   "A_zellverbinder_LFP_mm",
   "A_zellzahl_LFP"
  ],
- "sekunden": 92.0,
+ "sekunden": 85.0,
  "nur": [
   "zelle",
   "schaltbox",

@@ -29,7 +29,10 @@ def grundrahmen(ctx, pos):
     sl = {"HV250": a("A_e2_hv250_mm")[0], "HV40": a("A_e2_hv40_mm")[0], "NV": a("A_e2_nv_mm")[0]}
     west = min(S["stecker"][n].Base.x - sl[n] / 2 for n in sl) - g["loch_rand_mm"]
     platte = quader(x0, y0, z0, g["fuss_x1_mm"], y1, z0 + t).cut(quader(west, by0 - fl - g["loch_rand_mm"], z0 - 1, bx1 + fl + g["loch_rand_mm"], by1 + fl + g["loch_rand_mm"], z0 + t + 1))
-    pts = [(x, y) for x, y in ctx.deckelschrauben if x > ctx.L - ctx.rand and y0 < y < y1]            # vorhandene Deckelschrauben im hinteren Flansch (Regel 18)
+    for ax0, ay0, ax1, ay1 in g.get("bt430_aussparung_mm", []):
+        if ax0 < g["fuss_x1_mm"] and ax1 > x0 and ay0 < y1 and ay1 > y0:
+            platte = platte.cut(quader(ax0, ay0, z0 - 1, ax1, ay1, z0 + t + 1))
+    pts = [(x, y) for x, y in ctx.deckelschrauben if (x > ctx.L - ctx.rand and y0 < y < y1) or (x > x0 and y0 < y < y1 and (y < ctx.rand or y > ctx.B - ctx.rand))]            # Deckelschrauben im hinteren und seitlichen Flansch im Haubenbereich (Regel 18, VER-018 N2)
     d = p("BT-793", "schraube_gewinde_mm")
     platte = bohrungen(platte, [(x, y, z0 - 1) for x, y in pts], (d + a("A_s13_bohrung_spiel_mm")) / 2, t + 2)
     for x, y in pts:
@@ -45,8 +48,9 @@ def haube(ctx, pos):
     dgw, dgh = a("A_e2d_box_dichtung_mm"); z_dach_u = S["box"][5] + S["dichtung"][1]; z_dach_o = z_dach_u + w; sp = a("A_s14_durchfuehrung_mm")["spiel"]
     sh = quader(x0, y0, z_u + dgh, x1, y1, z_dach_o).cut(quader(x0 + w, y0 + w, z_u + dgh - 1, x1 - w, y1 - w, z_dach_u))
     cut = []
-    df = a("A_s14_durchfuehrung_mm")["bt430"]; rb = df["d"] / 2 + sp
-    cut.append(zylinder(rb, w + 2, df["plus"][0], y0 - 1, df["plus"][1], "y")); cut.append(zylinder(rb, w + 2, df["minus"][0], y1 - w - 1, df["minus"][1], "y"))
+    if y0 > 100.0:                                              # nur bei schmaler Haube (ohne BT-430 innen): BT-430-Durchfuehrungen in den Seitenwaenden
+        df = a("A_s14_durchfuehrung_mm")["bt430"]; rb = df["d"] / 2 + sp
+        cut.append(zylinder(rb, w + 2, df["plus"][0], y0 - 1, df["plus"][1], "y")); cut.append(zylinder(rb, w + 2, df["minus"][0], y1 - w - 1, df["minus"][1], "y"))
     W = _wege()
     for st in W["haubenstecker"]:
         r_ = st["D"] / 2 + sp; m = st["mitte"]
@@ -110,7 +114,7 @@ def leitungen(ctx, pos):
     wand = {st["name"]: st for st in W["haubenstecker"]}
     for c in W["leitungen"]:
         pts = [list(q) for q in c["pts"]]
-        if c["name"] in wand:                                   # Wandleitung: Endpunkt auf der Aussenseite der Haubenwand
+        if c["name"] in wand and len(pts) <= 2:                 # kurze gerade Wandleitung: Endpunkt auf der Aussenseite der Haubenwand
             st = wand[c["name"]]; m = st["mitte"]; pts = [m, [x0, m[1], m[2]]] if st["wand"] == "-x" else [m, [m[0], y1, m[2]]]
         D = c["D"]; R = _r_eff(pts, D, fak)
         if R < 1.0: raise SystemExit(f"Leitung {c['name']}: Biegeradius {R:.1f} mm, Wegpunkte unbrauchbar")

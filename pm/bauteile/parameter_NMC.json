@@ -1484,24 +1484,20 @@
     "entscheidung": null
    },
    "laenge_mm": {
-    "wert": 1218.0,
-    "einheit": "mm",
-    "entscheidung": "ENT-237"
+    "wert": null,
+    "entscheidung": null
    },
    "breite_mm": {
-    "wert": 521.0,
-    "einheit": "mm",
-    "entscheidung": "ENT-238"
+    "wert": null,
+    "entscheidung": null
    },
    "lage_x_mm": {
-    "wert": 827.0,
-    "einheit": "mm",
-    "entscheidung": "ENT-239"
+    "wert": null,
+    "entscheidung": null
    },
    "lage_y_mm": {
-    "wert": 452.0,
-    "einheit": "mm",
-    "entscheidung": "ENT-240"
+    "wert": null,
+    "entscheidung": null
    },
    "dichtung": {
     "wert": "\"Schnur 3 x 3 mm EPDM umlaufend zwischen Haube und Grundrahmen\"",
@@ -1525,9 +1521,8 @@
     "entscheidung": null
    },
    "befestigung": {
-    "wert": "\"M6 in den hinteren Packrahmen-Flansch BT-540 durch den Deckel an den vorhandenen Deckelschraubenpositionen (x 2035 mm)\"",
-    "einheit": "-",
-    "entscheidung": "ENT-244"
+    "wert": null,
+    "entscheidung": null
    },
    "schraube_gewinde_mm": {
     "wert": 6.0,

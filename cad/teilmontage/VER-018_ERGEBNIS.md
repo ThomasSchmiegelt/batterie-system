@@ -1,4 +1,4 @@
-| Dok.-Nr. | VER-018-ERG | Version | 0.1 | Status | freigegeben (Autor 2026-12-05) |
+| Dok.-Nr. | VER-018-ERG | Version | 0.2 | Status | Entwurf (Rev. 2 nach Skizze Autor 2026-12-05, Freigabe offen) |
 |---|---|---|---|---|---|
 | Titel | Ergebnis S14: Leistungseinheit unter einer Haube (Schaltbox + OBC + DC/DC), Sicherung je Gerät, modellierte Leitungen | Ersteller | Claude Sonnet 5.5 (Teil 1, 2026-12-04) + Gemini 4 Neon / `umsetzer` (Teil 2, 2026-12-05), KI-generiert | Prüfer | Orchestrator Rohdaten + PI lokal `qwen3.8` SUP.1 (`pi_zweitpruefung_ver018.md`, bestanden); Freigabe Autor 2026-12-05 |
 
@@ -73,6 +73,20 @@ Hinweis: Die im ersten Lauf aufgetretenen 33 neuen P1-Kollisionen (26× Schaltbo
 4. **Statik Grundrahmen (`BT-793`, 3 mm Al) und Flanschschrauben M6** nicht gerechnet (nur Geometrie P1; Auskragung bis ~800 mm); Druckausgleich und Verschraubung der Hauben-Wanddurchführungen offen.
 5. **Stückliste:** `BT-790/791/792/793/794` noch nicht in `stueckliste_*.json` eingetragen (`700.1b schaltbox.deckel` meldet Soll 2 vs. Ist 0, da der Schaltboxdeckel bei `G5_S14=1` gewollt entfällt).
 6. **Altbestand S13b:** 12 bekannte Schaltbox-Kollisionen (u. a. ungültiger Schrumpfschlauch Zweig 5, B-BAT-069), P1i = 2 (HV250-Schienen), P2 = 57 (Schaltbox-Altfälle), P7 = 1 (`HV_Zweig_5` Wandspalt 0,0 mm an Wanne, Altbestand; Hinweis aus PI-Zweitprüfung `ergebnis_s14/pi_zweitpruefung_ver018.md`).
+
+## 8. Revision 2 nach Skizze Autor `2026-12-05_12-44-46` (Pos. 1 / Pos. 2 / Pos. 3 quer)
+Gemäß Skizze `pm/vorentwurf/BT-710/skizzen/2026-12-05_12-44-46/` und `ERWARTUNG_VER-018.md` Nachtrag 2 wurde die Längsausrichtung (Rev. 1, `1218 × 521 mm`) durch die **Querausrichtung über das Packheck** abgelöst:
+- **Pos. 1 (rot):** DC/DC `BT-790` bei `x = 1560…1800, y = 175…355`, Drehung `180°` (36,7 mm Abstand zu `HV_Plus`).
+- **Pos. 2 (grün):** OBC `BT-791` bei `x = 1415…1715, y = 1065…1265`, Drehung `0°` (21,7 mm Abstand zu `HV_Minus`).
+- **Pos. 3 (gelb):** Gemeinsame Haube `BT-792` quer (`x = 1370…2045, y = 5…1425`, **675 × 1420 mm**, Grundfläche **958 500 mm²**; Baulänge in `x` um **−44,6 %** verkürzt; Grundrahmen `BT-793` auf 3 Seiten direkt auf den Packrahmen `BT-540` geschraubt; `BT-430` komplett geschützt unter der Haube; alle 5 externen Haubenstecker auf `-x`-Vorderwand).
+- **Geprüfte Rohdaten Rev. 2 (`cad/teilmontage/ergebnis_s14/`):**
+  - Teile: **1466**, Masse: **661,015 kg**, `L × B × H`: **2373,0 × 1430,0 × 243,0 mm** (Packbreite exakt 1430 mm, Packhöhe ≤ 244,8 mm: **PASS**).
+  - Kollisionen **P1 = 13** (12 Altbestand S13b + 1 Artefakt `-1 mm³` B-BAT-069 → **0 neue reale Kollisionen**).
+  - **P1i = 2**, **P2 = 57** Verletzungen (min 0,25 mm) – beide exakt unverändert zu S13b.
+  - Baum-Export `pm/vorentwurf/BT-710/batterie_gesamt_S14/`: **1466 Blätter, 0 ohne Zuordnung**.
+  - Leitungen `BT-794` (`lauf.log` `S14 KABEL`): 5 von 11 erfüllen `5×D` (`HV40_Stamm_A` 40 mm, `HV_DCDC_2` 40 mm, `HV_OBC_1` 40 mm, `DCDC_SIGNAL` 25 mm, `OBC_AC_IN` 40 mm); 6 liegen darunter (Schwere C, benannt: `HV40_Stamm_B` 29,9/40, `HV_DCDC_1` 31,6/40, `HV_OBC_2` 21,6/40, `DCDC_NV_12V` 16,0/70, `DCDC_NV_48V` 43,0/45, `OBC_SIGNAL` 18,0/25).
+  - Bilder & Exporte: Antwortbild aus Skizzenkamera `pm/vorentwurf/BT-710/skizzen/2026-12-05_12-44-46/antwort_S14_rev2.png` (Kopie `ergebnis_s14/antwort_S14_rev2.png`), `ergebnis_s14/bild_s14.png`, `ergebnis_s14/S14_iso.png`, STL `pm/vorentwurf/BT-710/schaltbox_S14/`.
+  - Geänderte Akten `ENT-237` (675), `ENT-238` (1420), `ENT-239` (1370), `ENT-240` (5), `ENT-244` (3-seitige Flanschverschraubung): Status `vorgeschlagen` (Freigabe Autor offen), `pm.py pruefe` **253 Entscheidungen, 0 Fehler**.
 
 ---
 *KI-generiert (2026-12-05). Status Entwurf, nicht freigegeben. Freigabe nur durch den Autor.*

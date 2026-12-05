@@ -1,4 +1,4 @@
-G5 Montage LFP: 1466 Teile, 655.04 kg, L×B×H 2373×1430×243 mm, Stufen {'F': 29, 'K': 26, 'H': 4}
+G5 Montage LFP: 1466 Teile, 661.02 kg, L×B×H 2373×1430×243 mm, Stufen {'F': 29, 'K': 26, 'H': 4}
 38 Fehler
 700.1b schaltbox.deckel: Stückzahl CAD 0 ≠ Stückliste 2
 700.1 schaltbox.gehaeuse: Masse CAD 1.922 kg gegen Stückliste 1.369 kg (+40.4 %)
@@ -12,7 +12,7 @@ G5 Montage LFP: 1466 Teile, 655.04 kg, L×B×H 2373×1430×243 mm, Stufen {'F': 
 300.3 elektronik.ntc: Masse CAD 0.000 kg gegen Stückliste 0.000 kg (+44.9 %)
 360.3 elektronik.fpc_detail: Masse CAD 0.035 kg gegen Stückliste 0.022 kg (+54.3 %)
 580.1 normteile.dichtung: Masse CAD 0.021 kg gegen Stückliste 0.018 kg (+14.6 %)
-590.1 normteile.schraube: Masse CAD 0.516 kg gegen Stückliste 0.125 kg (+312.2 %)
+590.1 normteile.schraube: Masse CAD 0.573 kg gegen Stückliste 0.125 kg (+358.1 %)
 590.2 normteile.kabelschuh: Masse CAD 0.623 kg gegen Stückliste 0.283 kg (+120.2 %)
 590.3 normteile.clip: Masse CAD 0.004 kg gegen Stückliste 0.007 kg (-50.1 %)
 590.4 normteile.schrumpfschlauch: Masse CAD 0.015 kg gegen Stückliste 0.022 kg (-30.4 %)

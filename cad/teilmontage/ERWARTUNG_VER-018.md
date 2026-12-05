@@ -44,3 +44,14 @@ Anpassung vor Weiterbau S14 aufgrund der Machbarkeitsbefunde vom 2026-12-04 (`au
    - Fertigungs- und Montagetoleranzen der Haube und Steckverbinder (folgt erst in VER-014).
    - Temperaturabhängigkeit der Leitungsbelastbarkeit und Dichtungskompression sowie Druckausgleich der Haube.
    - Montage-/Fügeteile der Wanddurchführungen (derzeit Hüllkörper ohne Verschraubung).
+
+## Nachtrag 2 (2026-12-05, neue Vorgabe Autor aus Skizze `2026-12-05_12-44-46`)
+Der Autor hat die Längsausrichtung der S14-Haube (`x = 827…2045`, `y = 452…973`) verworfen und per Skizze `pm/vorentwurf/BT-710/skizzen/2026-12-05_12-44-46/` neu vorgegeben:
+- **Position 1 (rot, `x ≈ 1480…2020`, `y ≈ 30…437`):** DC/DC-Wandler (`BT-790`, `x = 1560…1800`, `y = 175…355`, 180°, Abstand zu `HV_Plus` 36,7 mm).
+- **Position 2 (grün, `x ≈ 1489…2034`, `y ≈ 941…1358`):** OBC (`BT-791`, `x = 1415…1715`, `y = 1065…1265`, 0°, Abstand zu `HV_Minus` 21,7 mm).
+- **Position 3 (gelb, quer über das Heck):** Gemeinsame Haube `BT-792` quer über das Packheck (`x = 1370…2045`, `y = 5…1425`, `675 × 1420 mm`, Grundfläche `958 500 mm²` statt Längskragarm).
+- **Konstruktive Folgen und Erwartung (Rev. 2):**
+  - Grundrahmen `BT-793` liegt auf **drei Seiten** direkt auf dem Packrahmen-Flansch `BT-540` (hinten `x = 2035`, links `y = 15`, rechts `y = 1415`) → entlastet den 2-mm-Deckel massiv; Aussparungen im Grundrahmen für Schaltbox/Steckerzone und beide `BT-430`-Zellanschlüsse (`Kabelschuh_Plus/Minus_Zelle`).
+  - `HV_Plus` und `HV_Minus` (`BT-430`, `z_max = 238,34 mm < z_dach_u = 240,0 mm`) liegen vollständig geschützt unter der Haube; Wanddurchbrüche für `BT-430` entfallen.
+  - Alle externen Fahrzeugstecker (`NV 12 V`, `NV 48 V`, `AC`, `Signal`) sitzen an der `-x`-Vorderwand (`x = 1370`) → Packbreite bleibt exakt **1430,0 mm** (kein Überstand in `y`), Packhöhe ≤ **244,8 mm** (erwartet **243,0 mm**).
+  - **Pass/Fail Rev. 2:** DC/DC in Pos. 1, OBC in Pos. 2, Haube in Pos. 3 quer innerhalb `0…1430 mm` Breite, `hoehe_max_mm ≤ 244,8 mm`, 0 neue reale Kollisionen (P1), P1i ≤ 2, P2 ohne neue Verletzungen, alle 11 Leitungen modelliert, Antwortbild aus Kamera der Skizze `2026-12-05_12-44-46`.

@@ -54,32 +54,30 @@ for nm in T:
 for nm, c in (("HV250", "#6c6c9c"), ("HV40", "#4b4bd6"), ("NV", "#909090")): R(ax, nm, c, z=4)
 
 ax.text(1786, 715, "Schaltbox\nBT-710", ha="center", va="center", fontsize=9.5, weight="bold", zorder=9)
-ax.text(1000, 600, "DC/DC\nBT-790", ha="center", va="center", fontsize=9, weight="bold", color="w", zorder=9)
-ax.text(1250, 760, "OBC\nBT-791", ha="center", va="center", fontsize=9, weight="bold", color="w", zorder=9)
-ax.text(1398, 535, "Sicherungen\n16 A / 20 A", ha="center", va="center", fontsize=8, bbox=dict(fc="w", ec="#e67e22", alpha=0.85, pad=1.5), zorder=9)
-ax.text(1436, 405, f"Haube BT-792: {D['haube_laenge_mm']:.0f} x {D['haube_breite_mm']:.0f} mm = {fl_s14:,} mm² (OK {D['haube_hoehe_max_mm']:.1f} mm ≤ 244,8 mm)".replace(",", " "), ha="center", fontsize=9.2, color="#b01010", weight="bold", zorder=9)
-ax.text(720, 45, "Zielband Bauraum: y = 0…1430 mm (fest); rot = Haube; orange = Sicherungsblock (Abw. V-018);\nviolett = Leitungen BT-794; blau = Stecker/Gegenstück; gelb = Steck-/Schlauchfreigang", fontsize=8.3, color="#333")
-ax.set_xlim(700, 2090); ax.set_ylim(0, 1430); ax.set_aspect("equal")
+dc_b, ob_b, si_b = T["DCDC_Geraet"], T["OBC_Geraet"], T["Sicherung_DCDC_16A_Platzhalter"]
+ax.text((dc_b[0] + dc_b[3]) / 2, (dc_b[1] + dc_b[4]) / 2, "DC/DC (Pos. 1)\nBT-790", ha="center", va="center", fontsize=9, weight="bold", color="w", zorder=9)
+ax.text((ob_b[0] + ob_b[3]) / 2, (ob_b[1] + ob_b[4]) / 2, "OBC (Pos. 2)\nBT-791", ha="center", va="center", fontsize=9, weight="bold", color="w", zorder=9)
+ax.text((si_b[0] + si_b[3]) / 2, si_b[4] + 5, "Sicherungen\n16 A / 20 A", ha="center", va="center", fontsize=8, bbox=dict(fc="w", ec="#e67e22", alpha=0.85, pad=1.5), zorder=9)
+for nm in ("HV_Plus", "HV_Minus"): R(ax, nm, "#d4ac0d", alpha=0.55, z=2)
+ax.text((h[0] + h[3]) / 2, 1445, f"Haube BT-792 (Pos. 3 quer): {D['haube_laenge_mm']:.0f}×{D['haube_breite_mm']:.0f} mm (OK {D['haube_hoehe_max_mm']:.1f} mm ≤ 244,8 mm, B = {E14['breite_mm']:.0f} mm)", ha="center", va="bottom", fontsize=8.8, color="#b01010", weight="bold", zorder=9)
+ax.set_xlim(1120, 2080); ax.set_ylim(-20, 1510); ax.set_aspect("equal")
 ax.set_xlabel("x Packlänge [mm]"); ax.set_ylabel("y Packbreite [mm]")
-ax.set_title(f"Draufsicht S14 (gebautes Pack, {E14['teile']} Teile, H = {E14['hoehe_max_mm']:.1f} mm)")
+ax.set_title(f"Draufsicht S14 Rev. 2 nach Skizze ({E14['teile']} Teile, H = {E14['hoehe_max_mm']:.1f} mm)")
 
-# Balkenvergleich Grundfläche mit Zielband
-labels = ["S13b Summe\nEinzelhüllen\n(nicht erfüllb.)", "S14 gebaut\nHaube BT-792\n(1218×521 mm)", "S13b gemeinsame\nHülle (Zielband\nObergrenze)"]
-vals = [fl_summe / 1e3, fl_s14 / 1e3, fl_huelle / 1e3]
-cols = ["#9aa8b8", "#2e8b57" if fl_s14 < fl_huelle else "#c0392b", "#d9534f"]
+# Balkenvergleich Grundfläche und Baulänge
+labels = ["S13b gemeinsame\nHülle (getrennt,\n2 Bereiche)", "S14 Rev. 1 längs\n(verworfen,\n1218×521 mm)", "S14 Rev. 2 quer\nPos. 3 Skizze\n(675×1420 mm)"]
+vals = [fl_huelle / 1e3, 634.578, fl_s14 / 1e3]
+cols = ["#9aa8b8", "#c8a878", "#2e8b57"]
 bars = bx.bar(labels, vals, color=cols, edgecolor="k", width=0.55, zorder=3)
-bx.axhspan(0, fl_huelle / 1e3, color="#d9f2d9", alpha=0.55, zorder=0, label=f"Zielband < {fl_huelle/1e3:.1f} ×10³ mm²")
-bx.axhline(fl_huelle / 1e3, color="#c0392b", ls="--", lw=1.8, zorder=4)
 for b_, v_ in zip(bars, vals):
-    bx.text(b_.get_x() + b_.get_width() / 2, v_ + 12, f"{v_:.1f}k mm²", ha="center", va="bottom", fontsize=9.5, weight="bold")
-bx.text(0.55, 765, f"Zielband (VER-018 N1): < {fl_huelle/1e3:.1f}k mm²\nIst S14: {fl_s14/1e3:.1f}k mm² ({diff_pct:+.1f} %)", ha="center", fontsize=9, color="darkgreen", bbox=dict(fc="w", ec="darkgreen", alpha=0.95), zorder=6)
-bx.set_ylim(0, 845); bx.set_ylabel("Grundfläche [10³ mm²]")
-bx.set_title("Grundflächenvergleich S13b vs. S14")
+    bx.text(b_.get_x() + b_.get_width() / 2, v_ + 16, f"{v_:.1f}k mm²", ha="center", va="bottom", fontsize=9.5, weight="bold")
+bx.text(1, 1040, f"Skizze Autor 2026-12-05 (Pos. 1/2/3 quer):\nBaulänge x: 1218 → {D['haube_laenge_mm']:.0f} mm (−44,6 %)\n3-seitige Flanschverschraubung, BT-430 innen", ha="center", fontsize=8.8, color="darkgreen", bbox=dict(fc="w", ec="darkgreen", alpha=0.95), zorder=6)
+bx.set_ylim(0, 1140); bx.set_ylabel("Grundfläche [10³ mm²]")
+bx.set_title("Vergleich S13b / S14 Rev. 1 / S14 Rev. 2")
 bx.grid(axis="y", alpha=0.35, zorder=1)
 
 fl_s14_s = f"{fl_s14:,}".replace(",", " ")
-fl_huelle_s = f"{fl_huelle:,}".replace(",", " ")
-fig.suptitle(f"VER-018 S14: Gebaute Leistungseinheit unter einer Haube ({fl_s14_s} mm², {diff_pct:+.1f} % gegen S13b-Hülle {fl_huelle_s} mm², 0 neue reale Kollisionen)", fontsize=11.5, weight="bold")
+fig.suptitle(f"VER-018 S14 Rev. 2 (Skizze Pos. 1/2/3): Haube quer {D['haube_laenge_mm']:.0f}×{D['haube_breite_mm']:.0f} mm ({fl_s14_s} mm²), B = {E14['breite_mm']:.0f} mm, H = {E14['hoehe_max_mm']:.1f} mm", fontsize=11.2, weight="bold")
 fig.text(0.01, 0.006, "KI-generiert (Gemini 4 Neon, 2026-12-05), Entwurf, nicht freigegeben. Lesehilfe: Links Draufsicht auf Deckelebene (alle Geräte/Leitungen unter roter Haube), rechts Grundfläche im grünen Zielband. Quelle: ergebnis_s14/bbox_s14.json, grundflaechen_s13b.json.", fontsize=8.3, color="#444")
 fig.tight_layout(rect=(0, 0.025, 1, 0.94))
 fig.savefig(OUT / "bild_s14.png", dpi=115)

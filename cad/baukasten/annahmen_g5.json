@@ -1164,19 +1164,19 @@
  "A_s14_lage": {
   "wert": {
    "BT-790": {
-    "x": 910.0,
-    "y": 480.0,
-    "dreh": 90.0
+    "x": 1560.0,
+    "y": 175.0,
+    "dreh": 180.0
    },
    "BT-791": {
-    "x": 1100.0,
-    "y": 660.0,
+    "x": 1415.0,
+    "y": 1065.0,
     "dreh": 0.0
    }
   },
   "einheit": "mm / Grad",
-  "herkunft": "Annahme Sonnet VER-018 (Auftrag 2026-12-04_sonnet_s14_haube_kabel, Detailmass fuer das Huellmodell, nicht in ERWARTUNG_VER-018 festgelegt; Opus prueft): Lage der Geraete (linke untere Ecke des achsparallelen Huellquaders, Drehung) = Variante V1 der Machbarkeit (cad/teilmontage/ergebnis_s14/machbarkeit_suche.json): DC/DC Mitte (1000, 600) k=1, OBC Mitte (1250, 760) k=0.",
-  "status": "vorgeschlagen (Sonnet, VER-018)"
+  "herkunft": "Annahme nach Skizze Autor 2026-12-05_12-44-46 (VER-018 Nachtrag 2): DC/DC BT-790 auf Position 1 (rot, x=1560..1800, y=175..355, 180 Grad, 36,7 mm zu HV_Plus), OBC BT-791 auf Position 2 (gruen, x=1415..1715, y=1065..1265, 0 Grad, 21,7 mm zu HV_Minus).",
+  "status": "vorgeschlagen (VER-018 Nachtrag 2, Skizze Autor 2026-12-05)"
  },
  "A_s14_leitungen": {
   "wert": {
@@ -1205,21 +1205,25 @@
   "wert": {
    "loch_rand_mm": 10.0,
    "fuss_x1_mm": 2048.0,
-   "schraube_einschraub_mm": 12.0
+   "schraube_einschraub_mm": 12.0,
+   "bt430_aussparung_mm": [
+    [1970.0, 25.0, 2020.0, 85.0],
+    [1970.0, 1345.0, 2020.0, 1405.0]
+   ]
   },
   "einheit": "mm",
-  "herkunft": "Annahme Sonnet VER-018 (Auftrag 2026-12-04_sonnet_s14_haube_kabel, Detailmass fuer das Huellmodell, nicht in ERWARTUNG_VER-018 festgelegt; Opus prueft): Grundrahmen: Spiel der Aussparung um Schaltbox und Steckerzone 10 mm (Luftstrecke), hinterer Fuss bis x 2048 (Packende 2050), Einschraubtiefe M6 im Rahmen 12 mm.",
-  "status": "vorgeschlagen (Sonnet, VER-018)"
+  "herkunft": "Annahme VER-018 Nachtrag 2 (Skizze Autor 2026-12-05_12-44-46): Grundrahmen quer ueber das Heck, 3-seitig am Packrahmen BT-540 verschraubt; Aussparungen fuer Schaltbox/Steckerzone und beide BT-430-Zellanschluesse (Kabelschuh_Plus/Minus_Zelle).",
+  "status": "vorgeschlagen (VER-018 Nachtrag 2)"
  },
  "A_s14_sicherungsblock": {
   "wert": {
-   "x0": 1350.0,
-   "y0": 490.0,
+   "x0": 1405.0,
+   "y0": 450.0,
    "drehung_grad": 0.0
   },
   "einheit": "mm / Grad",
-  "herkunft": "Annahme Sonnet VER-018 (Auftrag 2026-12-04_sonnet_s14_haube_kabel, Detailmass fuer das Huellmodell, nicht in ERWARTUNG_VER-018 festgelegt; Opus prueft): Platzhalter-Block mit den zwei Geraetesicherungen (je Halter A_e2d_schmelz_halter_mm 40 x 40 x 95, liegend, Achse x) ausserhalb der Schaltbox, weil in der Schaltbox kein regelkonformer Platz fuer die zweite Sicherung ist (Abweichung von V-018, Rueckfrage Opus). Ecke vorn-unten des Blocks.",
-  "status": "vorgeschlagen (Sonnet, VER-018)"
+  "herkunft": "Annahme VER-018 Nachtrag 2: Sicherungsblock (16 A DC/DC, 20 A OBC, je 40x95x40 mm liegend, 10 mm Abstand) neben der Schaltbox unter der gemeinsamen Haube BT-792.",
+  "status": "vorgeschlagen (VER-018 Nachtrag 2)"
  },
  "A_s14_durchfuehrung_mm": {
   "wert": {
