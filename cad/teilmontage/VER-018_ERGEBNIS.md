@@ -1,4 +1,4 @@
-| Dok.-Nr. | VER-018-ERG | Version | 0.2 | Status | Entwurf (Rev. 2 nach Skizze Autor 2026-12-05, Freigabe offen) |
+| Dok.-Nr. | VER-018-ERG | Version | 0.2 | Status | freigegeben (Autor 2026-12-05) |
 |---|---|---|---|---|---|
 | Titel | Ergebnis S14: Leistungseinheit unter einer Haube (Schaltbox + OBC + DC/DC), Sicherung je Gerät, modellierte Leitungen | Ersteller | Claude Sonnet 5.5 (Teil 1, 2026-12-04) + Gemini 4 Neon / `umsetzer` (Teil 2, 2026-12-05), KI-generiert | Prüfer | Orchestrator Rohdaten + PI lokal `qwen3.8` SUP.1 (`pi_zweitpruefung_ver018.md`, bestanden); Freigabe Autor 2026-12-05 |
 
@@ -86,7 +86,7 @@ Gemäß Skizze `pm/vorentwurf/BT-710/skizzen/2026-12-05_12-44-46/` und `ERWARTUN
   - Baum-Export `pm/vorentwurf/BT-710/batterie_gesamt_S14/`: **1466 Blätter, 0 ohne Zuordnung**.
   - Leitungen `BT-794` (`lauf.log` `S14 KABEL`): 5 von 11 erfüllen `5×D` (`HV40_Stamm_A` 40 mm, `HV_DCDC_2` 40 mm, `HV_OBC_1` 40 mm, `DCDC_SIGNAL` 25 mm, `OBC_AC_IN` 40 mm); 6 liegen darunter (Schwere C, benannt: `HV40_Stamm_B` 29,9/40, `HV_DCDC_1` 31,6/40, `HV_OBC_2` 21,6/40, `DCDC_NV_12V` 16,0/70, `DCDC_NV_48V` 43,0/45, `OBC_SIGNAL` 18,0/25).
   - Bilder & Exporte: Antwortbild aus Skizzenkamera `pm/vorentwurf/BT-710/skizzen/2026-12-05_12-44-46/antwort_S14_rev2.png` (Kopie `ergebnis_s14/antwort_S14_rev2.png`), `ergebnis_s14/bild_s14.png`, `ergebnis_s14/S14_iso.png`, STL `pm/vorentwurf/BT-710/schaltbox_S14/`.
-  - Geänderte Akten `ENT-237` (675), `ENT-238` (1420), `ENT-239` (1370), `ENT-240` (5), `ENT-244` (3-seitige Flanschverschraubung): Status `vorgeschlagen` (Freigabe Autor offen), `pm.py pruefe` **253 Entscheidungen, 0 Fehler**.
+  - Geänderte Akten `ENT-237` (675), `ENT-238` (1420), `ENT-239` (1370), `ENT-240` (5), `ENT-244` (3-seitige Flanschverschraubung): Status `entschieden (Autor 2026-12-05, freigegeben)`, `pm.py pruefe` **253 Entscheidungen, 0 Fehler**, Baseline `BL-2026-12-05-s14-rev2`.
 
 ---
 *KI-generiert (2026-12-05). Status Entwurf, nicht freigegeben. Freigabe nur durch den Autor.*
