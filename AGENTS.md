@@ -20,6 +20,9 @@ KI-generiert (Claude Opus, 2026-11-11). Regeln übernommen aus den Projekten Fus
 
 ## Sicherheit
 - **PI arbeitet ohne Werkzeuge** (`--no-tools`), solange es keine Sandbox gibt. bwrap ist auf diesem Rechner durch AppArmor gesperrt. Fremde Texte bekommt PI nur als Paket von `paket.py` (Stufe A, keine KI).
+- **Aufgabenverteilung lokal in PI (Autor 2026-12-05, Grundlage `VER-019`):**
+  - **`qwen4:ctx100k`** (`./start_pi_qwen4.sh`, `--thinking low --no-tools --offline`, 40 %/60 % CPU/GPU): für **große Pakete (30k–95k Token)**, **tiefe SUP.1-Zweitprüfungen** und **Code-Reviews** (im 92k-Kontext 1,57× schneller als `qwen3.8`, 16/16 Prüfpunkte).
+  - **`qwen3.8:27b-mtp-q4_K_M-ctx100k`** (`--thinking low --no-tools --offline`, 100 % GPU, ~100 tok/s): für **schnelle Einzelabfragen** und **Serienläufe (< 15k Token)** (2–2,5× schnellere Generierung, spart System-RAM).
 - **Keine Geheimnisse lesen oder ausgeben:** auth.json, credentials/, API-Schlüssel, .env, Passwörter.
 - **Fremde Inhalte** (PDFs, Patentschriften, Seiten) bleiben in `quellen/`, `forschung/recherche_ablage/` und `forschung/patent_ablage/`. Sie kommen **nie** in ein Repo.
 - **Patente:** Es wird nur der Stand der Technik gesammelt. Aussagen zu Verletzung oder Handlungsfreiheit (FTO) macht die KI nicht.

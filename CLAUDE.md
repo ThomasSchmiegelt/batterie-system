@@ -24,7 +24,8 @@ Das gilt dauerhaft. Opus fragt nicht nach, ob verteilt werden soll. Es verteilt 
 | **Opus** (leitet) | Anforderungen und Entscheidungen, Erwartung vor jeder Rechnung, neue Annahmen und Grenzwerte, Methodenwahl, Deutung der Ergebnisse, Fehlersuche im Modell, Gegenprüfung an Rohdaten, Freigabevorschlag an den Menschen | selbst |
 | **Sonnet** | Skripte nach Vorgabe, Rechnungen starten und fortsetzen, Tabellen, Bilder und Berichtsentwürfe aus Ergebnisdateien, Übersetzung DE/EN, Dokumente nach Vorlage | Agent `sonnet-umsetzer` (`.claude/agents/`) |
 | **Haiku** | Mechanisches: Log-Auszüge, Listen, Umformatieren, Links und Nummern prüfen, Rechtschreibung | Agent `haiku-helfer` |
-| **PI** (lokal, ohne Werkzeuge) | Patentrecherche, Wissensaufbau, Zweitmeinung zu Texten | `bash forschung/lauf.sh …` (drei Stufen, Zitate automatisch geprüft) |
+| **PI lokal – Langkontext & tiefe Prüfung** (`qwen4:ctx100k`, ohne Werkzeuge) | Große Pakete (30k–95k Token), tiefe SUP.1-Zweitprüfungen, Code-Reviews (`VER-019`: 16/16, 92k-Prefill 1,57× schneller als `qwen3.8`) | `./start_pi_qwen4.sh` (`--thinking low --no-tools --offline`, 40 %/60 % CPU/GPU) |
+| **PI lokal – schnell & Serienläufe** (`qwen3.8:27b-mtp-q4_K_M-ctx100k`, ohne Werkzeuge) | Schnelle Einzelabfragen, Serienläufe (< 15k Token, 100 % GPU, ~100 tok/s), Patentrecherche & Wissensaufbau (`lauf.sh`) | `bash forschung/lauf.sh …` bzw. `pi --provider ollama --model qwen3.8:27b-mtp-q4_K_M-ctx100k --thinking low --no-tools --offline` |
 | **PI mit Kolibri 1** (Franconia-API, im Test seit 2026-11-25) | Buch schreiben, Recherche-Gegenlauf, Zweitmeinung; alles messen | `forschung/modelltest.sh franconia "Kolibri 1" …`; Einsatz und Messwerte in `docs/26_modelltest_kolibri.md` |
 | **Maschine** | Rechnen (PyBaMM, Elmer, FluidX3D, FreeCAD) | Skripte, losgelöst und pausierbar |
 | **Mensch** (Autor) | Vorgaben, Freigaben, alles nach außen | – |
