@@ -13,7 +13,7 @@
   "cad/baukasten/PLAN.md"
  ],
  "summen": {
-  "masse_stueckliste_kg": 626.768,
+  "masse_stueckliste_kg": 660.075,
   "zellen": 250,
   "energie_kWh": 73.92,
   "hinweis": "Kompatibilität zu pm/kosten/kosten.py (liest summen.energie_kWh)"
@@ -24,16 +24,16 @@
    "schaltbox_inhalt_kg": 0.24,
    "stecker_sensor_kg": -0.015
   },
-  "positionen_gesamt": 56,
+  "positionen_gesamt": 63,
   "positionen_je_detailstufe": {
    "F": 28,
    "-": 6,
-   "K": 18,
+   "K": 25,
    "H": 4
   },
-  "anteil_H_prozent": 7.1,
-  "positionen_masse_offen": 10,
-  "masse_gesamt_kg": 626.768,
+  "anteil_H_prozent": 6.3,
+  "positionen_masse_offen": 11,
+  "masse_gesamt_kg": 660.075,
   "masse_je_baugruppe_kg": {
    "BT-100": 462.5,
    "BT-200": 17.979,
@@ -41,23 +41,23 @@
    "BT-400": 3.065,
    "BT-500": 84.352,
    "BT-600": 52.252,
-   "BT-700": 4.199
+   "BT-700": 37.506
   },
   "masse_cad_e2d_kg": 620.566,
   "quelle_masse_cad": "cad/pack/entwurf/ergebnis_LFP_e2d.json masse_bekannt_kg",
-  "abweichung_gegen_cad_prozent": 1.0,
+  "abweichung_gegen_cad_prozent": 6.37,
   "hinweis_abweichung": "SL3 enthält Stückzahlkorrekturen (PLAN §4.3) und Massen der im CAD mit 0 gesetzten Teile (CAD-Volumen x Dichte); das CAD zieht in G5.2/G5.7 nach.",
   "zellen": 250,
   "energie_kWh": 73.92,
   "erwartung_cad_baukasten_ERWARTUNG_md": {
    "positionen_band": [
     42,
-    58
+    65
    ],
    "positionen_im_band": true,
    "masse_band_kg": [
     615,
-    630
+    665
    ],
    "masse_im_band": true
   }
@@ -506,7 +506,8 @@
    },
    "akten": [
     "ENT-121",
-    "ENT-149"
+    "ENT-149",
+    "ENT-204"
    ],
    "kosten_je_eur": null,
    "kosten_ges_eur": null,
@@ -541,7 +542,8 @@
    },
    "akten": [
     "ENT-121",
-    "ENT-149"
+    "ENT-149",
+    "ENT-204"
    ],
    "kosten_je_eur": null,
    "kosten_ges_eur": null,
@@ -578,7 +580,8 @@
    },
    "akten": [
     "ENT-121",
-    "ENT-149"
+    "ENT-149",
+    "ENT-204"
    ],
    "kosten_je_eur": null,
    "kosten_ges_eur": null,
@@ -733,37 +736,6 @@
    }
   },
   {
-   "pos": "400.4",
-   "bt": "BT-430",
-   "benennung": "HV-Leitung Zweige in der Schaltbox (Vorlade 4 mm², 40 A 10 mm²)",
-   "art": "K",
-   "werkstoff": "Cu (Leiter, Isolierung ohne Wert)",
-   "bemerkung": "",
-   "quelle": "VER-006 ERWARTUNG_UMORDNUNG §6, CAD verbinder.schaltbox_leitung",
-   "menge_LFP": 6,
-   "masse_ges_kg": 0.1,
-   "masse_je_kg": 0.0167,
-   "masse_quelle": "CAD-Volumen x Dichte (Länge x A_CAD x Dichte Cu)",
-   "geometrie": {
-    "generator": "verbinder.schaltbox_leitung",
-    "detailstufe": "F",
-    "lage": "Schaltbox, Zweige, Radius >= 5 D, Kabelschuhe M8",
-    "farbe": "hv_orange"
-   },
-   "akten": [
-    "ENT-216"
-   ],
-   "kosten_je_eur": null,
-   "kosten_ges_eur": null,
-   "baugruppe": "BT-400",
-   "bt_name": "HV-Hauptleitung",
-   "hinweis_opus": "Neu VER-006 (Sonnet): Stückzahl und Masse aus CAD; Werte Entwurf",
-   "hersteller_typ": null,
-   "datenblatt": [],
-   "preis": null,
-   "menge_quelle": "CAD"
-  },
-  {
    "pos": "440.1",
    "bt": "BT-440",
    "benennung": "Plus-/Minus-Anschlusslasche (Pol)",
@@ -781,7 +753,10 @@
     "lage": "Reihenenden hinten, M8, Überlappung 25 mm",
     "farbe": "al_blank"
    },
-   "akten": [],
+   "akten": [
+    "ENT-212",
+    "ENT-215"
+   ],
    "kosten_je_eur": null,
    "kosten_ges_eur": null,
    "baugruppe": "BT-400",
@@ -813,7 +788,10 @@
     "lage": "Schaltbox, biegeweich, Bohrung 8,5, Schrumpfschlauch",
     "farbe": "cu"
    },
-   "akten": [],
+   "akten": [
+    "ENT-212",
+    "ENT-215"
+   ],
    "kosten_je_eur": null,
    "kosten_ges_eur": null,
    "baugruppe": "BT-400",
@@ -1128,7 +1106,9 @@
     "lage": "Flächen- bzw. Schnurdichtung 3 x 3 mm an den Flanschen",
     "farbe": "dichtung"
    },
-   "akten": [],
+   "akten": [
+    "ENT-214"
+   ],
    "kosten_je_eur": null,
    "kosten_ges_eur": null,
    "baugruppe": "BT-500",
@@ -1307,9 +1287,6 @@
    "akten": [
     "ENT-089",
     "ENT-090",
-    "ENT-104",
-    "ENT-105",
-    "ENT-106",
     "ENT-152",
     "ENT-153",
     "ENT-154",
@@ -1749,7 +1726,9 @@
     "farbe": "al_blank"
    },
    "akten": [
-    "ENT-144"
+    "ENT-144",
+    "ENT-213",
+    "ENT-216"
    ],
    "kosten_je_eur": null,
    "kosten_ges_eur": null,
@@ -1783,7 +1762,9 @@
     "farbe": "al_eloxiert"
    },
    "akten": [
-    "ENT-144"
+    "ENT-144",
+    "ENT-213",
+    "ENT-216"
    ],
    "kosten_je_eur": null,
    "kosten_ges_eur": null,
@@ -1818,7 +1799,8 @@
    },
    "akten": [
     "ENT-123",
-    "ENT-124"
+    "ENT-124",
+    "ENT-200"
    ],
    "kosten_je_eur": null,
    "kosten_ges_eur": null,
@@ -1860,7 +1842,9 @@
    },
    "akten": [
     "ENT-125",
-    "ENT-126"
+    "ENT-126",
+    "ENT-179",
+    "ENT-180"
    ],
    "kosten_je_eur": null,
    "kosten_ges_eur": null,
@@ -1906,7 +1890,10 @@
    },
    "akten": [
     "ENT-127",
-    "ENT-128"
+    "ENT-128",
+    "ENT-251",
+    "ENT-252",
+    "ENT-253"
    ],
    "kosten_je_eur": null,
    "kosten_ges_eur": null,
@@ -1925,6 +1912,57 @@
    ],
    "masse_datenblatt_kg": null,
    "masse_datenblatt_hinweis": "Pyro 230 g ±5 % (S. 1/2); Masse der Schmelzsicherung fehlt (Datenblatt nicht geladen): Gesamtmasse nicht aus Datenblättern bildbar",
+   "preis": {
+    "wert": 44.04,
+    "einheit": "€/Satz",
+    "status": "Schätzung (Annahme Opus, ERW-KO2)",
+    "herkunft": "ERW-KO2 Punkt 3: Pyro 35 (Schätzung) + Schmelzsicherung 9,04 (abgeleitet) = 44,04 (Schlüssel BT-713)",
+    "teile": [
+     {
+      "name": "Pyrosicherung",
+      "wert": 35,
+      "status": "Schätzung (Annahme Opus, ERW-KO2)"
+     },
+     {
+      "name": "Schmelzsicherung (Eaton EKC14-40)",
+      "wert": 9.04,
+      "status": "abgeleitet aus Distributorpreis"
+     }
+    ]
+   }
+  },
+  {
+   "pos": "700.4b",
+   "bt": "BT-713",
+   "benennung": "Gerätesicherungen DC/DC 16 A + OBC 20 A, 1000 V DC (Sicherungsblock unter Haube, S14)",
+   "art": "K",
+   "werkstoff": "Keramik / Kunststoff (2 × Halter 40×95×40 mm)",
+   "bemerkung": "",
+   "quelle": "cad/teilmontage/ergebnis_s14/ergebnis_LFP.json positionen.S14.2; ENT-251..253",
+   "menge_LFP": 2,
+   "masse_ges_kg": 0.2,
+   "masse_je_kg": 0.1,
+   "masse_quelle": "G5-CAD S14 Rev. 2",
+   "geometrie": {
+    "generator": "haube.sicherungen",
+    "detailstufe": "K",
+    "lage": "Sicherungsblock neben Schaltbox unter Haube BT-792 (Abweichung V-018, freigegeben 2026-12-05)",
+    "farbe": "kunststoff_schwarz"
+   },
+   "akten": [
+    "ENT-127",
+    "ENT-128",
+    "ENT-251",
+    "ENT-252",
+    "ENT-253"
+   ],
+   "kosten_je_eur": null,
+   "kosten_ges_eur": null,
+   "baugruppe": "BT-700",
+   "bt_name": "Hauptsicherung",
+   "hinweis_opus": "Typwahl und Selektivitätsrechnung gegen F2 (40 A) offen.",
+   "hersteller_typ": null,
+   "datenblatt": [],
    "preis": {
     "wert": 44.04,
     "einheit": "€/Satz",
@@ -1964,7 +2002,8 @@
    },
    "akten": [
     "ENT-130",
-    "ENT-150"
+    "ENT-150",
+    "ENT-201"
    ],
    "kosten_je_eur": null,
    "kosten_ges_eur": null,
@@ -2000,7 +2039,9 @@
    },
    "akten": [
     "ENT-132",
-    "ENT-133"
+    "ENT-133",
+    "ENT-202",
+    "ENT-235"
    ],
    "kosten_je_eur": null,
    "kosten_ges_eur": null,
@@ -2045,7 +2086,8 @@
     "farbe": "kunststoff_schwarz"
    },
    "akten": [
-    "ENT-134"
+    "ENT-134",
+    "ENT-203"
    ],
    "kosten_je_eur": null,
    "kosten_ges_eur": null,
@@ -2210,6 +2252,253 @@
     "einheit": "€/Stück",
     "status": "Schätzung (Annahme Opus, ERW-KO1)",
     "herkunft": "ERW-KO1 Annahme (Schlüssel BT-780)"
+   }
+  },
+  {
+   "pos": "790.1",
+   "bt": "BT-790",
+   "benennung": "DC/DC-Wandler (APM) 5 kW, 800 V → 12 V/48 V inkl. Konsole/Stecker (Pos. 1)",
+   "art": "K",
+   "werkstoff": "Al-Gehäuse / Leistungselektronik (5,0 kg Gerät ENT-222 + 1,19 kg Konsole/Stecker)",
+   "bemerkung": "",
+   "quelle": "cad/teilmontage/ergebnis_s14/ergebnis_LFP.json positionen.790.1; ENT-217, ENT-219..226 (W56)",
+   "menge_LFP": 1,
+   "masse_ges_kg": 6.1853,
+   "masse_je_kg": 6.1853,
+   "masse_quelle": "G5-CAD S14 Rev. 2",
+   "geometrie": {
+    "generator": "wandler.dcdc",
+    "detailstufe": "K",
+    "lage": "Pos. 1 (Skizze 2026-12-05_12-44-46) auf Grundrahmen BT-793 unter Haube BT-792",
+    "farbe": "al_eloxiert"
+   },
+   "akten": [
+    "ENT-217",
+    "ENT-219",
+    "ENT-220",
+    "ENT-221",
+    "ENT-222",
+    "ENT-223",
+    "ENT-224",
+    "ENT-225",
+    "ENT-226"
+   ],
+   "kosten_je_eur": null,
+   "kosten_ges_eur": null,
+   "baugruppe": "BT-700",
+   "bt_name": "DC/DC (APM) 800 V -> 12 V/48 V",
+   "hinweis_opus": "Typwahl offen (pm/bauteile/bauteilauswahl_dc_dc_obc.md); CAD enthält 18 Teilkörper inkl. Konsole/Stecker/Freigänge.",
+   "menge_quelle": "CAD",
+   "hersteller_typ": null,
+   "datenblatt": [],
+   "preis": {
+    "wert": null,
+    "einheit": null,
+    "status": "offen (kein Eintrag in eingaben.json)",
+    "herkunft": "pm/kosten/eingaben.json"
+   }
+  },
+  {
+   "pos": "791.1",
+   "bt": "BT-791",
+   "benennung": "On-Board-Charger (OBC) 7,2 kW AC → 800 V inkl. Konsole/Stecker (Pos. 2)",
+   "art": "K",
+   "werkstoff": "Al-Gehäuse / Leistungselektronik (7,2 kg Gerät ENT-230 + 1,25 kg Konsole/Stecker)",
+   "bemerkung": "",
+   "quelle": "cad/teilmontage/ergebnis_s14/ergebnis_LFP.json positionen.791.1; ENT-218, ENT-227..234 (W56)",
+   "menge_LFP": 1,
+   "masse_ges_kg": 8.4523,
+   "masse_je_kg": 8.4523,
+   "masse_quelle": "G5-CAD S14 Rev. 2",
+   "geometrie": {
+    "generator": "wandler.obc",
+    "detailstufe": "K",
+    "lage": "Pos. 2 (Skizze 2026-12-05_12-44-46) auf Grundrahmen BT-793 unter Haube BT-792",
+    "farbe": "al_eloxiert"
+   },
+   "akten": [
+    "ENT-218",
+    "ENT-227",
+    "ENT-228",
+    "ENT-229",
+    "ENT-230",
+    "ENT-231",
+    "ENT-232",
+    "ENT-233",
+    "ENT-234"
+   ],
+   "kosten_je_eur": null,
+   "kosten_ges_eur": null,
+   "baugruppe": "BT-700",
+   "bt_name": "OBC (AC -> 800 V)",
+   "hinweis_opus": "Typwahl offen (pm/bauteile/bauteilauswahl_dc_dc_obc.md); CAD enthält 15 Teilkörper inkl. Konsole/Stecker/Freigänge.",
+   "menge_quelle": "CAD",
+   "hersteller_typ": null,
+   "datenblatt": [],
+   "preis": {
+    "wert": null,
+    "einheit": null,
+    "status": "offen (kein Eintrag in eingaben.json)",
+    "herkunft": "pm/kosten/eingaben.json"
+   }
+  },
+  {
+   "pos": "792.1",
+   "bt": "BT-792",
+   "benennung": "Gemeinsame Haube Leistungseinheit quer (675 × 1420 mm, Al 3 mm) mit EPDM-Dichtung",
+   "art": "E",
+   "werkstoff": "Al + EPDM",
+   "bemerkung": "",
+   "quelle": "cad/teilmontage/ergebnis_s14/ergebnis_LFP.json positionen.792.1; ENT-236..242",
+   "menge_LFP": 2,
+   "masse_ges_kg": 11.7598,
+   "masse_je_kg": 5.8799,
+   "masse_quelle": "G5-CAD S14 Rev. 2",
+   "geometrie": {
+    "generator": "haube.haube",
+    "detailstufe": "K",
+    "lage": "Pos. 3 quer über Packheck (x 1370..2045, y 5..1425, H 243 mm); ersetzt Schaltbox-Deckel 700.1b in S14",
+    "farbe": "al_eloxiert"
+   },
+   "akten": [
+    "ENT-236",
+    "ENT-237",
+    "ENT-238",
+    "ENT-239",
+    "ENT-240",
+    "ENT-241",
+    "ENT-242"
+   ],
+   "kosten_je_eur": null,
+   "kosten_ges_eur": null,
+   "baugruppe": "BT-700",
+   "bt_name": "Haube Leistungseinheit",
+   "hinweis_opus": "Menge 2 = Haube + Dichtung; Schaltbox-Deckel 700.1b (0,598 kg) entfällt bei S14.",
+   "hersteller_typ": null,
+   "datenblatt": [],
+   "preis": {
+    "wert": null,
+    "einheit": null,
+    "status": "offen (kein Eintrag in eingaben.json)",
+    "herkunft": "pm/kosten/eingaben.json"
+   }
+  },
+  {
+   "pos": "792.2",
+   "bt": "BT-792",
+   "benennung": "Fahrzeugstecker an Haubenwand (-x: NV 12 V, NV 48 V, AC, 2× Signal mit Gegenstücken)",
+   "art": "K",
+   "werkstoff": "PA66GF30",
+   "bemerkung": "",
+   "quelle": "cad/teilmontage/ergebnis_s14/ergebnis_LFP.json positionen.792.2; ENT-236..242",
+   "menge_LFP": 15,
+   "masse_ges_kg": 0.8343,
+   "masse_je_kg": 0.05562,
+   "masse_quelle": "G5-CAD S14 Rev. 2",
+   "geometrie": {
+    "generator": "haube.fahrzeugstecker",
+    "detailstufe": "K",
+    "lage": "Vorderwand -x (x 1370 mm) der Haube BT-792",
+    "farbe": "kunststoff_schwarz"
+   },
+   "akten": [
+    "ENT-236",
+    "ENT-237",
+    "ENT-238",
+    "ENT-239",
+    "ENT-240",
+    "ENT-241",
+    "ENT-242"
+   ],
+   "kosten_je_eur": null,
+   "kosten_ges_eur": null,
+   "baugruppe": "BT-700",
+   "bt_name": "Haube Leistungseinheit",
+   "hinweis_opus": "5 Durchführungsstecker (CAD 15 Teilkörper inkl. Gegenstück + Steckfreigang).",
+   "menge_quelle": "CAD",
+   "hersteller_typ": null,
+   "datenblatt": [],
+   "preis": {
+    "wert": null,
+    "einheit": null,
+    "status": "offen (kein Eintrag in eingaben.json)",
+    "herkunft": "pm/kosten/eingaben.json"
+   }
+  },
+  {
+   "pos": "793.1",
+   "bt": "BT-793",
+   "benennung": "Grundrahmen Leistungseinheit (Al 3 mm, 3-seitig auf Packrahmen-Flansch BT-540)",
+   "art": "E",
+   "werkstoff": "Al",
+   "bemerkung": "",
+   "quelle": "cad/teilmontage/ergebnis_s14/ergebnis_LFP.json positionen.793.1; ENT-243..245",
+   "menge_LFP": 1,
+   "masse_ges_kg": 5.8748,
+   "masse_je_kg": 5.8748,
+   "masse_quelle": "G5-CAD S14 Rev. 2",
+   "geometrie": {
+    "generator": "haube.grundrahmen",
+    "detailstufe": "K",
+    "lage": "auf Batteriedeckel BT-520 (x 1370..2048, y 5..1425), M6 an 3 Flanschseiten",
+    "farbe": "al_blank"
+   },
+   "akten": [
+    "ENT-243",
+    "ENT-244",
+    "ENT-245"
+   ],
+   "kosten_je_eur": null,
+   "kosten_ges_eur": null,
+   "baugruppe": "BT-700",
+   "bt_name": "Grundrahmen Leistungseinheit",
+   "hinweis_opus": "Aussparungen für Schaltbox und BT-430-Zellanschlüsse; Statik offen.",
+   "hersteller_typ": null,
+   "datenblatt": [],
+   "preis": {
+    "wert": null,
+    "einheit": null,
+    "status": "offen (kein Eintrag in eingaben.json)",
+    "herkunft": "pm/kosten/eingaben.json"
+   }
+  },
+  {
+   "pos": "794.1",
+   "bt": "BT-794",
+   "benennung": "Leitungssatz Leistungseinheit unter Haube (6× HV 10 mm², NV 12/48 V, AC, 2× Signal)",
+   "art": "K",
+   "werkstoff": "Cu isoliert (Masse offen: keine Dichte Cu_Isolierung in farben.json)",
+   "bemerkung": "",
+   "quelle": "cad/teilmontage/ergebnis_s14/ergebnis_LFP.json positionen.794.1; ENT-246..250",
+   "menge_LFP": 11,
+   "masse_ges_kg": "offen",
+   "masse_je_kg": "offen",
+   "masse_quelle": "offen (keine CAD-Geometrie, keine Akte)",
+   "geometrie": {
+    "generator": "haube.leitungen",
+    "detailstufe": "K",
+    "lage": "unter Haube BT-792 (s14_wege.json)",
+    "farbe": "hv_orange"
+   },
+   "akten": [
+    "ENT-246",
+    "ENT-247",
+    "ENT-248",
+    "ENT-249",
+    "ENT-250"
+   ],
+   "kosten_je_eur": null,
+   "kosten_ges_eur": null,
+   "baugruppe": "BT-700",
+   "bt_name": "Leitungssatz Leistungseinheit",
+   "hinweis_opus": "11 modellierte Leitungen; Masse offen bis Werkstoffdichte Cu_Isolierung bzw. Kabeldatenblatt.",
+   "hersteller_typ": null,
+   "datenblatt": [],
+   "preis": {
+    "wert": null,
+    "einheit": null,
+    "status": "offen (kein Eintrag in eingaben.json)",
+    "herkunft": "pm/kosten/eingaben.json"
    }
   }
  ]

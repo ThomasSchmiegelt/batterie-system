@@ -6,16 +6,16 @@
 
 | Größe | LFP | NMC |
 |---|---|---|
-| Positionen gesamt | 56 | 56 |
-| Stufe K | 18 | 20 |
+| Positionen gesamt | 63 | 63 |
+| Stufe K | 25 | 27 |
 | Stufe F | 28 | 28 |
 | Stufe H | 4 | 4 |
 | Stufe - | 6 | 4 |
-| Anteil H [%] | 7.1 | 7.1 |
-| Positionen Masse offen | 10 | 8 |
-| Masse gesamt [kg] | 626,768 | 486,362 |
+| Anteil H [%] | 6.3 | 6.3 |
+| Positionen Masse offen | 11 | 9 |
+| Masse gesamt [kg] | 660,075 | 519,668 |
 | Masse CAD e2d [kg] | 620,566 | 483,153 |
-| Abweichung gegen CAD [%] | 1.0 | 0.66 |
+| Abweichung gegen CAD [%] | 6.37 | 7.56 |
 | Zellen | 250 | 868 |
 | Energie [kWh] | 73.92 | 74.27 |
 

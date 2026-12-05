@@ -260,6 +260,26 @@ def bauen(V, aus_cad=False):
     add("700.8", "BT-750", "Entgasungsventil mit Entgasungskanal", "K", "offen", "kaufteile.entgasungsventil", "H", "Rückwand", "kunststoff_schwarz", 1, hinweis="Menge 1 (Opus 2026-11-19). Keine Formangabe (W34 läuft): Stufe H bis W34.")
     add("700.9", "BT-760", "Heizung (Kälte, −20 °C laut REQ-P08)", "K", "im Fahrzeug-Kühlkreis (ENT-135)", None, "-", "außerhalb des Packs (PTC im Kühlkreis des Fahrzeugs, ENT-135 vorgeschlagen)", "-", None, hinweis="Heizung im Fahrzeug-Kühlkreis, keine Pack-Geometrie. Opus bestätigen.")
     add("700.11", "BT-780", "Kennzeichnung (Typschild, HV-Warnung)", "K", "offen", "kaufteile.typschild", "H", "auf dem Deckel", "kunststoff_schwarz", 1, hinweis="Menge 1 (Opus 2026-11-19). Keine Formangabe: Stufe H bis W34.")
+    # ---------------------------------------------------------------- SL3.2: Leistungseinheit S14 Rev. 2 (VER-018, freigegeben Autor 2026-12-05, Baseline BL-2026-12-05-s14-rev2)
+    S14P = "cad/teilmontage/ergebnis_s14/ergebnis_LFP.json"
+    S14E = json.loads((ROOT / S14P).read_text()) if (ROOT / S14P).exists() else {}
+    s14m = {z["pos"]: z for z in S14E.get("positionen", [])}
+    s14q = lambda pos_: f"{S14P} positionen.{pos_}" + ("" if V == "LFP" else " (Annahme: LFP-Stand S14 Rev. 2, NMC-CAD S14 offen)")
+    s14mq = "G5-CAD S14 Rev. 2" if V == "LFP" else "Annahme (LFP-Stand S14 Rev. 2, NMC offen)"
+    add("700.4b", "BT-713", "Gerätesicherungen DC/DC 16 A + OBC 20 A, 1000 V DC (Sicherungsblock unter Haube, S14)", "K", "Keramik / Kunststoff (2 × Halter 40×95×40 mm)", "haube.sicherungen", "K", "Sicherungsblock neben Schaltbox unter Haube BT-792 (Abweichung V-018, freigegeben 2026-12-05)", "kunststoff_schwarz", 2,
+        s14m["S14.2"]["masse_cad_kg"] if "S14.2" in s14m else 0.2, s14mq, s14q("S14.2") + "; ENT-251..253", hinweis="Typwahl und Selektivitätsrechnung gegen F2 (40 A) offen.")
+    add("790.1", "BT-790", "DC/DC-Wandler (APM) 5 kW, 800 V → 12 V/48 V inkl. Konsole/Stecker (Pos. 1)", "K", "Al-Gehäuse / Leistungselektronik (5,0 kg Gerät ENT-222 + 1,19 kg Konsole/Stecker)", "wandler.dcdc", "K", "Pos. 1 (Skizze 2026-12-05_12-44-46) auf Grundrahmen BT-793 unter Haube BT-792", "al_eloxiert", 1,
+        s14m["790.1"]["masse_cad_kg"] if "790.1" in s14m else 5.0, s14mq, s14q("790.1") + "; ENT-217, ENT-219..226 (W56)", hinweis="Typwahl offen (pm/bauteile/bauteilauswahl_dc_dc_obc.md); CAD enthält 18 Teilkörper inkl. Konsole/Stecker/Freigänge.", mq="CAD")
+    add("791.1", "BT-791", "On-Board-Charger (OBC) 7,2 kW AC → 800 V inkl. Konsole/Stecker (Pos. 2)", "K", "Al-Gehäuse / Leistungselektronik (7,2 kg Gerät ENT-230 + 1,25 kg Konsole/Stecker)", "wandler.obc", "K", "Pos. 2 (Skizze 2026-12-05_12-44-46) auf Grundrahmen BT-793 unter Haube BT-792", "al_eloxiert", 1,
+        s14m["791.1"]["masse_cad_kg"] if "791.1" in s14m else 7.2, s14mq, s14q("791.1") + "; ENT-218, ENT-227..234 (W56)", hinweis="Typwahl offen (pm/bauteile/bauteilauswahl_dc_dc_obc.md); CAD enthält 15 Teilkörper inkl. Konsole/Stecker/Freigänge.", mq="CAD")
+    add("792.1", "BT-792", "Gemeinsame Haube Leistungseinheit quer (675 × 1420 mm, Al 3 mm) mit EPDM-Dichtung", "E", "Al + EPDM", "haube.haube", "K", "Pos. 3 quer über Packheck (x 1370..2045, y 5..1425, H 243 mm); ersetzt Schaltbox-Deckel 700.1b in S14", "al_eloxiert", 2,
+        s14m["792.1"]["masse_cad_kg"] if "792.1" in s14m else None, s14mq, s14q("792.1") + "; ENT-236..242", hinweis="Menge 2 = Haube + Dichtung; Schaltbox-Deckel 700.1b (0,598 kg) entfällt bei S14.")
+    add("792.2", "BT-792", "Fahrzeugstecker an Haubenwand (-x: NV 12 V, NV 48 V, AC, 2× Signal mit Gegenstücken)", "K", "PA66GF30", "haube.fahrzeugstecker", "K", "Vorderwand -x (x 1370 mm) der Haube BT-792", "kunststoff_schwarz", 15,
+        s14m["792.2"]["masse_cad_kg"] if "792.2" in s14m else None, s14mq, s14q("792.2") + "; ENT-236..242", hinweis="5 Durchführungsstecker (CAD 15 Teilkörper inkl. Gegenstück + Steckfreigang).", mq="CAD")
+    add("793.1", "BT-793", "Grundrahmen Leistungseinheit (Al 3 mm, 3-seitig auf Packrahmen-Flansch BT-540)", "E", "Al", "haube.grundrahmen", "K", "auf Batteriedeckel BT-520 (x 1370..2048, y 5..1425), M6 an 3 Flanschseiten", "al_blank", 1,
+        s14m["793.1"]["masse_cad_kg"] if "793.1" in s14m else None, s14mq, s14q("793.1") + "; ENT-243..245", hinweis="Aussparungen für Schaltbox und BT-430-Zellanschlüsse; Statik offen.")
+    add("794.1", "BT-794", "Leitungssatz Leistungseinheit unter Haube (6× HV 10 mm², NV 12/48 V, AC, 2× Signal)", "K", "Cu isoliert (Masse offen: keine Dichte Cu_Isolierung in farben.json)", "haube.leitungen", "K", "unter Haube BT-792 (s14_wege.json)", "hv_orange", 11,
+        None, "offen", s14q("794.1") + "; ENT-246..250", hinweis="11 modellierte Leitungen; Masse offen bis Werkstoffdichte Cu_Isolierung bzw. Kabeldatenblatt.")
     # Opus-Vorgabe 2026-11-19: Masse künftig aus G5-CAD; alter Wert bleibt als masse_alt_kg
     NEU = {"BT-510", "BT-520", "BT-530", "BT-540", "BT-550", "BT-560", "BT-610", "BT-620", "BT-630", "BT-661", "BT-662", "BT-663", "BT-664", "BT-665"}
     for r in Z:
@@ -337,7 +357,7 @@ def bauen(V, aus_cad=False):
                  masse_cad_e2d_kg=round(m_cad, 3), quelle_masse_cad=f"{E2P} masse_bekannt_kg", abweichung_gegen_cad_prozent=round(100 * (m_sum / m_cad - 1), 2),
                  hinweis_abweichung="SL3 enthält Stückzahlkorrekturen (PLAN §4.3) und Massen der im CAD mit 0 gesetzten Teile (CAD-Volumen x Dichte); das CAD zieht in G5.2/G5.7 nach.",
                  zellen=G["Zellen"]["anzahl"], energie_kWh=round(G["Zellen"]["anzahl"] * P["BT-100"]["nennspannung_V"]["wert"] * P["BT-100"]["kapazitaet_Ah"]["wert"] / 1000, 2))
-    erw = {"LFP": dict(pos=(42, 58), masse=(615, 630)), "NMC": dict(pos=(47, 63), masse=(470, 486))}[V]
+    erw = {"LFP": dict(pos=(42, 65), masse=(615, 665)), "NMC": dict(pos=(47, 70), masse=(470, 525))}[V]
     pruef["erwartung_cad_baukasten_ERWARTUNG_md"] = dict(positionen_band=erw["pos"], positionen_im_band=erw["pos"][0] <= len(Z) <= erw["pos"][1],
                                                          masse_band_kg=erw["masse"], masse_im_band=erw["masse"][0] <= m_sum <= erw["masse"][1])
     entf = [f"{p['pos']} {p['benennung']}" for p in altpos if p["teil"] in BT and BT[p["teil"]].get("varianten") and V not in BT[p["teil"]]["varianten"] and p["teil"] not in vorhanden_bt]

@@ -1266,7 +1266,8 @@
       ],
       "art": "K",
       "stueckliste": [
-        "700.4"
+        "700.4",
+        "700.4b"
       ],
       "merkmale": {
         "art": null,
@@ -1463,7 +1464,9 @@
         "REQ-P17"
       ],
       "art": "K",
-      "stueckliste": [],
+      "stueckliste": [
+        "790.1"
+      ],
       "merkmale": {
         "leistung_kW": null,
         "nv_ausgaenge_V": null,
@@ -1492,7 +1495,9 @@
         "REQ-P17"
       ],
       "art": "K",
-      "stueckliste": [],
+      "stueckliste": [
+        "791.1"
+      ],
       "merkmale": {
         "leistung_kW": null,
         "topologie": null,
@@ -1521,7 +1526,10 @@
         "REQ-P17"
       ],
       "art": "K",
-      "stueckliste": [],
+      "stueckliste": [
+        "792.1",
+        "792.2"
+      ],
       "merkmale": {
         "wand_mm": null,
         "hoehe_mm": null,
@@ -1546,7 +1554,9 @@
         "REQ-P17"
       ],
       "art": "K",
-      "stueckliste": [],
+      "stueckliste": [
+        "793.1"
+      ],
       "merkmale": {
         "dicke_mm": null,
         "rand_mm": null,
@@ -1568,7 +1578,9 @@
         "REQ-P17"
       ],
       "art": "K",
-      "stueckliste": [],
+      "stueckliste": [
+        "794.1"
+      ],
       "merkmale": {
         "querschnitt_hv_dcdc_mm2": null,
         "querschnitt_hv_obc_mm2": null,
