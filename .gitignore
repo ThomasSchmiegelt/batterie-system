@@ -18,6 +18,8 @@ cad/**/netz_*.json
 quellen/
 *.jsonl
 forschung/recherche_ablage/
+**/recherche_ablage/
+**/patent_ablage/
 .obsidian/workspace*.json
 pm/vektorsuche/db/
 # Große Rechenausgaben (Opus 2026-11-21, vor Veröffentlichung)
