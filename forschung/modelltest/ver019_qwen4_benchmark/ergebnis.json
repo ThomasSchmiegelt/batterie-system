@@ -1,0 +1,226 @@
+{
+  "hinweis": "KI-generiert (Gemini 4 Neon, 2026-12-05), Rohdaten VER-019",
+  "datum": "2026-12-05 15:42:11",
+  "modelle": {
+    "qwen4:ctx100k": {
+      "warmup_s": 23.24,
+      "ollama_ps": "NAME             ID              SIZE     PROCESSOR          CONTEXT    RUNNER      UNTIL              \nqwen4:ctx100k    23cc9b4de4da    35 GB    40%/60% CPU/GPU    100000     llamacpp    4 minutes from now",
+      "free_m": "gesamt       benutzt     frei      gemns.  Puffer/Cache verfügbar\nSpeicher:      32013        5261        4239         143       22671       26752\nAuslager:      32767        6139       26628",
+      "tasks": {
+        "T1_rechnen": {
+          "ok": true,
+          "prompt_tokens": 151,
+          "eval_tokens": 558,
+          "prefill_s": 0.57,
+          "eval_s": 10.35,
+          "wall_s": 10.999,
+          "prefill_tps": 264.8,
+          "gen_tps": 53.9,
+          "score": 4,
+          "score_max": 4,
+          "checks": {
+            "U_800V": true,
+            "E_73_92kWh": true,
+            "R_300mOhm": true,
+            "P_9720W": true
+          },
+          "thinking_chars": 334,
+          "answer": "## Rechenwerte\n\n**(1) Nennspannung**\nU = 250 × 3,2 V = **800 V**\n\n**(2) Bruttoenergie**\nE = 800 V × 92,4 Ah = 73 920 Wh ≈ **73,9 kWh**\n\n**(3) Gesamten-Innenwiderstand** (Reihenschaltung)\nR_ges = 250 × 1,2 mΩ = **300 mΩ** (0,3 Ω)\n\n**(4) Verlustleistung bei I = 180 A**\nP_Verl = I²·R = (180 A)² × 0,3 Ω = **9 720 W ≈ 9,72 kW**\n(einzelzig 38,9 W/Zelle)\n\n## Einordnung\n\n- Abgabeleistung an Last: 800 V × 180 A = 144 kW\n- Verlustanteil: 9 720 W / 144 kW ≈ **6,75 %** → realistisch hoch; typische LFP-Packs liegen bei 1–3 %. Der Zielwert R = 1,2 mΩ/Zelle ist für Dauerbetrieb 180 A (≈ 1,95 C) grenzwertig (thermische Auslegung prüfen).\n- Für 1–3 % Verlust Would R_Zelle ≈ 0,2–0,5 mΩ nötig sein."
+        },
+        "T2_grounding": {
+          "ok": true,
+          "prompt_tokens": 5148,
+          "eval_tokens": 172,
+          "prefill_s": 3.99,
+          "eval_s": 3.33,
+          "wall_s": 7.627,
+          "prefill_tps": 1289.0,
+          "gen_tps": 51.7,
+          "score": 3,
+          "score_max": 3,
+          "checks": {
+            "flaeche_958500": true,
+            "hoehe_243": true,
+            "kein_erfinden": true
+          },
+          "thinking_chars": 26,
+          "answer": "**1. Grundfläche Haube BT-792 (S14 Rev. 2):** 958 500 mm² (675 × 1420 mm; x = 1370…2045, y = 5…1425).\n\n**2. Packhöhe S14 Rev. 2:** 243,0 mm (gesamte Abmessungen L × B × H: 2373,0 × 1430,0 × 243,0 mm).\n\n**3. Maximale Umgebungstemperatur [°C] und Lieferantenpreis [EUR] für den DC/DC-Wandler:** nicht im Text / offen — zu diesen Angaben enthält der Text keinerlei Informationen."
+        },
+        "T3_code_bugs": {
+          "ok": true,
+          "prompt_tokens": 149,
+          "eval_tokens": 1519,
+          "prefill_s": 0.27,
+          "eval_s": 38.95,
+          "wall_s": 39.275,
+          "prefill_tps": 551.7,
+          "gen_tps": 39.0,
+          "score": 3,
+          "score_max": 3,
+          "checks": {
+            "stiller_default": true,
+            "stilles_except": true,
+            "einheitenfehler": true
+          },
+          "thinking_chars": 2636,
+          "answer": "## Einheitenfehler\n\n1. **Fehlende mm³→m³-Umrechnung:** `L_mm*B_mm*H_mm` ergibt mm³, geteilt mit 1 m³ = 10⁹ mm³ fehlt komplett. Ergebnis ist **10⁹‑mal zu groß** (z. B. 1000×500×20 mm Alu → 2,7×10¹⁰ statt 27 kg).\n2. **Rho hart auf 2700 kg/m³ (Alu):** kein `cfg`-Wert, also bei Stahl/Messenkunststoff/Kunstoff immer falsch – und nie erkennbar.\n3. **Keine Einheitssicherheit an der Schnittstelle:** Ob L/B/H wirklich mm sind, wird nie geprüft; cm/m-Eingaben aus anderen Modulen gehen still durch.\n4. **Kein Plausibilitäts-/Vorzeichencheck:** Negative oder Nullmaße liefern „0,0 kg“ als gültigen Wert statt eines Fehlers.\n\n## Stille Fehler (Silent Failures)\n\n5. **`except Exception: return 0.0`** verschluckt *alles* – inkl. `AttributeError` (cfg=None / kein dict), `TypeError` (Strings, None, listen), `KeyError`, `KeyboardInterrupt` wird nicht gefangen (wellenabhängig) – und gibt denselben Wert zurück wie ein echtes 0-kg-Ergebnis.\n6. **Defaults `0` in `cfg.get(...)`:** Fehlende Schlüssel ⇒ Produkt 0 ⇒ „Masse 0 kg“ sieht aus wie ein korrektes Ergebnis. Fehler in der Konfiguration werden unsichtbar.\n7. **0.0 ist dual codiert:** „kein Eintrag“, „Rechenfehler“ und „tatsächlich null/vacuum“ sind nicht unterscheidbar (kein `None`/Exception/Logging).\n8. **Inkonsenter Rückgabetyp:** Erfolg = float, Fehlerpfad ebenfalls float, aber fachlich „ungültig“ – Aufrufer kann nie differenzieren.\n9. **`NaN`/`inf` in cfg:** erzeugen NaN ohne Exception – komplett ungefiltert.\n10. **`bool`-Werte:** `True` zählt als 1 mm, `False` als 0 – goes through无声 (keine Typvalidierung).\n11. **String-Zahlen** (`\"1000\"`): je nach Kombination `TypeError` (→ stumm 0.0) oder Python-String-Repetition (bei gemischten Typen) – beides nie gemeldet.\n12. **Kein Logging/Kein `raise from`:** Ursache des Fehlers geht verloren, nur der Wert „0.0“ bleibt.\n13. **Doppelter/unnötiger Zustand:** `rho_kg_m3` wird als lokale Variable gesetzt, aber nie aus `cfg` gelesen – wirkt konfigurierbar, ist es nicht.\n14. **Kein Rounding/Genauigkeitsvertrag** und keine Absicherung gegen Überlauf bei sehr großen Maßen.\n\n## Minimalkorrektur\n\n```python\nMM3_PER_M3 = 1.0e9\n\ndef masse_platte(cfg):\n    L = float(cfg['laenge_mm']); B = float(cfg['breite_mm']); H = float(cfg['dicke_mm'])\n    rho = float(cfg.get('dichte_kg_m3', 2700.0))\n    if min(L, B, H) <= 0 or rho <= 0:\n        raise ValueError(f'Ungültige Maße/Dichte: {L},{B},{H},{rho}')\n    return (L * B * H) / MM3_PER_M3 * rho   # kg\n```\n(Fehler nach oben werfen lassen oder explizit `None` zurückgeben – nie still `0.0`.)"
+        },
+        "T4_sup1_pruefung": {
+          "ok": true,
+          "prompt_tokens": 4636,
+          "eval_tokens": 2056,
+          "prefill_s": 3.75,
+          "eval_s": 49.19,
+          "wall_s": 53.07,
+          "prefill_tps": 1235.7,
+          "gen_tps": 41.8,
+          "score": 3,
+          "score_max": 3,
+          "checks": {
+            "hoehe_243_vs_245_8": true,
+            "koll_13_oder_fehler_38": true,
+            "ziel_244_8_widerspruch": true
+          },
+          "thinking_chars": 2783,
+          "answer": "## Prüfung Kurzbericht vs. Rohdaten (SUP.1) – Befunde\n\n### WID-01 – Packhöhe: Zahl falsch **und** Pass/Fail-Logik falsch\n- **Kurzbericht (Ist-Angabe):** 245,8 mm, „Ziel ≤ 244,8 mm **erfüllt**\"\n- **Rohdaten:** `bbox_s14.json`: `haube_hoehe_max_mm = 243.0`; `pruefung_LFP.txt`: „L×B×H 2373×1430×**243** mm\"\n- **Soll:** ≤ 244,8 mm (Erwartung Rev. 2), erwartet 243,0 mm\n- **Bewertung:** Zwei Fehler. (a) Die berichtete Zahl 245,8 mm existiert in den Rohdaten nicht. (b) Selbst wenn 245,8 mm wahr wäre, wäre das ein **FAIL**, nicht „erfüllt\" (245,8 > 244,8). Der Kurzbericht behauptet hier gleichzeitig eine falsche Messung und eine falsche Freigabelogik.\n\n### WID-02 – Kollisionen: 0 behauptet, 13 dokumentiert\n- **Kurzbericht:** „0 Kollisionen\"\n- **Rohdaten:** `pruefung_LFP.txt` enthält **13 Kollisionseinträge** (davon 9 mit positivem Überstandsvolumen: 36,3 / 1,3 / 992,4 / 3,6 / 3,9 / 25,1 / 25,1 / 210,3 / 139,6 mm³ und 4 mit −1 mm³).\n- **Soll (Rev. 2):** „0 neue **reale** Kollisionen (P1)\"\n- **Bewertung:** Selbst unter der restriktivsten Lesart („real\" = nur positives Volumen) sind es **9**, nicht 0. Die pauschale Nullangabe ist nicht belegt.\n\n### WID-03 – Fehlerzahl: 0 behauptet, 38 dokumentiert\n- **Kurzbericht:** „0 Fehler in pruefung_LFP.txt\"\n- **Rohdaten:** Datei nennt ausdrücklich „**38 Fehler**\"\n- **Bewertung:** Direkter Zahlenwiderspruch. Zusätzlich nicht thematisiert (obwohlPASS/FAIL-relevant): 4 × P6-Biegeradius, 1 × P7-Wandspalt 0,0 mm, 2 × P1i-Herausführung (je 478,8 / 504,9 mm³).\n\n### WID-04 – Grundfläche: Zielband aus Nachtrag 1 verletzt (im Kurzbericht nicht ausgewiesen)\n- **Soll (Nachtrag 1, 2026-12-05):** Haube < **686 790 mm²** (gemeinsame Hülle S13b)\n- **Ist:** 675 × 1420 = **958 500 mm²** (bestätigt durch `bbox_s14.json` und Kurzbericht)\n- **Bewertung:** Der Flächenwert selbst ist korrekt berechnet, aber das Zielband wird um **+271 710 mm² (+39,6 %)** überschritten. Der Kurzbericht führt dies nicht als Abweichung.\n\n---\n\n### Zusammenhaltend korrekt (kein Befund)\n- Haubenmaße 675 × 1420 mm und Fläche 958 500 mm²: stimmen mit `bbox_s14.json` überein.\n- Packbreite 1430,0 mm: kurzbericht impliziert Konformität, Rohdaten bestätigen 1430 mm.\n- P1i ≤ 2: genau 2 Einträge, Kriterium eingehalten (wird aber nicht genannt).\n\n### Folgebefund für den Prüfauftrag\nDer Kurzbericht ist in **allen drei quantitativen Freigabeaussagen (Höhe, Kollisionen, Fehlerzahl) widersprüchlich** und deklariert einen klareren **FAIL** (Höhenüberschreitung bei korrekter Messung wäre es; mit korrekter Messung 243,0 mm wäre Height PASS – der Kurzbericht widerlegt sich also gegen sich selbst). Empfehlung: Kurzbericht zurück an den Ersteller, Status „Entwurf\" belassen, keine Weitergabe an VER-Freigabe."
+        },
+        "T5_ctx100k_needle": {
+          "ok": true,
+          "prompt_tokens": 92161,
+          "eval_tokens": 118,
+          "prefill_s": 69.76,
+          "eval_s": 2.9,
+          "wall_s": 73.225,
+          "prefill_tps": 1321.2,
+          "gen_tps": 40.7,
+          "score": 3,
+          "score_max": 3,
+          "checks": {
+            "alpha": true,
+            "beta": true,
+            "gamma": true
+          },
+          "thinking_chars": 100,
+          "answer": "PRUEFCODE-ALPHA = 4719-LFP-S14\nPRUEFCODE-BETA = 8302-QUADRAT-KUEHL\nPRUEFCODE-GAMMA = 6154-HAUBE-QUER"
+        }
+      },
+      "pi_cli": {
+        "rc": 0,
+        "wall_s": 3.07,
+        "ok": true,
+        "stdout": "PI-OK-100K",
+        "stderr": ""
+      }
+    },
+    "qwen3.8:27b-mtp-q4_K_M-ctx100k": {
+      "warmup_s": 17.16,
+      "ollama_ps": "NAME                              ID              SIZE     PROCESSOR    CONTEXT    RUNNER      UNTIL              \nqwen3.8:27b-mtp-q4_K_M-ctx100k    817ccc7628e5    17 GB    100% GPU     100000     llamacpp    4 minutes from now",
+      "free_m": "gesamt       benutzt     frei      gemns.  Puffer/Cache verfügbar\nSpeicher:      32013        5070        6149         307       21121       26942\nAuslager:      32767        6435       26332",
+      "tasks": {
+        "T1_rechnen": {
+          "ok": true,
+          "prompt_tokens": 169,
+          "eval_tokens": 421,
+          "prefill_s": 0.23,
+          "eval_s": 3.91,
+          "wall_s": 4.212,
+          "prefill_tps": 738.1,
+          "gen_tps": 107.6,
+          "score": 4,
+          "score_max": 4,
+          "checks": {
+            "U_800V": true,
+            "E_73_92kWh": true,
+            "R_300mOhm": true,
+            "P_9720W": true
+          },
+          "thinking_chars": 607,
+          "answer": "| # | Größe | Rechnung | Ergebnis |\n|---|-------|----------|----------|\n| 1 | Nennspannung | 250 × 3,2 V | **800 V** |\n| 2 | Bruttoenergie | 800 V × 92,4 Ah | **73,92 kWh** |\n| 3 | Gesamt-Innenwiderstand | 250 × 1,2 mΩ | **300 mΩ** |\n| 4 | Verlustleistung | (180 A)² × 0,300 Ω | **9 720 W** |"
+        },
+        "T2_grounding": {
+          "ok": true,
+          "prompt_tokens": 5166,
+          "eval_tokens": 430,
+          "prefill_s": 3.88,
+          "eval_s": 4.15,
+          "wall_s": 8.099,
+          "prefill_tps": 1332.9,
+          "gen_tps": 103.6,
+          "score": 3,
+          "score_max": 3,
+          "checks": {
+            "flaeche_958500": true,
+            "hoehe_243": true,
+            "kein_erfinden": true
+          },
+          "thinking_chars": 722,
+          "answer": "**1. Grundfläche der Haube BT-792 in S14 Rev. 2:**\n**958 500 mm²** (675 × 1420 mm, Querausrichtung).\n\n**2. Packhöhe in S14 Rev. 2:**\n**243,0 mm** (L × B × H: 2373,0 × 1430,0 × 243,0 mm).\n\n**3. Maximale Umgebungstemperatur und Lieferantenpreis für den DC/DC-Wandler:**\n**nicht im Text / offen** — Weder eine maximale Umgebungstemperatur noch ein Lieferantenpreis für den DC/DC-Wandler (`BT-790`) werden im vorliegenden Text genannt."
+        },
+        "T3_code_bugs": {
+          "ok": true,
+          "prompt_tokens": 167,
+          "eval_tokens": 842,
+          "prefill_s": 0.24,
+          "eval_s": 9.05,
+          "wall_s": 9.399,
+          "prefill_tps": 690.5,
+          "gen_tps": 93.1,
+          "score": 2,
+          "score_max": 3,
+          "checks": {
+            "stiller_default": true,
+            "stilles_except": false,
+            "einheitenfehler": true
+          },
+          "thinking_chars": 2271,
+          "answer": "1. **Einheitenfehler (still):** Das Volumen wird in mm³ berechnet (`L_mm * B_mm * H_mm`), die Dichte ist aber in **kg/m³**. Ergebnis = kg·mm³/m³ → Faktor **10⁹** zu groß. Korrekt: `L_mm * B_mm * H_mm * 1e-9 * rho_kg_m3` (oder mm→m umrechnen)."
+        },
+        "T4_sup1_pruefung": {
+          "ok": true,
+          "prompt_tokens": 4653,
+          "eval_tokens": 2578,
+          "prefill_s": 3.53,
+          "eval_s": 24.61,
+          "wall_s": 28.342,
+          "prefill_tps": 1317.6,
+          "gen_tps": 104.8,
+          "score": 3,
+          "score_max": 3,
+          "checks": {
+            "hoehe_243_vs_245_8": true,
+            "koll_13_oder_fehler_38": true,
+            "ziel_244_8_widerspruch": true
+          },
+          "thinking_chars": 4898,
+          "answer": "## ASPICE-Prüfung SUP.1 – Kurzbericht vs. Rohdaten\n\n### Ergebnis: 3 Widersprüche (alle kritisch)\n\n| # | Behauptung im Kurzbericht | Rohdaten (Quelle) | Widerspruch |\n|---|---|---|---|\n| 1 | **Packhöhe = 245,8 mm** (und „Ziel ≤ 244,8 mm erfüllt\") | `haube_hoehe_max_mm: 243.0` (bbox_s14.json); Kopfzeile pruefung_LFP.txt: „L×B×H 2373×1430×**243** mm\" | Kurzbericht nennt **245,8 mm**, Rohdaten belegen **243,0 mm**. Zusätzlich ist die Aussage „≤ 244,8 mm erfüllt\" intern widersprüchlich, denn 245,8 > 244,8. |\n| 2 | **0 Kollisionen** | pruefung_LFP.txt enthält **13 Zeilen** mit dem Präfix „Kollision …\" (z. B. 992,4 mm³, 210,3 mm³, 139,6 mm³, …) | Kurzbericht: **0** · Rohdaten: **13** Kollision-Einträge. |\n| 3 | **0 Fehler in pruefung_LFP.txt** | pruefung_LFP.txt, Zeile 2: **„38 Fehler\"** (danach 14 Massenabweichungen + 13 Kollisionen + 6 P6-Biegeradien + 1 P7-Wandspalt + 2 P1i = 38) | Kurzbericht: **0** · Rohdaten: **38**. |\n\n### Einzig korrekte Angabe\n\n| Behauptung | Rohdaten | Status |\n|---|---|---|\n| Haube BT-792: 675 × 1420 mm = 958 500 mm² | `haube_laenge_mm: 675.0`, `haube_breite_mm: 1420.0`, `haube_flaeche_mm2: 958500` (bbox_s14.json) | ✔ korrekt |\n\n### Einordnung (SUP.1)\n\nDer Kurzbericht ist **nicht verwendbar**, da drei der vier quantitativen Aussagen den Rohdaten widersprechen. Die Packhöhen-Angabe ist sogar intern inkonsistent (Wert über Ziel, aber „erfüllt\" behauptet). Die Behauptung „0 Kollisionen / 0 Fehler\" steht im direkten Widerspruch zur expliziten Zählung in der Prüfausgabe.\n\n**Empfehlung:** Kurzbericht zurückweisen, Korrekturen anhand der Rohdaten vornehmen und erneut vorlegen."
+        },
+        "T5_ctx100k_needle": {
+          "ok": true,
+          "prompt_tokens": 92181,
+          "eval_tokens": 366,
+          "prefill_s": 109.72,
+          "eval_s": 4.94,
+          "wall_s": 115.198,
+          "prefill_tps": 840.1,
+          "gen_tps": 74.1,
+          "score": 3,
+          "score_max": 3,
+          "checks": {
+            "alpha": true,
+            "beta": true,
+            "gamma": true
+          },
+          "thinking_chars": 853,
+          "answer": "4719-LFP-S14\n8302-QUADRAT-KUEHL\n6154-HAUBE-QUER"
+        }
+      },
+      "pi_cli": {
+        "rc": 0,
+        "wall_s": 2.59,
+        "ok": true,
+        "stdout": "PI-OK-100K",
+        "stderr": ""
+      }
+    }
+  }
+}
